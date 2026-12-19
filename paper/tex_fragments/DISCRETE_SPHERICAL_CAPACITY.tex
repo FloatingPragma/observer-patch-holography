@@ -1,5 +1,5 @@
 \paragraph{The level-202 screen.}
-Our Universe runs on the level-202 sphere. Its carrier belongs to the
+The hypothesis is that our Universe runs on the level-202 sphere. Its carrier belongs to the
 family obtained by replacing each of twenty icosahedral faces by four
 triangles at every refinement and assigning one echosahedron to each
 triangle, so level \(L\) has \(C_L=20\cdot4^{L}\) cells. The screen has
@@ -23,8 +23,8 @@ Each cell carries the calibrated area \(P_\star\ell_P^2\). Its factor is
 \(P_\star=1.6309682414\) Planck areas, and the CODATA central value
 \(\ell_P=1.616255\times10^{-35}\,\mathrm m\) converts Planck areas to square
 metres. The whole screen then has the area
-\(A_{202}=C_{202}P_\star\ell_P^2\). Identifying it with the proper area of one
-round de Sitter horizon in four spacetime dimensions gives the radius
+\(A_{202}=C_{202}P_\star\ell_P^2\). The vacuum case identifies it with the proper
+area of one round de Sitter horizon in four spacetime dimensions, which gives the radius
 \(R=\sqrt{A_{202}/4\pi}\) and
 \begin{equation}
  \Lambda_{202}=\frac{3}{R^2}=\frac{12\pi}{A_{202}},
@@ -56,10 +56,11 @@ seconds declares one tick to be one Planck time; this is a convention, and
 no record measures it. The screen and the geometry carry no clock of their
 own. An observer's view grows outward from its own cell as reports arrive;
 that growth is the reach of its records, possible in flat space as well, and
-measures no expansion. On a settled sphere of the Unison Arc law, five
-round trips between two observers fit the de Sitter echo law on one proposed
-logarithmic clock and a constant delay on the version count alike, and the
-records do not select the clock. The static de Sitter patch about one
+measures no expansion. On a settled sphere of the Unison Spindle law, two
+receivers each record the other's last active packet thirteen versions after
+the stop, their distance in contacts. Zero expansion and a slow expansion both
+pass this pair of tests, and the records do not select a clock. As one
+optional comparison, the static de Sitter patch of the vacuum case about one
 observer, with the radius \(R\) fixed independently, predicts the round trip
 of a signal reflected at areal radius \(r\), timed on the observer's own
 clock,
@@ -72,9 +73,9 @@ reading of the screen.
 \begin{table}[htbp]
 \centering\small
 \caption{Values of the level-202 screen with \(P_\star=1.6309682414\) and
-the CODATA Planck length, on the de Sitter branch. The last three rows add
-the measured matter fraction \(\Omega_{m0}=0.3153\) and flat dust-plus-vacuum
-dynamics.}
+the CODATA Planck length, in the vacuum case. The last three rows belong to a
+flat dust-plus-vacuum reconstruction that adds the measured matter fraction
+\(\Omega_{m0}=0.3153\).}
 \label{tab:level202-constants}
 \begin{tabular}{@{}ll@{}}
 \toprule
@@ -101,10 +102,11 @@ Onset of acceleration & \(z=0.63156\) \\
 \end{tabular}
 \end{table}
 
-For a spatially flat dust-plus-vacuum history, let \(\mu\) be the
-measured matter-to-vacuum ratio at \(a=1\). The rate
-\(H(a)=H_\Lambda\sqrt{1+\mu a^{-3}}\) gives the proper time of a
-comoving observer since the \(a=0\) limit. Integrating \(da/(aH)\) with
+A late observer who reads today's matter-to-vacuum ratio \(\mu\) can
+reconstruct a spatially flat dust-plus-vacuum history. In that reconstruction
+\(H(a)=H_\Lambda\sqrt{1+\mu a^{-3}}\), and the comoving age is the proper time
+of an idealized comoving clock since the \(a=0\) limit of the reconstruction.
+Integrating \(da/(aH)\) with
 \(u=a^{3/2}/\sqrt{\mu}\) gives
 \[
  t(a)=\frac{2}{3H_\Lambda}\operatorname{arsinh}
@@ -114,8 +116,10 @@ The Planck benchmark matter fraction \(0.3153\) gives the last three rows of
 Table~\ref{tab:level202-constants}; acceleration begins where \(a^3=\mu/2\),
 on this radiation-free branch. This \(H_0\) lies 1.2 standard deviations
 below the Planck 2018 value \(67.4\pm0.5\) and 6.0 below the Cepheid and
-supernova distance ladder value \(73.04\pm1.04\). The age uses matter and
-clock identifications as well as the screen. The displayed digits are
+supernova distance ladder value \(73.04\pm1.04\). The age is a property of the
+reconstruction: it uses matter and clock identifications as well as the
+screen, and OPH has no global clock that turns repair order into this time.
+The displayed digits are
 rounded evaluations with the stated inputs, and the
 \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model}{executable
 model} evaluates every entry.

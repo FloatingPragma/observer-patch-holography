@@ -42,19 +42,25 @@ and is not used for emphasis. There are no em-dashes anywhere, by rule.
 
 ## Where the claims come from
 
-The book tells the story of one law, [the Unison Arc law](../model/candidate_laws/unison/round_screen/README.md),
-the reference law of the model and the reference member of the Unison family of repair laws, the leading
-candidate family. Other laws are under investigation. Chapter 10 follows one pass and one
-journal on a sphere of 1,280 homes. Chapters 15 to 17 show how an observer turns the records on its patch
-of the surface into a ball of space, and the later chapters report what such observers record about order,
-fields, clocks and range, and which readings of gravity, charge and particles the records leave open. The
-[Collider](https://ldc.floatingpragma.ai/) is the simulator of the Unison Arc law.
+The book tells the story of one law, [the Unison Spindle law](../model/candidate_laws/unison_spindle/README.md),
+the reference law of the model and of the Unison family of repair laws, the leading candidate family, with
+[the Unison Loom law](../model/candidate_laws/unison_loom/README.md) as its control. Other laws are under
+investigation. The final law, the one that unifies the theory and discharges all premises, has not been found,
+and the search for it is work in progress. Chapter 10 follows one pass and one journal on a sphere of 320
+homes. Chapters 15 to 17 show how an observer turns the records on its patch of the surface into a ball of
+space, and the later chapters report what such observers record about order, fields, clocks and range, and
+which readings of gravity, charge and particles the records leave open. The
+[Collider](https://ldc.floatingpragma.ai/) is the simulator of the Unison Spindle law, with the Unison Loom
+law as its control.
 
 The papers keep apart what is proved, what is computed and what its makers supply. The law's
-[premises](../model/candidate_laws/unison/round_screen/README.md#what-the-premises-support) say what each
-result rests on, and the [basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
+[guide](../model/candidate_laws/unison_spindle/README.md) says what each result rests on and which pieces are
+supplied, and the [basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
 
 [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:
-the band of galaxy distances and stellar ages that admits only that level, and what is measured first.
+the band of galaxy distances and stellar ages that admits only that level, and what is measured first. The
+cosmology starts with what a late observer measures today, the microwave background, its acoustic peaks,
+distances and redshifts, and keeps the repair history, that observer's history and a reconstructed
+cosmological history apart. De Sitter space enters as the vacuum case and as one comparison among others.
 
 [Appendix D](46-appendix-d.md) explains how to repeat the checks.

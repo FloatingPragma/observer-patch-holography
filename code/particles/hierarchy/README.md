@@ -8,7 +8,7 @@ This bundle packages the proof-obligation artifacts for the OPH electroweak hier
 
 All capacity "closure" language in this bundle is internal to the selected
 bridge packet. Physical cosmic
-capacity remains conditional on F and CP-1 to CP-3, and comparison with the
+capacity is conditional on F and CP-1 to CP-3, and comparison with the
 Lambda-located value additionally requires the joint cosmological posterior.
 The 6.6 percent central-value mismatch is not an unconditional contradiction.
 

@@ -84,19 +84,34 @@ Model.
 
 In part, and the line is sharp.
 
-- **Put in:** twelve ports, the cell's symmetry and five inner levels. On the reference
-  law, the [Unison Arc law](../model/candidate_laws/unison/round_screen/README.md), each
-  home's private hand has a five-level implementation whose twelve port controls are
-  declared: every load change turns it by an element of SU(3) × SU(2) built from the
-  twelve generators.
+- **Put in:** twelve ports, the cell's symmetry and five inner levels. On the
+  reference law, the
+  [Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), each home
+  keeps a private five-level hand, and each seam between two homes carries a link in
+  S(U(3) × U(2)) with an electric field. Every contact turns the hand by a port turn built from the declared
+  generators, and when an odd total moves a unit the two hands change homes through
+  the seam's link.
 - **Comes out:** if the twelve answers are faithful, can be undone, close among
   themselves and turn with the cell, their algebra is su(3) ⊕ su(2) ⊕ u(1) and no
-  other. Nothing about quarks or weak decays enters the proof.
-- **Open:** no record of the reference law forces the twelve port controls or a
-  propagating gauge field.
+  other. Nothing about quarks or weak decays enters the proof. On the declared code
+  any three ports generate all twelve directions, and five levels are the fewest
+  that carry them.
+- **Recorded:** the link field responds to every transfer, with a measured gain of
+  1.152 where the law predicts one, and a transfer changes the loop reports of its
+  neighbours. The field never acts back on the loads.
+- **Open:** no record of the reference law forces the twelve port controls, and the
+  global form of the group is open.
+
+The control law, [Unison Loom](../model/candidate_laws/unison_loom/README.md),
+differs from Spindle only in the free turn of the hand. Loom turns the two doublet
+levels by one phase per write. Spindle turns the whole hand with two frequencies, so
+one recorded sign carries both. Extra whole turns of a home's clock then change its
+recorded signs, where Loom's single phase is blind to them.
 
 [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
-[Five-level hand](../model/candidate_laws/unison/ports/README.md)
+[Port algebra](../model/candidate_laws/unison_weave/ALGEBRA.md) ·
+[Field response](../model/candidate_laws/unison_spindle/RECIPROCAL.md) ·
+[Clock](../model/candidate_laws/unison_spindle/CLOCK.md)
 
 ## 6. Where is the electron?
 
@@ -109,7 +124,8 @@ premises, has not been found. The search for that law is work in progress.
 
 The algebra also leaves the global form of the group open. It is
 (SU(3) × SU(2) × U(1))/ℤ₆ on the five-level code, which is declared, and no record of
-the reference law selects it.
+the reference law selects it. A fit of the clock identifies no relativistic quantum
+field and no particle.
 
 ## 7. How can a surface hold three dimensions of space?
 
@@ -117,17 +133,21 @@ The surface field has two channels: its value, and how it changes across the
 surface. For the free field a theorem shows that both channels on a patch rebuild the
 field inside a ball, so the third direction is a property of the surface records.
 
-On the reference law the two channels of the round field carry a conditional 3+1D
-scalar continuation, under an ordered quiet Gaussian field, isotropic response and
-regular latitude profiles. This is a calculation, and the depth it gives is a
-prediction that no observer has read.
+On the reference law that premise is open, and holographic decoding into three
+dimensions is work in progress. Observer 0 can continue its incoming reports into a
+regular field in a ball. That reading depends on the chosen continuation and clock,
+and it was chosen after the records were seen. Two readings with both channels are
+excluded on the tested spheres: a finite transparent shell forgets the pulses
+too soon, and the second meter read as an outgoing field fails at the hand rate.
 
-Two limits belong to this answer. On one settled sphere of 1,280 homes, home 0 sends
-five probes and home 15 answers each on receipt. On a proposed logarithmic clock the
-five round trips fit a de Sitter echo law closely. Each trip also takes exactly six
-ordinary writes, and a constant travel time fits them as well, so the records do not
-select the clock. And the continuation assumes the quiet field that it extends.
-[Conditional decoder](../model/candidate_laws/unison/round_screen/BULK.md)
+On three of four spheres of 320 homes, homes 0 and 319 resolve a response along three
+angular directions in the slow band, and a field on a curved surface can carry all of
+it. Every active appointment fits a supplied three-dimensional chart that expands,
+holds steady or contracts, and without a record of which signals miss a deadline a
+line fits as well.
+[Field in the observer's sky](../model/candidate_laws/unison_spindle/HORIZON.md) ·
+[Three directions](../model/candidate_laws/unison_spindle/SPREAD.md) ·
+[Charts](../model/candidate_laws/unison_spindle/RADAR.md)
 
 ## 8. Does a grid of cells break relativity?
 
@@ -148,11 +168,12 @@ The implication is derived. If the information in a small ball fills its boundar
 entropy and area balance at fixed volume, then more entropy means less boundary. Read
 in ten frames, that balance is the linearized Einstein equation.
 
-Its inputs are open on the reference law. The balance of entropy and area has not been
-read on its records, and the records fix neither a physical clock nor the choice of de
-Sitter over a static alternative. The unit of area is set by Newton's constant, so a
+Its inputs are open on the reference law. Its records hold no area at fixed volume,
+no independent clock and no beam area, so the balance of entropy and area is unread
+there. They fix neither a ruler nor a physical clock, and they select neither an
+expanding nor a static chart. The unit of area is set by Newton's constant, so a
 reading of the balance would test the form of the law and give no value for Newton's
-constant.
+constant. [What gravity would predict for a light beam](../model/candidate_laws/unison_spindle/FOCUSING.md)
 
 ## 10. Where are the Big Bang and cosmic time?
 
@@ -160,10 +181,17 @@ OPH has no clock that runs for everybody and no first moment for everybody. Each
 observer counts its own records, and the first one is time zero for that observer.
 What all share is the order of events, which has no durations.
 
-The usual expanding-universe description remains available as what observers
-reconstruct: a cosmic time is the calibrated clock of a family of observers who move
-with the matter around them. Values such as an age of 13.92 billion years belong to
-that description.
+Cosmology starts with what a late observer measures today, and three histories stay
+apart. The repair history is the order of repairs on the screen, some of them before
+that observer emerged. The observer's history is what it measures and compares on its
+own clock: the microwave background and its acoustic peaks, distances and redshifts
+of galaxies, abundances, the ages of stars. A cosmological history is an effective
+reconstruction that explains those readings and predicts others. ΛCDM is one, and in
+it a cosmic time is the calibrated clock of observers who move with the matter around
+them. An age of 13.92 billion years is what that reconstruction assigns with the OPH
+vacuum term and the measured matter share. Earlier repairs relate to today's records
+through which records depend on which repairs. That relation is no account of how
+spacetime was before.
 
 ## 11. Is the number 202 a fit?
 
@@ -173,15 +201,16 @@ expansion rate of empty space between 39 and 91 km/s/Mpc. Spheres of level 201, 
 a cell, located with the measured electromagnetic coupling.
 
 After that nothing can be adjusted. Neighbouring levels differ by a factor of four in
-the cosmological constant, and the value at 202 lies 1.7% below Planck's. A coarse
-measurement picks the level and a sharp one tests it.
+the cosmological constant, and the value at 202 lies 1.7% below that of Planck's fit.
+A coarse measurement picks the level and a sharp one tests it.
 
 ## 12. DESI and the distance ladder disagree with you. What then?
 
 They do. The combined fit of DESI and the microwave sky asks for a vacuum 4.3 standard
 deviations stronger, and the distance ladder for an expansion rate 6.0 standard
 deviations higher. The microwave sky alone agrees. With a free sound ruler the DESI
-distances fit the OPH rate as well as Planck's.
+distances fit the OPH rate as well as Planck's. Each number compares the OPH vacuum
+term with a fit of the ΛCDM description, which carries its own assumptions.
 
 No parameter is left to absorb the difference. If the stronger vacuum stands, the level
 202 sphere is not the screen of our Universe.
@@ -206,12 +235,14 @@ records of the model are of that kind: they obey the bound 2, and the loophole-f
 experiments reject them as a description of entangled particles.
 
 The law holds more than committed records. Each home of the reference law keeps a
-private two-level hand whose phase advances with every version it commits, and the hand
-is read sharply only when the home's exchanges moved load. For such states the quantum
-rules are proved on finite record algebras: probabilities are traces, distant observers
-cannot signal, and the bound is 2√2, which one state attains. A Bell test on the law's
-own records needs settings chosen late and in private, a detector that compares phases,
-and records committed at both ends. It has not been made.
+private five-level hand that turns with every version it commits. The hand is read
+sharply, with Born probability and a reset, in each write that changed the home's load
+and once at its seal. For such
+states the quantum rules are proved on finite record algebras: probabilities are traces,
+distant observers cannot signal, and the bound is 2√2, which one state attains. A
+flexible enough classical model of the signs reproduces the same probabilities. A Bell
+test on the law's own records needs settings chosen late and in private, a detector that
+compares phases, and records committed at both ends. It has not been made.
 [Finite event algebras](../extra/machine_checked_finite_event_algebras.pdf)
 
 ## 15. Can finite cells carry a quantum field?
@@ -224,11 +255,18 @@ field step approach those of a free wave in 2+1 dimensions, with stated errors. 
 continuum is the limit that describes the readings.
 [Screen paper](../paper/screen_microphysics_and_observer_synchronization.pdf)
 
-On one settled sphere of the reference law the exact probabilities of 1,152 recorded
-readings differ from those of measurements on a calibrated 2+1D quantum field by at most
-0.00645 in total variation. This is a calculation, conditioned on the recorded loads, and
-the same probabilities also admit a classical Gaussian realization.
-[Joint law](../model/candidate_laws/unison/round_screen/FIELD.md)
+On the reference law the electric reports follow the recorded transfers: summing all
+measured impulses predicts the paired reports on 3,360 components within their noise. On
+the two lowest angular bands of the records it shares with its control law, a driven
+2+1D quantum field with a supplied small action predicts 3,672 withheld measurements,
+and a classical field fits as well, within 0.0014 nats. The fourth band misses. The
+menu is finite, the action is supplied and the reading was chosen after the records
+were seen. On Spindle's records the unscaled quantum current predicts far more
+fluctuation than recorded, a small action fits, and a classical Gaussian current gives
+the same joint law.
+[Impulses](../model/candidate_laws/unison_spindle/HORIZON.md) ·
+[Quantum surface](../model/candidate_laws/unison_loom/QUANTUM_SURFACE.md) ·
+[Current noise](../model/candidate_laws/unison_spindle/NULL_CURRENT.md)
 
 ## 16. Does an observer have to be conscious, and where is layer 2?
 
@@ -250,14 +288,16 @@ rotation curves and the Tully–Fisher relation.
 The comparison uses one fitted acceleration scale. It describes 115 held-out galaxies to
 0.151 dex, overshoots six diffuse dwarfs, underpredicts six of seven lensing bins of
 bright galaxies, and ten galaxies admit no common scale. The rules have to be read off
-the law's own records before the profile counts as its result.
+the law's own records before the profile counts as its result, and no record of the
+reference law supplies them.
 [Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
 
 ## 18. What is different from other programmes?
 
 - **AdS/CFT and holography.** The idea that a surface holds a volume is shared, and so
   is the result that boundary operators rebuild bulk fields. OPH starts from local
-  observers on a finite sphere and aims at de Sitter space, with no boundary at infinity.
+  observers on a finite sphere, with no boundary at infinity. De Sitter space is its
+  vacuum case and one comparison among others.
 - **Entropy and gravity (Jacobson).** The step from stationary entropy to Einstein's
   equation is his. OPH supplies a finite version with error bounds and asks which records
   realize its inputs.

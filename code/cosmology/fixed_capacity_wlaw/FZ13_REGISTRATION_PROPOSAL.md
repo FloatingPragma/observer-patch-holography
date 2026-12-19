@@ -10,6 +10,13 @@ alternative is not scored by that registration. The original proposal below
 is retained as historical ancestry; its open owner slots are not operative
 terms of the adopted freeze.
 
+Reading the cells. The cells below are kept verbatim. Their "de Sitter
+capacity relation" is the horizon relation of the vacuum case, read with the
+premise that the screen is the horizon a late observer reads. "Scale factor"
+and "epoch" are coordinates of the effective expansion history that
+observers fit to their readings. That history is no past of a container, and
+OPH has no global clock.
+
 Status: PROPOSAL. This document is referenced by a
 `registered_pending_freeze` index row, but that listing is not a scientific
 freeze and claims no frozen or scored prediction. Adoption of the completed

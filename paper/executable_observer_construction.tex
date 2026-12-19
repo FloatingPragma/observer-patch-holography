@@ -12,7 +12,7 @@
 \input{release_info.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
-  pdftitle={An Executable Observer for Observer Patch Holography: The Unison Arc Law, Agreed Journals and What Observers Measure},
+  pdftitle={An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure},
   pdfauthor={Bernhard Mueller; Mario Poneder; Jinwook Kim; Daniel Ari Friedman; Brieuc de La Fournière}}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -36,7 +36,7 @@
 \newcommand{\lean}[1]{\textup{\texttt{#1}}}
 \usepackage{microtype}
 \title{An Executable Observer for Observer Patch Holography:\\
-The Unison Arc Law, Agreed Journals\\
+The Unison Spindle Law, Agreed Journals\\
 and What Observers Measure}
 \author{Bernhard Mueller\textsuperscript{1,*}\qquad Mario Poneder\qquad
 Jinwook Kim\textsuperscript{2}\\
@@ -46,6 +46,8 @@ Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 \setlength{\belowcaptionskip}{6pt}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
+% Design of a test on the records: P prospective, S stated before scoring, R retrospective.
+\newcommand{\design}[1]{{\sffamily\scriptsize(#1)}}
 \begin{document}
 \maketitle
 \OPHPaperReleaseBanner
@@ -62,51 +64,54 @@ Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 \end{center}
 
 \begin{abstract}
-Observer Patch Holography starts from observers and their records; here we run its
-native observers as a program. Each sits on one triangle of a subdivided
-icosahedron, with three neighbours across its seams, holds zero, one or two units
-and executes one fixed rule, the Unison Arc law. At every seam the two neighbours
-read the same difference of two shared corner memories, each with its own noise,
-even out their units and give an odd one to the higher reading. Their mean
-measures the memories. Their contrast is pure noise, so every allocation is a fair
-coin that the memories cannot bias. Hash-chained journal versions travel one seam
-per version, so every journal grows as a ball and all observers share one causal
-order. We prove that the repair settles and
-that every legal order of work writes the same records. On twenty spheres settled
-by the law's own repair, receivers rebuild one shared history, and a field
-description fitted to their readings predicts withheld ones. On one sphere two
-observers exchange five echoes whose timing fits a de Sitter reading and a
-constant delay alike. The Unison Arc law is the reference member of the Unison
-family of repair laws, our leading candidate family. Other laws are under
-investigation, and the final law, the one that unifies the theory and discharges
-all premises, has not been found.
+We run the native observers of Observer Patch Holography as a program. Each sits on
+one triangle of a subdivided icosahedron and holds zero, one or two units, and all
+execute one fixed rule, the Unison Spindle law. Every seam carries a link and an electric field. Its two homes
+read the same component of that field, each with its own noise, even out their units
+and give an odd one to the higher reading. The readings differ by noise alone, so
+every allocation is a fair coin, and the same draw turns both homes' hands. The moved
+units drive the field, and the field carries the hands. Each hand also turns at two
+incommensurate rates, so one recorded sign shows two frequencies. This turn is the
+only difference from the control law, Unison Loom. Every journal grows by one seam per
+version, as a ball, and all observers share one causal order. We prove that the
+repair settles and that every legal order of work writes the same records. On spheres
+settled by the law's own repair, receivers rebuild one history, a field equation
+describes their electric reports, and their signs bound two clock angles. We follow
+each theorem of OPH to the premise the law must supply. The final law has not been
+found.
 \end{abstract}
 
 \section{The argument in one page}
 \label{sec:intro}
 
 \begin{intuition}
-Imagine a machine in which every part has a notebook, three doors and a meter. Two
-parts that share a door read the same quantity, each through its own noisy meter,
-and pass units across until they hold as many as each other. If one unit is left
-over, whoever read higher gets it. The two meters differ by noise alone, so this
-hand-off is a fair coin, while their average measures something real. News walks
-from door to door, one door per page of the notebook. No part knows where it is.
-Whatever a part can say about space, time and fields, it has to read in its
-notebook.
+Imagine a machine in which every part has a notebook, three doors and a small dial.
+Two parts that share a door read the same quantity at that door, each through its
+own noisy meter, and pass units across until they hold as many as each other. If
+one unit is left over, whoever read higher gets it. The two meters differ by noise
+alone, so this hand-off is a fair coin, and the same coin gives both dials a twist.
+The unit that crosses a door pushes on what the door holds. Before every page each
+dial also turns a little, at two speeds at once. News walks from door to door, one
+door per page of the notebook. No part knows where it is. Whatever a part can say
+about space, time and fields, it has to read in its notebook.
 \end{intuition}
 
 OPH tells one story about a sphere of observers: the settled patch of surface
 around an observer holds that observer's history, such patches hold a shared
 world, and both come out of a machine of very simple observers, layer~1
 \cite{ophConsensus,ophEinstein}. This paper describes that machine completely, as
-one executable law, the Unison Arc law, and reports what its observers record.
-The Unison Arc law is the reference member of the Unison family of repair laws,
-our leading candidate family. In these laws observers reconstruct a quantum field
-in two space dimensions and one time from their own records. A reconstruction of
-de Sitter space with gravity has been shown only conditionally. Other laws are
-under investigation, and the final law, the one that unifies the theory and
-discharges all premises, has not been found.
+one executable law, the Unison Spindle law, and reports what its observers record.
+The Unison Spindle law is the reference member of the Unison family of repair laws,
+our leading candidate family, and the Unison Loom law is its control. The two laws
+differ in one place: before every version Spindle turns the whole hand of each home
+at two incommensurate rates, so one recorded sign shows two frequencies and extra
+whole turns of the hand become detectable, where Loom turns one block of the hand
+by a single phase (Section~\ref{sec:clock}). In these laws observers reconstruct
+effective field descriptions of their own records. A three-dimensional
+reconstruction with gravity is shown only conditionally, and holographic decoding
+into three dimensions is ongoing research. The final law, the one that unifies the
+theory and discharges all premises, has not been found. The search for it is ongoing, and that law must produce exactly the measured particle spectrum and
+meet all 31 criteria of the OpenWave comparison.
 
 \paragraph{A proof by execution.} The object of this paper is a program. It runs
 the law on complete spheres and keeps every record the homes write. Premises that
@@ -117,44 +122,48 @@ so marked. A \emph{reading} is computed from the records that named homes receiv
 on a sphere the law's own repair settled, and only readings are attributed to
 observers. A \emph{calculation} is a property of the law computed from its
 definition, such as the exact probability of a set of readings, and it is called
-a calculation wherever it appears. Table~\ref{tab:check} links the code or the
-Lean declaration behind every step, and the data statement at the end names the
-public records.
+a calculation wherever it appears. Section~\ref{sec:chain} follows every theorem of
+OPH to the premise the law must supply and says what the records show for it.
+Table~\ref{tab:check} links the code or the Lean declaration behind every step, and
+the data statement at the end names the public records.
 
 \paragraph{What the paper shows.}
 \begin{enumerate}[label=(\roman*),leftmargin=*,itemsep=2pt,topsep=4pt]
 \item \emph{One law} (Section~\ref{sec:law}). The screen is a subdivided
-icosahedron, and its triangles are the homes of the native observers. At every
-seam both ends read the same difference of two corner memories with independent
-noise. The two readings factor into one measurement of half strength and a
-contrast that is standard normal and independent of everything else
-(Proposition~\ref{prop:coin}). The contrast places an odd unit as a fair coin, and
-the measurement kicks the memories it reads.
+icosahedron, and its triangles are the homes of the native observers. Every seam
+carries a link in \(S(U(3)\times U(2))\) and an electric field. Both ends read the
+same central component of the field with independent noise. The two readings
+factor into one measurement of half strength and a contrast that is standard
+normal and independent of everything else (Proposition~\ref{prop:coin}). The sign of
+the contrast places an odd unit as a fair coin, and its size turns the two hands
+through the port of the seam. The moved units drive the field, which carries the
+hands and never acts back on the loads.
 \item \emph{Settlement and order} (Section~\ref{sec:settle}). The repair stops with
 probability one at the first load minimum the homes agree on, and every legal
 order of work writes the same records.
-\item \emph{A clock of one's own} (Section~\ref{sec:clock}). Each home's private
-hand turns by one fixed modular phase per version. The version count is the
-home's own clock. It gives order, and durations need a calibration.
+\item \emph{A clock of one's own} (Section~\ref{sec:clock}). Before every version
+each home's five-level hand turns by a modular phase of a declared reference, at the
+two rates \(1\) and \(\rho=(3+\sqrt5)/2\). The version count is the home's own
+clock. It gives order, and durations need a calibration.
 \item \emph{Quantum rules and one causal order} (Sections~\ref{sec:quantum}
 and~\ref{sec:journals}). No action at one home can be noticed elsewhere without a
 record, probabilities are Born weights, and sharp records obey the L\"uders rule.
 Versions travel one seam per version, every journal is a ball of contacts, and all
 observers share one causal order.
-\item \emph{What observers record} (Section~\ref{sec:records}). On twenty settled
-spheres the receivers rebuild one history and describe their readings by a field
-that predicts withheld readings. On one sphere two observers exchange five echoes.
-On one proposed clock their timing is that of a de Sitter patch, on the version
-count that of a constant delay, and the records do not select the clock.
-\item \emph{Calculations} (Section~\ref{sec:calc}). The exact probabilities of
-\(1{,}152\) quiet readings of one history lie within \(0.00645\) in total
-variation of those of measurements on a quantum field on the round screen, and
-the two channels of that field carry a conditional third direction.
+\item \emph{What observers record} (Section~\ref{sec:records}). On spheres settled
+by the law's own repair, two receivers rebuild one history. Their electric reports
+follow the recorded transfers through the law's field step, a driven field in two
+dimensions of space and one of time describes the lowest angular bands, and their
+signs bound two clock angles and reject faster clocks at a fixed fractional rate.
+\item \emph{Calculations} (Section~\ref{sec:calc}). Two exact fringes fix one
+elapsed time, and no finite list of integer reads closes the count of whole turns.
 \item \emph{What journals and counts determine} (Sections~\ref{sec:determines}
 to~\ref{sec:clockentropy}). Theorems that hold for every journal of this kind:
 a patch of the surface fixes a history, counts turn into one count and three
 coordinates, and signed answers make a clock.
-\item \emph{What is supplied and what is not shown} (Sections~\ref{sec:supplied}
+\item \emph{One chain} (Section~\ref{sec:chain}). For each theorem of OPH, the
+premise the law must supply, what the records of the law show and the status.
+\item \emph{What is supplied and what is open} (Sections~\ref{sec:supplied}
 and~\ref{sec:shown}).
 \end{enumerate}
 
@@ -164,8 +173,8 @@ and~\ref{sec:shown}).
 \begin{intuition}
 There is no stage. The sphere is a list of triangles together with the
 information which triangles share an edge, and nothing lies outside it. Each
-triangle is the home of one observer. The corners where triangles meet hold small
-memories that the surrounding observers read. Every home looks like every other,
+triangle is the home of one observer. Each edge carries a small turn and a field
+that the two observers beside it read and push. Every home looks like every other,
 except near the twelve corners where five triangles meet instead of six.
 \end{intuition}
 
@@ -183,9 +192,9 @@ neighbours. The twelve corners of the icosahedron belong to five homes each, eve
 other corner to six. \tagModel
 \end{definition}
 
-Table~\ref{tab:levels} gives the sizes used below. The hypothesis of OPH is that
-the sphere of our Universe is the screen of level \(L=202\), with about
-\(8.3\times10^{122}\) homes. The runs of this paper are complete spheres of Levels~\(0\) to~\(4\), and
+Table~\ref{tab:levels} gives the sizes. The hypothesis of OPH is that the sphere of
+our Universe is the screen of level \(L=202\), with about \(8.3\times10^{122}\)
+homes. The runs of this paper are complete spheres of Levels~\(1\) and~\(2\), and
 the level-\(202\) sphere enters only through that hypothesis.
 
 \begin{table}[ht]
@@ -203,8 +212,8 @@ Level & Homes & Corners & Seams\\
 202 & \(8.3\times10^{122}\) & \(4.1\times10^{122}\) & \(1.2\times10^{123}\)\\
 \bottomrule
 \end{tabular}
-\caption{The screens of the runs, Levels 0 to 4, and the screen of level 202 that
-OPH assigns to our Universe.}
+\caption{Screen sizes of Levels 0 to 4, and the screen of level 202 that OPH
+assigns to our Universe. The runs of this paper use Levels 1 and 2.}
 \label{tab:levels}
 \end{table}
 
@@ -215,28 +224,23 @@ executes the law of Section~\ref{sec:law}, and its records are what this paper
 reads. A home holds a \emph{load} \(\ell\in\{0,1,2\}\) of units, and is called a
 \emph{vacancy}, a \emph{single} or a \emph{double} accordingly; a
 \emph{priority}, its place in a uniformly random order of all homes; a private
-two-level \emph{hand}, its clock (Section~\ref{sec:clock}); and a
+five-level \emph{hand}, its clock (Section~\ref{sec:clock}); and a
 \emph{journal}, a chain of versions linked by SHA-256 commitments
 (Section~\ref{sec:journals}). \tagModel
 
-\paragraph{Corner memories.} Each corner \(c\) holds one canonical pair
-\((x_c,p_c)\), a position and a rate with \([x_c,p_c]=i\) in the action unit
-one, and a positive area \(A_c\). The five or six homes around \(c\) read it, and
-nothing else does. The memories are the only continuous quantities of the law.
-\tagModel
+\paragraph{Seams.} Each seam \(e\) holds a \emph{link} \(V_e\), a \(5\times5\)
+unitary matrix in \(S(U(3)\times U(2))\), which keeps the split of five levels into
+a triplet and a doublet, and an \emph{electric matrix} \(E_e\), traceless and
+anti-Hermitian in the same two blocks, written in the frame of the lower-numbered
+home beside it. Each seam also carries one port of the cell: the ports \(0\), \(1\)
+and \(5\) of a face are assigned to the seams by a colouring of the corners, so the
+three seams of every home carry three different ports. Corners hold no memory. The
+five or six homes around a corner read the loop of links around it. \tagModel
 
-\paragraph{The round chart.} The law weighs its comparisons by a metric of the
-screen, and the Unison Arc law uses the round one. Take the parent icosahedron
-regular and project the subdivision radially onto a sphere of radius
-\[
-R=Cn,\qquad C^2=\frac{5\sqrt3}{4\pi},
-\]
-so that \(4\pi R^2\) equals the area of \(N\) equilateral triangles of unit side.
-Each seam \(e\) receives the cotangent weight \(w_e>0\) of the two projected
-triangles beside it, and each corner a lumped area \(A_c\) from the projected
-triangles around it. The chart is computed from the incidence of the triangles and
-the regular parent alone. It is supplied: no record of the law selects it.
-\tagSupplied
+\paragraph{No chart.} The law uses only which triangles share an edge. No metric
+weight, radius or area enters the repair, the field step or the readings. Charts,
+areas and radii enter only where a reader supplies them, and the text names each
+one. \tagModel
 
 \paragraph{Two layers.} The native observers are layer~1. They compute the laws,
 which are whatever their repairs leave standing. Observers like us are layer~2:
@@ -246,33 +250,38 @@ such a patch is again an observer (its corollary ``A patch of observers is an
 observer'' \cite{ophConsensus}), so what is shown here for one home's journal holds
 for the ball around a patch.
 
-\section{Layer 1: the Unison Arc law}
+\section{Layer 1: the Unison Spindle law}
 \label{sec:law}
 
 \begin{intuition}
-At every seam the two neighbours look at the same thing, the difference between
-the memories at the two ends of their seam, each through its own noisy meter.
-They even out their units, and if one unit is left over, whoever read higher
-gets it. Since both meters look at the same difference, their disagreement is
-pure noise, and the spare unit goes either way with even odds, whatever the
-memories hold. Their agreement, the average, is a real measurement, and like every
-measurement it disturbs what it reads. Pass after pass, these measurements and
-their kicks carry waves across the memories.
+At every seam the two neighbours look at the same thing, the charge that the field
+on their seam holds, each through its own noisy meter. They even out their units,
+and if one unit is left over, whoever read higher gets it. Since both meters look at
+the same charge, their disagreement is pure noise, and the spare unit goes either
+way with even odds, whatever the field holds. The same disagreement twists the two
+hands in opposite directions. The unit that moves charges the seam, the loops of
+links around each corner pull on their links, and the field drags the links along.
+The links in turn carry the hands from home to home. Nothing ever pushes back on
+the units.
 \end{intuition}
 
 This section states the law in full, and Figure~\ref{fig:law} shows one contact.
-Every operator, noise variance and order of work is given in the law's
-specification and checked by its code \cite{ophUnisonArc}.
+Every operator, noise variance and order of work is given in the law's code and
+documents \cite{ophUnisonSpindle}. The Unison Loom law, the control, shares
+everything in this section except the free turn of the hand
+(Section~\ref{sec:clock}) \cite{ophUnisonLoom}.
 
 \begin{figure}[ht]
 \centering
-\input{tex_fragments/figures/FIG_UNISON_ARC_LAW.tex}
-\caption{One contact of the Unison Arc law. (a) Homes A and B share a seam between
-corners \(c\) and \(c'\). Each reads the weighted difference \(\Delta\) of the two
-corner memories with independent noise. (b) The loads even out. The spare unit
-goes to the home with the higher reading, here B, and the unit that moves kicks
-both memories. The mean of the two readings measures \(\Delta\). Their contrast is
-noise alone and places the spare as a fair coin.}
+\input{tex_fragments/figures/FIG_UNISON_SPINDLE_LAW.tex}
+\caption{One contact of the Unison Spindle law. (a) Homes A and B share a seam
+that carries a link \(V\) and an electric matrix \(E\). The homes around each
+corner read the loop of links around it. Each end reads the central component
+\(c(E)\) with independent noise. (b) The loads even out. The spare unit goes to the
+home with the higher reading, here B, and the unit that moves adds a charge \(JY\)
+to the field of the seam. The contrast of the two readings turns the two hands in
+opposite directions, and since the unit moved, the hands change homes through the
+link.}
 \label{fig:law}
 \end{figure}
 
@@ -281,99 +290,101 @@ noise alone and places the spare as a fair coin.}
 \begin{definition}[Opening]\label{def:opening}
 Each home draws its load independently: \(0\), \(1\) or \(2\) with probabilities
 \(\tfrac17\), \(\tfrac57\) and \(\tfrac17\). The priorities are a uniformly random
-order of the homes. The corner memories start in the product thermal state with
-mean occupation one, in which every position and every rate has variance
-\(\tfrac32\). Every hand starts in \(\ket{+}\). Each home commits its index, its
-corners, its neighbours with the matching seam slots, its load, its priority and
-the first stop word as version~\(0\) of its journal. \tagModel
+order of the homes. Every electric matrix is zero. Every hand starts in
+\((e_0+e_3)/\sqrt2\) (Definition~\ref{def:hand}). The links are set to the port
+turns of the first pass (Definition~\ref{def:pass}, step~3). Each home commits its
+index, its corners, its neighbours with the matching seam slots, its load, its
+priority and the first stop word as version~\(0\) of its journal. \tagModel
 \end{definition}
 
-\subsection{Readings}
+\subsection{Readings and port turns}
 
-Number the corners. For a seam \(e\) with corners \(c<c'\) write
-\begin{equation}\label{eq:delta}
-\Delta_e=\sqrt{w_e}\,\Bigl(\frac{x_c}{\sqrt{A_c}}-\frac{x_{c'}}{\sqrt{A_{c'}}}\Bigr)
+Write
+\begin{equation}\label{eq:central}
+c(E)=\operatorname{Im}\tr E_{3\times3}
 \end{equation}
-for its weighted difference, and \(\Delta=Bx\) for the vector of all of them. Of
-the two homes beside \(e\), call the lower-numbered one \(e^-\) and the other
-\(e^+\). Besides the seams, the Unison Arc law compares every corner with zero:
-the \emph{pin} of corner \(c\) is \(m\,x_c\) with
-\begin{equation}\label{eq:pin}
-m=\frac{\sqrt{3/2}}{2R}.
-\end{equation}
-Two numbers fix the instruments, the precision \(s\) and the step \(h\), and the
-law takes \(s=h=\tfrac13\).
+for the \emph{central component} of an electric matrix, read from its triplet
+block. Of the two homes beside a seam \(e\), call the lower-numbered one \(e^-\) and
+the other \(e^+\). Two numbers fix the instruments, the precision \(s\) and the step
+\(h\), and the law takes \(s=h=\tfrac13\).
 
-Every reading of the law is a comparison. A comparison of a linear function \(F\)
-of the positions, or of the rates, with strength \(f\) reports a real value \(y\)
-and acts by the Kraus amplitude
+Every reading of the law is a comparison. A comparison of a quantity \(F\) with
+strength \(f\) reports a real value \(y\) and acts by the Kraus amplitude
 \begin{equation}\label{eq:kraus}
 K_y=\Bigl(\frac{fs}{\pi}\Bigr)^{1/4}
-\exp\Bigl[-\frac{fs}{2}\,(F-y)^2\Bigr]\exp\Bigl[-\frac{ifh}{2}\,F^2\Bigr].
+\exp\Bigl[-\frac{fs}{2}\,(F-y)^2\Bigr].
 \end{equation}
-The squares \(K_y^\dagger K_y\) integrate to the identity. The first factor is the
-meter: it reports \(F\) with Gaussian noise of variance \(1/(2fs)\), and it moves
-the conjugate variables along the gradient of \(F\) by an independent Gaussian
-recoil of variance \(fs/2\). The second factor turns the comparison into a kick. A
-comparison of positions shifts each rate \(p_c\) by \(-fh\,F\,\partial F/\partial
-x_c\), and a comparison of rates shifts each position \(x_c\) by \(fh\,F\,\partial
-F/\partial p_c\). This phase, proportional to the square of the compared quantity,
-is a choice of the law. It supplies the reversible wave step, and the fair coin of
-Proposition~\ref{prop:coin} does not force it. \tagSupplied
+The squares \(K_y^\dagger K_y\) integrate to the identity, and the comparison
+reports \(F\) with Gaussian noise of variance \(1/(2fs)\). Every quantity that the
+law compares is a number held by a seam or a corner, and for a number a comparison
+is a reading with that noise. The amplitude form shows that the statements below
+hold as well when \(F\) is an operator. The two readings of a seam have strength
+\(\tfrac14\), with noise variance \(2/s=6\). The closing reading of a seam and the
+loop readings of a corner have strength \(\tfrac12\), with noise variance
+\(1/s=3\).
+
+The twelve port generators of the cell are \(H_p=P_p\oplus(-Q_p)\), with
+\(P_p=\tfrac12(I_3-n_pn_p^{\mathsf T}-i[n_p]_\times)\) on the triplet and
+\(Q_p=\tfrac12(I_2+m_p\cdot\sigma)\) on the doublet, where \(n_p\) and \(m_p\) are
+unit vectors, \([n]_\times\) is the matrix of the cross product with \(n\) and
+\(\sigma\) are the Pauli matrices \cite{ophGauge}. Opposite ports have opposite
+vectors. A seam \(e\) with port \(p(e)\) and angle \(z_e\) has the \emph{port turn}
+\(U_e=\exp\bigl(iz_eH_{p(e)}\bigr)\).
 
 \subsection{One pass}
 
 \begin{definition}[One pass of repair]\label{def:pass}
 A pass runs while the homes agree that a vacancy and a double both exist. It has
-six steps.
+eight steps.
 \begin{enumerate}[label=\arabic*.,leftmargin=*,itemsep=1pt,topsep=3pt]
 \item \emph{Two readings of each seam.} Each end of every seam \(e\) compares
-\(\Delta_e\) with strength \(\tfrac14\): home \(e^-\) obtains \(y_e^-\) and home
-\(e^+\) obtains \(y_e^+\). Every pin is compared with strength \(\tfrac12\).
+\(c(E_e)\) with strength \(\tfrac14\): home \(e^-\) obtains \(y_e^-\) and home
+\(e^+\) obtains \(y_e^+\). Put \(z_e=\tfrac{\sqrt s}{2}\,(y_e^--y_e^+)\).
 \item \emph{Even out.} The contacts are served one seam at a time. Each home meets
 its neighbours in decreasing order of their priorities, and sorting the seams by
 the larger priority of their two homes and then by the smaller, both decreasing,
 is one schedule that respects every home's order. A contact takes the two loads
 as they stand, keeps their sum and makes them equal. When the sum is odd, the
-spare unit goes to \(e^-\) if \(y_e^->y_e^+\) and to \(e^+\) otherwise. Both homes
-record the incoming and the outgoing loads. Write \(J_e\) for the signed gain of
-\(e^-\) at its contact.
-\item \emph{First half kick.} The rates receive \(B^{\mathsf T}J\), the phases and
-recoils of step~1, and the impulses of any recorded experiment.
-\item \emph{Rate and advance.} Every corner's rate is compared with strength
-\(1\). Its phase advances the positions, \(x\mapsto x+hp\), with its recoil.
-\item \emph{Close.} Every seam difference and every pin is compared again with
-strength \(\tfrac12\). Their phases and recoils give the closing half kick.
+spare unit goes to \(e^-\) if \(y_e^->y_e^+\) and to \(e^+\) otherwise. Each home
+records the code of the contact: its own load and the other's before, and both
+after. Write \(J_e\) for the signed gain of \(e^-\) at its contact.
+\item \emph{Turn and carry the hands.} Every home first applies the free turn of
+its hand (Definition~\ref{def:hand}). Then, in the order of the contacts, \(U_e\)
+acts on the hand of \(e^-\) and \(U_e^\dagger\) on the hand of \(e^+\). When the
+total of the contact is odd and the load moved, the two turned hands change homes
+through the link: the new hand of \(e^-\) is \(V_e^\dagger\) applied to the turned
+hand of \(e^+\), and the new hand of \(e^+\) is \(V_e\) applied to the turned hand
+of \(e^-\).
+\item \emph{Read the hands.} Every home whose own load changed at one of its
+contacts reads its hand sharply and prepares it again (Definition~\ref{def:hand}).
+The sign enters its journal and nothing else.
+\item \emph{Loops.} Each corner forms the product \(W\) of the links on the five or
+six seams around it. The four \emph{loop channels}, the real and imaginary parts of
+the traces of the triplet and doublet blocks of \(W\), are each compared with
+strength \(\tfrac12\).
+\item \emph{Field step.} With \(Y=i\,\mathrm{diag}(\tfrac13,\tfrac13,\tfrac13,
+-\tfrac12,-\tfrac12)\), every seam updates
+\[
+E_e\leftarrow E_e+J_eY-h\,\nabla_e,\qquad V_e\leftarrow V_e\exp(hE_e),
+\]
+where \(\nabla_e\) is the traceless anti-Hermitian part of the derivative of the
+loops through \(e\), each loop of \(m\) seams weighted by \(6/m\), and the
+exponential acts within each block.
+\item \emph{Close.} Every \(c(E_e)\) is compared again with strength \(\tfrac12\).
 \item \emph{Commit.} The homes agree on the stop word, and each home commits one
 version (Definition~\ref{def:version}).
 \end{enumerate}
 \tagModel
 \end{definition}
 
-Stack the seam rows of \(B\) and the pin rows \(m\,e_c^{\mathsf T}\) into one
-matrix \(\mathsf B\), and put \(\mathsf K=\mathsf B^{\mathsf T}\mathsf B\). Let
-\(Y\) collect the means \(\tfrac12(y_e^-+y_e^+)\) and the opening pins, \(P\) the
-rates and \(Z\) the closing seam and pin readings. For the ideal instruments the
-reports of one pass have the exact joint law of
-\begin{equation}\label{eq:pass}
-\begin{aligned}
-Y&=\mathsf Bx+\varepsilon_1, &\qquad
-p^\ast&=p-\tfrac h2\,\mathsf Kx+B^{\mathsf T}J+\mathsf B^{\mathsf T}\xi_1+u,\\
-P&=p^\ast+\eta, & x'&=x+hp^\ast+\zeta,\\
-Z&=\mathsf Bx'+\varepsilon_2, & p'&=p^\ast-\tfrac h2\,\mathsf Kx'+\mathsf
-B^{\mathsf T}\xi_2,
-\end{aligned}
-\end{equation}
-where \(u\) holds the recorded impulses of an experiment and the noises are
-independent centred Gaussians, independent across passes, with variance \(1/s\)
-for every entry of \(\varepsilon_1\) and \(\varepsilon_2\), \(s/4\) for
-\(\xi_1\) and \(\xi_2\), \(1/(2s)\) for \(\eta\) and \(s/2\) for \(\zeta\). The
-thermal opening has a positive Gaussian Wigner function, which makes this
-recursion exact \cite{ophUnisonArc}. In \eqref{eq:pass}, \(x\) and \(p\) are
-integration variables of the calculation. Observers receive the reports \(y^\pm\),
-the pins, \(P\) and \(Z\), together with the load records. The same probabilities
-admit a classical stochastic realization, and the simulator samples them that way.
-\tagModel
+The field never acts back on the loads. The spare of every contact is placed by
+the sign of \(z_e\), and Proposition~\ref{prop:coin} shows that this sign is a fair
+coin whatever the field holds. The hand signs enter no load, link or field step,
+so hand outcomes have no effect on later transfers or on the field
+\cite{ophUnisonLoom}. The transfers drive the field, the loops pull on the links,
+and the links carry the hands. The derivative \(\nabla_e\) is that of the gauge
+paper's Wilson-type loop action, which is one choice among possible actions
+(Table~\ref{tab:supplied}). \tagModel
 
 \subsection{The stop, the versions and the seal}
 
@@ -389,16 +400,18 @@ rounds as a supplied bound on the diameter of the screen. The next pass runs if
 v_i(t)=\operatorname{SHA256}\bigl(v_i(t-1),\,(v_j(t-1))_{j\sim i},\,
 \lambda_i(t),\,r_i(t),\,w(t),\,\kappa_i(t)\bigr),
 \]
-where \(j\sim i\) runs over its three neighbours, \(\lambda_i(t)\) holds the
-incoming and outgoing loads of its three contacts, \(r_i(t)\) the readings
-\(y^\pm\) and \(Z\) at its seams and the rates at its corners, and
-\(\kappa_i(t)\) its hand reading, zero when the hand was not read. The first pass
-after which \(w\neq3\) is the \emph{stop} \(T\), and no field reading is taken
-after it. The homes go on committing \emph{delivery versions}, in which each
-passes on the versions up to the stop that its neighbours held one version
-earlier, and home \(i\) seals its journal at count \(T+\ecc(i)+1\), where
-\(\ecc(i)\) is the largest number of seams between \(i\) and any home. The seal
-binds the digest of every home's stop version. \tagModel
+where \(j\sim i\) runs over its three neighbours, \(\lambda_i(t)\) holds the codes
+of its three contacts, \(r_i(t)\) the two readings and the closing reading on its
+three seams and the four loop channels at its three corners, and \(\kappa_i(t)\) its
+hand sign, zero when the hand was not read. The first pass after which \(w\neq3\)
+is the \emph{stop} \(T\), and no field reading is taken after it. The homes go on
+committing \emph{delivery versions}, in which each passes on the versions up to the
+stop that its neighbours held one version earlier, and its hand receives one free
+turn per delivery version. Home \(i\) seals its journal at count \(T+\ecc(i)+1\),
+its first delivery version that adds nothing, where \(\ecc(i)\) is the largest
+number of seams between \(i\) and any home. At the seal it reads its hand once more,
+a sign that stays private at the home, and binds the digest of every home's stop
+version. \tagModel
 \end{definition}
 
 A home's \emph{count} is the index \(t\) of its last committed version. During
@@ -415,11 +428,11 @@ Y=\tfrac12\,(y^-+y^+),\qquad D=\tfrac{\sqrt s}{2}\,(y^--y^+).
 \]
 The joint operation equals one comparison of \(F\) with strength \(\tfrac12\) that
 reports \(Y\), multiplied by a number that depends on \(D\) alone. Hence, for every
-state of the memories and conditioned on everything recorded before, \(D\) is
+state of the field and conditioned on everything recorded before, \(D\) is
 standard normal and independent of \(Y\) and of the state after the comparison,
 and the contrasts of different seams are independent of one another. The spare
 unit of a seam goes to \(e^-\) with probability exactly \(\tfrac12\), whatever the
-memories hold, while \(Y\) measures \(F\). \tagProved
+field holds, while \(Y\) measures \(F\). \tagProved
 \end{proposition}
 
 \begin{proof}
@@ -430,7 +443,7 @@ With \(y^\pm=Y\pm D/\sqrt s\),
 By \eqref{eq:kraus} with \(f=\tfrac14\), the product of the two amplitudes is
 \[
 K_{y^-}K_{y^+}=\Bigl(\frac{s}{4\pi}\Bigr)^{1/2}e^{-D^2/4}
-\exp\Bigl[-\frac s4\,(F-Y)^2\Bigr]\exp\Bigl[-\frac{ih}{4}\,F^2\Bigr]
+\exp\Bigl[-\frac s4\,(F-Y)^2\Bigr]
 =c\,e^{-D^2/4}\,K^{(1/2)}_Y,
 \]
 where \(K^{(1/2)}_Y\) is the amplitude of one comparison of strength \(\tfrac12\)
@@ -450,8 +463,14 @@ records changes \(\rho\) and nothing else. The spare goes to \(e^-\) exactly whe
 \(y^->y^+\), that is when \(D>0\), which has probability \(\tfrac12\).
 \end{proof}
 
+On the law \(F=c(E_e)\), and \(D_e=z_e\) is the
+angle of the port turn of step~3. The coin and the port turn are one draw: the sign
+of \(z_e\) places the spare, and \(z_e\) itself turns the two hands in opposite
+directions. Both are independent of the field. \tagModel
+
 \begin{corollary}[The fair repair]\label{cor:fair}
-Forget the readings and the memories. Then every contact acts on its two loads as
+Forget the readings, the field and the hands. Then every contact acts on its two
+loads as
 \[
 \rho\;\longmapsto\;\sum_{a,b}\bra{a,b}\rho\ket{a,b}\,U_{a+b},
 \]
@@ -539,35 +558,41 @@ no load changes, and this has probability at least \(2^{-3N/2}\) in each pass. S
 
 \begin{theorem}[One outcome for every legal order]\label{thm:order}
 Fix the opening and the priorities. The events of a pass are partially ordered
-by their dependencies: two contacts that share a home in the order in which that
-home meets its neighbours, a kick after the readings and transfers it uses, the
-rate comparison after the first half kick, the closing comparisons after the
-advance. Every linear extension of this order gives the same operation on the
-loads and the memories and the same joint law of all records, and for the same
-outcomes of the comparisons it gives the same loads and the same versions.
-\tagLean
+by their dependencies: the readings of a seam before its contact; two contacts that
+share a home, together with the hand operations of those contacts, in the order in
+which that home meets its neighbours; the free turn of a hand before its first
+contact and its read after its last; the loops after all contacts; the field step
+after the loops and the transfers; the closing readings after the field step. Every
+linear extension of this order gives the same operation on the loads, the hands,
+the links and the field and the same joint law of all records, and for the same
+outcomes of the readings and the reads it gives the same loads and the same
+versions. \tagLean
 \end{theorem}
 
 \begin{proof}
 Two linear extensions of a finite partial order are joined by a sequence of
 adjacent swaps of incomparable events, so it suffices that such events commute.
-Two incomparable contacts share no home, so they act on different loads. All
-comparisons of positions in one half step commute as operators, being functions of
-the commuting positions, and so do the translations of the rates that they
-generate once the gains \(J\) are known. All rate comparisons commute among
-themselves. Each swap therefore leaves the operation of the pass and its records
-unchanged, and the versions are functions of the records. The consensus paper
-proves the general statement: contacts with priorities that are strict wherever
-two of them share an end write the same stocks and receipts in every order (its
-theorem ``One pass, one outcome''), and every terminating, locally confluent
-repair has one outcome for every order (its theorem ``One outcome for every
-order'') \cite{ophConsensus}. Both are checked in Lean.
+Two incomparable contacts share no home, so they act on different loads and on
+different hands; when two hands change homes through a link, both belong to that
+contact. The readings of the seams are numbers drawn before any contact. The
+loops, the field step and the closing readings are computed seam by seam and
+corner by corner from the links and the transfers after all contacts, so the order
+of the contacts does not reach them. Each swap therefore leaves the operation of
+the pass and its records unchanged, and the versions are functions of the records.
+The consensus paper proves the general statement: contacts with priorities that are
+strict wherever two of them share an end write the same stocks and receipts in
+every order (its theorem ``One pass, one outcome''), and every terminating, locally
+confluent repair has one outcome for every order (its theorem ``One outcome for
+every order'') \cite{ophConsensus}. Both are checked in Lean.
 \end{proof}
 
-The simulator checks every pass under an early and a late legal schedule and stops
-on any difference \cite{ophUnisonArc}. Reorderings that cross a dependency, such as
-moving a comparison of positions past a comparison of rates, change the operation
-and lie outside the theorem. \tagModel
+The simulator computes the load codes of every pass under an early and a late legal
+schedule and stops on any difference. The published passes run on the sphere kernel
+of the Large Defect Collider, and the replay in Python serves a different legal
+order on each pass and reproduces every archived file byte for byte
+\cite{ophUnisonSpindle}. Reorderings that cross a dependency, such as moving the
+field step before a contact whose transfer it uses, change the operation and lie
+outside the theorem. \tagModel
 
 \section{The private clock}
 \label{sec:clock}
@@ -575,76 +600,133 @@ and lie outside the theorem. \tagModel
 \begin{intuition}
 A home cannot look at a clock on a wall, because there is no wall. What it has is
 its own notebook, one page per version, and a small hand that turns by the same
-angle every time it writes a page. The number of pages orders its events. The
-hand turns by a phase that a fixed reference state defines, the finite form of
-the flow by which a state can define a time. Neither says how many seconds passed.
-Seconds come from calibration, and the text says where.
+fixed amount every time it writes a page. The hand has parts that turn at two
+speeds, and the two speeds have no common beat. One look at the hand shows a
+mixture of both, the way one chord holds two notes. The number of pages orders its
+events. The turn is the finite form of the flow by which a state can define a time.
+Neither says how many seconds passed. Seconds come from calibration, and the text
+says where.
 \end{intuition}
 
 \begin{definition}[The hand]\label{def:hand}
-Each home carries a two-level system with the declared reference
-\(\sigma=\mathrm{diag}(3/4,1/4)\), starting in \(\ket{+}\). Before each committed
-version it applies \(U=\mathrm{diag}(1,e^{-i\theta})\) with \(\theta=\pi/6\). When
-any of the home's three contacts in the pass moved load, the home reads the hand
-sharply, \(X\) at even-numbered homes and \(Y\) at odd-numbered homes, records the
-sign and prepares \(\ket{+}\) again. Otherwise the hand is left coherent. It is
+Each home carries a five-level hand, with three triplet levels \(e_0,e_1,e_2\) and
+two doublet levels \(e_3,e_4\). Let \(n_1\) be the axis of port~\(1\), \(\bar1\) its
+opposite port and \(\rho=(3+\sqrt5)/2\), and put
+\begin{equation}\label{eq:generator}
+G=H_1+H_{\bar1}+(1+\rho)\,(0_3\oplus I_2)=(I_3-n_1n_1^{\mathsf T})\oplus\rho\,I_2 .
+\end{equation}
+The declared reference of the hand is \(\sigma=3^{-G}/\tr3^{-G}\). The hand starts
+in \((e_0+e_3)/\sqrt2\). Before each committed version, every active version and
+every delivery version up to its seal, it applies the \emph{free turn}
+\(S=\exp(-i\theta G)\) with \(\theta=\pi/6\). During the active versions it also
+receives the port turns and transports of Definition~\ref{def:pass}. When its own
+load changed at one of its contacts in a pass, the home reads the hand sharply, onto
+\((e_0+e_3)/\sqrt2\) at even-numbered homes and onto \((e_0+ie_3)/\sqrt2\) at
+odd-numbered homes, records the sign and prepares \((e_0+e_3)/\sqrt2\) again. It is
 read once more at the seal. \tagModel
 \end{definition}
 
-\begin{proposition}[The hand turns by a modular phase]\label{prop:clock}
+\begin{proposition}[The hand turns by a modular phase at two rates]\label{prop:clock}
 Write \(\alpha_u(A)=\sigma^{-iu}A\,\sigma^{iu}\) for the modular flow of
-\(\sigma\). For every operator \(A\) on the hand,
+\(\sigma\).
+\begin{enumerate}[label=(\alph*),leftmargin=*,itemsep=1pt,topsep=3pt]
+\item For every operator \(A\) on the hand, \(S^\dagger AS=\alpha_{\Delta u}(A)\)
+with \(\Delta u=\theta/\log3\), so \(n\) versions advance the modular parameter by
+\(n\,\Delta u\).
+\item \(G\) has the eigenvalues \(0,1,1,\rho,\rho\). The nonzero ones are the gaps
+of the Laplacian of a five-cycle, \((5-\sqrt5)/2\) twice and \((5+\sqrt5)/2\) twice,
+divided by the smaller gap. Twelve free turns give
+\(S^{12}=I_3\oplus e^{-2\pi i\rho}I_2\), a scalar on each block.
+\item After \(g\) free turns with no port turn since the last preparation, the sign
+at an even home reads plus with probability
 \[
-U^\dagger AU=\alpha_{\Delta u}(A),\qquad \Delta u=\frac{\theta}{\log3},
+\tfrac14\,\bigl|a^2+(1-a^2)\,e^{-ig\theta}+e^{-ig\rho\theta}\bigr|^2,
+\qquad a^2=(n_1\cdot e_0)^2=\tfrac{5-\sqrt5}{10},
 \]
-so \(n\) versions advance the modular parameter by \(n\,\Delta u\). After \(g\)
-versions without a read, the sign of \(X\) has mean \(\cos g\theta\) and the sign
-of \(Y\) has mean \(-\sin g\theta\). Whether the hand is read depends on the load
-outcomes alone, and no load or field instrument uses the result, so changing
-\(\theta\) or removing the hand leaves every load and field reading unchanged.
+a constant plus cosines at \(g\theta\), \(g\rho\theta\) and \(g(\rho-1)\theta\). At
+an odd home the last term carries the factor \(-i\).
+\item Whether the hand is read depends on the load outcomes alone, and no load or
+field instrument uses the result, so changing \(\theta\) or \(G\), or removing the
+hand, leaves every load, field and loop reading unchanged.
+\end{enumerate}
 \tagProved
 \end{proposition}
 
 \begin{proof}
-\(\sigma^{iu}=(3/4)^{iu}\,\mathrm{diag}(1,3^{-iu})\), so \(\sigma^{i\Delta u}\) equals
-\(U\) up to a phase, which cancels in the conjugation. After \(g\) applications
-the state is \((\ket0+e^{-ig\theta}\ket1)/\sqrt2\), whose \(X\) and \(Y\) means
-are \(\cos g\theta\) and \(-\sin g\theta\). The last statement holds because the
-hand enters no other instrument.
+(a) \(\sigma^{iu}=(\tr3^{-G})^{-iu}\exp(-iu\log3\,G)\), which equals \(S\) up to a
+phase at \(u=\Delta u\); the phase cancels in the conjugation. (b) Opposite ports
+have opposite vectors, so the cross-product terms cancel in \(P_1+P_{\bar1}\) and
+the Pauli terms in \(Q_1+Q_{\bar1}\): \(H_1+H_{\bar1}=(I_3-n_1n_1^{\mathsf T})\oplus
+(-I_2)\), which gives the second form of \eqref{eq:generator}. Its eigenvalues are
+\(0\) along \(n_1\), \(1\) on the plane perpendicular to it and \(\rho\) on the
+doublet. The five-cycle has the eigenvalues \(2-2\cos(2\pi k/5)\), which are \(0\),
+\((5-\sqrt5)/2\) and \((5+\sqrt5)/2\), and the ratio of the last two is \(\rho\).
+Then \(S^{12}=\exp(-2\pi iG)\) is \(1\) on the eigenvalues \(0\) and \(1\) and
+\(e^{-2\pi i\rho}\) on \(\rho\). (c) Write \(e_0=a\,n_1+(e_0-a\,n_1)\), with
+\(Gn_1=0\), \(G(e_0-a\,n_1)=e_0-a\,n_1\) and \(Ge_3=\rho e_3\). Then
+\(S^g(e_0+e_3)/\sqrt2=\bigl(a\,n_1+e^{-ig\theta}(e_0-a\,n_1)+e^{-ig\rho\theta}e_3\bigr)
+/\sqrt2\), and its overlap with \((e_0+e_3)/\sqrt2\) is half the bracket; at an odd
+home the analyser contributes \(-i\) to the doublet term. With \(n_1\) the unit
+vector along \((1,\varphi,0)\), \(\varphi\) the golden ratio, \(a^2=1/(1+\varphi^2)\).
+Expanding \(|A+Bz+Cw|^2\) gives the cosines. (d) The hand enters no other
+instrument.
 \end{proof}
+
+\paragraph{The one difference from the control law.} Unison Loom is the same law
+with one change: its free turn is \(e^{-i\theta}\) on the doublet and the identity on
+the triplet, a scalar on each block, which commutes with every port turn and link
+transport \cite{ophUnisonLoom}. Its sign after \(g\) free turns carries one relative
+phase \(g\theta\), and an extra whole turn per version leaves every Loom sign
+probability unchanged, even with a perfect analyser. Spindle's free turn splits the
+triplet along the axis of port~\(1\) and turns the doublet at the rate \(\rho\).
+Since \(\rho\) is irrational, an extra whole turn of the low rate moves the high
+rate by \(2\pi\rho\), which is no whole turn, and the sign changes. Both laws turn
+the hand on delivery versions as well. Everything else is shared. Because the hand
+never acts on loads, links or field (Proposition~\ref{prop:clock}(d)), the load,
+transfer, comparator, loop and closing records of the two laws are byte-identical
+on the same booking, and only the hand signs differ \cite{ophUnisonSpindle}.
+\tagRecorded\ So a reading computed from loads, transfers, field and loop readings
+or journal ancestry holds for both laws, and a reading of the hand signs belongs to
+one of them.
 
 In finite dimension every continuous one-parameter group of automorphisms of a
 matrix algebra is conjugation by the exponential of one self-adjoint generator,
 the converse of Stone's theorem \cite{Stone1932}, which Lean checks; for the hand
-the generator is \(-\log\sigma\) up to a constant. \tagLean\ A reset restarts the
-phase and the version count continues. The count is that home's own clock, and the
-modular parameter is a phase of a declared reference. Neither is elapsed time: the
-consensus paper shows that the order of versions admits every increasing
-assignment of durations (its proposition ``Any clock fits'' \cite{ophConsensus}).
-A duration needs a calibration, such as the round trips of
-Section~\ref{sec:records} or the unit convention of one Planck time per active
-write (Table~\ref{tab:supplied}).
+the generator is \(-\log\sigma=(\log3)\,G\) up to a constant. \tagLean\ A reset
+restarts the turn and the version count continues. The count is that home's own
+clock, and the modular parameter is a phase of a declared reference. Neither is
+elapsed time: the consensus paper shows that the order of versions admits every
+increasing assignment of durations (its proposition ``Any clock fits''
+\cite{ophConsensus}). A duration needs a calibration. Both the reference and the
+relation of the modular parameter to a physical clock need to be specified, and the
+signs supply no SI second and no cosmic epoch \cite{ophUnisonSpindle}. The unit
+convention of one Planck time per active version, which the companion papers use,
+is listed in Table~\ref{tab:supplied}.
 
 \subsection{Twelve ports}
 \label{sec:ports}
 
-The two-level hand has an implementation on the code of the echosahedron, with
-five levels and the twelve port generators \(H_p=P_p\oplus(-Q_p)\) of the gauge
-paper \cite{ophGauge}. A load change \(n\to m\) turns the hand by
-\(R_{mn}=F_mF_n^\dagger\in SU(3)\times SU(2)\), and each write applies the common
-drive \(\exp\bigl(i\tfrac{\theta}{10}\sum_pH_p\bigr)\). Since
-\(\sum_pH_p=\mathrm{diag}(4,4,4,-6,-6)\), the drive is a modular phase of
-\(\sigma_5=\mathrm{diag}(3,3,3,1,1)/11\) with the same \(\Delta u\), and on each
-load sector it compresses exactly to the two-level hand, so both implementations
-predict the same journals. The trace Gram matrix of the twelve generators,
-\((4J+6I-4O)/5\) with \(J\) the matrix of ones and \(O\) the antipodal
-permutation, has the eigenvalues \(10\), \(2\) and \(\tfrac25\) with
+The hand lives on the five-level code of the echosahedron, on which the twelve port
+generators of the gauge paper act \cite{ophGauge}. The trace Gram matrix of the
+twelve generators, \((4J+6I-4O)/5\) with \(J\) the matrix of ones and \(O\) the
+antipodal permutation, has the eigenvalues \(10\), \(2\) and \(\tfrac25\) with
 multiplicities \(1\), \(6\) and \(5\). The twelve \(iH_p\) are therefore a faithful
 basis of \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\) on this
-carrier. These are calculations on the specified carrier, with all sixty
-rotations and all sixty-six brackets checked \cite{ophUnisonArc}. The twelve ports
-belong to the architecture of the cell, and the hand supplies no dynamics of a
-gauge connection between homes. \tagModel
+carrier. Any three ports generate a real Lie algebra of dimension twelve, the sixty
+proper turns of the cell act on the generators by conjugation, and a faithful
+reversible carrier needs at least five levels, one triplet and one doublet. On
+\(n\) homes the joint endpoint group has dimension \(12n-1\). These are
+calculations on the specified carrier \cite{ophUnisonSpindle}. The links lie in
+\(S(U(3)\times U(2))\): the premises force the local Lie algebra, and the chosen
+five-level representation fixes the group acting on the code \cite{ophUnisonLoom}.
+\tagModel
+
+Spindle's free turn in general fails to commute with the port turns. Twelve
+consecutive free turns act as a scalar on each block (Proposition~\ref{prop:clock}),
+and padding with eleven identity pulse triples recovers the generated relative
+algebra on the supported quiet paths. The law claims no free control, no measured
+global covering group and no new proof of twelve resolved responses from its signs
+\cite{ophUnisonSpindle}. \tagModel
 
 \section{The records obey the quantum rules}
 \label{sec:quantum}
@@ -670,8 +752,9 @@ projective. The reporting isometry \(\psi\mapsto\sum_kP_k\psi\otimes\ket k\) giv
 the L\"uders branch \(P_k\rho P_k\), and a finite Kraus branch with a projective
 effect that leaves every state certain of its outcome unchanged is the L\"uders
 branch. A sharp record read again is certain. \tagLean
-\item \emph{Unsharp field readings.} The comparisons of the corner memories have
-Gaussian effects of finite width, and (c) does not apply to them. \tagModel
+\item \emph{Unsharp field readings.} The readings of the electric components and
+the loop channels have Gaussian effects of finite width, and (c) does not apply to
+them. \tagModel
 \end{enumerate}
 \end{proposition}
 
@@ -685,6 +768,12 @@ the hand does not leave certain states unchanged. Repeatability is the Lean
 statement that a L\"uders update gives its event Born weight one. (d) follows from
 \eqref{eq:kraus}.
 \end{proof}
+
+These are properties of the instruments that the law declares. The recorded signs
+agree with the calibrated hand, and a sufficiently flexible classical sign model can
+reproduce the same probabilities \cite{ophUnisonSpindle}, so the records alone do
+not force the trace rule. No Bell test has been run on this law
+(Section~\ref{sec:chain}, step~7).
 
 \section{Journals and one causal order}
 \label{sec:journals}
@@ -724,11 +813,12 @@ consensus of the journals are checked in Lean.
 
 \begin{remark}[Work inside one version]\label{rem:inside}
 A version holds more than one hop of work. The contacts of a pass follow the
-priorities, so a unit can cross several seams in one pass, and the stop word is
-agreed over the whole sphere inside one commit, with a supplied bound on the
-number of flooding rounds. Theorem~\ref{thm:ball} concerns the delivery of
-versions. The order of the dynamics also contains the contact, corner and
-agreement dependencies of each pass.
+priorities, so a unit can cross several seams in one pass and a hand can travel
+with it. The field step couples every seam to the loops around its two corners
+within one version, and the stop word is agreed over the whole sphere inside one
+commit, with a supplied bound on the number of flooding rounds.
+Theorem~\ref{thm:ball} concerns the delivery of versions. The order of the
+dynamics also contains the contact, loop and agreement dependencies of each pass.
 \end{remark}
 
 \begin{theorem}[One causal order for all observers]\label{thm:causal}
@@ -753,13 +843,15 @@ histories fit together'' and corollary ``One causal order for all observers'',
 checked in Lean, and its proposition ``Any clock fits'' \cite{ophConsensus}.
 \end{proof}
 
-\paragraph{What the receivers check.} A receiver gets only packets: the
-origin-local reports and headers, with the seed of the run removed. It reassembles
-the graph of homes and every active reading from its inbox, and checks matching
-copies, eligibility, continuity, the stop and the hash chain \cite{ophUnisonArc}.
-\tagModel\ On each of the twenty settled spheres of Section~\ref{sec:records}, home
-\(0\) and the last home keep distinct arrival records and rebuild the same active
-history, with equal digests \cite{ophSimulationData}. \tagRecorded
+\paragraph{What the receivers check.} A receiver gets only packets: each origin's
+address and its own records, with no random state of the run and no private
+variable. It reassembles the graph of homes and every active reading from its inbox,
+and checks that every origin appears once, that copies agree, that the priorities
+form a permutation, that all homes report the same stop words and that the active
+hash chain is unbroken \cite{ophUnisonSpindle}.
+\tagModel\ On each settled sphere of Section~\ref{sec:records}, home \(0\) and the
+last home keep distinct arrival records and rebuild the same active history, with
+equal digests \cite{ophSimulationData}. \tagRecorded
 
 \section{What observers record}
 \label{sec:records}
@@ -768,266 +860,314 @@ history, with equal digests \cite{ophSimulationData}. \tagRecorded
 Everything in this section comes from the notebooks. A named home receives the
 packets of the other homes, checks them and computes a number from what it
 received. Two homes that hold the same history can compare their numbers. That is
-all an observer of the sphere can do, and it is enough to describe the readings by
-a field, to send a signal and get an echo, and to argue about which clock to
-trust.
+all an observer of the sphere can do, and it is enough to follow the field that the
+moving units drive, to read two clock rates off the signs of their hands, to find
+which of a few hidden coins fell which way, and to argue about which clock and which
+geometry to trust.
 \end{intuition}
 
-\subsection{Twenty settled spheres}
-\label{sec:twenty}
+Each reading below carries the design of its test. \design{P} is prospective: the
+plan and the scoring checksums were fixed before the histories were generated and
+scored. \design{S} is stated: the protocol was fixed before scoring, on histories
+that earlier analyses had read. \design{R} is retrospective: exploratory, or chosen
+after a miss. The archive is exploratory, and only the confirmation cohort is
+prospective. Each reading also carries the question it answers: (1) the substrate,
+(2a) the measurements of named observers, (2b) the order and geometry they
+share.
 
-The law ran on four openings of every complete sphere of Levels~\(0\) to~\(4\),
-from \(20\) to \(5{,}120\) homes \cite{ophSimulationData}. Loads, priorities and
-noises are drawn as the law prescribes, every attempt is kept, and each run
-settles by the law's own repair. The order of disjoint repairs is checked on every
-pass. One recorded impulse, a rate kick of \(2^{18}\) at the first corner of home
-\(0\) in the first active pass, gives the receivers a signal to follow. It is an
-experimental operation, separate from the repair rule. Home \(0\) and the last
-home of every sphere receive the packets, check them and rebuild the same active
-history. A verification program checks the digests and repeats the delivery, the
-agreement on the stop, the receipts and the frequency tests on all twenty
-records. \tagRecorded
+\subsection{The archive and the confirmation cohort}
+\label{sec:archive}
 
-\subsection{A field description read from the records}
-\label{sec:field}
-
-Each receiver rebuilds the round chart from the triangles it received, which
-supplies the mode shapes of its decoder. It projects the rate readings and the
-closing pins delivered to it onto the first five zonal profiles about the pulse
-site, the Legendre polynomials \(P_\ell(\cos\vartheta)\) for
-\(\ell=0,\dots,4\), with \(\vartheta\) the angle of a corner from the pulse site on
-the chart. For each profile and each of the two detectors it fits one frequency
-and one amplitude on the first \(64\) writes after the pulse (two thirds of a
-shorter history) and predicts the remaining writes. A frequency counts as resolved
-when both detectors agree on it within \(2\) per cent and on its power within
-\(10\) per cent, and when the fitted waveform matches the training writes and the
-withheld writes within \(5\) per cent. A history with fewer than twelve training
-or eight withheld writes is too short to fit. No target frequency enters the
-decoder.
-
-On the Level-\(3\) sphere with seed \(1804\), which settled after \(220\) active
-writes, the fit predicts the sphere-wide average of the rate readings on the
-\(156\) withheld writes with an error of \(0.027\) per cent of the signal.
-Thirteen of the twenty histories resolve at least one frequency that passes the
-withheld and two-detector checks, and the other seven are too short to fit. An
-independent control reader, which discards the stored frequencies, weights and
-chart radius, passes \(58\) of \(65\) paired time profiles, and none after a
-registered shuffle of the records. \tagRecorded
-
-So receivers who hold the records of a settled sphere can describe their readings
-after a pulse by a few modes with fixed frequencies in their own count, as a field
-on the surface would oscillate, and the description predicts readings it was not
-fitted to. This is the effective \(2+1\)-dimensional field of OPH, two dimensions
-of the screen and one of the observer's count, read here from records. A classical
-Gaussian description fits the same readings (Section~\ref{sec:tv}), so the records
-support the field description with held predictions and do not force its quantum
-form.
-
-\subsection{One settled history with a pulse and five round trips}
-\label{sec:series}
-
-On Level~\(3\) with seed \(4804\), the \(1{,}280\) homes on \(642\) corners settled
-after \(195\) active writes. Home \(0\) received its last packet at count \(242\)
-and sealed at \(243\). Home \(15\) received its last packet at count \(239\) and
-sealed at \(240\). Both hold the same active history. \tagRecorded\ The history has
-three parts.
-
-\paragraph{Quiet.} The first \(96\) writes carry no experimental operation, and the
-memories move under the repair alone. Section~\ref{sec:calc} compares the
-probabilities of these readings with those of a quantum field, a calculation.
-
-\paragraph{A pulse.} Home \(0\) applies a recorded impulse of \(2^{18}\) to its
-first corner at write \(97\). Five frequencies fitted to the next \(64\) rate
-readings, from that write on, predict the remaining \(35\) with withheld waveform
-errors below \(1\) per cent in both zonal comparisons. \tagPrepared
-
-\paragraph{Five round trips.} Home \(0\) sends differential probes, opposite kicks
-of \(2^{14}\) on its two other corners, after writes \(173\), \(177\), \(181\),
-\(185\) and \(189\). Home \(15\) reads the rate difference of two of its corners.
-At the first difference of magnitude at least \(256\) after each probe, it answers
-at its next write with opposite kicks of \(2^{20}\) on those corners. Home \(0\)
-detects each answer when its own rate difference crosses \(49{,}152\).
-Table~\ref{tab:trips} lists the writes. The detectors subtract the response tail
-of a pilot recording after their own crossings, and that recording is supplied
-apparatus. A control history with the same opening and the same random inputs, in
-which home \(15\) does not answer the fifth probe, records the first four
-detections at home \(0\) at the same writes and no fifth. In that control the
-detector of home \(15\), which subtracts the answer it expects, crosses its
-threshold three more times at writes \(193\) to \(195\), and those crossings are
-spurious. Longer repeats show further false alarms once the calibration ends, so
-the detectors hold on the reported sequence. \tagPrepared
+The law ran on four openings of each complete sphere of Levels~\(1\) and~\(2\),
+\(80\) and \(320\) homes \cite{ophSimulationData}. Loads, priorities, noises and
+hand outcomes are drawn as the law prescribes, and each run settles by the law's
+own repair. No experimental operation enters these histories.
+Home \(0\) and the last home of every sphere, home \(79\) or \(319\), receive the
+packets, check them and rebuild the same active history, with equal active
+digests. The forward passes on the Collider kernel and the replay in NumPy agree on
+all \(24\) archived files byte for byte, and an independent audit regenerated the
+files and checked the endpoints, priorities, stop words and seals on all
+\(180{,}720\) contacts \cite{ophUnisonSpindle}. Table~\ref{tab:archive} lists the
+eight histories. \tagRecorded\ (1)
 
 \begin{table}[ht]
 \centering\small
-\begin{tabular}{@{}cccccc@{}}
+\begin{tabular}{@{}lrrrrrrcc@{}}
 \toprule
-Probe & Sent after & Seen by 15 & Answer & Seen by 0 & Fifth answer muted\\
+History & Homes & Active & Strict & Active & Tested & Faster & Home \(0\) & Last home\\
+ & & writes & repairs & signs & signs & rejected & receipt/seal & receipt/seal\\
 \midrule
-1 & 173 & 176 & 177 & 179 & 179\\
-2 & 177 & 180 & 181 & 183 & 183\\
-3 & 181 & 184 & 185 & 187 & 187\\
-4 & 185 & 188 & 189 & 191 & 191\\
-5 & 189 & 192 & 193 & 195 & none\\
+L1-6092 & 80 & 25 & 9 & 276 & 276 & 77 & 36/37 & 36/37\\
+L1-7092 & 80 & 6 & 9 & 154 & 154 & 70 & 17/18 & 17/18\\
+L1-8092 & 80 & 18 & 13 & 375 & 375 & 76 & 29/30 & 29/30\\
+L1-9092 & 80 & 9 & 11 & 184 & 184 & 74 & 20/21 & 20/21\\
+L2-6093 & 320 & 165 & 46 & 2{,}829 & 1{,}729 & 78 & 188/189 & 186/187\\
+L2-7093 & 320 & 87 & 44 & 2{,}161 & 1{,}841 & 78 & 110/111 & 108/109\\
+L2-8093 & 320 & 66 & 40 & 2{,}323 & 1{,}994 & 78 & 89/90 & 87/88\\
+L2-9093 & 320 & 44 & 41 & 1{,}861 & 1{,}861 & 78 & 67/68 & 65/66\\
 \bottomrule
 \end{tabular}
-\caption{Five round trips between homes 0 and 15 on the settled Level-3 sphere
-with seed 4804, in the writes of the active history.}
-\label{tab:trips}
+\caption{The eight settled histories of the archive. Tested signs are those
+through write \(52\) or the earlier stop. Faster rejected counts the faster clocks,
+from \(1\) to \(78\) extra whole turns per write, that the signs reject at a
+likelihood ratio of \(20\) with the fractional turn fixed
+(Section~\ref{sec:angles}). The last two columns give the count of the last
+receipt and of the seal at home \(0\) and at home \(79\) or \(319\).}
+\label{tab:archive}
 \end{table}
 
-\subsection{Which clock?}
-\label{sec:whichclock}
+The \emph{confirmation cohort} adds eight fresh 320-home openings, run on both laws
+with matching transactions. The plan was fixed before generation and the scoring
+checksums before scoring. The histories settle after \(54\), \(39\), \(34\), \(57\), \(89\),
+\(166\), \(95\) and \(83\) active writes with \(314\) strict repairs in all, and the
+\(296{,}160\) contacts of each law were checked in the Collider, in a second Python
+order and in native replays at both receivers \cite{ophUnisonSpindle}.
+\tagRecorded\ (1) \design{P}
 
-Each of the two homes can put a phase on its own signals from its own corner
-columns. Home \(0\) averages the closing pins of its two probe corners and home
-\(15\) those of its two answer corners. Each filters them with the same Gaussian
-window, compares the squared responses \(51\) writes apart and converts the ratio
-into a phase \(L\); the delay of \(51\) writes is a calibration measured on an
-earlier record. On the proposed reading \(y=e^L\) is a clock of the comoving de Sitter
-chart about home \(0\), and a prompt signal over the angle \(\chi\) between the
-homes then takes it from \(L\) to
-\[
-L'=\log\frac{y+\tan(\chi/2)}{1-y\tan(\chi/2)},
-\]
-while a clock of uniform phase gives \(L'=L+\chi\). On the proposed logarithmic
-clock the five round trips fit the de Sitter echo law closely, with two trips used
-for calibration and three predicted. The same five trips each take exactly six
-ordinary writes, and a constant travel time fits them as well. Which model fits
-the one-way legs better depends on the angle \(\chi\), which the records give in
-two ways (Table~\ref{tab:clocks}). With \(\chi\) from the first radial crests the
-constant-duration model has the smaller root-mean-square phase error. With \(\chi\)
-from the threshold delay of the first probe the de Sitter model does. The first
-angle agrees with the placement of the two homes on the supplied chart.
-\tagPrepared
+\subsection{One history for two receivers}
+\label{sec:twohomes}
 
-\begin{table}[ht]
-\centering\small
-\begin{tabular}{@{}lccc@{}}
-\toprule
-Angle from & \(\chi\) & de Sitter & constant duration\\
-\midrule
-first radial crests & 0.23259 & 0.0358 & 0.0295\\
-first probe threshold & 0.18480 & 0.0281 & 0.0498\\
-\bottomrule
-\end{tabular}
-\caption{Root-mean-square one-way phase errors of the two clock models on the ten
-legs of the five round trips, for the two ways of reading the angle between homes
-0 and 15.}
-\label{tab:clocks}
-\end{table}
+On every sphere home \(0\) and home \(79\) or \(319\) reconstruct the same active
+records. They agree on the order of the contacts, the matched ends of each transfer
+and the earlier records each version imports. Delivery keeps the last sign private
+at its home. On L2-6093 each of homes \(0\) and \(319\) records the other's complete
+active packet at its own write \(178\), by way of relays \(3\) and \(317\): thirteen
+versions after the stop at \(165\), and thirteen is the number of seams between
+them (Theorem~\ref{thm:ball}) \cite{ophUnisonSpindle}. \tagRecorded\ (2b) Two
+observers who compare their journals therefore share one causal order of events
+(Theorem~\ref{thm:causal}). Agreement on order supplies neither elapsed time nor
+curvature.
 
-The records do not select the clock. This is the \emph{conditional de Sitter
-reading}: on the logarithmic clock the echoes are those of a de Sitter patch
-about home \(0\), and on the version count they are those of a constant delay. The spacetime paper proves that a ruler and a clock with the stated
-properties make a static patch of de Sitter space \cite{ophEinstein}. On this law
-neither the ruler nor the clock has been read from records independent of the
-echoes, and nothing here selects de Sitter over a static geometry.
+\subsection{The field follows the transfers}
+\label{sec:fieldreads}
 
-\subsection{One order for all receivers}
+The receivers hold the opening and closing readings of every seam, the loop
+channels and the transfers. Subtract the opening reading from the closing one and
+account for the measured loop force: the remaining impulse tracks the recorded
+transfers, with a gain of \(1.152\) on all \(420\) active writes where the law
+predicts one, and a conservative lower bound of \(0.663\). Regressing the field
+change on the current implied by the loads gives \(0.9997\pm0.0430\), \(23.24\)
+standard errors from the zero that no transfers would predict. Accumulating every
+measured impulse predicts the paired electric reports with a whitened residual of
+\(3{,}384.77\) on \(3{,}360\) components, an upper tail of \(0.378\). Omitting the
+transfers gives \(3{,}641.16\), a tail of \(0.000409\); omitting the loop force gives
+\(10{,}287.72\); keeping only the impulse of the current write gives \(5{,}719.72\),
+a tail of \(7.49\times10^{-127}\) \cite{ophUnisonSpindle}. \tagRecorded\ (2a)
+\design{S}
 
-On every settled sphere the receivers agree on one active history, and every
-version reached every receiver exactly \(d(i,j)\) versions after it was written.
-\tagRecorded\ Two observers who compare their journals therefore share one causal
-order of events (Theorem~\ref{thm:causal}). Agreement on order supplies neither
-elapsed time nor curvature; those enter only through the conditional reading
-above.
+The same records are byte-identical in the control law, and its readings of them
+hold here. The central electric gain per unit, read at all homes of the level-2
+spheres, is \(0.996\pm0.008\). Removing the loop force loses \(25{,}132.7\) nats on
+the loop channels of writes \(1\) to \(24\). A transfer elsewhere changes a
+neighbouring loop that has seen no transfer on its own seams: keeping the source
+gains \(87.03\) nats on \(552\) such readings, against \(90.25\) expected
+\cite{ophUnisonLoom}. \tagRecorded\ (2a) So the observers read a field that the
+moved units drive and that the loops spread. It never acts on the loads.
+
+\subsection{A field description of the reports}
+\label{sec:fielddesc}
+
+On the shared records, a driven Klein--Gordon field in two dimensions of space and
+one of time describes eight smooth coefficients of the two lowest angular bands of
+the reports \design{R}. A driven quantum description with a
+supplied small action predicts \(3{,}672\) withheld measurements, and removing the
+nonlinear response loses \(1{,}387\) nats. The classical calculation and the
+small-action quantum calculation differ by \(0.0014\) nats, and at the chosen action
+the probabilities of any test of \(10{,}080\) projected reports differ from the
+quantum description by less than \(0.05\) in total variation. The fourth angular
+band misses by \(4.58\) standard deviations \cite{ophUnisonLoom}. On Spindle's
+archive the unscaled quantum current predicts far more fluctuation than is
+recorded, a small supplied action fits, and a classical Gaussian current gives the
+identical joint law \cite{ophUnisonSpindle}. \tagRecorded\ \tagSupplied\ (2a)
+
+So receivers who hold the records of a settled sphere describe their electric
+reports by a field equation on the screen, and on the two lowest angular bands by a
+driven field in two dimensions of space and one of the observer's count. This is
+the effective \(2+1\)-dimensional field of OPH, read from records on a finite menu.
+The records support the field description with held predictions. A classical
+Gaussian description fits the same readings, so they do not force its quantum form.
+
+\subsection{Two clock angles in one kind of sign}
+\label{sec:angles}
+
+The probability of a sign is a known function of the recorded port turns and
+transfers and of the two angles that the free turn adds per write, a low angle
+\(x\) on the perpendicular triplet and a high angle \(y\) on the doublet; the law
+sets \(x=\pi/6\) and \(y=\rho\pi/6\) (Proposition~\ref{prop:clock}). On L2-6093 home
+\(0\) and its partner \(319\) each read \(1{,}729\) signs through write \(52\). With
+the fractional turn fixed, every faster clock with \(1\) to \(78\) extra whole turns
+per write loses at a likelihood ratio of \(20\), the closest by \(20.29\) natural
+log units. The other spheres reject the counts listed in Table~\ref{tab:archive}
+\cite{ophUnisonSpindle}. \tagRecorded\ (2a) \design{S}
+
+Fitted freely, the two angles come out as \(0.58663\) and \(1.42095\) radians per
+write from the level-1 signs and \(0.52763\) and \(1.37197\) from the level-2 signs,
+against the nominal \(0.52360\) and \(1.37080\). Frozen at the level-1 estimates,
+the free turn scores \(-3{,}170.51\) in log likelihood on the \(7{,}425\) level-2
+signs, against \(-3{,}158.08\) for the nominal turn and \(-3{,}924.55\) for the free
+turn of the control law \cite{ophUnisonSpindle}. \tagRecorded\ (2a) \design{R}
+
+The whole-turn count stays open. When the fractional turn may vary, the four
+level-2 histories together admit \(55\) extra turns, and \(832{,}040\) extra turns
+per write change any decision based on signs by at most \(0.513\) percentage points
+(Section~\ref{sec:calc}). On \(3{,}440\) single crossings, sampling the link one
+write early or late loses \(38.81\) and \(39.92\) natural log units against ordinary
+timing, and smaller shifts fit \cite{ophUnisonSpindle}. \tagRecorded\ (2a)
+\design{R}
+
+The second frequency also makes proposed carried clocks testable. A travelling
+clock assigned along supplied routes, with extra whole turns chosen so that it
+keeps every sign probability of the control law to \(2.4\times10^{-12}\), loses
+\(401.52\) natural log units on Spindle's L2-6093 and more than \(35\) on every other
+level-2 history \cite{ophUnisonSpindle}. \tagSupplied\ (2a)
+
+\subsection{The last sign at each seal}
+\label{sec:seals}
+
+Each home can forecast its private seal sign from its own records before opening
+it. On all \(1{,}600\) seals the running clock has a lower mean squared probability
+error than a stopped hand on every sphere. In \(27\) cases an even home resets at
+its last active write, so that only its own free turns act on the hand before the
+seal, and reads minus at its seal, which an ideal stopped hand forbids. Home \(72\) on L2-6093
+resets at write \(165\), seals at \(189\) and reads minus; the law gives minus a
+probability of \(45.63\) per cent. The comparison assumes the calibrated preparation
+and detector, including zero read error in the stopped control
+\cite{ophUnisonSpindle}. \tagRecorded\ (2a) \design{S} The control law shows the
+same effect, since its hand also turns on delivery versions: home \(42\) on L2-8093
+reads minus where a stopped ideal hand must read plus \cite{ophUnisonLoom}.
+
+\subsection{Whose wait sets an arriving sign}
+\label{sec:arrivals}
+
+On the confirmation cohort, \(6{,}435\) transfers carry a vacancy or a double to
+another home, \(958\) of them after more than one turn since the hand's reset. A
+score above \(7.378\) challenges an interpretation. Letting the receiving home's
+wait supply the turns at the ordinary rates scores \(1{,}041.56\) on Spindle and
+\(1{,}011.02\) on Loom. A mixture of total angles for each group of waits scores
+\(37.27\) and \(23.41\), and a separate mixture for each number of crossings
+\(24.93\) and \(20.09\). The reset history of the arriving hand predicts a reading
+that the receiving wait misses, on both laws. A difference of scores across the
+laws does not rank physical accuracy \cite{ophUnisonSpindle}. \tagRecorded\ (2a)
+\design{P}
+
+\subsection{Directions on the sky}
+\label{sec:sky}
+
+Homes \(0\) and \(319\) compress their loop reports into one vector per level-2
+settlement, with three components in the slow band of the screen. From these four
+vectors they read \(11\) of \(12\) concealed opening choices, a joint rank of \(2\)
+among \(4{,}096\) words; each home's own three loop reports alone rank the recorded
+words \(132\) and \(368\). A follow-up chosen after the miss compares each vector
+with its eight conditional means and ranks all four recorded words first. A
+rank-three angular response is resolved on L2-6093, L2-7093 and L2-8093, and
+L2-9093 is inconclusive \cite{ophUnisonSpindle}. \tagRecorded\ (2a, 2b)
+\design{S, follow-up R} A curved screen can carry this entire signal. The three
+directions lie on the observer's sky, and the depth of a source and the travel time
+of light are open.
+
+Two triples of opening settings can give the same three-dimensional survey
+coordinate and yet predict different signals at other homes. The distant loop
+reports favour the recorded triple on all eight spheres, with a tail of
+\(0.02788\) for the summed gain. In a separate test of three choices together, each
+receiver uses only its own three loops and three contacts: home \(0\) picks the
+recorded combination on seven of the eight spheres and home \(79\) or \(319\) on all
+eight, where the starting odds alone pick six. Homes \(0\) and \(319\) each recover all four hidden words from their own loop
+readings with the disclosed settings and the law's calibrated response, and on
+\(50\) held comparisons both identify every hidden choice
+\cite{ophUnisonSpindle}. \tagRecorded\ (2a, 2b) \design{R} On those comparisons
+steady, expanding and contracting charts pair exactly the same local writes. These
+are effective charts for a growing survey of records, and their agreement leaves the
+distance and any rate of expansion open.
+
+A two-way comparison sends from four level-2 homes, \(317\), \(37\), \(299\) and
+\(288\). Outward through the preceding write the recorded combination ranks \(3\)
+of \(4{,}096\), and at the first marked loop reading alone \(23\); inward through
+write \(24\) it ranks \(1{,}768\), which is inconclusive. The largest predicted first
+change is \(0.0434\) detector standard deviations, too small to time
+\cite{ophUnisonSpindle}. \tagRecorded\ (2a) \design{S}
 
 \section{Calculations on the law}
 \label{sec:calc}
 
 \begin{intuition}
 Some questions about the law are answered by computing with its definition,
-without asking any observer: how likely is a given set of readings, and how far is
-that from what a textbook quantum field would give? The answers are exact numbers
-for the ideal instruments of the law. They tell what a description is worth. They
-are no measurement by an observer, and they are labelled as calculations.
+without asking any observer: what could a perfect reading of the hand tell, and
+what can no list of readings ever tell? The answers are exact statements about the
+law and its instruments. They tell what a reading is worth. They are no measurement
+by an observer, and they are labelled as calculations.
 \end{intuition}
 
-\subsection{How close the readings come to a quantum field}
-\label{sec:tv}
+\subsection{Two exact fringes fix one elapsed time}
 
-A calculation on the law shows that for every degree \(\ell\) the matrix
-\(\mathsf K\) of \eqref{eq:pass} has a group of \(2\ell+1\) frequencies
-approaching \(c_0(\ell+\tfrac12)/R\), \(c_0=\sqrt{3/2}\), with relative error of
-order \(4^{-L}\) \cite{ophUnisonArc}. These are the frequencies of the conformally
-coupled massless scalar field on a sphere of radius \(R\), in two dimensions of
-space and one of time, in the units of the chart. Take that field as the
-comparison: the same instruments, the same projections and the same recorded
-forces, with every mode of degree \(\ell\) turned by the exact wave rotation of
-angular frequency \(c_0(\ell+\frac12)/R\) in each step. Conditioned on the
-recorded loads, priorities, contrasts and impulses, both laws of the readings are
-Gaussian. A Kalman filter run under both gives their relative entropy \(D\)
-exactly \cite{Kalman1960}, and by Pinsker's inequality the probabilities of every
-event on the selected readings differ by at most \(\min(1,\sqrt{D/2})\)
-\cite{Pinsker1964}. Table~\ref{tab:tv} gives the bounds.
+\begin{proposition}[Two exact fringes fix one elapsed time]\label{prop:fringes}
+Let the plus probability of every trial of a panel be an affine function of the six
+harmonics, the cosines and sines of \(lx\), \(hx\) and \((h-l)x\), of the elapsed
+time \(x\), with \(l\neq0\) and \(h/l\) irrational. Let the map from the six
+harmonics, averaged over a law \(\mu\) of \(x\), to the probabilities of the panel be
+injective. If the exact probabilities of the panel under \(\mu\) equal those at a
+fixed time \(t\), then \(x=t\) almost surely under \(\mu\). The ratio
+\((5+\sqrt5)/(5-\sqrt5)=\rho\) is irrational. \tagLean
+\end{proposition}
 
-\begin{table}[ht]
-\centering\small
-\begin{tabular}{@{}L{6.8cm}L{3.0cm}rr@{}}
-\toprule
-Records & Modes & Readings & Bound\\
-\midrule
-Level 3, seed 4804, quiet writes 1 to 96 & degree \(\le1\), four & 1{,}152 & 0.00645\\
-the same & degree \(\le2\), nine & 2{,}592 & 0.06239\\
-Level 2, seed 1803, no pulse, all 65 writes & degree \(\le1\) & 780 & 0.03081\\
-Level 3, three openings with the same pulse, differences of runs & degree
-\(\le1\) & 3{,}180 & 0.01198\\
-\bottomrule
-\end{tabular}
-\caption{Calculation: upper bounds on the difference in probability, for any event
-on the selected readings, between the Unison Arc law and measurements on the
-quantum field of the round screen, conditioned on the recorded load path.}
-\label{tab:tv}
-\end{table}
+\begin{proof}
+Injectivity gives \(\int\cos(lx)\,d\mu=\cos(lt)\) and \(\int\sin(lx)\,d\mu=\sin(lt)\),
+hence \(\int\bigl(1-\cos l(x-t)\bigr)d\mu=0\), and the same for \(h\). The
+integrands are nonnegative, so \(l(x-t)\) and \(h(x-t)\) lie in \(2\pi\mathbb Z\)
+almost surely. Two such multiples with an irrational ratio are both zero, so
+\(x=t\). The spacetime paper states the clock form of this argument (its
+proposition ``Two exact clock fringes fix a common elapsed time''
+\cite{ophEinstein}).
+\end{proof}
 
-The bound grows with the number of modes: through degree three the quiet interval
-gives \(0.25\) and through degree four \(0.66\). The comparison distinguishes laws. A frozen field with no wave
-motion differs from the same \(1{,}152\) quiet readings by a relative entropy of
-\(133\) nats, and its bound is the trivial one. On the Level-\(3\) histories with
-the large pulse, the first closing readings through degree four separate the law
-from the field description, with total variation at least \(1-10^{-103}\); the
-bound \(0.01198\) concerns differences of runs with the same pulse, in which the
-pulse cancels. The bounds hold for the ideal continuous instruments, conditioned on
-each recorded load path, and for the selected modes alone. The same Gaussian
-probabilities admit a classical realization as well \cite{Bartlett2002}. The
-quantum field is a description that fits these readings, and the readings do not
-force it.
+On the law the first write gives such a panel. By Proposition~\ref{prop:clock} the
+plus probability of a sign at its first write is a constant plus cosines and sines
+at \(x\), \(y\) and \(y-x\), and the first six triggered destinations give a
+six-column response whose determinant has absolute value above \(9\times10^{-7}\) on
+all eight archive spheres, by an interval calculation at 192-bit precision
+\cite{ophUnisonSpindle}. The proposition fixes one common elapsed time once the six
+exact probabilities are known. Each archived detector returned one sign, so the
+exact equality is a hypothesis of the proposition and no reading
+(Section~\ref{sec:chain}, step~9). \tagModel
 
-\subsection{Two channels and a conditional third direction}
-\label{sec:bulk}
+\subsection{Whole turns that integer reads cannot exclude}
 
-The spacetime paper proves that a patch observer who reads a field in two
-dimensions of space and one of time, and reads both its value and its normal
-derivative, can continue it into a third direction (its theorems ``Two readings
-supply a third direction'' and ``The patch holds the field of the ball''
-\cite{ophEinstein}). On the Unison Arc law both channels are present, in the rate
-readings and the closing pins. A calculation shows that they carry a conditional
-\(3+1\)-dimensional scalar continuation, under the assumptions of an ordered quiet
-Gaussian field, an isotropic response, the Wick prescription and regular latitude
-profiles. A decoder takes the amplitude and timing reports of the five-echo
-history and predicts, under a de Sitter interpretation, regularized correlations
-on the ten legs at three latitudes. Over all of them the
-largest departure from the ideal finite sum is \(0.000965\) \cite{ophUnisonArc}.
-Depth is a prediction. No observer of these runs has read a correlation off the
-equator.
+\begin{proposition}[Fibonacci turns]\label{prop:winding}
+Let \(F_n\) be the Fibonacci numbers and \(\varphi\) the golden ratio. For even
+\(n\),
+\[
+\rho\,F_n=F_{n+2}-\varphi^{-n}.
+\]
+Hence \(F_n\) extra whole turns per write of the low rate move the high phase by
+\(2\pi\varphi^{-n}\) per write modulo \(2\pi\), and for every finite set of integer
+read ages and every \(\varepsilon>0\) some number of extra whole turns changes every
+sign probability at those ages by less than \(\varepsilon\). \tagProved
+\end{proposition}
 
-\paragraph{An exact ambiguity.} For any smooth positive \(\Omega\), rescaling the
-optical metric by \(\Omega^2\), the reconstructed scalar by \(\Omega^{-1}\), its
-detector gain by \(\Omega\) and the tick rate accordingly leaves every measured
-output, null path, threshold and order of comparisons unchanged. With
-\(\Omega=1\) the reading is static, with \(\Omega=\csc\eta\) it is de Sitter. The
-argument covers conformal signals with adjustable readout. An independently
-calibrated transported clock, a common proper unit or a known massive probe would
-break it, and those are the comparisons that would select the geometry.
+\begin{proof}
+With \(\psi=-1/\varphi\), Binet's formula gives
+\(F_{n+2}-\varphi^2F_n=\psi^n(\varphi^2-\psi^2)/\sqrt5=\psi^n\), and \(\psi^n=
+\varphi^{-n}\) for even \(n\); \(\rho=\varphi^2\). A sign probability at read age
+\(a\) is a continuous function of the two phases, and the slip at age \(a\) is at
+most \(2\pi a\varphi^{-n}\), which tends to zero as \(n\) grows.
+\end{proof}
 
-\subsection{Finite memory}
+On the archive \(F_{30}=832{,}040\) extra turns per write slip the high phase by at
+most \(0.000003378\) radians per write. With the sum of squared ages through the
+seals, \(9{,}215{,}620\), this bounds the change of any decision based on signs by
+\(0.513\) percentage points; \(F_{60}\) extra turns bound it by
+\(2.76\times10^{-9}\) \cite{ophUnisonSpindle}. No finite list of integer or rational
+read times closes the count. A read timed at half a proper period would separate the
+ordinary clock from the fast ones: it gives plus with probability \(0.9334\) on the
+ordinary clock and \(0.0598\) on both fast controls. That read is a design and has
+not been performed. \tagModel
 
-The simulations sample the ideal continuous Gaussian instruments. A calculation
-bounds a finite version: for the five-echo history, \(54\) qubits per corner
-suffice through settlement or \(256\) active writes, and the joint distribution of
-all binned reports, flags, drives and crossings is then within
-\(1.82\times10^{-12}\) in total variation of the ideal instrument, for each load
-path \cite{ophUnisonArc}.
+\subsection{How much one opening can tell about growth}
+
+With exact translation and a perfectly known earlier signal, one opening separates
+a slowly growing chart from a steady one with a success probability of at most
+\(55.41\) per cent \cite{ophUnisonSpindle}. The charts compared here are effective
+charts of a growing survey of records. A single opening says little about which one
+fits. \tagModel
 
 \section{What a journal determines}
 \label{sec:determines}
@@ -1042,7 +1182,7 @@ that takes a known number of steps. Up to that number the map tells everything.
 
 The theorems of this section and the next hold for every journal in which an entry
 first arrives along a shortest route and names the neighbour that supplied it. The
-journals of the Unison Arc law are of this kind (Theorem~\ref{thm:ball}), with
+journals of the Unison Spindle law are of this kind (Theorem~\ref{thm:ball}), with
 every seam a contact in every pass.
 
 \subsection{A patch of the surface fixes a history}
@@ -1177,6 +1317,9 @@ values, and these classes cover all \(2^n\) sequences. Given the total of a cont
 and which end is read, the outgoing load of that end determines the placement.
 \end{proof}
 
+On this law the same signs also fix the directions of the port turns, so a reader
+who selects coins selects fair turn directions as well (Proposition~\ref{prop:coin}).
+
 \subsection{A journal counts diamonds}
 
 Let \(c_r\) homes first reach an observer at count \(r\). Then the versions \(s\)
@@ -1289,8 +1432,19 @@ around the observer (Theorem~\ref{thm:insideout}).}
 \end{figure}
 
 The premise of the theorem is a property of the counts of several receivers: codes
-must exist for which every count is such a maximum. On the settled spheres of the
-Unison Arc law this premise has not been tested.
+must exist for which every count is such a maximum. The journals of the archive test
+it, and since the journal ancestry of the two laws is identical, the test holds for
+both. Take four anchor homes, among them home \(0\) and the last home, and let the
+code of a home be its four counts to the anchors. On the six histories long enough
+to compare every pair, the counts at each anchor are read on one fixed side, as the
+theorem requires. The decoder recovers every code from one count and three
+differences and checks the nested bound, the three differences alone separate all
+\(80\) or \(320\) homes, and within the panel a change of centre is a translation. A
+single maximum-norm chart that gives the counts of all observers at once would need
+at least \(40\) coordinates on the level-1 screen and \(30\) on level~\(2\)
+\cite{ophUnisonLoom}. \tagRecorded\ (2b) So each observer can hold its own inside-out ball, and the balls
+of different observers are related through shared homes, with no single chart of
+four coordinates for all of them.
 
 \subsection{Four numbers are the fewest}
 
@@ -1340,8 +1494,15 @@ independent. Codes in \(\mathbb R^4\) with the largest coordinate difference as
 distance use four dimensions.
 \end{proof}
 
-Lean checks the theorem for one set of integer counts. \tagLean\ Whether receivers
-of this law meet its premise has not been tested.
+Lean checks the theorem for one set of integer counts. \tagLean\ The counts of the
+level-1 and level-2 screens meet its premise. In the journals of the archive, home
+\(0\), its three neighbours, its farthest home and two further homes have counts
+with \(\norm z=11\), \(\norm x=8\), \(\norm{x-z}=3\), \(\norm y=10\) and
+\(\norm{y-z}=1\) on level~\(1\), and \(\norm z=23\), \(16\), \(7\), \(22\) and \(1\)
+on level~\(2\), with the neighbour conditions as stated. The hypothesis reads
+\(19>11\) and \(39>23\), so any single real normed space that reproduces these counts
+has at least four dimensions \cite{ophUnisonLoom}. \tagRecorded\ (2b) The conclusion
+concerns exact counts, and it is distinct from embedding the order by light cones.
 
 \subsection{Six homes around a corner need three coordinates}
 
@@ -1380,8 +1541,9 @@ coordinates, the return time of one signal sent between the two observers fixes
 the deformation. Some distances follow from others: when a long route of measured
 length \(l\) runs between two stations, a pair has independent routes of lengths
 \(u\) and \(v\) to its ends, and the pair's distance is at most \(w=l-u-v\), then the
-distance equals \(w\). \tagLean\ This is the comparison that the round trips of
-Section~\ref{sec:records} supply, and that the journals alone do not contain.
+distance equals \(w\). \tagLean\ This is the comparison that a bounded delay or an
+independently calibrated ranging response would supply, and that the journals alone
+do not contain.
 
 \section{Clocks and entropy from signed answers}
 \label{sec:clockentropy}
@@ -1419,13 +1581,14 @@ the sum of these, which is \((1-(1-\delta))^{-1/2}\). Lean checks the algebra of
 return and the rate. \tagLean
 \end{proof}
 
-A clock at rest in static de Sitter space slows by the same factor
+In the vacuum case of the spacetime paper, a region with a ruler, a clock and no
+matter, a clock at rest in the static de Sitter patch slows by the same factor
 \(\sqrt{1-r^2}\) at the fraction \(r\) of the distance to the horizon. The spacetime
-paper reads three such means as a position in a ball and proves that, given a
-ruler and a clock, they give the static de Sitter metric \cite{ophEinstein}. The
-signs of the hands and the contrasts of the Unison Arc law are signed answers of
-this kind, and the clock of Proposition~\ref{prop:twoclock} has not been built from
-the records of this law.
+paper reads three such means as a position in a ball and proves that, given a ruler
+and a clock, they give the static de Sitter metric of that vacuum case
+\cite{ophEinstein}. The hand signs and the allocation signs of the Unison Spindle
+law are signed answers of this kind, and the clock of
+Proposition~\ref{prop:twoclock} has not been built from the records of this law.
 
 \begin{proposition}[Entropy against open completions]\label{prop:ceiling}
 Take four homes C, A, B, D in a row, a single in A and vacancies elsewhere, and
@@ -1466,8 +1629,291 @@ since \(a_j=\ln q_j-\ln c\). \tagLean\ The relative entropy is least at \(p=q\),
 there a gain of entropy is paid for by an equal loss of the logarithmic term, as in
 \eqref{eq:ceiling}. The spacetime paper turns such a balance into geometry and
 states which premises lead from it to Einstein's equation \cite{ophEinstein}. On
-the records of the Unison Arc law the balance of entropy and area has not been
-read.
+the records of the Unison Spindle law the balance of entropy and area has not been
+read (Section~\ref{sec:chain}, step~12).
+
+\section{The theorems and the records in one chain}
+\label{sec:chain}
+
+\begin{intuition}
+Each theorem of OPH is an if-then statement: if the records have a certain
+property, observers will find a certain physics. A law carries the theorem when its
+records have that property. So the useful question at each step is narrow: which
+premise must the law supply, and do its records show it? Some steps are settled by
+the records, some hold by construction, some need a piece we supply, and some are
+open.
+\end{intuition}
+
+Table~\ref{tab:chain} walks the theorems of OPH from one shared history to the
+fine-structure constant. For each step it names the theorem with its paper and Lean
+module, the premise the law must supply, what the records of the Unison Spindle law
+show with their domain, and the status. \emph{Discharged}: a record of the law
+shows the premise on the stated domain. \emph{Structural}: the premise holds by the
+law's construction or a calculation on it, and runs check it; no record forces the
+declared piece. \emph{Built in}: the premise is part of a declared instrument.
+\emph{Conditional}: the reading needs a named supplied piece. \emph{Open}: no record
+or calculation on the law supplies the premise. \emph{Declared}: the premise is an
+input of the theorem. Readings of loads, transfers, field and loop reports or
+journal ancestry hold for Spindle and Loom alike, since those records are
+byte-identical on the same booking; readings of hand signs belong to Spindle.
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}L{3.4cm}L{2.8cm}L{6.8cm}L{2.5cm}@{}}
+\caption{The theorems of OPH and the Unison Spindle law. The Lean modules are
+links.}
+\label{tab:chain}\\
+\toprule
+Step and theorem & Premise the law must supply & What the records show & Status\\
+\midrule
+\endfirsthead
+\toprule
+Step and theorem & Premise the law must supply & What the records show & Status\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1.~\emph{One history.} Every complete run ends in the same agreed state:
+Theorem~\ref{thm:order}; consensus paper \cite{ophConsensus}.
+\leanref{ObserverPatchHolography/AbstractRewriting}{Abstract\allowbreak{}Rewriting},
+\lawref{Consensus.lean}{\texttt{Consensus}}
+& Incomparable events commute; fixed priorities; a finite network.
+& Every pass computed under two legal schedules with identical codes; the Collider
+and the NumPy replay agree on all \(24\) archive files; both receivers hold equal
+active digests on all eight spheres; the cohort matches in the Collider, a second
+Python order and native replays (Section~\ref{sec:archive}).
+& Discharged on the sixteen spheres.\\
+\addlinespace
+2.~\emph{Settlement.} A strict repair removes a vacancy and a double together, and
+the sphere settles: Proposition~\ref{prop:balance}, Theorem~\ref{thm:settle}; screen
+paper \cite{ophMicro}.
+\leanref{ObserverPatchHolography/DirectedSeamRepair}{Directed\allowbreak{}Seam\allowbreak{}Repair}
+& Load evening, with \(\sum\ell^2\) falling by two at each strict pair.
+& All sixteen spheres settle by the law's own repair, with \(213\) and \(314\)
+strict repairs; the receipt checker verifies the strict count.
+& Discharged.\\
+\addlinespace
+3.~\emph{Light cone.} After \(k\) versions a journal holds exactly the homes within
+\(k\) seams: Theorem~\ref{thm:ball}; consensus paper.
+\leanref{Geometry/ObserverReceiptShells}{Observer\allowbreak{}Receipt\allowbreak{}Shells},
+\leanref{ObserverPatchHolography/Locality/DependencyCone}{Dependency\allowbreak{}Cone},
+\leanref{ObserverPatchHolography/Locality/NoSignalling}{No\allowbreak{}Signalling}
+& Each version references its neighbours' previous versions.
+& Each version hashes its three neighbours' roots. The last receipt is the stop
+plus the eccentricity (L2-6093: \(165+23\) at home \(0\)). Homes \(0\) and \(319\)
+hold each other's last active packet at write \(178\), thirteen versions after the
+stop, their distance (Section~\ref{sec:twohomes}).
+& Discharged as journal order. Physical signal timing open (step~9).\\
+\addlinespace
+4.~\emph{Shared causal order.} One causal order exactly when no chain of reads
+returns to its start; pooled journals form one observer: Theorem~\ref{thm:causal};
+consensus paper.
+\leanref{EventAlgebra/ObserverProtocol}{Observer\allowbreak{}Protocol},
+\leanref{Geometry/PatchObserver}{Patch\allowbreak{}Observer}
+& An acyclic read relation.
+& Homes \(0\) and \(79\) or \(319\) agree on the order of the contacts, the matched
+ends of each transfer and the imports on all eight spheres.
+& Discharged. Order only, no elapsed time.\\
+\addlinespace
+5.~\emph{Fair coin.} Four plain requirements leave one fair repair rule:
+Proposition~\ref{prop:coin}, Corollary~\ref{cor:fair}; screen paper, ``One fair
+repair'' \cite{ophMicro}.
+& Two equal, independent readings of the same signal.
+& Both ends read the same central component with equal independent noise, and the
+contrast places the spare (Section~\ref{sec:law}).
+& Structural.\\
+\addlinespace
+6.~\emph{Forces.} Twelve faithful ports that turn with the cell give
+\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\), and the group on the
+code is \(S(U(3)\times U(2))\): gauge paper \cite{ophGauge}.
+\leanref{Screen/A5OPH}{A5OPH}, \leanref{Screen/A5Commutant}{A5Commutant},
+\leanref{Screen/Z6Descent}{Z6Descent}
+& An injective real-linear response from twelve settings, closed under brackets;
+every proper turn carried by the carrier's own reversible response.
+& Calculation: any three ports give real Lie dimension twelve, the sixty cell turns
+act by conjugation, five levels are the fewest (Section~\ref{sec:ports}). Records:
+the link field responds to the transfers, gain \(1.152\); shared Gauss gain
+\(0.996\pm0.008\) (Section~\ref{sec:fieldreads}). A sign panel that resolves the
+twelve directions exists on the control law; Spindle claims no new proof from its
+signs.
+& Structural on the declared code. Global form open: every record agrees with all
+four covering groups. The field never acts on the loads.\\
+\addlinespace
+7.~\emph{Born and L\"uders.} Additive chances follow \(\tr(\rho E)\), sharp reads
+update by L\"uders, and Tsirelson's bound holds: event-algebra paper
+\cite{ophEvents}.
+\leanref{EventAlgebra/FiniteBuschGleason}{Finite\allowbreak{}Busch\allowbreak{}Gleason},
+\leanref{EventAlgebra/OperationalBornBridge}{Operational\allowbreak{}Born\allowbreak{}Bridge},
+\leanref{EventAlgebra/InstrumentSelectionByCertainStates}{Instrument\allowbreak{}Selection\allowbreak{}By\allowbreak{}Certain\allowbreak{}States}
+& Additive weights over effects; sharp reads.
+& The hand read is a sharp projector with Born probability and a reset, and the sign
+likelihoods match the calibrated hand. The field meters are unsharp Gaussian
+readings. A flexible classical sign model can reproduce the probabilities. No Bell
+test on this law (Section~\ref{sec:quantum}).
+& Built into the instrument (declared). Trace rule from frequencies alone open.
+Bell bound open.\\
+\addlinespace
+8.~\emph{Patch field, \(2+1\)D.} On a quiet, fully enrolled screen the readings of
+a patch converge to a field in two dimensions of space and one of time: spacetime
+paper \cite{ophEinstein}; the field step of the screen paper \cite{ophMicro}.
+\leanref{Screen/AreaWeightedFaceStep}{Area\allowbreak{}Weighted\allowbreak{}Face\allowbreak{}Step},
+\leanref{Screen/FaceStepCone}{Face\allowbreak{}Step\allowbreak{}Cone}
+& A quiet screen, full enrolment, a declared time step and the theorem's face-step
+field.
+& The electric reports accumulate the measured impulses. On the shared records a
+driven \(2+1\)D Klein--Gordon field with a supplied small action describes the two
+lowest angular bands and predicts withheld reports; a classical Gaussian field gives
+the same joint law; the fourth band misses (Section~\ref{sec:fielddesc}).
+& Conditional: a finite menu, a supplied action, a classical alternative that fits.
+The theorem's hypotheses open on the link field.\\
+\addlinespace
+9.~\emph{Clock and proper time.} Journal containment is causal order, counting
+events measures four-volume, counted events read proper time, a few rotations and a
+boost select the light cone, and one order with one clock leaves one metric:
+spacetime paper. Two exact fringes fix a common elapsed time:
+Proposition~\ref{prop:fringes}.
+\leanref{Geometry/SourceNetLayeredOrder}{Source\allowbreak{}Net\allowbreak{}Layered\allowbreak{}Order},
+\leanref{Geometry/FlatDiamondNormalization}{Flat\allowbreak{}Diamond\allowbreak{}Normalization},
+\leanref{Time/SourceCountClock}{Source\allowbreak{}Count\allowbreak{}Clock},
+\leanref{Geometry/CelestialSoldering}{Celestial\allowbreak{}Soldering},
+\leanref{ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock}{Two\allowbreak{}Frequency\allowbreak{}Clock}
+& A clock that counts events reads proper time; exact fringe probabilities and a
+common time law.
+& The first-write response has full rank on all eight spheres, and each archived
+detector returned one sign, so exact equality is a hypothesis
+(Section~\ref{sec:calc}). At a variable rate \(55\) extra whole turns survive;
+\(832{,}040\) change any decision by at most \(0.513\) percentage points. With the
+control law's three-dimensional placement supplied, a hand carried continuously
+through the proposed contacts loses \(166.55\), \(181.09\), \(145.35\) and
+\(141.10\) nats on the four level-2 spheres on the expanding placement, about as
+much on the steady one and more on the contracting one; compressed to one per cent,
+the expanding placement fits. Against the whole family of causal detours the log
+evidence is \(5.92\), \(10.80\), \(4.71\) and \(7.28\), each above \(\log20\)
+\design{R}.
+& Open. Several direct identifications excluded on the stated domains.\\
+\addlinespace
+10.~\emph{Third direction, \(3+1\)D.} Two channels of the patch field supply a third
+direction and hold the field of the ball, and one channel alone does not: spacetime
+paper, ``Two readings supply a third direction'', ``The patch holds the field of
+the ball''. Three slow directions and at least three dimensions of space: screen
+paper and spacetime paper.
+\leanref{Screen/PortGramRepairBand}{Port\allowbreak{}Gram\allowbreak{}Repair\allowbreak{}Band}
+& Two compatible channels, value and normal derivative, of a free field; a regular
+interior wave; for the count of dimensions, a missing dependency that means
+spacelike separation.
+& Two channels: a finite transparent shell forgets the impulses too soon, and the
+second meter read as outgoing field is excluded at the hand rate. One incoming channel:
+observer \(0\) computes a regular field in a ball, and a fixed missing axis is
+excluded at the hand rate on L2-6093, 7093 and 8093 (tails
+\(3.10\times10^{-8}\), \(0.00159\), \(0.000121\); 9093 \(0.0609\)), while a flat
+continuation is excluded on 6093 only \design{R}. Rank-three slow-band response on
+three of four level-2 spheres (Section~\ref{sec:sky}). All active appointments fit
+a supplied three-dimensional chart that expands, holds steady or contracts, and
+without physical misses a line fits. An angular field on a surface can encode all
+of these coefficients.
+& Conditional on the incoming continuation and the clock. Two-channel premise open.
+Holographic decoding into three dimensions is ongoing research.\\
+\addlinespace
+11.~\emph{The vacuum case.} Given a ruler and a clock in a static round region
+with no matter, the ball is a static de Sitter patch, and three surveys fix it;
+expansion selects the de Sitter branch only for modular-flow clocks of comoving
+observers: spacetime paper, ``Ruler and clock make a static patch of de Sitter
+space'', ``Three surveys fix static de Sitter space''.
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{Observed\allowbreak{}Sphere}
+& The ruler reads proper length; the clock rate is the lapse; a static round region
+with no matter; for expansion, modular-flow clocks of comoving observers.
+& The direct modular conversion, \(2\pi\Delta u=2.995\) per write, is excluded by
+the two-inbox test on L2-6093, which needs at most \(0.00011591\) at the patch
+centres.
+The direct optical conversion is challenged on the cohort: \(59.58\) on Spindle and
+\(10.26\) on Loom on all first signs, \(13.08\) and \(3.13\) on signs that retain
+charge \design{P}. With a supplied gauge area and modular conversion a static shell
+fits \(226\) of \(226\) selected pairs. At one millionth of the distances any chart
+and a line reproduce every decision based on signs within \(0.002859\) on L2-6093.
+The labelled ruler is statistical, with no established proper distance.
+& Conditional. Ruler and clock open. The records select neither expansion nor a
+static patch.\\
+\addlinespace
+12.~\emph{Entropy, area, Einstein.} Entropy and area fill one budget at fixed
+volume; Einstein's equation from ten frames and from null balance; a source pulls
+released bodies: spacetime paper.
+\leanref{ObserverPatchHolography/EinsteinBranch/Entropy}{Entropy},
+\leanref{ObserverPatchHolography/EinsteinBranch/NestedVolumes}{Nested\allowbreak{}Volumes},
+\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{Stationarity\allowbreak{}Readout},
+\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{Quantitative\allowbreak{}Small\allowbreak{}Ball},
+\leanref{ObserverPatchHolography/EinsteinBranch/SmallBall}{Small\allowbreak{}Ball},
+\leanref{ObserverPatchHolography/EinsteinBranch/Tensor}{Tensor},
+\leanref{ObserverPatchHolography/EinsteinBranch/StaticMassFlux}{Static\allowbreak{}Mass\allowbreak{}Flux}
+& Stationarity at fixed volume; an area survey; an independent clock; ten frames;
+a conserved stress; null balance.
+& A labelled survey gives a central change of statistical curvature equal to the
+mean relative entropy of the three contact reports, with \(342\) of \(651\) trials
+admitted; a Gaussian relative entropy is no entropy change. With a classical
+conformal scalar and null balance supplied, the measured incoming signal requires a
+drop of beam expansion of at least \(1{,}629.16\,g\) at the hand rate, \(g\) the
+unknown coupling, and \(5.76\times10^{-7}g\) at a rate of \(10^{-4}\); no beam area
+is in the archive, and exact de Sitter geometry cannot supply the drop.
+& Open.\\
+\addlinespace
+13.~\emph{Vacuum.} \(\Lambda=12\pi/A\) with the screen as a late observer's
+horizon, and \(w=-1\) at a fixed screen count: vacuum paper, ``The count fixes the
+vacuum'', ``A fixed screen means \(w=-1\)'' \cite{ophVacuum}.
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{Observed\allowbreak{}Sphere},
+\leanref{ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw}{Fixed\allowbreak{}Capacity\allowbreak{}WLaw}
+& Level \(202\), the hypothesis; the screen as the horizon of a late observer; a
+fixed screen count.
+& No record of this law at Level \(202\).
+& Theorem with declared premises. Screen-as-horizon premise open on the law.\\
+\addlinespace
+14.~\emph{Dark sector.} The shared records that a luminous inventory omits enter
+Einstein's equation as a source: spacetime paper, ``The omitted entropy is the
+source''; dark-sector paper \cite{ophDark}.
+\leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{Shared\allowbreak{}Record\allowbreak{}Gravity},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{Dark\allowbreak{}Sector}
+& The whole record gravitates; Einstein's equation on records; galactic composition
+rules with \(a_0\) fitted.
+& No record of this law. The control law's direct test is retrospective and
+identifies no mass \cite{ophUnisonLoom}.
+& Open.\\
+\addlinespace
+15.~\emph{Coupling.} One fixed point for each declared map to \(\alpha\):
+fine-structure paper, ``One solution for each declared chain'' \cite{ophAlpha}.
+& A declared map.
+& Independent of the runs.
+& Theorem with a declared map.\\
+\end{longtable}
+}
+
+\paragraph{What the chain says about geometry.} The records of this law settle the
+first four steps on the stated spheres, and steps~5 and~6 hold by construction on
+the declared code. From step~8 on, every reading of geometry needs a piece that a
+reader supplies: an action, a continuation, a chart, a clock conversion or an area.
+One reason is exact. For any smooth positive \(\Omega\), rescaling the optical
+metric by \(\Omega^2\), a reconstructed conformal signal by \(\Omega^{-1}\), its
+detector gain by \(\Omega\) and the tick rate accordingly leaves every measured
+output, null path, threshold and order of comparisons unchanged. With \(\Omega=1\)
+the reading is static, and with \(\Omega=\csc\eta\) it is the expanding de Sitter
+chart. The argument covers conformal signals with adjustable readout. An
+independently calibrated transported clock, a common proper unit or a known massive
+probe would break it, and those are the comparisons that would select a geometry.
+The comparisons of steady, expanding and contracting charts in
+Section~\ref{sec:records} are comparisons of effective charts for a growing survey
+of records, and none of them measures a past expansion of anything.
+
+\paragraph{What the chain says about cosmology.} Cosmology starts with what a late
+observer measures today. Three histories stay apart. The \emph{repair history}
+orders the events of the repair on the screen, some of them before a given observer
+emerged. The \emph{observer's history} holds what a named observer measures and
+compares on its own clock, including traces of earlier repairs; for a late observer
+in our Universe these are the microwave background and its acoustic peaks, the
+distances and redshifts of galaxies, abundances, the vacuum term and the ages of
+stars. A \emph{cosmological history}, such as \(\Lambda\)CDM, is an effective
+reconstruction that explains those readings and predicts others. Step~13 fixes the
+vacuum term of that late observer's effective description from the area of the
+screen, with the premise that the screen is that observer's horizon \cite{ophVacuum}.
+The static de Sitter patch of step~11 is the vacuum case and one comparison among
+others. The runs of this paper read the first two histories on small spheres, and
+OPH has no global clock that would turn the order of repairs into cosmic time.
 
 \section{What is supplied}
 \label{sec:supplied}
@@ -1480,7 +1926,8 @@ generation of the records.
 \end{intuition}
 
 Table~\ref{tab:supplied} lists the pieces that the construction supplies. Each
-enters the law or the instruments as stated, and no record of the law selects it.
+enters the law, the instruments or a reader as stated, and no record of the law
+selects it.
 
 \begin{table}[ht]
 \centering\small
@@ -1488,30 +1935,28 @@ enters the law or the instruments as stated, and no record of the law selects it
 \toprule
 Piece & Where it enters & What it does\\
 \midrule
-Round metric of the screen & seam weights, corner areas, pin, mode shapes of the
-decoders & computed from the incidence of the triangles and a regular icosahedral
-parent, radius \(R=Cn\)\\
-Pin coefficient \(m=\sqrt{3/2}/(2R)\) & comparison of each corner with zero & makes
-the uniform position visible\\
-Precision and step \(s=h=\tfrac13\) & every noise variance and the advance & fixes
-the instruments\\
-Quadratic phase of each comparison & kicks and advance & supplies the reversible
-wave step, which the fair coin does not force\\
-Full enrollment & every seam is a contact in every pass & no contact is
-skipped\\
-Thermal opening & corner memories at count \(0\) & mean occupation one\\
-Action unit one & \([x_c,p_c]=i\) & sets the scale of the memories\\
-Diameter bound and pass barrier & agreement on the stop word & protocol
-resources\\
-Pulses, probes and answers & the experiments of Section~\ref{sec:records} &
-recorded experimental operations, separate from the repair\\
-Pilot response recording & the echo detectors & supplied apparatus\\
-Reference \(\sigma\) and phase \(\theta=\pi/6\) & the hand & changing \(\theta\)
-changes no load or field reading\\
-Twelve ports & the five-level hand & the architecture of the cell; without pulses
-the journals equal those of a two-level clock\\
+Five-level hand, its opening ray and the analyser by parity of the home & the hand
+and its reads & carries the signs\\
+Port \(1\), its opposite and the five-cycle spectrum & the free turn \(G\) & set
+the two rates \(1\) and \(\rho\); a design decision\\
+Precision and step \(s=h=\tfrac13\) & every noise variance, the port angle and the
+field step & fix the instruments\\
+Charge direction \(Y\) & the field step & a central charge per unit of load\\
+Wilson-type loop action, the drift \(\exp(hE)\), the opening links and the zero
+opening field & the field step & the gauge paper's example; other actions are
+possible\\
+Colouring of the corners & the port of each seam & three different ports at every
+home\\
+Full enrolment & every seam is a contact in every pass & no contact is skipped\\
+Diameter bound & agreement on the stop word & a protocol resource\\
+Reference \(\sigma\propto3^{-G}\) & the modular reading of the hand & changes no
+load, field or loop reading\\
+Action unit & the quantum description of the reports & the small action of the
+driven field description is supplied\\
 One Planck time per active write & conversion of counts to seconds & a unit
-convention; delivery and seals excluded\\
+convention of the companion papers; no reading of this paper uses it\\
+Charts, clock conversions, areas and angular conventions & the readers of
+Sections~\ref{sec:records} and~\ref{sec:chain} & named where each is used\\
 \bottomrule
 \end{tabular}
 \caption{What the construction supplies.}
@@ -1523,62 +1968,71 @@ convention; delivery and seals excluded\\
 
 \begin{intuition}
 The parts of the machine know nothing but their neighbours. Yet their notebooks
-agree on one history, carry the readings of a field that predicts itself, and let
-two parts exchange echoes. What the notebooks do not contain is a ruler. Counts say
+agree on one history, their electric reports follow the moves they recorded, and
+their dials show two rates that an observer can read. What the notebooks do not
+contain is a ruler, and no sign fixes how many whole turns a dial made. Counts say
 how many versions the news took, and no count says how long a version is.
 \end{intuition}
 
-The Unison Arc law is the reference member of the Unison family of repair laws,
-our leading candidate family. In these laws observers reconstruct a quantum field
-in two space dimensions and one time from their own records. A reconstruction of
-de Sitter space with gravity has been shown only conditionally. Other laws are
-under investigation, and the final law, the one that unifies the theory and
-discharges all premises, has not been found.
+The Unison Spindle law is the reference member of the Unison family of repair
+laws, our leading candidate family, and Unison Loom is its control. In these laws
+observers reconstruct effective field descriptions of their own records. A
+three-dimensional reconstruction with gravity is shown only conditionally, and
+holographic decoding into three dimensions is ongoing research. The final law, the
+one that unifies the theory and discharges all premises, has not been found. The
+search for it is ongoing. That law must produce exactly the measured
+particle spectrum and meet all 31 criteria of the OpenWave comparison.
 
 \paragraph{What the law shows.} One executable rule on the homes of a sphere
 settles every opening with probability one, writes the same records in every legal
 order of work and gives every observer a journal that is a ball, with one causal
-order for all. Each allocation it makes is a fair coin that the memories cannot
-bias, while the same readings measure the memories. Its records obey the quantum
-rules. Receivers who hold the records of a settled sphere describe their readings
-by a field that predicts withheld readings, and two of them exchange echoes whose
-timing admits a de Sitter reading on one proposed clock. Calculations bound the
-distance of the quiet readings from those of a quantum field on the round screen.
-The theorems of Sections~\ref{sec:determines} to~\ref{sec:clockentropy} turn
-journals into histories, counts into coordinates and signed answers into clocks,
-for every record that meets their premises.
+order for all. Each allocation it makes is a fair coin that the field cannot bias,
+and the same draw turns the hands. Its records obey the quantum rules. Receivers who
+hold the records of a settled sphere follow the field that the transfers drive,
+describe their reports by a field in two dimensions of space and one of time on the
+lowest angular bands, read two clock angles off the signs of their hands, and read
+hidden choices off the directions of their sky. The theorems of
+Sections~\ref{sec:determines} to~\ref{sec:clockentropy} turn journals into
+histories, counts into coordinates and signed answers into clocks, for every record
+that meets their premises.
 
 \paragraph{What it does not show.}
 \begin{itemize}[leftmargin=*,itemsep=1pt,topsep=3pt]
-\item \emph{Gauge structure.} Without pulses the records of the law equal those of a
-two-level clock, and the law has no dynamics of a gauge connection between homes.
+\item \emph{Gauge structure.} The global form of the group, free control and a sign
+panel of the twelve directions with this hand are open. The field never acts on the
+loads, and free motion of matter is open.
 \item \emph{Measurement.} Sharp L\"uders conditioning holds for the hand and load
 branches. The field readings are unsharp, and the recorded signs alone do not fix
 every operation after a measurement.
-\item \emph{Clock and geometry.} No observer of these runs has read a physical
-clock or a ruler, and the records do not select de Sitter over a static geometry.
-The coordinates of Section~\ref{sec:insideout} and the clocks of
-Section~\ref{sec:clockentropy} have not been read on this law.
-\item \emph{Gravity.} The balance of entropy and area from which the spacetime
-paper derives Einstein's equation has not been read on the records of this law.
+\item \emph{Quantum or classical.} A classical Gaussian description gives the same
+joint law on these readings, and the quantum action is supplied.
+\item \emph{Clock.} The number of whole turns, the modular reference and its
+relation to a physical clock are open. The missing premise is an independently
+calibrated fraction of local elapsed time.
+\item \emph{Geometry.} No ruler that measures proper distance has been
+established from these records. The records
+select neither expansion nor a static patch, and the depth of a source and the
+travel time of light are open. Holographic decoding into three dimensions is ongoing research.
+\item \emph{Gravity.} No area at fixed volume, independent clock or ten frames has
+been read, and the archive holds no beam area. Relative entropy and physical energy
+need an independent calibration.
 \item \emph{Particles.} Among the records of the reference law we do not detect the
 measured particle spectrum. No excitation is identified with the electron, a quark
-or the photon \cite{ophParticles}.
-\item \emph{Memory.} The simulations sample ideal continuous instruments, and a
-finite quantum memory is bounded for one history.
-\item \emph{Size.} The runs are complete spheres of Levels 0 to 4. The level-202
+or the photon, and a clock fit identifies no relativistic quantum field or particle
+\cite{ophParticles}.
+\item \emph{Size.} The runs are complete spheres of Levels~1 and~2. The level-202
 sphere enters as the hypothesis about the size of our own.
 \end{itemize}
 
 The theorems of the companion papers are stated for every law that meets their
 premises: consensus and the light cone, the gauge algebra of twelve faithful
 ports, the Born and L\"uders rules, the two-reading patch field and its third
-direction, de Sitter space from a ruler and a clock, Einstein's equation from the
-balance of entropy and area, and the vacuum term from the size of the screen
-\cite{ophConsensus,ophMicro,ophGauge,ophEinstein,ophEvents}. They keep their proofs.
-This paper shows which of their premises the Unison Arc law meets, and the final
-law has to meet the rest. Table~\ref{tab:check} lists where each step of this paper
-can be checked.
+direction, the static de Sitter patch as the vacuum case of a ruler and a clock,
+Einstein's equation from the balance of entropy and area, and the vacuum term from
+the size of the screen \cite{ophConsensus,ophMicro,ophGauge,ophEinstein,ophEvents}.
+They keep their proofs. Section~\ref{sec:chain} shows which of their premises the
+Unison Spindle law meets, and the final law has to meet the rest.
+Table~\ref{tab:check} lists where each step of this paper can be checked.
 
 \footnotesize
 \begin{longtable}{@{}L{5.4cm}L{2.4cm}L{7.6cm}@{}}
@@ -1594,15 +2048,16 @@ Step & Kind & Source\\
 \endhead
 \bottomrule
 \endfoot
-The law, Section~\ref{sec:law} & model & \lawref{SPEC.md}{specification},
-\lawref{candidate.py}{sampler}, \lawref{round_screen/law.py}{Arc law},
-\lawref{versions.py}{versions and hand}\\
-Round chart and pin & supplied & \lawref{round_screen/SURFACE.md}{round surface},
-\lawref{round_screen/README.md}{Arc instruments}\\
-The exact law of a pass, \eqref{eq:pass} & model & \lawref{FIELD.md}{one pass and
-one clock}, \lawref{round_screen/FIELD.md}{the two instruments}\\
-A fair coin that measures, Proposition~\ref{prop:coin} & proved & \lawref{FIELD.md}{split
-identity}\\
+The law, Section~\ref{sec:law} & model & \spindleref{law.py}{Spindle free turn},
+\loomref{law.py}{shared pass}, \loomref{connection.py}{links and field step},
+\href{\ophrepo/model/candidate_laws/unison_weave/law.py}{hand and analyser},
+\lawref{candidate.py}{order of contacts}, \lawref{versions.py}{versions and seal},
+\spindleref{README.md}{law description}\\
+Ports of the cell & model &
+\href{\ophrepo/model/candidate_laws/chime/ports.py}{port generators},
+\href{\ophrepo/model/candidate_laws/chime/sphere.py}{screen, contacts and stop word}\\
+A fair coin that measures, Proposition~\ref{prop:coin} & proved &
+\loomref{law.py}{two readings and the coin}\\
 The fair repair, Corollary~\ref{cor:fair} & proved, Lean &
 \leanref{ObserverPatchHolography/DirectedSeamRepair}{directed\_\allowbreak{}mean\_\allowbreak{}left\_\allowbreak{}eq\_\allowbreak{}rational\_\allowbreak{}pairAverage}\\
 Each contact lowers or keeps \(\Phi\), Proposition~\ref{prop:balance} & proved, Lean &
@@ -1613,12 +2068,16 @@ One outcome for every order, Theorem~\ref{thm:order} & proved, Lean; model &
 \lawref{Consensus.lean}{\lean{Pass.one\_\allowbreak{}outcome}, \lean{Pass.commute}},
 \leanref{ObserverPatchHolography/AbstractRewriting}{newman\_\allowbreak{}unique\_\allowbreak{}nf},
 \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak{}fiber\_\allowbreak{}forces\_\allowbreak{}normalForm},
-\lawref{candidate.py}{schedule check}\\
+\loomref{law.py}{schedule check}, \spindleref{repair.mjs}{Collider forward pass}\\
 The hand, Proposition~\ref{prop:clock} & proved, Lean &
-\lawref{versions.py}{hand},
+\spindleref{law.py}{free turn},
 \leanref{Dynamics/StoneConverse}{finiteStoneConverse\_\allowbreak{}of\_\allowbreak{}continuous}\\
+The difference from the control law & recorded &
+\spindleref{manifest.json}{Spindle manifest}, \loomref{manifest.json}{Loom
+manifest}\\
 Twelve ports, Section~\ref{sec:ports} & calculation; architecture of the cell &
-\lawref{ports/README.md}{five-level hand and port algebra}\\
+\href{\ophrepo/model/candidate_laws/unison_weave/ALGEBRA.md}{port algebra},
+\loomref{GAUGE.md}{group on the code}, \spindleref{README.md}{gauge scope}\\
 Quantum rules, Proposition~\ref{prop:quantum} & proved, Lean &
 \leanref{ObserverPatchHolography/Locality/NoSignalling}{ptraceFst\_\allowbreak{}local\_\allowbreak{}kraus},
 \leanref{EventAlgebra/NativePublicEventGrammar}{disjoint\_\allowbreak{}union},
@@ -1633,23 +2092,40 @@ One causal order, Theorem~\ref{thm:causal} & proved, Lean &
 \leanref{Geometry/SourceNetLayeredOrder}{layerPrec\_\allowbreak{}iff\_\allowbreak{}reflTransGen},
 \leanref{EventAlgebra/ObserverProtocol}{shared\_\allowbreak{}order\_\allowbreak{}least}\\
 Receivers and packets & model & \lawref{observer.py}{packet assembly and checks}\\
-Twenty settled spheres, Sections~\ref{sec:twenty} and~\ref{sec:field} & recorded &
-\lawref{round_screen/spectra/README.md}{spectrum campaign},
-\cite{ophSimulationData}\\
-One history with five round trips, Section~\ref{sec:series} & recorded; prepared &
-\lawref{round_screen/README.md}{single history},
-\lawref{round_screen/RADAR.md}{the echoes},
-\lawref{round_screen/series.json}{results}\\
-Which clock, Section~\ref{sec:whichclock} & prepared &
-\lawref{round_screen/NEIGHBOURS.md}{two local clocks}\\
-Distance to a quantum field, Table~\ref{tab:tv} & calculation &
-\lawref{round_screen/FIELD.md}{round field},
-\lawref{round_screen/series.json}{quiet prefix}\\
-Third direction and its ambiguity, Section~\ref{sec:bulk} & calculation &
-\lawref{round_screen/BULK.md}{conditional decoder},
-\lawref{round_screen/LATITUDE.md}{latitude kernels}\\
-Finite memory & calculation & \lawref{round_screen/SERIES_MEMORY.md}{memory
-bound}\\
+The archive and the cohort, Section~\ref{sec:archive} & recorded &
+\spindleref{manifest.json}{archive manifest}, \spindleref{CLOCK_TRIAL.md}{confirmation
+cohort}, \cite{ophSimulationData}\\
+One history for two receivers, Section~\ref{sec:twohomes} & recorded &
+\spindleref{INBOXES.md}{two inboxes}\\
+The field follows the transfers, Section~\ref{sec:fieldreads} & recorded &
+\spindleref{RECIPROCAL.md}{measured gain}, \spindleref{OVERLAP_POWER.md}{two
+readings of one source}, \spindleref{HORIZON.md}{accumulated impulses},
+\loomref{BALANCE.md}{electric balance}, \loomref{RESULTS.md}{forecasts}\\
+A field description, Section~\ref{sec:fielddesc} & recorded; supplied action &
+\loomref{RELATIVITY.md}{Klein--Gordon description},
+\loomref{QUANTUM_SURFACE.md}{quantum description and bound},
+\spindleref{NULL_CURRENT.md}{quantum current noise}\\
+Two clock angles, Section~\ref{sec:angles} & recorded &
+\spindleref{CLOCK.md}{clock evidence}, \spindleref{LAUNCH_CLOCK.md}{early and late
+sampling}, \spindleref{RADAR.md}{carried clock}\\
+The last sign at each seal, Section~\ref{sec:seals} & recorded &
+\spindleref{seal.json}{seal forecasts}, \loomref{SEAL.md}{control law}\\
+Whose wait sets an arriving sign, Section~\ref{sec:arrivals} & recorded,
+prospective & \spindleref{CLOCK_TRIAL.md}{paired clock trial}\\
+Directions on the sky, Section~\ref{sec:sky} & recorded &
+\spindleref{SPREAD.md}{slow band}, \spindleref{LAUNCH.md}{launch words},
+\spindleref{TWO_CENTRES.md}{two centres}, \spindleref{COMMON_READ.md}{common read},
+\spindleref{ROUND_TRIP.md}{two-way comparison},
+\spindleref{RELAY_GEOMETRY.md}{first change}\\
+Two exact fringes, Proposition~\ref{prop:fringes} & proved, Lean; calculation &
+\leanref{ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock}{common\_\allowbreak{}random\_\allowbreak{}time},
+\leanref{ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock}{cycle\_\allowbreak{}ratio\_\allowbreak{}irrational},
+\spindleref{Fringes.lean}{\lean{Spindle.of\_\allowbreak{}probabilities}},
+\spindleref{rank.json}{rank certificate}\\
+Fibonacci turns, Proposition~\ref{prop:winding} & proved; calculation &
+\spindleref{WINDING.md}{extra turns}\\
+One opening and growth & calculation & \spindleref{FRACTIONAL.md}{fractional
+delays}\\
 The surface fixes the history, Proposition~\ref{prop:prefix} & proved, Lean &
 \lawref{proofs/receivers/interface/Interface.lean}{\lean{exactPrefix}}\\
 The network from words, Proposition~\ref{prop:identify} & proved, Lean &
@@ -1662,12 +2138,13 @@ A count between two neighbours, Lemma~\ref{lem:bracket} & proved, Lean &
 Coins chosen by the history, Proposition~\ref{prop:fairbits} & proved, Lean &
 \lawref{proofs/receivers/interface/FairBits.lean}{\lean{adaptiveFair},
 \lean{nextLoad}, \lean{noDoubleFirst}}\\
-Inside-out coordinates, Theorem~\ref{thm:insideout} & proved, Lean &
+Inside-out coordinates, Theorem~\ref{thm:insideout} & proved, Lean; recorded &
 \lawref{proofs/receivers/InsideOut.lean}{\lean{recover\_\allowbreak{}read},
-\lean{ball}, \lean{nested}, \lean{translated}, \lean{consistent}}\\
-Four readings, Theorem~\ref{thm:four} & proved; Lean on one instance &
+\lean{ball}, \lean{nested}, \lean{translated}, \lean{consistent}},
+\loomref{INSIDE_OUT.md}{growing surveys}\\
+Four readings, Theorem~\ref{thm:four} & proved; Lean on one instance; recorded &
 \lawref{proofs/receivers/FourReadings.lean}{\lean{fourIndependent},
-\lean{dimension}}\\
+\lean{dimension}}, \loomref{INSIDE_OUT.md}{seven-home witness}\\
 Six steps, Proposition~\ref{prop:six}; distances from bounds,
 Section~\ref{sec:free} & proved, Lean &
 \lawref{proofs/openwave/echo/Six.lean}{\lean{atLeastThree}},
@@ -1680,6 +2157,11 @@ Entropy against open completions, \eqref{eq:ceiling} & proved, Lean &
 \lean{count\_\allowbreak{}balance}}\\
 The balance contact by contact, \eqref{eq:gate} & proved, Lean &
 \lawref{proofs/common/loggate/Gate.lean}{\lean{fair}}\\
+The chain, Table~\ref{tab:chain} & theorems and readings & the links in the table,
+\spindleref{COAST.md}{carried clock}, \spindleref{SHELL_WAVE.md}{transparent shell},
+\spindleref{OUTGOING.md}{outgoing field}, \spindleref{SHELL.md}{static shell},
+\spindleref{LABELLED_RULER.md}{labelled ruler}, \spindleref{FOCUSING.md}{beam
+expansion}, \loomref{GRAVITY_DIRECT.md}{direct gravity test}\\
 \end{longtable}
 \normalsize
 
@@ -1703,8 +2185,8 @@ finite and digital and its evolution is a reversible local rule
 yes-or-no questions, registered by observers, at the root of physics
 \cite{Wheeler1990}. OPH takes from them that a law of physics can be a local rule
 on finite records, and from Wheeler that what observers register comes first. The
-Unison Arc law is a local rule on the homes of a sphere. The quadratic phases of its
-comparisons give a reversible wave step, as Fredkin's rules are reversible, and its
+Unison Spindle law is a local rule on the homes of a sphere. Given the recorded
+transfers its field step can be undone, as a step of Fredkin's rules can, and its
 records are written by measurements.
 
 \paragraph{Observers first, and objectivity as agreement.} Markus M\"uller proposes
@@ -1723,7 +2205,15 @@ deterministic cellular automaton whose evolution permutes the states of an
 ontological basis \cite{tHooft2016}. The law shares his starting point, a local
 automaton with discrete loads. It posits no deterministic layer under the coin:
 the coin is the contrast of two readings of one quantity, fair for every state of
-the memories (Proposition~\ref{prop:coin}).
+the field (Proposition~\ref{prop:coin}).
+
+\paragraph{Lattice gauge fields.} The links and electric matrices of the seams form
+a lattice gauge field in the sense of Wilson and of Kogut and Susskind: group
+elements on the edges, a conjugate electric field and a loop action
+\cite{Wilson1974,KogutSusskind1975}. The law takes the loop action from the gauge
+paper's example. It differs in what drives the field and who reads it: the field is
+sourced by the fair transfers of the repair, it never acts back on them, and every
+reading of it is a noisy comparison recorded in the journals of named homes.
 
 \paragraph{Wolfram's models and causal invariance.} Wolfram's book explored how
 simple programs produce complex behaviour \cite{Wolfram2002}. His class of models of
@@ -1738,7 +2228,7 @@ foliations of it \cite{GorardQM2020}. The executable model owes much to this
 programme: a fixed rule and no external time, observers inside the computation, an
 outcome that does not depend on the order of updates, and dimension read from the
 growth of balls. It differs in four places. The screen is a fixed finite sphere, and
-the law repairs the contents of its homes and corners; no network grows.
+the law repairs the contents of its homes and seams; no network grows.
 Independence of the order is proved for the law (Theorem~\ref{thm:order}) and
 checked on every pass of every run. Space is not the network: one observer's journal
 grows like a surface, and three coordinates appear when several observers compare
@@ -1758,15 +2248,16 @@ geometry \cite{BLMS1987}, and Myrheim and Meyer read dimension from how many pai
 are ordered \cite{Myrheim1978,Meyer1989}. The journals supply order and counts
 (Theorem~\ref{thm:causal}). Applied to one journal, such counts measure the surface
 on which the history is stored (equation~\eqref{eq:diamond}); durations and
-distances need calibrated clocks and rulers, and the round trips of
-Section~\ref{sec:records} show that their records leave the clock undecided.
+distances need calibrated clocks and rulers, and the signs of
+Section~\ref{sec:records} leave the number of whole turns of the hand undecided.
 
 \paragraph{Clocks from states.} Connes and Rovelli proposed that the modular flow of
 a state defines physical time \cite{ConnesRovelli1994}. The hand of each home turns
-by a modular phase of its declared reference (Proposition~\ref{prop:clock}), and in
-finite dimension the flow is conjugation by the exponential of one self-adjoint
-generator, the converse of Stone's theorem \cite{Stone1932}. The phase counts
-versions. It gives no seconds without a calibration.
+by a modular phase of its declared reference (Proposition~\ref{prop:clock}), at two
+rates fixed by the spectrum of its generator, and in finite dimension the flow is
+conjugation by the exponential of one self-adjoint generator, the converse of
+Stone's theorem \cite{Stone1932}. The phase counts versions. It gives no seconds
+without a calibration.
 
 \paragraph{The holographic principle.} 't~Hooft and Susskind proposed that what
 happens in a region can be written on its boundary, about one degree of freedom per
@@ -1774,8 +2265,8 @@ Planck area \cite{tHooft1993,Susskind1995}. OPH takes the screen from this idea.
 Here the screen is the computing substrate and the boundary of no given space. The
 spacetime paper shows how a three-dimensional view about each observer is read from
 records kept on a two-dimensional surface \cite{ophEinstein}, and
-Section~\ref{sec:calc} shows what the records of this law support of that
-reconstruction.
+Section~\ref{sec:chain} shows which premises of that reconstruction the records of
+this law supply. Holographic decoding into three dimensions is ongoing research.
 
 \subsection{Records, measurement and quantum field theory}
 
@@ -1784,12 +2275,13 @@ A load report is a measurement record in the sense of von~Neumann and L\"uders
 projectors \(P_k\) that add up to the identity; outcome \(k\) has probability
 \(\tr(\rho P_k)\), and a report that is kept but not read leaves the loads in
 \(\sum_kP_k\rho P_k\). The event-algebra paper proves these rules for finite
-partitions in Lean \cite{ophEvents}. The readings of the corner memories are
-Gaussian measurements of continuous variables. Their joint probabilities follow from
-the recursion of Kalman's filter \cite{Kalman1960}, and Gaussian states under
-Gaussian measurements admit an efficient classical simulation \cite{Bartlett2002},
-which is why Section~\ref{sec:calc} calls the quantum field a description that fits
-the readings and claims no more.
+partitions in Lean \cite{ophEvents}. The electric and loop readings of the law are
+Gaussian readings of its field. A driven quantum field with a supplied small action
+describes the lowest angular bands, and Gaussian states under Gaussian measurements
+admit an efficient classical simulation \cite{Bartlett2002}; on these readings a
+classical Gaussian description gives the same joint law. That is why
+Section~\ref{sec:records} calls the quantum field a description that fits the
+readings and claims no more.
 
 Each register is a tensor factor, so the operators on a set of registers form a
 matrix algebra. The algebra of a larger set contains those of its parts, and the
@@ -1814,23 +2306,26 @@ benefit from this work. These relationships are disclosed. The authors declare
 no other competing interests.
 
 \noindent\textbf{Data availability.}
-The twenty settled spheres of Section~\ref{sec:records} are public
-\cite{ophSimulationData}, as the release \nolinkurl{20261218-spectra-v1}. The single history of
-Section~\ref{sec:series}, Level~3 with seed \(4804\), is stored with the law
-\cite{ophUnisonArc}. The SHA-256 digests are:
+The eight settled spheres of the archive are public \cite{ophSimulationData}. They
+and the confirmation cohort of Section~\ref{sec:archive} are stored with the law
+\cite{ophUnisonSpindle}, and the matching cohort of the control law is stored with
+it \cite{ophUnisonLoom}. The SHA-256 digests are:
 
 \smallskip
 \noindent{\footnotesize
 \begin{tabular}{@{}ll@{}}
-Twenty spheres, top manifest & \texttt{a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8}\\
-Seed 4804, active history & \texttt{3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6}\\
+Archive, manifest & \texttt{ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767}\\
+Archive, download & \texttt{45ce956059b0ae36c972afa524eb8c017249a8f557c40cdcd85561cce514ae87}\\
+Cohort, Unison Spindle & \texttt{e4b24a40652213c479a4c57fe6aeb85832f3a66bed9da608deb9effa0224681c}\\
+Cohort, Unison Loom & \texttt{bac10280c2c4290091d6b02abd11de17a8baa23c5f7947859ebbd31c15674378}\\
 \end{tabular}}\par
 \smallskip
 
 \noindent\textbf{Code availability.}
-The law, its sampler, the receivers and every calculation of this paper are in the
-public OPH repository \cite{ophrepo}, collected for the law in \cite{ophUnisonArc}.
-The Large Defect Collider is the simulator of the law \cite{ophCollider}.
+The law, its readers and every calculation of this paper are in the public OPH
+repository \cite{ophrepo}, collected for the law in \cite{ophUnisonSpindle} and for
+its control in \cite{ophUnisonLoom}. The published forward passes run on the sphere
+kernel of the Large Defect Collider \cite{ophCollider}.
 
 \noindent\textbf{Corresponding author.}
 Bernhard Mueller,
@@ -1870,24 +2365,44 @@ B.~M\"uller,
 Pinching, L\"uders Retractions, and CHSH Interoperability}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/machine_checked_finite_event_algebras.pdf}.
 
+\bibitem{ophVacuum}
+B.~M\"uller,
+\emph{The Cosmological Vacuum of a Fixed Screen}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
+
+\bibitem{ophDark}
+B.~M\"uller and D.~Matscheko,
+\emph{Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf}.
+
+\bibitem{ophAlpha}
+B.~M\"uller, A.~Osika, and D.~A.~Friedman,
+\emph{The Fine-Structure Constant as an OPH Pixel Fixed Point}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/fine_structure_constant_derivation.pdf}.
+
 \bibitem{ophrepo}
 FloatingPragma, \emph{Observer Patch Holography}: papers, Lean library and
 executable model, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography}.
 
-\bibitem{ophUnisonArc}
+\bibitem{ophUnisonSpindle}
 B.~M\"uller et al.,
-\emph{The Unison Arc law: specification, runs and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison/round_screen}.
+\emph{The Unison Spindle law: specification, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}.
+
+\bibitem{ophUnisonLoom}
+B.~M\"uller et al.,
+\emph{The Unison Loom law: control law, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom}.
 
 \bibitem{ophSimulationData}
 Pragma Research,
-\emph{Simulation data of the Unison Arc law}, 2026.
-\url{https://floatingpragma.ai/experiments/lss202-data.html}.
+\emph{Simulation data of the Unison Spindle law}, 2026.
+\url{https://floatingpragma.ai/experiments/lss202-data.html#data-spindle}.
 
 \bibitem{ophCollider}
 Pragma Research,
-\emph{The Large Defect Collider: simulator of the Unison Arc law}, 2026.
+\emph{The Large Defect Collider: simulator of the Unison Spindle law}, 2026.
 \url{https://ldc.floatingpragma.ai/}.
 
 \bibitem{Zuse1969}
@@ -1930,6 +2445,15 @@ Institute of Technology, 1989. \url{https://hdl.handle.net/1721.1/14328}.
 G.~'t~Hooft, \emph{The Cellular Automaton Interpretation of Quantum Mechanics},
 Fundamental Theories of Physics~185, Springer, Cham, 2016.
 \url{https://doi.org/10.1007/978-3-319-41285-6}. arXiv:1405.1548.
+
+\bibitem{Wilson1974}
+K.~G.~Wilson, ``Confinement of quarks,'' \emph{Physical Review D} \textbf{10}
+(1974), 2445--2459. \url{https://doi.org/10.1103/PhysRevD.10.2445}.
+
+\bibitem{KogutSusskind1975}
+J.~Kogut and L.~Susskind, ``Hamiltonian formulation of Wilson's lattice gauge
+theories,'' \emph{Physical Review D} \textbf{11} (1975), 395--408.
+\url{https://doi.org/10.1103/PhysRevD.11.395}.
 
 \bibitem{Wolfram2002}
 S.~Wolfram, \emph{A New Kind of Science}, Wolfram Media, Champaign, 2002.
@@ -2002,15 +2526,6 @@ R.~Haag and D.~Kastler, ``An algebraic approach to quantum field theory,''
 M.~H.~Stone, ``On one-parameter unitary groups in Hilbert space,''
 \emph{Annals of Mathematics} \textbf{33} (1932), 643--648.
 \url{https://doi.org/10.2307/1968538}.
-
-\bibitem{Kalman1960}
-R.~E.~Kalman, ``A new approach to linear filtering and prediction problems,''
-\emph{Journal of Basic Engineering} \textbf{82} (1960), 35--45.
-\url{https://doi.org/10.1115/1.3662552}.
-
-\bibitem{Pinsker1964}
-M.~S.~Pinsker, \emph{Information and Information Stability of Random Variables and
-Processes}, translated and edited by A.~Feinstein, Holden-Day, San Francisco, 1964.
 
 \bibitem{Bartlett2002}
 S.~D.~Bartlett, B.~C.~Sanders, S.~L.~Braunstein, and K.~Nemoto, ``Efficient

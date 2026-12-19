@@ -6,34 +6,50 @@ input. A *comparison* uses data that were public when the value was computed. A
 [frozen prediction ladder](FROZEN_PREDICTION_LADDER.md). Every value below is a
 calibration or a comparison.
 
+Cosmology starts with what a late observer measures today: the microwave
+background and its acoustic peaks, distances and redshifts of galaxies, the ages
+of stars. OPH has no global clock. An age or an earlier expansion rate is a value
+that an effective reconstruction such as ΛCDM assigns to fit those readings, and
+Planck, DESI and the distance ladder are such fits, each with its own assumptions.
+The repair history of the screen is a separate thing: it says which records depend
+on which earlier repairs.
+
 ## Inputs
 
 | Input | Value | Where it enters |
 | --- | --- | --- |
 | Number of splits | 202 | The band from galaxy distances and stellar ages, 39.03 to 90.97 km/s/Mpc for the rate of empty space, admits 202 only: 201 gives 110.53, 202 gives 55.27, 203 gives 27.63 |
 | Area of one cell | 1.63097 Planck areas | Located with the measured electromagnetic coupling |
-| Matter fraction | 0.3153 (Planck) | Expansion rate, age, start of acceleration |
+| Matter fraction | 0.3153 (Planck) | Present expansion rate, and the age that the ΛCDM reconstruction assigns |
 
 ## The cosmos from the size of the screen
 
-The screen is read as the observers' de Sitter horizon. `python3 -m model cosmology`
-recomputes the OPH column. Distances are given in standard deviations (σ).
+The screen area A fixes the vacuum term Λ = 12π/A in a late observer's effective
+description, with the premise that the screen is that observer's horizon.
+`python3 -m model cosmology` recomputes the OPH column. Each distance, in standard
+deviations (σ), is a comparison with another effective fit.
 
 | Quantity | OPH | Measured | Distance |
 | --- | --- | --- | --- |
 | Cosmological constant | 1.0708 × 10⁻⁵² m⁻² | Planck central value | 1.7% below |
 | Vacuum density Ω_Λh² | 0.3054 | Microwave sky alone 0.3080 ± 0.0072 | 0.3 σ below |
 | Vacuum density Ω_Λh² | 0.3054 | Microwave sky and DESI DR2 0.3241 ± 0.0043 | 4.3 σ below |
-| Expansion rate | 66.79 km/s/Mpc | Planck 67.4 ± 0.5 | 1.2 σ below |
-| Expansion rate | 66.79 km/s/Mpc | Distance ladder 73.04 ± 1.04 | 6.0 σ below |
-| Age | 13.92 billion years | Follows from the rate and the matter fraction | |
-| Equation of state of dark energy | −1 at every epoch | Same as a cosmological constant | |
+| Present expansion rate, with the measured matter share | 66.79 km/s/Mpc | Planck 67.4 ± 0.5 | 1.2 σ below |
+| Present expansion rate, with the measured matter share | 66.79 km/s/Mpc | Distance ladder 73.04 ± 1.04 | 6.0 σ below |
+| Age that the ΛCDM reconstruction assigns | 13.92 billion years | Assigned with these values and the measured matter share | |
+| Equation of state of dark energy | −1 at fixed screen count | Same as a cosmological constant | |
 
 The thirteen DESI DR2 distances score 66.0 with Planck's matter fraction and
 sound ruler (Planck's own model 29.2). With the ruler left free both score 14.3.
 DESI therefore asks for a stronger vacuum or a longer ruler.
 
-## The early sky
+Status: a theorem with declared premises, the Level 202 sphere as input, the
+screen as horizon and a fixed screen count. No record of the reference law, the
+[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), reaches
+Level 202, and the premise that the screen is a late observer's horizon is open on
+that law. A Level 202 slice of it is in preparation.
+
+## The microwave sky
 
 The tilt n_s = 1 − P/48 = 0.96602, with P the cell area, assumes a supplied loss
 rate per scale.
@@ -55,7 +71,9 @@ Two composition rules and one fitted acceleration scale give flat rotation curve
 and the baryonic Tully–Fisher relation. On 115 held-out galaxies of the SPARC
 sample the total accelerations fit to 0.151 dex. The law overshoots six diffuse
 dwarf galaxies, underpredicts six of seven lensing bins of bright galaxies, and
-ten galaxies admit no common scale. [Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
+ten galaxies admit no common scale. No record of the reference law supplies the
+source or the composition rules, so this step is open there.
+[Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
 
 ## The electromagnetic coupling
 
@@ -63,7 +81,8 @@ One equation ties the cell area to the coupling. Two declared maps give the
 inverse coupling 136.99484 and 137.03566; measured is 137.03600. The second lies
 2.5 parts per million low with a declared quark term. With measured hadronic data
 in its place the value is 136.383 ± 0.016, which excludes the measured one. The
-missing link is a reading of the coupling from the charge records themselves.
+missing link is a reading of the coupling from the charge records themselves. The
+fixed point holds for each declared map and is independent of the runs.
 [Fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
 
 ## Signals near the Planck scale
