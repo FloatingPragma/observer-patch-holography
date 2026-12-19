@@ -1,0 +1,56 @@
+{
+  "manifest": "ae7a1c7a4fbd9c8829f1b336575e29bdd44362ca361a95831d39059aa3de2e90",
+  "comparisons": {
+    "endpoints": {
+      "shorter": 10,
+      "equal": 36,
+      "longer": 17,
+      "returns": 7,
+      "overlap": 3
+    },
+    "detectors": {
+      "shorter": 1,
+      "equal": 28,
+      "longer": 3,
+      "returns": 1,
+      "overlap": 2
+    },
+    "crossings": {
+      "shorter": 0,
+      "equal": 28,
+      "longer": 3,
+      "returns": 1,
+      "overlap": 2
+    }
+  },
+  "returns": [
+    {
+      "booking": "L2-188093",
+      "charge": -1,
+      "readers": [
+        39,
+        37
+      ],
+      "spans": [
+        [
+          3,
+          5,
+          [
+            37,
+            39,
+            37
+          ]
+        ],
+        [
+          5,
+          7,
+          [
+            37,
+            39,
+            37
+          ]
+        ]
+      ]
+    }
+  ]
+}
