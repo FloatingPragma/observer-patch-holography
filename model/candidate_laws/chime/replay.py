@@ -138,7 +138,7 @@ def decode_level(folder):
 
 def hashes(root):
     return {
-        str(p.relative_to(root)): sha256(p.read_bytes()).hexdigest()
+        p.relative_to(root).as_posix(): sha256(p.read_bytes()).hexdigest()
         for p in sorted(root.rglob("*"))
         if p.is_file() and p.suffix in (".json", ".npz", ".npy")
     }
