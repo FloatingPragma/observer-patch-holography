@@ -187,3 +187,30 @@ delay divided by the source period. Use the same statistic
 for the marks. Combine coefficients on repeated reports
 before calculating the noise variance. Use risk 0.001.
 Any exclusion applies only to the stated delay models.
+
+## Can all four readings explain a single change of gap?
+
+The separate centroid bounds above leave every individual
+change unresolved with free gain. As a follow-up on these
+same records, require all four centroids on a history to
+produce its observed change in the joint decision gap.
+Keep the full seven-shift mixtures and all column gains
+free. Use the exact covariance on overlapping answers.
+For any true centroids the four residuals (first moment
+minus centroid times gain) have squared standardized length
+bounded in distribution by chi-square with four degrees
+of freedom. Minimize a lower bound over the allowed
+centroids subject to their signed sum. No gain estimate
+enters the constraint.
+
+Check each history at risk 0.0005 divided by 38. Also
+check groups with absolute decision gap changes at least
+one through eight reports. These sets use only the planned
+timing marks from disclosed controls. Charge the eight
+tests to the remaining 0.0005 by a union bound. Under
+independent measurement errors across starts use four
+degrees of freedom per included history. Keep zero
+change as a separate control and repeat the calculation
+using the alternate forecasts. An exclusion would concern
+the claim that the shifts alone explain every specified
+change, leaving explanations of an average change open.

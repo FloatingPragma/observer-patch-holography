@@ -12,6 +12,15 @@ This times access to information. The duration on independent
 clocks and the distance travelled remain separate questions.
 The final law has not been found.
 
+**[Does the whole signal shift too?](WAVEFORM.md)** The
+decision intervals give a far over near ratio of 0.97535.
+A common additional shift of the responses gives a ratio
+within 0.9947–1.0081 for the joint meter when measured as
+a fraction of the interval at the source. With separate
+mixtures of delays, a three percent gain calibration would
+distinguish the mean change in decision gap from a change
+in the response.
+
 [Design](DESIGN.md) · [Disclosures](experiment.py)
 · [Error bounds](channel.py) · [Results](timing.json)
 · [Clock comparison](clocks.json) · [Tests](test_signal_time.py)
