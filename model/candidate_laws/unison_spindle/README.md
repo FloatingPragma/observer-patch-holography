@@ -1,5 +1,14 @@
 # Unison Spindle
 
+**Can the measured field reach the centre?** A [driven 3+1D wave](regular_ball/README.md)
+predicts 136,392 two-band reports on 28 settled L2 spheres. Its
+weak gravitational response requires a source assignment and
+Einstein balance. With the first radial profiles, electric readings
+alone predict an increase in volume at fixed area on 1,549 of
+8,960 station histories. An [extra radial wave](regular_ball/VOLUME.md#one-wave-the-instrument-misses)
+can reverse the whole-ball comparison without changing those
+readings. Gravity and physical expansion remain open.
+
 **Can the hand tick continuously while it travels?** On 100
 paired L2 settlements the incoming reset count predicts the
 signs better than the receiver's wait. With the measured port

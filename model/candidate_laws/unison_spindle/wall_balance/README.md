@@ -1,5 +1,11 @@
 # Can the measured field supply the gravity of the ball?
 
+**Limit of the local construction.** Its chosen first cut
+[cannot enclose a regular weakly gravitating ball](../regular_ball/GRAVITY.md#test-the-first-closing-of-the-old-solution)
+with the measured two-band source under the stated assumptions.
+A [different continuation](../regular_ball/README.md) allows the
+surface curvature to respond and supplies boundary work.
+
 **A comparison between directions of motion survives a change
 of what happens between writes.** At 794 of 6,400 station
 histories the electric meters resolve enough signal to predict
