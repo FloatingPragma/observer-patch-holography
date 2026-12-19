@@ -7,7 +7,13 @@ import numpy as np
 from . import mixed, dimension, order
 
 
-def replacements(mask, chosen):
+def packed(mask):
+    no = ~mask
+    np.fill_diagonal(no, False)
+    return np.packbits(mask, axis=1), np.packbits(no, axis=1)
+
+
+def replacements(mask, chosen, bits):
     """Number of nonempty query classes after adding any one source."""
     base = (mask[chosen].astype(np.int16).T @ (1 << np.arange(5))).astype(int)
     base[chosen] = 32
@@ -18,25 +24,25 @@ def replacements(mask, chosen):
         if start == end:
             continue
         ids = sort[start:end]
-        any_yes = mask[ids].any(axis=0)
-        # Suppress a self-miss for a candidate inside this group.
-        any_no = ~mask[ids].all(axis=0)
-        any_no[ids] = mask[np.ix_(ids, ids)].sum(axis=0) < len(ids) - 1
-        score += any_yes.astype(np.int16) + any_no
+        for answers in bits:
+            score += np.unpackbits(
+                np.bitwise_or.reduce(answers[ids], axis=0), count=len(mask)
+            )
     score[chosen] = -1
     return score
 
 
-def maximize(rel, starts, verbose):
+def maximize(rel, starts, verbose, target=64):
     mask = np.ascontiguousarray(rel | rel.T)
     rng = np.random.default_rng(166307)
+    bits = packed(mask)
     best = 0
     for trial in range(starts):
         ids = rng.choice(len(mask), 6, replace=False)
         for step in range(48):
             i = step % 6
             rest = np.delete(ids, i)
-            scores = replacements(mask, rest)
+            scores = replacements(mask, rest, bits)
             top = int(max(scores.max(), 0))
             ids[i] = rng.choice(np.flatnonzero(scores == top))
             if top > best:
@@ -45,7 +51,7 @@ def maximize(rel, starts, verbose):
                     print(
                         trial, step, best, chosen.tolist(), file=sys.stderr, flush=True
                     )
-            if best == 64:
+            if best >= target:
                 return trial + 1, best, chosen
     return starts, best, chosen
 
