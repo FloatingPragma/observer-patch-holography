@@ -32,6 +32,8 @@ law has not been found.
 · [Does the hand keep the survey time?](OVERLAP_CLOCK.md)
 · [Which launch reached home 0?](LAUNCH.md)
 · [Can the field and the hand time the same event?](LAUNCH_CLOCK.md)
+· [A two-way field comparison](ROUND_TRIP.md)
+· [Can the receiver measure a distance?](RELAY_GEOMETRY.md)
 
 ## 1 · What changes during settlement?
 
@@ -237,6 +239,22 @@ radius predicts clock rates that disagree with the signs on
 all 24 tested ways of assigning a home to a launch. A timed
 signal still needs an independent range.
 
+## What does the same sender record on return?
+
+On L2-8093 home 299 sends three opening signs. Home 218's
+two loop readings over the first fifteen labels identify the
+word. A fresh choice at 218 changes the response of those
+loops. The three choices at the distant stations can be read
+together from 299's own later reports. The [field test](ROUND_TRIP.md)
+also asks what happens to the prediction if the launch-dependent
+part of the impulse at 218 is removed.
+
+The first effect allowed by the instrument is too small to time
+from these measurements. [Identifying it directly with light](RELAY_GEOMETRY.md)
+fails an exact distance test. At half a write of timing uncertainty
+the lags allow both planar and three-dimensional descriptions,
+including slow expansion and contraction.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -256,7 +274,8 @@ python -B -m "$p.radar"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
     overlap_power survey_gate label_curvature overlap_clock \
-    launch_metric launch_signal launch_origin launch_time launch_radius
+    launch_metric launch_signal launch_origin launch_time launch_radius \
+    round_trip relay_turn relay_echo relay_range relay_hand sender_hand
 do
   python -B -m "$p.$part"
 done

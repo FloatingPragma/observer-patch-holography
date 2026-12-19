@@ -1,0 +1,719 @@
+{
+  "histories": {
+    "L2-6093": [
+      {
+        "home": 317,
+        "count": 4,
+        "stopped": 0.6184587718226884,
+        "elapsed": 18,
+        "writes": [
+          5,
+          6,
+          17,
+          18
+        ],
+        "ages": [
+          5,
+          1,
+          11,
+          1
+        ],
+        "receiver": [
+          319,
+          315,
+          319,
+          314
+        ],
+        "plus": [
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "home": 26,
+        "count": 11,
+        "stopped": 1.2101698326785957,
+        "elapsed": 21,
+        "writes": [
+          1,
+          2,
+          3,
+          6,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          21
+        ],
+        "ages": [
+          1,
+          1,
+          1,
+          3,
+          6,
+          1,
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        "receiver": [
+          26,
+          29,
+          86,
+          27,
+          29,
+          30,
+          29,
+          81,
+          81,
+          95,
+          81
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": 0.828465923590679
+        }
+      },
+      {
+        "home": 230,
+        "count": 6,
+        "stopped": -0.3321084230472659,
+        "elapsed": 21,
+        "writes": [
+          1,
+          3,
+          17,
+          18,
+          20,
+          21
+        ],
+        "ages": [
+          1,
+          2,
+          14,
+          1,
+          2,
+          1
+        ],
+        "receiver": [
+          231,
+          217,
+          231,
+          236,
+          236,
+          231
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": -0.4383069430475399
+        }
+      },
+      {
+        "home": 38,
+        "count": 4,
+        "stopped": 0.3181336909649916,
+        "elapsed": 23,
+        "writes": [
+          1,
+          21,
+          22,
+          23
+        ],
+        "ages": [
+          1,
+          20,
+          1,
+          1
+        ],
+        "receiver": [
+          39,
+          39,
+          44,
+          38
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "turns": {
+          "minimum_distance": 2.5,
+          "max_angle": 0.05145885152965162,
+          "lower_gain": 0.20078790203400576
+        }
+      }
+    ],
+    "L2-7093": [
+      {
+        "home": 37,
+        "count": 0,
+        "stopped": 0.0,
+        "elapsed": 0,
+        "writes": [],
+        "ages": [],
+        "receiver": [],
+        "plus": []
+      },
+      {
+        "home": 153,
+        "count": 6,
+        "stopped": 2.534767654324869,
+        "elapsed": 18,
+        "writes": [
+          4,
+          5,
+          12,
+          13,
+          17,
+          18
+        ],
+        "ages": [
+          4,
+          1,
+          7,
+          1,
+          4,
+          1
+        ],
+        "receiver": [
+          155,
+          302,
+          155,
+          158,
+          155,
+          302
+        ],
+        "plus": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": 1.5616637353602303
+        }
+      },
+      {
+        "home": 65,
+        "count": 5,
+        "stopped": -1.3298059796860477,
+        "elapsed": 44,
+        "writes": [
+          20,
+          21,
+          22,
+          43,
+          44
+        ],
+        "ages": [
+          20,
+          1,
+          1,
+          21,
+          1
+        ],
+        "receiver": [
+          67,
+          50,
+          76,
+          50,
+          48
+        ],
+        "plus": [
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "turns": {
+          "minimum_distance": 2.5,
+          "max_angle": 0.05145885152965162,
+          "lower_gain": -1.3298606392228272
+        }
+      },
+      {
+        "home": 314,
+        "count": 13,
+        "stopped": 4.4533933799025265,
+        "elapsed": 43,
+        "writes": [
+          2,
+          6,
+          7,
+          11,
+          12,
+          19,
+          20,
+          22,
+          23,
+          28,
+          29,
+          42,
+          43
+        ],
+        "ages": [
+          2,
+          4,
+          1,
+          4,
+          1,
+          7,
+          1,
+          2,
+          1,
+          5,
+          1,
+          13,
+          1
+        ],
+        "receiver": [
+          149,
+          317,
+          149,
+          317,
+          159,
+          315,
+          317,
+          149,
+          149,
+          317,
+          313,
+          315,
+          319
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": -0.16585097053566944
+        }
+      }
+    ],
+    "L2-8093": [
+      {
+        "home": 299,
+        "count": 2,
+        "stopped": 0.06968546742895446,
+        "elapsed": 35,
+        "writes": [
+          34,
+          35
+        ],
+        "ages": [
+          34,
+          1
+        ],
+        "receiver": [
+          296,
+          289
+        ],
+        "plus": [
+          false,
+          false
+        ]
+      },
+      {
+        "home": 218,
+        "count": 8,
+        "stopped": 0.11630323167108084,
+        "elapsed": 18,
+        "writes": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          16,
+          17,
+          18
+        ],
+        "ages": [
+          1,
+          1,
+          1,
+          3,
+          1,
+          9,
+          1,
+          1
+        ],
+        "receiver": [
+          289,
+          219,
+          217,
+          221,
+          221,
+          219,
+          289,
+          289
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": -0.02722178498903194
+        }
+      },
+      {
+        "home": 314,
+        "count": 3,
+        "stopped": -0.021905410044581457,
+        "elapsed": 23,
+        "writes": [
+          11,
+          21,
+          23
+        ],
+        "ages": [
+          11,
+          10,
+          2
+        ],
+        "receiver": [
+          315,
+          149,
+          316
+        ],
+        "plus": [
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 2.5,
+          "max_angle": 0.05145885152965162,
+          "lower_gain": -0.022131571405110573
+        }
+      },
+      {
+        "home": 128,
+        "count": 6,
+        "stopped": 1.3062718408345333,
+        "elapsed": 25,
+        "writes": [
+          1,
+          17,
+          18,
+          20,
+          23,
+          25
+        ],
+        "ages": [
+          1,
+          16,
+          1,
+          2,
+          3,
+          2
+        ],
+        "receiver": [
+          131,
+          131,
+          59,
+          56,
+          131,
+          129
+        ],
+        "plus": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 2.5,
+          "max_angle": 0.05145885152965162,
+          "lower_gain": 0.8438986850514323
+        }
+      }
+    ],
+    "L2-9093": [
+      {
+        "home": 288,
+        "count": 4,
+        "stopped": 0.2798364837741255,
+        "elapsed": 43,
+        "writes": [
+          15,
+          16,
+          17,
+          43
+        ],
+        "ages": [
+          15,
+          1,
+          1,
+          26
+        ],
+        "receiver": [
+          291,
+          291,
+          216,
+          216
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "home": 149,
+        "count": 13,
+        "stopped": 0.27346612183643326,
+        "elapsed": 32,
+        "writes": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          12,
+          13,
+          19,
+          20,
+          27,
+          31,
+          32
+        ],
+        "ages": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          4,
+          1,
+          6,
+          1,
+          7,
+          4,
+          1
+        ],
+        "receiver": [
+          157,
+          150,
+          151,
+          159,
+          314,
+          149,
+          151,
+          157,
+          157,
+          317,
+          314,
+          314,
+          151
+        ],
+        "plus": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": 0.2717488085048796
+        }
+      },
+      {
+        "home": 80,
+        "count": 11,
+        "stopped": 2.078010309361424,
+        "elapsed": 35,
+        "writes": [
+          1,
+          2,
+          3,
+          11,
+          12,
+          26,
+          27,
+          29,
+          30,
+          34,
+          35
+        ],
+        "ages": [
+          1,
+          1,
+          1,
+          8,
+          1,
+          14,
+          1,
+          2,
+          1,
+          4,
+          1
+        ],
+        "receiver": [
+          83,
+          312,
+          80,
+          312,
+          83,
+          24,
+          83,
+          83,
+          82,
+          312,
+          313
+        ],
+        "plus": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "turns": {
+          "minimum_distance": 3.5,
+          "max_angle": 0.036756322521179725,
+          "lower_gain": 1.6783963146866894
+        }
+      },
+      {
+        "home": 229,
+        "count": 7,
+        "stopped": 2.2386617045178667,
+        "elapsed": 40,
+        "writes": [
+          1,
+          7,
+          8,
+          9,
+          13,
+          15,
+          40
+        ],
+        "ages": [
+          1,
+          6,
+          1,
+          1,
+          4,
+          2,
+          25
+        ],
+        "receiver": [
+          234,
+          310,
+          231,
+          237,
+          310,
+          231,
+          237
+        ],
+        "plus": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "turns": {
+          "minimum_distance": 1.5,
+          "max_angle": 0.08576475254941937,
+          "lower_gain": 1.6195789376132224
+        }
+      }
+    ]
+  },
+  "senders": {
+    "count": 10,
+    "stopped": 0.9679807230257683
+  },
+  "witnesses": 93,
+  "gains": {
+    "small": -1.7326519155828803e-06,
+    "modular": 12.697080478455591,
+    "stopped": 12.845357953314426,
+    "turns": 5.02116839764096
+  },
+  "free": {
+    "upper": 0.63720703125,
+    "tail": 12.837729495252688
+  }
+}
