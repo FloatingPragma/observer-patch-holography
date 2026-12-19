@@ -1,0 +1,96 @@
+"""Audit fresh Collider deliveries and bound joint opening turns."""
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor
+from hashlib import sha256
+import json
+from pathlib import Path
+
+import numpy as np
+
+from ...unison import observer
+from .. import trial_booking as booking
+from . import audit, bounds, local, panel, response
+
+
+def read(folder, entry, level):
+    if {f: booking.digest(folder/f) for f in booking.FILES} != entry['files']:
+        raise ValueError('different record files')
+    log = json.loads((folder/'home.json').read_bytes())
+    with np.load(folder/'pass.npz') as f, np.load(folder/'versions.npz') as g:
+        tape, book = dict(f), dict(g)
+    n = 20*4**level
+    first, last = [observer.delivered(log, tape, book, home, corner_bundle=True)
+                   for home in (0, n-1)]
+    info, fields, signs, receipt = first
+    if ([receipt, last[3]] != entry['receipts'] or receipt['active_sha256'] != last[3]['active_sha256']
+            or info != last[0] or 'seed' in info or info['level'] != level
+            or info['passes'] != entry['writes'] or set(info['final_loads']) >= {0, 2}
+            or len(info['faces']) != n or not np.array_equal(signs, last[2])):
+        raise ValueError('unmatched receivers')
+    for key in fields:
+        np.testing.assert_array_equal(fields[key], last[1][key])
+    return info, fields, signs, log['seed']
+
+
+def one(job):
+    root, key = job
+    folder = root/key
+    level, seed = map(int, key[1:].split('-'))
+    raw = (folder/'manifest.json').read_bytes()
+    manifest = json.loads(raw)
+    if list(manifest) != list(panel.ARMS):
+        raise ValueError('different experiment')
+    arms = []
+    for arm in panel.ARMS:
+        info, tape, answers, actual = read(folder/arm/'records'/key, manifest[arm], level)
+        if actual != seed:
+            raise ValueError('different preparation')
+        for file in ('home.json', 'pass.npz'):
+            if manifest[arm]['files'][file] != manifest['joint']['files'][file]:
+                raise ValueError('different preparations or field records')
+        arms.append(answers)
+    signs = np.stack(arms)
+    data = response.collect(info, tape, signs)
+    total, err = audit.verify(info, tape, signs, data, seed)
+    return data, dict(key=key, writes=info['passes'], signs=total, one=len(data),
+                      discrepancy=err, manifest=sha256(raw).hexdigest())
+
+
+def gather(root, level, workers):
+    jobs = [(root, key) for key in panel.KEYS[level]]
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        blocks, entries = zip(*pool.map(one, jobs), strict=True)
+    data = np.concatenate(blocks)
+    digest = sha256(b''.join(bytes.fromhex(r['manifest']) for r in entries))
+    return data, dict(receivers=[0, 20*4**level-1], runs=len(entries),
+                      writes=sum(e['writes'] for e in entries),
+                      signs=sum(e['signs'] for e in entries),
+                      discrepancy=max(e['discrepancy'] for e in entries),
+                      manifests_sha256=digest.hexdigest())
+
+
+def measure(root, workers):
+    result = dict(kernel=panel.KERNEL, calibration_sha256=booking.digest(bounds.LEARNED),
+                  arms=panel.ARMS, risk=bounds.RISK, one_sided=float(bounds.LIMIT),
+                  two_sided=float(bounds.TWO), levels={})
+    for level in panel.KEYS:
+        data, stats = gather(root, level, workers)
+        stats['all'] = dict(**bounds.measure(data), independent=local.measure(data))
+        if level == 2:
+            charged = ((data['before'] == data['after']) & (data['after'] != 1)
+                       & (data['start'] != data['end']))
+            stats['moving'] = dict(**bounds.measure(data[charged]), independent=local.measure(data[charged]))
+        result['levels'][level] = stats
+        print('checked level', level, flush=True)
+    return result
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    parser.add_argument('--workers', type=int, default=1, choices=range(1, 5))
+    parser.add_argument('--out', type=Path, required=True)
+    args = parser.parse_args()
+    result = measure(args.root, args.workers)
+    args.out.write_bytes((json.dumps(result, indent=2, allow_nan=False)+'\n').encode())
