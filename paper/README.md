@@ -1,5 +1,7 @@
 # Papers
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 Each paper proves one thing, the one its abstract names. Every section opens with a
 plain-words passage marked *Intuition*, and every paper ends with a table that says where to
 check each step. Start with the main paper, or with the synthesis if you want the argument

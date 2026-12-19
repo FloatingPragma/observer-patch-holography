@@ -1,5 +1,7 @@
 # Documents
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 The [README](../README.md) tells the story and the
 [main paper](../flagship/from_observer_consensus_to_standard_physics.pdf) proves
 it. These pages stand between the two.
