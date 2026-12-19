@@ -26,7 +26,8 @@ Counts of executions are separate from counts of independent starts.
 | [Held phase test](propagation/held_l3/manifest.json) | 1 | 1,717 | Fresh ordinary L3 with the local predictor fixed |
 | [Home 0 forecast](propagation/before_l3/manifest.json) | 1 | 4,128 | Fresh ordinary L3, four local writes ahead |
 | [Blind profile](beacon/fresh_l3/manifest.json) | 1 | 4,905 | Fresh ordinary L3 with seven profile predictions fixed |
-| **Total** | **254** | **36,282** | Includes Spindle comparisons and repeated starts |
+| [Held steering test](relays/held_l3/manifest.json) | 1 | 4,113 | Fresh ordinary L3 with forecasts fixed before execution |
+| **Total** | **255** | **40,395** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -273,6 +274,11 @@ these same five settlements. It checks every charge predecessor,
 repeated excursions at home 0, clocks and electric moments, then
 verifies range and speed bounds offline. It adds no executions
 to the table.
+
+The [relay and steering replay](relays/REPLAY.md) uses the
+same five deliveries and the separate sixth L3 settlement.
+It checks the transfers, electric and loop responses, clock
+constraints and first moves of isolated charges.
 
 ~~~sh
 cd Lean

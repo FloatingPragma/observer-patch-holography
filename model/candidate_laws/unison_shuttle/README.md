@@ -7,6 +7,16 @@ the end of write 13. A double that began at home 60 makes 39
 matching comparisons. On the next one it moves from 53 to 134
 in one history and from 53 to 61 in the other.
 
+On [a fresh sphere](relays/HELD.md), receiver 0 can check 705
+first moves against the earlier electric readings. Those readings
+improve the conditional prediction over the calibrated charge
+gradient alone. The wider test remains open. On an earlier
+sphere [two independent measurements](relays/STEERING.md)
+identify eight moves with a resolved preference opposite to
+the gradient. The [timing of relays](relays/CLOCKS.md) also
+rules out one field step per write as a universal limit under
+the tested stationary clock assumptions.
+
 Shuttle is an experimental change to [Spindle](../unison_spindle/README.md).
 The earlier field reading orders the next contacts. The order
 affects the next currents. This closes a particular gap in the

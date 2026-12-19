@@ -1,0 +1,34 @@
+{
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "kernel_sha256": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "numpy": "2.3.5",
+ "plan": "cea69270e1e89ae077081f190a597cd898ffd57f6fd5f0feb4614f0d4d08cef5",
+ "cases": {
+  "shuttle/L3-1240030/quiet": {
+   "writes": 4113,
+   "strict": 179,
+   "files": {
+    "home.json": "d5d014da40ed06782580539cab7e7b646c7c3390643286e9a5905a4898d0582d",
+    "pass.npz": "264eb287ff7292a0f8b0e57fc06c133f241cf8ef6155700ba5876e8a89c9958a",
+    "versions.npz": "b005532e38bd01531427bc4caf56c72b2f7bfd05ba7988dd2d2516b768d3cec5"
+   }
+  }
+ },
+ "frozen": {
+  "HELD_PLAN.md": "03dd8caa739a1b5cc752b324ed0d5edab9c7f4f53982347c366b8130239ecd06",
+  "WEIGHT_PLAN.md": "a03ce8358c20b96ab8a4fb94860ba919ee7509092b32bfb1e5aebc5ecd131af2",
+  "ODDS_PLAN.md": "e75a2020d6e73692869b99c305bfebbf7f575e953cdf32a561bf2e5e0e172967",
+  "EXIT_PLAN.md": "31829eef0e5e5691022e9e11631f02f53c59eea683cdebde6aa850cbe4454a2a",
+  "weight.json": "b318dc7d4360d680455ccc8c487cdba3fee42d78f0cca43374ba72cdbb6de003",
+  "held.py": "ff9c5d37c755014e1897f12b672d88061e18c2b83e787b1ba4b5bc5c366f045b",
+  "weight.py": "50bb51e630a6da1a6239c3daeb2316694cac3435b49960961ad2d273898969a4",
+  "odds.py": "b96f5fd0e500a6b5151cb850973518fdf57313c578bac21ca7c55cc2dd80b546",
+  "exit.py": "492125ba05d50d6ae5f21d9b531e8bbcf8833ac3d646859b8a5882848fdfc0b8",
+  "audit_exit.py": "2daf7405cdfdd47bfb32902eb68f8f46d5276cb55157f5cfc7c7d25ce2a0dae8",
+  "initial.py": "25c4875eba749c702882cc074aa99f8dae9f1da69ef45c967381a4a651d0ca1c",
+  "verify.py": "4069e42e527af180133569556dee285f772ccb09bb1383fd8ec4399885b6a17f",
+  "../records.py": "33a8d20083e79292e9e03986c8ed598a4cd9389c9170f2b17ebadd31a976cf75",
+  "../law.py": "e7bbaaaa43eab9fa12fa0da721830d89a58b6bf4ce2078f29fdfebcc1f5980da",
+  "../run.py": "3f1f7997649be73af78af1f52f01ad6aea021e7edeff160f51f4a71a87d18517"
+ }
+}
