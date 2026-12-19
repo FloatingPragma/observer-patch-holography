@@ -3,6 +3,7 @@ import json
 
 import numpy as np
 import pytest
+from scipy.optimize import linprog
 from scipy.stats import f
 
 from .. import clock_trial as trial, law
@@ -83,3 +84,47 @@ def test_electrical_repeat_preserves_opposite_directions():
             for mode in period.READINGS:
                 np.testing.assert_allclose(r[key][mode]['interval'], saved[key][mode]['interval'],
                                            rtol=2.e-6)
+
+
+def checked_lags(record, launch, bits):
+    assert record['launch'] == launch
+    assert record['truth'][:2] == bits
+    values = []
+    for mode in ('calibrated', 'direction'):
+        for group in ('near', 'far'):
+            marks = record['decisions'][group][mode][:2]
+            assert [bit for _, bit in marks] == bits
+            values.append([lag for lag, _ in marks])
+    return np.array(values)
+
+
+def test_latency_proof_inputs_and_opposite_reversal():
+    directory = law.HERE/'registration'
+    base = json.loads((directory/'prefix.json').read_bytes())
+    assert set(base) == {'spindle', 'javascript'}
+    for arm in base.values():
+        lags = checked_lags(arm['cases']['L2-407093'], [36, 88, 141], [0, 0])
+        assert lags.tolist() == [[16, 17], [34, 36], [21, 26], [42, 39]]
+    repeat_data = json.loads((directory/'repeat.json').read_bytes())
+    lags = checked_lags(repeat_data['decisions']['L2-434093'], [8, 42, 90], [1, 0])
+    assert lags.tolist() == [[23, 25], [36, 36], [31, 30], [41, 43]]
+    assert np.diff(lags[1::2]-lags[::2]).ravel().tolist() == [-2, 3]
+
+
+@pytest.mark.parametrize('change, minimum', [(None, 2.5), (0, 4), (1, 4.5)])
+def test_minimum_wait_variation_from_raw_marks(change, minimum):
+    # Optimize over the four individual common delays and the allowance.
+    base = json.loads((law.HERE/'registration'/'prefix.json').read_bytes())
+    lags = checked_lags(base['spindle']['cases']['L2-407093'], [36, 88, 141], [0, 0])
+    bounds = [(0, x) for x in np.minimum(lags[:2], lags[2:]).flat] + [(0, None)]
+    constraints = [[1, 0, -1, 0, 0], [0, 1, 0, -1, 0]]
+    rhs = [0, 0]
+    for i, (first, last) in enumerate(lags):
+        diff = np.roll([-1, 1, 0, 0], 2*(i % 2))
+        for sign in (-1, 1):
+            constraints.append([*(sign*diff), -1])
+            rhs.append(sign*(last-first))
+    target = {} if change is None else dict(A_eq=[[1, -1, -1, 1, 0]], b_eq=[change])
+    solution = linprog([0, 0, 0, 0, 1], A_ub=constraints, b_ub=rhs, bounds=bounds, **target)
+    assert solution.success
+    assert solution.fun == pytest.approx(minimum)

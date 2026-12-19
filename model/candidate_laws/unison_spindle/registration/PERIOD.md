@@ -122,6 +122,56 @@ control both upper bounds fall below 0.674. The conditions
 for stable variance per report remain compatible with
 both samples.
 
+## Can the reader reverse the sign?
+
+On L2-407093, contact 141 sends 00 at reports 36 and 88.
+Homes 0 and 319 can each run both readers on the same loops.
+Both readers recover both bits. For each launch subtract the
+near decision lag from the far one, in reports.
+
+| Reader | Near lags | Far lags | Far minus near | Change |
+|---|---:|---:|---:|---:|
+| Calibrated | 16, 17 | 34, 36 | 18, 19 | +1 |
+| Direction | 21, 26 | 42, 39 | 21, 13 | −8 |
+
+The standalone replay gives the same numbers. The opposite
+reversal occurs among the six further starts. On L2-434093,
+contact 90 sends 10 at reports 8 and 42. Both readers again
+recover both bits. The two changes are −2 and +3.
+
+### How stable would the detector have to be?
+
+Try to split each decision lag on L2-407093 into a delay
+common to both readers in that group and a nonnegative
+wait particular to the reader. Let \(N,F\) be the changes
+in common delay at the near and far groups. Allow each of
+the four waits to change by at most \(e\) reports in either
+direction. The table requires
+
+\[
+ |1-N|,\ |5-N|,\ |2-F|,\ |-3-F|\ \le e.
+\]
+
+The far pair requires \(2e\ge5\). Subtracting the near
+bounds from the far bounds gives
+\(1-2e\le F-N\le -8+2e\). Hence a constant gap requires
+\(e\ge4\), and an increase by one requires \(e\ge4.5\).
+All three bounds are sharp.
+
+| Allowance | Near common delays | Far common delays | Change of gap |
+|---:|---:|---:|---:|
+| 2.5 | 10, 13 | 22, 21.5 | −3.5 |
+| 4 | 10, 11 | 22, 23 | 0 |
+| 4.5 | 10, 10.5 | 22, 23.5 | +1 |
+
+Subtract each entry from the corresponding observed lag
+to get the required wait. [Lean](Latency.lean) checks the
+implications and examples over rational report units.
+The examples match the decision marks alone. They leave
+open which delays the full field records admit. An
+independent measurement of the waits could discriminate
+between them.
+
 ## 2b · What remains to measure?
 
 The decision marks and an independent electrical reading can
@@ -145,5 +195,6 @@ parsed outputs on the stated platform.
 p=model.candidate_laws.unison_spindle.registration
 python -B -m "$p.period" temp/native
 python -B -m "$p.repeat" temp/validation
+lean model/candidate_laws/unison_spindle/registration/Latency.lean
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison_spindle/registration/test_period.py
 ~~~

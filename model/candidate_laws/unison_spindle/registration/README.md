@@ -25,7 +25,9 @@ vary with the detector.
 The distant group needs more reports to decide each message
 on all fourteen cases and all six further cases with the
 calibrated reader. A shorter interval between its decisions
-on one electrical comparison fails to repeat.
+on one electrical comparison fails to repeat. Two readers
+can recover the same bits and find [opposite changes in the
+delay](PERIOD.md#can-the-reader-reverse-the-sign).
 
 **[Can receivers learn both angles without being given either rate?](BLIND.md)**
 After calibration on unit loads the two readers predict signs on
