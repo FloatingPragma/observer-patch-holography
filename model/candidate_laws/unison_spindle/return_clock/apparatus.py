@@ -14,6 +14,7 @@ from .. import law, trial_booking as booking
 
 PILOT = tuple(range(122093, 138093, 1000))
 FRESH = tuple(range(138093, 170093, 1000))
+REPEAT = tuple(range(170093, 202093, 1000))
 STRENGTH = 1/3
 
 
@@ -102,6 +103,11 @@ if __name__ == '__main__':
     parser.add_argument('root', type=Path)
     parser.add_argument('collider', type=Path)
     parser.add_argument('--loom', action='store_true')
-    parser.add_argument('--fresh', action='store_true')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--fresh', action='store_true')
+    group.add_argument('--repeat', action='store_true')
     args = parser.parse_args()
-    generate(args.root, args.collider, FRESH if args.fresh else PILOT, not args.loom)
+    if args.repeat and args.loom:
+        parser.error('the excess check uses Spindle only')
+    generate(args.root, args.collider, REPEAT if args.repeat else FRESH if args.fresh else PILOT,
+             not args.loom)

@@ -46,6 +46,14 @@ def compare(trips, readings, spindle):
     return dict(count), tests, blocks
 
 
+def upper_tail(p, observed):
+    """Conditional Poisson-binomial tail with each plus probability rounded up."""
+    law = np.ones(1)
+    for q in np.minimum(1., p+predict.MARGIN):
+        law = np.convolve(law, [1-q, q])
+    return float(law[observed:].sum())
+
+
 def summarize(rows):
     back, charge, plus, forecast, logs = map(np.array, zip(*rows, strict=True))
     out = {}
@@ -55,12 +63,13 @@ def summarize(rows):
         value = dict(zip(predict.CONTROLS, logs[keep].sum(0).tolist(), strict=True))
         out[key] = dict(signs=len(p), plus=int(plus[keep].sum()), expected=float(p.sum()),
                         sd=float(np.sqrt((p*(1-p)).sum())), log_tests=value)
+        out[key]['upper_tail'] = upper_tail(p, out[key]['plus'])
     return out
 
 
-def report(root, spindle, fresh, verify):
+def report(root, spindle, fresh, verify, *, repeat=False):
     book = json.loads((root/'manifest.json').read_bytes())
-    seeds = apparatus.FRESH if fresh else apparatus.PILOT
+    seeds = apparatus.REPEAT if repeat else apparatus.FRESH if fresh else apparatus.PILOT
     if list(book) != [f'L2-{s}' for s in seeds]:
         raise ValueError('different preparation list')
     all_tests, mobile, local, receipts = [], [], [], {}
@@ -92,7 +101,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('root', type=Path)
     parser.add_argument('--loom', action='store_true')
-    parser.add_argument('--fresh', action='store_true')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--fresh', action='store_true')
+    group.add_argument('--repeat', action='store_true')
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
-    print(json.dumps(report(args.root, not args.loom, args.fresh, args.verify), indent=2))
+    print(json.dumps(report(args.root, not args.loom, args.fresh, args.verify, repeat=args.repeat),
+                     indent=2))

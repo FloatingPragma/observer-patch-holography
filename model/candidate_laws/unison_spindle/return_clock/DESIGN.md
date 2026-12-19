@@ -53,3 +53,16 @@ law has not been found.
   risk 0.001. Keep disconnected allowed sets. The electronics give
   angular advances per local write. A clock conversion to proper time
   and an identification with a particular particle need separate tests.
+
+## Separate check after the fresh comparison
+
+The positive units on Spindle gave 306 plus signs against 270.71
+expected among 1,229. This was one of several inspected subgroups.
+Keep that discrepancy and ask one question on 32 different Spindle
+settlements, seeds 170093 through 201093 by thousands. Is there again
+an excess of plus signs on the positive journeys? Use the upper tail of
+the sum of the predicted independent Bernoulli signs, increasing each
+plus probability by the numerical allowance. Flag a repeat at 0.01.
+Keep every other decision fixed. Report these settlements separately,
+including the clock comparisons. Do not select or drop any preparation
+based on its signs.
