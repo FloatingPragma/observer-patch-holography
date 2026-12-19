@@ -2,10 +2,12 @@
 
 **A growing record alone gives too little information.** A
 late observer can compare the angular size and the redshift
-width of the same kind of acoustic feature. Under the
-[flat distance reading](GROWING_VIEW.md#distance-and-volume-from-the-galaxy-pattern)
+width of the same kind of acoustic feature. With a single
+ruler and [the distance readings below](#does-the-bend-require-a-flat-chart),
 these measurements require the radial distance per unit
-logarithmic redshift to bend down somewhere. Every constant
+logarithmic redshift to bend down somewhere. This holds for
+all three signs of constant spatial curvature before the
+first antipode in the spherical case. Every constant
 power of \(1+z\) fails this test. The result uses no cosmic age,
 absolute ruler length or fitted expansion history.
 
@@ -124,6 +126,89 @@ The test is retrospective. This allowance covers these two
 families under the compressed Gaussian model. It does not cover
 survey systematics or a wider search.
 
+## Does the bend require a flat chart?
+
+Keep the same radial reading. Allow transverse distance
+to differ from integrated radial distance
+\(\chi(u)=\int_0^u S(v)\,dv\). Compare these three maps,
+with any radius \(R>0\) in acoustic ruler units, as in the
+[survey distance convention](https://arxiv.org/html/2503.14738v2#S2).
+
+\[
+ M=\chi,\qquad M=R\sinh(\chi/R),\qquad M=R\sin(\chi/R).
+\]
+
+In the last case require \(0<\chi(b)<\pi R\). Assume \(S>0\).
+These maps specify how observers compare a transverse ruler
+with a radial one. They leave the time dependence free.
+
+Let \(L\) be the area under the same straight line from
+zero to \(a\), and \(U=(b-a)(S(a)+S(b))/2\) its area from
+\(a\) to \(b\). Put \(g_i=\chi(i)-M(i)\). If \(S''\ge-K\)
+for \(K\ge 0\), the corrected profile lies above the extended
+line on the first interval and below its chord on the second.
+Thus, with \(P=a^2(3b-a)/12,\ Q=(b-a)^3/12\),
+
+\[
+ A=L-M(a)\le g_a+KP,\qquad
+ J=M(b)-M(a)-U\le g_a-g_b+KQ .
+\]
+
+For convexity alone take \(K=0\). In the flat and hyperbolic
+cases \(g_a\le 0\), so \(A\le KP\).
+
+For the sphere suppose \(M(b)>(5/3)M(a)\). The nearer
+measurement must lie on the increasing part of the sine.
+The farther one can be on either side of its maximum.
+Then \(g_a=f(M(a))\), \(g_b\ge f(M(b))\), where
+\(f(x)=R\arcsin(x/R)-x\). The expansion of
+\(f'(x)=(1-x^2/R^2)^{-1/2}-1\) has positive coefficients
+starting at degree two. Integration makes \(f(x)/x^3\)
+nondecreasing up to the endpoint by continuity. Hence
+\(g_b\ge(5/3)^3g_a\). The [finite cancellation](SkyShape.lean)
+now gives, for \(k=(5/3)^3-1\),
+
+\[
+ kA+J\le K(kP+Q).
+\]
+
+The same calculation with power two applies whenever the
+nonnegative excess divided by squared transverse distance is
+nondecreasing. This last condition only has to hold between
+the two readings. The calculation requires no numerical
+value of the radius or chosen interpolating curve.
+
+### Joint check for an unknown spatial curvature
+
+For each pair whiten its four distance errors with the
+released covariance. A standard normal vector in four
+dimensions exceeds radius five with probability
+\((1+25/2)\exp(-25/2)\). The fifteen ellipsoids together
+miss their means with probability at most 0.000755 under
+the Gaussian model. Inside them every linear contrast is
+at least its measured value minus five standard errors.
+This covers all directions, including the choice of ratio,
+in this separate retrospective check. No independence
+between pairs is needed.
+
+Only the pair at 0.934 and 2.33 resolves the bend across
+all three maps. The lower bound on \(M(b)-(5/3)M(a)\)
+is 0.0488 rulers rounded down. The following numbers are
+lower bounds on the required \(K\) in ruler units per
+cubed unit of log redshift.
+
+| Distance rule | Contrast divided by allowance | Lower bound |
+|---|---|---:|
+| Flat or hyperbolic | \(A/P\) | 4.94 |
+| Spherical | \((kA+J)/(kP+Q)\) with \(k=98/27\) | 3.46 |
+| Quadratic growth of the excess or faster | Same with \(k=16/9\) | 0.17 |
+
+Thus a different constant curvature alone cannot restore a
+convex rate. The quadratic margin is small. The bounds use
+the survey covariance and fixed bin redshifts. They do
+not cover an evolving ruler, conjugate images, altered
+spectral calibration or a different radial observable.
+
 ## 2b · Consequence for a proposed clock
 
 Suppose observers identify repeated emissions, agree on a
@@ -131,7 +216,7 @@ spectral period in local ticks and reconstruct a common
 positive rate \(n(k)\) on comparable routes. Here \(k\)
 indexes the proposed signal path towards the receiver.
 It is an additional hypothesis that \(1+z=n(k_r)/n(k)\)
-and transverse distance is \(A(k_r-k)\) with constant
+and integrated radial distance is \(A(k_r-k)\) with constant
 \(A>0\). A repaired record or a growing list of origins
 by itself supplies neither relation. For \(n'>0\) these
 assumptions imply

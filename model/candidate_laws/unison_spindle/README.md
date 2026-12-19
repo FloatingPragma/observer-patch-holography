@@ -60,7 +60,8 @@ calibration. The comparison leaves changes of distance open.
 **What shape must a clock predict for the galaxy pattern?**
 The [paired acoustic distances](SKY_SHAPE.md) require a
 downward bend in radial distance per unit log redshift under
-the flat chart. No single power of the signal path count
+all three tested signs of constant spatial curvature.
+No single power of the signal path count
 works as a clock under the tested propagation assumptions.
 Two positive curves reproduce all six paired survey means
 with opposite slopes between bins. These are constraints

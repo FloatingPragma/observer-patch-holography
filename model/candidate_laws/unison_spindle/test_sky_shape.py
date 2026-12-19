@@ -1,4 +1,4 @@
-"""Audit the flat-chart test against the released rows and exact control curves."""
+"""Audit the distance tests against the released rows and exact control curves."""
 import json
 from itertools import combinations
 from pathlib import Path
@@ -63,6 +63,69 @@ def test_known_bends_and_convex_clocks():
     for p in (-1., -.5, .2, 1.):
         rows = evaluate(30*np.expm1(p*u)/p, 30*np.exp(p*u))
         assert all(r['contrast'] < 0 for r in rows)
+
+
+def test_curved_charts_on_all_fifteen_pairs():
+    from scipy.stats import chi2
+    z, data, cov, m, s = sky_shape.readings()
+    result = sky_shape.charts(z, data, cov, m, s)
+    saved = json.loads(Path(sky_shape.__file__).with_suffix('.json').read_bytes())['charts']
+    assert result['family_bound'] == pytest.approx(15*chi2.sf(25., 4))
+    assert saved['family_bound'] == pytest.approx(result['family_bound'])
+    assert saved['family_bound'] < .001
+    assert saved['radius'] == result['radius'] == 5
+    assert saved['ratio'] == result['ratio'] == 5/3
+    dm, dh = [1, 3, 5, 7, 9, 12], [2, 4, 6, 8, 10, 11]
+    for row, item, (i, j) in zip(result['pairs'], saved['pairs'],
+                                  combinations(range(6), 2), strict=True):
+        assert row['pair'] == item['pair'] == [z[i], z[j]]
+        loc = [dm[i], dm[j], dh[i], dh[j]]
+        matrix = np.linalg.cholesky(cov[np.ix_(loc, loc)])
+        a, b = np.log1p(z[[i, j]])
+
+        def worst(fn):
+            # Go to the extreme point on the covariance ellipse, then
+            # recompute the entire contrast from the four displaced readings.
+            gradient = np.array([fn(*col) for col in matrix.T])
+            return fn(*(data[loc]-5*matrix@(gradient/np.linalg.norm(gradient))))
+
+        def gap(k, ma, mb, x, y):
+            x, y = x*(1+z[i]), y*(1+z[j])
+            left = (b*x-a*y)/(b-a)
+            return k*(a*(left+x)/2-ma)+mb-ma-(b-a)*(x+y)/2
+
+        margin = worst(lambda ma, mb, x, y: mb-5*ma/3)
+        assert row['ratio_margin'] == pytest.approx(margin)
+        for label, k in [('quadratic', 16/9), ('spherical', 98/27)]:
+            if margin > 0:
+                # Calibrate the coefficient by feeding an exact quadratic radial profile.
+                factor = gap(k, -a**3/6, -b**3/6, -a*a/(2*(1+z[i])), -b*b/(2*(1+z[j])))
+                assert row[label] == pytest.approx(worst(lambda *v: gap(k, *v))/factor)
+            else:
+                assert row[label] is None
+        for key in ('ratio_margin', 'flat_or_open', 'quadratic', 'spherical'):
+            assert item[key] == pytest.approx(row[key])
+    found, = [r for r in result['pairs'] if r['flat_or_open'] > 0]
+    assert found['pair'] == [.934, 2.33]
+    assert found['flat_or_open'] > 4.94
+    assert found['spherical'] > 3.46
+    assert found['quadratic'] > .17
+
+
+def test_curvature_alone_cannot_force_a_bend():
+    z, _, cov, m, s = sky_shape.readings()
+    u = np.log1p(z)
+    # Allow a spherical distance to turn over, staying short of the antipode.
+    for k in (0., 1.5):
+        path = 20*u+u**2-k*u**3/6
+        slope = 20+2*u-k*u**2/2
+        for radius in (15., 25., 1000.):
+            for fn, key in ((np.sin, 'spherical'), (np.sinh, 'flat_or_open')):
+                transverse = radius*fn(path/radius)
+                data = m.T@transverse+s.T@(slope/(1+z)**2)
+                rows = sky_shape.charts(z, data, cov*1.e-12, m, s)['pairs']
+                assert any(row[key] is not None for row in rows)
+                assert all(row[key] is None or row[key] <= k+1.e-10 for row in rows)
 
 
 def test_same_observations_opposite_intermediate_changes():

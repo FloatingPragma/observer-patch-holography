@@ -54,6 +54,39 @@ def compare(z, data, cov, m, s):
     return out
 
 
+def charts(z, data, cov, m, s):
+    """Uniform contrasts within each four-reading ellipse, with no fitted radius."""
+    radius = 5.
+    ratio = 5/3
+
+    def lower(c):
+        return float(c@data-radius*np.sqrt(c@cov@c))
+
+    rows = []
+    for i, j in combinations(range(len(z)), 2):
+        a, b = np.log1p(z[[i, j]])
+        width = b-a
+        # Compare the extrapolated inner area and the interpolated outer area.
+        inner = a*s[i]+(a*a/(2*width))*(s[i]-s[j])-m[i]
+        outer = m[j]-m[i]-.5*width*(s[i]+s[j])
+        first = a*a*(3*b-a)/12
+        second = width**3/12
+        margin = lower(m[j]-ratio*m[i])
+        bend = float(lower(inner)/first)
+        row = dict(pair=[float(z[i]), float(z[j])], ratio_margin=margin,
+                   flat_or_open=bend)
+        # An inverse chart excess g satisfies g_b >= (1+k) g_a.
+        # An unresolved distance ratio supplies no such comparison here.
+        for power, label in ((2, 'quadratic'), (3, 'spherical')):
+            k = ratio**power-1
+            row[label] = (float(lower(k*inner+outer)/(k*first+second))
+                          if margin > 0 else None)
+        rows.append(row)
+    v = radius**2/2
+    return dict(radius=radius, ratio=ratio, pairs=rows,
+                family_bound=float(len(rows)*(1+v)*np.exp(-v)))
+
+
 def profiles(z, transverse, radial):
     """Two positive C² radial profiles consistent with exactly the same paired readings."""
     u = np.r_[0., np.log1p(z)]
@@ -82,6 +115,7 @@ def report():
     z, d, cov, m, s = readings()
     rows = compare(z, d, cov, m, s)
     return dict(pairs=rows, family_bound=float(2*len(rows)*ndtr(-4)),
+                charts=charts(z, d, cov, m, s),
                 profiles=profiles(z, m@d, s@d))
 
 

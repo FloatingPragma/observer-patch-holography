@@ -35,4 +35,20 @@ theorem allowance (p q m x y z e : Rat)
     (hp : (1-e)*p ≤ x) (hq : y ≤ (1+e)*q) (hm : z ≤ (1+e)*m) :
     p-q-m-e*(p+q+m) ≤ x-y-z := by grind
 
+/-- Upper area over the outer interval, corrected by the same quadratic
+    that gives the inner lower bound in correction. Multiply by twelve. -/
+theorem outer (a b x y k : K) :
+    3*(b-a)*(2*x+k*a^2 + (2*y+k*b^2)) - 2*k*(b^3-a^3) =
+    6*(b-a)*(x+y) + k*(b-a)^3 := by grind
+
+/-- Cancel the unknown excess of path length over transverse distance.
+    A and J are the inner and outer contrasts. E and F are the allowances
+    for the same lower bound on the second derivative of the radial rate. -/
+theorem eliminate (A J E F ga gb k : Rat)
+    (hk : 0 ≤ k) (hin : A ≤ ga+E) (hout : J ≤ ga-gb+F)
+    (hg : (1+k)*ga ≤ gb) :
+    k*A+J ≤ k*E+F := by
+  have := Rat.mul_le_mul_of_nonneg_left hin hk
+  grind
+
 end Spindle.SkyShape
