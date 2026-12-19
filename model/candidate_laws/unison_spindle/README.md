@@ -65,6 +65,12 @@ together, including the final readings. A proposed local
 drive could test those rates.
 
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
+· [Clock drift without an expansion law](clock_drift/README.md)
+· [Two hidden signals on the same loops](paired_signals/README.md)
+· [Reading a hand after a charged return with a different instrument](return_clock/README.md)
+· [How much can a clock turn during a pulse?](joint_port/README.md)
+· [What a late Loom owner can recover](clock_drift/LATE_SIGNS.md)
+· [Electric feedback as a separate experiment](electric_response/README.md)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
 · [Can one write carry both reports?](SPACING.md) · [A de Sitter sky](SHELL.md)
@@ -446,8 +452,8 @@ Spindle operations and checks a different legal service order
 on each pass. To generate in an empty records directory use
 `python -B -m "$p.law" --collider /path/to/large-defect-collider`.
 Run `node model/candidate_laws/unison_spindle/delivery.mjs /path/to/large-defect-collider`
-for the independent Collider deliveries. The Collider player
-retains Arc as its reference.
+for the independent Collider deliveries. The [standalone Collider](https://github.com/muellerberndt/large-defect-collider/blob/5e1371f8276a9b01989c3dbc855c178da660f31d/tools/unison.mjs)
+uses Spindle as its reference and Loom as its control.
 
 The separate NumPy run reproduced all 24 files byte for byte on
 the generation machine. Different floating point libraries can

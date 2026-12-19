@@ -45,7 +45,7 @@ class Loom(Weave):
         self.pending = self.read(versions.changes(codes))
 
 
-def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None):
+def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None):
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
     n = len(faces)
@@ -82,6 +82,10 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None):
     journal = []
     while flags[-1] == 3:
         lo, hi = central(electric) + np.sqrt(2/S)*rng.normal(size=(2, edge_count))
+        if experiment is not None and journal:
+            bias = experiment.bias(readings["close"][-1])
+            lo -= bias
+            hi += bias
         if np.any(lo == hi):
             raise ArithmeticError("unresolved comparator tie")
         winner = (lo[ind] > hi[ind]).astype(np.uint8)
@@ -99,6 +103,8 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None):
         loops, grad = mesh.evaluate(links)
         rate = channels(loops) + rng.normal(size=(len(area), 4))/np.sqrt(S)
         links, electric = mesh.step(links, electric, flux, grad)
+        if experiment is not None and not journal:
+            electric += experiment.pulse(mesh)
         close = central(electric) + rng.normal(size=edge_count)/np.sqrt(S)
         flag = stop_word()
         writes.repair(codes, lo, hi, rate, close, flag)

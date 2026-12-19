@@ -32,10 +32,11 @@ class Spindle(loom.Loom):
         return super().pulse(active, ask)
 
 
-def settle(level, seed, collider=None):
+def settle(level, seed, collider=None, *, experiment=None):
     """Use the LDC forward pass for publication and NumPy for independent replay."""
     def run(service):
-        return loom.simulate(level, seed, exchange=Spindle, hand_stream=638, collider=service)
+        return loom.simulate(level, seed, exchange=Spindle, hand_stream=638, collider=service,
+                             experiment=experiment)
 
     if collider is None:
         return run(None)

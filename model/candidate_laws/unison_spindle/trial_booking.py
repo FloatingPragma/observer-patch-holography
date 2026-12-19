@@ -4,7 +4,6 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import subprocess
-import tempfile
 
 import numpy as np
 
@@ -24,8 +23,8 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def forward(collider, seed, spindle):
-    if spindle:
+def forward(collider, seed, spindle, *, exchange=None):
+    if spindle and exchange is None:
         return law.settle(2, seed, collider)
     with subprocess.Popen(['node', law.HERE/'repair.mjs', collider],
                           stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True) as proc:
@@ -42,14 +41,15 @@ def forward(collider, seed, spindle):
             loads[:] = final
             return np.array(codes, np.uint8).reshape(len(loads), 3)
 
-        out = loom.simulate(2, seed, collider=repair)
+        out = loom.simulate(2, seed, collider=repair, exchange=exchange or loom.Loom,
+                            hand_stream=638 if spindle else 637)
         proc.stdin.close()
         if proc.wait():
             raise RuntimeError('Collider service failed')
         return out
 
 
-def settle(root, collider):
+def settle(root, collider, *, seeds=SEEDS):
     pin = subprocess.check_output(['git', '-C', collider, 'rev-parse', 'HEAD'], text=True).strip()
     if pin != KERNEL:
         raise ValueError('wrong Collider revision')
@@ -59,7 +59,7 @@ def settle(root, collider):
     for name in ('spindle', 'loom'):
         manifest = {}
         base = root/name
-        for seed in SEEDS:
+        for seed in seeds:
             key = f'L2-{seed}'
             log, tape, book = forward(collider, seed, name == 'spindle')
             versions.audit(log, tape, book)
@@ -71,7 +71,8 @@ def settle(root, collider):
                     np.testing.assert_array_equal(x[col], y[col], strict=True)
             folder = base/'records'/key
             folder.mkdir(parents=True)
-            (folder/'home.json').write_text(json.dumps(log, sort_keys=True, separators=(',', ':'))+'\n')
+            (folder/'home.json').write_text(json.dumps(log, sort_keys=True, separators=(',', ':'))+'\n',
+                                            newline='\n')
             np.savez_compressed(folder/'pass.npz', **tape)
             np.savez_compressed(folder/'versions.npz', **book)
             receipts = receive(folder)[3]
@@ -79,14 +80,9 @@ def settle(root, collider):
             manifest[key] = dict(writes=log['passes'], strict=log['strict_repairs'],
                                  files=files, receipts=receipts)
             print(name, key, log['passes'], log['strict_repairs'], flush=True)
-        (base/'manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
-        with tempfile.TemporaryDirectory() as tmp:
-            script = Path(tmp)/'receipts.mjs'
-            check = (law.HERE/'delivery.mjs').read_text().replace(
-                "fileURLToPath(new URL('.', import.meta.url))", 'resolve(process.argv[3])')
-            script.write_text(check)
-            subprocess.run(['node', script, collider, base], check=True)
-    for seed in SEEDS:
+        (base/'manifest.json').write_text(json.dumps(manifest, indent=2)+'\n', newline='\n')
+        subprocess.run(['node', law.HERE/'delivery.mjs', collider, base], check=True)
+    for seed in seeds:
         for f in FILES[:2]:
             if len({digest(root/name/'records'/f'L2-{seed}'/f) for name in ('spindle', 'loom')}) != 1:
                 raise ValueError('mismatched electric or load records')

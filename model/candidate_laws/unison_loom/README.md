@@ -11,6 +11,7 @@ field evolution.
 [Gauge forcing](GAUGE.md) · [Observable group](PERIOD.md) · [Whole-sphere test](SWEEP.md) · [Electric balance](BALANCE.md) · [Forecasts](RESULTS.md)
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
+· [Loom control for weak measurements between stations](return_clock/README.md)
 
 ## What can each observer see?
 
