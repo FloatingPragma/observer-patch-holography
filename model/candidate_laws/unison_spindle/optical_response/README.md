@@ -8,6 +8,11 @@ clock rates and even a supplied radar delay to two regular
 focus radial light. A transverse measurement inside the wall
 would distinguish them.
 
+The [stronger construction](null_convergence/README.md) checks
+every null direction. The [three-station comparison](../three_station/README.md)
+tests a real return and asks which interiors can include the
+moving source with its electric response.
+
 ## 1 · Where the measurements come from
 
 Use the [pinned unpulsed Spindle settlements](../outside_survey/REPLAY.md),

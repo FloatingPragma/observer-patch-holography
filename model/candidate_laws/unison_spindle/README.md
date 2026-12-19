@@ -1,5 +1,19 @@
 # Unison Spindle
 
+**Can the observer follow a particle?** On L3-1804 a vacancy
+returns to 494 via 506 and 500 within three active writes.
+[Twenty-four complete settlements](three_station/README.md)
+separate this route from two false returns. The vacancy's
+[281 moves](three_station/matter/TRACKS.md) predict electric
+readings that a stationary contribution misses. The [motion
+test](three_station/kinetics/README.md) finds no extra forward
+preference once the available contacts are included. The earlier
+electric reading [fails to predict the next transfer](three_station/FORCE.md).
+A [localized current](three_station/CURRENT.md) accounts for
+closed flux differences in a conditional 3+1D chart. The
+records leave inertial mass, three-dimensional motion and the
+source of gravity open.
+
 **Does the angular response show expansion?** In all four
 settled L3 histories the [two broad angular bands](optical_response/ANGULAR.md)
 respond more weakly late in the records. A direct radius
@@ -9,7 +23,8 @@ predict some withheld measurements. Both [regular interiors](optical_response/RA
 focus radial light and agree on the fitted sky, resting clocks
 and assumed radial delay. Their volumes change in opposite
 directions. A [relay deadline](optical_response/RELAY.md) could
-distinguish them. [Field signals,
+distinguish them. Even [focusing in every null direction](optical_response/null_convergence/README.md)
+leaves both trends possible. [Field signals,
 clock tests and replay](optical_response/README.md)
 
 **Does the apparent pull survive when the path stays open?**

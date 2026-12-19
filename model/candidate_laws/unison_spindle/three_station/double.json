@@ -1,0 +1,1779 @@
+{
+ "release": {
+  "receipts": [
+   {
+    "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+    "first": 0,
+    "last_receipt": 363,
+    "last_repair": 316,
+    "local_sha256": "97068a49829f021a918c2100c9fe8f1504cdcdee37a313d63cec29606bb65d1b",
+    "receiver": 0,
+    "seal": 364
+   },
+   {
+    "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+    "first": 0,
+    "last_receipt": 359,
+    "last_repair": 316,
+    "local_sha256": "5199a38cf0a0ed7dbbf6bfd25fd9907a70f196454edbed15308c428c11549d89",
+    "receiver": 1279,
+    "seal": 360
+   }
+  ],
+  "writes": 316,
+  "moments": {
+   "494": {
+    "label": 199,
+    "edge": 1722,
+    "low": 1.4223187648232412,
+    "high": -0.12108139630503265,
+    "hand": -1
+   },
+   "506": {
+    "label": 200,
+    "edge": 809,
+    "low": 3.3141308219088885,
+    "high": 0.7563016973451068,
+    "hand": -1
+   },
+   "500": {
+    "label": 201,
+    "edge": 135,
+    "low": -3.711780048814314,
+    "high": 2.2287632771919843,
+    "hand": -1
+   }
+  },
+  "contacts": [
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "path": [
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  "record": "df11f92e47053fc8f97e9c5b75e0596bcc09b9aae0fbf6b3986c8c7102e9f848"
+ },
+ "arms": {
+  "000": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "e5db3a83f2539519b756ee85a86972032cf20dbce535e3862356b35cb41501d5",
+     "local_sha256": "0a12794b766c5dc8d32dc0ddec5580baba1b81ee559459b2a99b1baf09a714b9"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "e5db3a83f2539519b756ee85a86972032cf20dbce535e3862356b35cb41501d5",
+     "local_sha256": "363d97d8bc7bc3debac6721bca676606e16f6029b5008a8840cb21bc83e0d5a0"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "e5db3a83f2539519b756ee85a86972032cf20dbce535e3862356b35cb41501d5",
+     "local_sha256": "51dfe4e2c1596cffad0ac2016cf9635edddf79a9c850944617fe2d0b5fc8fc6b"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "e5db3a83f2539519b756ee85a86972032cf20dbce535e3862356b35cb41501d5",
+     "local_sha256": "a2a7a4375ccc31856cf683aa076a6a78c3a16ae7ee58f4a5937d0d206f103c67"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "e5db3a83f2539519b756ee85a86972032cf20dbce535e3862356b35cb41501d5",
+     "local_sha256": "86a454e9d7241bc235d45683c538288632bcd3bcda0908ae49284eb0e473a17f"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     200,
+     323
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": 1.325465319265163,
+     "high": -0.21793484186311077,
+     "hand": -1
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": 2.8560188411042504,
+     "high": 0.2981897165404686,
+     "hand": 1
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": 1.4926542482906664,
+     "hand": -1
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   "record": "df11f92e47053fc8f97e9c5b75e0596bcc09b9aae0fbf6b3986c8c7102e9f848"
+  },
+  "001": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "545c40cbe665d8aa2f8a21ff44b0dfabaaa43e43318abb8b248ef1bcfafef68c",
+     "local_sha256": "584dcfaa60dbcf093afffe3feb23ac38b9532d0a8615b362d1eab1c7709ce63a"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "545c40cbe665d8aa2f8a21ff44b0dfabaaa43e43318abb8b248ef1bcfafef68c",
+     "local_sha256": "69ceb667c4544800aadfb4c9709c6ad144b53d24f9dce3801bee4ea66d8664db"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "545c40cbe665d8aa2f8a21ff44b0dfabaaa43e43318abb8b248ef1bcfafef68c",
+     "local_sha256": "d6d1d0a3cc20d51e060ed0418b32daa881c1a3cc0472529765e22f949a41b105"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "545c40cbe665d8aa2f8a21ff44b0dfabaaa43e43318abb8b248ef1bcfafef68c",
+     "local_sha256": "6c2c0e0df14ab20d52416af35b974cb4c22d4d03004d9ebb33449406084c5aa2"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "545c40cbe665d8aa2f8a21ff44b0dfabaaa43e43318abb8b248ef1bcfafef68c",
+     "local_sha256": "b68e3257b2ca419db63eec7eb766a0c9b876a25ca5f786cfd431be8ba4e27623"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     201,
+     135
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": 1.325465319265163,
+     "high": -0.21793484186311077,
+     "hand": -1
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": 2.8560188411042504,
+     "high": 0.2981897165404686,
+     "hand": 1
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": -5.02656670665762,
+     "hand": -1
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "e5fce77d83ba0e525c9cb0c392e9cf88d4c7f9993059bdc4be786e6a74d7cba2"
+  },
+  "010": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "3fdd2f48b07aa0f664698f005841b395d877c665b5fb8a689692742b6a5fee45",
+     "local_sha256": "9bb115903c3fe9e5b3dd984402e16e55ac297b5dd69273d61bd0f12195db9b7c"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "3fdd2f48b07aa0f664698f005841b395d877c665b5fb8a689692742b6a5fee45",
+     "local_sha256": "07c8280800ec975cb3298c393a5868a1bc7fc9a3051bbfe2184c35fd842c96cf"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "3fdd2f48b07aa0f664698f005841b395d877c665b5fb8a689692742b6a5fee45",
+     "local_sha256": "573305db8e105d12ad3e419313440043898a1232e96e608df92645f18db6e7b5"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "3fdd2f48b07aa0f664698f005841b395d877c665b5fb8a689692742b6a5fee45",
+     "local_sha256": "be51e9f6726bbc52d0c71103ff3cae8751135cc698023685061ac6ccd0dbad11"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "3fdd2f48b07aa0f664698f005841b395d877c665b5fb8a689692742b6a5fee45",
+     "local_sha256": "2b7108d7a975ca3a23d5c3f38afe3348a30e6e20d3645fdea662110eee559405"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     200,
+     809
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": 1.325465319265163,
+     "high": -0.21793484186311077,
+     "hand": -1
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": -1.023414086194882,
+     "high": 0.2981897165404686,
+     "hand": 1
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": 1.4926542482906664,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "200279a98ccce0d9f67edf2bd990ce36a7ba79eff7a6ba8ff13714fd9398ca7f"
+  },
+  "011": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "a2543039a1a7e504e2be688d017cc09f60ed8021f91513d004cff4903d3fccff",
+     "local_sha256": "38045d8e07526f34e5c48b6fe92dfb3db299a4832961b1ece7f8bdb7d8440a60"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "a2543039a1a7e504e2be688d017cc09f60ed8021f91513d004cff4903d3fccff",
+     "local_sha256": "93ab5c6c88d52fe2b392128edfaeb904e35d2d404d1d25e6d5fa4353fc3a1d29"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "a2543039a1a7e504e2be688d017cc09f60ed8021f91513d004cff4903d3fccff",
+     "local_sha256": "57b73a63e125853ae10772d771172acf087a08b60bf0a46eb0c98335e443bd58"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "a2543039a1a7e504e2be688d017cc09f60ed8021f91513d004cff4903d3fccff",
+     "local_sha256": "6955e3dd95abe5de5791bf39831eb6e0b4a791ffcf7ef7a3bd1fc3c6bbbddba8"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "a2543039a1a7e504e2be688d017cc09f60ed8021f91513d004cff4903d3fccff",
+     "local_sha256": "516639f9ab19b5af1c4f7b290f274fa0acde3cda6af4c732bcc9353c46a9dd21"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     200,
+     809
+    ],
+    [
+     201,
+     135
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": 1.325465319265163,
+     "high": -0.21793484186311077,
+     "hand": -1
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": -1.023414086194882,
+     "high": 0.2981897165404686,
+     "hand": 1
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": -5.02656670665762,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "200279a98ccce0d9f67edf2bd990ce36a7ba79eff7a6ba8ff13714fd9398ca7f"
+  },
+  "100": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "9897892b8971567827eaab0d0de981470c2e4df2b963173265f31abeaa71acae",
+     "local_sha256": "0e8287aa7bf7d9536b7ad06717d235860c196e46558b0b2c0b9f23eaec4b939d"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "9897892b8971567827eaab0d0de981470c2e4df2b963173265f31abeaa71acae",
+     "local_sha256": "06e7eac6ece757d2a5c8889d6fdf88e29c6e38a3929ad0b49ea8c77388cd84f4"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "9897892b8971567827eaab0d0de981470c2e4df2b963173265f31abeaa71acae",
+     "local_sha256": "156764f39ec73e3f1b5268a65474b1710262918f1a2f58836a9d0e76afd85f0e"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "9897892b8971567827eaab0d0de981470c2e4df2b963173265f31abeaa71acae",
+     "local_sha256": "d59073aa420c5db723f018a9eb0d86e72bc203b5f4d05a490654c8cf3d8651bc"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "9897892b8971567827eaab0d0de981470c2e4df2b963173265f31abeaa71acae",
+     "local_sha256": "8f0d504f6bbe8cd06b86050c1b9868f80eea86dc888295f096923e1eacfb20c2"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     199,
+     1722
+    ],
+    [
+     200,
+     323
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": -1.983479605981708,
+     "high": -0.21793484186311077,
+     "hand": 0
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": 2.8560188411042504,
+     "high": 0.2981897165404686,
+     "hand": 0
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": 1.4926542482906664,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "e1d8be07b3a574960f4186cacede659b095495dba414cec68b712edf8b3c3b20"
+  },
+  "101": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "46e720056a44a6036725c1af70dbb7e50cb1783dc3ad6a9b1b84c300bb09231c",
+     "local_sha256": "e336d21a0c889c908c93d3fa155c162a68c6d822713b5d872cd032ccd5c71990"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "46e720056a44a6036725c1af70dbb7e50cb1783dc3ad6a9b1b84c300bb09231c",
+     "local_sha256": "733cee57d00cce7deac49628fe9a7943c7934b8ab1dd36df4b68057f4d249ab4"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "46e720056a44a6036725c1af70dbb7e50cb1783dc3ad6a9b1b84c300bb09231c",
+     "local_sha256": "df01cea404a9665385ad60dd9fed7b447e91b2ca42b70f65179b49507fb0d4b4"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "46e720056a44a6036725c1af70dbb7e50cb1783dc3ad6a9b1b84c300bb09231c",
+     "local_sha256": "cedd80f15d2fa8208324bf7460945417b9122b4bdc37288537e3e70ec26ee750"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "46e720056a44a6036725c1af70dbb7e50cb1783dc3ad6a9b1b84c300bb09231c",
+     "local_sha256": "18775725404f6f0751d2b0f4e59b90457fb2fe5c17a9a83babcf4d41037df32e"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     199,
+     1722
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     201,
+     135
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": -1.983479605981708,
+     "high": -0.21793484186311077,
+     "hand": 0
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": 2.8560188411042504,
+     "high": 0.2981897165404686,
+     "hand": 0
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": -5.02656670665762,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "e1d8be07b3a574960f4186cacede659b095495dba414cec68b712edf8b3c3b20"
+  },
+  "110": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "0d228ab5c9df7d338d3450df4ec4a773c21b53c64515629df1bf87217c58d7ff",
+     "local_sha256": "db8c4de701f54259aebccb6a519b5aab10d6ad23b722543d7a90674bd1518487"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "0d228ab5c9df7d338d3450df4ec4a773c21b53c64515629df1bf87217c58d7ff",
+     "local_sha256": "52c42e2d99588cd7517fd9cad2913cde6c909f37b5508430899c81c8510d4e4d"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "0d228ab5c9df7d338d3450df4ec4a773c21b53c64515629df1bf87217c58d7ff",
+     "local_sha256": "ec17e8a82c562ba8cf0629c0b13b460bcd12adba5a51f0c9ebc2c75192bd61cb"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "0d228ab5c9df7d338d3450df4ec4a773c21b53c64515629df1bf87217c58d7ff",
+     "local_sha256": "227f0b9ba8e6e44879265989c4ada2b2f9b1ee977a1db66133dd356995c607ab"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "0d228ab5c9df7d338d3450df4ec4a773c21b53c64515629df1bf87217c58d7ff",
+     "local_sha256": "b35da502f52fd1ede282257af8b23e7858687f8fbe86ddd274353984167d968c"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     199,
+     1722
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     200,
+     809
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": -1.983479605981708,
+     "high": -0.21793484186311077,
+     "hand": 0
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": -1.023414086194882,
+     "high": 0.2981897165404686,
+     "hand": 0
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": 1.4926542482906664,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "e1d8be07b3a574960f4186cacede659b095495dba414cec68b712edf8b3c3b20"
+  },
+  "111": {
+   "receipts": [
+    {
+     "receiver": 494,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 360,
+     "seal": 361,
+     "active_sha256": "e572d60a1436a71638e75401a2e065e47bea7c54a7fb908399226aee5961fd39",
+     "local_sha256": "a42e66c1ea4445edd050ef2791c6daf1ada7a13a591d98644c15dbe0af8d1679"
+    },
+    {
+     "receiver": 506,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "e572d60a1436a71638e75401a2e065e47bea7c54a7fb908399226aee5961fd39",
+     "local_sha256": "47dd1dc7fb3c6def2828d15e6c391f263dc83f2addac6f225a01905b822ab8a4"
+    },
+    {
+     "receiver": 500,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 357,
+     "seal": 358,
+     "active_sha256": "e572d60a1436a71638e75401a2e065e47bea7c54a7fb908399226aee5961fd39",
+     "local_sha256": "f2755be2fb09c533a314c07d84a773e0e4c690e0b922319d83b82edfaea210dd"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 363,
+     "seal": 364,
+     "active_sha256": "e572d60a1436a71638e75401a2e065e47bea7c54a7fb908399226aee5961fd39",
+     "local_sha256": "e8466af95a00e95d0abe9ab318e2daf4383f0b61b62a939a757809bac84df866"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 316,
+     "last_receipt": 359,
+     "seal": 360,
+     "active_sha256": "e572d60a1436a71638e75401a2e065e47bea7c54a7fb908399226aee5961fd39",
+     "local_sha256": "20dcf89c9e25906b7d6060ad5a68b6cd1eaa361a522a713791dc4f67baa9374e"
+    }
+   ],
+   "flips": [
+    [
+     199,
+     323
+    ],
+    [
+     199,
+     1722
+    ],
+    [
+     200,
+     323
+    ],
+    [
+     200,
+     809
+    ],
+    [
+     201,
+     135
+    ]
+   ],
+   "writes": 316,
+   "moments": {
+    "494": {
+     "label": 199,
+     "edge": 1722,
+     "low": -1.983479605981708,
+     "high": -0.21793484186311077,
+     "hand": 0
+    },
+    "506": {
+     "label": 200,
+     "edge": 809,
+     "low": -1.023414086194882,
+     "high": 0.2981897165404686,
+     "hand": 0
+    },
+    "500": {
+     "label": 201,
+     "edge": 135,
+     "low": -4.447889077715632,
+     "high": -5.02656670665762,
+     "hand": 0
+    }
+   },
+   "contacts": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "record": "e1d8be07b3a574960f4186cacede659b095495dba414cec68b712edf8b3c3b20"
+  }
+ }
+}

@@ -1,0 +1,990 @@
+[
+ {
+  "left": [
+   "settlements",
+   "000"
+  ],
+  "right": [
+   "settlements",
+   "100"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 4,
+  "max_word": 4,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "000"
+  ],
+  "right": [
+   "settlements",
+   "010"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "000"
+  ],
+  "right": [
+   "settlements",
+   "001"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 116,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "001"
+  ],
+  "right": [
+   "settlements",
+   "101"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 23,
+  "max_word": 23,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "001"
+  ],
+  "right": [
+   "settlements",
+   "011"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "010"
+  ],
+  "right": [
+   "settlements",
+   "110"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "010"
+  ],
+  "right": [
+   "settlements",
+   "011"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "011"
+  ],
+  "right": [
+   "settlements",
+   "111"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "settlements",
+   "100"
+  ],
+  "right": [
+   "settlements",
+   "110"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "100"
+  ],
+  "right": [
+   "settlements",
+   "101"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "101"
+  ],
+  "right": [
+   "settlements",
+   "111"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "110"
+  ],
+  "right": [
+   "settlements",
+   "111"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "000"
+  ],
+  "right": [
+   "bypass",
+   "100"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 4,
+  "max_word": 4,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "000"
+  ],
+  "right": [
+   "bypass",
+   "010"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "000"
+  ],
+  "right": [
+   "bypass",
+   "001"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 116,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "001"
+  ],
+  "right": [
+   "bypass",
+   "101"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 23,
+  "max_word": 23,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "001"
+  ],
+  "right": [
+   "bypass",
+   "011"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "010"
+  ],
+  "right": [
+   "bypass",
+   "110"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "010"
+  ],
+  "right": [
+   "bypass",
+   "011"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "011"
+  ],
+  "right": [
+   "bypass",
+   "111"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "100"
+  ],
+  "right": [
+   "bypass",
+   "110"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "100"
+  ],
+  "right": [
+   "bypass",
+   "101"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "101"
+  ],
+  "right": [
+   "bypass",
+   "111"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "110"
+  ],
+  "right": [
+   "bypass",
+   "111"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "000"
+  ],
+  "right": [
+   "double",
+   "100"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 19,
+  "max_word": 20,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "000"
+  ],
+  "right": [
+   "double",
+   "010"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "000"
+  ],
+  "right": [
+   "double",
+   "001"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 116,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "001"
+  ],
+  "right": [
+   "double",
+   "101"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 23,
+  "max_word": 23,
+  "distinct_closes": 86,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "001"
+  ],
+  "right": [
+   "double",
+   "011"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 1,
+  "max_holder": 28,
+  "max_word": 28,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "010"
+  ],
+  "right": [
+   "double",
+   "110"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "010"
+  ],
+  "right": [
+   "double",
+   "011"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "011"
+  ],
+  "right": [
+   "double",
+   "111"
+  ],
+  "opening": [
+   199,
+   1722
+  ],
+  "different": 1,
+  "max_holder": 31,
+  "max_word": 31,
+  "distinct_closes": 118,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "double",
+   "100"
+  ],
+  "right": [
+   "double",
+   "110"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "100"
+  ],
+  "right": [
+   "double",
+   "101"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "101"
+  ],
+  "right": [
+   "double",
+   "111"
+  ],
+  "opening": [
+   200,
+   809
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "double",
+   "110"
+  ],
+  "right": [
+   "double",
+   "111"
+  ],
+  "opening": [
+   201,
+   135
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "000"
+  ],
+  "right": [
+   "bypass",
+   "000"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "001"
+  ],
+  "right": [
+   "bypass",
+   "001"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "010"
+  ],
+  "right": [
+   "bypass",
+   "010"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "011"
+  ],
+  "right": [
+   "bypass",
+   "011"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "100"
+  ],
+  "right": [
+   "bypass",
+   "100"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 1,
+  "max_holder": 1,
+  "max_word": 2,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "101"
+  ],
+  "right": [
+   "bypass",
+   "101"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 1,
+  "max_holder": 1,
+  "max_word": 2,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "110"
+  ],
+  "right": [
+   "bypass",
+   "110"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 1,
+  "max_holder": 1,
+  "max_word": 2,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "settlements",
+   "111"
+  ],
+  "right": [
+   "bypass",
+   "111"
+  ],
+  "opening": [
+   199,
+   323
+  ],
+  "different": 1,
+  "max_holder": 1,
+  "max_word": 2,
+  "distinct_closes": 2,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "000"
+  ],
+  "right": [
+   "double",
+   "000"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "001"
+  ],
+  "right": [
+   "double",
+   "001"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "010"
+  ],
+  "right": [
+   "double",
+   "010"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "011"
+  ],
+  "right": [
+   "double",
+   "011"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 0,
+  "max_holder": null,
+  "max_word": null,
+  "distinct_closes": 0,
+  "through_stop": false
+ },
+ {
+  "left": [
+   "bypass",
+   "100"
+  ],
+  "right": [
+   "double",
+   "100"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "101"
+  ],
+  "right": [
+   "double",
+   "101"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "110"
+  ],
+  "right": [
+   "double",
+   "110"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 117,
+  "through_stop": true
+ },
+ {
+  "left": [
+   "bypass",
+   "111"
+  ],
+  "right": [
+   "double",
+   "111"
+  ],
+  "opening": [
+   200,
+   323
+  ],
+  "different": 1,
+  "max_holder": 20,
+  "max_word": 21,
+  "distinct_closes": 117,
+  "through_stop": true
+ }
+]

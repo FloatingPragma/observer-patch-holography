@@ -1,0 +1,314 @@
+{
+ "radii": [
+  0.125,
+  0.0625,
+  0.03125,
+  0.015625
+ ],
+ "cases": {
+  "L3-1804": {
+   "receipts": [
+    {
+     "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+     "first": 0,
+     "last_receipt": 363,
+     "last_repair": 316,
+     "local_sha256": "97068a49829f021a918c2100c9fe8f1504cdcdee37a313d63cec29606bb65d1b",
+     "receiver": 0,
+     "seal": 364
+    },
+    {
+     "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+     "first": 0,
+     "last_receipt": 359,
+     "last_repair": 316,
+     "local_sha256": "5199a38cf0a0ed7dbbf6bfd25fd9907a70f196454edbed15308c428c11549d89",
+     "receiver": 1279,
+     "seal": 360
+    }
+   ],
+   "min_chord": 0.06904078511172188,
+   "writes": 316,
+   "contacts": 606720,
+   "layers": 13,
+   "initial": 382,
+   "moves": 14083,
+   "annihilations": 184,
+   "survivors": 14,
+   "moving_signs": 22086,
+   "active_signs": 22288,
+   "peak": [
+    0.15396295301825771,
+    0.07698147650912886,
+    0.03849073825456443,
+    0.019245369127282214
+   ],
+   "total_variation": [
+    0.11841762237374226,
+    0.029488967710457635,
+    0.007365098177101387,
+    0.0018408291565520092
+   ],
+   "transfer": {
+    "dynamic": {
+     "measured": 0.6206023601912115,
+     "prediction": 0.588655097683067,
+     "sigma": 0.01814673379129221,
+     "lower": 0.5298686912347504,
+     "weight": 15875.417721518988
+    },
+    "dof": 404164,
+    "residual": 403308.93249963195,
+    "tail": 0.8291945082579151,
+    "vs_none": 24822.422155492648,
+    "vs_delayed": 1247.2610826805176,
+    "gain": 0.9961471162648552,
+    "error": 0.004470778533920769
+   },
+   "next_opening": {
+    "dynamic": {
+     "measured": 0.59138783094389,
+     "prediction": 0.5888115681665482,
+     "sigma": 0.018165022351514373,
+     "lower": 0.5005627191863181,
+     "weight": 15847.320634920632
+    },
+    "dof": 402885,
+    "residual": 402750.8915462479,
+    "tail": 0.5590945138214723,
+    "vs_none": 24612.923724058724,
+    "vs_delayed": 1177.5289414632134,
+    "gain": 0.993650143578355,
+    "error": 0.004478453104567213
+   }
+  },
+  "L3-2804": {
+   "receipts": [
+    {
+     "active_sha256": "8ddbedfbbce1812f038f0a732ca553073448d3bb7ef8e2ae15eabc5e2e7cd149",
+     "first": 0,
+     "last_receipt": 159,
+     "last_repair": 112,
+     "local_sha256": "84da04c56d5be09175ede00129e8718b1b5e5b8ed2c6b06bd260f1f4551a03cd",
+     "receiver": 0,
+     "seal": 160
+    },
+    {
+     "active_sha256": "8ddbedfbbce1812f038f0a732ca553073448d3bb7ef8e2ae15eabc5e2e7cd149",
+     "first": 0,
+     "last_receipt": 155,
+     "last_repair": 112,
+     "local_sha256": "ebe44a17e736315205b23a3f696ce306b453a87963cf209117810fb051219fd4",
+     "receiver": 1279,
+     "seal": 156
+    }
+   ],
+   "min_chord": 0.06904078511172188,
+   "writes": 112,
+   "contacts": 215040,
+   "layers": 13,
+   "initial": 365,
+   "moves": 7439,
+   "annihilations": 169,
+   "survivors": 27,
+   "moving_signs": 11692,
+   "active_signs": 11874,
+   "peak": [
+    0.15396295301825771,
+    0.07698147650912886,
+    0.03849073825456443,
+    0.019245369127282214
+   ],
+   "total_variation": [
+    0.08553221618573488,
+    0.021299827548746535,
+    0.005319806456448244,
+    0.0013296305021304159
+   ],
+   "transfer": {
+    "dynamic": {
+     "measured": 0.5833650365071074,
+     "prediction": 0.5830036754551828,
+     "sigma": 0.02496858201736393,
+     "lower": 0.4585221264202877,
+     "weight": 8405.17857142857
+    },
+    "dof": 143248,
+    "residual": 143176.88977218204,
+    "tail": 0.5523614655931475,
+    "vs_none": 6597.453457343829,
+    "vs_delayed": 602.4943974154012,
+    "gain": 0.9968958175194764,
+    "error": 0.00867849670775622
+   },
+   "next_opening": {
+    "dynamic": {
+     "measured": 0.6039919792868382,
+     "prediction": 0.5831177343130154,
+     "sigma": 0.025041507728347928,
+     "lower": 0.4787844406450986,
+     "weight": 8357.189189189188
+    },
+    "dof": 141969,
+    "residual": 142282.03194307518,
+    "tail": 0.27817293116353736,
+    "vs_none": 6432.740283678955,
+    "vs_delayed": 664.5391122121655,
+    "gain": 0.9892500637156593,
+    "error": 0.008721023097199394
+   }
+  },
+  "L3-3804": {
+   "receipts": [
+    {
+     "active_sha256": "243ad5363010fb39de83cfbccccdf6617b51b1523b10de2ffe54037e4b8054e4",
+     "first": 0,
+     "last_receipt": 306,
+     "last_repair": 259,
+     "local_sha256": "62448113cb1ae4e6c317626e6139fae9dd85a51bcb7a6431cc704dfc1ced34b5",
+     "receiver": 0,
+     "seal": 307
+    },
+    {
+     "active_sha256": "243ad5363010fb39de83cfbccccdf6617b51b1523b10de2ffe54037e4b8054e4",
+     "first": 0,
+     "last_receipt": 302,
+     "last_repair": 259,
+     "local_sha256": "30da618ae7eca45eebed971803b69043506582a554abaf0daabf0d6d1ddce60e",
+     "receiver": 1279,
+     "seal": 303
+    }
+   ],
+   "min_chord": 0.06904078511172188,
+   "writes": 259,
+   "contacts": 497280,
+   "layers": 16,
+   "initial": 364,
+   "moves": 10984,
+   "annihilations": 175,
+   "survivors": 14,
+   "moving_signs": 17300,
+   "active_signs": 17501,
+   "peak": [
+    0.18949286525324027,
+    0.09474643262662014,
+    0.04737321631331007,
+    0.023686608156655034
+   ],
+   "total_variation": [
+    0.12788927695428498,
+    0.0317831261049172,
+    0.00793413357575649,
+    0.001982808102109374
+   ],
+   "transfer": {
+    "dynamic": {
+     "measured": 0.6175228603793596,
+     "prediction": 0.6157966796646304,
+     "sigma": 0.021628698086553926,
+     "lower": 0.5093793699465899,
+     "weight": 11804.640926640925
+    },
+    "dof": 331261,
+    "residual": 331493.3625271662,
+    "tail": 0.3873525656407439,
+    "vs_none": 14489.399700407434,
+    "vs_delayed": 901.3824077230238,
+    "gain": 0.9989675181998594,
+    "error": 0.005868281530955309
+   },
+   "next_opening": {
+    "dynamic": {
+     "measured": 0.5903996280824044,
+     "prediction": 0.6160721220746154,
+     "sigma": 0.021658943607969293,
+     "lower": 0.48210491004255795,
+     "weight": 11776.759689922485
+    },
+    "dof": 329982,
+    "residual": 329922.0106505492,
+    "tail": 0.529107934298657,
+    "vs_none": 14340.142315979232,
+    "vs_delayed": 877.5183114817191,
+    "gain": 0.995882435314549,
+    "error": 0.0058804780331642055
+   }
+  },
+  "L3-41004": {
+   "receipts": [
+    {
+     "active_sha256": "90e4e992e6d6e7689e5d087d33ca05de9c98bbce2edab8459cfbd7f395b49315",
+     "first": 0,
+     "last_receipt": 319,
+     "last_repair": 272,
+     "local_sha256": "f59745510697dcda7a8bd143da78350c519f77e995d2b046de80e0456129e8a1",
+     "receiver": 0,
+     "seal": 320
+    },
+    {
+     "active_sha256": "90e4e992e6d6e7689e5d087d33ca05de9c98bbce2edab8459cfbd7f395b49315",
+     "first": 0,
+     "last_receipt": 315,
+     "last_repair": 272,
+     "local_sha256": "9a55e5c63117e8cedb6242955ee283761d951ce5e00e2807ef41543e0e6042f7",
+     "receiver": 1279,
+     "seal": 316
+    }
+   ],
+   "min_chord": 0.06904078511172188,
+   "writes": 272,
+   "contacts": 522240,
+   "layers": 13,
+   "initial": 352,
+   "moves": 10758,
+   "annihilations": 169,
+   "survivors": 14,
+   "moving_signs": 17000,
+   "active_signs": 17183,
+   "peak": [
+    0.15396295301825771,
+    0.07698147650912886,
+    0.03849073825456443,
+    0.019245369127282214
+   ],
+   "total_variation": [
+    0.10242527952819316,
+    0.025506750156873204,
+    0.006370525626270122,
+    0.0015922472307088134
+   ],
+   "transfer": {
+    "dynamic": {
+     "measured": 0.5348316631735389,
+     "prediction": 0.5997851270781439,
+     "sigma": 0.021110922195649754,
+     "lower": 0.42927705219529017,
+     "weight": 12031.735294117647
+    },
+    "dof": 347888,
+    "residual": 347470.30774534424,
+    "tail": 0.6915160051970547,
+    "vs_none": 16599.33231411164,
+    "vs_delayed": 807.6319169022026,
+    "gain": 0.9984064311015961,
+    "error": 0.005479570375121544
+   },
+   "next_opening": {
+    "dynamic": {
+     "measured": 0.5811133850940421,
+     "prediction": 0.6000177066560426,
+     "sigma": 0.02113955696042474,
+     "lower": 0.47541560029191837,
+     "weight": 12003.741697416974
+    },
+    "dof": 346609,
+    "residual": 345455.83729046304,
+    "tail": 0.9170894196748627,
+    "vs_none": 16583.300456866535,
+    "vs_delayed": 880.810860030062,
+    "gain": 0.9999287997052618,
+    "error": 0.005490584672803614
+   }
+  }
+ }
+}
