@@ -24,31 +24,43 @@ METERS = ('ring', 'electric')
 TESTS = ('far_sum', 'far_difference', 'until_return', 'early', 'near')
 
 
-def audit(info, tape, available, launch):
-    """Change one comparator, then rebuild both legal orders and the selection."""
+def reverse(info, tape, grid, words, changes):
+    """Check both orders of disjoint reversals and return the alternative selection inputs."""
     visits, order, index, _, _ = appointments(info)
-    t, e = launch.t, launch.e
-    codes = sphere._codes(info).reshape(len(visits), -1, 3)
-    changed = codes.copy()
     lo, hi = tape['lo'].copy(), tape['hi'].copy()
-    lo[t, e], hi[t, e] = hi[t, e], lo[t, e]
-    bits = (lo > hi).astype(np.uint8)
-    for rev in (False, True):
-        layers = sphere._layers(order, visits, rev)
-        loads = codes[:, t, 0]//27
-        for k in (t, t+1):
-            step = sphere._pass(loads, layers, bits[k, index])
-            flags = int((loads == 0).any())+2*int((loads == 2).any())
-            if flags != info['stop_flags'][k+1]:
-                raise ValueError('changed settlement')
-            if rev:
-                np.testing.assert_array_equal(changed[:, k], step)
-            changed[:, k] = step
-        np.testing.assert_array_equal(loads, codes[:, t+1, 2]//3 % 3)
+    expected = mirror.gains(grid, words)
+    changed = words.copy()
+    orders = [sphere._layers(order, visits, rev) for rev in (False, True)]
+    for t, ids in changes:
+        bits = (lo[t, ids] > hi[t, ids]).astype(int)
+        lo[t, ids], hi[t, ids] = hi[t, ids], lo[t, ids]
+        expected[t:t+2, ids] += np.array([1, -1])[:, None]*(1-2*bits)
+        for rev, layers in enumerate(orders):
+            loads = words[:, t, 0]//27
+            for k in (t, t+1):
+                winners = (lo[k, index] > hi[k, index]).astype(np.uint8)
+                step = sphere._pass(loads, layers, winners)
+                flags = int((loads == 0).any())+2*int((loads == 2).any())
+                if flags != info['stop_flags'][k+1]:
+                    raise ValueError('stop changed')
+                if rev:
+                    np.testing.assert_array_equal(changed[:, k], step)
+                changed[:, k] = step
+            np.testing.assert_array_equal(loads, words[:, t+1, 2]//3 % 3)
+    np.testing.assert_array_equal(mirror.gains(grid, changed), expected)
     raw = changed.tobytes()
     other = dict(info, records=base64.b64encode(zlib.compress(raw)).decode(),
                  records_sha256=sha256(raw).hexdigest())
-    alt = mirror.select(other, dict(lo=lo, hi=hi), available)
+    return other, dict(lo=lo, hi=hi), changed
+
+
+def audit(info, tape, available, launch):
+    """Change one comparator, then rebuild both legal orders and the selection."""
+    t, e = launch.t, launch.e
+    grid = reader.layout(info)
+    words = sphere._codes(info).reshape(grid.n, -1, 3)
+    other, comparison, _ = reverse(info, tape, grid, words, [(t, [e])])
+    alt = mirror.select(other, comparison, available)
     if alt is None or (alt.t, alt.e) != (t, e):
         raise ValueError('selection reveals answer')
     np.testing.assert_array_equal(launch.ledger, alt.ledger)
@@ -106,6 +118,18 @@ def run(root, pins):
                 results=summarize(records), records=records)
 
 
+def save(path, results):
+    with path.open('x', encoding='utf8', newline='\n') as out:
+        # Keep each settlement on a single line for review.
+        rows = results['records']
+        header = {k:v for k, v in results.items() if k != 'records'}
+        out.write(json.dumps(header, allow_nan=False, indent=2)[:-2])
+        out.write(',\n  "records": {\n')
+        out.write(',\n'.join(f'    "{k}": {json.dumps(v, allow_nan=False)}'
+                             for k, v in rows.items()))
+        out.write('\n  }\n}\n')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('root', type=Path)
@@ -120,15 +144,7 @@ if __name__ == '__main__':
         pins = json.loads(RECEIPT.read_bytes())['manifests']
     results = run(args.root, pins)
     if args.register:
-        with RECEIPT.open('x', encoding='utf8', newline='\n') as out:
-            # Keep each settlement on a single line for review.
-            rows = results['records']
-            header = {k:v for k, v in results.items() if k != 'records'}
-            out.write(json.dumps(header, allow_nan=False, indent=2)[:-2])
-            out.write(',\n  "records": {\n')
-            out.write(',\n'.join(f'    "{k}": {json.dumps(v, allow_nan=False)}'
-                                 for k, v in rows.items()))
-            out.write('\n  }\n}\n')
+        save(RECEIPT, results)
     elif json.loads(RECEIPT.read_bytes())['records'] != results['records']:
         raise ValueError('failed to reproduce the signs')
     print(json.dumps(results['results'], indent=2))

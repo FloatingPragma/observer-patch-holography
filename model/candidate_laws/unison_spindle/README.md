@@ -34,7 +34,9 @@ recover 81 of 93 hidden signs on the rings and 78 of 92 on
 the electric contacts. Both need the later transfers for this
 test. The [meter timing comparison](surface_memory/OFFSET.md)
 misses its unit-gain target on the new panel and passes on
-two earlier panels.
+two earlier panels. A [shorter forecast](surface_memory/RETURN.md)
+with the later transfers hidden gives 267 of 523 correct
+decisions outside the sending homes. It needs 293.
 
 **[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
 A prediction from two finer charts with no added gap

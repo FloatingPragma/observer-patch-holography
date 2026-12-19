@@ -181,8 +181,15 @@ Neither meter succeeds with the drive cut after the return.
 The [relative timing check](OFFSET.md) exposes a failed
 unit-gain comparison on the new recordings. A separate audit
 accounts for the miss with the measured apparatus errors.
-The earlier 576 starts pass the same check. Neither the pulse
-nor the relative timing establishes an independent depth.
+The earlier 576 starts pass the same check.
+
+On [128 further starts](RETURN.md) the two receivers forecast
+up to four openings outside all sending homes, with transfers
+known only through the return. The correct pattern wins 267
+of 523 comparisons. The threshold is 293. Holding the drives
+fixed and drawing fresh ring errors would reach that threshold
+about 16% of the time under the calibrated equation. These
+records leave an independent depth unresolved.
 
 ## Replay
 

@@ -126,20 +126,25 @@ def select(info, tape, available):
 
 def templates(grid, mesh, launch):
     """From the common ledger, predict both alternatives in the whole law."""
+    drives = launch.ledger[launch.t:launch.t+HORIZON+1]
+    branches = np.stack((drives, drives))
+    branches[1, :2, launch.e] += [1, -1]
+    return field_means(grid, mesh, launch.initial, launch.ledger[:launch.t], branches[:, :-1])
+
+
+def field_means(grid, mesh, initial, prefix, branches):
+    """Share only the geometry, opening contrasts and drive before the launch."""
     np.testing.assert_array_equal(mesh.ends, grid.pair)
-    z = np.sqrt(connection.S)*launch.initial/2
+    z = np.sqrt(connection.S)*initial/2
     link = reader.pulses(ports.H[grid.port], z)
     electric = np.zeros_like(link)
-    for gain in launch.ledger[:launch.t]:
+    for gain in prefix:
         link, electric = mesh.step(link, electric, gain)
-    gains_to_use = launch.ledger[launch.t:launch.t+HORIZON+1]
     rings, readings = [], []
-    for bit in (0, 1):
+    for branch in branches:
         field, value = link, electric
-        branch = gains_to_use.copy()
-        branch[:2, launch.e] += bit*np.array([1, -1])
         rows, closes = [], []
-        for gain in branch[:-1]:
+        for gain in branch:
             field, value = mesh.step(field, value, gain)
             rows.append(connection.channels(mesh.loops(field)))
             closes.append(connection.central(value))
