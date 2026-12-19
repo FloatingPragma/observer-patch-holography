@@ -80,6 +80,34 @@ by a second implementation. The combined allowance for this
 experiment is 0.046 under independent hand draws and the stated
 repeatable apparatus. Use double precision with numerical slack.
 
+### How to check every angle
+
+For a sign after m openings the [reader](intervals.py) builds
+\(f(x,y)=\sum_{k=0}^m a_k e^{-ikx}+b e^{-imy}\) from the
+opening differences, transfers, resets and detector address.
+The low phase acts on a plane in the triplet. The high phase
+acts on the entire doublet. Each opening adds at most one
+power of the low phase. The doublet phase commutes with the
+other operations up to the final read. Thus \(|f|^2\) is the
+sign probability. The [direct replay](../registration/replay.py)
+uses the opposite endpoints, a different contact order and
+matrix rotations to check the native, stopped and learned
+probabilities through the first 48 reports.
+
+For a square of half-width r around a trial pair, the change
+of \(|f|\) is at most \(r(\sum k|a_k|+m|b|)\). This follows
+by the triangle inequality and the unit speed of the complex
+exponential. Add \(10^{-8}\), intersect with [0,1] and square
+to enclose each probability. The best binomial likelihood on
+that interval takes the observed fraction clipped to the interval.
+The product of these separate maxima bounds the likelihood
+for one common pair. Discard a square only if the log likelihood
+advantage over this bound exceeds \(\log 200+10^{-6}\).
+Split surviving squares down to side \(2\pi/2048\). The output
+gives the projections as inclusive endpoints in units of this side.
+These are outer bounds. A combination of the projected angles
+need not fit.
+
 ## 2b · From hand movement to a clock comparison
 
 The two trips start and end at the same appointment at 7.
@@ -92,3 +120,18 @@ A positive angle measures a change distinguishable by this
 apparatus. To infer a proper duration requires a relation
 between this motion and independently calibrated time.
 Direction, speed and path delay remain separate questions.
+
+## Replay
+
+Use the [same Collider and control folder](CROSSED.md#replay).
+The design at `4191324cd` precedes generation. Verify both
+receivers on each replay. The sign counts use only delivered
+records. A separate provenance check reproduces the detector
+draws and checks every sign through report 47. The digest takes
+the raw bytes of each manifest SHA-256 in order of repeat,
+Spindle followed by Loom.
+
+~~~sh
+p=model.candidate_laws.unison_spindle.contact_echo
+python -B -m "$p.intervals" temp/hands temp/control --generate "$LDC" --workers 4 --out temp/hands.json
+~~~

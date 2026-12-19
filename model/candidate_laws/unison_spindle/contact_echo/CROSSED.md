@@ -1,12 +1,19 @@
 # Can a later launch return first?
 
+**Yes for the transaction responses at 7 and 78.** With both
+launches enabled, the later comparison reaches 78 first and
+returns first. The analogue readings give a different test.
+At 78 a calibrated reader identifies both launch choices on
+53 of 64 fresh repeats before either transaction changes.
+The early reply test at 7 does not resolve the two choices.
+
 Test a specific ordering prediction from the actual [relay
 settlements](RELAY.md). The two launches have the same endpoints,
 the same appointments and the same relay. If both legs always
 preserve the order of the decisions, so must the round trip. This
 uses no conversion of reports to seconds.
 
-## Selection
+## 1 · How the two contacts were chosen
 
 Search the first 192 settled pairs of the relay panel for a
 counterexample. This is retrospective. Trace the two unit changes
@@ -23,7 +30,7 @@ comparisons before both returns. Tracing one change at a time
 can give a false match if the two signals need one another.
 Check all four choices together.
 
-## Prediction before the controlled runs
+### Prediction before the controlled runs
 
 Use L2-4286093. Receivers 0 and 319 can compare the reports.
 The [input controller](crossed.mjs) uses the complete standalone
@@ -60,7 +67,32 @@ the stated table. This prediction concerns transaction words.
 The loop and electric meters can respond at different events.
 No run supplies a speed of light by declaration.
 
-## Can an analogue reading reveal a different order?
+## 2a · What the receivers find
+
+**All 16 settings give the predicted pairs and the predicted
+first changes.** Both laws settle after 91 reports in every
+case. The original setting 1110 reproduces the complete files
+of the relay experiment. The [receipts](crossed.json) bind
+the two manifests for every setting and the complete transaction
+histories. An [independent calculation](test_crossed.py) from
+the preparation and scalar pair updates matches all transaction
+bytes. These are controls on one selected sphere.
+
+The peer input at 78 gives x by subtracting one. When x is
+one, subtract the peer input at 7 from two to get y. When x
+is zero the entire transaction history is independent of that
+reply choice. There are nine distinct histories. The pulses
+and hand can still depend on the comparison.
+
+On the original run, 7 sees the peer bring two at 38 and one
+at 41. This identifies the reply choices given the correspondence.
+Some comparisons move no load, including the second launch,
+the reply at 37 and the return at 41. The intervention table
+establishes which comparison can affect which later reading.
+The two positive launch choices by themselves do not label
+two objects that an observer could follow in flight.
+
+### Can an analogue reading reveal a different order?
 
 Freeze this follow-up after the [16 preparations](crossed.json)
 and before drawing new detector errors. The previous runs share
@@ -131,3 +163,99 @@ at error 0.0025 per shift and window. Keep a tie if the norm
 vanishes. The total allowance including the 15 earlier comparisons
 is 0.0475. The projection uses the assignments to score a timing
 hypothesis. Its gain is separate from the blind decoder.
+
+### Results with fresh detector errors
+
+| What the reader identifies | Before | First bit | Second bit | Both right |
+|---|---:|---:|---:|---:|
+| Launches at 78 | 27 | 51/64 | 36/64 | 30/64 |
+| Launches at 78 | 35 | 59/64 | 58/64 | 53/64 |
+| Enabled replies at 7 | 38 | 17/32 | 10/32 | 4/32 |
+| Enabled replies at 7 | 52 | 31/32 | 31/32 | 30/32 |
+| Disabled replies at 7 | 52 | 21/32 | 12/32 | 9/32 |
+
+At 27 the second launch has yet to affect these readings.
+The profiles that differ only by that choice coincide. The
+reader resolves the first bit and a joint excess over chance,
+which illustrates why a high pair count alone is insufficient.
+At 35 it resolves both launch choices individually and jointly.
+At 7 the early test misses. By 52 the test succeeds when both
+replies are enabled and misses when both are disabled.
+[All counts and tails](blind.json)
+
+| Profile | One report earlier | One report later |
+|---|---:|---:|
+| Launches before 35 at 78 | [0.763, 1.202] | [0.747, 1.184] |
+| Replies before 52 at 7 | [0.824, 1.216] | [0.745, 1.143] |
+
+All four gain intervals include one and exclude zero. The
+[second reader](blind_check.py) takes the differences directly
+from the local calibration readings. It also checks the
+[timing results](blind_check.json) against the same manifests,
+replays the detector errors separately for audit and recovers
+all the vote counts using linear scores. The measured bits come
+from a single local prefix in each repeat. Calculating the
+templates uses earlier controlled runs of the same preparation.
+Other preparations and observers without that calibration
+remain untested.
+
+## 2b · Which interpretations of the returns fail?
+
+**The transaction responses overtake one another.** At 7, launch
+22 precedes 27, yet return 41 follows 38. At 78 the corresponding
+inputs arrive at 37 and 35. No increasing choice of local clock
+labels changes either reversal. The composition of two legs and a
+wait that each preserve order must preserve order. Even the first
+leg alone fails that test for these transaction markers.
+
+With the launches ordered exactly, an uncertainty of radius e
+on each arrival permits the order only if twice e covers the
+inversion. In the local report coordinates that takes at least
+one report at 78 and 1.5 at 7. On **any** additive clock at 7
+the longer trip exceeds the shorter by the sum of the two outer
+gaps. With period P and fixed contact phase the durations would
+be 19P and 11P. A common direct duration plus nonnegative
+extra delays would require at least 8P extra on the first trip.
+[Order and duration proofs](Crossed.lean) · [Measuring the gaps](INTERVALS.md)
+
+**What if the contact spacings change?** On [ordinary
+Spindle](../law.py) the [interaction](../../unison_loom/law.py)
+applies one free turn before the three ordered contacts. It
+then reads the hand where triggered. The field step uses the
+transactions. Give two copies the same inputs and detector draws.
+If only the gaps between contacts change, each contact takes
+identical inputs by induction. Thus each subsequent reading,
+stop and delivery agrees as well. This argument covers precisely
+relabelings preserving order, inputs and free turns. Spreading a
+turn across noncommuting pulses changes the instrument, as in
+the [joint pulse experiment](../joint_port/README.md).
+
+Routing, changing delays and earlier field signals remain viable.
+This result rules out using these transaction markers as two
+successive direct signals with order preserved. To infer a
+distance one still needs a propagation and delay calibration.
+A test of gravity would additionally need a source change and
+a prediction for independent measured ranges or clock readings.
+
+## Replay
+
+Use the [relay booking](RELAY.md#replay) and the same clean
+Collider revision. Commit `d0a715e99` gives the transaction
+prediction before running the 16 settings. Commit `d6cb483c8`
+fixes the field test before generating the 128 repeats.
+Commit `bcc3bf918` adds the shift comparison during generation.
+For each follow-up the aggregate SHA-256 takes the raw bytes
+of each manifest digest in repeat order, Spindle then Loom.
+The [controller](crossed.mjs) routes input draws in an isolated
+process. It uses the two schedules in the unmodified Collider
+kernel, compares both deliveries and checks a full second
+execution byte for byte. The changed inputs require their own
+replay. A run with the original seed alone produces only 1110.
+
+~~~sh
+p=model.candidate_laws.unison_spindle.contact_echo
+python -B -m "$p.crossed" temp/control temp/relays --generate "$LDC" --workers 4 --check
+python -B -m "$p.blind" temp/field temp/control --generate "$LDC" --workers 4 --out temp/field.json
+python -B -m "$p.blind_check" temp/field temp/control temp/field.json
+lean model/candidate_laws/unison_spindle/contact_echo/Crossed.lean
+~~~

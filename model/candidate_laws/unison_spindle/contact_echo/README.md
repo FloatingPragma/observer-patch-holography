@@ -29,6 +29,12 @@ Both resolve that effect. At three successive contacts a
 can identify individual replies. The period between reports
 cancels when subtracting the relay's wait on those routes.
 
+**A later launch can return first.** On [two trips at the same
+contacts](CROSSED.md) the two transaction responses arrive in
+reverse order. The relay can already identify both launches
+on 53 of 64 repeated preparations from its local analogue
+readings before either transaction changes.
+
 ## 1 · What is a trip?
 
 A local load comparison decides which end gets an extra unit.

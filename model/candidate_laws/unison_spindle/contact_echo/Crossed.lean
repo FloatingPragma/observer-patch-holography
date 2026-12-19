@@ -5,6 +5,21 @@ The two dates at each station need only be ordered by that station.
 Using a common difference unit in the later theorems adds a calibration. -/
 namespace Spindle.Crossed
 
+/-- In a replay whose update accepts only the ordered input, spacing
+labels may vary arbitrarily. Include detector draws in the input
+and all records, stopping and delivery in the accumulated value. -/
+theorem relabel {S I T : Type} (step : S → I → S) (initial : S)
+    (a b : List (I × T)) (same : a.map Prod.fst = b.map Prod.fst) :
+    a.foldl (fun s input => step s input.1) initial =
+    b.foldl (fun s input => step s input.1) initial := by
+  have erase (u : List (I × T)) (v : S) :
+      u.foldl (fun s input => step s input.1) v =
+      (u.map Prod.fst).foldl step v := by
+    induction u generalizing v with
+    | nil => rfl
+    | cons h t ih => exact ih (step v h.1)
+  rw [erase, erase, same]
+
 /-- On each enabled branch the peer input determines the remote choice. -/
 theorem decode (x y : Nat) (hx : x ≤ 1) (hy : y ≤ 1) :
     (1+x = 2 ↔ x = 1) ∧
@@ -50,6 +65,11 @@ extra delay on each route must cover both gaps on the first route. -/
 theorem wait_bound (s t u v d w z : F)
     (first : u-s = d+w) (second : v-t = d+z) (later : 0 ≤ z) :
     (t-s)+(u-v) ≤ w := by grind
+
+/-- For a nonnegative additive hand motion, lower bounds on the
+two outer intervals add without any model for the shared part. -/
+theorem resolved_excess (a b c x y : F) (first : x ≤ a) (last : y ≤ c) :
+    x+y ≤ (a+b+c)-b := by grind
 
 omit [LE F] [LT F] [Std.IsLinearOrder F] [Std.LawfulOrderLT F] [OrderedRing F] in
 /-- With one common period p and fixed contact phase at the sender. -/

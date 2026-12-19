@@ -291,6 +291,12 @@ leaves u + v for the two legs. The period cancels, even when
 known exactly. The transaction words order those contacts
 without determining the two offsets.
 
+**What if the launch and return use the same slot?** In a
+[controlled experiment at 7 and 78](CROSSED.md), both trips
+do. The later launch changes a transaction at 78 first and
+returns first. All 16 combinations of the two launches and
+two replies preserve the correspondence.
+
 ## Replay
 
 The [booking](RELAY_PLAN.md) at `57d4cea24` precedes generation.
