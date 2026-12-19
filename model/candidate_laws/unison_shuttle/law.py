@@ -42,6 +42,7 @@ def simulate(
     exchange=None,
     meter_stream=None,
     continuation=None,
+    probe=None,
 ):
     """Run to consent. Fixed and late are full replay controls."""
     rng = np.random.default_rng(seed)
@@ -81,6 +82,8 @@ def simulate(
     writes = spindle.Spindle(log, flags[0], np.random.default_rng([seed, 638]))
     mesh = field.Mesh(log)
     m = len(mesh.ends)
+    if probe is not None:
+        probe.open(log, writes.root, mesh.ends, mesh.rings)
     electric = np.zeros((m, 5, 5), complex)
     transport = None
     last = None
@@ -130,13 +133,25 @@ def simulate(
             # The matched stream still advances past the unused loop draw.
             loop_noise = meters.normal(size=loop_noise.shape)
         rate = field.channels(loops) + loop_noise / np.sqrt(field.S)
+        if probe is not None:
+            probe.depart(lambda hands: transport @ hands)
         transport, electric = mesh.step(transport, electric, gain, gradient)
+        if probe is not None:
+
+            def trip(edge, reverse, hands):
+                hops = transport[edge].copy()
+                hops[reverse] = field.adj(hops[reverse])
+                return hops @ hands
+
+            probe.arrive(lambda hands: field.adj(transport) @ hands, trip)
         if polarity and not journal:
             electric += Experiment(False, polarity).pulse(mesh)
         last = field.central(electric) + rng.normal(size=m) / np.sqrt(field.S)
         flags.append(consent())
         observed = np.asarray(peers, dtype="<i4")
         writes.repair(codes, lo, hi, rate, last, flags[-1], None if fixed else observed)
+        if probe is not None:
+            probe.write(writes.root)
         readings.append((lo, hi, rate, last, observed))
         journal.append(codes)
     t = len(journal)
@@ -182,6 +197,7 @@ def settle(
     exchange=None,
     meter_stream=None,
     continuation=None,
+    probe=None,
 ):
     """Use the Collider at every pass, sending both new orders and new slots."""
     with Popen(
@@ -209,6 +225,7 @@ def settle(
                 exchange=exchange,
                 meter_stream=meter_stream,
                 continuation=continuation,
+                probe=probe,
             )
         finally:
             proc.stdin.close()

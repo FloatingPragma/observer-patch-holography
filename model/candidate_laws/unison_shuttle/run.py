@@ -2,6 +2,7 @@
 
 from concurrent.futures import ProcessPoolExecutor
 from hashlib import sha256
+from functools import partial
 import json
 from pathlib import Path
 import subprocess
@@ -20,10 +21,15 @@ HERE = Path(__file__).parent
 POLARITY = {"quiet": 0, "plus": 1, "minus": -1}
 
 
-def one(args):
+def one(args, instrument=None):
     kernel, target, level, seed, policy, setting, exchange, stream, continuation = args
     key = f"{policy}/L{level}-{seed}/{setting}"
     polarity = 0 if exchange is not None or setting in ("a", "b") else POLARITY[setting]
+    if instrument is not None and policy != "shuttle":
+        raise ValueError("extra measurements require Shuttle")
+    probes = [
+        None if instrument is None else instrument(seed, setting) for _ in range(2)
+    ]
     if policy == "shuttle":
         result = law.settle(
             level,
@@ -33,6 +39,7 @@ def one(args):
             exchange=exchange,
             meter_stream=stream,
             continuation=continuation,
+            probe=probes[0],
         )
     elif policy == "spindle":
         setup = law.Experiment(False, polarity) if polarity else None
@@ -50,6 +57,7 @@ def one(args):
         exchange=exchange,
         meter_stream=stream,
         continuation=continuation,
+        probe=probes[1],
     )
     if other[0] != log:
         raise ValueError("transaction or consent disagreement")
@@ -65,6 +73,12 @@ def one(args):
     )
     np.savez_compressed(folder / "pass.npz", **tape)
     np.savez_compressed(folder / "versions.npz", **book)
+    if instrument is not None:
+        reports, replay = [p.reports() for p in probes]
+        assert reports.keys() == replay.keys()
+        for k in reports:
+            np.testing.assert_array_equal(reports[k], replay[k], strict=True)
+        np.savez_compressed(folder / "counts.npz", **reports)
     print(key, log["passes"], flush=True)
     return key, dict(
         writes=log["passes"],
@@ -83,6 +97,7 @@ def run(
     interventions=None,
     fresh_meters=None,
     continuations=None,
+    instrument=None,
 ):
     if continuations is not None and (
         policies != ("shuttle",)
@@ -135,7 +150,7 @@ def run(
                 for lvl, seed, setting, exchange in interventions
             ]
         with ProcessPoolExecutor(max_workers=4) as pool:
-            cases = dict(pool.map(one, jobs))
+            cases = dict(pool.map(partial(one, instrument=instrument), jobs))
     meta = dict(
         collider=booking.KERNEL,
         kernel_sha256=replies.KERNEL_HASH,
@@ -152,6 +167,11 @@ def run(
     if continuations is not None:
         meta["twins_plan"] = booking.digest(HERE / "twins" / "PLAN.md")
         meta["continuations"] = continuations
+    if instrument is not None:
+        meta["instrument"] = instrument.__module__ + "." + instrument.__name__
+        meta["measurements"] = {
+            key: booking.digest(target / key / "counts.npz") for key in cases
+        }
     (target / "manifest.json").write_text(json.dumps(meta, indent=1) + "\n")
 
 

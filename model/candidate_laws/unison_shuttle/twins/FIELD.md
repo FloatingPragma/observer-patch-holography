@@ -4,8 +4,10 @@ The [meter bound](POWER.md) leaves part of the difference
 outside the final central electric energy. In one calibrated
 field description, the largest contributions are **other
 electric components and the loop potential**. The amounts
-depend on the numerical continuation. Neither contribution
-has been measured separately at the terminal cut.
+depend on the numerical continuation. The original
+instruments leave both terms unresolved at the terminal cut.
+[New measurements on replicas](../fringe/README.md) resolve
+both with extra apparatus and test the forecasts below.
 
 [Plan](SPLIT.md) · [Reader](split.py) · [All trials](split.json)
 · [Checks](test_split.py) · [Energy identity](../exchange/README.md)

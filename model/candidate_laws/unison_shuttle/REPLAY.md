@@ -17,11 +17,13 @@ Counts of executions are separate from counts of independent starts.
 | [Fresh meters](pulse/sample/manifest.json) | 24 | 2,367 | Route preparations with new post-release readings |
 | [Repeat](repeat/sample/manifest.json) | 24 | 2,536 | Further unmodified random starts |
 | [Twins](twins/sample/manifest.json) | 32 | 2,372 | Sixteen neutral L1 starts with two futures each |
-| **Total** | **164** | **14,227** | Includes Spindle comparisons and repeated starts |
+| [Interference](fringe/sample/manifest.json) | 32 | 2,372 | Same neutral starts and continuations with extra detectors |
+| [Rests](rest/sample/manifest.json) | 32 | 1,970 | Fresh neutral starts, native instruments only |
+| **Total** | **228** | **18,569** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
-Each directory holds `home.json` with the preparation and compressed
+Each native directory holds `home.json` with the preparation and compressed
 comparison words, `pass.npz` with the instruments and `versions.npz`
 with the hand and journal commitments. The [reader](records.py)
 uses the saved files to check execution and deliver packets. It
@@ -30,6 +32,13 @@ refer to L2. The L1 receivers are 0 and 79. A receiver has the shared survey at 
 seal. It had no advance knowledge of later writes during repair.
 The conditional forecasts reconstruct earlier available inputs
 from that survey. The clock of each origin counts its own writes.
+
+The interference runs share their identical native files with
+Twins. Each additional `counts.npz` contains two link counts,
+one corner count per circuit and the receiving homes’ journal
+commitments. The [extra delivery](fringe/journal.py) verifies
+each local seal. The final clock test also requires owner
+disclosures outside the shared survey.
 
 ## Read the saved files
 
@@ -70,10 +79,23 @@ python -m "$s.twins.read"
 python -m "$s.twins.end"
 python -m "$s.twins.joint"
 python -m "$s.twins.split"
+python -m "$s.turn_test.read"
+python -m "$s.fringe.journal"
+python -m "$s.fringe.read"
+python -m "$s.fringe.forecast"
+python -m "$s.redshift.read"
+python -m "$s.comoving.read"
+python -m "$s.comoving.correction"
+python -m "$s.rest.read"
+python -m "$s.rest.current"
+python -m "$s.rest.distance"
+python -m "$s.rest.overlap"
+python -m "$s.rest.one"
+python -m "$s.rest.views"
 python -m pytest -q model/candidate_laws/unison_shuttle
 python -m "$s.exits.test_exits"
 python -m "$s.quiet.test_ambiguous"
-for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book
+for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book fringe/Bound redshift/Depth comoving/Balance rest/Rest rest/Aperture rest/Expansion
 do
   (cd Lean && lake env lean "../model/candidate_laws/unison_shuttle/$proof.lean")
 done
@@ -98,7 +120,10 @@ python -m "$s.quiet.run" ../large-defect-collider "$work/quiet"
 python -m "$s.pulse.run" ../large-defect-collider "$work/pulse"
 python -m "$s.repeat.run" ../large-defect-collider "$work/repeat"
 python -m "$s.twins.run" ../large-defect-collider "$work/twins"
-for panel in initial routes quiet pulse repeat twins
+python -m "$s.fringe.run" ../large-defect-collider "$work/fringe"
+diff -qr -x receipts.json "$work/fringe" model/candidate_laws/unison_shuttle/fringe/sample
+python -m "$s.rest.run" ../large-defect-collider "$work/rest"
+for panel in initial routes quiet pulse repeat twins rest
 do
   python -m "$s.records" "$work/$panel"
 done

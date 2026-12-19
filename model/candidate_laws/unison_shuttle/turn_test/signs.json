@@ -1,0 +1,1709 @@
+{
+ "manifest": "997c9651a9c9662f3ee743e649382082b585eb15cc8e807ad4709bafad08b0b3",
+ "width": 22,
+ "limit": 9.20029003612268,
+ "cases": {
+  "shuttle/L1-840003/a": {
+   "writes": 33,
+   "prefix": 22,
+   "initial": 39,
+   "moved": 214,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 6.389333506717776e-14,
+    "whole": 2.341460358934455e-13,
+    "first": null,
+    "log_change": 2.2737367544323206e-13,
+    "changed": false,
+    "ratios": [
+     10.660389750214918,
+     23.877554114040876,
+     0.08563557545389244
+    ]
+   },
+   "shifted": {
+    "prefix": 5.445643935786393e-14,
+    "whole": 1.6525669721545455e-13,
+    "first": null,
+    "log_change": 1.8474111129762605e-13,
+    "changed": false,
+    "ratios": [
+     10.66038975021496,
+     23.87755411404092,
+     0.08563557545387823
+    ]
+   },
+   "signs": 223,
+   "loss": 97.5906470975641,
+   "mean": 95.55909763605743,
+   "sd": 7.436348806568487,
+   "standardized": 0.273191792686246,
+   "matched": {
+    "separated": 214,
+    "advantage": 10.660389750215145,
+    "expected": 18.120258942307732
+   },
+   "constrained": {
+    "separated": 214,
+    "advantage": 23.87755411404109,
+    "expected": 20.906341555874565
+   },
+   "arbitrary": {
+    "separated": 48,
+    "advantage": 0.08563557545387823,
+    "expected": 1.7076080997645464
+   }
+  },
+  "shuttle/L1-840003/b": {
+   "writes": 67,
+   "prefix": 22,
+   "initial": 39,
+   "moved": 309,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 7.466249840604178e-15,
+    "whole": 1.0079698187226427e-10,
+    "first": null,
+    "log_change": 1.4210854715202004e-13,
+    "changed": false,
+    "ratios": [
+     22.360703677676895,
+     31.9677671801808,
+     1.1824710166849286
+    ]
+   },
+   "shifted": {
+    "prefix": 7.716050021144838e-15,
+    "whole": 1.453635545267673e-10,
+    "first": null,
+    "log_change": 5.684341886080802e-14,
+    "changed": false,
+    "ratios": [
+     22.360703677676838,
+     31.967767180180687,
+     1.1824710166849002
+    ]
+   },
+   "signs": 315,
+   "loss": 124.32173344931863,
+   "mean": 129.79299416204313,
+   "sd": 8.951131216522379,
+   "standardized": -0.6112367901193778,
+   "matched": {
+    "separated": 309,
+    "advantage": 22.36070367767678,
+    "expected": 21.84259728002443
+   },
+   "constrained": {
+    "separated": 309,
+    "advantage": 31.967767180180658,
+    "expected": 27.37303797433239
+   },
+   "arbitrary": {
+    "separated": 78,
+    "advantage": 1.182471016684886,
+    "expected": 3.5662209405778835
+   }
+  },
+  "shuttle/L1-840008/a": {
+   "writes": 32,
+   "prefix": 22,
+   "initial": 40,
+   "moved": 344,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.970645868709653e-14,
+    "whole": 1.1957101975212936e-13,
+    "first": null,
+    "log_change": 1.4210854715202004e-13,
+    "changed": false,
+    "ratios": [
+     30.508013835984656,
+     39.05899307759637,
+     2.6825224576022606
+    ]
+   },
+   "shifted": {
+    "prefix": 1.915134717478395e-14,
+    "whole": 1.3922196728799463e-13,
+    "first": null,
+    "log_change": 1.7053025658242404e-13,
+    "changed": false,
+    "ratios": [
+     30.508013835984627,
+     39.058993077596284,
+     2.682522457602232
+    ]
+   },
+   "signs": 349,
+   "loss": 149.69085363961767,
+   "mean": 150.2654825087091,
+   "sd": 9.477373736798901,
+   "standardized": -0.0606316565168537,
+   "matched": {
+    "separated": 344,
+    "advantage": 30.508013835984798,
+    "expected": 32.32921776572596
+   },
+   "constrained": {
+    "separated": 344,
+    "advantage": 39.058993077596426,
+    "expected": 40.08675723840065
+   },
+   "arbitrary": {
+    "separated": 83,
+    "advantage": 2.682522457602289,
+    "expected": 5.316013162896883
+   }
+  },
+  "shuttle/L1-840008/b": {
+   "writes": 51,
+   "prefix": 22,
+   "initial": 40,
+   "moved": 291,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.226796442210798e-14,
+    "whole": 2.674915844380621e-12,
+    "first": null,
+    "log_change": 2.1316282072803006e-13,
+    "changed": false,
+    "ratios": [
+     9.229548541662552,
+     23.325101150292568,
+     5.967734161246426
+    ]
+   },
+   "shifted": {
+    "prefix": 1.0880185641326534e-14,
+    "whole": 2.926520137336297e-12,
+    "first": null,
+    "log_change": 2.4158453015843406e-13,
+    "changed": false,
+    "ratios": [
+     9.229548541662524,
+     23.325101150292483,
+     5.967734161246398
+    ]
+   },
+   "signs": 296,
+   "loss": 114.53388882291341,
+   "mean": 122.03067535231904,
+   "sd": 8.928993655993873,
+   "standardized": -0.8396003870350123,
+   "matched": {
+    "separated": 291,
+    "advantage": 9.229548541662766,
+    "expected": 18.06187764531328
+   },
+   "constrained": {
+    "separated": 291,
+    "advantage": 23.32510115029268,
+    "expected": 23.31850730521912
+   },
+   "arbitrary": {
+    "separated": 62,
+    "advantage": 5.9677341612464545,
+    "expected": 2.963951850064346
+   }
+  },
+  "shuttle/L1-840016/a": {
+   "writes": 46,
+   "prefix": 22,
+   "initial": 45,
+   "moved": 306,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 7.016609515630989e-14,
+    "whole": 2.8018698472465076e-12,
+    "first": null,
+    "log_change": 1.6200374375330284e-12,
+    "changed": false,
+    "ratios": [
+     8.287746834261156,
+     30.638793439107445,
+     -1.8635175145235792
+    ]
+   },
+   "shifted": {
+    "prefix": 6.52811138479592e-14,
+    "whole": 2.5067170561499097e-12,
+    "first": null,
+    "log_change": 1.6484591469634324e-12,
+    "changed": false,
+    "ratios": [
+     8.287746834261128,
+     30.638793439107474,
+     -1.863517514523494
+    ]
+   },
+   "signs": 313,
+   "loss": 135.11258291810083,
+   "mean": 136.44971607587337,
+   "sd": 9.018679227028585,
+   "standardized": -0.14826263625888944,
+   "matched": {
+    "separated": 306,
+    "advantage": 8.287746834259792,
+    "expected": 21.010103251670785
+   },
+   "constrained": {
+    "separated": 306,
+    "advantage": 30.638793439105825,
+    "expected": 27.198434451191076
+   },
+   "arbitrary": {
+    "separated": 57,
+    "advantage": -1.8635175145236644,
+    "expected": 2.752175797699739
+   }
+  },
+  "shuttle/L1-840016/b": {
+   "writes": 35,
+   "prefix": 22,
+   "initial": 45,
+   "moved": 427,
+   "alias": 6.661338147750939e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 5.484501741648273e-14,
+    "whole": 4.476974346800944e-13,
+    "first": null,
+    "log_change": 3.126388037344441e-13,
+    "changed": false,
+    "ratios": [
+     30.654236398408784,
+     43.59858863126644,
+     2.2036500532165064
+    ]
+   },
+   "shifted": {
+    "prefix": 4.413136522884997e-14,
+    "whole": 4.57300863843102e-13,
+    "first": null,
+    "log_change": 3.694822225952521e-13,
+    "changed": false,
+    "ratios": [
+     30.654236398408727,
+     43.59858863126635,
+     2.2036500532165064
+    ]
+   },
+   "signs": 431,
+   "loss": 192.6337701456868,
+   "mean": 188.278573467348,
+   "sd": 10.132953719407745,
+   "standardized": 0.42980524721012625,
+   "matched": {
+    "separated": 427,
+    "advantage": 30.654236398409097,
+    "expected": 34.37734044504679
+   },
+   "constrained": {
+    "separated": 427,
+    "advantage": 43.598588631266495,
+    "expected": 48.97602639000538
+   },
+   "arbitrary": {
+    "separated": 81,
+    "advantage": 2.20365005321662,
+    "expected": 2.271016994696706
+   }
+  },
+  "shuttle/L1-840023/a": {
+   "writes": 104,
+   "prefix": 22,
+   "initial": 42,
+   "moved": 384,
+   "alias": 6.661338147750939e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 2.631228568361621e-13,
+    "whole": 3.811374981843585e-06,
+    "first": null,
+    "log_change": 1.2789769243681803e-12,
+    "changed": false,
+    "ratios": [
+     46.886100995116465,
+     55.239560668815585,
+     5.877267863903683
+    ]
+   },
+   "shifted": {
+    "prefix": 2.3109292257572633e-13,
+    "whole": 3.3633624925144545e-06,
+    "first": null,
+    "log_change": 1.4210854715202004e-12,
+    "changed": false,
+    "ratios": [
+     46.88610099511632,
+     55.23956066881567,
+     5.877267863903683
+    ]
+   },
+   "signs": 387,
+   "loss": 159.08638570958396,
+   "mean": 163.79638087019578,
+   "sd": 10.029518334602361,
+   "standardized": -0.4696132958212043,
+   "matched": {
+    "separated": 384,
+    "advantage": 46.886100995117744,
+    "expected": 43.66482015882242
+   },
+   "constrained": {
+    "separated": 384,
+    "advantage": 55.239560668815614,
+    "expected": 56.220436944170515
+   },
+   "arbitrary": {
+    "separated": 72,
+    "advantage": 5.877267863903626,
+    "expected": 4.683352467612663
+   }
+  },
+  "shuttle/L1-840023/b": {
+   "writes": 80,
+   "prefix": 22,
+   "initial": 42,
+   "moved": 289,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 2.475797344914099e-14,
+    "whole": 1.0781659648406716e-08,
+    "first": null,
+    "log_change": 2.4158453015843406e-13,
+    "changed": false,
+    "ratios": [
+     29.93293548158013,
+     40.384232824599394,
+     3.827187592570752
+    ]
+   },
+   "shifted": {
+    "prefix": 1.8984813721090177e-14,
+    "whole": 1.1912375613709614e-08,
+    "first": null,
+    "log_change": 3.268496584496461e-13,
+    "changed": false,
+    "ratios": [
+     29.93293548158016,
+     40.38423282459931,
+     3.827187592570766
+    ]
+   },
+   "signs": 293,
+   "loss": 121.83499586995622,
+   "mean": 122.30571025512731,
+   "sd": 8.755840093695939,
+   "standardized": -0.05376004816602339,
+   "matched": {
+    "separated": 289,
+    "advantage": 29.932935481580373,
+    "expected": 26.670366113144258
+   },
+   "constrained": {
+    "separated": 289,
+    "advantage": 40.384232824599636,
+    "expected": 36.604884352634755
+   },
+   "arbitrary": {
+    "separated": 61,
+    "advantage": 3.8271875925707235,
+    "expected": 2.8043173487126207
+   }
+  },
+  "shuttle/L1-840040/a": {
+   "writes": 14,
+   "prefix": 14,
+   "initial": 47,
+   "moved": 150,
+   "alias": 3.3306690738754696e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 2.1094237467877974e-15,
+    "whole": 2.1094237467877974e-15,
+    "first": null,
+    "log_change": 2.842170943040401e-14,
+    "changed": false,
+    "ratios": [
+     9.041885706654185,
+     9.866982975492178,
+     1.6692745634386768
+    ]
+   },
+   "shifted": {
+    "prefix": 2.9976021664879227e-15,
+    "whole": 2.9976021664879227e-15,
+    "first": null,
+    "log_change": 4.263256414560601e-14,
+    "changed": false,
+    "ratios": [
+     9.041885706654128,
+     9.866982975492107,
+     1.6692745634386768
+    ]
+   },
+   "signs": 159,
+   "loss": 70.19182714755893,
+   "mean": 71.9429427932717,
+   "sd": 6.174479593901077,
+   "standardized": -0.28360538229690807,
+   "matched": {
+    "separated": 150,
+    "advantage": 9.04188570665417,
+    "expected": 3.4107685090045985
+   },
+   "constrained": {
+    "separated": 150,
+    "advantage": 9.86698297549215,
+    "expected": 3.8449158025019416
+   },
+   "arbitrary": {
+    "separated": 20,
+    "advantage": 1.6692745634386483,
+    "expected": 0.409338311787668
+   }
+  },
+  "shuttle/L1-840040/b": {
+   "writes": 51,
+   "prefix": 22,
+   "initial": 47,
+   "moved": 172,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 9.2148511043888e-15,
+    "whole": 9.46687173097871e-13,
+    "first": null,
+    "log_change": 5.684341886080802e-14,
+    "changed": false,
+    "ratios": [
+     9.157603939293168,
+     13.541673647106094,
+     2.2670668515104495
+    ]
+   },
+   "shifted": {
+    "prefix": 3.7969627442180354e-14,
+    "whole": 2.2153945344882686e-12,
+    "first": null,
+    "log_change": 9.947598300641403e-14,
+    "changed": false,
+    "ratios": [
+     9.157603939293168,
+     13.541673647106037,
+     2.2670668515104353
+    ]
+   },
+   "signs": 183,
+   "loss": 75.84697589252214,
+   "mean": 77.61162879709772,
+   "sd": 6.753594310205324,
+   "standardized": -0.2612909250277331,
+   "matched": {
+    "separated": 172,
+    "advantage": 9.157603939293224,
+    "expected": 10.40330610869621
+   },
+   "constrained": {
+    "separated": 172,
+    "advantage": 13.541673647106137,
+    "expected": 11.67725656154794
+   },
+   "arbitrary": {
+    "separated": 23,
+    "advantage": 2.2670668515104637,
+    "expected": 1.0065130614866125
+   }
+  },
+  "shuttle/L1-840048/a": {
+   "writes": 178,
+   "prefix": 22,
+   "initial": 47,
+   "moved": 210,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.7098822358008192e-13,
+    "whole": 0.6405955696905787,
+    "first": 100,
+    "log_change": 1.0089706847793423e-12,
+    "changed": false,
+    "ratios": [
+     28.87035701488415,
+     37.24357974240314,
+     8.39935526269403
+    ]
+   },
+   "shifted": {
+    "prefix": 1.7093271242885066e-13,
+    "whole": 0.6323458487914304,
+    "first": 100,
+    "log_change": 9.805489753489383e-13,
+    "changed": false,
+    "ratios": [
+     28.87035701488412,
+     37.24357974240317,
+     8.399355262694016
+    ]
+   },
+   "signs": 215,
+   "loss": 82.65452531708775,
+   "mean": 90.83140928661878,
+   "sd": 7.598868923268989,
+   "standardized": -1.076065931929957,
+   "matched": {
+    "separated": 210,
+    "advantage": 28.87035701488314,
+    "expected": 21.060941144247057
+   },
+   "constrained": {
+    "separated": 210,
+    "advantage": 37.24357974240276,
+    "expected": 29.65077768195887
+   },
+   "arbitrary": {
+    "separated": 36,
+    "advantage": 8.399355262694002,
+    "expected": 4.0159909859364555
+   }
+  },
+  "shuttle/L1-840048/b": {
+   "writes": 128,
+   "prefix": 22,
+   "initial": 47,
+   "moved": 280,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 6.569744748219364e-14,
+    "whole": 8.502407895627506e-06,
+    "first": null,
+    "log_change": 9.521272659185342e-13,
+    "changed": false,
+    "ratios": [
+     29.227835448613845,
+     28.122561703906015,
+     0.33423566973650054
+    ]
+   },
+   "shifted": {
+    "prefix": 8.81239525796218e-14,
+    "whole": 1.0050853486931466e-05,
+    "first": 126,
+    "log_change": 1.0658141036401503e-12,
+    "changed": false,
+    "ratios": [
+     29.22783544861396,
+     28.122561703906015,
+     0.3342356697364437
+    ]
+   },
+   "signs": 285,
+   "loss": 108.05698911956918,
+   "mean": 121.59311267262571,
+   "sd": 8.415760337408425,
+   "standardized": -1.6084255029088532,
+   "matched": {
+    "separated": 280,
+    "advantage": 29.227835448612893,
+    "expected": 36.131776581828305
+   },
+   "constrained": {
+    "separated": 280,
+    "advantage": 28.122561703905774,
+    "expected": 40.272042202859446
+   },
+   "arbitrary": {
+    "separated": 62,
+    "advantage": 0.33423566973627317,
+    "expected": 2.997552555496363
+   }
+  },
+  "shuttle/L1-840053/a": {
+   "writes": 90,
+   "prefix": 22,
+   "initial": 40,
+   "moved": 234,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 4.5602410736478305e-14,
+    "whole": 4.437315098693162e-09,
+    "first": null,
+    "log_change": 8.668621376273222e-13,
+    "changed": false,
+    "ratios": [
+     24.06192230699415,
+     17.997333631171458,
+     3.2627094640691183
+    ]
+   },
+   "shifted": {
+    "prefix": 4.654610030740969e-14,
+    "whole": 4.015362417564283e-09,
+    "first": null,
+    "log_change": 8.952838470577262e-13,
+    "changed": false,
+    "ratios": [
+     24.061922306994177,
+     17.997333631171472,
+     3.2627094640691183
+    ]
+   },
+   "signs": 242,
+   "loss": 108.97837992305143,
+   "mean": 107.84246119497857,
+   "sd": 7.629451545472433,
+   "standardized": 0.14888602690542777,
+   "matched": {
+    "separated": 234,
+    "advantage": 24.06192230699328,
+    "expected": 22.520313677210765
+   },
+   "constrained": {
+    "separated": 234,
+    "advantage": 17.99733363117116,
+    "expected": 24.32055478875448
+   },
+   "arbitrary": {
+    "separated": 61,
+    "advantage": 3.2627094640690046,
+    "expected": 1.9099136664005554
+   }
+  },
+  "shuttle/L1-840053/b": {
+   "writes": 102,
+   "prefix": 22,
+   "initial": 40,
+   "moved": 246,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.734723475976807e-13,
+    "whole": 2.040463180086327e-07,
+    "first": null,
+    "log_change": 8.526512829121202e-13,
+    "changed": false,
+    "ratios": [
+     13.904795390872394,
+     19.856726583111893,
+     0.7861703643170443
+    ]
+   },
+   "shifted": {
+    "prefix": 1.8340884366807586e-13,
+    "whole": 2.0511073056672657e-07,
+    "first": null,
+    "log_change": 8.952838470577262e-13,
+    "changed": false,
+    "ratios": [
+     13.90479539087238,
+     19.85672658311185,
+     0.7861703643170301
+    ]
+   },
+   "signs": 255,
+   "loss": 119.89602256551764,
+   "mean": 116.03099350820938,
+   "sd": 7.762421420440761,
+   "standardized": 0.4979153859297684,
+   "matched": {
+    "separated": 246,
+    "advantage": 13.904795390873105,
+    "expected": 15.708581613760659
+   },
+   "constrained": {
+    "separated": 246,
+    "advantage": 19.856726583112746,
+    "expected": 19.95019643114226
+   },
+   "arbitrary": {
+    "separated": 52,
+    "advantage": 0.7861703643172149,
+    "expected": 2.182522046434851
+   }
+  },
+  "shuttle/L1-840056/a": {
+   "writes": 45,
+   "prefix": 22,
+   "initial": 24,
+   "moved": 260,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 6.583622536027178e-14,
+    "whole": 2.4616975125013596e-12,
+    "first": null,
+    "log_change": 6.679101716144942e-13,
+    "changed": false,
+    "ratios": [
+     18.401482612239363,
+     38.50083915135525,
+     2.5845634418580943
+    ]
+   },
+   "shifted": {
+    "prefix": 5.495603971894525e-14,
+    "whole": 2.1077584122508597e-12,
+    "first": null,
+    "log_change": 5.258016244624741e-13,
+    "changed": false,
+    "ratios": [
+     18.40148261223922,
+     38.50083915135522,
+     2.5845634418580943
+    ]
+   },
+   "signs": 266,
+   "loss": 110.95166393371714,
+   "mean": 119.36703997513297,
+   "sd": 8.11085378356712,
+   "standardized": -1.0375450311366332,
+   "matched": {
+    "separated": 260,
+    "advantage": 18.401482612238695,
+    "expected": 20.527470298135732
+   },
+   "constrained": {
+    "separated": 260,
+    "advantage": 38.50083915135515,
+    "expected": 31.247208376631036
+   },
+   "arbitrary": {
+    "separated": 61,
+    "advantage": 2.584563441858009,
+    "expected": 2.9222421792242876
+   }
+  },
+  "shuttle/L1-840056/b": {
+   "writes": 77,
+   "prefix": 22,
+   "initial": 24,
+   "moved": 269,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.7930101847696278e-14,
+    "whole": 1.964112761321246e-10,
+    "first": null,
+    "log_change": 4.263256414560601e-14,
+    "changed": false,
+    "ratios": [
+     28.488348061204178,
+     38.06292201182241,
+     5.998353765512903
+    ]
+   },
+   "shifted": {
+    "prefix": 1.8207657603852567e-14,
+    "whole": 2.6315524759290554e-10,
+    "first": null,
+    "log_change": 4.263256414560601e-14,
+    "changed": false,
+    "ratios": [
+     28.488348061204178,
+     38.06292201182244,
+     5.998353765512903
+    ]
+   },
+   "signs": 274,
+   "loss": 122.05946959865275,
+   "mean": 122.9806685090816,
+   "sd": 8.378622586025363,
+   "standardized": -0.10994634272765816,
+   "matched": {
+    "separated": 269,
+    "advantage": 28.48834806120422,
+    "expected": 22.249953777671728
+   },
+   "constrained": {
+    "separated": 269,
+    "advantage": 38.062922011822394,
+    "expected": 35.18338930502764
+   },
+   "arbitrary": {
+    "separated": 53,
+    "advantage": 5.998353765512945,
+    "expected": 3.4121422330387503
+   }
+  },
+  "shuttle/L1-840071/a": {
+   "writes": 45,
+   "prefix": 22,
+   "initial": 21,
+   "moved": 167,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.8207657603852567e-14,
+    "whole": 8.503198145604074e-13,
+    "first": null,
+    "log_change": 7.105427357601002e-14,
+    "changed": false,
+    "ratios": [
+     10.503378962402707,
+     15.455655964402894,
+     -0.7840069189678474
+    ]
+   },
+   "shifted": {
+    "prefix": 1.9512169657787126e-14,
+    "whole": 8.86402062860725e-13,
+    "first": null,
+    "log_change": 5.684341886080802e-14,
+    "changed": false,
+    "ratios": [
+     10.503378962402707,
+     15.45565596440288,
+     -0.7840069189678474
+    ]
+   },
+   "signs": 171,
+   "loss": 73.17076879516385,
+   "mean": 73.01676503470996,
+   "sd": 6.617146264239832,
+   "standardized": 0.023273440589661992,
+   "matched": {
+    "separated": 167,
+    "advantage": 10.503378962402678,
+    "expected": 12.5454655408616
+   },
+   "constrained": {
+    "separated": 167,
+    "advantage": 15.455655964402823,
+    "expected": 15.661724218361584
+   },
+   "arbitrary": {
+    "separated": 32,
+    "advantage": -0.7840069189678758,
+    "expected": 1.6697951829205622
+   }
+  },
+  "shuttle/L1-840071/b": {
+   "writes": 37,
+   "prefix": 22,
+   "initial": 21,
+   "moved": 199,
+   "alias": 4.440892098500626e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 9.66726698692355e-14,
+    "whole": 3.861633235402451e-12,
+    "first": null,
+    "log_change": 4.121147867408581e-13,
+    "changed": false,
+    "ratios": [
+     14.767021852533802,
+     20.398482881385732,
+     -0.06288040435582332
+    ]
+   },
+   "shifted": {
+    "prefix": 1.437044927499187e-13,
+    "whole": 4.850952972645928e-12,
+    "first": null,
+    "log_change": 4.263256414560601e-13,
+    "changed": false,
+    "ratios": [
+     14.767021852533759,
+     20.398482881385718,
+     -0.06288040435573805
+    ]
+   },
+   "signs": 203,
+   "loss": 79.1513881225956,
+   "mean": 83.27846224977253,
+   "sd": 7.265111020579727,
+   "standardized": -0.5680675925648279,
+   "matched": {
+    "separated": 199,
+    "advantage": 14.767021852534029,
+    "expected": 17.58042758030774
+   },
+   "constrained": {
+    "separated": 199,
+    "advantage": 20.398482881386144,
+    "expected": 23.097212724346463
+   },
+   "arbitrary": {
+    "separated": 45,
+    "advantage": -0.06288040435582332,
+    "expected": 1.1304070991668147
+   }
+  },
+  "shuttle/L1-840109/a": {
+   "writes": 45,
+   "prefix": 22,
+   "initial": 36,
+   "moved": 280,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 3.552713678800501e-14,
+    "whole": 2.0237145292867353e-12,
+    "first": null,
+    "log_change": 6.110667527536862e-13,
+    "changed": false,
+    "ratios": [
+     27.940784968151718,
+     44.15494163190448,
+     -0.01173100696574636
+    ]
+   },
+   "shifted": {
+    "prefix": 3.9246383920499284e-14,
+    "whole": 2.0671797607008102e-12,
+    "first": null,
+    "log_change": 5.968558980384842e-13,
+    "changed": false,
+    "ratios": [
+     27.940784968151732,
+     44.154941631904464,
+     -0.01173100696574636
+    ]
+   },
+   "signs": 286,
+   "loss": 106.80132121457761,
+   "mean": 124.28756187177211,
+   "sd": 8.246768574023452,
+   "standardized": -2.120374847461407,
+   "matched": {
+    "separated": 280,
+    "advantage": 27.94078496815233,
+    "expected": 21.915674628120883
+   },
+   "constrained": {
+    "separated": 280,
+    "advantage": 44.154941631904606,
+    "expected": 33.97798358320434
+   },
+   "arbitrary": {
+    "separated": 45,
+    "advantage": -0.011731006965675306,
+    "expected": 1.7564273334396625
+   }
+  },
+  "shuttle/L1-840109/b": {
+   "writes": 65,
+   "prefix": 22,
+   "initial": 36,
+   "moved": 153,
+   "alias": 3.3306690738754696e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 5.040412531798211e-14,
+    "whole": 8.764439174413496e-11,
+    "first": null,
+    "log_change": 1.1368683772161603e-13,
+    "changed": false,
+    "ratios": [
+     10.584289145919186,
+     17.122893449304016,
+     0.9449727906634351
+    ]
+   },
+   "shifted": {
+    "prefix": 7.127631818093505e-14,
+    "whole": 1.0398812366751997e-10,
+    "first": null,
+    "log_change": 1.1368683772161603e-13,
+    "changed": false,
+    "ratios": [
+     10.584289145919186,
+     17.122893449304073,
+     0.944972790663428
+    ]
+   },
+   "signs": 157,
+   "loss": 56.353850997317,
+   "mean": 62.58904306509625,
+   "sd": 6.367512530802258,
+   "standardized": -0.9792194420689527,
+   "matched": {
+    "separated": 153,
+    "advantage": 10.5842891459193,
+    "expected": 11.41980781842421
+   },
+   "constrained": {
+    "separated": 153,
+    "advantage": 17.122893449304044,
+    "expected": 16.735918357193878
+   },
+   "arbitrary": {
+    "separated": 34,
+    "advantage": 0.9449727906635133,
+    "expected": 1.5424174532710588
+   }
+  },
+  "shuttle/L1-840111/a": {
+   "writes": 212,
+   "prefix": 22,
+   "initial": 37,
+   "moved": 308,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.2434497875801753e-14,
+    "whole": 0.8616971690230435,
+    "first": 136,
+    "log_change": 2.842170943040401e-14,
+    "changed": false,
+    "ratios": [
+     44.933200187009476,
+     54.03657495093847,
+     7.667204895680726
+    ]
+   },
+   "shifted": {
+    "prefix": 1.4155343563970746e-14,
+    "whole": 0.8120431491042489,
+    "first": 136,
+    "log_change": 1.9895196601282805e-13,
+    "changed": false,
+    "ratios": [
+     44.933200187009646,
+     54.03657495093853,
+     7.667204895680754
+    ]
+   },
+   "signs": 310,
+   "loss": 145.0840693935355,
+   "mean": 132.7401614168683,
+   "sd": 8.761647108979755,
+   "standardized": 1.408857013199722,
+   "matched": {
+    "separated": 308,
+    "advantage": 44.93320018700945,
+    "expected": 36.06549554665383
+   },
+   "constrained": {
+    "separated": 308,
+    "advantage": 54.03657495093847,
+    "expected": 43.41999351261924
+   },
+   "arbitrary": {
+    "separated": 64,
+    "advantage": 7.6672048956806975,
+    "expected": 4.070490840650118
+   }
+  },
+  "shuttle/L1-840111/b": {
+   "writes": 128,
+   "prefix": 22,
+   "initial": 37,
+   "moved": 267,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 3.3639757646142243e-14,
+    "whole": 2.1872702284930767e-06,
+    "first": null,
+    "log_change": 1.9895196601282805e-13,
+    "changed": false,
+    "ratios": [
+     16.789696061042704,
+     24.188560497436143,
+     6.700240350046741
+    ]
+   },
+   "shifted": {
+    "prefix": 4.18554080283684e-14,
+    "whole": 1.1157063714628546e-05,
+    "first": 127,
+    "log_change": 2.1316282072803006e-13,
+    "changed": false,
+    "ratios": [
+     16.78969606104266,
+     24.1885604974361,
+     6.700240350046727
+    ]
+   },
+   "signs": 272,
+   "loss": 112.44428028258565,
+   "mean": 113.71501316847764,
+   "sd": 8.288762940067858,
+   "standardized": -0.15330790554393448,
+   "matched": {
+    "separated": 267,
+    "advantage": 16.78969606104252,
+    "expected": 17.92724333413001
+   },
+   "constrained": {
+    "separated": 267,
+    "advantage": 24.18856049743607,
+    "expected": 24.486510977727303
+   },
+   "arbitrary": {
+    "separated": 56,
+    "advantage": 6.70024035004694,
+    "expected": 2.7703552765730053
+   }
+  },
+  "shuttle/L1-840116/a": {
+   "writes": 139,
+   "prefix": 22,
+   "initial": 42,
+   "moved": 266,
+   "alias": 7.771561172376096e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 3.985700658404312e-14,
+    "whole": 0.00012601228328706915,
+    "first": 125,
+    "log_change": 9.947598300641403e-14,
+    "changed": false,
+    "ratios": [
+     21.59839756000042,
+     32.9805390880077,
+     4.635426610219454
+    ]
+   },
+   "shifted": {
+    "prefix": 3.7969627442180354e-14,
+    "whole": 0.00013136433114355195,
+    "first": 125,
+    "log_change": 7.105427357601002e-14,
+    "changed": false,
+    "ratios": [
+     21.59839756000045,
+     32.98053908800773,
+     4.635426610219426
+    ]
+   },
+   "signs": 271,
+   "loss": 116.38457037973409,
+   "mean": 120.0730758361005,
+   "sd": 8.078134608297862,
+   "standardized": -0.4566036139800865,
+   "matched": {
+    "separated": 266,
+    "advantage": 21.598397560000492,
+    "expected": 25.197687965761148
+   },
+   "constrained": {
+    "separated": 266,
+    "advantage": 32.9805390880078,
+    "expected": 28.10033622413772
+   },
+   "arbitrary": {
+    "separated": 63,
+    "advantage": 4.63542661021944,
+    "expected": 4.756417570576368
+   }
+  },
+  "shuttle/L1-840116/b": {
+   "writes": 70,
+   "prefix": 22,
+   "initial": 42,
+   "moved": 154,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.5432100042289676e-14,
+    "whole": 2.5529417468916904e-10,
+    "first": null,
+    "log_change": 2.2737367544323206e-13,
+    "changed": false,
+    "ratios": [
+     12.785554655003025,
+     11.228460629881312,
+     0.45945783971491494
+    ]
+   },
+   "shifted": {
+    "prefix": 1.6153745008296028e-14,
+    "whole": 2.862116654789304e-10,
+    "first": null,
+    "log_change": 1.7053025658242404e-13,
+    "changed": false,
+    "ratios": [
+     12.785554655003082,
+     11.228460629881354,
+     0.45945783971494336
+    ]
+   },
+   "signs": 161,
+   "loss": 73.24207645711108,
+   "mean": 73.97767228504972,
+   "sd": 6.219688928933036,
+   "standardized": -0.11826890964221055,
+   "matched": {
+    "separated": 154,
+    "advantage": 12.785554655003253,
+    "expected": 10.911653312886443
+   },
+   "constrained": {
+    "separated": 154,
+    "advantage": 11.22846062988144,
+    "expected": 11.155297828193396
+   },
+   "arbitrary": {
+    "separated": 31,
+    "advantage": 0.45945783971495757,
+    "expected": 1.0302092202002402
+   }
+  },
+  "shuttle/L1-840118/a": {
+   "writes": 88,
+   "prefix": 22,
+   "initial": 29,
+   "moved": 248,
+   "alias": 6.661338147750939e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 2.2537527399890678e-14,
+    "whole": 2.227123266085318e-07,
+    "first": null,
+    "log_change": 1.9895196601282805e-13,
+    "changed": false,
+    "ratios": [
+     18.45589729664148,
+     22.07645204887693,
+     1.7016849021792524
+    ]
+   },
+   "shifted": {
+    "prefix": 4.4853010194856324e-14,
+    "whole": 1.5699000943669716e-07,
+    "first": null,
+    "log_change": 1.8474111129762605e-13,
+    "changed": false,
+    "ratios": [
+     18.455897296641496,
+     22.076452048876916,
+     1.7016849021793234
+    ]
+   },
+   "signs": 250,
+   "loss": 116.41597029680669,
+   "mean": 107.31454526377735,
+   "sd": 7.953971439370445,
+   "standardized": 1.1442617191179805,
+   "matched": {
+    "separated": 248,
+    "advantage": 18.45589729664168,
+    "expected": 21.15564112780192
+   },
+   "constrained": {
+    "separated": 248,
+    "advantage": 22.07645204887696,
+    "expected": 26.09205636801797
+   },
+   "arbitrary": {
+    "separated": 47,
+    "advantage": 1.7016849021793234,
+    "expected": 1.7460003997680005
+   }
+  },
+  "shuttle/L1-840118/b": {
+   "writes": 20,
+   "prefix": 20,
+   "initial": 29,
+   "moved": 166,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.0769163338864018e-14,
+    "whole": 1.0769163338864018e-14,
+    "first": null,
+    "log_change": 4.263256414560601e-14,
+    "changed": false,
+    "ratios": [
+     8.896073035936169,
+     12.64905572951595,
+     1.5380849141675839
+    ]
+   },
+   "shifted": {
+    "prefix": 1.1879386363489175e-14,
+    "whole": 1.1879386363489175e-14,
+    "first": null,
+    "log_change": 5.684341886080802e-14,
+    "changed": false,
+    "ratios": [
+     8.896073035936112,
+     12.649055729515936,
+     1.5380849141675839
+    ]
+   },
+   "signs": 175,
+   "loss": 78.88259152931161,
+   "mean": 74.71925298846006,
+   "sd": 6.504480822860901,
+   "standardized": 0.6400723830592172,
+   "matched": {
+    "separated": 166,
+    "advantage": 8.89607303593614,
+    "expected": 11.67417603481897
+   },
+   "constrained": {
+    "separated": 166,
+    "advantage": 12.649055729515993,
+    "expected": 11.792087724681435
+   },
+   "arbitrary": {
+    "separated": 37,
+    "advantage": 1.538084914167598,
+    "expected": 1.1102098413239179
+   }
+  },
+  "shuttle/L1-840125/a": {
+   "writes": 68,
+   "prefix": 22,
+   "initial": 31,
+   "moved": 235,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 6.650235917504688e-14,
+    "whole": 4.167998168824738e-10,
+    "first": null,
+    "log_change": 3.552713678800501e-13,
+    "changed": false,
+    "ratios": [
+     12.306295583140951,
+     10.585639770229093,
+     1.22668203737922
+    ]
+   },
+   "shifted": {
+    "prefix": 3.47499806707674e-14,
+    "whole": 2.420795230939632e-10,
+    "first": null,
+    "log_change": 2.1316282072803006e-13,
+    "changed": false,
+    "ratios": [
+     12.306295583140894,
+     10.585639770229236,
+     1.2266820373792626
+    ]
+   },
+   "signs": 244,
+   "loss": 113.64048479438833,
+   "mean": 101.77680373917875,
+   "sd": 7.85327302796198,
+   "standardized": 1.5106670827524191,
+   "matched": {
+    "separated": 235,
+    "advantage": 12.306295583141079,
+    "expected": 10.478358043980341
+   },
+   "constrained": {
+    "separated": 235,
+    "advantage": 10.585639770229449,
+    "expected": 14.355315855292918
+   },
+   "arbitrary": {
+    "separated": 39,
+    "advantage": 1.2266820373793195,
+    "expected": 1.0655723279587572
+   }
+  },
+  "shuttle/L1-840125/b": {
+   "writes": 163,
+   "prefix": 22,
+   "initial": 31,
+   "moved": 249,
+   "alias": 6.106226635438361e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 3.375077994860476e-14,
+    "whole": 0.04766773076276823,
+    "first": 117,
+    "log_change": 3.979039320256561e-13,
+    "changed": false,
+    "ratios": [
+     21.982238269278753,
+     20.216926560499587,
+     2.8224364577083065
+    ]
+   },
+   "shifted": {
+    "prefix": 3.219646771412954e-14,
+    "whole": 0.0484830719870655,
+    "first": 118,
+    "log_change": 2.5579538487363607e-13,
+    "changed": false,
+    "ratios": [
+     21.98223826927861,
+     20.21692656049953,
+     2.822436457708278
+    ]
+   },
+   "signs": 260,
+   "loss": 132.89879961483777,
+   "mean": 113.77873861860726,
+   "sd": 7.997110017167905,
+   "standardized": 2.3908713216629827,
+   "matched": {
+    "separated": 249,
+    "advantage": 21.982238269278355,
+    "expected": 22.01679937804564
+   },
+   "constrained": {
+    "separated": 249,
+    "advantage": 20.216926560499672,
+    "expected": 18.98670470301897
+   },
+   "arbitrary": {
+    "separated": 52,
+    "advantage": 2.8224364577082497,
+    "expected": 2.362719712159167
+   }
+  },
+  "shuttle/L1-840150/a": {
+   "writes": 26,
+   "prefix": 22,
+   "initial": 37,
+   "moved": 236,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.0304257447302234e-14,
+    "whole": 5.945244296867713e-14,
+    "first": null,
+    "log_change": 8.526512829121202e-14,
+    "changed": false,
+    "ratios": [
+     12.320295790121293,
+     14.070852023880775,
+     3.3871120161141732
+    ]
+   },
+   "shifted": {
+    "prefix": 1.2198575483068907e-14,
+    "whole": 7.616129948928574e-14,
+    "first": null,
+    "log_change": 1.1368683772161603e-13,
+    "changed": false,
+    "ratios": [
+     12.320295790121321,
+     14.070852023880832,
+     3.3871120161142017
+    ]
+   },
+   "signs": 243,
+   "loss": 111.23031230797929,
+   "mean": 108.36440178574692,
+   "sd": 7.620388659676748,
+   "standardized": 0.37608456080426994,
+   "matched": {
+    "separated": 236,
+    "advantage": 12.320295790121207,
+    "expected": 17.628048119995604
+   },
+   "constrained": {
+    "separated": 236,
+    "advantage": 14.07085202388076,
+    "expected": 21.404114156821056
+   },
+   "arbitrary": {
+    "separated": 37,
+    "advantage": 3.3871120161141732,
+    "expected": 0.9287568161416211
+   }
+  },
+  "shuttle/L1-840150/b": {
+   "writes": 68,
+   "prefix": 22,
+   "initial": 37,
+   "moved": 379,
+   "alias": 8.881784197001252e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.8762769116165146e-14,
+    "whole": 2.2007839994842016e-11,
+    "first": null,
+    "log_change": 1.4210854715202004e-13,
+    "changed": false,
+    "ratios": [
+     39.70411922094007,
+     50.20453409991518,
+     6.620304256619306
+    ]
+   },
+   "shifted": {
+    "prefix": 1.8207657603852567e-14,
+    "whole": 1.8575474491910882e-11,
+    "first": null,
+    "log_change": 1.4210854715202004e-13,
+    "changed": false,
+    "ratios": [
+     39.7041192209401,
+     50.204534099915094,
+     6.620304256619335
+    ]
+   },
+   "signs": 385,
+   "loss": 178.55552275802037,
+   "mean": 168.42366699461894,
+   "sd": 9.81795722601073,
+   "standardized": 1.0319718786876653,
+   "matched": {
+    "separated": 379,
+    "advantage": 39.70411922093996,
+    "expected": 34.398108562911105
+   },
+   "constrained": {
+    "separated": 379,
+    "advantage": 50.20453409991504,
+    "expected": 41.13728243930496
+   },
+   "arbitrary": {
+    "separated": 93,
+    "advantage": 6.62030425661942,
+    "expected": 4.780290760372489
+   }
+  },
+  "shuttle/L1-840163/a": {
+   "writes": 14,
+   "prefix": 14,
+   "initial": 51,
+   "moved": 143,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 4.413136522884997e-15,
+    "whole": 4.413136522884997e-15,
+    "first": null,
+    "log_change": 2.842170943040401e-14,
+    "changed": false,
+    "ratios": [
+     6.28052337247702,
+     6.1107900287509835,
+     1.9192968875168361
+    ]
+   },
+   "shifted": {
+    "prefix": 6.0923488476305465e-15,
+    "whole": 6.0923488476305465e-15,
+    "first": null,
+    "log_change": 2.842170943040401e-14,
+    "changed": false,
+    "ratios": [
+     6.280523372477035,
+     6.110790028750998,
+     1.9192968875168503
+    ]
+   },
+   "signs": 153,
+   "loss": 67.66959895521866,
+   "mean": 66.20605235439535,
+   "sd": 6.179032600812353,
+   "standardized": 0.23685691521208274,
+   "matched": {
+    "separated": 143,
+    "advantage": 6.280523372477006,
+    "expected": 7.268158776407678
+   },
+   "constrained": {
+    "separated": 143,
+    "advantage": 6.110790028751012,
+    "expected": 6.915239952750165
+   },
+   "arbitrary": {
+    "separated": 22,
+    "advantage": 1.919296887516822,
+    "expected": 0.6538820203242648
+   }
+  },
+  "shuttle/L1-840163/b": {
+   "writes": 51,
+   "prefix": 22,
+   "initial": 51,
+   "moved": 344,
+   "alias": 5.551115123125783e-16,
+   "unmoved": 0.0,
+   "checked": {
+    "prefix": 1.1657341758564144e-14,
+    "whole": 1.1446843473095214e-11,
+    "first": null,
+    "log_change": 5.684341886080802e-14,
+    "changed": false,
+    "ratios": [
+     36.67843774027884,
+     36.79602628492785,
+     8.357032457179884
+    ]
+   },
+   "shifted": {
+    "prefix": 3.9745984281580604e-14,
+    "whole": 8.735900891565507e-12,
+    "first": null,
+    "log_change": 1.1368683772161603e-13,
+    "changed": false,
+    "ratios": [
+     36.67843774027895,
+     36.79602628492796,
+     8.357032457179827
+    ]
+   },
+   "signs": 350,
+   "loss": 168.92349924281967,
+   "mean": 150.75788667162007,
+   "sd": 9.253265902840713,
+   "standardized": 1.9631568747660042,
+   "matched": {
+    "separated": 344,
+    "advantage": 36.67843774027884,
+    "expected": 26.686024808707273
+   },
+   "constrained": {
+    "separated": 344,
+    "advantage": 36.796026284927905,
+    "expected": 35.61213475227403
+   },
+   "arbitrary": {
+    "separated": 76,
+    "advantage": 8.357032457179855,
+    "expected": 4.646518119393431
+   }
+  }
+ },
+ "summary": {
+  "pooled": {
+   "matched": {
+    "advantage": 333.10005484826877,
+    "expected": 336.47923194621256,
+    "individual": 27,
+    "minimum": 6.280523372477006,
+    "separated": 8179,
+    "pooled_change": 5.115907697472721e-13
+   },
+   "constrained": {
+    "advantage": 441.77979808606244,
+    "expected": 424.88034037009874,
+    "individual": 31,
+    "minimum": 6.110790028751012,
+    "separated": 8179,
+    "pooled_change": 5.684341886080802e-14
+   },
+   "arbitrary": {
+    "advantage": 46.192999337096154,
+    "expected": 40.470670838035204,
+    "individual": 0,
+    "minimum": -1.8635175145236644,
+    "separated": 1683,
+    "pooled_change": 9.947598300641403e-14
+   }
+  },
+  "flagged": false,
+  "signs": 8377,
+  "moved": 8179,
+  "alias": 8.881784197001252e-16,
+  "unmoved": 0.0,
+  "loss_z": 2.3908713216629827,
+  "first_unstable": 100,
+  "unstable": 6,
+  "prefix_shift": 2.631228568361621e-13,
+  "log_shift": 1.6484591469634324e-12
+ }
+}

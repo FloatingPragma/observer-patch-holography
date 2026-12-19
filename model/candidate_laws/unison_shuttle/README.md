@@ -26,6 +26,36 @@ are tests on actual deliveries.
 | Is there a 3+1D description with particles? | [A conserved current on localized paths](current/README.md) fits the flux changes in a supplied chart. The records also fit transport on the contact network. |
 | Does this establish gravity? | The [flux bound](current/README.md#what-would-require-gravity) and [optical bound](optics/README.md) have different physical premises. Neither set is complete. |
 
+### Two charges in one receiver's history
+
+[Receiver 0 on L1-910326](rest/ONE.md) uses its own sealed inbox.
+It follows two signed paths for 371 moves. A 3+1D Maxwell
+description predicts the aperture flux on 113 cuts given
+those paths. Expanding, static and contracting charts give
+the same flux predictions. The [conditional gravity test](rest/APERTURE.md)
+puts a lower bound on light focusing if these are physical
+electric fluxes and the stress couples as specified. Neither
+the area calibration nor an independent optical response
+has been measured.
+
+On [32 new L1 starts](rest/README.md) the native records give
+27 intervals with two waiting endpoints, one surviving opposite
+pair and 3,411 transfers. In **two individual histories** the
+[opening flux](rest/CURRENT.md) resolves the motion of both signs
+separately and the measured work is positive at both prices.
+In one case a proper turn maps the starting pair onto the final
+pair. Static binding that respects that symmetry leaves at least
+7.69 action units unpaid under the stated rest assumptions.
+The same-site test is inconclusive. The records fit a point
+current in a supplied chart and leave physical depth open.
+
+| Additional comparison | Reading |
+|---|---|
+| [Transported signs](turn_test/README.md) | On 8,377 native signs the pooled test distinguishes changes within the two blocks from arbitrary scalar phases. |
+| [Terminal energy](fringe/README.md) | Extra detectors on 32 replicas resolve noncentral kinetic energy and potential even after the charges disappear. |
+| [Seal clocks](redshift/README.md) | The 2,560 private signs are compatible with zero shift on both trial depth profiles. |
+| [During motion](comoving/README.md) | A simple closed accounting with only fixed rest energies and measured field energy fails. The size of the discrepancy depends on the discrete energy convention. |
+
 ### Can the same moving particles supply the energy?
 
 On [sixteen neutral starts](twins/README.md) both continuations
@@ -118,8 +148,8 @@ false trajectories.
 ## 2a · Whose record?
 
 The [reader](records.py) verifies the file digests, commitments,
-consent and delivery, then reconstructs each account at homes
-0 and 319 independently. It checks appointments from previous
+consent and delivery, then reconstructs each account independently at homes
+0 and 319 on L2 or 0 and 79 on L1. It checks appointments from previous
 loads and closes, both copies of every transfer and meter, the
 hand read triggers, active roots and local seals. The seed is
 absent from the decoder. A sealed inbox contains the other
