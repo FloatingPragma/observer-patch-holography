@@ -90,6 +90,7 @@ def test_score_by_direct_windows_and_shared_errors(archive):
         errors = np.zeros((16, design.shape[-1], 3, 3))
         actual = np.zeros((3, 3))
         gain = 0.
+        loss = 0.
         for start, w in zip(data.start, u, strict=True):
             for j, b in enumerate(chart.maps, 1):
                 if electric:
@@ -98,6 +99,7 @@ def test_score_by_direct_windows_and_shared_errors(archive):
                 else:
                     y = run.impulse[start:start+4, j].sum(axis=0)
                 gain += y@y-(y-w@b)@(y-w@b)
+                loss += y@y
                 actual += np.outer(w, y@b.T)
                 effect = np.einsum('i,ja->aij', w, b@design[j])
                 if electric:
@@ -106,6 +108,8 @@ def test_score_by_direct_windows_and_shared_errors(archive):
                 else:
                     errors[start:start+4] += effect
         direct = errors.reshape(-1, 9)
+        np.testing.assert_allclose(score.baseline(data, score.REMOTE, data.ordinal >= 4)[name],
+                                   loss)
         cross, left, right = scores[name]
         np.testing.assert_allclose(actual, cross, atol=1.e-13)
         np.testing.assert_allclose(2*np.trace(cross)-np.sum((u@chart.maps)**2), gain)

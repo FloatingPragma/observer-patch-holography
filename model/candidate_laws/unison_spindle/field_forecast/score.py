@@ -84,12 +84,23 @@ def compare_windows(panel, chart, u, targets, maps):
     return dict(early=early, late=late, difference=changes)
 
 
+def baseline(panel, targets, keep):
+    """Observed loss for a zero forecast, including all detector noise."""
+    m = panel.meters
+    t = panel.start[keep, None]
+    opening = m.opening[t+WIDTH, targets]-m.opening[t, targets]
+    electric = opening-sum(m.gain[t+j, targets] for j in range(WIDTH))
+    loop = sum(m.impulse[t+j, targets] for j in range(WIDTH))
+    return dict(electric=float(np.sum(electric**2)), loop=float(np.sum(loop**2)))
+
+
 def evaluate(panel, chart, u, targets, maps, keep):
     v = u*keep[:, None]
     energy = float(np.sum((v@maps)**2))
     beginning = panel.start-panel.ordinal
     result = dict(windows=int(keep.sum()), starts=int(len(np.unique(beginning[keep]))),
                   norm2=energy)
+    result['zero_loss'] = baseline(panel, targets, keep)
     for name, triple in matrices(panel, chart, v, targets, maps).items():
         value, error = scalar(*triple)
         result[name] = dict(gain=interval(2*value-energy, 2*error) if energy else None,
