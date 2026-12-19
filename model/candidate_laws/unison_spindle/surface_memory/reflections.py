@@ -1,0 +1,128 @@
+"""Identify the sign from actual reflected readings on the paired Collider panel."""
+
+import argparse
+import base64
+from hashlib import sha256
+import json
+from pathlib import Path
+import zlib
+
+import numpy as np
+from scipy.stats import binom
+
+from ...chime import sphere
+from ...unison.candidate import appointments
+from ...unison_loom import connection, reader
+from .. import trial_booking as booking
+from ..paired_signals.standalone import KERNEL
+from ..registration import fresh, split
+from . import mirror
+
+KEYS = [f'L2-{seed}' for seed in range(1538093, 1634093, 1000)]
+RECEIPT = Path(__file__).with_name('reflections.json')
+METERS = ('ring', 'electric')
+TESTS = ('far_sum', 'far_difference', 'until_return', 'early', 'near')
+
+
+def audit(info, tape, available, launch):
+    """Change one comparator, then rebuild both legal orders and the selection."""
+    visits, order, index, _, _ = appointments(info)
+    t, e = launch.t, launch.e
+    codes = sphere._codes(info).reshape(len(visits), -1, 3)
+    changed = codes.copy()
+    lo, hi = tape['lo'].copy(), tape['hi'].copy()
+    lo[t, e], hi[t, e] = hi[t, e], lo[t, e]
+    bits = (lo > hi).astype(np.uint8)
+    for rev in (False, True):
+        layers = sphere._layers(order, visits, rev)
+        loads = codes[:, t, 0]//27
+        for k in (t, t+1):
+            step = sphere._pass(loads, layers, bits[k, index])
+            flags = int((loads == 0).any())+2*int((loads == 2).any())
+            if flags != info['stop_flags'][k+1]:
+                raise ValueError('changed settlement')
+            if rev:
+                np.testing.assert_array_equal(changed[:, k], step)
+            changed[:, k] = step
+        np.testing.assert_array_equal(loads, codes[:, t+1, 2]//3 % 3)
+    raw = changed.tobytes()
+    other = dict(info, records=base64.b64encode(zlib.compress(raw)).decode(),
+                 records_sha256=sha256(raw).hexdigest())
+    alt = mirror.select(other, dict(lo=lo, hi=hi), available)
+    if alt is None or (alt.t, alt.e) != (t, e):
+        raise ValueError('selection reveals answer')
+    np.testing.assert_array_equal(launch.ledger, alt.ledger)
+    np.testing.assert_array_equal(launch.initial, alt.initial)
+
+
+def record(info, tape, available):
+    launch = mirror.select(info, tape, available)
+    row = dict(reports=info['passes'])
+    if launch is None:
+        return row
+    audit(info, tape, available, launch)
+    grid = reader.layout(info)
+    mesh = connection.Mesh(info)
+    view = available[launch.e]
+    cut = mirror.templates(grid, mesh, launch.until_return())
+    full = mirror.templates(grid, mesh, launch)
+    count = full[0].shape[1]
+    measured = mirror.observe(tape, launch.t, count)
+    for i, meter in enumerate(METERS):
+        detector = getattr(view, meter)
+        # At lag j the changed link can reach at most j-1 corner adjacencies.
+        ahead = detector.distance[None, :] >= np.arange(1, count+1)[:, None]
+        np.testing.assert_array_equal(full[i][0][ahead], full[i][1][ahead])
+        decisions = mirror.classify(detector, full[i], cut[i], measured[i])
+        row[meter] = [decisions[key] for key in TESTS]
+    sign = 2*int(tape['lo'][launch.t, launch.e] > tape['hi'][launch.t, launch.e])-1
+    row.update(report=launch.t+1, seam=launch.e, sign=sign)
+    return row
+
+
+def summarize(records):
+    output = {}
+    for meter in METERS:
+        scores = {}
+        for j, name in enumerate(TESTS):
+            signed = [r['sign']*r[meter][j] for r in records.values() if 'sign' in r]
+            yes, no = signed.count(1), signed.count(-1)
+            scores[name] = dict(correct=yes, wrong=no, abstain=len(records)-yes-no,
+                                tail=float(binom.sf(yes-1, yes+no, .5)))
+        output[meter] = scores
+    return output
+
+
+def run(root, pins):
+    records = {}
+    for key, info, tape, _, _ in split.deliveries(root, keys=KEYS, manifests=pins):
+        if not records:
+            faces = info['faces']
+            available = mirror.mirrors(info)
+        if info['faces'] != faces:
+            raise ValueError('different detector addresses')
+        records[key] = record(info, tape, available)
+    return dict(kernel=KERNEL, manifests=pins, tests=TESTS, mirrors=len(available),
+                results=summarize(records), records=records)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    parser.add_argument('--generate', type=Path, metavar='LDC')
+    parser.add_argument('--register', action='store_true')
+    args = parser.parse_args()
+    if args.generate:
+        fresh.generate(args.root, args.generate, KEYS)
+    if args.register:
+        pins = {a:booking.digest(args.root/a/'manifest.json') for a in fresh.ARMS}
+    else:
+        pins = json.loads(RECEIPT.read_bytes())['manifests']
+    results = run(args.root, pins)
+    if args.register:
+        with RECEIPT.open('x', encoding='utf8', newline='\n') as out:
+            json.dump(results, out, allow_nan=False, indent=2)
+            out.write('\n')
+    elif json.loads(RECEIPT.read_bytes())['records'] != results['records']:
+        raise ValueError('failed to reproduce the signs')
+    print(json.dumps(results['results'], indent=2))
