@@ -65,6 +65,13 @@ arrival as predicted. A [shorter path](unison_thread/one_write/FORK.md)
 can give 397 the same record at return. This constrains the
 placement of the contacts. Physical distance remains open.
 
+[Later loop readings at 397](unison_thread/ring_scale/ROUTE.md)
+distinguish two prepared routes with the direct answer covered.
+The local test is inconclusive on a fresh small sphere.
+[Measurements during the trip](unison_thread/ring_scale/README.md)
+constrain the proposed radius. [Two different interiors](unison_thread/ring_scale/GRAVITY.md)
+give identical normalized travel times, leaving gravity open.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

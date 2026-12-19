@@ -13,6 +13,24 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can field readings identify a path?
+
+[Observer 397](ring_scale/ROUTE.md) distinguishes two prepared
+paths from later loop readings, given calibrated forecasts and
+the other transfers. The routes leave the same charge map.
+[Two short comparisons](ordinary_fork/README.md) on a fresh
+sphere leave the local field test unresolved. [A second response](route_audit/README.md)
+reaches a corner outside the changed transfers. A [linear reciprocal
+model](route_reciprocity/README.md) fails across the measured changes.
+[Later hand signs](route_hand/README.md) on 829 ordinary reversals
+favour retaining both [gain and loop forces](route_hand/SOURCE.md).
+
+[Measurements during the trip](ring_scale/README.md) constrain a
+proposed round boundary even with variable clock rates. A [flat
+expanding region and a curved static region](ring_scale/GRAVITY.md)
+can have the same causal order and angular delays. An independent
+clock or weight calibration is still missing.
+
 ## Does a return measure a distance?
 
 [Observer 397](one_write/LARGE.md) detects a changed remote

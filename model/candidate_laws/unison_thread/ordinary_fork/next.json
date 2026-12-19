@@ -1,0 +1,49 @@
+{
+ "kernel_sha256": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "plan": "d11c9ae1c662f0ba7a243863e0a16b4fe20aebfc9372d11dea6fdbbe91c891ee",
+ "choice": "67a97fe3cb7814ab7c78f06f2349cfaa5e6d9552fc9ec3e66dc62e7bb879b7b8",
+ "cases": {
+  "L2-1652001-next": {
+   "swaps": [
+    [
+     2,
+     160,
+     224
+    ],
+    [
+     2,
+     176,
+     192
+    ]
+   ],
+   "writes": 79,
+   "strict": 47,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 79,
+     "last_receipt": 102,
+     "seal": 103,
+     "active_sha256": "7c3be938647426deb7e5fcd706fd93e59207a6377a3980cd76aba87466219224",
+     "local_sha256": "e073b7e215a3711a3d93454c95914619925beb508c53521a256711974b11b7bf"
+    },
+    {
+     "receiver": 319,
+     "first": 0,
+     "last_repair": 79,
+     "last_receipt": 100,
+     "seal": 101,
+     "active_sha256": "7c3be938647426deb7e5fcd706fd93e59207a6377a3980cd76aba87466219224",
+     "local_sha256": "ee91e88322954b1b2d1816289e0658c83530fb0200eb0fcfdf209d164f3648a4"
+    }
+   ],
+   "files": {
+    "home.json": "5386ce8edb05d6d39dca976e220c62266b185a5bc0c617bb0284fb7b36326812",
+    "pass.npz": "fb5671d644eab81ecee2e4e5ff8712e590b7a863cb7f5599c23698728bbd3b0a",
+    "versions.npz": "fefe5a0bb68f61f133c3ed88cad8ad641ad99e2ab54336cacc602d53cf8bf583"
+   }
+  }
+ }
+}
