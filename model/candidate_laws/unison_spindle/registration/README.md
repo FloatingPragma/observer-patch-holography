@@ -15,6 +15,12 @@ for each owner. The final law has not been found.
 [Design](DESIGN.md) · [Local clocks](hands.py) · [Clock readings](hands.json)
 · [Two measures of a message](METERS.md) · [Unknown delivery phases](SEALS.md)
 
+**[Can both messages stay hidden?](PREFIX.md)** Both the near
+and far detectors recover all fourteen pairs under the
+calibrated reading. The detector that allows an arbitrary
+positive gain misses two distant pairs. Decision times
+vary with the detector.
+
 **[Can receivers learn both angles without being given either rate?](BLIND.md)**
 After calibration on unit loads the two readers predict signs on
 33,233 fresh charged arrivals. The same angles fit both signs of
