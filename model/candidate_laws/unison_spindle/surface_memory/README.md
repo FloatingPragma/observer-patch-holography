@@ -152,8 +152,12 @@ uses one direction per sphere. The all-direction result comes
 from the loop instrument. [Results by preparation](axes.json)
 
 Forty-eight of the 50 starts also contribute to the pooled
-rotation test. That test concerns other angular bands too.
-It makes no claim of an individual oscillation on each start.
+rotation test. **The two tests use disjoint angular bands.**
+The [dipole comparison](DIPOLE.md) finds periods of 44 to 58
+reports, outside the rotation test. Across 576 other paired
+preparations the first-quarter loop response repeats. The
+slower dipole never clears the full rotation criterion on
+either panel.
 The direction test keeps a fixed sky and the existing regular
 ball interpretation of the impulses. A surface field still
 predicts these same reports. Independent ranging must decide

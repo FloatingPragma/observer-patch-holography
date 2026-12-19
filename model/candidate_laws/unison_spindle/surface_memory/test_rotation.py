@@ -6,7 +6,7 @@ import pytest
 
 from ...unison_loom import balance
 from .. import clock_trial as trial
-from . import reports, rotation
+from . import dipole, reports, rotation
 
 
 @pytest.fixture(scope='module')
@@ -86,3 +86,29 @@ def test_endpoint_is_hidden_until_the_next_opening(archive):
 def test_new_sample_is_separate():
     assert not set(rotation.KEYS).intersection(rotation.FIRST_KEYS)
     assert len(set(rotation.KEYS)) == 96
+
+
+def test_slow_dipole_uses_each_complete_interval_once(archive):
+    assert dipole.window(*archive[:2])[1] is None
+    base = trial.ROOTS['spindle']
+    entry = json.loads((base/'manifest.json').read_bytes())['L2-6093']
+    info, tape, signs = trial.read(base, 'L2-6093', entry)
+    periods, row = dipole.window(info, tape)
+    assert periods[0] > reports.CUT
+    _, _, flux, _, _, _, opening, closing, z, _ = balance.observations(info, tape, signs)
+    basis = reports.layout(info)
+    loops = z@basis.corners[:, :3]
+    paired = (closing[:-1]+opening[1:])/2
+    electric = (flux[1:-1]-np.diff(paired, axis=0))@basis.seams[:, :3]/(reports.H*basis.k[:3])
+    phase = (np.arange(len(loops))-reports.CUT+1)/periods[0]
+    for j in range(4):
+        take = (phase > (2*j+1)/8) & (phase <= (2*j+3)/8)
+        np.testing.assert_allclose(row[2][j], loops[take].mean(axis=0), atol=1.e-11)
+        np.testing.assert_allclose(row[3][j], electric[take[1:-1]].mean(axis=0), atol=1.e-11)
+
+
+def test_slow_dipole_signs_remove_the_other_component():
+    x, p = np.array([3., 1., -1.]), np.array([1., 2., 4.])
+    answer = np.array([p+x, -x+2*p, -p-3*x, x-p])
+    data = x, p, answer, -answer, np.ones_like(answer), np.ones_like(answer)
+    np.testing.assert_allclose(np.asarray(dipole.summarize([data]))[:, :, 0], [[1., -1.]]*4)
