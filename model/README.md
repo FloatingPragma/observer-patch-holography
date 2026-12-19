@@ -1,5 +1,7 @@
 # The executable model
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 The model is a sphere of observers, each one an echosahedron: an icosahedral cell with twelve ports. Neighbouring
 cells compare small whole numbers, even them out and write down what they learned. They follow one fixed rule. The
 reference rule is the [Unison Spindle law](candidate_laws/unison_spindle/README.md), its control is the

@@ -1,5 +1,7 @@
 # Interpretation and terms
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 How to read OPH, and what its words mean. The [basis](BASIS.md) states the
 theory itself.
 
