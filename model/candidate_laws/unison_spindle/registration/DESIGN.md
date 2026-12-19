@@ -233,3 +233,22 @@ sums. Count the analogue on Loom as a control. An extra
 turn in this measurement is one possible effect of a
 species distinction. No reading by this test identifies
 a mass or rules out effects below its resolution.
+
+## Can an extra phase per crossing hide in the clock fit?
+
+This follow-up reuses the 48 test settlements. Keep the two
+published forecasts frozen. On exchanged hands retaining a
+vacancy or double, let the commuting block acquire an extra
+angle per exchange. Allow both rates to vary too. Compare
+the whole charged sample and each charge separately, on
+Spindle and Loom. Test every angle modulo a turn. Invert
+the joint sign likelihood against the frozen all-age forecast
+at risk 0.001 per group. Use a lower bound for exclusion
+and check points directly. Retain all unresolved regions.
+Check the result against a known shift of the detector
+reference and a phase common to all five components.
+
+An exchange count is available to the two receivers. Its
+conversion to a physical length is open. An additional
+rotation on one block would change the observed interference.
+A common phase has a different experimental meaning.

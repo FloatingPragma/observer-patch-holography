@@ -22,7 +22,7 @@ def test_linear_decomposition_uses_only_one_label_ages():
         beta = np.c_[terms.real, terms.imag].ravel()
         p = a+X@beta
         np.testing.assert_allclose(p, abs(clock.amplitude(row, x, y))**2, atol=1.e-13)
-    # Withhold the outcomes even while fitting an empirical pair of angles.
+    # Construct every path before reading its answer.
     np.testing.assert_array_equal(d['plus'], np.ones(len(d), bool))
     use = tags[:, 1] != 0
     data = d[use]
