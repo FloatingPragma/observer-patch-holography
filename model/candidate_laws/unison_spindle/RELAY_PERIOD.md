@@ -206,6 +206,10 @@ small supplied $|H|P$. If physical light can arrive arbitrarily
 earlier than the first field dependence, the half-write
 constraint is unavailable and these rate limits need not apply.
 
+The [repeated transmissions](REPEATED.md) allow an arbitrary
+wait before each launch and a fixed delay at each receiver.
+They use opposite arrival orders and allow unequal clock periods.
+
 ~~~sh
 python -B -m model.candidate_laws.unison_spindle.relay_period
 python -B -m pytest -q model/candidate_laws/unison_spindle/test_relay_period.py

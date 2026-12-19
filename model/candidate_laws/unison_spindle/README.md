@@ -316,6 +316,13 @@ limits how fast that scale can change. On the four bookings
 the relay hands disagree with a direct conversion from modular
 increments to these comoving periods.
 
+**How much of that test survives unknown waiting?**
+On [two repeated transmissions per contact](REPEATED.md),
+independent launch delays cancel. Under the timing assignment
+the hands still challenge a direct modular clock even when
+each receiver has its own period and fixed reporting delay.
+The later transmissions alone give weaker directional evidence.
+
 ## Can the receivers read all three slow directions?
 
 **Yes, on three of four 320-home settlements.** In the
@@ -359,7 +366,7 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     launch_metric launch_signal launch_origin launch_time launch_radius \
     launch_return return_redshift \
     round_trip relay_turn relay_echo relay_range relay_hand sender_hand relay_period \
-    sky_word spread_time
+    sky_word spread_time repeated
 do
   python -B -m "$p.$part"
 done
