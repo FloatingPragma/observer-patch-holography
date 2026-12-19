@@ -93,9 +93,15 @@ def forecasts(info, contrast):
 
 def history(key, receipts):
     info, tape, _ = round_trip.receive(key, receipts)
+    xyz = geometry.chart(np.asarray(info['faces'])).xyz
+    events, p = measurements(info, tape, xyz)
+    return events, p, directions(info, events, p)
+
+
+def measurements(info, tape, xyz):
+    """Project recorded loop readings using the caller's unit directions."""
     C = abs(balance.loops(info, balance.design(info)[0])).astype(int)
     path = shortest_path(C.T@C > 0, directed=False, unweighted=True).astype(int)
-    xyz = geometry.chart(np.asarray(info['faces'])).xyz
     rows, events = [], []
     for k, e, bit, p, q in forecasts(info, tape['lo']-tape['hi']):
         ends = np.flatnonzero(C[e])
@@ -110,8 +116,9 @@ def history(key, receipts):
                           (2*np.sin(angle[j]/2)).round(10), meter, main,
                           dot(y, main), dot(p[t, j], main), dot(y, side), side))
         events.append([int(k), int(e), int(bit)])
-    p = Panel(*(np.concatenate(col) for col in zip(*rows)))
-    return events, p, directions(info, events, p)
+    if not rows:
+        return events, None
+    return events, Panel(*(np.concatenate(col) for col in zip(*rows)))
 
 
 def combine(panels):

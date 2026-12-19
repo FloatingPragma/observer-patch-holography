@@ -158,10 +158,9 @@ Section~\ref{sec:related} says which parts are classical.
 
 \paragraph{Why Observer Patch Holography uses these results.}
 In the executable model of Observer Patch Holography~\cite{ophExecutable} the
-Unison Arc law~\cite{ophUnisonArc} puts one observer on each triangular cell of a
-fixed sphere. The Unison Arc law is the reference law, and other laws are under
-investigation. The final law, the one that unifies the theory and discharges all
-premises, has not been found. Each observer keeps a journal in versions, and version \(r+1\) adds the
+Unison Spindle law~\cite{ophUnisonSpindle} puts one observer on each triangular cell of
+a fixed sphere. The Unison Spindle law is the reference law. The final law, the one
+that unifies the theory and discharges all premises, has not been found, and we are searching for it. Each observer keeps a journal in versions, and version \(r+1\) adds the
 first readings that its neighbours held at version \(r\). The first readings are the
 observation, and the settled journals are the consistent states. The consensus
 paper~\cite{ophConsensusProtocol} proves in its theorem \emph{A journal is a ball}
@@ -169,11 +168,11 @@ that version \(r\) holds exactly the cells within \(r\) contacts, and in its the
 \emph{One set of settled journals} that each publication lowers a count by one, that
 two publications commute, and that the settled journals are the same for every order
 of work. This is Theorem~\ref{thm:cross-source-modulo} with equality, reached by the
-count of Section~\ref{sec:settling}. On twenty spheres of levels \(0\) to \(4\), with
-\(20\) to \(5{,}120\) cells, that the law's own repair settles, a version reaches another
-cell exactly as many versions after it was written as the two cells are contacts apart.
-The first cell and the last cell keep distinct arrival records and reconstruct the same
-active history~\cite{ophSimulationData}. \tagRecorded\ A version counts
+count of Section~\ref{sec:settling}. On eight spheres of \(80\) and \(320\) cells that
+the law's own repair settles, the last packet reaches each of two receivers exactly as
+many versions after the stop as the receiver's eccentricity in contacts. The two
+receivers, cell \(0\) and cell \(79\) or \(319\), keep distinct arrival records and
+reconstruct the same active history~\cite{ophSimulationData}. \tagRecorded\ A version counts
 contacts. Elapsed time is a calibrated reading of an observer's own clock, which these
 theorems do not supply.
 
@@ -1656,7 +1655,7 @@ Step & Kind & Source\\
 \bottomrule
 \endfoot
 Journals of the observers, Section~\ref{sec:intro} & \tagLean & \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak iff\_\allowbreak graph\_\allowbreak ball}\\
-Journals on the settled spheres, Section~\ref{sec:intro} & \tagRecorded & \lawref{round_screen/spectra/README.md}{twenty settled spheres}, \cite{ophSimulationData}\\
+Journals on the settled spheres, Section~\ref{sec:intro} & \tagRecorded & \spindleref{manifest.json}{eight settled spheres}, \cite{ophSimulationData}\\
 What you see settles what you get, Theorem~\ref{thm:cross-source-modulo} & \tagLean & \leanref{ObservableNormalForms/ObserverConfluence}{boundaryIdentifiesModulo\_\allowbreak iff\_\allowbreak observerEndpointUniqueModulo}\\
 None, one or many, Corollary~\ref{cor:empty-singleton} & \tagLean & \leanref{ObservableNormalForms/Exact}{empty\_\allowbreak fiber\_\allowbreak no\_\allowbreak reachable\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak forces\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak weakNormalization\_\allowbreak confluent}\\
 The solver, Proposition~\ref{thm:universal} & \tagLean & \leanref{ObservableNormalForms/Exact}{observableDetermined\_\allowbreak iff\_\allowbreak unique\_\allowbreak partialNormalizer}\\

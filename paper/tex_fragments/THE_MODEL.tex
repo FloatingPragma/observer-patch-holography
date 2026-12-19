@@ -1,4 +1,4 @@
-% The model in one page. Shared by the OPH papers; edit only with the law's SPEC.md at hand.
+% The model in one page. Shared by the OPH papers; edit only with the Unison Spindle law's description at hand.
 \section{The model in one page}
 \label{sec:the-model}
 
@@ -10,36 +10,45 @@ in the notebooks.
 \end{intuition}
 
 \paragraph{Observers and contacts.} The screen is an icosahedron whose twenty faces are subdivided \(L\) times into four,
-a sphere of \(20\cdot4^{L}\) triangular cells, the \emph{homes}, with \(10\cdot4^{L}+2\) corners. Each home is one
-\emph{native observer}, built as an \emph{echosahedron}: an icosahedral cell with twelve ports, three of which, its
-gateways, each meet a port of a neighbouring home across a seam (Figure~\ref{fig:the-model}a). The hypothesis is that
-our Universe is the sphere of size \(L=202\). A home holds a \emph{load} of \(0\), \(1\) or \(2\) units, drawn at the start
-with probabilities \(\tfrac17,\tfrac57,\tfrac17\), and a random priority. Each corner holds a small memory shared by the
-five or six homes around it: one position and one rate, opened in a thermal state. Two homes that share a seam meet there
-as a \emph{contact} once in every pass.
+a sphere of \(20\cdot4^{L}\) triangular cells, the \emph{homes}, with \(30\cdot4^{L}\) seams and \(10\cdot4^{L}+2\)
+corners. Each home is one \emph{native observer}, built as an \emph{echosahedron}: an icosahedral cell with twelve ports,
+three of which, its gateways, each meet a port of a neighbouring home across a seam (Figure~\ref{fig:the-model}a). The
+hypothesis is that our Universe is the sphere of size \(L=202\). A home holds a \emph{load} of \(0\), \(1\) or \(2\)
+units, drawn at the start with probabilities \(\tfrac17,\tfrac57,\tfrac17\), a random priority and a private five-level
+\emph{hand}. Each seam carries a \emph{link}, a turn in \(S(U(3)\times U(2))\), and an electric field in the same two
+blocks. Corners hold no memory: the homes around a corner read the loop of links around it. Two homes that share a seam
+meet there as a \emph{contact} once in every pass.
 
 \paragraph{One rule: compare and even out.} The repair runs in passes, and a pass runs only while a vacancy and a
 double both exist somewhere on the sphere; the homes agree on that by passing two bits from neighbour to neighbour. In a
-pass every seam takes two independent noisy readings of the same difference of its corner memories, one at either end,
-weighted by a supplied round chart of radius \(R\).
-The two homes bring their loads as close together as whole units allow (Figure~\ref{fig:the-model}b). When the sum is
-odd, the home with the higher reading receives the spare unit. The contrast of the two readings is pure noise, so every
-allocation is a fair coin, independent of the memories, and the mean of the two readings measures the difference. The
-unit that moves kicks the measured memory. Each corner is also read against zero with the small coefficient
-\(m=\sqrt{3/2}/(2R)\), every corner's rate is read, and every seam difference is read once more to close the pass. Every
-strict repair lowers the sum of squared loads by two, so the sphere settles with probability one and stops by itself at
-the first load minimum that all homes agree on. This is the \emph{Unison Arc law}, the reference member of the Unison family of
-repair laws, our leading candidate family. In these laws observers reconstruct a quantum field in two space dimensions and
-one time from their own records; a reconstruction of de Sitter space with gravity has been shown only conditionally. Other
-laws are under investigation, and the final law, the one that unifies the theory and discharges all premises, has not
-been found.
+pass both ends of every seam read the same component of its electric field, each with noise of its own. The two homes
+bring their loads as close together as whole units allow (Figure~\ref{fig:the-model}b). When the sum is odd, the home
+with the higher reading receives the spare unit. The contrast of the two readings is pure noise, so every allocation is a
+fair coin, independent of the field, and the mean of the two readings measures the field. The same contrast turns the
+two homes' hands in opposite directions, and when a unit moves, the hands change homes through the link. The moved units
+charge the field, the loops of links pull on it, and the field drags the links along. The field never acts back on the
+loads. Every strict repair lowers the sum of squared loads by two, so the sphere settles with probability one and stops
+by itself at the first load minimum that all homes agree on.
+
+\paragraph{The reference law and its control.} This is the \emph{Unison Spindle law}, the reference member of the Unison
+family of repair laws, our leading candidate family. Its control is the \emph{Unison Loom law}. The two laws differ in
+one place: before every version Spindle turns the whole hand at two incommensurate rates, \(\pi/6\) and \(\rho\pi/6\)
+with \(\rho=(3+\sqrt5)/2\), where Loom turns one block of the hand by the single phase \(\pi/6\). One recorded sign of a
+Spindle hand therefore shows two frequencies, and its observers can detect extra whole turns of their clocks that leave
+every Loom sign unchanged. The hand never acts on loads, links or field, so on the same opening all other records of the
+two laws are identical. In these laws observers reconstruct effective field descriptions of their own records. A
+three-dimensional reconstruction with gravity is shown only conditionally, and holographic decoding into three
+dimensions is ongoing research. The final law, the one that unifies the theory and discharges all premises, has not
+been found. The search for it is ongoing, and that law must produce exactly the measured particle spectrum and
+meet all 31 criteria of the OpenWave comparison.
 
 \paragraph{One habit: pass on the news.} After every pass each home commits one \emph{version} of its journal: a hash
-over its own and its three neighbours' preceding versions, its load exchanges and the readings on its seams
-and corners. Copying by reference carries each version one contact further per version, so the first \(t\) versions of
-home \(j\) reach home \(i\) by its version \(t+d(i,j)\), where \(d\) counts contacts. After \(k\) versions the journal
-holds exactly the homes within \(k\) contacts (Figure~\ref{fig:the-model}c). Each home seals its journal once the last
-news has arrived, and every legal order of work gives the same finished journals \cite{ophConsensus}.
+over its own and its three neighbours' preceding versions, its load exchanges, the readings on its seams and corners and
+the sign of its hand when it was read. Copying by reference carries each version one contact further per version, so
+the first \(t\) versions of home \(j\) reach home \(i\) by its version \(t+d(i,j)\), where \(d\) counts contacts. After
+\(k\) versions the journal holds exactly the homes within \(k\) contacts (Figure~\ref{fig:the-model}c). Each home seals
+its journal once the last news has arrived, and every legal order of work gives the same finished journals
+\cite{ophConsensus}.
 
 \paragraph{Two layers of observers.} Native observers are layer~1. They compute the laws, which are whatever their repairs
 leave standing. Observers like us are layer~2: patches of very many cells that act as one, inside the world those laws
@@ -47,18 +56,20 @@ make. A patch observer reads the pooled journals of its cells, so what is shown 
 holds for the ball around a patch.
 
 \paragraph{No clock is given.} The model has no universal time and no background space. An observer's clock is a count of
-its own records: each home carries a private two-level hand that turns by the fixed phase \(\pi/6\) per committed version
-and is read when its exchanges moved load. A sequence of comparisons has an order, which is no duration. Distances,
-angles and durations enter only where observers calibrate them, and the text says where.
+its own records: each home's hand turns by a fixed amount per committed version and is read when its load changed. A
+sequence of comparisons has an order, which is no duration. Distances, angles and durations enter only where observers
+calibrate them, and the text says where. Cosmology starts with what a late observer measures today. The repair history
+orders the events on the screen, the observer's history holds what that observer measures and compares on its own
+clock, and a cosmological history such as \(\Lambda\)CDM is an effective reconstruction of those readings.
 
 \paragraph{How we know.} Every statement below carries its kind. \tagModel\ follows from the law itself. \tagProved\ and
 \tagLean\ mark theorems with a written or a machine-checked proof. \tagRecorded\ is computed from the packets that named
-homes received on spheres that the law's own repair settled: twenty complete spheres of \(20\) to \(5{,}120\) homes.
-\tagPrepared\ is read on a settled history that also carries a recorded experimental operation, a pulse or a probe.
-\tagSupplied\ marks a calibration, detector or field that we put in by hand, and \tagOpen\ the link that has not been
-established. A property computed from the definition of the law, such as the exact probability of a set of readings, is
-a calculation and is called so. The law, its runs and their checks are described in the executable-model paper
-\cite{ophExecutable}.
+homes received on spheres that the law's own repair settled: eight complete spheres of \(80\) and \(320\) homes, and a
+confirmation cohort of eight further spheres of \(320\) homes. \tagPrepared\ is read on a settled history that also
+carries a recorded experimental operation, a pulse or a probe. \tagSupplied\ marks a calibration, detector, chart or
+action that we put in by hand, and \tagOpen\ a link that is open. A property computed from the definition of the law,
+such as the exact probability of a set of readings, is a calculation and is called so. The law, its runs and their
+checks are described in the executable-model paper \cite{ophExecutable}.
 
 \begin{figure}[ht]
 \centering

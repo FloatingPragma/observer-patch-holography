@@ -1,0 +1,2890 @@
+{
+  "facets_sha256": "b33911441a2f460ff9ccb4a896f37a2bc3fc65ab118790fe17bdc36970d32887",
+  "manifests": {
+    "fit": "ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767",
+    "check": "e4b24a40652213c479a4c57fe6aeb85832f3a66bed9da608deb9effa0224681c"
+  },
+  "action": 0.000109,
+  "modular_step": 0.4766001445633545,
+  "field_step": 0.3333333333333333,
+  "layouts": {
+    "L1": {
+      "speed2": 0.45913667367605165,
+      "mass2": 0.11173565058089985,
+      "alignment": [
+        0.999942474934808,
+        0.9992141866858661,
+        0.9957794628816447,
+        0.9952264730678413
+      ]
+    },
+    "L2": {
+      "speed2": 0.13011740771150732,
+      "mass2": 0.008233834459645373,
+      "alignment": [
+        0.9999522848255743,
+        0.9992658899901652,
+        0.9977775474791867,
+        0.9921760499523166
+      ]
+    }
+  },
+  "histories": {
+    "L1-6092": {
+      "writes": 25,
+      "numerical": {
+        "oscillator": 2.1871393585115584e-14,
+        "independent_early": 2.431832513138943e-12
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 536.5333899845446,
+          "upper": 0.8791424319836526,
+          "gain_vs_classical_mesh": 0.04659630578565642,
+          "separation": 7.037097494699009e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 536.7442692675929,
+          "upper": 0.8778279036066218,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 7.052185972457645e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1020.9118122260624,
+          "upper": 2.8471518495355886e-27,
+          "gain_vs_classical_mesh": -242.14261481497323,
+          "separation": 24.52181869394792,
+          "toward_mesh": 22.137387684224375,
+          "two_sided": 1.3800693845774956e-108
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 518.1577660573381,
+          "upper": 0.32176438268677104,
+          "gain_vs_classical_mesh": -2.880903966066498,
+          "separation": 3.687449336258037,
+          "toward_mesh": 2.630175320375329,
+          "two_sided": 0.008534084447787355
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 518.4785201671882,
+          "upper": 0.31821872835417886,
+          "gain_vs_classical_mesh": -2.9535932687521154,
+          "separation": 3.7026936142481857,
+          "toward_mesh": 2.6490345383980345,
+          "two_sided": 0.008072208159163598
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 933.0885077190361,
+          "upper": 4.992411680471709e-28,
+          "gain_vs_classical_mesh": -210.3462747969155,
+          "separation": 21.39342738791713,
+          "toward_mesh": 20.52989114383681,
+          "two_sided": 1.1643540590550255e-93
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 520.1816068168158,
+          "upper": 0.29970036645331255,
+          "gain_vs_classical_mesh": -3.893022959867159,
+          "separation": 3.726327931042961,
+          "toward_mesh": 2.9107083869410255,
+          "two_sided": 0.0036061040732568842
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 520.4789982410006,
+          "upper": 0.2965214607799197,
+          "gain_vs_classical_mesh": -4.041784700117421,
+          "separation": 3.77262699194679,
+          "toward_mesh": 2.960433904011613,
+          "two_sided": 0.0030720603269030174
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 600,
+          "chi2": 564.2314899928297,
+          "upper": 0.8495409737708591,
+          "gain_vs_classical_mesh": 0.04335651322608951,
+          "separation": 7.360682800506858e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 600,
+          "chi2": 564.4407933007835,
+          "upper": 0.8480656717187738,
+          "gain_vs_classical_mesh": 5.684341886080802e-14,
+          "separation": 7.37722705910148e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 600,
+          "chi2": 1081.2974286121403,
+          "upper": 4.7835930991915734e-30,
+          "gain_vs_classical_mesh": -258.4896127964292,
+          "separation": 25.135330628152076,
+          "toward_mesh": 22.85330560002848,
+          "two_sided": 1.3548686602693063e-115
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 525,
+          "chi2": 544.6239759032173,
+          "upper": 0.2680451233840404,
+          "gain_vs_classical_mesh": -2.846713210236837,
+          "separation": 3.804117082137522,
+          "toward_mesh": 2.651514708951088,
+          "two_sided": 0.008013162264979775
+        },
+        "classical": {
+          "n": 525,
+          "chi2": 544.927516694298,
+          "upper": 0.26504297201628585,
+          "gain_vs_classical_mesh": -2.907142225945563,
+          "separation": 3.8204853030617247,
+          "toward_mesh": 2.671177976583893,
+          "two_sided": 0.007558555839022879
+        },
+        "no_polarization": {
+          "n": 525,
+          "chi2": 991.8848676177097,
+          "upper": 3.8439619017511115e-31,
+          "gain_vs_classical_mesh": -226.477159067483,
+          "separation": 22.05098767465732,
+          "toward_mesh": 21.296302030110454,
+          "two_sided": 1.2284479386326132e-100
+        },
+        "facets_4": {
+          "n": 525,
+          "chi2": 546.4728089334003,
+          "upper": 0.25004541121696877,
+          "gain_vs_classical_mesh": -3.7713366191235966,
+          "separation": 3.8641627475598392,
+          "toward_mesh": 2.90630141112019,
+          "two_sided": 0.00365728967559338
+        },
+        "facets_5": {
+          "n": 525,
+          "chi2": 546.7542522421933,
+          "upper": 0.2473661793237641,
+          "gain_vs_classical_mesh": -3.9121270532329833,
+          "separation": 3.911929058562704,
+          "toward_mesh": 2.9542610494493813,
+          "two_sided": 0.003134187630142393
+        }
+      }
+    },
+    "L1-7092": {
+      "writes": 6,
+      "numerical": {
+        "oscillator": 7.771561172376096e-15,
+        "independent_early": 8.43769498715119e-15
+      },
+      "early_low": {
+        "field": {
+          "n": 144,
+          "chi2": 142.677736706129,
+          "upper": 0.5154862481451776,
+          "gain_vs_classical_mesh": -0.00585231053024057,
+          "separation": 1.6622594610754436e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 144,
+          "chi2": 142.69545375318856,
+          "upper": 0.5150676732311437,
+          "gain_vs_classical_mesh": 1.4210854715202004e-14,
+          "separation": 1.6635908054307224e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 144,
+          "chi2": 237.98028583631307,
+          "upper": 1.371343722409018e-06,
+          "gain_vs_classical_mesh": -47.657126875622275,
+          "separation": 9.771487067534553,
+          "toward_mesh": 9.762306766748656,
+          "two_sided": 1.633956473922666e-22
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 126,
+          "chi2": 124.21217825634366,
+          "upper": 0.5283399352310978,
+          "gain_vs_classical_mesh": -0.5411190704512427,
+          "separation": 1.4057114758604885,
+          "toward_mesh": 1.0794143815581958,
+          "two_sided": 0.28040304263750515
+        },
+        "classical": {
+          "n": 126,
+          "chi2": 124.23220993550319,
+          "upper": 0.5278332075244428,
+          "gain_vs_classical_mesh": -0.5292130200525307,
+          "separation": 1.4074688503296189,
+          "toward_mesh": 1.0797377874620298,
+          "two_sided": 0.2802589617890765
+        },
+        "no_polarization": {
+          "n": 126,
+          "chi2": 249.84369601879837,
+          "upper": 3.4062875691478956e-10,
+          "gain_vs_classical_mesh": -63.3568779516786,
+          "separation": 11.754628042557377,
+          "toward_mesh": 11.266263076797085,
+          "two_sided": 1.925706311539005e-29
+        },
+        "facets_4": {
+          "n": 126,
+          "chi2": 125.24215138332673,
+          "upper": 0.5023150470201473,
+          "gain_vs_classical_mesh": -1.0561552898273494,
+          "separation": 1.5177597750299479,
+          "toward_mesh": 1.4468777021944186,
+          "two_sided": 0.14793117922645144
+        },
+        "facets_5": {
+          "n": 126,
+          "chi2": 125.30374503037288,
+          "upper": 0.5007618484635634,
+          "gain_vs_classical_mesh": -1.0869686204097857,
+          "separation": 1.5383657175730507,
+          "toward_mesh": 1.4679936556558812,
+          "two_sided": 0.14210594624817738
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 144,
+          "chi2": 142.677736706129,
+          "upper": 0.5154862481451776,
+          "gain_vs_classical_mesh": -0.00585231053024057,
+          "separation": 1.6622594610754436e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 144,
+          "chi2": 142.69545375318856,
+          "upper": 0.5150676732311437,
+          "gain_vs_classical_mesh": 1.4210854715202004e-14,
+          "separation": 1.6635908054307224e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 144,
+          "chi2": 237.98028583631307,
+          "upper": 1.371343722409018e-06,
+          "gain_vs_classical_mesh": -47.657126875622275,
+          "separation": 9.771487067534553,
+          "toward_mesh": 9.762306766748656,
+          "two_sided": 1.633956473922666e-22
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 126,
+          "chi2": 124.21217825634366,
+          "upper": 0.5283399352310978,
+          "gain_vs_classical_mesh": -0.5411190704512427,
+          "separation": 1.4057114758604885,
+          "toward_mesh": 1.0794143815581958,
+          "two_sided": 0.28040304263750515
+        },
+        "classical": {
+          "n": 126,
+          "chi2": 124.23220993550319,
+          "upper": 0.5278332075244428,
+          "gain_vs_classical_mesh": -0.5292130200525307,
+          "separation": 1.4074688503296189,
+          "toward_mesh": 1.0797377874620298,
+          "two_sided": 0.2802589617890765
+        },
+        "no_polarization": {
+          "n": 126,
+          "chi2": 249.84369601879837,
+          "upper": 3.4062875691478956e-10,
+          "gain_vs_classical_mesh": -63.3568779516786,
+          "separation": 11.754628042557377,
+          "toward_mesh": 11.266263076797085,
+          "two_sided": 1.925706311539005e-29
+        },
+        "facets_4": {
+          "n": 126,
+          "chi2": 125.24215138332673,
+          "upper": 0.5023150470201473,
+          "gain_vs_classical_mesh": -1.0561552898273494,
+          "separation": 1.5177597750299479,
+          "toward_mesh": 1.4468777021944186,
+          "two_sided": 0.14793117922645144
+        },
+        "facets_5": {
+          "n": 126,
+          "chi2": 125.30374503037288,
+          "upper": 0.5007618484635634,
+          "gain_vs_classical_mesh": -1.0869686204097857,
+          "separation": 1.5383657175730507,
+          "toward_mesh": 1.4679936556558812,
+          "two_sided": 0.14210594624817738
+        }
+      }
+    },
+    "L1-8092": {
+      "writes": 18,
+      "numerical": {
+        "oscillator": 1.7763568394002505e-14,
+        "independent_early": 3.9479530755670567e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 432,
+          "chi2": 450.7524998331975,
+          "upper": 0.25733903815707393,
+          "gain_vs_classical_mesh": -0.010862208061668419,
+          "separation": 5.155091779215828e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 432,
+          "chi2": 450.81904042140013,
+          "upper": 0.25662965454355635,
+          "gain_vs_classical_mesh": 2.842170943040401e-14,
+          "separation": 5.1632240845497354e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 432,
+          "chi2": 922.2014870328596,
+          "upper": 1.1676890818881595e-37,
+          "gain_vs_classical_mesh": -235.73535580789274,
+          "separation": 21.791928581685625,
+          "toward_mesh": 21.713019454924922,
+          "two_sided": 1.5456265739754327e-104
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 378,
+          "chi2": 394.17295201539713,
+          "upper": 0.27286090261561574,
+          "gain_vs_classical_mesh": -7.128782608262357,
+          "separation": 2.9949043290885773,
+          "toward_mesh": 3.876069277206768,
+          "two_sided": 0.00010615747100832901
+        },
+        "classical": {
+          "n": 378,
+          "chi2": 394.3951520163318,
+          "upper": 0.2702557240991029,
+          "gain_vs_classical_mesh": -7.174116841359449,
+          "separation": 3.0039412798794327,
+          "toward_mesh": 3.8902053532518917,
+          "two_sided": 0.00010015942617569893
+        },
+        "no_polarization": {
+          "n": 378,
+          "chi2": 660.7307628990354,
+          "upper": 1.0620325376260663e-17,
+          "gain_vs_classical_mesh": -140.4076880500815,
+          "separation": 17.127358712213915,
+          "toward_mesh": 16.761244344901865,
+          "two_sided": 4.687108270201831e-63
+        },
+        "facets_4": {
+          "n": 378,
+          "chi2": 388.42197905313355,
+          "upper": 0.3446484490513178,
+          "gain_vs_classical_mesh": -4.253445108385034,
+          "separation": 3.493560984763547,
+          "toward_mesh": 2.9635690987904755,
+          "two_sided": 0.003040937797797869
+        },
+        "facets_5": {
+          "n": 378,
+          "chi2": 388.74456615356576,
+          "upper": 0.34041662990513977,
+          "gain_vs_classical_mesh": -4.41478818046584,
+          "separation": 3.5364833591997167,
+          "toward_mesh": 3.015876692584813,
+          "two_sided": 0.0025623743964451077
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 432,
+          "chi2": 450.7524998331975,
+          "upper": 0.25733903815707393,
+          "gain_vs_classical_mesh": -0.010862208061668419,
+          "separation": 5.155091779215828e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 432,
+          "chi2": 450.81904042140013,
+          "upper": 0.25662965454355635,
+          "gain_vs_classical_mesh": 2.842170943040401e-14,
+          "separation": 5.1632240845497354e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 432,
+          "chi2": 922.2014870328596,
+          "upper": 1.1676890818881595e-37,
+          "gain_vs_classical_mesh": -235.73535580789274,
+          "separation": 21.791928581685625,
+          "toward_mesh": 21.713019454924922,
+          "two_sided": 1.5456265739754327e-104
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 378,
+          "chi2": 394.17295201539713,
+          "upper": 0.27286090261561574,
+          "gain_vs_classical_mesh": -7.128782608262357,
+          "separation": 2.9949043290885773,
+          "toward_mesh": 3.876069277206768,
+          "two_sided": 0.00010615747100832901
+        },
+        "classical": {
+          "n": 378,
+          "chi2": 394.3951520163318,
+          "upper": 0.2702557240991029,
+          "gain_vs_classical_mesh": -7.174116841359449,
+          "separation": 3.0039412798794327,
+          "toward_mesh": 3.8902053532518917,
+          "two_sided": 0.00010015942617569893
+        },
+        "no_polarization": {
+          "n": 378,
+          "chi2": 660.7307628990354,
+          "upper": 1.0620325376260663e-17,
+          "gain_vs_classical_mesh": -140.4076880500815,
+          "separation": 17.127358712213915,
+          "toward_mesh": 16.761244344901865,
+          "two_sided": 4.687108270201831e-63
+        },
+        "facets_4": {
+          "n": 378,
+          "chi2": 388.42197905313355,
+          "upper": 0.3446484490513178,
+          "gain_vs_classical_mesh": -4.253445108385034,
+          "separation": 3.493560984763547,
+          "toward_mesh": 2.9635690987904755,
+          "two_sided": 0.003040937797797869
+        },
+        "facets_5": {
+          "n": 378,
+          "chi2": 388.74456615356576,
+          "upper": 0.34041662990513977,
+          "gain_vs_classical_mesh": -4.41478818046584,
+          "separation": 3.5364833591997167,
+          "toward_mesh": 3.015876692584813,
+          "two_sided": 0.0025623743964451077
+        }
+      }
+    },
+    "L1-9092": {
+      "writes": 9,
+      "numerical": {
+        "oscillator": 1.0658141036401503e-14,
+        "independent_early": 1.509903313490213e-14
+      },
+      "early_low": {
+        "field": {
+          "n": 216,
+          "chi2": 212.17782631240723,
+          "upper": 0.560745973003346,
+          "gain_vs_classical_mesh": 0.012242742151718077,
+          "separation": 2.017132766142459e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 216,
+          "chi2": 212.2464442954893,
+          "upper": 0.5594287573897917,
+          "gain_vs_classical_mesh": -1.4210854715202004e-14,
+          "separation": 2.019107763630704e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 216,
+          "chi2": 340.4803268412186,
+          "upper": 1.318335318624844e-07,
+          "gain_vs_classical_mesh": -64.13900752225396,
+          "separation": 11.242597614870272,
+          "toward_mesh": 11.327386711849202,
+          "two_sided": 9.602714846136968e-30
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 189,
+          "chi2": 175.73153031222404,
+          "upper": 0.7468504182641065,
+          "gain_vs_classical_mesh": -1.606176949825997,
+          "separation": 1.4666676101609972,
+          "toward_mesh": 1.8121754694488725,
+          "two_sided": 0.06995908813165787
+        },
+        "classical": {
+          "n": 189,
+          "chi2": 175.75975967527413,
+          "upper": 0.7463627127702248,
+          "gain_vs_classical_mesh": -1.5874087502259755,
+          "separation": 1.4694141720412428,
+          "toward_mesh": 1.8150075080730468,
+          "two_sided": 0.06952275567786348
+        },
+        "no_polarization": {
+          "n": 189,
+          "chi2": 539.1727984399038,
+          "upper": 2.1126498652236034e-35,
+          "gain_vs_classical_mesh": -183.32681101366586,
+          "separation": 18.613560684216715,
+          "toward_mesh": 19.154597173032712,
+          "two_sided": 8.860824970255456e-82
+        },
+        "facets_4": {
+          "n": 189,
+          "chi2": 180.536238004257,
+          "upper": 0.6582069513101667,
+          "gain_vs_classical_mesh": -4.008605274002645,
+          "separation": 1.990025736656257,
+          "toward_mesh": 2.997756576560508,
+          "two_sided": 0.0027197481378818493
+        },
+        "facets_5": {
+          "n": 189,
+          "chi2": 180.69952837851434,
+          "upper": 0.6550238875283096,
+          "gain_vs_classical_mesh": -4.090275221557359,
+          "separation": 2.015721086248555,
+          "toward_mesh": 3.025596427641111,
+          "two_sided": 0.002481432660524122
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 216,
+          "chi2": 212.17782631240723,
+          "upper": 0.560745973003346,
+          "gain_vs_classical_mesh": 0.012242742151718077,
+          "separation": 2.017132766142459e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 216,
+          "chi2": 212.2464442954893,
+          "upper": 0.5594287573897917,
+          "gain_vs_classical_mesh": -1.4210854715202004e-14,
+          "separation": 2.019107763630704e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 216,
+          "chi2": 340.4803268412186,
+          "upper": 1.318335318624844e-07,
+          "gain_vs_classical_mesh": -64.13900752225396,
+          "separation": 11.242597614870272,
+          "toward_mesh": 11.327386711849202,
+          "two_sided": 9.602714846136968e-30
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 189,
+          "chi2": 175.73153031222404,
+          "upper": 0.7468504182641065,
+          "gain_vs_classical_mesh": -1.606176949825997,
+          "separation": 1.4666676101609972,
+          "toward_mesh": 1.8121754694488725,
+          "two_sided": 0.06995908813165787
+        },
+        "classical": {
+          "n": 189,
+          "chi2": 175.75975967527413,
+          "upper": 0.7463627127702248,
+          "gain_vs_classical_mesh": -1.5874087502259755,
+          "separation": 1.4694141720412428,
+          "toward_mesh": 1.8150075080730468,
+          "two_sided": 0.06952275567786348
+        },
+        "no_polarization": {
+          "n": 189,
+          "chi2": 539.1727984399038,
+          "upper": 2.1126498652236034e-35,
+          "gain_vs_classical_mesh": -183.32681101366586,
+          "separation": 18.613560684216715,
+          "toward_mesh": 19.154597173032712,
+          "two_sided": 8.860824970255456e-82
+        },
+        "facets_4": {
+          "n": 189,
+          "chi2": 180.536238004257,
+          "upper": 0.6582069513101667,
+          "gain_vs_classical_mesh": -4.008605274002645,
+          "separation": 1.990025736656257,
+          "toward_mesh": 2.997756576560508,
+          "two_sided": 0.0027197481378818493
+        },
+        "facets_5": {
+          "n": 189,
+          "chi2": 180.69952837851434,
+          "upper": 0.6550238875283096,
+          "gain_vs_classical_mesh": -4.090275221557359,
+          "separation": 2.015721086248555,
+          "toward_mesh": 3.025596427641111,
+          "two_sided": 0.002481432660524122
+        }
+      }
+    },
+    "L2-6093": {
+      "writes": 165,
+      "numerical": {
+        "oscillator": 1.525446435834965e-13,
+        "independent_early": 2.015276834299584e-12
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 576.6730598290428,
+          "upper": 0.4842601957066381,
+          "gain_vs_classical_mesh": -0.0038143715771301046,
+          "separation": 4.3965884961029164e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 576.7269120348514,
+          "upper": 0.4836283051393061,
+          "gain_vs_classical_mesh": -5.684341886080802e-14,
+          "separation": 4.4008564378216085e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1062.174789027665,
+          "upper": 2.583090795391585e-31,
+          "gain_vs_classical_mesh": -242.7546789708882,
+          "separation": 21.681101904309354,
+          "toward_mesh": 22.03697748391973,
+          "two_sided": 1.2736091926910873e-107
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 506.2959915669795,
+          "upper": 0.46287254160498176,
+          "gain_vs_classical_mesh": -3.590578930401079,
+          "separation": 1.4533066392354932,
+          "toward_mesh": 3.185340351966017,
+          "two_sided": 0.001445838541178878
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 506.3934303585939,
+          "upper": 0.4616575549770684,
+          "gain_vs_classical_mesh": -3.593935648251744,
+          "separation": 1.4566960365712625,
+          "toward_mesh": 3.195530984411551,
+          "two_sided": 0.0013957379565435171
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 846.5685893085374,
+          "upper": 8.554701425983859e-20,
+          "gain_vs_classical_mesh": -173.72687780118002,
+          "separation": 19.270422334276358,
+          "toward_mesh": 18.64951931490073,
+          "two_sided": 1.2741767696467336e-77
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 499.09345589834226,
+          "upper": 0.5533101275599346,
+          "gain_vs_classical_mesh": 0.010630510967111068,
+          "separation": 0.5255967141601666,
+          "toward_mesh": 0.2035791572346506,
+          "two_sided": 0.8386823821616827
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 499.1155424464308,
+          "upper": 0.5530333017610942,
+          "gain_vs_classical_mesh": -0.0004446064333748223,
+          "separation": 0.557785355064778,
+          "toward_mesh": 0.24288959794668416,
+          "two_sided": 0.808090923953212
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 3960,
+          "chi2": 3905.5253555823438,
+          "upper": 0.7282215208194117,
+          "gain_vs_classical_mesh": 0.013154549388697645,
+          "separation": 3.50241884843288e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 3960,
+          "chi2": 3905.974346209529,
+          "upper": 0.7265298330624391,
+          "gain_vs_classical_mesh": -2.2737367544323206e-13,
+          "separation": 3.523000710385735e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 3960,
+          "chi2": 9662.014534638862,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -2878.2314349788703,
+          "separation": 76.89181250611028,
+          "toward_mesh": 75.87829984241861,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 3465,
+          "chi2": 3618.737371487693,
+          "upper": 0.033765603516524204,
+          "gain_vs_classical_mesh": -41.39105469174727,
+          "separation": 8.920975950222337,
+          "toward_mesh": 9.090160570963448,
+          "two_sided": 9.88928977346443e-20
+        },
+        "classical": {
+          "n": 3465,
+          "chi2": 3622.2655934563413,
+          "upper": 0.030791647589856624,
+          "gain_vs_classical_mesh": -42.843297262679926,
+          "separation": 9.071265083620915,
+          "toward_mesh": 9.258600823272976,
+          "two_sided": 2.0712854915787382e-20
+        },
+        "no_polarization": {
+          "n": 3465,
+          "chi2": 8373.7857529434,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -2418.915245419601,
+          "separation": 69.27987502178516,
+          "toward_mesh": 69.5537618769477,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 3465,
+          "chi2": 3542.3818672359394,
+          "upper": 0.17600118888476549,
+          "gain_vs_classical_mesh": -3.213704019127864,
+          "separation": 3.677215141376887,
+          "toward_mesh": 2.69384528221808,
+          "two_sided": 0.0070632943671971
+        },
+        "facets_5": {
+          "n": 3465,
+          "chi2": 3543.537843208431,
+          "upper": 0.1724841665293461,
+          "gain_vs_classical_mesh": -3.7919109285730492,
+          "separation": 3.8830716734286552,
+          "toward_mesh": 2.900991490050883,
+          "two_sided": 0.0037198398028922895
+        }
+      }
+    },
+    "L2-7093": {
+      "writes": 87,
+      "numerical": {
+        "oscillator": 7.771561172376096e-14,
+        "independent_early": 6.075140390748857e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 549.7865129942836,
+          "upper": 0.7777571662682853,
+          "gain_vs_classical_mesh": -0.024940463321991346,
+          "separation": 2.6098124563628022e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 549.7981130166024,
+          "upper": 0.7776521618524738,
+          "gain_vs_classical_mesh": -5.684341886080802e-14,
+          "separation": 2.6118686205578064e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 923.3046084708467,
+          "upper": 1.5339203314380961e-18,
+          "gain_vs_classical_mesh": -186.78398820160353,
+          "separation": 19.4720798536087,
+          "toward_mesh": 19.32715957824056,
+          "two_sided": 3.1741882638065118e-83
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 506.3548926464589,
+          "upper": 0.46213802978128493,
+          "gain_vs_classical_mesh": 0.37637377744266637,
+          "separation": 1.6411637450350292,
+          "toward_mesh": 0.6117488011485118,
+          "two_sided": 0.5407039686130741
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 506.51206372849276,
+          "upper": 0.4601789824975419,
+          "gain_vs_classical_mesh": 0.34315091438224954,
+          "separation": 1.6446876863585773,
+          "toward_mesh": 0.61370185161553,
+          "two_sided": 0.5394123645862189
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 939.9232177153534,
+          "upper": 1.0142235044410774e-28,
+          "gain_vs_classical_mesh": -216.4077887570046,
+          "separation": 20.61489932148115,
+          "toward_mesh": 20.806721565668855,
+          "two_sided": 3.762086127065944e-96
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 506.8069726772786,
+          "upper": 0.4565068478410898,
+          "gain_vs_classical_mesh": 0.15027536908235803,
+          "separation": 0.9080218421100875,
+          "toward_mesh": 0.32674489335405554,
+          "two_sided": 0.7438608422439636
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 506.8288015001973,
+          "upper": 0.45623524089351397,
+          "gain_vs_classical_mesh": 0.13932911426681618,
+          "separation": 0.9621427757221095,
+          "toward_mesh": 0.37225330656271444,
+          "two_sided": 0.7097042603606054
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 2088,
+          "chi2": 2164.55427212433,
+          "upper": 0.11884961052201537,
+          "gain_vs_classical_mesh": 0.04408433436923355,
+          "separation": 1.440761103590545e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 2088,
+          "chi2": 2164.865309235025,
+          "upper": 0.11791860925940602,
+          "gain_vs_classical_mesh": 2.2737367544323206e-13,
+          "separation": 1.4448041645258044e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 2088,
+          "chi2": 4108.575580246477,
+          "upper": 1.7280582849270584e-134,
+          "gain_vs_classical_mesh": -971.9665697267044,
+          "separation": 43.51437607227883,
+          "toward_mesh": 44.09487828468007,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1827,
+          "chi2": 1789.3809837353188,
+          "upper": 0.7309236602052998,
+          "gain_vs_classical_mesh": -16.117712017602962,
+          "separation": 5.824541007977591,
+          "toward_mesh": 5.678078541507898,
+          "two_sided": 1.3621617116903383e-08
+        },
+        "classical": {
+          "n": 1827,
+          "chi2": 1790.2969717641133,
+          "upper": 0.7258291545106106,
+          "gain_vs_classical_mesh": -16.411266324151597,
+          "separation": 5.874982223090242,
+          "toward_mesh": 5.730906597919048,
+          "two_sided": 9.989526512519056e-09
+        },
+        "no_polarization": {
+          "n": 1827,
+          "chi2": 3712.3342556116513,
+          "upper": 9.666496404587515e-131,
+          "gain_vs_classical_mesh": -977.5943479557692,
+          "separation": 44.08379776580758,
+          "toward_mesh": 44.21753364709213,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1827,
+          "chi2": 1761.3556123329686,
+          "upper": 0.8617426568302072,
+          "gain_vs_classical_mesh": -2.105237993282865,
+          "separation": 2.51175348027444,
+          "toward_mesh": 2.103365762421512,
+          "two_sided": 0.035433808901686896
+        },
+        "facets_5": {
+          "n": 1827,
+          "chi2": 1761.9144606471932,
+          "upper": 0.8596414352221231,
+          "gain_vs_classical_mesh": -2.3847775826344035,
+          "separation": 2.658032551357243,
+          "toward_mesh": 2.2349681789107123,
+          "two_sided": 0.02541943790237573
+        }
+      }
+    },
+    "L2-8093": {
+      "writes": 66,
+      "numerical": {
+        "oscillator": 5.739853037312059e-14,
+        "independent_early": 5.24913446042774e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 594.6330475753084,
+          "upper": 0.28679844628651224,
+          "gain_vs_classical_mesh": -0.015527093586649998,
+          "separation": 3.6314129349731284e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 594.6634743370978,
+          "upper": 0.2864996971359395,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 3.635274570901807e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1017.4515644592009,
+          "upper": 6.088079966316297e-27,
+          "gain_vs_classical_mesh": -211.4247855355329,
+          "separation": 19.509291544564256,
+          "toward_mesh": 20.590982804769087,
+          "two_sided": 3.305946766816197e-94
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 521.0744662861846,
+          "upper": 0.29020680560037426,
+          "gain_vs_classical_mesh": -0.5011893205422093,
+          "separation": 2.0157045085418774,
+          "toward_mesh": 1.2569452611226342,
+          "two_sided": 0.20877345758887123
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 521.1634186328106,
+          "upper": 0.2892693524600304,
+          "gain_vs_classical_mesh": -0.5003028158986922,
+          "separation": 2.020344281047143,
+          "toward_mesh": 1.2578045963342237,
+          "two_sided": 0.20846243302577538
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 934.2917647835496,
+          "upper": 3.7745736002760603e-28,
+          "gain_vs_classical_mesh": -207.10983856922473,
+          "separation": 19.65432931792506,
+          "toward_mesh": 20.36483011655469,
+          "two_sided": 3.4304042175472445e-92
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 520.435849623131,
+          "upper": 0.29698165521440556,
+          "gain_vs_classical_mesh": -0.1819393819658829,
+          "separation": 0.645706111373863,
+          "toward_mesh": 0.6095634308274955,
+          "two_sided": 0.5421510423054658
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 520.4739593848037,
+          "upper": 0.2965751837043104,
+          "gain_vs_classical_mesh": -0.20102610615842162,
+          "separation": 0.6857072349103825,
+          "toward_mesh": 0.6408013153304829,
+          "two_sided": 0.5216517782511653
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 1584,
+          "chi2": 1643.5819505001625,
+          "upper": 0.14516557348465967,
+          "gain_vs_classical_mesh": -0.006666330783350827,
+          "separation": 1.1589284430155857e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 1584,
+          "chi2": 1643.7376904492705,
+          "upper": 0.14455067293994278,
+          "gain_vs_classical_mesh": -1.1368683772161603e-13,
+          "separation": 1.1618274064608435e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 1584,
+          "chi2": 3399.177447450252,
+          "upper": 3.738084356393498e-134,
+          "gain_vs_classical_mesh": -877.8044148058282,
+          "separation": 40.6778308662757,
+          "toward_mesh": 41.91818182422732,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1386,
+          "chi2": 1498.9644892226959,
+          "upper": 0.0177550034815333,
+          "gain_vs_classical_mesh": -21.027901527419974,
+          "separation": 6.353736292315829,
+          "toward_mesh": 6.488288805327076,
+          "two_sided": 8.68167431467677e-11
+        },
+        "classical": {
+          "n": 1386,
+          "chi2": 1499.7379374153395,
+          "upper": 0.017153854155731067,
+          "gain_vs_classical_mesh": -21.289878258840872,
+          "separation": 6.399161427497804,
+          "toward_mesh": 6.526560115668092,
+          "two_sided": 6.729731384054158e-11
+        },
+        "no_polarization": {
+          "n": 1386,
+          "chi2": 3250.468126036716,
+          "upper": 5.289066786386636e-151,
+          "gain_vs_classical_mesh": -896.7797199344301,
+          "separation": 41.754973389178005,
+          "toward_mesh": 42.35496923708121,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1386,
+          "chi2": 1453.5991682497506,
+          "upper": 0.10093309939805672,
+          "gain_vs_classical_mesh": 1.6545983768902326,
+          "separation": 1.8186662980330257,
+          "toward_mesh": -0.009723191700421411,
+          "two_sided": 0.9922421376993408
+        },
+        "facets_5": {
+          "n": 1386,
+          "chi2": 1453.613716138679,
+          "upper": 0.10088580975033987,
+          "gain_vs_classical_mesh": 1.647236863162265,
+          "separation": 1.9330055542035371,
+          "toward_mesh": 0.10541180217848346,
+          "two_sided": 0.9160490514562758
+        }
+      }
+    },
+    "L2-9093": {
+      "writes": 44,
+      "numerical": {
+        "oscillator": 3.708144902248023e-14,
+        "independent_early": 1.6713297412707107e-12
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 586.566132912795,
+          "upper": 0.371063521373763,
+          "gain_vs_classical_mesh": 0.0007631137182553815,
+          "separation": 4.0029568060155355e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 586.6291400891942,
+          "upper": 0.3703707076438499,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 4.006215434466556e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 890.6142483352173,
+          "upper": 6.569350819635576e-16,
+          "gain_vs_classical_mesh": -152.02329459749294,
+          "separation": 19.767962754442653,
+          "toward_mesh": 17.574407527839462,
+          "two_sided": 3.869109756275773e-69
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 473.42876396659227,
+          "upper": 0.8319710783458653,
+          "gain_vs_classical_mesh": -1.2689209328028137,
+          "separation": 2.06077506994727,
+          "toward_mesh": 1.6401774385386714,
+          "two_sided": 0.1009682789061891
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 473.50277165385455,
+          "upper": 0.8313599853419583,
+          "gain_vs_classical_mesh": -1.2605620984774362,
+          "separation": 2.0657355269115096,
+          "toward_mesh": 1.6430921034331414,
+          "two_sided": 0.10036387842905847
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 872.5552931339989,
+          "upper": 3.6908041128272124e-22,
+          "gain_vs_classical_mesh": -200.83218551650614,
+          "separation": 19.014402883700644,
+          "toward_mesh": 20.06866401541453,
+          "two_sided": 1.3868249870422667e-89
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 471.4039747973656,
+          "upper": 0.8481592661172186,
+          "gain_vs_classical_mesh": -0.2565847411399248,
+          "separation": 0.5936503563015956,
+          "toward_mesh": 0.7132672873946199,
+          "two_sided": 0.4756803759031418
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 471.4505890108807,
+          "upper": 0.8477981403737115,
+          "gain_vs_classical_mesh": -0.2799236912536841,
+          "separation": 0.6305866295460271,
+          "toward_mesh": 0.7443707059341668,
+          "two_sided": 0.4566522362404811
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 1056,
+          "chi2": 1080.20901171168,
+          "upper": 0.2955343150309133,
+          "gain_vs_classical_mesh": -0.007420471030783624,
+          "separation": 1.2927443340439337e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 1056,
+          "chi2": 1080.306885843095,
+          "upper": 0.29481036612376116,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 1.2946492049434665e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 1056,
+          "chi2": 2191.6917711671804,
+          "upper": 1.0743412419537384e-81,
+          "gain_vs_classical_mesh": -555.7488001987809,
+          "separation": 34.66011406331521,
+          "toward_mesh": 33.36408908107763,
+          "two_sided": 4.5511263677702945e-244
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 924,
+          "chi2": 911.971436231861,
+          "upper": 0.6046907089676267,
+          "gain_vs_classical_mesh": -14.136781374983013,
+          "separation": 4.332600903027405,
+          "toward_mesh": 5.4179866926260205,
+          "two_sided": 6.027390108913052e-08
+        },
+        "classical": {
+          "n": 924,
+          "chi2": 912.2545795742325,
+          "upper": 0.6021299865535157,
+          "gain_vs_classical_mesh": -14.19518813615332,
+          "separation": 4.3518951090500835,
+          "toward_mesh": 5.4377881505066314,
+          "two_sided": 5.394606212402614e-08
+        },
+        "no_polarization": {
+          "n": 924,
+          "chi2": 1656.0962583289825,
+          "upper": 2.9605112231113326e-44,
+          "gain_vs_classical_mesh": -386.1991924235437,
+          "separation": 26.89084257316718,
+          "toward_mesh": 27.805353250131773,
+          "two_sided": 3.737144937421633e-170
+        },
+        "facets_4": {
+          "n": 924,
+          "chi2": 887.0242771361964,
+          "upper": 0.804089807161533,
+          "gain_vs_classical_mesh": -1.663308881838974,
+          "separation": 1.120772761250899,
+          "toward_mesh": 1.9985195143676904,
+          "two_sided": 0.045660366450868524
+        },
+        "facets_5": {
+          "n": 924,
+          "chi2": 887.3259061786187,
+          "upper": 0.8020903695901846,
+          "gain_vs_classical_mesh": -1.8141817825608055,
+          "separation": 1.1920273501761898,
+          "toward_mesh": 2.0748357074163613,
+          "two_sided": 0.03800176398439924
+        }
+      }
+    },
+    "L2-106093": {
+      "writes": 54,
+      "numerical": {
+        "oscillator": 6.272760089132134e-14,
+        "independent_early": 5.6710192097853e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 578.5988232033061,
+          "upper": 0.46172461334947323,
+          "gain_vs_classical_mesh": -0.0020400817688485673,
+          "separation": 2.4331793717785593e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 578.6562239887311,
+          "upper": 0.46105518833922166,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 2.4359548468042253e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 842.0500164875828,
+          "upper": 2.6321586516640907e-12,
+          "gain_vs_classical_mesh": -131.72763672390718,
+          "separation": 16.18186373031492,
+          "toward_mesh": 16.231254811726657,
+          "two_sided": 3.031973378040387e-59
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 446.1691920530363,
+          "upper": 0.9696057268738086,
+          "gain_vs_classical_mesh": 2.042445670936815,
+          "separation": 1.5409298830454858,
+          "toward_mesh": -0.5505081642590283,
+          "two_sided": 0.5819708786744924
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 446.2574961814865,
+          "upper": 0.9693975910595554,
+          "gain_vs_classical_mesh": 2.0436562846682307,
+          "separation": 1.5438903993233384,
+          "toward_mesh": -0.5517603467708778,
+          "two_sided": 0.5811125582925296
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 1263.7563145019033,
+          "upper": 7.040685755988478e-67,
+          "gain_vs_classical_mesh": -406.7511155534967,
+          "separation": 25.943138994601956,
+          "toward_mesh": 28.650398276488797,
+          "two_sided": 1.5848389177732179e-180
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 450.80899145648857,
+          "upper": 0.9570126212913707,
+          "gain_vs_classical_mesh": -0.27751242373977203,
+          "separation": 0.398151083465009,
+          "toward_mesh": 0.9135460019134938,
+          "two_sided": 0.36095545108594473
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 450.84240129478843,
+          "upper": 0.9569089464250612,
+          "gain_vs_classical_mesh": -0.294249186245905,
+          "separation": 0.4238380637829787,
+          "toward_mesh": 0.9225790227578698,
+          "two_sided": 0.3562266316979593
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 1296,
+          "chi2": 1243.0725045646332,
+          "upper": 0.851051332997124,
+          "gain_vs_classical_mesh": 0.00551882693856838,
+          "separation": 7.133168214772911e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 1296,
+          "chi2": 1243.2218743551045,
+          "upper": 0.8503502056422345,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 7.143949391840516e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 1296,
+          "chi2": 2237.697821621794,
+          "upper": 3.530194842264886e-53,
+          "gain_vs_classical_mesh": -497.30713970164186,
+          "separation": 32.023132366423276,
+          "toward_mesh": 31.54136048434691,
+          "two_sided": 2.355483341125694e-218
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1134,
+          "chi2": 1126.3732603231726,
+          "upper": 0.5582365679700594,
+          "gain_vs_classical_mesh": -8.648869744785385,
+          "separation": 4.120031858732897,
+          "toward_mesh": 4.1582015928340645,
+          "two_sided": 3.2076289635087204e-05
+        },
+        "classical": {
+          "n": 1134,
+          "chi2": 1126.7267273958416,
+          "upper": 0.5552928388871164,
+          "gain_vs_classical_mesh": -8.723537255221231,
+          "separation": 4.141480095022441,
+          "toward_mesh": 4.177121595911226,
+          "two_sided": 2.9522122470173755e-05
+        },
+        "no_polarization": {
+          "n": 1134,
+          "chi2": 3135.709396636874,
+          "upper": 5.857565675118729e-187,
+          "gain_vs_classical_mesh": -1013.316937901636,
+          "separation": 43.71044536045777,
+          "toward_mesh": 45.03761424772725,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1134,
+          "chi2": 1109.5850045232255,
+          "upper": 0.6922957645197448,
+          "gain_vs_classical_mesh": -0.25487322908401544,
+          "separation": 1.0524936396052447,
+          "toward_mesh": 0.7501895435252944,
+          "two_sided": 0.4531405555672243
+        },
+        "facets_5": {
+          "n": 1134,
+          "chi2": 1109.6925877034064,
+          "upper": 0.6914893611430163,
+          "gain_vs_classical_mesh": -0.30873646673813887,
+          "separation": 1.1205808785798055,
+          "toward_mesh": 0.8185311048587735,
+          "two_sided": 0.41305398842469965
+        }
+      }
+    },
+    "L2-107093": {
+      "writes": 39,
+      "numerical": {
+        "oscillator": 4.085620730620576e-14,
+        "independent_early": 1.2718714970105793e-12
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 536.6612726407236,
+          "upper": 0.8783464195580174,
+          "gain_vs_classical_mesh": -0.005847850896794016,
+          "separation": 5.006648559733607e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 536.7110578878928,
+          "upper": 0.878035568975218,
+          "gain_vs_classical_mesh": -5.684341886080802e-14,
+          "separation": 5.011682971754044e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1157.3495050485344,
+          "upper": 2.522359307328534e-41,
+          "gain_vs_classical_mesh": -310.3499640548022,
+          "separation": 24.84945681740147,
+          "toward_mesh": 24.91369822741239,
+          "two_sided": 5.286541527217993e-137
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 511.75481730476076,
+          "upper": 0.39589557860866875,
+          "gain_vs_classical_mesh": 0.14966640877230525,
+          "separation": 1.3462742151847555,
+          "toward_mesh": 0.5520990593318343,
+          "two_sided": 0.5808804863802404
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 511.8251150210433,
+          "upper": 0.3950515123021125,
+          "gain_vs_classical_mesh": 0.15988022858755357,
+          "separation": 1.348726610930801,
+          "toward_mesh": 0.5558216919969319,
+          "two_sided": 0.5783327549656192
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 931.2283877812008,
+          "upper": 7.685939884101157e-28,
+          "gain_vs_classical_mesh": -209.58711882944772,
+          "separation": 20.539120823097633,
+          "toward_mesh": 20.473202360970074,
+          "two_sided": 3.7326793711813183e-93
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 513.0541750175057,
+          "upper": 0.38038932249678364,
+          "gain_vs_classical_mesh": -0.5000708405506132,
+          "separation": 0.6676415417884359,
+          "toward_mesh": 1.0643444002990907,
+          "two_sided": 0.2871727110800948
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 513.136978058981,
+          "upper": 0.37940824281152574,
+          "gain_vs_classical_mesh": -0.5415042046444384,
+          "separation": 0.7083190039433067,
+          "toward_mesh": 1.1012661133288473,
+          "two_sided": 0.27078085492064263
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 936,
+          "chi2": 879.8265626825339,
+          "upper": 0.9048585666707387,
+          "gain_vs_classical_mesh": -0.0051568950264552355,
+          "separation": 8.325454827776046e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 936,
+          "chi2": 879.9161554353657,
+          "upper": 0.9044929142365955,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 8.339322289981915e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 936,
+          "chi2": 2094.561595621438,
+          "upper": 2.031215040723156e-90,
+          "gain_vs_classical_mesh": -607.3726733644784,
+          "separation": 34.57811209818555,
+          "toward_mesh": 34.85414215746139,
+          "two_sided": 3.6848769931149645e-266
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 819,
+          "chi2": 830.4213297268176,
+          "upper": 0.38309788546139434,
+          "gain_vs_classical_mesh": -3.1759831600818687,
+          "separation": 2.1504450936922446,
+          "toward_mesh": 2.545123094511539,
+          "two_sided": 0.01092392221187862
+        },
+        "classical": {
+          "n": 819,
+          "chi2": 830.611153863045,
+          "upper": 0.3813256029536509,
+          "gain_vs_classical_mesh": -3.19718087626768,
+          "separation": 2.157935010731984,
+          "toward_mesh": 2.5605602597201393,
+          "two_sided": 0.010450353830670006
+        },
+        "no_polarization": {
+          "n": 819,
+          "chi2": 1832.4625457507434,
+          "upper": 2.2550424178821788e-79,
+          "gain_vs_classical_mesh": -504.19659117204475,
+          "separation": 31.959008843963954,
+          "toward_mesh": 31.755386299123778,
+          "two_sided": 2.6756253230433933e-221
+        },
+        "facets_4": {
+          "n": 819,
+          "chi2": 825.6002849430515,
+          "upper": 0.4289264538897615,
+          "gain_vs_classical_mesh": -0.7655556567940505,
+          "separation": 1.0817098556053952,
+          "toward_mesh": 1.2302861731401113,
+          "two_sided": 0.2185899602159156
+        },
+        "facets_5": {
+          "n": 819,
+          "chi2": 825.7764453594682,
+          "upper": 0.4272276540084641,
+          "gain_vs_classical_mesh": -0.8536876104603032,
+          "separation": 1.1478184055322949,
+          "toward_mesh": 1.3003094845453418,
+          "two_sided": 0.19349491864640178
+        }
+      }
+    },
+    "L2-108093": {
+      "writes": 34,
+      "numerical": {
+        "oscillator": 3.097522238704187e-14,
+        "independent_early": 4.092282068768327e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 560.2339633694497,
+          "upper": 0.6733309754575127,
+          "gain_vs_classical_mesh": 0.005160210869496196,
+          "separation": 4.2449036685622964e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 560.3057647401513,
+          "upper": 0.6725534614399129,
+          "gain_vs_classical_mesh": 5.684341886080802e-14,
+          "separation": 4.2485020774175323e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1103.9075779235623,
+          "upper": 1.3640746419711063e-35,
+          "gain_vs_classical_mesh": -271.83164706618675,
+          "separation": 23.543808283932616,
+          "toward_mesh": 23.317904007356404,
+          "two_sided": 2.9184244392435617e-120
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 554.1168699899375,
+          "upper": 0.060584926576446686,
+          "gain_vs_classical_mesh": -2.299158523103585,
+          "separation": 2.3310217251756593,
+          "toward_mesh": 2.162325722998238,
+          "two_sided": 0.030593078350353485
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 554.2747861558913,
+          "upper": 0.06002646991966345,
+          "gain_vs_classical_mesh": -2.3327539281239638,
+          "separation": 2.3366328792049895,
+          "toward_mesh": 2.1666563794725873,
+          "two_sided": 0.030261064996105008
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 1154.3668559212783,
+          "upper": 5.751467893276688e-53,
+          "gain_vs_classical_mesh": -302.424151488774,
+          "separation": 26.03186302042972,
+          "toward_mesh": 24.634331231506582,
+          "two_sided": 5.417808128410656e-134
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 549.1235534029217,
+          "upper": 0.08049099286988863,
+          "gain_vs_classical_mesh": 0.19744137745386311,
+          "separation": 0.708935752872459,
+          "toward_mesh": 0.11081053485547637,
+          "two_sided": 0.9117665911972385
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 549.1362244821205,
+          "upper": 0.08043470691084724,
+          "gain_vs_classical_mesh": 0.1910739944982837,
+          "separation": 0.7530185947972664,
+          "toward_mesh": 0.15555401903578941,
+          "two_sided": 0.876384571123643
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 816,
+          "chi2": 800.2315378831793,
+          "upper": 0.6466680799399394,
+          "gain_vs_classical_mesh": 0.002380500556040957,
+          "separation": 7.656172659610555e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 816,
+          "chi2": 800.3233968960658,
+          "upper": 0.6458116088863429,
+          "gain_vs_classical_mesh": 1.1368683772161603e-13,
+          "separation": 7.664788130596645e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 816,
+          "chi2": 1975.9679772522918,
+          "upper": 9.252016293492353e-98,
+          "gain_vs_classical_mesh": -587.8658391840003,
+          "separation": 33.60975104841221,
+          "toward_mesh": 34.295877431294855,
+          "two_sided": 9.04023077575333e-258
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 714,
+          "chi2": 788.5701697819538,
+          "upper": 0.027049967144146272,
+          "gain_vs_classical_mesh": 0.02944311109289896,
+          "separation": 3.427940599946529,
+          "toward_mesh": 1.7120430265677131,
+          "two_sided": 0.08688873953450234
+        },
+        "classical": {
+          "n": 714,
+          "chi2": 788.7734733978452,
+          "upper": 0.026737115080957347,
+          "gain_vs_classical_mesh": -0.007944903696341044,
+          "separation": 3.4397340695577214,
+          "toward_mesh": 1.7221767783624264,
+          "two_sided": 0.08503750007960618
+        },
+        "no_polarization": {
+          "n": 714,
+          "chi2": 1867.411774506689,
+          "upper": 5.214859050120187e-104,
+          "gain_vs_classical_mesh": -539.3913592512747,
+          "separation": 33.9653638618291,
+          "toward_mesh": 32.863983776463655,
+          "two_sided": 7.191212252333215e-237
+        },
+        "facets_4": {
+          "n": 714,
+          "chi2": 787.2586779814335,
+          "upper": 0.02914374243253126,
+          "gain_vs_classical_mesh": 0.6851062873369034,
+          "separation": 1.0078080807707288,
+          "toward_mesh": -0.15728563196667533,
+          "two_sided": 0.8750197433483605
+        },
+        "facets_5": {
+          "n": 714,
+          "chi2": 787.2279084042221,
+          "upper": 0.029194466822005317,
+          "gain_vs_classical_mesh": 0.7004459644945342,
+          "separation": 1.0702803488973587,
+          "toward_mesh": -0.10193389377624128,
+          "two_sided": 0.9188091467292574
+        }
+      }
+    },
+    "L2-109093": {
+      "writes": 57,
+      "numerical": {
+        "oscillator": 5.3734794391857577e-14,
+        "independent_early": 7.505107646466058e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 583.2895603904851,
+          "upper": 0.407688827924894,
+          "gain_vs_classical_mesh": 0.011869692453421676,
+          "separation": 2.6891722777167758e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 583.3747807243547,
+          "upper": 0.40672264500322464,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 2.6915301005240177e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 982.2023178116859,
+          "upper": 1.1593306795460378e-23,
+          "gain_vs_classical_mesh": -199.444509018147,
+          "separation": 20.95777778961308,
+          "toward_mesh": 19.995946510020556,
+          "two_sided": 5.973472185417794e-89
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 476.6787203809662,
+          "upper": 0.8038637952773436,
+          "gain_vs_classical_mesh": -4.459165307065972,
+          "separation": 1.7895781826121298,
+          "toward_mesh": 3.390347558669256,
+          "two_sided": 0.0006980406429159821
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 476.8339880345034,
+          "upper": 0.8024566016314985,
+          "gain_vs_classical_mesh": -4.491436455878073,
+          "separation": 1.793998569033522,
+          "toward_mesh": 3.400589049528505,
+          "two_sided": 0.0006724083079128476
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 881.2903550835166,
+          "upper": 5.630050677443523e-23,
+          "gain_vs_classical_mesh": -206.76498265834118,
+          "separation": 19.032355972087444,
+          "toward_mesh": 20.38040386754519,
+          "two_sided": 2.495874659300461e-92
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 469.7373722823895,
+          "upper": 0.860711701970817,
+          "gain_vs_classical_mesh": -0.9885496507280821,
+          "separation": 0.5350216859237122,
+          "toward_mesh": 2.1194001113210312,
+          "two_sided": 0.034056667415507544
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 469.88987711682216,
+          "upper": 0.8595921102982897,
+          "gain_vs_classical_mesh": -1.0648339113006087,
+          "separation": 0.5683451222708173,
+          "toward_mesh": 2.161721793197648,
+          "two_sided": 0.03063962678169954
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 1368,
+          "chi2": 1435.024315067694,
+          "upper": 0.10138209682337745,
+          "gain_vs_classical_mesh": 0.059907474811819336,
+          "separation": 6.908245488935837e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 1368,
+          "chi2": 1435.290147272417,
+          "upper": 0.10051225091136085,
+          "gain_vs_classical_mesh": 1.1368683772161603e-13,
+          "separation": 6.920536970726413e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 1368,
+          "chi2": 3339.9711196866233,
+          "upper": 9.393063483033763e-166,
+          "gain_vs_classical_mesh": -952.4134948346529,
+          "separation": 44.055600802261466,
+          "toward_mesh": 43.64760321767914,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1197,
+          "chi2": 1171.4180364594515,
+          "upper": 0.696012148578603,
+          "gain_vs_classical_mesh": -17.532381825314978,
+          "separation": 4.1008671636336524,
+          "toward_mesh": 6.324101701575416,
+          "two_sided": 2.547099345389564e-10
+        },
+        "classical": {
+          "n": 1197,
+          "chi2": 1172.0906604394913,
+          "upper": 0.6911179822759634,
+          "gain_vs_classical_mesh": -17.76095745538271,
+          "separation": 4.125411923201512,
+          "toward_mesh": 6.367962693781655,
+          "two_sided": 1.9155549153276046e-10
+        },
+        "no_polarization": {
+          "n": 1197,
+          "chi2": 2982.925124026874,
+          "upper": 3.656995421336433e-153,
+          "gain_vs_classical_mesh": -923.2859256090262,
+          "separation": 42.479700076248555,
+          "toward_mesh": 42.97445003264085,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1197,
+          "chi2": 1136.8686114379375,
+          "upper": 0.8918606760629472,
+          "gain_vs_classical_mesh": -0.2578079993671779,
+          "separation": 1.210507590986323,
+          "toward_mesh": 0.8059638738142149,
+          "two_sided": 0.4202636797025636
+        },
+        "facets_5": {
+          "n": 1197,
+          "chi2": 1137.0259198666972,
+          "upper": 0.8912413598860564,
+          "gain_vs_classical_mesh": -0.3365378417731988,
+          "separation": 1.283229176599486,
+          "toward_mesh": 0.8924846882332629,
+          "two_sided": 0.3721331962440141
+        }
+      }
+    },
+    "L2-110093": {
+      "writes": 89,
+      "numerical": {
+        "oscillator": 5.873079800267078e-14,
+        "independent_early": 4.849454171562684e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 532.970518724505,
+          "upper": 0.8999067057009467,
+          "gain_vs_classical_mesh": -0.004672376306894266,
+          "separation": 4.7255626523832555e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 533.0226549208537,
+          "upper": 0.8996223066628752,
+          "gain_vs_classical_mesh": 1.1368683772161603e-13,
+          "separation": 4.7293289170350556e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1007.0830918559698,
+          "upper": 5.820659386264532e-26,
+          "gain_vs_classical_mesh": -237.06095894203926,
+          "separation": 22.22572743423882,
+          "toward_mesh": 21.77871423954353,
+          "two_sided": 3.692914743352119e-105
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 538.3296471076397,
+          "upper": 0.14039489578087916,
+          "gain_vs_classical_mesh": -2.060494223025955,
+          "separation": 1.1255115946755219,
+          "toward_mesh": 2.40398709776415,
+          "two_sided": 0.016217345648096747
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 538.4542891610772,
+          "upper": 0.13955879837140547,
+          "gain_vs_classical_mesh": -2.0774525717881716,
+          "separation": 1.127860448194382,
+          "toward_mesh": 2.405871374807825,
+          "two_sided": 0.016133944128116768
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 831.4182295499289,
+          "upper": 1.840469509384424e-18,
+          "gain_vs_classical_mesh": -148.60478544417055,
+          "separation": 17.30689207511816,
+          "toward_mesh": 17.24058102131031,
+          "two_sided": 1.317064463048898e-66
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 535.4356016278366,
+          "upper": 0.16080523342924513,
+          "gain_vs_classical_mesh": -0.6135298760748286,
+          "separation": 0.39879332786336563,
+          "toward_mesh": 1.7723715990792654,
+          "two_sided": 0.07633289306060129
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 535.5281594499377,
+          "upper": 0.1601227047020256,
+          "gain_vs_classical_mesh": -0.6598406304815668,
+          "separation": 0.42341673672970787,
+          "toward_mesh": 1.8025406756065192,
+          "two_sided": 0.07146038110305275
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 2136,
+          "chi2": 2100.1434218689583,
+          "upper": 0.7059124615857711,
+          "gain_vs_classical_mesh": -0.027889640411129263,
+          "separation": 2.1473662101181963e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 2136,
+          "chi2": 2100.315634442753,
+          "upper": 0.7049937363060389,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 2.1542605236198613e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 2136,
+          "chi2": 5660.630464073304,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -1780.271410742584,
+          "separation": 59.331304175364494,
+          "toward_mesh": 59.67078253012689,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1869,
+          "chi2": 1962.9976372416452,
+          "upper": 0.06384773572077478,
+          "gain_vs_classical_mesh": -6.037731603394343,
+          "separation": 4.69133445260171,
+          "toward_mesh": 3.638341524252113,
+          "two_sided": 0.00027439939407518957
+        },
+        "classical": {
+          "n": 1869,
+          "chi2": 1963.5476448897157,
+          "upper": 0.06276630340452186,
+          "gain_vs_classical_mesh": -6.144515495614883,
+          "separation": 4.731308911592315,
+          "toward_mesh": 3.6643469762866188,
+          "two_sided": 0.0002479704390986054
+        },
+        "no_polarization": {
+          "n": 1869,
+          "chi2": 4218.326056300977,
+          "upper": 1.7397565613227762e-182,
+          "gain_vs_classical_mesh": -1133.7019411330602,
+          "separation": 45.76294551858968,
+          "toward_mesh": 47.65541517388651,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1869,
+          "chi2": 1959.921940624653,
+          "upper": 0.07016836818320239,
+          "gain_vs_classical_mesh": -4.500099836852823,
+          "separation": 1.6893996003261578,
+          "toward_mesh": 3.522578755633178,
+          "two_sided": 0.00042737004365470805
+        },
+        "facets_5": {
+          "n": 1869,
+          "chi2": 1960.6759678459202,
+          "upper": 0.06857536030476488,
+          "gain_vs_classical_mesh": -4.87723153328362,
+          "separation": 1.7943328656183755,
+          "toward_mesh": 3.6278670333036316,
+          "two_sided": 0.0002857723609459557
+        }
+      }
+    },
+    "L2-111093": {
+      "writes": 166,
+      "numerical": {
+        "oscillator": 1.4233059175694507e-13,
+        "independent_early": 7.238654120556021e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 561.1511014062964,
+          "upper": 0.663349096824204,
+          "gain_vs_classical_mesh": -0.003883060583769138,
+          "separation": 3.253945129917025e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 561.2048162340916,
+          "upper": 0.6627611492963147,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 3.2575661122276334e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 919.1669104599654,
+          "upper": 3.3697363682236282e-18,
+          "gain_vs_classical_mesh": -179.01178758741824,
+          "separation": 19.453824299761017,
+          "toward_mesh": 18.928594131198363,
+          "two_sided": 6.6308479288140644e-80
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 481.4385994773976,
+          "upper": 0.7581697265577323,
+          "gain_vs_classical_mesh": -1.882524345070777,
+          "separation": 1.1444458870082048,
+          "toward_mesh": 2.2114635057080902,
+          "two_sided": 0.02700375636401093
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 481.5331075041558,
+          "upper": 0.7572107866892569,
+          "gain_vs_classical_mesh": -1.8844156804933618,
+          "separation": 1.1471443726331145,
+          "toward_mesh": 2.2162735981431636,
+          "two_sided": 0.02667277005703715
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 674.2475907954531,
+          "upper": 5.422234383070039e-07,
+          "gain_vs_classical_mesh": -98.28702000409854,
+          "separation": 13.156550132083574,
+          "toward_mesh": 14.04835778465601,
+          "two_sided": 7.88411333343581e-45
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 477.1449807730384,
+          "upper": 0.7996207076008415,
+          "gain_vs_classical_mesh": 0.26422661415836746,
+          "separation": 0.7202854334011659,
+          "toward_mesh": -0.02336531609657871,
+          "two_sided": 0.9813588711937771
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 477.1463997479192,
+          "upper": 0.7996077152455432,
+          "gain_vs_classical_mesh": 0.2634852833617757,
+          "separation": 0.7637358671113826,
+          "toward_mesh": 0.021078081459183436,
+          "two_sided": 0.9831833694724927
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 3984,
+          "chi2": 3996.5110920755815,
+          "upper": 0.44137695215617795,
+          "gain_vs_classical_mesh": -0.031208206269493638,
+          "separation": 2.378674501752537e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 3984,
+          "chi2": 3996.8739188976165,
+          "upper": 0.4397768273011213,
+          "gain_vs_classical_mesh": -2.2737367544323206e-13,
+          "separation": 2.3914457047940287e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 3984,
+          "chi2": 11328.151816927793,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -3665.8515706323756,
+          "separation": 85.85244009267691,
+          "toward_mesh": 85.62530184842687,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 3486,
+          "chi2": 3590.258166635027,
+          "upper": 0.1066848919158128,
+          "gain_vs_classical_mesh": -93.69434208165936,
+          "separation": 10.99653385491947,
+          "toward_mesh": 14.019938302680165,
+          "two_sided": 1.1771695295867592e-44
+        },
+        "classical": {
+          "n": 3486,
+          "chi2": 3595.5495660980814,
+          "upper": 0.09569789617798603,
+          "gain_vs_classical_mesh": -96.02628328819969,
+          "separation": 11.141386872231708,
+          "toward_mesh": 14.18957404670945,
+          "two_sided": 1.0630244823193112e-45
+        },
+        "no_polarization": {
+          "n": 3486,
+          "chi2": 7078.17354176727,
+          "upper": 1.180854114001293e-246,
+          "gain_vs_classical_mesh": -1837.6520296477809,
+          "separation": 59.9823090549394,
+          "toward_mesh": 60.6279633515692,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 3486,
+          "chi2": 3424.9077048208474,
+          "upper": 0.7666869948390342,
+          "gain_vs_classical_mesh": -11.019515061243482,
+          "separation": 4.728874341998377,
+          "toward_mesh": 4.722247392095562,
+          "two_sided": 2.332527085878801e-06
+        },
+        "facets_5": {
+          "n": 3486,
+          "chi2": 3428.2580848174803,
+          "upper": 0.7540822787479884,
+          "gain_vs_classical_mesh": -12.694925309602416,
+          "separation": 5.018614664206847,
+          "toward_mesh": 5.0643452861363585,
+          "two_sided": 4.09806293627581e-07
+        }
+      }
+    },
+    "L2-112093": {
+      "writes": 95,
+      "numerical": {
+        "oscillator": 9.159339953157541e-14,
+        "independent_early": 4.403144515663371e-13
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 613.3620188003622,
+          "upper": 0.1362355629003629,
+          "gain_vs_classical_mesh": -0.0016435860919389866,
+          "separation": 4.3347426980136895e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 613.4202125771409,
+          "upper": 0.1358766727536458,
+          "gain_vs_classical_mesh": 5.684341886080802e-14,
+          "separation": 4.339554317629762e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 776.4605429857401,
+          "upper": 4.3371480139854555e-08,
+          "gain_vs_classical_mesh": -81.55090567878088,
+          "separation": 12.96603485211727,
+          "toward_mesh": 12.77247006310537,
+          "two_sided": 2.3362115302640995e-37
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 475.9541901892922,
+          "upper": 0.810353451480844,
+          "gain_vs_classical_mesh": -0.8787368784611824,
+          "separation": 1.9252810202515225,
+          "toward_mesh": 1.4161979409322973,
+          "two_sided": 0.1567175586000522
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 476.0204095565727,
+          "upper": 0.8097655917128229,
+          "gain_vs_classical_mesh": -0.8664838841449125,
+          "separation": 1.9298609078259652,
+          "toward_mesh": 1.4139181921645363,
+          "two_sided": 0.15738592379613425
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 852.6679979472807,
+          "upper": 2.4317744228749023e-20,
+          "gain_vs_classical_mesh": -189.23564075745543,
+          "separation": 18.74976973561323,
+          "toward_mesh": 19.46728237777162,
+          "two_sided": 2.080187699349192e-84
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 475.93248027992706,
+          "upper": 0.8105459487401481,
+          "gain_vs_classical_mesh": -0.8679403167290546,
+          "separation": 0.7047695423956272,
+          "toward_mesh": 1.5755201905367704,
+          "two_sided": 0.11513642176229474
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 476.070417664514,
+          "upper": 0.8093209420406795,
+          "gain_vs_classical_mesh": -0.9369408523787385,
+          "separation": 0.7480487482090824,
+          "toward_mesh": 1.6186230475102499,
+          "two_sided": 0.10552839308498554
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 2280,
+          "chi2": 2369.8476527151006,
+          "upper": 0.09287058918951674,
+          "gain_vs_classical_mesh": -0.04435664001423742,
+          "separation": 1.7235441352376726e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 2280,
+          "chi2": 2370.0023015269107,
+          "upper": 0.09250016580747385,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 1.7303353746409763e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 2280,
+          "chi2": 4663.178229129174,
+          "upper": 6.363373930702533e-166,
+          "gain_vs_classical_mesh": -1146.7096448470509,
+          "separation": 48.00406210289628,
+          "toward_mesh": 47.88886974749786,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1995,
+          "chi2": 2058.505350058549,
+          "upper": 0.15734780149243574,
+          "gain_vs_classical_mesh": -28.237060137528918,
+          "separation": 7.022566604819753,
+          "toward_mesh": 7.537355959882007,
+          "two_sided": 4.795959040066919e-14
+        },
+        "classical": {
+          "n": 1995,
+          "chi2": 2059.8988909219997,
+          "upper": 0.152205884896017,
+          "gain_vs_classical_mesh": -28.754269968504218,
+          "separation": 7.092567775894685,
+          "toward_mesh": 7.600424909515077,
+          "two_sided": 2.951599921548027e-14
+        },
+        "no_polarization": {
+          "n": 1995,
+          "chi2": 5172.831318409419,
+          "upper": 3.9123295603571785e-280,
+          "gain_vs_classical_mesh": -1585.4000443129635,
+          "separation": 56.44198723531794,
+          "toward_mesh": 56.31065568002355,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1995,
+          "chi2": 2008.3949007935878,
+          "upper": 0.4121051927842834,
+          "gain_vs_classical_mesh": -3.1820666463421223,
+          "separation": 3.3051366854790283,
+          "toward_mesh": 2.6245183359253623,
+          "two_sided": 0.008677162040162304
+        },
+        "facets_5": {
+          "n": 1995,
+          "chi2": 2009.3947960212586,
+          "upper": 0.4059835973135421,
+          "gain_vs_classical_mesh": -3.6821403068535368,
+          "separation": 3.5009286537162483,
+          "toward_mesh": 2.8109071612126826,
+          "two_sided": 0.004940203834851435
+        }
+      }
+    },
+    "L2-113093": {
+      "writes": 83,
+      "numerical": {
+        "oscillator": 5.77940473256433e-14,
+        "independent_early": 1.5445422718585178e-12
+      },
+      "early_low": {
+        "field": {
+          "n": 576,
+          "chi2": 553.3483826126596,
+          "upper": 0.7442892154687896,
+          "gain_vs_classical_mesh": 0.0006802950995617452,
+          "separation": 4.7165091249784465e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 576,
+          "chi2": 553.4112241518214,
+          "upper": 0.7436773528376741,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 4.7212668114165876e-14,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 576,
+          "chi2": 1150.5439316573047,
+          "upper": 1.4028771754351844e-40,
+          "gain_vs_classical_mesh": -298.59709422722295,
+          "separation": 24.01983260983672,
+          "toward_mesh": 24.441217528892718,
+          "two_sided": 6.239785320007263e-132
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 504,
+          "chi2": 507.0394051685252,
+          "upper": 0.4536162561479268,
+          "gain_vs_classical_mesh": -1.5356989086483277,
+          "separation": 1.4070138573767117,
+          "toward_mesh": 1.7817681799367338,
+          "two_sided": 0.0747870432862373
+        },
+        "classical": {
+          "n": 504,
+          "chi2": 507.10940244952513,
+          "upper": 0.45274639850600173,
+          "gain_vs_classical_mesh": -1.5253348711917738,
+          "separation": 1.410405636952694,
+          "toward_mesh": 1.786689471129995,
+          "two_sided": 0.07398769175538078
+        },
+        "no_polarization": {
+          "n": 504,
+          "chi2": 978.1587900261397,
+          "upper": 1.0746052490665292e-32,
+          "gain_vs_classical_mesh": -237.0953913374556,
+          "separation": 22.133933638619567,
+          "toward_mesh": 21.777978464231833,
+          "two_sided": 3.752692802307495e-105
+        },
+        "facets_4": {
+          "n": 504,
+          "chi2": 503.93265506378793,
+          "upper": 0.49246881541573273,
+          "gain_vs_classical_mesh": 0.017617750769865242,
+          "separation": 0.45236416642896277,
+          "toward_mesh": 0.14861876630422877,
+          "two_sided": 0.8818544640975635
+        },
+        "facets_5": {
+          "n": 504,
+          "chi2": 503.9412806785068,
+          "upper": 0.4923604527450254,
+          "gain_vs_classical_mesh": 0.013273100054222248,
+          "separation": 0.48026834503482285,
+          "toward_mesh": 0.17600883673722276,
+          "two_sided": 0.8602870001157703
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 1992,
+          "chi2": 1899.5427284080367,
+          "upper": 0.9302296306417486,
+          "gain_vs_classical_mesh": 0.04219345087800665,
+          "separation": 1.7324892522074744e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 1992,
+          "chi2": 1899.8397369263544,
+          "upper": 0.9295768106187517,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 1.7377360169172674e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 1992,
+          "chi2": 5951.866319350737,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -2026.1196020204723,
+          "separation": 62.17790466958902,
+          "toward_mesh": 63.6754765388232,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 1743,
+          "chi2": 1702.5120354677717,
+          "upper": 0.7516887349608158,
+          "gain_vs_classical_mesh": -9.464864710473746,
+          "separation": 4.394995688311259,
+          "toward_mesh": 4.332814719167114,
+          "two_sided": 1.47214997989539e-05
+        },
+        "classical": {
+          "n": 1743,
+          "chi2": 1702.902003082357,
+          "upper": 0.7495597483137584,
+          "gain_vs_classical_mesh": -9.502969255262201,
+          "separation": 4.4322391444813425,
+          "toward_mesh": 4.360175645364443,
+          "two_sided": 1.2995808541211848e-05
+        },
+        "no_polarization": {
+          "n": 1743,
+          "chi2": 3216.6023839917216,
+          "upper": 1.317723814943855e-90,
+          "gain_vs_classical_mesh": -766.5100389724487,
+          "separation": 40.983439602985,
+          "toward_mesh": 39.192685121763134,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 1743,
+          "chi2": 1685.804717405628,
+          "upper": 0.8335269396519925,
+          "gain_vs_classical_mesh": -1.111407622093384,
+          "separation": 1.8818591467595063,
+          "toward_mesh": 1.484868803742207,
+          "two_sided": 0.13757858134730364
+        },
+        "facets_5": {
+          "n": 1743,
+          "chi2": 1686.1317438537633,
+          "upper": 0.8321092057420101,
+          "gain_vs_classical_mesh": -1.275030971119133,
+          "separation": 1.9930176523259444,
+          "toward_mesh": 1.5921475966745187,
+          "two_sided": 0.11135154461135967
+        }
+      }
+    }
+  },
+  "groups": {
+    "fit": {
+      "early_low": {
+        "field": {
+          "n": 3672,
+          "chi2": 3649.8002061477077,
+          "upper": 0.5993982836920471,
+          "gain_vs_classical_mesh": -0.0013942854219084477,
+          "separation": 1.1759233736548707e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 3672,
+          "chi2": 3650.3228472154165,
+          "upper": 0.5970299576534139,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 1.1776710867514922e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 3672,
+          "chi2": 6415.119122229384,
+          "upper": 1.9984523881099262e-153,
+          "gain_vs_classical_mesh": -1382.6608523262598,
+          "separation": 54.025018145774105,
+          "toward_mesh": 52.605456664501894,
+          "two_sided": 0.0
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 3213,
+          "chi2": 3219.4285411075184,
+          "upper": 0.4647572026033504,
+          "gain_vs_classical_mesh": -17.141298000909664,
+          "separation": 6.309457215978264,
+          "toward_mesh": 5.868844358400673,
+          "two_sided": 4.388431482023974e-09
+        },
+        "classical": {
+          "n": 3213,
+          "chi2": 3220.4373261680494,
+          "upper": 0.45976657683519484,
+          "gain_vs_classical_mesh": -17.255981528635857,
+          "separation": 6.328488365899714,
+          "toward_mesh": 5.8909587680026645,
+          "two_sided": 3.839613571188857e-09
+        },
+        "no_polarization": {
+          "n": 3213,
+          "chi2": 5976.174630018213,
+          "upper": 1.0445822577032391e-169,
+          "gain_vs_classical_mesh": -1395.514342456257,
+          "separation": 52.72404103025621,
+          "toward_mesh": 52.8299773407622,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 3213,
+          "chi2": 3212.122228253651,
+          "upper": 0.5010508738159944,
+          "gain_vs_classical_mesh": -13.488846875138732,
+          "separation": 5.850162226013371,
+          "toward_mesh": 5.227549240921169,
+          "two_sided": 1.7177166020076269e-07
+        },
+        "facets_5": {
+          "n": 3213,
+          "chi2": 3213.095730145766,
+          "upper": 0.49620581559551524,
+          "gain_vs_classical_mesh": -13.975882012129091,
+          "separation": 5.9391755893711995,
+          "toward_mesh": 5.31954530549559,
+          "two_sided": 1.0402690725750444e-07
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 10080,
+          "chi2": 10163.71014276308,
+          "upper": 0.27671291345013166,
+          "gain_vs_classical_mesh": 0.0820368187294962,
+          "separation": 4.269999875087883e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 10080,
+          "chi2": 10165.085963507781,
+          "upper": 0.27349703712386086,
+          "gain_vs_classical_mesh": 0.0,
+          "separation": 4.290013926673501e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 10080,
+          "chi2": 21943.418861825303,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -5889.7723227123815,
+          "separation": 109.50074038123473,
+          "toward_mesh": 108.53863079072984,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 8820,
+          "chi2": 9057.794917164752,
+          "upper": 0.037572394010032324,
+          "gain_vs_classical_mesh": -104.79624145053059,
+          "separation": 14.149854510288378,
+          "toward_mesh": 14.469017218426853,
+          "two_sided": 1.9016993316591348e-47
+        },
+        "classical": {
+          "n": 8820,
+          "chi2": 9063.869720531435,
+          "upper": 0.034037901782838505,
+          "gain_vs_classical_mesh": -106.93751081940991,
+          "separation": 14.298651757834172,
+          "toward_mesh": 14.628178614862561,
+          "two_sided": 1.8569191268505784e-48
+        },
+        "no_polarization": {
+          "n": 8820,
+          "chi2": 19434.316517896197,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -5293.057041816253,
+          "separation": 102.34210238785039,
+          "toward_mesh": 102.88863344099956,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 8820,
+          "chi2": 8885.034102328973,
+          "upper": 0.31083850882073166,
+          "gain_vs_classical_mesh": -18.4171948086985,
+          "separation": 7.6023032489338265,
+          "toward_mesh": 6.202941782810688,
+          "two_sided": 5.541734406782521e-10
+        },
+        "facets_5": {
+          "n": 8820,
+          "chi2": 8887.894017977567,
+          "upper": 0.3033113307413897,
+          "gain_vs_classical_mesh": -19.84779250627187,
+          "separation": 7.844770642210223,
+          "toward_mesh": 6.432555886643084,
+          "two_sided": 1.2547587278016973e-10
+        }
+      },
+      "tv_low_covariance": 0.0497611267009358
+    },
+    "check": {
+      "early_low": {
+        "field": {
+          "n": 4608,
+          "chi2": 4519.615641147787,
+          "upper": 0.8211268131875186,
+          "gain_vs_classical_mesh": -0.0003767572254242957,
+          "separation": 1.1410184057439367e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 4608,
+          "chi2": 4520.106735225037,
+          "upper": 0.8197692284325562,
+          "gain_vs_classical_mesh": 4.547473508864641e-13,
+          "separation": 1.1421266452113224e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 4608,
+          "chi2": 7938.7638942303465,
+          "upper": 1.2351772139745694e-181,
+          "gain_vs_classical_mesh": -1709.5745032985053,
+          "separation": 59.0795415905853,
+          "toward_mesh": 58.476591909925496,
+          "two_sided": 0.0
+        }
+      },
+      "early_third": {
+        "field": {
+          "n": 4032,
+          "chi2": 3991.4814416715553,
+          "upper": 0.6719485606715081,
+          "gain_vs_classical_mesh": -10.923666105666594,
+          "separation": 4.591960285290587,
+          "toward_mesh": 4.676188027336643,
+          "two_sided": 2.92256657042116e-06
+        },
+        "classical": {
+          "n": 4032,
+          "chi2": 3992.3085940642554,
+          "upper": 0.6685916334293245,
+          "gain_vs_classical_mesh": -10.974340878364501,
+          "separation": 4.602451705406547,
+          "toward_mesh": 4.68568126490732,
+          "two_sided": 2.790302182750469e-06
+        },
+        "no_polarization": {
+          "n": 4032,
+          "chi2": 7567.134521606702,
+          "upper": 3.605504952885769e-219,
+          "gain_vs_classical_mesh": -1798.75020607324,
+          "separation": 58.727154020749694,
+          "toward_mesh": 59.99261718843742,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 4032,
+          "chi2": 3975.1698099038954,
+          "upper": 0.7351354829086506,
+          "gain_vs_classical_mesh": -2.7683173654401694,
+          "separation": 1.6650190060690742,
+          "toward_mesh": 2.4951073482129367,
+          "two_sided": 0.012591902975402724
+        },
+        "facets_5": {
+          "n": 4032,
+          "chi2": 3975.6917384935896,
+          "upper": 0.733210718062889,
+          "gain_vs_classical_mesh": -3.0295364071368907,
+          "separation": 1.7675453370063512,
+          "toward_mesh": 2.5976563245558513,
+          "two_sided": 0.009386238509105358
+        }
+      },
+      "whole_low": {
+        "field": {
+          "n": 14808,
+          "chi2": 14724.199815265718,
+          "upper": 0.6858045747650049,
+          "gain_vs_classical_mesh": 0.0013888714628924603,
+          "separation": 4.301948238270566e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "classical": {
+          "n": 14808,
+          "chi2": 14725.78316575259,
+          "upper": 0.6825202322350021,
+          "gain_vs_classical_mesh": -9.094947017729282e-13,
+          "separation": 4.318086279594826e-13,
+          "toward_mesh": null,
+          "two_sided": null
+        },
+        "no_polarization": {
+          "n": 14808,
+          "chi2": 37252.02534366315,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -11263.91137532725,
+          "separation": 149.50908033598543,
+          "toward_mesh": 150.0938622940188,
+          "two_sided": 0.0
+        }
+      },
+      "whole_third": {
+        "field": {
+          "n": 12957,
+          "chi2": 13231.055985694387,
+          "upper": 0.045064449959588845,
+          "gain_vs_classical_mesh": -166.7617901521449,
+          "separation": 16.178126265314276,
+          "toward_mesh": 18.396558280546863,
+          "two_sided": 1.3997805353330877e-75
+        },
+        "classical": {
+          "n": 12957,
+          "chi2": 13240.100120088378,
+          "upper": 0.04004968285996392,
+          "gain_vs_classical_mesh": -170.11765849814947,
+          "separation": 16.343940217602412,
+          "toward_mesh": 18.580577594707943,
+          "two_sided": 4.615112475235226e-77
+        },
+        "no_polarization": {
+          "n": 12957,
+          "chi2": 29504.442141390566,
+          "upper": 0.0,
+          "gain_vs_classical_mesh": -8303.454868000234,
+          "separation": 128.2482630197992,
+          "toward_mesh": 128.86925039348137,
+          "two_sided": 0.0
+        },
+        "facets_4": {
+          "n": 12957,
+          "chi2": 12938.341842530364,
+          "upper": 0.5445164004666287,
+          "gain_vs_classical_mesh": -20.406219764440095,
+          "separation": 6.666370132130386,
+          "toward_mesh": 6.403508454655542,
+          "two_sided": 1.5184644258001762e-10
+        },
+        "facets_5": {
+          "n": 12957,
+          "chi2": 12944.183453872216,
+          "upper": 0.5300920250592506,
+          "gain_vs_classical_mesh": -23.32784407533547,
+          "separation": 7.071075598786508,
+          "toward_mesh": 6.842732140618271,
+          "two_sided": 7.769685209891935e-12
+        }
+      },
+      "tv_low_covariance": 0.057557387473184514
+    }
+  }
+}
