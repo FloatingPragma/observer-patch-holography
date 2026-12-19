@@ -137,3 +137,17 @@ these 36 tests. Use the conditional independent sign law.
 This tests the two responses on the same recorded journeys.
 Their relative calibration to a physical clock is a further
 question even if both reject stopping.
+
+### Can the observers measure the turn as well as detect it?
+
+Before reading the fresh signs use immediate moves to
+calibrate both terminal angles. On intervals with one quiet
+report covered by a private electric contact, reconstruct
+the quiet triplet angle, the terminal triplet angle and
+the total doublet angle. Keep the entire three-angle domain.
+If the terminal calibration transfers from the immediate
+moves, subtract the terminal doublet angle to obtain the
+quiet one. Check the terminal triplet against its separate
+estimate. Report the ratios on the branches around the
+earlier calibration. Keep full-turn ambiguity explicit.
+Use risk 0.001 across the four angle regions for both laws.
