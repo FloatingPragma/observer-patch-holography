@@ -10,7 +10,7 @@ from scipy.stats import binomtest
 
 from .... import charge_modes, charge_paths as cp
 from ... import geometry, law
-from . import archive, flight, restoring
+from . import archive, charge_choice, flight, restoring
 
 
 def estimate(tape, g, pin, start, signal):
@@ -169,12 +169,12 @@ def compare(info, tape, hands, reference):
 
 
 def panel(root, level, seed):
-    info, tape, flux, hands, pin = archive.delivered(root, level, seed)
+    info, tape, flux, hands, pin = charge_choice.delivered(root, level, seed)
     result = compare(info, tape, hands, flux)
     site = info["faces"][0][0]
     quiet = tape["rate"][0, site, 1]
     del tape, flux
-    # archive.delivered binds the complete home journal to the pulse
+    # archive.reports binds the complete home journal to the pulse
     # manifest. Independently require the pulse receipts and hand signs.
     faces, bundle, signs, pulse = flight.delivery(Path(root), level, seed)
     if (faces != info["faces"] or not np.array_equal(signs, hands)
