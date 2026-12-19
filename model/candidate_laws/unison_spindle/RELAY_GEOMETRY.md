@@ -195,6 +195,11 @@ $P e^{ht}s$ on a chosen slice. The fitted coordinates and the
 expansion parameter are supplied. There is no withheld distance
 prediction selecting these coordinates.
 
+The [cycle calculation](RELAY_PERIOD.md) allows every clock
+offset and bounds the largest possible change per period
+under this half-write tolerance. It tests that bound on the
+same four senders and twelve relay witnesses.
+
 **A weaker implication.** If a local emission affects a station
 before it replies and a response returns by the sender's write 44,
 assume at most 44 periods of elapsed time from the first
@@ -253,6 +258,11 @@ $K\ge0$ gives an outer limit of 0.63721 at likelihood ratio
 20, including a check of the entire tail above 5. Both zero
 and 0.0001 fit. This last calculation uses only the central
 pairs and leaves the other triangle tests separate.
+
+The [alternate launch preparation](LAUNCH_RETURN.md) selects
+the first impulse at each depth. Its [static rate test](RETURN_REDSHIFT.md)
+allows positive waiting and separately compares the signs
+from surviving charges.
 
 **Open comparison.** An independently timed light return or
 a theorem identifying which portion of the measured response

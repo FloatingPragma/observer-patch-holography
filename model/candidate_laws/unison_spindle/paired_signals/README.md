@@ -1,8 +1,10 @@
 # Can late receivers time two signals from the same contact?
 
-**Both transmissions reach the distant detectors.** On thirteen
-settled L2 spheres, nearby and distant groups of detectors each
-recover both hidden choices on every sphere over 48 local reports.
+**Both choices can be read at the distant detectors.** On thirteen
+settled L2 spheres, homes 0 and 319 recover each choice separately
+from 48 reports in either detector group. The reader uses the
+calibrated interaction, the other disclosed transfers and the choice
+on the other send. Each choice is hidden in turn.
 Pooling the measured responses puts the distant centre 8.20 labels
 later on the first send and 7.79 later on the repeat. A change of
 delay in either direction remains possible.
@@ -200,7 +202,10 @@ The [replay results](standalone.json) bind manifest SHA-256
 All 32 published Spindle and Loom bookings pass the byte comparison
 in the standalone service. For the new bookings the reference
 experiment used Windows NumPy, while the JavaScript kernel
-implements the arithmetic of the published macOS runs.
+implements the arithmetic of the published macOS runs. The reader still
+computes detector directions in NumPy. Even with the same JavaScript
+archive digest, different numerical libraries can give slightly
+different timing bounds.
 
 The repair histories agree exactly. Individual loop values can
 diverge. On L2-315093, through report 140, the largest absolute
@@ -249,5 +254,7 @@ python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/
 
 Use the earlier Collider pin in `LDC` for the original service
 and a separate clean checkout at the standalone revision in
-`STANDALONE`. The latter command checks the deposited Windows
-manifest digest before comparing the two sets of fields.
+`STANDALONE`. Both standalone commands require the original Spindle
+records under `temp/native/spindle` and check the Windows manifest
+digest. A replay on another platform can give different field
+values and fail this check even when the decoded choices agree.

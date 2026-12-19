@@ -51,6 +51,17 @@ a [relative distance test](MOMENT_RANGE.md) under a supplied
 response. A common expansion remains invisible without an
 independent ruler. [Replay the skies](MOMENTS.md#replay-the-skies).
 
+**Can a moving charge count its own turns?** The [load
+reports](../unison/CHARGE_MODES.md) alone admit no oscillating
+mode retaining half its amplitude through a full turn. This leaves
+the moving hand and electric readings available as distinct tests.
+In [1,473 charged exchanges](EXCHANGE_SUM.md) the two hands
+together challenge a clock that runs only before the last
+write. The split between hands remains open. On a
+[four-crossing return to 271](RETURN_FRINGE.md) an extra
+frequency could distinguish a loss of one turn per flight
+from equal turns at home and in transit.
+
 **How far apart could the same two partners have been?**
 On L2-6093, homes 313 and 318 record changes in both
 directions. In a comoving reading with decreasing or
@@ -606,8 +617,8 @@ to changes in the two neighbouring loops. We chose the gauge paper's
 Wilson example, the five-level representation, a central charge per
 load, and a detector. Other actions remain possible. Loom replaces
 Arc's scalar detector. No earlier continuum fit or de Sitter reading
-can be carried over. [Arc](../unison/round_screen/README.md) remains
-the reference law. The final law has not been found.
+can be carried over. [Spindle](../unison_spindle/README.md) is the
+reference law. Loom is its control. The final law has not been found.
 
 ## One active write
 
@@ -784,6 +795,7 @@ lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
+lake env lean ../model/candidate_laws/unison_loom/ExchangeSum.lean
 lake env lean ../model/candidate_laws/unison_loom/SealClock.lean
 lake env lean ../model/candidate_laws/unison_loom/Appointment.lean
 ~~~

@@ -1,9 +1,10 @@
 # Can an electric reading change the next transfer?
 
-**Only in a separate construction here.** In native Spindle an
-opposite pair of pulses leaves every transfer unchanged across
-262,560 contacts. Feeding back one recorded sign changes 19 of the
-41 first eligible comparisons where the pulse reverses that sign.
+**Only in a separate construction here.** In a calculation on
+Spindle, two runs with shared noise and opposite electric pulses
+give identical transfers across 262,560 contacts. Feeding back one
+recorded sign changes 19 of the 41 first eligible comparisons where
+the pulse reverses that sign.
 The quiet records also distinguish the feedback. They allow zero
 extra tendency to keep the last transfer from reversing.
 

@@ -7,7 +7,15 @@ settlements that rule predicts the next rate better than repeating
 the last rate. At longer waits they can also compare two clock readings
 made from separate groups of detectors.
 
-These comparisons concern active records of the [reference law](../../README.md).
+The [load reports](../../../CHARGE_MODES.md) have a separate
+limit on persistent oscillation. A [comparison at home 10](CHARGE_ORBIT.md)
+shows which returns a different transfer rule would produce.
+With the load words hidden, the receivers [reconstruct a charge
+track](CHARGE_IDENTITY.md) over 2,465 moves and compare its
+electric sign in two separate windows.
+
+These comparisons concern active records of [Unison Arc](../../README.md).
+Spindle is the reference law.
 The final law has not been found.
 
 The [pair counts](INVENTORY.md) test whether the opening loads

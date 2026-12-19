@@ -111,8 +111,9 @@ the ordinary prediction using a likelihood ratio of 20.
   The expanding lower endpoints are about 0.996. No scale in
   the tested intervals rescues geodesic motion.
 
-These cover all three q values on each sphere. They leave joint
-variation, extra windings and other placements open. To check the
+These cover all three q values on each sphere. A [further
+comparison](FREE_TURNS.md) varies both settings together and
+examines arbitrarily fast clocks. To check the
 interval calculation let a be the number of writes since reset.
 Subtract half the largest rate from the generator, a common phase.
 For a rate interval of radius R the probability remainder after

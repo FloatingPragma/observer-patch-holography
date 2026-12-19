@@ -126,6 +126,9 @@ def test_inclusion_and_hidden_bit_scores():
                 assert group['hits'] == sum(x > 0 for x in sums)
                 assert sum(group['trace']) == pytest.approx(sum(sums))
                 trace = np.array(group['trace'])
-                assert read.fieller(trace, 3*group['loops']) == group['centroid']
+                # The last bit of a finite endpoint can depend on the dot product implementation.
+                intervals = read.fieller(trace, 3*group['loops'])
+                for actual, saved in zip(intervals, group['centroid'], strict=True):
+                    assert actual == pytest.approx(saved, rel=0, abs=1.e-12)
                 assert abs(group['side_z']) < read.Z
         assert read.change(panel['groups'].values()) == panel['change']
