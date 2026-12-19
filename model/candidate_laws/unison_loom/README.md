@@ -73,6 +73,12 @@ rulers. The comparison allows a separate starting weight
 at every corner. It uses no later link evolution. Slower
 growth and a steady scale both survive.
 
+**What if the intervals change?** On four level 2 histories
+the [remaining electric response](OPTICAL_BUDGET.md) bounds
+the first interval under a fixed optical standard. Even
+with different home start dates, the 623 first signs
+challenge the direct conversion on that interval.
+
 **What arrives next?** On each of four 320-home spheres,
 every home can forecast some electric openings one local
 version before their first copies arrive. On [83,520 distinct
@@ -96,12 +102,19 @@ and different electric readings. At five listeners
 The statistical curvature can have either sign at positive
 uncertainty in the electric kick. Their proposed common
 positive conversion fails. [Replay the five listeners](POLARITY.md#replay-five-listeners).
+One write later [two hand triggers](POLARITY_HANDS.md) distinguish
+the histories at home 4. Across level 2, the trigger flags reduce
+the 136 ambiguities at fixed circulations to 14.
 
 **Would that difference change a clock?** The [electric and hand comparison](POLARITY_CLOCK.md)
 follows 132 travelling hands. Their records distinguish a
 missed increment. They give at most 54.60% success at equal
 odds for detecting the tested energy-dependent delay under
 the calibrated sign model.
+The [repeated comparison](REPEATED_SOURCE.md) keeps the
+circulations fixed in one test and allows all local transfer
+alternatives in another. Only the latter challenges a unit delay.
+Both allow zero.
 
 **What will appear in the next record?** On the four
 320-home histories, observer 0 uses its own three contacts
@@ -118,6 +131,11 @@ under three scale histories. Even with the expanding
 background fixed, [two radar predictions](IMPULSE_RADAR.md)
 give opposite motions for a new free probe while preserving
 these clock readings. A source comparison remains open.
+
+**Can a disappearing pair give a rest energy?** The
+[opening counts and first minimum](INVENTORY.md) disagree with
+a common equilibrium on all four 320-home runs. A second test
+allows each contact its own bias and leaves two cases open.
 
 **The records support a growing survey. Physical expansion remains open.**
 On each 320-home settlement, observer 0 can trace three origins
@@ -143,6 +161,30 @@ appointments fails. A [second placement](TRAVEL_CLOCK.md)
 fits all three geometries if a turn can change between
 visits. Holding the route fixed makes growth testable.
 [Replay the measurements](TRAVEL.md#replay-the-readings).
+
+**Whose wait matters at arrival?** Among 2,698
+[arrivals retaining charge](ARRIVAL_PHASE.md), the receiving
+home's wait alone misses a difference even with the link
+rotations and crossing count supplied.
+
+**What if the hand can wait or turn anywhere?** On both
+[appointment routes](ROUTE_CLOCK.md) the signs challenge the same
+clock calibration from levels 1 to 2 through one turn per period.
+Two extra turns and changed motion fit exactly. Home endpoints
+alone give little constraint.
+
+**Can straight legs hide extra turns?** At the exact
+[meeting positions](FREE_MEETINGS.md) two repeated trips
+rule out exact agreement at any constant rate. Arbitrarily
+small shifts allow a common fast clock to reproduce every
+sign probability while keeping the home positions fixed.
+
+**Does the same rate fit travel and rest?** On two proposed
+routes within level 2, the single loads alone challenge a
+common rate within the first turn. This [rate comparison](SEAL_RATES.md)
+uses the same final signs as the delivery test above.
+For [two returning vacancies](SEAL_RETURNS.md) an additional
+turn restores the sign probabilities on the second placement.
 
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from
@@ -564,7 +606,7 @@ Wilson example, the five-level representation, a central charge per
 load, and a detector. Other actions remain possible. Loom replaces
 Arc's scalar detector. No earlier continuum fit or de Sitter reading
 can be carried over. [Arc](../unison/round_screen/README.md) remains
-the reference law.
+the reference law. The final law has not been found.
 
 ## One active write
 

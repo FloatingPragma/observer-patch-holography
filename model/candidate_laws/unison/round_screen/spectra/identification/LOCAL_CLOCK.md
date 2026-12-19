@@ -169,6 +169,18 @@ that repeated error to 14 read as 9, up to 330 times.
 ## Replay
 
 From the repository root use CPython 3.12 with the root requirements.
+
+**Reproducing the file hashes.** Collider writes compressed NumPy
+archives. Check the compressor with
+`node -p "process.version + ' ' + process.versions.zlib"`.
+Node v24.22.3 with zlib `1.3.2.1-motley-285e94b` reproduced the
+registered compression in our checks. The build of Node v25.8.1
+linked to zlib 1.2.12 produced different file hashes for identical
+arrays. Keep the original receipts and the strict file check.
+When diagnosing a mismatch compare the active commitments, both
+receivers' receipts and the arrays, then repeat with the matching
+compressor.
+
 Set ROOT to the [mounted release](README.md#replay) and LDC to a clean
 Collider checkout. The two release digests are the releases array in
 each receipt, spectra first and unforced second. Each archive run names

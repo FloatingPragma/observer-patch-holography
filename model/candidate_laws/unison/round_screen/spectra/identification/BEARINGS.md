@@ -138,6 +138,10 @@ extracts. To regenerate all records, use the linked Collider commit
 in a clean checkout and a fresh output directory. The receiver check
 requires the commitments of these exact runs.
 
+The [compression note](LOCAL_CLOCK.md#replay) also applies to
+the beacon and ring archives. The manifest binds the compressed
+files as well as the readings.
+
 ~~~sh
 p=model.candidate_laws.unison.round_screen.spectra.identification
 python -B -m "$p.bearings" bearings.json

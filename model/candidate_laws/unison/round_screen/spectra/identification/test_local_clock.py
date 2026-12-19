@@ -1,6 +1,8 @@
 """Small offline falsifiers for the two snapshot protocol."""
 
 import json
+from hashlib import sha256
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -9,6 +11,13 @@ from model.candidate_laws.unison.round_screen import law, receive
 from model.candidate_laws.unison.round_screen.spectra.identification import (
     local_clock as reader, verify_local_clock as audit,
 )
+
+
+def test_clock_receipts_pin_the_archive_reader():
+    digest = sha256(Path(audit.archive.__file__).read_bytes()).hexdigest()
+    for name in ('local_clock', 'local_clock_archive', 'local_clock_replay'):
+        receipt = audit.read(audit.HERE / (name + '.json'))
+        assert receipt['sources'][audit.archive.__name__] == digest
 
 
 def test_rows_and_independent_fit():

@@ -232,7 +232,8 @@ standard, depth, stable particle identity and rest mass remain open.
 Run from the repository root. The first command uses the deposited
 extracts. The next two regenerate all twelve complete replays in a
 fresh directory using a clean checkout of the linked Collider commit
-and verify the extracted records.
+and verify the extracted records. Use the [matching compressor](LOCAL_CLOCK.md#replay)
+for the file hashes in the manifest.
 
 ~~~sh
 p=model.candidate_laws.unison.round_screen.spectra.identification
