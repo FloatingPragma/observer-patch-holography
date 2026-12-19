@@ -49,3 +49,33 @@ an address from measured responses. An anonymous station
 with only one ordinary history lacks these comparisons.
 The design supplies neither a dimension nor a conversion to
 proper time.
+
+## Follow-up with independent detector draws
+
+The exact timing test loses most addresses at a tolerance of
+10⁻⁹. Use the already collected 64 fresh repetitions in the
+[two-source design](FRONT_PLAN.md) to test a different reader.
+The midpoint results and the detector provenance check are
+known. This is a follow-up on one preparation, with no transfer
+claim across different initial fields.
+
+For each anonymous contact use just its electric closing record.
+Form the double difference of the four sample means. This
+removes any background and arbitrary separate response to each
+source. Compare against all 480 paired double differences,
+allowing either meter sign independently. Select the least
+squared error, retain ties and require no one-to-one assignment.
+Use prefixes of 6, 46 and 91 reports. Rotate the test setting
+labels by one as a control. Check a second control using
+another double difference within the same preparation settings,
+subtracting the last eight repeats from the first eight and
+halving to preserve the error variance.
+
+At 91 reports compare the best likelihood with each candidate's
+better sign. Keep every contact within a factor of 46,080,000.
+That is 480 tests times 960 signed templates divided by 0.01.
+Under the calibrated known means and fresh Gaussian noise the
+likelihood ratio of any fixed alternative to the true signed
+template has expectation one. Check the coverage and the number
+of unique answers. Treat this as a check of the procedure on
+reused measurements. Check detector draws separately.

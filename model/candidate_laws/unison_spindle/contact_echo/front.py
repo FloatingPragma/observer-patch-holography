@@ -27,9 +27,13 @@ RISK = .001
 
 
 def generate(root, ldc, workers):
-    root.mkdir(exist_ok=False, parents=True)
     jobs = [(name, 'front-'+name) for name in NAMES]
     jobs.extend((f'fresh-{j}', 'front-'+ARMS[j % 4], str(j)) for j in range(64))
+    run_jobs(root, ldc, workers, jobs)
+
+
+def run_jobs(root, ldc, workers, jobs):
+    root.mkdir(exist_ok=False, parents=True)
 
     def simulate(task):
         (name, *settings), arm = task
@@ -42,10 +46,14 @@ def generate(root, ldc, workers):
         list(pool.map(simulate, product(jobs, crossed.ARMS)))
 
 
-def read(path):
+def read(path, key=crossed.KEY):
     books = {a:json.loads((path/a/'manifest.json').read_bytes()) for a in crossed.ARMS}
-    fresh.check(books, [crossed.KEY])
-    copies = [clock_trial.read(path/a, crossed.KEY, books[a][crossed.KEY]) for a in crossed.ARMS]
+    return delivered(path, key, books)
+
+
+def delivered(path, key, books):
+    fresh.check(books, [key])
+    copies = [clock_trial.read(path/a, key, books[a][key]) for a in crossed.ARMS]
     np.testing.assert_array_equal(copies[0][2] != 0, copies[1][2] != 0)
     info, tape, _ = copies[0]
     c, words, bits = routes.inputs(info, tape['lo']-tape['hi'])
@@ -73,13 +81,13 @@ def choose(c, words, bits, ends):
     return tuple(result)
 
 
-def steps(ends):
+def steps(ends, gates=GATES):
     graph = np.zeros((ends.max()+1,)*2)
     a, b = ends.T
     graph[a, b] = graph[b, a] = 1
     dist = shortest_path(graph, unweighted=True)
-    result = 1+dist[ends[list(GATES), :, None, None], ends].min(axis=(1, 3)).astype(int)
-    result[np.arange(len(GATES)), GATES] = 0
+    result = 1+dist[ends[list(gates), :, None, None], ends].min(axis=(1, 3)).astype(int)
+    result[np.arange(len(gates)), gates] = 0
     return result
 
 
@@ -88,24 +96,22 @@ def gains(words):
     return w//3 % 3-w//27
 
 
-def check_pulse(name, c, base, words, bits, info):
+def check_changes(c, base, words, bits, info, gates, start):
     _, old, flags, original, _ = base
     for key in ('faces', 'partners', 'ballots', 'stop_flags', 'initial_loads', 'final_loads'):
         if original[key] != info[key]:
             raise ValueError(f'changed {key}')
     target = np.zeros_like(words, dtype=int)
     flips = flags.copy()
-    for gate in GATES:
-        if name == str(gate) or (name == 'both' and gate in (68, 99)):
-            sign = 1-2*int(flags[START, gate])
-            flips[START, gate] ^= 1
-            for j in (0, 1):
-                home, slot = c.ends[j, gate], c.slots[j, gate]
-                target[home, START:START+2, slot] = [sign, -sign]
-                sign *= -1
+    for gate in gates:
+        sign = 1-2*int(flags[start, gate])
+        flips[start, gate] ^= 1
+        for j in (0, 1):
+            home, slot = c.ends[j, gate], c.slots[j, gate]
+            target[home, start:start+2, slot] = [sign, -sign]
+            sign *= -1
     np.testing.assert_array_equal(bits, flips)
     np.testing.assert_array_equal(gains(words)-gains(old), target)
-    np.testing.assert_array_equal(words[[42, 45]], old[[42, 45]])
 
 
 def fronts(profile, expected):
@@ -155,7 +161,9 @@ def calibrate(root):
     samples, history = {}, {}
     for name in NAMES:
         grid, w, flags, log, tape = base if name == 'ref' else read(root/name)
-        check_pulse(name, grid, base, w, flags, log)
+        gates = (68, 99) if name == 'both' else (() if name == 'ref' else (int(name),))
+        check_changes(grid, base, w, flags, log, gates, START)
+        np.testing.assert_array_equal(w[[42, 45]], words[[42, 45]])
         if name in ARMS:
             samples[name] = two_meters(c, ends, tape)
             history[name] = w
