@@ -1,0 +1,884 @@
+{
+ "plan": "7f0698126187ee965a4e1708e3a4699afb059758769bea08835b75166f4b385f",
+ "manifest": "66e03222d50e4cba3181985df6b3869b43b3ab859dd727dc28b8980e294f4a42",
+ "receivers": [
+  0,
+  79
+ ],
+ "source": [
+  14,
+  18
+ ],
+ "shells": [
+  2,
+  8,
+  11,
+  12,
+  8,
+  1
+ ],
+ "checks": {
+  "1581001": {
+   "pp": {
+    "through": 20,
+    "calculation": 2.2605059586759622e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 3.5426032017384696e-13,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 2.3608454875297746e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 2.2444261636312402e-13,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 1.3803309873738792e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 3.335121792563117e-13,
+    "paired_error": 9.305364597889227e-16,
+    "blank": 2.936156491377752e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 3.3643161883027755e-13,
+    "paired_error": 9.155133597044475e-16,
+    "before_support": 0.0,
+    "rotation_error": 4.577566798522237e-16,
+    "second_magnitude_change": 4.440892098500626e-16,
+    "second_complex_change": 0.6559271262857566
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 22.84447057293787,
+     "expected": 21.65031644941884
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 12.478520065140208,
+     "expected": 10.931580396170075
+    },
+    "grows": 622,
+    "disk": {
+     "score": 2.638650034116576,
+     "reference": 0.37374221263925655,
+     "expected": 2.047878845521105,
+     "residual": 0.590771188595471
+    },
+    "square": {
+     "score": 1.4484659068901027,
+     "reference": 0.5672134637236215,
+     "expected": 1.7477485925075231
+    }
+   }
+  },
+  "1581002": {
+   "pp": {
+    "through": 20,
+    "calculation": 1.1851613887511004e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 9.454539211103371e-14,
+    "paired_error": 9.485749680535094e-16,
+    "blank": 1.8282292584318002e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 1.7544000535848765e-13,
+    "paired_error": 9.305364597889227e-16,
+    "blank": 2.1467131173009423e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 1.6727583345175833e-13,
+    "paired_error": 1.047382306668854e-15,
+    "blank": 1.2464358741086085e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 1.9379355527040162e-13,
+    "paired_error": 9.43689570931383e-16,
+    "before_support": 0.0,
+    "rotation_error": 4.518280359883027e-16,
+    "second_magnitude_change": 1.1102230246251565e-16,
+    "second_complex_change": 0.5188211831598316
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 25.313316616819442,
+     "expected": 23.692786263568976
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 9.770821497736861,
+     "expected": 10.640013466092002
+    },
+    "grows": 653,
+    "disk": {
+     "score": 7.0782113944416905,
+     "reference": 0.8131468434882874,
+     "expected": 5.218186099667339,
+     "residual": 1.8600252947743519
+    },
+    "square": {
+     "score": 4.950109106685272,
+     "reference": 0.014424324648533389,
+     "expected": 4.797349230332461
+    }
+   }
+  },
+  "1581003": {
+   "pp": {
+    "through": 20,
+    "calculation": 1.306245330654963e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 1.5914635607979974e-13,
+    "paired_error": 9.485749680535094e-16,
+    "blank": 1.0507285845447609e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 9.63850079324675e-14,
+    "paired_error": 9.930136612989092e-16,
+    "blank": 1.3630663431688918e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 1.477404443799769e-13,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 1.1250542404478745e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 1.5276185710886415e-13,
+    "paired_error": 9.485749680535094e-16,
+    "before_support": 0.0,
+    "rotation_error": 7.021666937153402e-16,
+    "second_magnitude_change": 8.881784197001252e-16,
+    "second_complex_change": 0.6519963399065899
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 23.215864260052737,
+     "expected": 22.024469967130266
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 11.164731427202186,
+     "expected": 11.061799442716598
+    },
+    "grows": 696,
+    "disk": {
+     "score": 1.9824448390574485,
+     "reference": -0.2612385316630488,
+     "expected": 2.007935957457099,
+     "residual": -0.02549111839965068
+    },
+    "square": {
+     "score": 1.578179002833647,
+     "reference": -0.31353904947099914,
+     "expected": 1.7309718318324214
+    }
+   }
+  },
+  "1581004": {
+   "pp": {
+    "through": 20,
+    "calculation": 3.265528197601353e-12,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 2.7902682016211207e-12,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 4.4620536007778643e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 2.8788224428550916e-12,
+    "paired_error": 1.0235750533041806e-15,
+    "blank": 3.64196746030339e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 2.8849304297524686e-12,
+    "paired_error": 1.3506446028928517e-15,
+    "blank": 3.656828592698407e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 6.463910666504243e-13,
+    "paired_error": 1.3368855554576669e-15,
+    "before_support": 0.0,
+    "rotation_error": 8.005932084973443e-16,
+    "second_magnitude_change": 8.881784197001252e-16,
+    "second_complex_change": 0.41907147239653125
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 22.66530440258278,
+     "expected": 23.427191607255306
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 7.732647886054681,
+     "expected": 9.255923520782995
+    },
+    "grows": 661,
+    "disk": {
+     "score": 2.174472937993537,
+     "reference": -3.1880854372252223,
+     "expected": 4.728104341942692,
+     "residual": -2.553631403949155
+    },
+    "square": {
+     "score": 2.2530423820025094,
+     "reference": -0.7494656062440974,
+     "expected": 3.8168076140436953
+    }
+   }
+  },
+  "1581005": {
+   "pp": {
+    "through": 20,
+    "calculation": 1.4684016388583565e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 1.4324338230875144e-13,
+    "paired_error": 1.0778315928076987e-15,
+    "blank": 1.369535141255086e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 1.7906393395151778e-13,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 1.8336972631257044e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 9.684810872225555e-14,
+    "paired_error": 9.485749680535094e-16,
+    "blank": 1.0497785417926298e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 6.430516128713694e-13,
+    "paired_error": 9.155133597044475e-16,
+    "before_support": 0.0,
+    "rotation_error": 1.3506446028928517e-15,
+    "second_magnitude_change": 1.7763568394002505e-15,
+    "second_complex_change": 0.5793683626080726
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 25.760884834099393,
+     "expected": 23.673017154309946
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 11.318790823645998,
+     "expected": 10.453465431498453
+    },
+    "grows": 565,
+    "disk": {
+     "score": 3.7253495348458707,
+     "reference": 0.5147662313876409,
+     "expected": 2.9259366957884727,
+     "residual": 0.799412839057398
+    },
+    "square": {
+     "score": 1.983551766695931,
+     "reference": -1.1676576962239436,
+     "expected": 2.850275536008932
+    }
+   }
+  },
+  "1581006": {
+   "pp": {
+    "through": 20,
+    "calculation": 6.230886399824513e-12,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 2.494607806001318e-12,
+    "paired_error": 9.036560719766055e-16,
+    "blank": 3.7645742891323146e-12
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 2.8580774318069177e-12,
+    "paired_error": 1.1102230246251565e-15,
+    "blank": 3.2508281192669755e-12
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 1.732772294113575e-12,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 4.2586622244144426e-12
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 6.359373863147305e-13,
+    "paired_error": 9.155133597044475e-16,
+    "before_support": 0.0,
+    "rotation_error": 1.3529953481590642e-15,
+    "second_magnitude_change": 1.3322676295501878e-15,
+    "second_complex_change": 0.6465522988008884
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 21.260295611558714,
+     "expected": 20.585173869512523
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 10.19529110158915,
+     "expected": 10.60761593790994
+    },
+    "grows": 713,
+    "disk": {
+     "score": 2.1337483790351635,
+     "reference": -1.6449689846528517,
+     "expected": 3.1703225364105316,
+     "residual": -1.0365741573753682
+    },
+    "square": {
+     "score": 1.3193132387885504,
+     "reference": -1.312695308736473,
+     "expected": 2.621307995318828
+    }
+   }
+  },
+  "1581007": {
+   "pp": {
+    "through": 20,
+    "calculation": 1.281405159610169e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 1.0158589209544117e-13,
+    "paired_error": 9.930136612989092e-16,
+    "blank": 1.1829122848635188e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 1.6974525829014654e-13,
+    "paired_error": 9.930136612989092e-16,
+    "blank": 9.69517949588639e-14
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 2.4749822796667094e-13,
+    "paired_error": 1.3322676295501878e-15,
+    "blank": 1.8096788552385653e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 9.322609903582468e-14,
+    "paired_error": 9.305364597889227e-16,
+    "before_support": 0.0,
+    "rotation_error": 4.742874840267547e-16,
+    "second_magnitude_change": 4.440892098500626e-16,
+    "second_complex_change": 0.633009319497581
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 20.07617869340118,
+     "expected": 20.639104625689324
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 9.935537168512495,
+     "expected": 10.204372506562146
+    },
+    "grows": 651,
+    "disk": {
+     "score": 4.276630570963286,
+     "reference": 0.1666586626151459,
+     "expected": 3.533642430929848,
+     "residual": 0.7429881400334382
+    },
+    "square": {
+     "score": 4.647222130110346,
+     "reference": 1.0792810035001275,
+     "expected": 3.2047576513574954
+    }
+   }
+  },
+  "1581008": {
+   "pp": {
+    "through": 20,
+    "calculation": 1.6070876154378118e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 20,
+    "calculation": 1.9124986980973347e-13,
+    "paired_error": 9.305364597889227e-16,
+    "blank": 1.188343228178948e-13
+   },
+   "mp": {
+    "through": 20,
+    "calculation": 2.5697046667432564e-13,
+    "paired_error": 1.2560739669470201e-15,
+    "blank": 2.969240367979755e-13
+   },
+   "mm": {
+    "through": 20,
+    "calculation": 1.7041587103044575e-13,
+    "paired_error": 1.2560739669470201e-15,
+    "blank": 2.1236938497178843e-13
+   },
+   "flip": {
+    "through": 20,
+    "calculation": 6.744828103401554e-13,
+    "paired_error": 9.485749680535094e-16,
+    "before_support": 0.0,
+    "rotation_error": 8.95090418262362e-16,
+    "second_magnitude_change": 1.1102230246251565e-15,
+    "second_complex_change": 0.5648477906069937
+   },
+   "outside": {
+    "points": 1440,
+    "paired": {
+     "kept": 1314,
+     "score": 22.970098269245657,
+     "expected": 23.974063359791053
+    },
+    "static_free": {
+     "kept": 1314,
+     "score": 10.79297072296182,
+     "expected": 11.103395220150505
+    },
+    "grows": 676,
+    "disk": {
+     "score": 3.4871621264622847,
+     "reference": -0.05201328709748,
+     "expected": 3.2692472179176586,
+     "residual": 0.21791490854462614
+    },
+    "square": {
+     "score": 4.214572491710017,
+     "reference": 0.1374945972397963,
+     "expected": 3.406413259478874
+    }
+   }
+  },
+  "1581101": {
+   "pp": {
+    "through": 20,
+    "calculation": 7.63686975895994e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 2,
+    "calculation": 5.552430026566582e-13,
+    "paired_error": 3.3306690738754696e-16,
+    "blank": 1.878377932716794e-15
+   },
+   "mp": {
+    "through": 13,
+    "calculation": 1.4746553096094648e-12,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 7.120711180854501e-14
+   },
+   "mm": {
+    "through": 2,
+    "calculation": 3.9931627834620173e-13,
+    "paired_error": 3.3306690738754696e-16,
+    "blank": 3.202372833989377e-15
+   },
+   "flip": {
+    "through": 2,
+    "calculation": 2.213141245014132e-12,
+    "paired_error": 2.220446049250313e-16,
+    "before_support": 0.0,
+    "rotation_error": 1.0190492755571723e-15,
+    "second_magnitude_change": 8.881784197001252e-16,
+    "second_complex_change": 0.6206455897712535
+   },
+   "outside": {
+    "points": 0,
+    "paired": {
+     "kept": 0,
+     "score": null,
+     "expected": null
+    },
+    "static_free": {
+     "kept": 0,
+     "score": null,
+     "expected": null
+    }
+   }
+  },
+  "1581102": {
+   "pp": {
+    "through": 8,
+    "calculation": 4.515879065653898e-14,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 8,
+    "calculation": 3.836941052933591e-14,
+    "paired_error": 8.95090418262362e-16,
+    "blank": 1.8838819646887298e-14
+   },
+   "mp": {
+    "through": 8,
+    "calculation": 4.8832778282846144e-14,
+    "paired_error": 9.155133597044475e-16,
+    "blank": 2.699120916008115e-14
+   },
+   "mm": {
+    "through": 8,
+    "calculation": 3.694574685964375e-14,
+    "paired_error": 9.930136612989092e-16,
+    "blank": 2.6495281164486477e-14
+   },
+   "flip": {
+    "through": 6,
+    "calculation": 5.111127264553248e-14,
+    "paired_error": 9.155133597044475e-16,
+    "before_support": 0.0,
+    "rotation_error": 1.8610729195778454e-15,
+    "second_magnitude_change": 1.7763568394002505e-15,
+    "second_complex_change": 0.6563402885586934
+   },
+   "outside": {
+    "points": 320,
+    "paired": {
+     "kept": 194,
+     "score": 5.719334688366326,
+     "expected": 4.716261495689009
+    },
+    "static_free": {
+     "kept": 194,
+     "score": 3.068715160969301,
+     "expected": 1.2932541474012686
+    },
+    "grows": 96,
+    "disk": {
+     "score": 0.9749983734203396,
+     "reference": 0.8643392362193847,
+     "expected": 0.08953502144521408,
+     "residual": 0.8854633519751255
+    },
+    "square": {
+     "score": 1.2082764092294132,
+     "reference": 1.1856751444498235,
+     "expected": 0.08724538366625371
+    }
+   }
+  },
+  "1581103": {
+   "pp": {
+    "through": 20,
+    "calculation": 2.3442813318807486e-13,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 9,
+    "calculation": 3.3636643014921034e-14,
+    "paired_error": 9.305364597889227e-16,
+    "blank": 2.8811945288810096e-14
+   },
+   "mp": {
+    "through": 2,
+    "calculation": 2.3132002933727593e-13,
+    "paired_error": 4.440892098500626e-16,
+    "blank": 3.5658083926151344e-15
+   },
+   "mm": {
+    "through": 2,
+    "calculation": 1.1915192863129424e-13,
+    "paired_error": 4.440892098500626e-16,
+    "blank": 3.5658083926151344e-15
+   },
+   "flip": {
+    "through": 16,
+    "calculation": 6.423676737783865e-13,
+    "paired_error": 9.930136612989092e-16,
+    "before_support": 0.0,
+    "rotation_error": 4.965068306494546e-16,
+    "second_magnitude_change": 4.440892098500626e-16,
+    "second_complex_change": 0.5550485190586891
+   },
+   "outside": {
+    "points": 1120,
+    "paired": {
+     "kept": 994,
+     "score": 17.61882894401434,
+     "expected": 17.190727257033245
+    },
+    "static_free": {
+     "kept": 994,
+     "score": 9.58018094145913,
+     "expected": 9.561983217021112
+    },
+    "grows": 494,
+    "disk": {
+     "score": 2.164931635185341,
+     "reference": -0.5699125723242681,
+     "expected": 2.15890768387588,
+     "residual": 0.006023951309460873
+    },
+    "square": {
+     "score": 2.059797894586412,
+     "reference": -0.0648424723388151,
+     "expected": 1.8621925804442998
+    }
+   }
+  },
+  "1581104": {
+   "pp": {
+    "through": 4,
+    "calculation": 8.957958846236168e-15,
+    "paired_error": 0.0,
+    "blank": 0.0
+   },
+   "pm": {
+    "through": 4,
+    "calculation": 1.2080532582046505e-14,
+    "paired_error": 8.881784197001252e-16,
+    "blank": 8.711006819470244e-15
+   },
+   "mp": {
+    "through": 4,
+    "calculation": 7.13404686768857e-15,
+    "paired_error": 5.23691153334427e-16,
+    "blank": 5.617333549722722e-15
+   },
+   "mm": {
+    "through": 4,
+    "calculation": 1.2080532582046505e-14,
+    "paired_error": 8.881784197001252e-16,
+    "blank": 8.711006819470244e-15
+   },
+   "flip": {
+    "through": 4,
+    "calculation": 9.51575127172365e-15,
+    "paired_error": 4.577566798522237e-16,
+    "before_support": 0.0,
+    "rotation_error": 9.485749680535094e-16,
+    "second_magnitude_change": 1.3322676295501878e-15,
+    "second_complex_change": 0.556635526966137
+   },
+   "outside": {
+    "points": 160,
+    "paired": {
+     "kept": 54,
+     "score": 3.2948077348162457,
+     "expected": 2.2712127711492758
+    },
+    "static_free": {
+     "kept": 54,
+     "score": null,
+     "expected": null
+    },
+    "grows": 23,
+    "disk": {
+     "score": 0.38921190663272753,
+     "reference": 0.35457422354246676,
+     "expected": 0.03197697899058952,
+     "residual": 0.357234927642138
+    },
+    "square": {
+     "score": -0.5018619798809963,
+     "reference": -0.5168794179345261,
+     "expected": 0.018272275132730147
+    }
+   }
+  }
+ },
+ "held": {
+  "both": {
+   "points": 11520,
+   "paired": {
+    "kept": 10512,
+    "score": 65.20674479820633,
+    "expected": 63.63084460686464
+   },
+   "static_free": {
+    "kept": 10512,
+    "score": 29.60362958914504,
+    "expected": 29.832129034503968
+   },
+   "grows": 5237,
+   "disk": {
+    "score": 10.098193459287717,
+    "reference": -1.3907734234606797,
+    "expected": 9.97981503578123,
+    "residual": 0.11837842350648664
+   },
+   "square": {
+    "score": 8.564641871083943,
+    "reference": -0.5089779269835888,
+    "expected": 8.95404820532307
+   }
+  },
+  "triplet": {
+   "points": 5760,
+   "paired": {
+    "kept": 5256,
+    "score": 54.874567788822155,
+    "expected": 53.38886641722
+   },
+   "static_free": {
+    "kept": 5256,
+    "score": 21.887298548538816,
+    "expected": 22.436293495943563
+   },
+   "grows": 2591,
+   "disk": {
+    "score": 7.29935494393977,
+    "reference": -0.6932931309299786,
+    "expected": 7.026282083964428,
+    "residual": 0.2730728599753416
+   },
+   "square": {
+    "score": 6.946220740442262,
+    "reference": -0.7813113755285455,
+    "expected": 7.413489707531824
+   }
+  },
+  "doublet": {
+   "points": 5760,
+   "paired": {
+    "kept": 5256,
+    "score": 35.22487243511311,
+    "expected": 34.61955124011857
+   },
+   "static_free": {
+    "kept": 5256,
+    "score": 19.941125984732725,
+    "expected": 19.66134931522187
+   },
+   "grows": 2646,
+   "disk": {
+    "score": 6.983144457069003,
+    "reference": -1.2710828697094472,
+    "expected": 7.087176322412567,
+    "residual": -0.1040318653435639
+   },
+   "square": {
+    "score": 5.436330968828937,
+    "reference": 0.49651711212887323,
+    "expected": 5.346679335314501
+   }
+  }
+ },
+ "free": {
+  "both": {
+   "points": 1600,
+   "paired": {
+    "kept": 1242,
+    "score": 18.77221284708168,
+    "expected": 17.970048235139938
+   },
+   "static_free": {
+    "kept": 1242,
+    "score": 9.905040194016813,
+    "expected": 9.649042923127867
+   },
+   "grows": 613,
+   "disk": {
+    "score": 2.208991041786344,
+    "reference": -0.5283025145020148,
+    "expected": 2.161000100589742,
+    "residual": 0.047990941196601966
+   },
+   "square": {
+    "score": 2.11008167061572,
+    "reference": -0.013290673633651988,
+    "expected": 1.864324014988784
+   }
+  },
+  "triplet": {
+   "points": 800,
+   "paired": {
+    "kept": 621,
+    "score": 15.396151106028704,
+    "expected": 14.813746668880194
+   },
+   "static_free": {
+    "kept": 621,
+    "score": 8.18191111913325,
+    "expected": 7.274995170934974
+   },
+   "grows": 300,
+   "disk": {
+    "score": 1.9028661387558703,
+    "reference": 0.1349720522562495,
+    "expected": 1.4770589268147918,
+    "residual": 0.4258072119410785
+   },
+   "square": {
+    "score": 1.323135238153847,
+    "reference": -0.32424512419698887,
+    "expected": 1.504077973777669
+   }
+  },
+  "doublet": {
+   "points": 800,
+   "paired": {
+    "kept": 621,
+    "score": 10.741225116683248,
+    "expected": 10.172292917700362
+   },
+   "static_free": {
+    "kept": 621,
+    "score": 5.6874568317103815,
+    "expected": 6.338649272142825
+   },
+   "grows": 313,
+   "disk": {
+    "score": 1.2444361348612458,
+    "reference": -0.85014328877952,
+    "expected": 1.5774087490139048,
+    "residual": -0.332972614152659
+   },
+   "square": {
+    "score": 2.1335323687948815,
+    "reference": 0.6522480010739886,
+    "expected": 1.179036075446209
+   }
+  }
+ }
+}

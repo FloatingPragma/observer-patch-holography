@@ -6,6 +6,15 @@
 
 ## New measurements
 
+* [First turns and waveform predictions](signs/REPLAY.md) cover
+  a fresh random L2 sphere, the earlier Compass starts and three
+  complete conditional L3 replays.
+* [Two releases and the ballot](pair_motion/REPLAY.md) cover
+  1,472 L1 settlements. [The loop comparisons](shape/README.md)
+  use the earlier cap experiments and [the first 1,216 releases](shape/pair/README.md).
+* [First departures](first_move/README.md) and
+  [nested event counts](nested_volume/README.md) use ordinary
+  L3 Compass records.
 * [Cap interventions and clock calibration](caps/REPLAY.md)
   cover the original 60 L1 settlements and 3,008 complete
   conditional repeats, including both independent draw checks.

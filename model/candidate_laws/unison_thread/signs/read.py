@@ -166,7 +166,9 @@ def report(view=VIEW, choice=None):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
+    if sys.argv[1:2] == ["long"]:
+        export(*map(Path, sys.argv[2:]), extended=True)
+    elif len(sys.argv) > 1:
         export(*map(Path, sys.argv[1:]))
     else:
         print(json.dumps(report(), indent=1, allow_nan=False))

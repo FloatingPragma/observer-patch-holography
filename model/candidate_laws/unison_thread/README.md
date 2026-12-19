@@ -13,6 +13,31 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can observer 0 distinguish more than a common waveform?
+
+**Yes, on [one new ordinary L2 sphere](signs/WAVE.md).**
+The first offer differences and measured transfers predict a
+pattern in the next loop measurements. A free common waveform
+with separate amplitudes and offsets after direct electrical
+transport fails. Removing the known rotations also leaves
+more variation than one common complex waveform permits.
+A [specific first sign](signs/README.md) remains unresolved
+on the earlier L3 receiver at the planned threshold.
+
+On three ordinary L3 histories, [the first departure](first_move/README.md)
+follows a charge-dependent electrical ranking. In [two-probe
+trials](pair_motion/README.md) that ranking predicts every joint
+count in the controlled enumeration. A [change in loop magnitude](shape/README.md)
+and [the first mixed response](shape/pair/README.md) also have
+surface explanations.
+
+An [exact count on 512 reports](pair_motion/STOCK.md) gives
+opposite changes in entropy and openness for a timing record.
+The whole early transfer distribution can stay fixed while
+this entropy changes. [Central event counts](nested_volume/README.md)
+also leave a rim measurement open. Neither test identifies
+the physical area at fixed proper volume.
+
 ## Can a clock and a load be traced through the same exchange?
 
 **Yes, with different paths.** In a [return to home 0](ranging/README.md)

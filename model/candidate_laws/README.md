@@ -38,6 +38,15 @@ Both remote preparations admit the ordinary rate. Even ideal
 [optical timing](unison_thread/optical_order/AREA.md) leaves
 a fixed-volume area ambiguity in a specified class of geometries.
 
+A [new ordinary Thread sphere](unison_thread/signs/WAVE.md)
+distinguishes a predicted surface response from one shared
+waveform at the detectors. [Joint probe entries](unison_thread/pair_motion/README.md)
+follow from local electrical steering. The entropy of a
+[terminal clock reading](unison_thread/pair_motion/STOCK.md)
+can change while the early electrical survey stays fixed.
+[Central diamond counts](unison_thread/nested_volume/RIM.md)
+leave physical area undetermined without further calibration.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

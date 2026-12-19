@@ -105,8 +105,12 @@ def opening(seed, initial, rank, pairs, q, bits):
             raise ValueError("incomplete opening")
 
 
-def execute(seed, q, arm, bits=None, kernel=None):
+def execute(seed, q, arm, bits=None, *, kernel=None, ballot=None):
     initial, rank, pairs = design(seed, q, arm)
+    if ballot is not None:
+        rank = np.asarray(ballot, dtype=int)
+        if sorted(rank) != list(range(80)):
+            raise ValueError("bad ballot")
     # Keep the same generator for the initial labels, ballot and subsequent
     # draws. The hand draws have their own ordinary Thread stream.
     with (
@@ -130,6 +134,14 @@ def pin(section):
         section=section,
         selection=digest(HERE / "forecast.json") if section != "free" else None,
         **(
+            {
+                "control": digest(HERE / "BALLOT_PLAN.md"),
+                "ballot_source": digest(HERE / "view/free/before.npz"),
+            }
+            if section == "ballot"
+            else {}
+        ),
+        **(
             {"follow_up": digest(HERE / "STOCK_PLAN.md")}
             if section == "reverse"
             else {}
@@ -145,6 +157,8 @@ def book(section):
             for q in (1, -1)
             for arm in ARMS
         }
+    if section == "ballot":
+        return {k: v for k, v in book("all").items() if v[:2] == (1591014, 1)}
     if section not in ("all", "reverse"):
         raise ValueError("unknown section")
     selection = json.loads((HERE / "forecast.json").read_bytes())["selected"]
@@ -157,10 +171,10 @@ def book(section):
     }
 
 
-def one(job):
+def one(job, ballot=None):
     kernel, root, key, setting = job
-    sample = execute(*setting, kernel=kernel)
-    check_replay(sample, execute(*setting))
+    sample = execute(*setting, kernel=kernel, ballot=ballot)
+    check_replay(sample, execute(*setting, ballot=ballot))
     log, tape, book = sample
     seals = run.check_copies(*sample)
     for h in HOMES:
@@ -185,6 +199,13 @@ def one(job):
 
 if __name__ == "__main__":
     section = sys.argv[1]
+    task = one
+    if section == "ballot":
+        from functools import partial
+        from . import packet
+
+        ballot = packet.read("free")["1591006_1_pp"]["ballot"]
+        task = partial(one, ballot=ballot)
     repeat.generate(
-        Path(sys.argv[2]), Path(sys.argv[3]), book(section), pin(section), task=one
+        Path(sys.argv[2]), Path(sys.argv[3]), book(section), pin(section), task=task
     )

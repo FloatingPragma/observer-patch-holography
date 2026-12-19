@@ -117,3 +117,26 @@ def test_stock_matches_direct_counts_and_lean():
 def test_incomplete_reference_fails():
     with pytest.raises(ValueError, match="incomplete reference"):
         stock.census([(1, 2)] * 127 + [(-1, 3)] * 129)
+
+
+def test_ballot_contrast_and_exact_lean_input():
+    import re
+    from . import ballot
+
+    actual = ballot.report()
+    compare(json.loads(json.dumps(actual)), expected("ballot"))
+    assert actual["changed_first"] == actual["changed_gain_on_two"] == 0
+    assert actual["changed_seal"] == 200
+    assert actual["clock"]["dS"] > 0.1
+    assert actual["destinations"]["dS"] == 0
+    proof = (settle.HERE / "Balance.lean").read_text()
+    rows = re.findall(
+        r"\((\d+), (\d+), (\d+)\)", proof.split("def readings")[1].split("abbrev I")[0]
+    )
+    assert rows == [
+        (str(t), str((n + r) // 2), str((n - r) // 2))
+        for t, n, r in actual["clock"]["bins"]
+    ]
+    audit_data = expected("ballot_audit")
+    assert audit_data["dMean"] == actual["dMean"]
+    assert audit_data["reference_sha256"] == settle.digest(settle.HERE / "ballot.json")

@@ -1,7 +1,8 @@
 """A prospective replay on the second history selected by the original closing readings."""
 
 from pathlib import Path
-import sys, json
+import sys
+import json
 from . import select, rerun
 from ..caps import repeat
 

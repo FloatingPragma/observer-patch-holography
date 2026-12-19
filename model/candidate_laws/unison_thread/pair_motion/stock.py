@@ -9,12 +9,14 @@ import numpy as np
 from . import forecast as f, packet, read, settle as s
 
 
-def census(rows):
+def census(rows, total=256):
     """Each row is a distinct exterior setting, its arm class and the inside report."""
     counts = defaultdict(Counter)
     for sign, inside in rows:
         counts[inside][sign] += 1
-    if any(sum(c[k] for c in counts.values()) != 128 for k in (-1, 1)):
+    if total < 2 or any(
+        sum(c[k] for c in counts.values()) * 2 != total for k in (-1, 1)
+    ):
         raise ValueError("incomplete reference")
     ratio = Fraction(1)
     bins = []
@@ -25,15 +27,15 @@ def census(rows):
         n = c[1] + c[-1]
         diff = c[1] - c[-1]
         bins.append([label, n, diff])
-        p = n / 256
+        p = n / total
         entropy.append(-p * log(p))
         openness.append(p * log(n))
-        derivatives.append(-diff * (1 + log(p)) / 256)
+        derivatives.append(-diff * (1 + log(p)) / total)
         ratio *= Fraction(n) ** diff
-    ds = (log(ratio.denominator) - log(ratio.numerator)) / 256
+    ds = (log(ratio.denominator) - log(ratio.numerator)) / total
     k = fsum(openness)
     h = fsum(entropy)
-    if abs(h + k - log(256)) > 1e-12 or abs(ds - fsum(derivatives)) > 1e-12:
+    if abs(h + k - log(total)) > 1e-12 or abs(ds - fsum(derivatives)) > 1e-12:
         raise ArithmeticError("bad balance")
     return dict(
         cells=len(bins),
