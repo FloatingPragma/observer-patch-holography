@@ -1,0 +1,620 @@
+{
+  "source": "afa6b34fbfa0676c6262e829d6af8e5ca1118a3890220e833df5f4c1e864a296",
+  "counts": {
+    "first_returns": 25880,
+    "late": 5987,
+    "tied": 8015,
+    "conflict": 56,
+    "retained": 11822,
+    "vacancies": 5780
+  },
+  "meters": {
+    "current_all_0": {
+      "reports": 26672,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 450.61462010335,
+        "radius": 101.99138727097508,
+        "transfer": 491.05555555555566
+      },
+      "endpoint": {
+        "total": 166.1013634643899,
+        "radius": 37.13962397418186,
+        "transfer": 182.69457576451853
+      },
+      "integrated": {
+        "total": 71.69775116324081,
+        "radius": 15.855912016878701,
+        "transfer": 78.61837736831178
+      },
+      "loop_curvature": {
+        "total": -15.585530700638634,
+        "radius": 93.93439039985422
+      },
+      "loop_endpoint": {
+        "total": -5.6733473228573486,
+        "radius": 33.64374509150836
+      },
+      "loop_integrated": {
+        "total": -2.459031327736869,
+        "radius": 14.44912251110538
+      },
+      "cross": {
+        "total": -24.855404751566898,
+        "radius": 42.95532009776366
+      }
+    },
+    "current_all_-1": {
+      "reports": 13201,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 229.4019733401578,
+        "radius": 73.20683112055916,
+        "transfer": 242.61111111111111
+      },
+      "endpoint": {
+        "total": 84.38313853269376,
+        "radius": 27.287600614996613,
+        "transfer": 90.27507219790955
+      },
+      "integrated": {
+        "total": 36.448711212936544,
+        "radius": 12.136920223422205,
+        "transfer": 38.84595947178613
+      },
+      "loop_curvature": {
+        "total": -1.6837376030190854,
+        "radius": 65.12665762892603
+      },
+      "loop_endpoint": {
+        "total": -0.4860562146166002,
+        "radius": 25.539940628847646
+      },
+      "loop_integrated": {
+        "total": -0.22894527897551764,
+        "radius": 10.849492438546376
+      },
+      "cross": {
+        "total": -11.525400167934308,
+        "radius": 30.2667027603292
+      }
+    },
+    "current_all_1": {
+      "reports": 13471,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 221.21264676319245,
+        "radius": 73.09481527078918,
+        "transfer": 248.44444444444449
+      },
+      "endpoint": {
+        "total": 81.718224931696,
+        "radius": 27.280577013780558,
+        "transfer": 92.4195035666089
+      },
+      "integrated": {
+        "total": 35.249039950304244,
+        "radius": 12.131544859867756,
+        "transfer": 39.77241789652567
+      },
+      "loop_curvature": {
+        "total": -13.901793097619539,
+        "radius": 65.04927153053255
+      },
+      "loop_endpoint": {
+        "total": -5.187291108240873,
+        "radius": 25.529017027500387
+      },
+      "loop_integrated": {
+        "total": -2.230086048761311,
+        "radius": 10.83878036361195
+      },
+      "cross": {
+        "total": -13.330004583632574,
+        "radius": 30.470093170177563
+      }
+    },
+    "current_quiet_0": {
+      "reports": 2839,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 3.3613745084872964,
+        "radius": 33.92758510324727,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 1.1606188334270944,
+        "radius": 13.69768960179201,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.5122360028327757,
+        "radius": 5.644006789257631,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 3.3613745084872964,
+        "radius": 33.92758510324727
+      },
+      "loop_endpoint": {
+        "total": 1.1606188334270944,
+        "radius": 13.69768960179201
+      },
+      "loop_integrated": {
+        "total": 0.5122360028327757,
+        "radius": 5.644006789257631
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    },
+    "current_quiet_-1": {
+      "reports": 1438,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 1.2117464391268613,
+        "radius": 26.80781920432937,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 0.43804670697608217,
+        "radius": 10.186815510536485,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.19032472308717518,
+        "radius": 4.334102641182511,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 1.2117464391268613,
+        "radius": 26.80781920432937
+      },
+      "loop_endpoint": {
+        "total": 0.43804670697608217,
+        "radius": 10.186815510536485
+      },
+      "loop_integrated": {
+        "total": 0.19032472308717518,
+        "radius": 4.334102641182511
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    },
+    "current_quiet_1": {
+      "reports": 1401,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 2.1496280693604346,
+        "radius": 26.630428722735715,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 0.7225721264510135,
+        "radius": 10.111268626828295,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.3219112797455901,
+        "radius": 4.309050372546052,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 2.1496280693604346,
+        "radius": 26.630428722735715
+      },
+      "loop_endpoint": {
+        "total": 0.7225721264510135,
+        "radius": 10.111268626828295
+      },
+      "loop_integrated": {
+        "total": 0.3219112797455901,
+        "radius": 4.309050372546052
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    },
+    "previous_all_0": {
+      "reports": 26672,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 434.51025981477807,
+        "radius": 102.03137752980535,
+        "transfer": 496.6666666666668
+      },
+      "endpoint": {
+        "total": 159.8904461690755,
+        "radius": 37.23537871873563,
+        "transfer": 184.7448654890382
+      },
+      "integrated": {
+        "total": 69.05511215582378,
+        "radius": 15.882731968795193,
+        "transfer": 79.50595719421166
+      },
+      "loop_curvature": {
+        "total": -44.93199199297723,
+        "radius": 94.08304169543504
+      },
+      "loop_endpoint": {
+        "total": -16.704643814565053,
+        "radius": 33.733843364831955
+      },
+      "loop_integrated": {
+        "total": -7.190054179932519,
+        "radius": 14.48156196934844
+      },
+      "cross": {
+        "total": -17.224414858911004,
+        "radius": 42.76633383231641
+      }
+    },
+    "previous_all_-1": {
+      "reports": 13201,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 225.4921300397876,
+        "radius": 73.32080212109798,
+        "transfer": 246.5000000000001
+      },
+      "endpoint": {
+        "total": 82.80874050390773,
+        "radius": 27.362054392533356,
+        "transfer": 91.68814656353038
+      },
+      "integrated": {
+        "total": 35.787390677407885,
+        "radius": 12.159508324046243,
+        "transfer": 39.458813569815106
+      },
+      "loop_curvature": {
+        "total": -15.949984416583304,
+        "radius": 65.24533142902735
+      },
+      "loop_endpoint": {
+        "total": -5.892070508966245,
+        "radius": 25.580930348199562
+      },
+      "loop_integrated": {
+        "total": -2.5416000197006303,
+        "radius": 10.877915320112706
+      },
+      "cross": {
+        "total": -5.0578855436291414,
+        "radius": 30.167344256736108
+      }
+    },
+    "previous_all_1": {
+      "reports": 13471,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 209.0181297749908,
+        "radius": 73.09859770011286,
+        "transfer": 250.1666666666667
+      },
+      "endpoint": {
+        "total": 77.08170566516777,
+        "radius": 27.30994822912042,
+        "transfer": 93.05671892550795
+      },
+      "integrated": {
+        "total": 33.26772147841595,
+        "radius": 12.13905024322794,
+        "transfer": 40.04714362439654
+      },
+      "loop_curvature": {
+        "total": -28.98200757639393,
+        "radius": 65.26316540701328
+      },
+      "loop_endpoint": {
+        "total": -10.812573305598844,
+        "radius": 25.58715290226727
+      },
+      "loop_integrated": {
+        "total": -4.648454160231881,
+        "radius": 10.882095460195647
+      },
+      "cross": {
+        "total": -12.166529315281895,
+        "radius": 30.329994100451305
+      }
+    },
+    "previous_quiet_0": {
+      "reports": 2839,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 3.3613745084872964,
+        "radius": 33.92758510324727,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 1.1606188334270944,
+        "radius": 13.69768960179201,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.5122360028327757,
+        "radius": 5.644006789257631,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 3.3613745084872964,
+        "radius": 33.92758510324727
+      },
+      "loop_endpoint": {
+        "total": 1.1606188334270944,
+        "radius": 13.69768960179201
+      },
+      "loop_integrated": {
+        "total": 0.5122360028327757,
+        "radius": 5.644006789257631
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    },
+    "previous_quiet_-1": {
+      "reports": 1438,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 1.2117464391268613,
+        "radius": 26.80781920432937,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 0.43804670697608217,
+        "radius": 10.186815510536485,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.19032472308717518,
+        "radius": 4.334102641182511,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 1.2117464391268613,
+        "radius": 26.80781920432937
+      },
+      "loop_endpoint": {
+        "total": 0.43804670697608217,
+        "radius": 10.186815510536485
+      },
+      "loop_integrated": {
+        "total": 0.19032472308717518,
+        "radius": 4.334102641182511
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    },
+    "previous_quiet_1": {
+      "reports": 1401,
+      "multiplicity": 2,
+      "curvature": {
+        "total": 2.1496280693604346,
+        "radius": 26.630428722735715,
+        "transfer": 0.0
+      },
+      "endpoint": {
+        "total": 0.7225721264510135,
+        "radius": 10.111268626828295,
+        "transfer": 0.0
+      },
+      "integrated": {
+        "total": 0.3219112797455901,
+        "radius": 4.309050372546052,
+        "transfer": 0.0
+      },
+      "loop_curvature": {
+        "total": 2.1496280693604346,
+        "radius": 26.630428722735715
+      },
+      "loop_endpoint": {
+        "total": 0.7225721264510135,
+        "radius": 10.111268626828295
+      },
+      "loop_integrated": {
+        "total": 0.3219112797455901,
+        "radius": 4.309050372546052
+      },
+      "cross": {
+        "total": 0.0,
+        "radius": 0.0
+      }
+    }
+  },
+  "hands": {
+    "n": [
+      476784,
+      13774,
+      23739
+    ],
+    "order": [
+      "other",
+      "home",
+      "traveller"
+    ],
+    "cutoff": 10.778956289890028,
+    "max_error": 2.0372563636072982e-09,
+    "spindle": {
+      "matched_ceiling": {
+        "current_endpoint": 1.0,
+        "current_integrated": 0.16013376946576335,
+        "current_unit_endpoint": 0.8207776491302672,
+        "current_unit_integrated": 0.058584479840035966,
+        "previous_endpoint": 1.0,
+        "previous_integrated": 0.10616805695597512,
+        "previous_unit_endpoint": 0.5483782198401466,
+        "previous_unit_integrated": 0.03550899136820883
+      },
+      "other": {
+        "against": {
+          "current_endpoint": 276.09800253575014,
+          "current_integrated": 44.90659508858013,
+          "current_unit_endpoint": 80.94725459719254,
+          "current_unit_integrated": 11.876075207563686,
+          "previous_endpoint": 254.7963235123502,
+          "previous_integrated": 44.17199141261564,
+          "previous_unit_endpoint": 80.29697263177934,
+          "previous_unit_integrated": 14.974231163647605
+        }
+      },
+      "home": {
+        "against": {
+          "current_endpoint": 7.840385514121404,
+          "current_integrated": 2.4408390288940733,
+          "current_unit_endpoint": 5.020447105531297,
+          "current_unit_integrated": 1.619529892974763,
+          "previous_endpoint": 5.991595541379707,
+          "previous_integrated": 1.8970998865681574,
+          "previous_unit_endpoint": 3.4081000099288317,
+          "previous_unit_integrated": 1.1251256027100118
+        },
+        "n": 13774,
+        "cover": [
+          [
+            0.3596843279878576,
+            0.7247717555046401
+          ],
+          [
+            1.281480585552955,
+            1.5269175116146576
+          ]
+        ],
+        "cells": 4510,
+        "width": 0.0030679615757712823,
+        "remainder": 0.09566647309033326,
+        "reports": 26672
+      },
+      "traveller": {
+        "against": {
+          "current_endpoint": 1.7903476324288736,
+          "current_integrated": -0.19519786381528936,
+          "current_unit_endpoint": -0.06793112705531903,
+          "current_unit_integrated": -0.5910242775114793,
+          "previous_endpoint": 2.6169735125849285,
+          "previous_integrated": 0.3072156939493075,
+          "previous_unit_endpoint": 0.932768927861027,
+          "previous_unit_integrated": -0.05687392128648915
+        },
+        "n": 23739,
+        "cover": [
+          [
+            0.2768493654420327,
+            0.7186358323530974
+          ],
+          [
+            1.1802378535525027,
+            1.545325281069285
+          ]
+        ],
+        "cells": 6809,
+        "width": 0.0030679615757712823,
+        "remainder": 0.012412681389036923,
+        "reports": 26672
+      },
+      "traveller_over_home": [
+        [
+          0.3819814491105128,
+          1.9979625922910864
+        ],
+        [
+          0.7729545601349779,
+          1.2058905132788116
+        ]
+      ]
+    },
+    "loom": {
+      "matched_ceiling": {
+        "current_endpoint": 0.27467952188886197,
+        "current_integrated": 0.019736827130171566,
+        "current_unit_endpoint": 0.09545248640910371,
+        "current_unit_integrated": 0.010993048741259871,
+        "previous_endpoint": 0.19094311302604963,
+        "previous_integrated": 0.015205404928726466,
+        "previous_unit_endpoint": 0.05629401860051668,
+        "previous_unit_integrated": 0.009132754560121966
+      },
+      "other": {
+        "against": {
+          "current_endpoint": 62.5691255698929,
+          "current_integrated": 7.439006849869801,
+          "current_unit_endpoint": 32.30157273957304,
+          "current_unit_integrated": 7.900770124020143,
+          "previous_endpoint": 54.65882396418997,
+          "previous_integrated": 6.135468241884736,
+          "previous_unit_endpoint": 29.610893625999015,
+          "previous_unit_integrated": 7.483330262995609
+        }
+      },
+      "home": {
+        "against": {
+          "current_endpoint": 1.9561054838512972,
+          "current_integrated": 0.565957813005108,
+          "current_unit_endpoint": 0.8541542857367976,
+          "current_unit_integrated": 0.22347266873759045,
+          "previous_endpoint": 2.656723764193593,
+          "previous_integrated": 0.9378741501023614,
+          "previous_unit_endpoint": 1.648365524646099,
+          "previous_unit_integrated": 0.6168430456418753
+        },
+        "n": 13774,
+        "cover": [
+          [
+            -0.2521359021375685,
+            0.14976706428846925
+          ],
+          [
+            0.35178652696899676,
+            0.658582684546125
+          ]
+        ],
+        "cells": 4314,
+        "width": 0.0030679615757712823,
+        "remainder": 0.07299580814936396,
+        "reports": 26672
+      },
+      "traveller": {
+        "against": {
+          "current_endpoint": 0.4597123565864794,
+          "current_integrated": -0.06991183550630814,
+          "current_unit_endpoint": 0.12578733507594564,
+          "current_unit_integrated": -0.10137397250572051,
+          "previous_endpoint": 0.522270487931709,
+          "previous_integrated": 0.00990899137414869,
+          "previous_unit_endpoint": 0.24875930130096846,
+          "previous_unit_integrated": -0.01053518134612813
+        },
+        "n": 23739,
+        "cover": [
+          [
+            -0.14475724698557385,
+            0.3277088356832037
+          ],
+          [
+            0.3916700274540232,
+            0.7690293012738912
+          ]
+        ],
+        "cells": 7418,
+        "width": 0.0030679615757712823,
+        "remainder": 0.011628439666922933,
+        "reports": 26672
+      },
+      "traveller_over_home": [
+        null,
+        [
+          0.5947165582161489,
+          2.186068090497583
+        ]
+      ]
+    }
+  }
+}

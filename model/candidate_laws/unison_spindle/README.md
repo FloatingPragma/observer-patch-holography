@@ -19,6 +19,31 @@ also compares 23,240 receiver seals on five laws. The journal order
 alone leaves both a curved surface and a three-dimensional
 interpretation possible.
 
+**[Can both instruments see a predicted turn?](surface_memory/README.md)**
+After 24 reports, homes 0 and 319 can predict both changes of
+sign in the pooled short-period field on 76 starts. Zero
+remains competitive for the final amplitude. The slower dipole
+does not pass the rotation test. Inside the regular flat
+reconstruction that dipole requires three directions on 50 of
+96 starts for every increasing choice of clock labels.
+Independent ranging remains open.
+
+**[Can a distant detector identify a reversed transfer?](surface_memory/MIRROR.md)**
+After two loads rejoin, differences between reflected meters
+recover 81 of 93 hidden signs on the rings and 78 of 92 on
+the electric contacts. Both need the later transfers for this
+test. The [meter timing comparison](surface_memory/OFFSET.md)
+misses its unit-gain target on the new panel and passes on
+two earlier panels. A [shorter forecast](surface_memory/RETURN.md)
+with the later transfers hidden gives 267 of 523 correct
+decisions outside the sending homes. It needs 293.
+
+**[What can the first report predict on its own?](surface_memory/OPENING.md)**
+Using a strong opening comparison with unchanged loads, homes
+0 and 319 distinguish the hidden sign on 109 of 128 starts
+outside the sending homes and 87 of 128 at least two steps
+away. Three steps and the arrival time remain unresolved.
+
 **[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
 A prediction from two finer charts with no added gap
 survives checks on 80,424 readings across four angular
@@ -27,6 +52,14 @@ polyhedral fits miss both higher degrees. The comparison
 uses a supplied polarization drive. A separate electric
 test with arbitrary magnetic history resolves different
 impulse gains in the first two bands.
+
+**[Can the field identify a charge twice?](charge_tracks/README.md)**
+On 96 fresh paired spheres, homes 0 and 319 hide all load
+signs. Of 3,247 paths, 33 meet the resolution requirement.
+The field gives 11 answers, all correct, with 22 ties.
+On the same paths the incoming clock predicts 468 arriving
+signs better overall than the receiving home's wait.
+The positive charges alone leave the Spindle clocks tied.
 
 **Can observers time charged transfers without calibrating delivery?**
 Homes 0 and 319 can reject a stopped triplet on 101,061 shared
@@ -56,6 +89,17 @@ both stations at least double the number of origins in their
 histories. The hands and the other contacts reject a rate
 proportional to the cube root of that count at the tested
 calibration. The comparison leaves changes of distance open.
+
+**What shape must a clock predict for the galaxy pattern?**
+The [paired acoustic distances](SKY_SHAPE.md) require a
+downward bend in radial distance per unit log redshift under
+all three tested signs of constant spatial curvature.
+No single power of the signal path count
+works as a clock under the tested propagation assumptions.
+The nearest angle-averaged reading also requires a rise
+and a fall. Two positive curves reproduce all thirteen survey
+means with opposite slopes between bins. These are constraints
+on the decoder. Spindle has yet to predict the readings.
 
 **How far does an observer's view grow?** On twelve settled L2
 spheres, homes 0 and 319 can verify after delivery that active
@@ -354,6 +398,17 @@ Across [407 returns](REUNION.md) the electric meters resolve a
 pooled difference between the statistical rates along the route
 and at home. On 265 trips avoiding all equal-charge meetings,
 the wider joint intervals include zero.
+On [11,822 further returns](reunion_clocks/README.md) with
+no equal-charge meeting, both signs of charge resolve the
+difference. The transfers alone predict a difference inside
+the meter bounds. On these spheres, signs outside the matched
+arms exclude both electrical rates as universal clocks for
+the hand at the earlier calibration.
+On [11,991 fresh returns](reunion_clocks/FIELD.md) the two
+receivers match a field response during the wait to a later
+detector sign. Pooled signs distinguish a turn on the waiting
+arm from deferring the turn until arrival under the tested
+calibrations. The field and hand still permit different rates.
 The ordinary hand [resets between readings](HAND_MEMORY.md).
 The signs leave the corresponding proper time open. A comparison
 of two isolated hands would test the accumulated difference at

@@ -84,7 +84,7 @@ def evaluate(freq, coeff, points):
     return wave.real.sum(axis=1), wave.imag@freq
 
 
-def cover(freq, coeff, centre, depth=DEPTH):
+def cover(freq, coeff, centre, depth=DEPTH, *, limit=LIMIT):
     """Discard a closed cube only when its whole likelihood bound fails."""
     curvature = abs(coeff)@(np.abs(freq).sum(axis=1)**2)
     cells = np.zeros((1, 3), dtype=int)
@@ -98,7 +98,7 @@ def cover(freq, coeff, centre, depth=DEPTH):
             points = centre+(1+2*group)*r-np.pi
             val, grad = evaluate(freq, coeff, points)
             low = val-r*abs(grad).sum(axis=1)-.5*r*r*curvature
-            keep.append(group[low <= LIMIT+1.e-6])
+            keep.append(group[low <= limit+1.e-6])
         cells = np.concatenate(keep)
         history.append(len(cells))
         if not len(cells):

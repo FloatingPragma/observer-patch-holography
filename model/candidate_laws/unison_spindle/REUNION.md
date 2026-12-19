@@ -20,6 +20,14 @@ two-hand comparison at reunion could distinguish the accumulated
 phases. It needs a coherent traveller and reference that were
 never installed on these settlements.
 
+**[What changes with more records?](reunion_clocks/README.md)**
+On 288 other L2 starts, both receivers can compare the
+complete trains of reset hands over 11,822 returns. The
+electric contrast survives the identity check for each
+sign of charge. The transfers alone account for it within
+the meter bounds. The hands outside the two arms reject the
+universal electrical conversions at fixed calibration.
+
 [Route and meter reader](charge_survey.py) · [Clock predictions](reunion.py)
 · [Independent checks](test_charge_survey.py) · [Finite algebra](Returns.lean)
 · [Survey definition](LABELLED_RULER.md) · [Clock calibration](OVERLAP_CLOCK.md)
