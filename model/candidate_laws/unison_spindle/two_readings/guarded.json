@@ -1,0 +1,131 @@
+{
+  "cohorts": [
+    {
+      "folder": "reunion-fresh-fe23fb31b",
+      "first": 930093,
+      "count": 288,
+      "manifests": {
+        "spindle": "b0e5febc45bf813e14d2847acd772ed3d5367074e498ae63181bdace4decd845",
+        "loom": "ad44cfd533442ccbd8009a8b377a42aa88570172060f8ee0f3da43a2012d1eaf"
+      }
+    },
+    {
+      "folder": "surface-memory-6ac6aeae2",
+      "first": 1378093,
+      "count": 64,
+      "manifests": {
+        "spindle": "febd1a8ada84c9dbf2219f4356343e9a4733e8d6426c516558d76954ca17ccaa",
+        "loom": "9212d59e56d73a34ac968e4aaca9ffd625075296693ae6345c2524b00f93a4a3"
+      }
+    },
+    {
+      "folder": "surface-turn-9f5783291",
+      "first": 1442093,
+      "count": 96,
+      "manifests": {
+        "spindle": "fb3484a6788f50c9062f110e33c49561cff3157d6703fcbe050e7a3dfc2f0ef9",
+        "loom": "7da2d58dd3aa06f5f37ecd2f15df3cc15b16a9dcff39724d0f7b34dc07d61cee"
+      }
+    },
+    {
+      "folder": "surface-mirror-03370c6c4",
+      "first": 1538093,
+      "count": 96,
+      "manifests": {
+        "spindle": "ff4086e9d313c86c8fbd8adb5278ffda89832bc6db207ac0b48d86ea66373a14",
+        "loom": "c4ea019a97d8017e21a1ab3f26a1ea56be876238f16ca820116ca9f82deeed73"
+      }
+    },
+    {
+      "folder": "surface-return-af292a1d2",
+      "first": 1634093,
+      "count": 128,
+      "manifests": {
+        "spindle": "6f2528cc1e92c061d004182cb83a2172e65a89e7ac945339b00c13f3c3a3c6fd",
+        "loom": "0d1ec05a3e24760a628bf126b81801f5137ddd415f1e79d1b50bd9bd9fe728e5"
+      }
+    },
+    {
+      "folder": "surface-opening-94ecb8fe5",
+      "first": 1762093,
+      "count": 128,
+      "manifests": {
+        "spindle": "d61c39a2ec65ee667fe98c7510467fd89b064f360ccd89a9fe8e031957f63c68",
+        "loom": "f3b1dfa949afac403e838855cba08fe9f3d9b4e67cd5f36d669b13c6f45c20e4"
+      }
+    }
+  ],
+  "results": {
+    "odd": {
+      "total": 150923,
+      "usable": 149287,
+      "edges": 650388
+    },
+    "even": {
+      "total": 1008673,
+      "usable": 995553,
+      "edges": 4236604
+    },
+    "estimate": {
+      "rate": 0.004,
+      "sums": [
+        17000.07862551487,
+        16704.569410093245
+      ],
+      "products": [
+        [
+          3073166.1422057487,
+          1448.544491074495
+        ],
+        [
+          1448.544491074495,
+          4142.170318512746
+        ]
+      ],
+      "zero": 43.414985364413496,
+      "one": -23.413252926650397,
+      "intervals": [
+        [
+          0.536035740732086,
+          1.4999838727836408
+        ]
+      ]
+    },
+    "earlier": {
+      "rate": 0.004,
+      "sums": [
+        2829.222716159221,
+        16704.569410093245
+      ],
+      "products": [
+        [
+          4097102.384297928,
+          257.99614491843664
+        ],
+        [
+          257.99614491843664,
+          4142.170318512746
+        ]
+      ],
+      "zero": -21.459928209746536
+    },
+    "control": {
+      "rate": 0.001,
+      "sums": [
+        -6638.570580592437,
+        113614.64037054012
+      ],
+      "products": [
+        [
+          19860754.831289202,
+          -1031.0217518454333
+        ],
+        [
+          -1031.0217518454333,
+          27872.15282015366
+        ]
+      ],
+      "zero": -3.2918068350521645
+    }
+  }
+}

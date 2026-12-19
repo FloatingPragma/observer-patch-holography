@@ -13,6 +13,9 @@ these same histories. It compares a finite angular response
 from real traces with two independent detector channels.
 Both resolve the effect with the allocating contact left
 out of the electric measurement.
+The [transfer control](GUARDED.md) leaves out every edge
+reachable through the next appointments and still detects
+the electric change on a separate panel of 800 starts.
 
 The [circuit calculation](CIRCUITS.md) separates the two
 responses at **every corner together**. It covers finite
@@ -206,7 +209,7 @@ for every preparation. Their SHA-256 digests are
 
 The first command after setting the package name needs a fresh
 output directory. Skip it to check existing recordings. The
-two grading commands verify the manifests, read the deliveries
+study, phase and allocation commands verify the manifests, read the deliveries
 and compare the scores. The symmetry test uses the saved
 matrices. The last four commands check the finite algebra
 with Lean.
