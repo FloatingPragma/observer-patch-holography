@@ -23,8 +23,8 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def forward(collider, seed, spindle):
-    if spindle:
+def forward(collider, seed, spindle, *, exchange=None):
+    if spindle and exchange is None:
         return law.settle(2, seed, collider)
     with subprocess.Popen(['node', law.HERE/'repair.mjs', collider],
                           stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True) as proc:
@@ -41,7 +41,8 @@ def forward(collider, seed, spindle):
             loads[:] = final
             return np.array(codes, np.uint8).reshape(len(loads), 3)
 
-        out = loom.simulate(2, seed, collider=repair)
+        out = loom.simulate(2, seed, collider=repair, exchange=exchange or loom.Loom,
+                            hand_stream=638 if spindle else 637)
         proc.stdin.close()
         if proc.wait():
             raise RuntimeError('Collider service failed')
