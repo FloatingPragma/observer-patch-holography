@@ -1,5 +1,7 @@
 # Reverse Engineering Reality
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 *An Observer-First Theory of Everything.*
 
 Forty chapters, a prologue, an epilogue and four appendices, in 47 files.

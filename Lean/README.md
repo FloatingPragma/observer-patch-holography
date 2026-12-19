@@ -1,5 +1,7 @@
 # The proofs
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 Every file here is checked by the proof assistant [Lean](https://lean-lang.org) against its
 mathematics library Mathlib. None contains a gap, an axiom of its own or a step that trusts a
 compiled program. `python3 tools/check_lean_library.py` searches for all three.

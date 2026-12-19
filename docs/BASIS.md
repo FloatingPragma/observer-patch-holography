@@ -1,5 +1,7 @@
 # The OPH basis
 
+**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+
 Observer Patch Holography proposes that the Universe is what its observers
 agree on. There is no hidden stage and no objective state behind the scenes.
 Observers keep records, compare them with their neighbours and repair the
