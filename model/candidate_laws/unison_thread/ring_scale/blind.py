@@ -67,7 +67,7 @@ def extract(root, dest):
     )
 
 
-def predict(info, prior, gain, second=False):
+def predict(info, prior, gain, second=False, first=56):
     mesh = reader.layout(info)
     z = (prior["lo"] - prior["hi"]) / np.sqrt(12)
     if not second:
@@ -82,16 +82,16 @@ def predict(info, prior, gain, second=False):
         turn = connection.drift
     e = np.zeros_like(u)
     loops, mean = [], []
-    for t in range(1, 80):
+    for t in range(1, len(gain) + 2):
         if second:
             a, g = other.evaluate(u)
             y = connection.channels(a)
         else:
             y, g = reader.loops_and_gradient(mesh, u)
-        if t >= 56:
+        if t >= first:
             loops.append(y)
             mean.append(connection.central(e))
-        if t < 79:
+        if t <= len(gain):
             e = e + gain[t - 1, :, None, None] * connection.Y - g / 3
             u = u @ turn(e)
     return dict(loop=np.array(loops), opening=np.array(mean))
@@ -107,10 +107,11 @@ def choice(x):
 
 def score(pair, obs, mask):
     # Arguments are two forecasts and ONE packet. Orient toward long.
+    n = len(obs["loop"])
     out = {}
     for kind, m in mask.items():
-        a, b = [p[kind][:, m].reshape(24, -1) for p in pair]
-        x = obs[kind][:, m].reshape(24, -1)
+        a, b = [p[kind][:, m].reshape(n, -1) for p in pair]
+        x = obs[kind][:, m].reshape(n, -1)
         d = a - b
         d2 = np.sum(d * d, axis=1) / 3
         lr = np.sum(d * (x - (a + b) / 2), axis=1) / 3
@@ -124,14 +125,14 @@ def score(pair, obs, mask):
         trace = lr.cumsum()
         z = d2.sum() ** 0.5
         totals[kind] = dict(
-            width=24 * size,
+            width=n * size,
             separation=z,
             ideal_accuracy=ndtr(z / 2),
             log_ratio=trace[-1],
             verdict=choice(trace[-1]),
             cumulative=trace.tolist(),
             residuals=res.sum(1).tolist(),
-            tails=chi2.sf(res.sum(1), 24 * size).tolist(),
+            tails=chi2.sf(res.sum(1), n * size).tolist(),
         )
     return totals
 
