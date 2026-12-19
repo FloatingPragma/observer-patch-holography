@@ -153,3 +153,37 @@ coverage calculation. If the records cannot distinguish a
 shift, keep the full range. A bound on a common shift
 leaves room for variation across sources and for changes
 of the waveform.
+
+## Does a different delay on every send explain the marks?
+
+The common shifts above leave open variation across starts.
+Keep the same 38 records, forecast windows and three-report
+range. Allow a mixture of the seven integer shifts, varying
+by history, receiver group, send and column. The response
+has one common centroid within a group on one send in one
+history. Retain the separate offset, background coefficient
+and signed gain of each column. Test the four centroids
+on each history using the two meters together.
+
+After removing the constant and background, solve for two
+linear readings of the shifted responses in each usable
+column. Read total gain and first moment. Weight them by
+the inverse of the sum of the moment variance and nine
+times the gain variance. Use only forecasts to set weights.
+Retain columns with a smallest to largest Gram eigenvalue
+ratio above one in a hundred million. A missing measurement
+leaves the full range.
+
+Allow risk 0.001 across all 152 centroids together. Test
+whether each history can explain its own change in the
+one percent joint decision gap with an equal change in
+response delay. Preserve the bounds on the geometric mean
+ratio across the 38 histories. Check the same comparison
+using the alternate forecasts.
+
+As a separate test, assume a unit weighted gain. Measure
+the mean across histories of the change in far minus near
+delay divided by the source period. Use the same statistic
+for the marks. Combine coefficients on repeated reports
+before calculating the noise variance. Use risk 0.001.
+Any exclusion applies only to the stated delay models.
