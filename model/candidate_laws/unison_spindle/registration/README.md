@@ -15,6 +15,12 @@ for each owner. The final law has not been found.
 [Design](DESIGN.md) · [Local clocks](hands.py) · [Clock readings](hands.json)
 · [Two measures of a message](METERS.md) · [Unknown delivery phases](SEALS.md)
 
+**[Can receivers learn both angles without being given either rate?](BLIND.md)**
+After calibration on unit loads the two readers predict signs on
+33,233 fresh charged arrivals. The same angles fit both signs of
+charge. The incoming hand's reset count and the receiving home's
+wait differ on 22,379 arrivals. The signs favour the incoming count.
+
 ## 2a · Which readings are shared?
 
 After settlement homes 0 and 319 check the complete active records,

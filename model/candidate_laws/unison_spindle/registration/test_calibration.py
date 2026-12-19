@@ -100,3 +100,29 @@ def test_controlled_sample_and_calibration_have_distinct_preparations():
         assert discrepancy <= sum(row['half_width'])
         assert row['constant']['n'] == 169040
         assert row['constant']['log_improvement'] > 0.
+
+
+def test_fresh_results_and_the_common_pair_witness():
+    def load(name):
+        return json.loads((predict.HERE/(name+'.json')).read_bytes())
+
+    record, cover, check = map(load, ('predictions', 'split', 'replay'))
+    assert list(record['counts']) == fresh.KEYS
+    assert sum(record['counts'].values()) == check['n'] == 33233
+    assert max(check['max_probability_difference']) < 3.22e-10
+    for arm in fresh.ARMS:
+        panels = cover[arm]
+        assert panels['double']['n']+panels['vacancy']['n'] == check['n']
+        for name in ('unit', 'double', 'vacancy'):
+            assert panels[name]['boxes'] > 0
+            assert panels[name]['learned_fraction_of_limit'] < 1.
+        for name in ('vacancy_minus_unit', 'double_minus_unit', 'double_minus_vacancy'):
+            assert all(a < 0 < b for a, b in panels[name])
+        for item in record[arm].values():
+            groups = item['groups']
+            assert groups['all']['count'] == check['n']
+            assert groups['first']['log_advantage']['wait'] == 0.
+            assert groups['different_wait']['count'] == 22379
+            assert groups['all']['log_advantage']['wait'] > 1000.
+            assert groups['all']['against_forecast'] < np.log(1000)
+            assert (item['low']['log_against_stop'] > np.log(1000)) == (arm == 'spindle')

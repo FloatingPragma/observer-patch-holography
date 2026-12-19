@@ -91,6 +91,11 @@ def cover(d, bits, angles):
     limit = np.sqrt(.5*np.log(2*len(W)/.001))
     co = coefficients(d, W)
     co[:, 0, 0] -= W@bits.astype(float)
+    forecast = predict.predict(d, angles)
+    contrast = W@(forecast-bits.astype(float))
+    check, _, _ = evaluate(co, np.array([angles[0]]), np.array([angles[1]]))
+    np.testing.assert_allclose(contrast, check[:, 0], rtol=0., atol=1.e-8)
+    witness = float(np.max(abs(contrast))/limit)
     if np.any(co[:6, 2:, :]) or np.any(co[:6, :, 2:]):
         raise ValueError('wrong age-one projection')
     cells = np.array([[0, 0]])
@@ -109,7 +114,8 @@ def cover(d, bits, angles):
         centres = radius*(1+2*cells)
         pos = np.angle(np.exp(1j*(centres-angles)))+angles
         intervals = np.stack([pos.min(axis=0)-radius, pos.max(axis=0)+radius], axis=1).tolist()
-    return dict(n=len(bits), projections=len(W), boxes=len(cells), angles=intervals)
+    return dict(n=len(bits), projections=len(W), boxes=len(cells),
+                learned_fraction_of_limit=witness, angles=intervals)
 
 
 def difference(first, second):
