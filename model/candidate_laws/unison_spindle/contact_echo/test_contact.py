@@ -11,6 +11,27 @@ from .. import clock, clock_trial as trial, law
 from . import audit, meters, opening, rates, routes, timing
 
 
+def test_either_station_can_run_arbitrarily():
+    from . import joint
+    p = np.array([.92, .1, .95, .95])
+    q = np.array([.2, .8, .15, .16])
+    design = joint.design(np.array([0, 0, 1, 1]), p, q, 2)
+    bits = joint.WORDS[:16, :4].astype(bool)
+    results = np.stack([joint.score(design, x) for x in bits])
+    values = np.exp(results[:, 0, 1]).reshape(4, 4)
+    np.testing.assert_array_equal(results[:, 1], 0.)
+    for cols, scores in ((slice(0, 2), values), (slice(2, 4), values.T)):
+        # Fix each possible answer at the other station.
+        local = joint.WORDS[:4, :2]
+        for error in (-joint.ERROR, 0., joint.ERROR):
+            rates = q[cols]+error
+            prob = np.where(local, rates, 1-rates).prod(axis=1)
+            assert np.max(scores@prob) <= 1.+1.e-12
+    assert np.where(bits, p, 1-p).prod(axis=1)@values.ravel() > 1.
+    sample = np.column_stack([np.ones(8), np.full(8, 2.)])
+    assert joint.bound(sample)['minimum_exceptions'] == 5
+
+
 def test_two_launches_one_exact_reception():
     from . import shared_arrival
     for base in (law.HERE, loom.HERE):

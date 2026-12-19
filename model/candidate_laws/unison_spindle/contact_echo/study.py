@@ -14,7 +14,7 @@ from ...unison_loom import balance
 from .. import trial_booking as booking
 from ..paired_signals import standalone
 from ..registration import fresh, predict, split
-from . import audit, meters, opening, panel, rates, routes, timing
+from . import audit, joint, meters, opening, panel, rates, routes, timing
 
 
 def join(blocks):
@@ -25,7 +25,7 @@ def read_part(root, name):
     base = root/name
     pins = {a:booking.digest(base/a/'manifest.json') for a in fresh.ARMS}
     learned = timing.calibration()
-    rows, hands, readings, first = {}, [], [], []
+    rows, hands, readings, first, pairs = {}, [], [], [], []
     errors = np.zeros(3)
     records = split.deliveries(base, keys=panel.GROUPS[name], manifests=pins)
     for key, info, tape, spindle, loom in records:
@@ -52,17 +52,21 @@ def read_part(root, name):
             design, err = timing.designs(info, x, spindle != 0, trips, learned)
             errors[1:] = np.maximum(errors[1:], err)
             design['primary'] = (design['selected'] < 2) & valid
+            tables = joint.predictions(design)
             design['bits'] = timing.answers(design, spindle, loom)
+            pairs.append({k:joint.score(v, design['bits'][use, j])
+                          for k, (v, use, j) in tables.items()})
             hands.append(design)
             row['coverage'] = design['span'].tolist()
         rows[key] = row
     if list(rows) != panel.GROUPS[name]:
         raise ValueError('incomplete panel')
-    return pins, rows, readings, np.array(first), join(hands) if hands else None, errors
+    return (pins, rows, readings, np.array(first), join(hands) if hands else None, errors,
+            join(pairs) if pairs else None)
 
 
 def summarize(parts):
-    manifests, cases, measured, first, hands, errors = zip(*parts, strict=True)
+    manifests, cases, measured, first, hands, errors, pairs = zip(*parts, strict=True)
     records = {k:v for block in cases for k, v in block.items()}
     encoded = json.dumps(records, sort_keys=True, separators=(',', ':')).encode()
     report = dict(kernel=standalone.KERNEL, receivers=[0, 319],
@@ -79,6 +83,8 @@ def summarize(parts):
     if items:
         data = join(items)
         span = data['span']
+        combined = join([b for b in pairs if b is not None])
+        report['paired'] = {name:joint.bound(samples) for name, samples in combined.items()}
         report.update(pairs=len(span), clocks=rates.summary(data),
                       both_covered=int(np.sum((span[:, :, 0] == span[:, :, 1]).all(axis=1))),
                       both_reset=int(np.sum(span[:, :, 2].all(axis=1))))

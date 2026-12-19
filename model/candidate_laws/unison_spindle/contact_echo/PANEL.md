@@ -113,3 +113,23 @@ at most 0.0432 by addition. The listed direct likelihood values describe
 the same tests. Use the two native axes together within a hand. Leave
 unrestricted rate variation, angle aliases outside the specified chart
 and the interpretation of a report boundary as physical time open.
+
+### Can the two effects come from different trips?
+
+Freeze five further tests before opening the fresh outcomes. In each
+pair permit either station to follow its stopped law, with arbitrary
+answers at the other one. Allow this choice to vary across trips using
+any of the settings. Require the tested signs to have the specified
+product law conditional on the settings and the unrestricted answers.
+Test all touching signs and enclosed signs separately on each law. Also
+test this disjunction for deferral on Spindle using all touching signs.
+
+For each station keep up to ten signs by absolute probability difference
+in stable report order. Compute the probability of a likelihood win
+under the two predictions by enumeration. Use the product of the
+two centred win indicators, centring each at its null mean. Choose
+the stake using forecast probabilities alone as in [joint.py](joint.py).
+Pad the expectation for sign probability errors up to 1e-7.
+Multiply the factors over trips. To allow k exceptions, remove up to k
+largest positive log factors. If the remainder exceeds log(1250), reject
+that many or fewer exceptions. The new combined risk bound is 0.0472.
