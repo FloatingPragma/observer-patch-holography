@@ -2,7 +2,7 @@
 import numpy as np
 from scipy.special import ndtri
 
-from . import joint_delay, waveform
+from . import average, joint_delay, waveform
 
 N = waveform.LENGTH
 K = waveform.LIMIT
@@ -104,5 +104,6 @@ def summary(series, marks):
         width = -ndtri(.0005)*np.sqrt(variance)/len(series)
         fixed = [float(value-width), float(value+width)]
     return dict(columns=[kept, all_columns], mean_mark=float(np.mean(sources)),
-                unit_gain=fixed, excluded=crossed, joint=joint_delay.assess(series, marks),
+                unit_gain=fixed, free_gain=average.interval(series),
+                excluded=crossed, joint=joint_delay.assess(series, marks),
                 ratio=np.exp(np.log(ratios).mean(axis=0)).tolist(), sets=cases)

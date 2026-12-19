@@ -61,4 +61,25 @@ theorem separate (xs : List Term) (marks : Rat)
   have h := pooled xs
   grind
 
+/-- The mean shift can also be bounded when the gain is arbitrary.
+    For either signed delay the slack is exactly a nonnegative product. -/
+theorem unrestricted (g d : Rat) (hd : -3 ≤ d) :
+    (2-g)*(g*d) - 3*(g-1)*(g-1) ≤ d := by
+  have sq : 0 ≤ (g-1)*(g-1) := by
+    by_cases h : 0 ≤ g-1
+    · exact Rat.mul_nonneg h h
+    · have h' : 0 ≤ 1-g := by grind
+      have := Rat.mul_nonneg h' h'
+      grind
+  have := Rat.mul_nonneg sq (show 0 ≤ d+3 by grind)
+  grind
+
+/-- In a noise eigenvector, completing the square gives an ordinary
+    normalized Gaussian after the shift. Both correction terms have
+    been multiplied by twice the positive variance factor v. -/
+theorem completeSquare (e r v : Rat) :
+    -v*e*e + 2*v*r*e - v*(1-v)*e*e - (r-(1-v)*e)*(r-(1-v)*e)
+      = -(e-r)*(e-r) := by
+  grind
+
 end Spindle.Signal

@@ -9,11 +9,10 @@ If each shift is a common fraction of the interval at the
 source, the two instrument types together give a ratio
 between 0.9947 and 1.0081.
 
-Allowing a different spread of delays in every history
-makes the answer depend on the calibration of the signal
-strength. **A three percent bound on the weighted gain
-would suffice** for the test of the mean change below.
-That bound remains to be measured independently.
+Allowing a different spread of delays and unknown gains,
+the [test of the mean](#can-the-receivers-test-the-mean-with-every-gain-free)
+separates the two readings narrowly on these histories.
+It leaves the difference unresolved on 34 separate histories.
 The final law has not been found.
 
 **[One change fails even with free gain](#can-the-four-readings-together-explain-every-change).**
@@ -344,15 +343,103 @@ columns with the specified common centroids. Larger delays,
 different centroids within a window or a different pulse
 shape require other tests.
 
+## Can the receivers test the mean with every gain free?
+
+**On 38 histories the decision gap changes more than the
+mean response can explain. The test on 34 separate histories
+leaves the explanation open.** Use the same signed mean
+in source intervals as above. The gain can vary freely,
+including zero. Keep the seven lags and common centroid
+within each window. A positive or negative shift concerns
+an *additional* delay relative to the predicted shapes.
+
+| Histories | Mean decision change | Pulse mean, standalone | Pulse mean, alternate |
+|---|---:|---:|---:|
+| Original 38 | −0.028455 | −0.02806 to 0.02635 | −0.02819 to 0.02611 |
+| Separate 34 | −0.021982 | −0.07584 to 0.05077 | −0.07544 to 0.05112 |
+
+Bounds are rounded outwards. The original margin is less
+than 0.0005 source intervals. We developed the procedure
+on these records. The [repeat design](DESIGN.md#does-a-change-of-average-delay-account-for-the-decision-marks)
+at `7afba802f` fixes the test for the separate analysis.
+On the [288 new paired starts](../registration/LOCAL_TURN.md#replay)
+240 have no qualifying pair and 14 lack the full follow-up.
+The [34 remaining pairs](repeat_mean.json) give 136 correct
+joint decisions. The alternate calculation changes none of
+the bounds on decision times. For example, on L2-644093
+homes 277 and 285 send 01 at contact 134, reports 10 and
+42. The joint decision gap falls from 21 to 19 reports.
+The comparison uses no hand sign. The matching Loom fields
+give the same readings and count once.
+
+### Why the unknown gain can stay in the test
+
+Index the four measurements on each history with signed
+weights \(c=(1,-1,-1,1)/(nP_s)\) for \(n\) histories.
+The target is \(T=\sum c_i d_i\). Put \(a_i=g_i-1\)
+and \(b_i=g_i d_i\). The [quadratic bound](average.py) is
+
+\[
+ F(a,b)=\sum_i\left[c_i(1-a_i)b_i-3|c_i|a_i^2\right]\le T.
+\]
+
+Indeed the slack per term is
+\(a_i^2(3|c_i|+c_i d_i)\ge0\). This only uses the range
+of delays. Reversing the weights bounds the opposite
+direction. [Lean](Gain.lean) checks the finite inequality
+and the square identity below for rational inputs.
+
+### Correcting for the noise of the two measurements
+
+Stack the measured pairs \((X_i-1,Y_i)\) into \(Z\).
+Under the Gaussian meter calibration,
+\(Z=m+L\epsilon\) with true means \(m=(a_i,b_i)_i\),
+standard normal \(\epsilon\) and covariance \(LL^\top\).
+For overlapping sends keep the off-diagonal block from the
+shared raw answers. Near and far use disjoint columns.
+Write \(F(z)=l^\top z-z^\top A z\). For positive \(t\) with
+\(D=I-2tL^\top A L\) positive definite, set
+
+\[
+ U_t(z)=tF(z)-\tfrac12\log\det D
+ -\tfrac12 w(z)^\top D^{-1}w(z),\qquad
+ w(z)=tL^\top(l-2Az).
+\]
+
+Then \(\mathbb E\exp U_t(Z)=\exp(tF(m))\). To see this,
+use the eigenbasis of \(D\). In one direction let \(v\)
+be its eigenvalue, \(e\) the noise and \(r\) the component
+of \(w(m)\). The density exponent, after subtracting the
+term \(tF(m)\), becomes
+
+\[
+ -e^2/2+re-(1-v)e^2/2-(r-(1-v)e)^2/(2v)
+ =-(e-r)^2/(2v).
+\]
+
+The determinant supplies the normalizing factors.
+The [independent check](test_average.py) compares a direct
+ratio of multivariate normal densities with this calculation.
+
+For a proposed upper limit \(T\le T_0\), average
+\(\exp(U_t(Z)-tT_0)\) at fractions 1 through 15 of 16
+of \(1/(2\lambda_{\max}(L^\top A L))\). Its expectation
+is at most one. Reject above 4,000 with a log margin of
+\(10^{-8}\) and invert by bisection. Using both signs and
+both forecast calculations costs risk at most 0.001 per
+panel under the stated model for this fixed procedure.
+The older exploratory comparisons have no joint selection
+guarantee. The [repeat](repeat_mean.py) keeps all qualifying
+histories regardless of the signs or sizes of their changes.
+
 ## 2b · What remains open?
 
 The common delay test constrains an explanation of the
 decision marks on the declared responses. The joint test
 rules it out on one history even with different response
-delays. The mean test with variable delays still depends
-on the gain calibration. A controlled change of known
-strength measured independently at both
-groups could test that calibration. The present comparison
+delays. The mean comparison with free gains leaves both
+zero and the observed change possible on the separate
+histories. The present comparison
 supplies no common physical duration, stable source period
 or transfer from pulse delay to physical distance. It
 measures no redshift or expansion rate.
@@ -362,6 +449,8 @@ measures no redshift or expansion rate.
 Follow the [archive instructions](README.md#reproduce).
 The first command produces the common delay measurements.
 The second computes the variable response bounds.
+Use the [held-charge replays](../registration/LOCAL_TURN.md#replay)
+for the separate panel.
 
 ~~~sh
 p=model.candidate_laws.unison_spindle.signal_time
@@ -370,4 +459,5 @@ do
     python -B -m "$p.shift" temp/spectra temp/gap temp/signals \
         temp/native/javascript temp/validation temp/receivers "$STANDALONE" $option
 done
+python -B -m "$p.repeat_mean" temp/held "$STANDALONE"
 ~~~

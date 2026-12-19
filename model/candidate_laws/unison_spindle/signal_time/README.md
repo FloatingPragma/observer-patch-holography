@@ -20,9 +20,10 @@ decision intervals give a far over near ratio of 0.97535.
 A common additional shift of the responses gives a ratio
 within 0.9947–1.0081 for the joint meter when measured as
 a fraction of the interval at the source. With separate
-mixtures of delays, a three percent gain calibration would
-distinguish the mean change in decision gap from a change
-in the response.
+mixtures of delays and unknown gains the mean changes
+separate narrowly on these 38 histories. The
+[repeat on 34 histories](WAVEFORM.md#can-the-receivers-test-the-mean-with-every-gain-free)
+leaves the difference open.
 On [one contact](WAVEFORM.md#can-the-four-readings-together-explain-every-change)
 the four measurements together exclude a drop as large
 as the observed eight reports even with free gain.
