@@ -36,6 +36,8 @@ law has not been found.
 · [Can the receiver measure a distance?](RELAY_GEOMETRY.md)
 · [Three hidden signs in the slow band](SPREAD.md)
 · [Does the signal take longer as the sphere settles?](SPREAD_TIME.md)
+· [What two receivers measure locally](TWO_CENTRES.md)
+· [How much information can both keep?](COMMON_READ.md)
 
 ## 1 · What changes during settlement?
 
@@ -275,6 +277,23 @@ writes alone. Small expansion and contraction remain hard to
 distinguish. The directions lie on the observer's sky. The
 physical depth of a source and the light travel time remain open.
 
+## Can two homes time the same signal on their own meters?
+
+**Each identifies the same three hidden opening choices on all
+four larger spheres.** Homes 0 and 319 use their own loop
+measurements with shared settings and a calibrated response.
+The [two local readings](TWO_CENTRES.md) also predict a
+directional difference at new bearings. Moving one response
+in time by that estimate leaves a measurable discrepancy.
+
+An [ordering test](COMMON_READ.md) explains why an adjustment
+of the clocks alone cannot make the complete information
+histories agree by translation. A receiver can retain a common
+part. On 50 separate comparisons a steady chart, slow expansion
+and slow contraction all permit both homes to identify every
+answer that way. Their agreement leaves the distance and
+expansion rate open.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -296,7 +315,7 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     overlap_power survey_gate label_curvature overlap_clock \
     launch_metric launch_signal launch_origin launch_time launch_radius \
     round_trip relay_turn relay_echo relay_range relay_hand sender_hand \
-    sky_word spread_time
+    sky_word spread_time two_centres local_triple common_read
 do
   python -B -m "$p.$part"
 done

@@ -87,7 +87,7 @@ def test_received_charts():
     compare(out, reference)
 
 
-def terminal(info, tape, signs, item):
+def terminal(info, tape, signs, item, atol=1.e-6):
     """Independent spectral link evolution followed by sparse hand transport."""
     m = reader.layout(info)
     mesh = connection.Mesh(info)
@@ -127,7 +127,7 @@ def terminal(info, tape, signs, item):
                 slot += 1
         assert who == item['receiver']
         chance = abs(hand[0]+(-1j if who % 2 else 1)*hand[3])**2/2
-        assert abs(chance-item['plus'][idx]) < 1.e-6
+        assert abs(chance-item['plus'][idx]) < atol
 
 
 def test_clocks():
