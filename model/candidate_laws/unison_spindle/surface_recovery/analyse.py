@@ -5,12 +5,10 @@ from collections import Counter
 import numpy as np
 from scipy.sparse import csr_matrix
 
-from ...unison_loom import balance
-from . import collect, observe, support, surface, withheld
+from . import angles, collect, dials, support, surface, withheld
 
 
 def panel(root, bank):
-    corners, ring, contacts, side, _ = observe.schedule(bank)
     tables, training = [], []
     for part in range(3):
         with np.load(root/f'{bank}-part{part}.npz') as raw:
@@ -22,10 +20,8 @@ def panel(root, bank):
     products = {}
     for w in collect.WIDTHS:
         g, t, x, n = [sum(v[key+str(w)] for v in tables) for key in ('g', 't', 'x', 'n')]
-        anonymous_g = g[np.ix_(corners, corners)]*np.outer(ring, ring)
-        anonymous_t = t[np.ix_(corners, contacts)]*np.outer(ring, side)
-        products[w] = (anonymous_g, anonymous_t, x[contacts], int(n), w)
-    return products, {key:np.vstack([v[key] for v in training]) for key in training[0]}, test
+        products[w] = (g, t, x, int(n), w)
+    return products, {key: np.vstack([v[key] for v in training]) for key in training[0]}, test
 
 
 def recover(products):
@@ -53,7 +49,7 @@ def assign(graph, training):
 def forecast(graph, assignment, test):
     measured = (csr_matrix(assignment)@test['closes'].T).T
     charge = withheld.charge_test(measured, test['charge'], test['before'])
-    force = withheld.force_test([(test['measured'], test['same'], test['earlier'])], graph)
+    force = withheld.force_test(test['measured'], test['same'], test['earlier'], graph)
     return dict(charges=charge, forces=force)
 
 
@@ -69,27 +65,76 @@ def compare(first, second):
                       after_two=dict(Counter(two.tolist())))
 
 
-def unblind(bank, graph, assignment, info):
-    corners, ring, contacts, side, homes = observe.schedule(bank)
-    incidence = balance.design(info)[0]
-    loops = balance.loops(info, incidence).T
-    np.testing.assert_array_equal(graph.signs, loops[np.ix_(corners, contacts)]*np.outer(ring, side))
-    np.testing.assert_array_equal(assignment, incidence[np.ix_(homes, contacts)]*side)
+def hand_test(root, bank, graph, assignment):
+    charts, homes, patterns, pattern = dials.settings(graph, assignment)
+    tables, counts, steps = [], [], []
+    for part in range(4):
+        with np.load(root/f'hands-{bank}-part{part}.npz') as raw:
+            table, total, depth = dials.sums(assignment, patterns, dict(raw))
+        tables.append(table)
+        counts.append(total)
+        steps.append(depth)
+    train = sum(tables[:3])
+    trial = {arm: angles.trial(train, tables[-1], index, homes, pattern)
+             for index, arm in enumerate(('spindle', 'loom'))}
+    return homes, dict(charts=len(charts), patterns=len(patterns), readings=counts,
+                       longest_chain=steps, trials=trial)
 
 
-def score(root, info):
-    studies, graphs = [], []
-    for bank in (0, 1):
+def relative(left, right):
+    """Placements assign a template index to each station in a bank."""
+    return np.unique([b.argsort()[a] for a in left for b in right], axis=0)
+
+
+def bearings(studies, placements):
+    limits, choices = {}, {}
+    for arm in ('spindle', 'loom'):
+        limits[arm] = {}
+        for rule in ('retained', 'free_basis'):
+            panels = [p[s['hands']['trials'][arm][rule]]
+                      for p, s in zip(placements, studies, strict=True)]
+            maps = relative(*panels)
+            counts = [len(set(col)) for col in maps.T]
+            limits[arm][rule] = dict(maps=len(maps), minimum_images=min(counts),
+                                     resolving_homes=counts.count(len(maps)))
+            choices[arm, rule] = maps
+    return limits, choices
+
+
+def audit(root, sources, studies, placements, maps, choices):
+    """Open the keys once all retained sets are frozen. Do not select among ties."""
+    corner, station = [], []
+    for bank, (graph, assignment) in enumerate(sources):
+        corners, ring, contacts, side, homes = collect.schedule(bank)
+        with np.load(root/f'key-{bank}.npz') as key:
+            incidence, loops = key['incidence'], key['loops']
+        np.testing.assert_array_equal(graph.signs, loops[np.ix_(corners, contacts)]*np.outer(ring, side))
+        np.testing.assert_array_equal(assignment, incidence[np.ix_(homes, contacts)]*side)
+        for arm in studies[bank]['hands']['trials'].values():
+            if not np.any((placements[bank][arm['retained']] == homes).all(axis=1)):
+                raise ValueError('lost the true apparatus')
+        corner.append(corners)
+        station.append(homes)
+    for labels, options in [(corner, maps), *((station, v) for v in choices.values())]:
+        truth = labels[1].argsort()[labels[0]]
+        if np.sum((options == truth).all(axis=1)) != 1:
+            raise ValueError('lost the true correspondence')
+
+
+def score(root):
+    studies, graphs, placements = [], [], []
+    for bank, receiver in enumerate((0, 319)):
         products, training, test = panel(root, bank)
         graph, result = recover(products)
         assignment = assign(graph, training)
         result['held'] = forecast(graph, assignment, test)
+        del products, training, test
+        homes, hands = hand_test(root, bank, graph, assignment)
+        result.update(receiver=receiver, manifests=collect.manifests(bank), hands=hands)
         studies.append(result)
         graphs.append((graph, assignment))
+        placements.append(homes)
     maps, matches = compare(graphs[0][0], graphs[1][0])
-    for bank, (graph, assignment) in enumerate(graphs):
-        unblind(bank, graph, assignment, info)
-    true_map = observe.schedule(1)[0].argsort()[observe.schedule(0)[0]]
-    if np.sum((maps == true_map).all(axis=1)) != 1:
-        raise ValueError('lost the true correspondence')
-    return dict(banks=studies, alignments=matches)
+    limits, choices = bearings(studies, placements)
+    audit(root, graphs, studies, placements, maps, choices)
+    return dict(banks=studies, alignments=matches, relative_homes=limits, key_check=True)

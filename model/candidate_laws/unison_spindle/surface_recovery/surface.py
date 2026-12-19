@@ -23,6 +23,8 @@ class Surface:
     def __init__(self, signs):
         self.signs = signs
         n, m = signs.shape
+        if not n or not np.isin(signs, [-1, 0, 1]).all():
+            raise ValueError('expected a signed incidence array')
         self.neighbors = [set() for _ in range(n)]
         self.contact = {}
         for j in range(m):

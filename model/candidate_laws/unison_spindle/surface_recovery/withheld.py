@@ -5,7 +5,7 @@ from scipy.linalg import solve_triangular
 from scipy.sparse import csr_matrix
 from scipy.stats import chi2
 
-from . import collect, support
+from . import support
 
 
 def triangles(surface):
@@ -23,13 +23,15 @@ def triangles(surface):
 
 def correspondence(prediction, actual):
     """Each triangle has two orientations. Resolve one-to-one names from changes."""
+    if prediction.shape != actual.shape or prediction.dtype != actual.dtype:
+        raise ValueError('incompatible load comparisons')
     book = {}
     for j, column in enumerate(prediction.T):
         for sign in (-1, 1):
             key = (column*sign).tobytes()
             book[key] = (j, sign) if key not in book else None
     choices = [book.get(col.tobytes()) for col in actual.T]
-    if None in choices or len({v[0] for v in choices}) != len(book)//2:
+    if None in choices or len({v[0] for v in choices}) != prediction.shape[1]:
         raise ValueError('unresolved home or orientation')
     return np.array(choices).T
 
@@ -39,16 +41,18 @@ def distribution(statistic, df):
     return dict(chi2=float(statistic), df=df, passes=bool(tail >= .001))
 
 
-def force_test(samples, surface):
+def force_test(x, same, delayed, surface):
     """Use all signed connections and their inferred degrees. Keep the electric resolution."""
     vx, vz = support.variances(4)
     predicted = (2/surface.degree[:, None])*surface.signs
     lower = np.linalg.cholesky(vx*np.eye(predicted.shape[1])+vz*predicted.T@predicted)
-    x, same, delayed = (np.vstack(v) for v in zip(*samples, strict=True))
+
     def compare(z):
         whitened = solve_triangular(lower, (x-z@predicted).T, lower=True)
         return distribution((whitened**2).sum(), whitened.size)
-    return dict(current=compare(same), delayed=compare(delayed))
+
+    return dict(current=compare(same), delayed=compare(delayed),
+                permuted=compare(np.roll(same, 1, axis=1)))
 
 
 def charge_test(readings, charge, earlier):
