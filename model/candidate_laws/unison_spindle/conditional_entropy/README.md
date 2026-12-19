@@ -19,6 +19,8 @@ separate part of the journal.
 
 | Question | Evidence |
 |---|---|
+| [1 and 2b · Can all gates miss a regional entropy change?](OPENING.md) | [Two active preparations and a split pair](opening.json) |
+| [1 and 2b · Can shared information change while each list stays fixed?](OPENING.md#two-pairs-and-one-shared-bit) | [Signed transfers](two_pairs.json) and [the bound for complete load histories](INCIDENCE.md#what-changes-if-the-opening-varies-too) |
 | [1 · Does the repair itself give the count?](#the-count-in-the-transactions) | [Design](STOCK_PLAN.md), [reader](stock.py), [finite proof](Stock.lean), [all cases](surface.json) |
 | [1 and 2b · What about every transaction through settlement?](INCIDENCE.md) | [Decoder](incidence.py), [8,917,920 checked contacts](incidence.json) |
 | [2a · Do measured hand answers depend on settings that leave transfers alone?](HANDS.md) | [Earlier deliveries](archive.json), [eight matched pairs](matched.json) |

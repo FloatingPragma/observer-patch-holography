@@ -9,9 +9,9 @@
 from Overlap Consistency}
 \author{B.\ M\"uller \and Mario Poneder \and Alexander Osika \and Kai Xue
 \and Peter Nguyen \and Maarten Antonie Visser \and David Matscheko
-\and Brieuc de La Fourni\`ere}
+\and Brieuc de La Fourni\`ere \and Stig Norland}
 \date{\OPHPaperReleaseDate}
-\hypersetup{pdftitle={Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency},pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Peter Nguyen; Maarten Antonie Visser; David Matscheko; Brieuc de La Fourni\`ere}}
+\hypersetup{pdftitle={Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency},pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Peter Nguyen; Maarten Antonie Visser; David Matscheko; Brieuc de La Fourni\`ere; Stig Norland}}
 
 \begin{document}
 \maketitle
@@ -27,8 +27,8 @@ heard, and the journals of many observers agree. Who read whose record is one ca
 its events gives volumes, durations and a light cone with one speed. The patch of screen around an observer is its
 history. Read as a quantum field in two dimensions of space and one of time, two of its readings reconstruct the field of a
 three-dimensional ball around the observer. With a ruler and a clock made of records, an empty ball is the static patch of
-de Sitter space with its horizon at the screen, the vacuum case. The records of a ball must fit on its
-two-dimensional boundary, so an entropy gain at fixed volume costs boundary area and the reconstructed space curves. The
+de Sitter space with its horizon at the screen, the vacuum case. At a full boundary with a calibrated area,
+an entropy gain at fixed volume costs area and the reconstructed space curves. The
 finite Einstein tower turns this exchange, read in ten states of motion, into Einstein's equation, stated as what named
 observers read: clock rates, echoes, bearings and falling probes. On the Unison Spindle law, the reference law, receivers
 agree on one causal order, and their electric reports follow the recorded transfers. A three-dimensional reconstruction
@@ -72,7 +72,7 @@ of records give the ball a geometry. In the vacuum case, a region with no matter
 Sitter space, with the horizon at the screen.
 
 \emph{Gravity} (Sections~\ref{sec:information-bound} to~\ref{sec:mass-and-exterior}). What a ball records and what its
-boundary leaves open share one finite stock. When every joint record is in use, an entropy gain inside at fixed volume costs
+boundary leaves open share one finite stock. At the completion weights and with a calibrated area, an entropy gain at fixed volume costs
 boundary area. Less boundary around the same volume is curvature, and read by observers in ten states of motion through one
 event it is Einstein's equation. At the centre of each observer's ball, read with a calibrated ruler, the Einstein tensor of
 the common reconstruction equals the source exactly.
@@ -200,7 +200,7 @@ else is a theorem, whose assumptions stand in its statement, or a reading.
 \node[anchor=north west,font=\sffamily\bfseries,text=ophdeclared] (three) at ([xshift=-1.5mm,yshift=-3mm]f.south west)
   {Part three: gravity keeps the balls consistent};
 \chainbox{g}{[xshift=1.5mm,yshift=-1mm]three.south west}{ophdeclared}{7}{The boundary is full.}{What the ball records and
-  what its boundary leaves open draw on one fixed stock, which is full when every joint record is in use. \tagLean\ On the
+  what its boundary leaves open draw on one fixed stock, full at the completion weights \(p_i=d_i/Z\). \tagLean\ On the
   law no area at fixed volume has been read. \tagOpen}
 \chainbox{h}{[yshift=-3.4mm]g.south west}{ophdeclared}{8}{Less boundary.}{More entropy inside means less boundary around the
   same volume: the ball contracts. \tagLean\ \tagProved}
@@ -2211,8 +2211,8 @@ scalars. Like the ruler and the clock, they are agreed calibrations. \tagSupplie
 \begin{intuition}
 The reconstruction keeps a ball of three dimensions on a surface of two. So whatever can be said about the ball must be
 written on its boundary, and the boundary holds only so many notes. Think of them as one fixed stock. Some notes say what is
-inside. The others are left open: they count how many things outside remain possible. The more the inside says, the less is
-left open, because both draw on the same stock. When no note lies idle, the boundary is full. This is the bound of
+inside. The rest count how many things outside remain possible. The boundary is full when the frequency of each inside
+record matches its share of the stock. Then a small gain inside costs as much outside to first order. This is the bound of
 Bekenstein, 't~Hooft, Susskind and Bousso, counted on records instead of assumed.
 \end{intuition}
 
@@ -2220,8 +2220,8 @@ Bekenstein, 't~Hooft, Susskind and Bousso, counted on records instead of assumed
 
 \begin{proposition}[Inside and boundary share one stock]
 \label{prop:finite-record-bound}
-Let a ball and what lies outside it be read together in \(Z\) equally likely joint records, and let the record \(i\) of the
-inside occur in \(d_i\) of them, so that \(\sum_id_i=Z\). Let \(p\) be any distribution of the inside records,
+Count each of the \(Z\) possible joint records of a ball and its exterior once. Let the record \(i\) of the
+inside occur in \(d_i>0\) of them, so that \(\sum_id_i=Z\). Let \(p\) be any distribution of the inside records,
 \(S(p)=-\sum_ip_i\ln p_i\) its entropy and \(K(p)=\sum_ip_i\ln d_i\) the mean logarithm of the number of possibilities that
 the inside leaves open outside. With \(p^*_i=d_i/Z\),
 \begin{equation}
@@ -2236,8 +2236,8 @@ Insert \(\ln d_i=\ln Z+\ln p^*_i\). The subtracted sum is the relative entropy o
 vanishes only for \(p=p^*\).
 \end{proof}
 
-We call \(K\) the \emph{openness}. At \(p=p^*\) the boundary is \emph{full}: every joint record is in use. From there, a
-small gain of entropy inside is an equal loss of openness outside.
+We call \(K\) the \emph{openness}. At \(p=p^*\) the boundary is \emph{full}. A gain of entropy costs equal openness to first order.
+\input{tex_fragments/OPENING_WEIGHTS.tex}
 
 \paragraph{A row with a full boundary.} In the row of Section~\ref{sec:rs-vacuum} take the inner pair as the inside. Its
 records have three forms: the unit never came, it came and stayed in the first home, it came and went on to the second. The
@@ -2372,9 +2372,9 @@ Full means as high as it goes. At the top of a hill the ground is level, so a sm
 height at first. Here the height is the entropy inside plus what the boundary leaves open. If the sum does not change and the
 entropy grows, the boundary has to give up the same amount. The volume must be held, because a larger ball would have a
 larger stock, and the hill would not be the same hill. Jacobson took this step in 2016: he assumed that the entanglement
-entropy of a small ball is maximal at fixed volume \cite{jacobson16}. Here the maximum is no assumption. The stock is a count
-of joint records (Proposition~\ref{prop:finite-record-bound}), and a preparation sits at the top exactly when its weights are
-the weights \(p^*\) of that count.
+entropy of a small ball is maximal at fixed volume \cite{jacobson16}. Counting gives the ceiling for \(S+K\)
+(Proposition~\ref{prop:finite-record-bound}). Applying this argument to a physical ball requires a preparation that reaches
+the ceiling and a calibration relating openness to area along the same changes.
 \end{intuition}
 
 \begin{proof}
@@ -3676,6 +3676,7 @@ A surveyed region that grows (Proposition~\ref{prop:pair-history-clock})&\tagPro
 Fifteen correlations, a common scalar calibration (Propositions~\ref{prop:cut-six}, \ref{prop:inside-sky})&\tagProved\ \tagSupplied&text\\
 Horizon from shells and diamonds&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_from\_shell}, \leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_from\_diamond\_pair}\\
 One stock (Proposition~\ref{prop:finite-record-bound})&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/TileCapacity}{fixed\_volume\_capacity\_bound}, \lawref{proofs/common/settled/relay/Fork.lean}{\texttt{full\_slope}, \texttt{count\_balance}}, \lawref{proofs/common/loggate/Gate.lean}{\texttt{fair}, \texttt{calibration}}\\
+Opening weights on twenty homes&\tagProved&\coderef{finite_screen_audit/README.md}{two ensembles}, \cite{norland}\\
 The stock as area (Proposition~\ref{prop:full-surface})&\tagProved\ \tagLean&\lawref{proofs/common/settled/sky/Sky.lean}{\texttt{capacity}, \texttt{central\_entropy}}, \leanref{ObserverPatchHolography/EinsteinBranch/Entropy}{finite\_bulk\_edge\_central\_first\_law}\\
 Entropy for area (Theorems~\ref{thm:record-stationarity}, \ref{thm:record-area-response})&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_on\_fixed\_volume\_path}, \leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{fixed\_volume\_on\_chart\_cover}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{two\_stock\_area\_interval}, \leanref{ObserverPatchHolography/EinsteinBranch/NestedVolumes}{radius\_contrast}, \lawref{proofs/common/settled/sky/Sky.lean}{\texttt{stationarity}}, \lawref{proofs/common/settled/sky/Fixed.lean}{\texttt{fixedReaderTensor}}, \lawref{proofs/common/settled/firstlaw/Register.lean}{\texttt{passes}, \texttt{balance}}, \lawref{proofs/common/settled/journey/Journey.lean}{\texttt{any\_trace}}, \lawref{proofs/common/settled/relay/Capacity.lean}{\texttt{spare}, \texttt{tight}}\\
 Same volume, less area (Proposition~\ref{prop:fisher-contraction})&\tagProved&text\\
@@ -3756,7 +3757,7 @@ B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/reality_as_consensus_protocol.pdf}.
 
 \bibitem{ophExecutable}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, and S.~Norland,
 \emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
 
@@ -3892,7 +3893,7 @@ SciPost Phys.\ \textbf{7}, 079 (2019).
 \url{https://arxiv.org/abs/1812.01596}.
 
 \bibitem{ophDark}
-B.~M\"uller and D.~Matscheko,
+B.~M\"uller, D.~Matscheko, and S.~Norland,
 \emph{Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf}.
 
@@ -4112,6 +4113,10 @@ J.~J.~Bisognano and E.~H.~Wichmann,
 \emph{On the duality condition for quantum fields},
 J.\ Math.\ Phys.\ \textbf{17}, 303--321 (1976).
 \url{https://doi.org/10.1063/1.522898}.
+
+\bibitem{norland}
+S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
+\href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
 
 \end{thebibliography}
 

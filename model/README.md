@@ -31,6 +31,18 @@ step which premise the law must supply, what Spindle's records show and its stat
 | [evaluation/](evaluation/README.md) | the evaluator that checks a law against its assessment and writes its scorecard |
 | [cosmology.py](cosmology.py) | the level 202 vacuum values, with the screen read as a late observer's horizon |
 
+## Executable model authors
+
+Bernhard Mueller, Mario Poneder, Jinwook Kim, Daniel Ari Friedman, Brieuc de La Fournière and Stig Norland.
+[An Executable Observer](../paper/executable_observer_construction.pdf)
+
+[Stig Norland’s audit](https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md)
+asks what a reduced record can miss. On the smallest Spindle sphere the
+[full transactions](candidate_laws/unison_spindle/conditional_entropy/OPENING.md) locate a change
+that leaves every parity and reversal unchanged. Across two groups of
+[repeated messages](candidate_laws/unison_spindle/registration/PERIOD.md#can-the-reader-reverse-the-sign),
+the two readers sometimes disagree about which detector recorded the longer interval.
+
 ## Run it
 
 ```sh

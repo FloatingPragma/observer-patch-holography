@@ -148,6 +148,40 @@ both samples.
 
 ## Can the reader reverse the sign?
 
+Stig Norland [compared the separate decisions](https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md#what-the-latest-clocks-can-tell-us)
+on both sets of Spindle records. For each group, add the
+second decision lag to the launch interval and subtract
+the first lag. The [calculation](decision_intervals.py)
+checks these report counts against the intervals used by
+the electrical meter. Each row gives the geometric mean
+of far over near with the calibrated reader. The last
+column drops one history at a time to measure sensitivity.
+
+| Histories | Far shorter / equal / longer | Far over near | Omitting one |
+|---|---:|---:|---:|
+| First fourteen | 8 / 1 / 5 | 0.96589 | 0.95511–0.97869 |
+| Six further starts | 2 / 0 / 4 | 1.02388 | 0.98826–1.05400 |
+
+The [first run manifests](README.md#which-readings-are-shared)
+cover the original settlements and the separate numerical replay.
+The [second run manifests](BLIND.md#reproduce) cover the 48 further
+starts. This comparison uses the saved [initial decisions](prefix.json),
+[intervals](period.json) and [repeat](repeat.json). Run
+`python -m model.candidate_laws.unison_spindle.registration.decision_intervals`
+from the repository root to obtain the individual omissions and signs.
+
+Only omitting L2-449093 brings the second mean below one.
+These ranges describe the recorded samples. They carry
+no confidence level for other preparations.
+
+On sixteen histories each reader recovers the two bits
+separately in each group. On four others the far direction
+reader lacks a separate mark. It recovers the joint word
+on two of those four. Three of the sixteen give opposite signs for the
+far interval minus the near one. On L2-288093 the calibrated
+reader counts 39 reports near and 40 far. The direction
+reader counts 41 near and 38 far.
+
 On L2-407093, contact 141 sends 00 at reports 36 and 88.
 Homes 0 and 319 can each run both readers on the same loops.
 Both readers recover both bits. For each launch subtract the
@@ -158,8 +192,8 @@ near decision lag from the far one, in reports.
 | Calibrated | 16, 17 | 34, 36 | 18, 19 | +1 |
 | Direction | 21, 26 | 42, 39 | 21, 13 | −8 |
 
-The standalone replay gives the same numbers. The opposite
-reversal occurs among the six further starts. On L2-434093,
+The standalone replay of the first fourteen gives the
+same two reversals. On L2-434093 among the six further starts,
 contact 90 sends 10 at reports 8 and 42. Both readers again
 recover both bits. The two changes are −2 and +3.
 
@@ -214,6 +248,13 @@ same reader. That test uses different marks and keeps the
 two comparisons here intact.
 
 ## Replay
+
+To check the intervals and both readers using only the
+saved reports, run from the repository root
+
+~~~sh
+python -I -B model/candidate_laws/unison_spindle/registration/decision_intervals.py
+~~~
 
 Use the [original records](PREFIX.md#replay) and the [separate
 48-pair archive](BLIND.md#reproduce). The first reader takes

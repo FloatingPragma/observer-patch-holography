@@ -14,7 +14,7 @@
 \input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
-\hypersetup{pdftitle={Particles from Observer Consistency: Excitations That Observers Can Tell Apart},pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Daniel Ari Friedman}}
+\hypersetup{pdftitle={Particles from Observer Consistency: Excitations That Observers Can Tell Apart},pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Daniel Ari Friedman; Stig Norland}}
 \setlength{\emergencystretch}{3em}
 \setlength{\tabcolsep}{5pt}
 \renewcommand{\arraystretch}{1.08}
@@ -33,7 +33,8 @@
 
 \title{Particles from Observer Consistency:\\
 Excitations That Observers Can Tell Apart}
-\author{B.\ M\"uller \and Mario Poneder \and Alexander Osika \and Kai Xue \and Daniel Ari Friedman}
+\author{B.\ M\"uller\qquad Mario Poneder\qquad Alexander Osika\\
+Kai Xue\qquad Daniel Ari Friedman\qquad Stig Norland}
 \date{\OPHPaperReleaseDate}
 
 \usepackage{microtype}
@@ -576,9 +577,26 @@ same sum of squares. The remaining case is the pair of loads \(0\) and \(2\), wh
 sum of squares from \(4\) to \(2\). (c) At the stop \(n_0=0\) or \(n_2=0\), and by (a) the other count is \(|n_2-n_0|\).
 \end{proof}
 
-While a vacancy and a double remain, a strict pair has positive probability in every pass, and each strict pair lowers the
-sum of squared loads by two. So every sphere settles with probability one, although no fixed number of passes bounds the
-length of a history \lawref{SPEC.md}{settlement} \tagModel. On the reference law the excess plays the part of the totals
+A strict pair can be impossible throughout a pass. Take the twenty-home Spindle opening of seed \(377\).
+Home \(2\) has the vacancy, \(17\) the double and every other home a single. Start a set at each of the two addresses.
+Follow the appointments, adding both ends of each contact to any set it touches. The sets include every possible
+position before removal. A meeting would make them intersect. After the first pass they are
+\(\{0,1,2,3,9\}\) and \(\{7,8,11,12,17\}\). No coin choices can bring the two together in that pass.
+At their respective seals \(15\), homes \(0\) and \(19\) identify the strict contact at origin write \(9\). \tagRecorded
+
+The positive probability needed for settlement applies to a block of passes. Choose a closest double and vacancy
+and a shortest path between them. Its interior homes are singles. Hold every spare in place except for a transfer of the double
+one step along the path. Either a strict contact occurs or the distance falls by one. The prescribed coins over
+at most \(N\) passes have positive probability bounded below uniformly on the finite sphere. Repeated attempts
+therefore give a strict contact almost surely while both kinds remain. Each such contact removes one of each kind,
+so settlement follows with probability one \cite{ophExecutable}.
+
+Stig Norland's comparison of even inputs \cite{norland} gives a second test. On two settled twenty-home spheres
+all thirty contacts have even total and zero reversals. The transactions delivered to homes \(0\) and \(19\) locate
+the strict contact at \(10,11\) in one history and \(0,1\) in the other. Both end with only singles.
+The address of a past interaction survives in the journal even when both participants lose their excess. \tagRecorded
+
+On the reference law the excess plays the part of the totals
 of Corollary~\ref{cor:lasting}: it is a total of the whole sphere that no exchange changes, so no sequence of repairs
 turns a sphere with \(n_2\neq n_0\) into a sphere of singles.
 
@@ -1228,6 +1246,12 @@ Theorem~\ref{thm:pair} is the simplest such line: two levels, one frequency \(\o
 it back from records. A particle in this sense needs the same at every momentum, with the frequency read on a calibrated
 clock and the weight read in the detector's own channel.
 
+A detector can miss the softest mode altogether. In Norland's separate nine-cell ring \cite{norland}, moving a
+prepared pair of defects closer lowers the smallest positive energy curvature by a factor of \(7.52\).
+Tetrahedral symmetry makes all the bond probes orthogonal to those soft modes. On the symmetric stationary branch,
+changing bond 8--0 by the same small fraction changes its alignment less in the adjacent pair. This static
+example illustrates the need to test the overlap with the detector. It gives no particle lifetime on Spindle.
+
 \paragraph{Braided preons.} Bilson-Thompson proposed that the quarks, leptons and gauge bosons of one generation are
 braids of three ribbons, elements of the braid group \(B_3\)~\cite{bilsonthompson2005}. A twist by \(\pm2\pi\) carries
 the charge \(\pm\tfrac13\), the arrangement of the twisted ribbons gives the colour, and charge conservation is a rule of
@@ -1447,6 +1471,8 @@ What repair keeps, and the rim that reads the charge (Proposition~\ref{prop:numb
 What repair cannot remove lasts, and charges come in whole units (Corollaries~\ref{cor:lasting} and~\ref{cor:units}) &
 \tagProved & this paper\\
 The only pair from a double (Theorem~\ref{thm:birth}) & \tagProved & this paper\\
+Which contacts distinguish a strict pair & \tagRecorded & \spindleref{conditional_entropy/OPENING.md}{five openings and receivers}, \spindleref{conditional_entropy/test_opening.py}{all coin choices}\\
+Bond probes on the nine-cell ring & \tagModel & \coderef{particles/bond_response/README.md}{symmetry and response}, \cite{norland}\\
 What repair removes and what lasts on the reference law (Proposition~\ref{prop:spindle}) & \tagProved & this paper\\
 Two receivers rebuild one active history on eight settled spheres & \tagRecorded &
 \spindleref{manifest.json}{settled spheres}, \cite{ophSimulationData}\\
@@ -1496,7 +1522,7 @@ B.\ M\"uller, K.\ Xue, J.\ Kim, K.\ A.\ Anirudha, D.\ Matscheko, and J.\ Hill,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2084/paper/reality_as_consensus_protocol.pdf}
 
 \bibitem{ophExecutable}
-B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, and B.\ de La Fourni\`ere,
+B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, B.\ de La Fourni\`ere, and S.~Norland,
 \emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers
 Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
@@ -1588,6 +1614,10 @@ Chapter 2.
 \bibitem{werner1989}
 R.\ F.\ Werner, \emph{Quantum states with Einstein--Podolsky--Rosen correlations admitting a hidden-variable model},
 Phys.\ Rev.\ A \textbf{40}, 4277 (1989). \url{https://doi.org/10.1103/PhysRevA.40.4277}
+\bibitem{norland}
+S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
+\href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
+
 \end{thebibliography}}
 
 \section*{AI Assistance Disclosure}

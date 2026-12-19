@@ -4,7 +4,7 @@
 Standard library only; exact arithmetic throughout (int, fractions.Fraction, Z[phi] pairs,
 prime-exponent vectors for logarithms).  No floating point, no bare assert, no file writes.
 
-  PART 1  Jacobson kernel, OPH stock identity, fixed-volume stationarity on the actual
+  PART 1  Jacobson kernel, OPH stock identity, fixed-size stationarity on the actual
           OPH carriers (levels 0, 1, 2), discrete curvature of the screen.
   PART 2  Icosahedral dispersion moments (C4, B0, B6), exact B6 cancellations, 600-cell.
   PART 3  Seam-net 2-complexes, flat 2.A5 cocycles, H^2(A5; F_p), global forms Gamma <= Z6.
@@ -332,8 +332,8 @@ def stock_identity(p, d):
 
 def variation_lv(p, d, i, j):
     """d/dt (S + K) along the tangent e_i - e_j at p (full support): -ln(p_i/p*_i) + ln(p_j/p*_j)."""
-    Z = sum(d)
-    return lv_add(logvec(p[j] * Z / d[j]), logvec(p[i] * Z / d[i]), -1)
+    # Cancel the common normalization before factoring large integer weights.
+    return logvec(Fr(p[j] * d[i], p[i] * d[j]))
 
 
 # OPH's own example: the row with weights 1/2, 1/4, 1/4 and d = (2, 1, 1), Z = 4.
@@ -620,12 +620,12 @@ for lv, S in SCREENS.items():
           sum(6 - len(c) for c in S.faces) == 12)
 
 # ========================================================================================
-# PART 1D  Fixed-volume entropy + area stationarity on the actual carriers
+# PART 1D  Fixed-size entropy and completion counts on the actual carriers
 # ========================================================================================
-section("PART 1D  Fixed-volume stationarity tests on the actual OPH carriers")
+section("PART 1D  Fixed-size stationarity tests on the OPH carriers (V counts homes)")
 
 S0 = SCREENS[0]
-W = (Fr(1, 7), Fr(5, 7), Fr(1, 7))      # Unison Arc opening weights 1,5,1 on loads 0,1,2 (SPEC.md)
+W = (Fr(1, 7), Fr(5, 7), Fr(1, 7))      # Unison opening weights, also used by Loom and Spindle
 
 # ---- W1: product (opening) ensemble against the uniform reference tau (OPH PREMISES.md A3) ----
 ball1 = sorted(S0.ball([0], 1))
@@ -648,7 +648,7 @@ check("1D.3 density ratio p/p* = (15/7)^V * 5^(-C) on the ball (OPH A3 formula, 
 i_all1 = configs.index((1, 1, 1, 1))
 i_one0 = configs.index((0, 1, 1, 1))
 var = variation_lv(p_prod, d_const, i_one0, i_all1)
-check("1D.4 WITNESS: fixed-volume first variation of S + K along e_(0111) - e_(1111) equals ln 5 != 0",
+check("1D.4 WITNESS: fixed-size first variation of S + K along e_(0111) - e_(1111) equals ln 5 != 0",
       var == logvec(Fr(5)), "d(S+K) = %s ; openness K is constant so dK = 0" % lv_fmt(var))
 all_pairs = all(variation_lv(p_prod, d_const, i, j) == lv_scale(Fr(nons[i] - nons[j]), logvec(Fr(5)))
                 for i in range(81) for j in range(81))
@@ -806,6 +806,74 @@ check("1D.18 homes touching a 5-corner: 20/20, 60/80, 60/320 -> fraction 3 * 4^-
       [x[1] for x in frac_tab] == [20, 60, 60], frac_tab)
 check("1D.19 L0-L2 have twelve five-corners each, giving 12 pi if Lambda*A is defined as three times the deficit",
       all(sum(1 for c in S.faces if len(c) == 5) == 12 for S in SCREENS.values()) and 3 * 12 * Fr(1, 3) == 12)
+
+# ---- Stig Norland's total-load test and a control that preserves dispatch ----
+section("PART 1E  Four opening loads at fixed total or fixed counts")
+
+
+def load_weight(homes, load, single):
+    """Choose the doubles, then the singles. Unit weights count load strings."""
+    return sum(comb(homes, k) * comb(homes - k, load - 2 * k) * single ** (load - 2 * k)
+               for k in range(max(0, load - homes), load // 2 + 1))
+
+
+norm = load_weight(S0.n, 20, 5)
+d_total = [load_weight(S0.n - m, 20 - sum(x), 1) for x in configs]
+p_total = [Fr(5 ** x.count(1) * load_weight(S0.n - m, 20 - sum(x), 5), norm) for x in configs]
+check("1E.1 L0, total 20: count outside strings equally, weight each single by 5 for probabilities",
+      sum(d_total) == load_weight(S0.n, 20, 1) == 377379369 and norm == 13367193276457881
+      and sum(p_total) == 1 and min(p_total) > 0 and d_total[i_all1] == 5196627)
+
+# Compare the same four positions in the fixed-count law by marginalizing W2.
+cfgs4, d4 = micro(m)
+p4 = [sum(p for y, p in zip(cfgs5, p_micro) if y[:m] == x) for x in cfgs4]
+check("1E.2 counts (3,14,3): the four-home marginal equals the completion reference on its support",
+      len(p4) == 79 and sum(d4) == Z5 and p4 == [Fr(d, Z5) for d in d4])
+
+# At total 20 the only opening without a first pass consists entirely of singles.
+active = 1 - Fr(5 ** S0.n, norm)
+
+
+def first_reversals(p):
+    """Three separate choices of first seam. Only odd totals can reverse."""
+    return [sum(v for x, v in zip(configs, p) if (x[0] + x[k]) % 2) / (2 * active)
+            for k in range(1, m)]
+
+
+# An odd pair is 01, 10, 12 or 21. The remaining loads 19 and 17
+# have equal weight by reflection. Each of these pairs reverses half the time.
+direct = Fr(10 * load_weight(18, 17, 5), norm - 5 ** S0.n)
+baseline = first_reversals(p_total)
+check("1E.3 home 0 with 1, 4 or 6 first: positive reversal probabilities conditional on dispatch",
+      ball1 == [0, 1, 4, 6] and 0 < active < 1 and 0 < direct < Fr(1, 2) and baseline == [direct] * 3,
+      "Pr(reverse | dispatch) = %s" % baseline[0])
+
+slopes, controls = [], []
+for tail in product(range(3), repeat=2):
+    for pair in ((0, 2), (2, 0)):
+        a, b = pair + tail, (1, 1) + tail
+        i, j = configs.index(a), configs.index(b)
+        slopes.append(d_total[i] == d_total[j] and p_total[j] == 25 * p_total[i]
+                      and variation_lv(p_total, d_total, i, j) == logvec(25)
+                      and variation_lv(p4, d4, cfgs4.index(a), cfgs4.index(b)) == {})
+
+        # Exchange the changed pair with two outside homes. Move half of one
+        # complete string's mass either way, leaving the stopped opening alone.
+        other = tuple(k for k, n in enumerate(NGL) for _ in range(n - (a + (1, 1)).count(k)))
+        full_a, full_b = a + (1, 1) + other, b + pair + other
+        matched = all(tuple(x.count(k) for k in range(3)) == NGL for x in (full_a, full_b))
+        mass = Fr(5 ** full_a.count(1), norm)
+        for t in (-mass / 2, mass / 2):
+            q = p_total.copy()
+            q[i] += t
+            q[j] -= t
+            delta = [u - v for u, v in zip(first_reversals(q), baseline)]
+            controls.append(matched and min(q) > 0 and sum(q) == 1 and delta[0] == 0
+                            and abs(delta[1]) == abs(delta[2]) == abs(t) / (2 * active))
+check("1E.4 02 or 20 in place of 11, all nine tails: d(S+K) = 2 ln 5 at total 20, zero at fixed counts",
+      len(slopes) == 18 and all(slopes))
+check("1E.5 both signs preserve dispatch and first-pair reversal. Each other first seam detects the change",
+      len(controls) == 36 and all(controls))
 
 # ========================================================================================
 # PART 2  Icosahedral dispersion and spherical designs

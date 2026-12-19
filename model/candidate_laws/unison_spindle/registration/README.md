@@ -19,16 +19,17 @@ for each owner. The final law has not been found.
 **[Can both messages stay hidden?](PREFIX.md)** Both the near
 and far detectors recover all fourteen pairs under the
 calibrated reading. The detector that allows an arbitrary
-positive gain misses two distant pairs. Decision times
-vary with the detector.
+positive gain misses two distant joint words and lacks a
+separate decision on three pairs.
 
 **[Does the interval between messages change?](PERIOD.md)**
 The distant group needs more reports to decide each message
 on all fourteen cases and all six further cases with the
 calibrated reader. A shorter interval between its decisions
-on one electrical comparison fails to repeat. Two readers
-can recover the same bits and find [opposite changes in the
-delay](PERIOD.md#can-the-reader-reverse-the-sign).
+on one electrical comparison fails to repeat. On three of
+the sixteen histories with complete separate decisions,
+the readers recover the same bits and find [opposite changes
+in the delay](PERIOD.md#can-the-reader-reverse-the-sign).
 
 **[Can receivers learn both angles without being given either rate?](BLIND.md)**
 After calibration on unit loads the two readers predict signs on
@@ -67,6 +68,8 @@ reading reject a proposed clock rate proportional to the
 cube root of that coverage. The stations can compare their
 instruments between common events. Physical propagation time
 remains open.
+
+<a id="which-readings-are-shared"></a>
 
 ## 2a · Which readings are shared?
 

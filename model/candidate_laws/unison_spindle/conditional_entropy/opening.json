@@ -1,0 +1,415 @@
+[
+  {
+    "seed": 33200,
+    "reading": {
+      "pair": [
+        11,
+        10
+      ],
+      "reach": [
+        [
+          0,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "region": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "first": {
+        "0-1": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "10-11": [
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      "passes": 1,
+      "odd": 0,
+      "reversals": 0,
+      "strict": [
+        [
+          10,
+          11,
+          1
+        ]
+      ],
+      "records_sha256": "6087e26824e07eddc2078475d11ff3e493a031056e15ce530d7641351598e4cf"
+    },
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 1,
+        "last_receipt": 6,
+        "seal": 7,
+        "active_sha256": "1d34359537b20ac1d52814adaa73acd91c71b9297d74c16c3a71269967639df6",
+        "local_sha256": "3521a3de6e1641846609bb378e42325150afd3c1ffaf4f05e4900f910c586961"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 1,
+        "last_receipt": 6,
+        "seal": 7,
+        "active_sha256": "1d34359537b20ac1d52814adaa73acd91c71b9297d74c16c3a71269967639df6",
+        "local_sha256": "5e1988a93aae3e2299d00c6cc5d9694c78c429d9e75b4e5ae232dd2c0f482766"
+      }
+    ]
+  },
+  {
+    "seed": 88975,
+    "reading": {
+      "pair": [
+        0,
+        1
+      ],
+      "reach": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17
+        ]
+      ],
+      "region": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "first": {
+        "0-1": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "10-11": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "passes": 1,
+      "odd": 0,
+      "reversals": 0,
+      "strict": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "records_sha256": "520c07537604cd3460026dd4b036124d1c797d6b3368437c8e76e6b7385f51a0"
+    },
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 1,
+        "last_receipt": 6,
+        "seal": 7,
+        "active_sha256": "452c6cfa6d7a041c16b07b94c31946a4741b08fdc5cdcf5beb8954478999769b",
+        "local_sha256": "36f43d8d0616210714ead265496f69c7fc0d9cc6953f2c07c5d689d5c4192c2a"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 1,
+        "last_receipt": 6,
+        "seal": 7,
+        "active_sha256": "452c6cfa6d7a041c16b07b94c31946a4741b08fdc5cdcf5beb8954478999769b",
+        "local_sha256": "a63a42f0a34ca3d12feb3e35457eaaaa7f2558e56ccfdc4739d26791544cd8e0"
+      }
+    ]
+  },
+  {
+    "seed": 466426,
+    "reading": {
+      "pair": [
+        0,
+        10
+      ],
+      "reach": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        [
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19
+        ]
+      ],
+      "region": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "first": {
+        "0-1": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "10-11": [
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "passes": 4,
+      "odd": 25,
+      "reversals": 11,
+      "strict": [
+        [
+          14,
+          19,
+          11
+        ]
+      ],
+      "records_sha256": "66b9327f2743ea1baa553af0106d78977736edf0df6d9de99bdcc3f259d0efe7"
+    },
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 4,
+        "last_receipt": 9,
+        "seal": 10,
+        "active_sha256": "12e1fa6cc4953ce760692fbd80c0461be9799882449d8ea48e3702e741cfe091",
+        "local_sha256": "829f962dd22e4c281b07b1295e570828c0c98ef78eb65d99aaf1fd6e59cd9f62"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 4,
+        "last_receipt": 9,
+        "seal": 10,
+        "active_sha256": "12e1fa6cc4953ce760692fbd80c0461be9799882449d8ea48e3702e741cfe091",
+        "local_sha256": "964f35f30d1966013ced652144556014ce7494d05e55cc48af407288de6c1649"
+      }
+    ]
+  },
+  {
+    "seed": 377,
+    "reading": {
+      "pair": [
+        2,
+        17
+      ],
+      "reach": [
+        [
+          0,
+          1,
+          2,
+          3,
+          9
+        ],
+        [
+          7,
+          8,
+          11,
+          12,
+          17
+        ]
+      ],
+      "region": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "first": {},
+      "passes": 9,
+      "odd": 50,
+      "reversals": 28,
+      "strict": [
+        [
+          13,
+          14,
+          26
+        ]
+      ],
+      "records_sha256": "5a1393185a5c72a3e482252339e8ddfc58ff9d09356371aed5964961f70648fa"
+    },
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 9,
+        "last_receipt": 14,
+        "seal": 15,
+        "active_sha256": "0af18497cce01e447d3ec03ae14b280a2812683277bb47a0d9a2b360f0120f75",
+        "local_sha256": "dc8e0d735d127a08c4de9b4f6f8cfee5113586b638c086743270d88f9ee10324"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 9,
+        "last_receipt": 14,
+        "seal": 15,
+        "active_sha256": "0af18497cce01e447d3ec03ae14b280a2812683277bb47a0d9a2b360f0120f75",
+        "local_sha256": "ecf47fe995c057975f73c621e68b4517e0a6dfcdf0013a31119c9be1b590f3ad"
+      }
+    ]
+  },
+  {
+    "seed": 410428,
+    "reading": {
+      "pair": [
+        0,
+        10
+      ],
+      "reach": [
+        [
+          0,
+          1,
+          4,
+          6
+        ],
+        [
+          10,
+          11,
+          14,
+          15,
+          16
+        ]
+      ],
+      "region": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "first": {},
+      "passes": 4,
+      "odd": 16,
+      "reversals": 9,
+      "strict": [
+        [
+          9,
+          19,
+          12
+        ]
+      ],
+      "records_sha256": "b5c305ac8510faae63570d798a263b4d79c5f662e5754f8dcde9400966bad97a"
+    },
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 4,
+        "last_receipt": 9,
+        "seal": 10,
+        "active_sha256": "bdef8235f437fdf68d82a1c0178ac182a32c1d51a2683903837bcd7827a74400",
+        "local_sha256": "8c5ce4ed2165b8cc7be00631b0f3a938440d8b15c84def4f81e287b8ea726286"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 4,
+        "last_receipt": 9,
+        "seal": 10,
+        "active_sha256": "bdef8235f437fdf68d82a1c0178ac182a32c1d51a2683903837bcd7827a74400",
+        "local_sha256": "1d4df54a2588c6e51e32460580c24f66bd62220650ebfdfe84b88db24a7d841d"
+      }
+    ]
+  }
+]

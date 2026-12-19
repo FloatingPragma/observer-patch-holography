@@ -7,7 +7,7 @@ from scipy.optimize import linprog
 from scipy.stats import f
 
 from .. import clock_trial as trial, law
-from . import fresh, period, prefix, repeat
+from . import decision_intervals, fresh, period, prefix, repeat
 
 
 def test_disjoint_contacts_and_placement():
@@ -84,6 +84,46 @@ def test_electrical_repeat_preserves_opposite_directions():
             for mode in period.READINGS:
                 np.testing.assert_allclose(r[key][mode]['interval'], saved[key][mode]['interval'],
                                            rtol=2.e-6)
+
+
+def test_reader_reversals_and_sensitivity_to_one_history():
+    data = decision_intervals.report()
+    initial, replay, other = (data[k] for k in ('spindle', 'javascript', 'repeat'))
+    for sample, counts, ratio, limits in [
+        (initial, (8, 1, 5), .96589410, (.95511244, .97869462)),
+        (replay, (8, 0, 6), .96668292, (.95595248, .97955540)),
+        (other, (2, 0, 4), 1.02388099, (.98825573, 1.05400009)),
+    ]:
+        assert (sample['shorter'], sample['equal'], sample['longer']) == counts
+        assert sample['far_over_near'] == pytest.approx(ratio)
+        omitted = sample['without'].values()
+        assert (min(omitted), max(omitted)) == pytest.approx(limits)
+    assert {k for k, v in other['without'].items() if v < 1} == {'L2-449093'}
+    assert initial['without'].keys().isdisjoint(other['without'])
+    for sample in (initial, replay):
+        assert sample['opposite_signs'] == {'L2-288093': [1, -3], 'L2-407093': [1, -8]}
+        assert set(sample['incomplete_direction']) == {'L2-318093', 'L2-355093', 'L2-395093'}
+    assert other['opposite_signs'] == {'L2-434093': [-2, 3]}
+    assert other['incomplete_direction'] == ['L2-429093']
+
+
+def test_separate_decisions_and_matching_meter_required():
+    data = json.loads((law.HERE/'registration'/'repeat.json').read_bytes())
+    for row in data['decisions'].values():
+        near, far = (row['decisions'][band] for band in ('near', 'far'))
+        for i, truth in enumerate(row['truth'][:2]):
+            assert near['calibrated'][i][0] < far['calibrated'][i][0]
+            for band in (near, far):
+                for reader in prefix.READERS:
+                    mark = band[reader][i]
+                    assert mark is None or mark[1] == truth
+    # The far group recovers the joint word but lacks a separate first decision.
+    case = data['decisions']['L2-429093']
+    assert case['decisions']['far']['direction'][2][1] == case['truth'][2]
+    assert decision_intervals.intervals(case, 'direction') is None
+    data['cases']['L2-429093']['near']['labels'] += 1
+    with pytest.raises(ValueError, match='L2-429093'):
+        decision_intervals.compare(data['decisions'], data['cases'])
 
 
 def checked_lags(record, launch, bits):

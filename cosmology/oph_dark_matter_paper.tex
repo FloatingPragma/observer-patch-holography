@@ -15,7 +15,7 @@
 \input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
-\hypersetup{pdftitle={Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law},pdfauthor={Bernhard Mueller; David Matscheko}}
+\hypersetup{pdftitle={Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law},pdfauthor={Bernhard Mueller; David Matscheko; Stig Norland}}
 \setlength{\emergencystretch}{3em}
 \setlength{\tabcolsep}{5pt}
 \renewcommand{\arraystretch}{1.08}
@@ -33,7 +33,7 @@
 
 \title{Observer Patch Holography and the Dark Sector\\
 \large Shared Records, Entropy Stationarity and the Deep Galaxy Law}
-\author{Bernhard Mueller \and David Matscheko}
+\author{Bernhard Mueller \and David Matscheko \and Stig Norland}
 \date{\OPHPaperReleaseDate}
 
 \usepackage{microtype}
@@ -242,10 +242,10 @@ them apart, and so does the entropy.}
 The Unison Spindle law writes such records at every contact. When two neighbours with loads \(0\) and \(1\) meet, the
 lower-numbered cell ends with the unit exactly when its own noisy reading of the seam is the higher of the two, and the contrast
 of the two readings is pure noise, so a fair coin decides where it goes.
-Asked alone, each cell holds it with probability \(\tfrac12\), which is the entropy of two coins in a list by cells. Asked
-together, exactly one of them holds it, which is one coin. Both cells write the outcome into their journals, so whoever pools
-the journals of both cells has nothing left to ask \tagModel. Whether a named observer of that law reads such an omitted
-entropy has not been tested.
+Each cell holds the unit with probability \(\tfrac12\). Adding the two separate entropies gives \(2\ln2\).
+Together the cells have just two possible outcomes, since exactly one holds the unit. Their joint entropy is
+\(\ln2\). Both journals record the result \tagModel. A single delivery reveals the outcome. The probabilities
+come from the comparison rule.
 
 We call \emph{luminous inventory} any list of quantities that are read region by region: how often a cell is loaded and
 with what, how much action a repair carries, or for a galaxy how much light comes from here and how much gas radiates from
@@ -509,8 +509,8 @@ by \(C_\ell(G_{uu}-\Lambda)\), by Gauss' equation and the volume of geodesic bal
 \cite{ophSpacetime}) \tagProved.
 \item \emph{The surface is full.} Inside and outside of a ball draw on one stock of joint records. The entropy inside
 plus what the surface leaves open outside is at most the logarithm of the stock, with equality at one reference
-(Proposition `Inside and boundary share one stock') \tagLean. Read with a ruler made of records, what the surface leaves open
-is \(\eta\) times its area (Proposition `A full boundary measured by its area') \tagProved. At the maximum the first change
+(Proposition `Inside and boundary share one stock') \tagLean. Read with a ruler made of records, the change of openness in the constructed receiver
+is \(\eta\) times the change of area (Proposition `A full boundary measured by its area') \tagProved. At the maximum the first change
 vanishes, which is the third bound with \(e_s=0\) (Theorem `A full boundary trades entropy for area', all in
 \cite{ophSpacetime}) \tagLean.
 \end{itemize}
@@ -529,13 +529,14 @@ A full bound also appears at the level of a single repair.
 
 \begin{proposition}[The fair gate sits at its bound]
 \label{prop:gate}
-At a comparison of the Unison Spindle law let \(R=1\) record that the two incoming loads have an odd total, so that one unit is
+Choose a comparison of the Unison Spindle law before its coin is read, with positive probability of an odd total.
+Let \(R=1\) record that the two incoming loads have an odd total, so that one unit is
 spare, and \(J=1\) that the repair reversed the order of the two loads. The rule gives \(J=0\) where \(R=0\) and tosses a
 fair coin where \(R=1\). Write \(q_j\) for the
-frequency of \(J=j\) and \(m_j\) for the frequency of \(R=1\) given \(J=j\). For every reweighting \(p\) of the two outcomes
+probability of \(J=j\) and \(m_j\) for the conditional probability of \(R=1\) given \(J=j\). For every reweighting \(p\) of the two outcomes
 that keeps these conditional frequencies,
 \[
- H(p)+\sum_jp_j\,(-\ln m_j)=-\ln c-D(p\,\|\,q),\qquad c=q_0m_0=q_1m_1 .
+ H(p)+\sum_jp_j\,(-\ln m_j)=-\ln c-D(p\,\|\,q),\qquad c=q_0m_0=q_1m_1=\Pr(R=1)/2>0 .
 \]
 The entropy of the outcome plus a surface term is at its ceiling at \(p=q\), and its first change vanishes there.
 \tagModel
@@ -555,9 +556,78 @@ left side becomes \(-\sum_jp_j\ln(p_j/q_j)-\ln c\).
 On the Unison Spindle law the coin is fair by construction. At an even total the two loads end equal and the gate never
 reverses their order. At an odd total the contrast of the two readings is pure noise, so keeping and reversing are equally
 likely \tagModel. The balance step of the proof, \(q_0m_0=q_1m_1\) giving equal sides of the identity, is checked in Lean
-\lawref{proofs/common/loggate/Gate.lean}{Gate.lean}. \tagLean\ No count of the gate on the settled spheres of that law enters
-this paper. The surface term is the logarithm of a probability here. That it is a proper area is the calibration named
-above.
+\lawref{proofs/common/loggate/Gate.lean}{Gate.lean}. \tagLean\ This equality concerns the law of the comparison. If the incoming total is always even, \(J=1\) has zero probability and the logarithmic formula is undefined.
+With positive empirical counts the slope of the left side at the measured frequencies, transferring weight from
+\(0\) to \(1\), is \(\ln(q_0m_0/(q_1m_1))\). Sampling can leave a nonzero slope.
+
+\paragraph{A regional control.}
+Norland \cite{norland} conditions the \(1,5,1\) opening weights on twenty units in twenty homes. Shifting weight between
+\(0211\) and \(1111\) on four homes preserves the odd-total probability on the first pair when they meet first at both ends.
+The regional entropy plus mean log completion count has slope \(2\ln5\) per unit probability transferred from
+\(1111\) to \(0211\), since the outside counts agree and the two extra singles give a factor of \(25\).
+One can exchange the strict pair with two singles outside, keeping both openings active \cite{ophExecutable}.
+The gate identity alone therefore leaves the regional balance open. The physical test requires an area survey
+on the same events at fixed proper volume.
+
+\paragraph{Can the complete load history give a positive contrast?}
+Fix the appointments, the opening total and the first stop at a specified finite write of positive probability.
+For each history \(i\) retain the opening and every load transaction once. Write \(n_i\) for the number of
+opening singles and \(b_i\) for the number of contacts with odd entering total. Under the ordinary independent
+preparation and fair comparisons the conditional weights are
+\[
+ q_i=5^{n_i}2^{-b_i}/Z.
+\]
+Each single contributes weight five. Each odd contact reveals one independent comparison sign. At an even
+contact either sign gives the same loads and the same decision to continue or stop. Following the appointments
+therefore gives the factor \(2^{-b_i}\) up to the first stop \cite{ophExecutable}.
+For any distribution \(p\) on these histories, write \(\Delta\) for its value less the reference value at \(q\).
+Inserting \(\ln q_i\) in the relative entropy gives
+\[
+ \Delta S=-\ln(5)\,\Delta\langle n\rangle+\ln(2)\,\Delta\langle b\rangle-D(p\,\|\,q).
+\]
+At fixed means the entropy cannot increase. Its derivative at the reference vanishes on every differentiable
+two-sided path preserving both means. \tagProved\ This restricts a source inferred from these load histories.
+A regional marginal, a different reference and records of the field or the moving hand each require their own test.
+
+\paragraph{A shared bit with unchanged local frequencies.}
+Give two disjoint pairs their first appointments with each other at both ends. Require one double and one vacancy
+per pair, with singles elsewhere. Each pair leaves two singles. Write down whether its lower address gained a unit.
+These two bits are fair and independent under the conditional opening. Homes \(0\) and \(19\) recover all four
+combinations across four selected spheres at their own seals \(7\). All thirty contacts on each sphere have
+even total and no reversal. \tagRecorded\ The probabilities follow from the four equal opening weights.
+Keeping only cases with matching bits leaves each marginal fair. The joint entropy drops by \(\ln2\) and the shared
+information rises by \(\ln2\), as in Figure~\ref{fig:coins}. Selection supplies this correlation. It demonstrates
+the sign of the entropy contrast and gives no evidence for a gravitational source.
+
+\paragraph{Which source reaches the detector?}
+Norland's bond experiment (E232 in \cite{norland}) illustrates why a low energy cost alone cannot tell us how a
+specified probe responds. On a ring of nine cells the smallest positive energy curvature falls by a factor of
+\(7.52\) when defects at \(0,2\) are replaced by defects at \(0,1\). Yet changing the bond between \(8\) and \(0\)
+produces a \emph{smaller} change of their alignment in the adjacent pair.
+
+Each cell \(i\) has five unit vectors in four dimensions with sum \(S_i\). A bond contributes
+\(-g_i S_i\cdot S_{i+1}\) to the energy. On the symmetric stationary branch each ordinary cell has sum \(5e\)
+along one axis. A defect has one axial vector and four others with common axial component \(c\) and transverse
+directions forming a regular tetrahedron. Rotations of that tetrahedron with the matching permutation of the
+vectors preserve every bond. The only invariant tangent directions vary the two defects' axial components.
+The Hessian preserves this plane and all bond gradients lie in it. Its curvatures in the unit tangent norm
+are \(0.21292\) twice for separated defects and \(0.26361,0.26662\) for adjacent ones. The much softer modes
+seen in the full spectrum have zero linear coupling to these probes.
+
+Set \(g_8=g(1+\epsilon)\) with all other bonds at \(g=1/2500\). Write \(h\) for the diagonal of the Hessian in the
+two axial coordinates. Its off-diagonal is \(-16ga\), with \(a=1\) for adjacent sites and \(0\) otherwise.
+For the on-site energy \(-|S_i|^2/20-(7/20)\det(Q_i^{\mathsf T}Q_i)\), with the five vectors as rows of \(Q_i\),
+the defect determinant is \(D(c)=(1+4c^2)[4(1-c^2)/3]^3\). At the common stationary value
+\(-0.25<c<-0.23\), \(h=-16/10-(7/20)D''(c)\).
+The alignment \(B=S_8\cdot S_0=5(1+4c_1)\) has gradient \((20,0)\).
+Solving the two linear stationarity equations gives
+\[
+ B'(0)=\frac{400gh}{h^2-(16ga)^2}
+ =\begin{cases}0.17744\ \text{(rounded)}&\text{separated},\\
+                0.14194\ \text{(rounded)}&\text{adjacent}.\end{cases}
+\]
+Rational bounds on this branch fix both slopes to the digits shown. \tagModel\ This static control supplies no galactic source.
+For a shared record one needs its coupling to the stress read by clocks and light on the same preparation.
 
 \section{Two rules and one law for galaxies}
 \label{sec:deep}
@@ -1239,6 +1309,11 @@ The full surface (Section~\ref{sec:premises}) & \tagLean &
 Angles do not fix an area (Section~\ref{sec:premises}) & \tagProved & \cite{ophSpacetime}\\
 A fair coin for every spare unit (Section~\ref{sec:lists}, Proposition~\ref{prop:gate}) & \tagModel & this paper,
 \loomref{law.py}{shared repair}, \spindleref{law.py}{law}\\
+Regional entropy at fixed total load & \tagProved & \coderef{finite_screen_audit/README.md}{opening counts}, \cite{norland}\\
+Complete load history at fixed means & \tagProved & \spindleref{conditional_entropy/INCIDENCE.md}{history weights}\\
+Two signed transfers & \tagRecorded & \spindleref{conditional_entropy/two_pairs.json}{four deliveries},
+\spindleref{conditional_entropy/test_opening.py}{fixed appointments}\\
+Bond response on the nine-cell ring & \tagModel & \coderef{particles/bond_response/README.md}{symmetry and bounds}, \cite{norland}\\
 The balance step of the fair gate (after Proposition~\ref{prop:gate}) & \tagLean &
 \lawref{proofs/common/loggate/Gate.lean}{Gate.lean}\\
 The deep law (Theorem~\ref{thm:deep}, Corollary~\ref{cor:orbits}) & \tagLean &
@@ -1299,7 +1374,7 @@ Fixed-Point Computation That Implements Physics}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2084/paper/reality_as_consensus_protocol.pdf}.
 
 \bibitem{ophExecutable}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman and B.~de La Fourni\`ere, \emph{An Executable Observer for Observer Patch
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, and S.~Norland, \emph{An Executable Observer for Observer Patch
 Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
 
@@ -1428,6 +1503,11 @@ R.~Bousso, \emph{A covariant entropy conjecture}, Journal of High Energy Physics
 \bibitem{desalas2021}
 P.~F.~de Salas and A.~Widmark, \emph{Dark matter local density determination},
 Reports on Progress in Physics \textbf{84}, 104901 (2021). \url{https://arxiv.org/abs/2012.11477}.
+
+\bibitem{norland}
+S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
+\href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
+
 \end{thebibliography}}
 
 \begingroup\renewcommand{\Needspace}[1]{}

@@ -72,6 +72,46 @@ law. The [OPH capacity bound](../../../../Lean/ObserverPatchHolography/EinsteinB
 then has zero log-probability error for this particular
 register. Its area calibration error is unknown.
 
+## What changes if the opening varies too?
+
+[Stig Norland’s fixed-total example](OPENING.md#what-changes-in-the-distribution)
+asks this question about a regional opening. For the **entire** sphere
+keep the ballot order, opening total and first stop T fixed, with positive
+probability. Include the opening in the transaction record. Count each
+contact once. If $n_i$ counts singles at the opening and $B_i$ counts
+the odd contacts through the stop, the ordinary conditional distribution is
+
+$$
+ q_i=5^{n_i}2^{-B_i}/Z.
+$$
+
+The opening contributes five for each single. The sign count above
+supplies the second factor. Normalizing over the histories that first
+stop at T accounts for the different chances of reaching T from each
+opening. No record of which of five draws produced a single is required.
+For any distribution p on this finite support, expand the relative
+entropy using these weights. With $\Delta E=E_p-E_q$ this gives
+
+$$
+ S(p)-S(q)=-(\ln 5)\,\Delta E[n]+(\ln 2)\,\Delta E[B]-D(p\Vert q).
+$$
+
+At fixed means, the complete load history cannot gain entropy. On any
+smooth two-sided reweighting through q preserving both means, the first
+change is zero. This also applies when the separate lists fix these means
+by fixing each home’s opening frequencies and each contact’s odd frequency.
+If the two lists are marginals whose joint record is precisely this history,
+their shared information can only increase at fixed marginals. The
+[two-pair control](OPENING.md#two-pairs-and-one-shared-bit) realizes a
+finite change with this sign by selection.
+
+The regional slope of $2\ln 5$ uses different records. The exterior
+is summed out. The load-history bound says nothing by itself about the
+entropy of that region, the analogue readings, the hands, or a volume
+survey. The [dark-sector calculation](../../../../cosmology/oph_dark_matter_paper.pdf)
+also needs a physical reference and the coupling of the same omitted
+entropy to the measured stress.
+
 ## What the two receivers checked
 
 Across 176 settled Spindle spheres, homes 0 and 319 agree on

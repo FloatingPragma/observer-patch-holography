@@ -13,7 +13,7 @@
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
   pdftitle={An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure},
-  pdfauthor={Bernhard Mueller; Mario Poneder; Jinwook Kim; Daniel Ari Friedman; Brieuc de La Fournière}}
+  pdfauthor={Bernhard Mueller; Mario Poneder; Jinwook Kim; Daniel Ari Friedman; Brieuc de La Fournière; Stig Norland}}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -40,7 +40,7 @@ The Unison Spindle Law, Agreed Journals\\
 and What Observers Measure}
 \author{Bernhard Mueller\textsuperscript{1,*}\qquad Mario Poneder\qquad
 Jinwook Kim\textsuperscript{2}\\
-Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
+Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière\qquad Stig Norland}
 \date{\OPHPaperReleaseDate}
 \setlength{\emergencystretch}{3em}
 \setlength{\belowcaptionskip}{6pt}
@@ -1050,6 +1050,17 @@ that the receiving wait misses, on both laws. A difference of scores across the
 laws does not rank physical accuracy \cite{ophUnisonSpindle}. \tagRecorded\ (2a)
 \design{P}
 
+\paragraph{Two delays and one interval.}
+Homes \(0\) and \(319\) can both reconstruct when two groups of loops, near and far from a transmitting contact,
+first resolve each of two hidden messages. Use the launch separation \(L\) in reports and each group's two
+decision lags \(d_1,d_2\). Its decisions lie \(L+d_2-d_1\) reports apart. On all fourteen initial pairs and six
+eligible repeats the calibrated far reader takes longer for each message. Yet the geometric mean of the far to
+near interval ratio is \(0.96589\) in the first sample and \(1.02388\) in the repeat. The shortening fails to repeat.
+Norland \cite{norland} compares the same launches with a reader using direction alone. Four histories lack a
+separate decision. In three of the remaining sixteen the interval difference changes sign. A joint decision on
+both messages cannot supply two dates. These reports measure detector delays. A comparison of physical clock rates
+needs an independent calibration \cite{ophUnisonSpindle}. \tagRecorded\ (2a, 2b) \design{R}
+
 \subsection{Directions on the sky}
 \label{sec:sky}
 
@@ -1615,19 +1626,42 @@ A to C or from B to D with probability \(\tfrac12\) each. At the minimum of a
 relative entropy its first variation vanishes.
 \end{proof}
 
-The same balance holds contact by contact. For a contact let \(R=1\) when it has a
-spare to place and \(J=1\) when the spare changed sides, write \(q_j\) for the
+For a contact sampled before its coin is read, assume a positive
+probability of an odd total. Let \(R=1\) when it has a
+spare to place and \(J=1\) when the spare changes sides. Write \(q_j\) for the
 probability of \(J=j\) and \(m_j\) for that of \(R=1\) given \(J=j\). The fair coin
 makes \(J=0\) and \(J=1\) equally likely when \(R=1\), and \(J=0\) when \(R=0\), so
-\(q_0m_0=q_1m_1=c\). With \(a_j=-\ln m_j\), every reweighting \(p\) of the two
+\(q_0m_0=q_1m_1=c=\Pr(R=1)/2>0\). With \(a_j=-\ln m_j\), every reweighting \(p\) of the two
 outcomes that keeps the \(m_j\) satisfies
 \begin{equation}
 H(p)+\sum_jp_ja_j=-\ln c-D(p\,\|\,q) ,
 \label{eq:gate}
 \end{equation}
-since \(a_j=\ln q_j-\ln c\). \tagLean\ The relative entropy is least at \(p=q\), so
-there a gain of entropy is paid for by an equal loss of the logarithmic term, as in
-\eqref{eq:ceiling}. The spacetime paper turns such a balance into geometry and
+since \(a_j=\ln q_j-\ln c\). \tagLean\ The relative entropy is least at \(p=q\). At that point
+a gain of entropy costs an equal loss of the logarithmic term to first order, as in
+\eqref{eq:ceiling}. For an always even contact the reversal has zero probability and the logarithmic formula is
+undefined. Finite samples can also depart from the exact balance.
+
+\paragraph{What the gate misses.}
+Fix the opening total at twenty on twenty homes. In the order \(0,1,4,6\), the two records
+\(1111\) and \(0211\) admit the same exteriors. The first is \(25\) times as likely as the second.
+Moving probability from the first to the second gives slope \(2\ln 5\) for entropy plus mean log completion count
+\cite{norland}. This is an ensemble calculation.
+
+A pair of settled examples shows how much information a gate can lose.
+Give \(0,1\) their first contact with one another and do the same for \(10,11\).
+Set one of the two pairs to a vacancy and a double, with singles everywhere else.
+Both preparations start repair. Each pair leaves two singles for either coin.
+Every other comparison sees two singles. Thus all thirty contacts give \(R=J=0\)
+through the stop. The full records locate the strict transfer. Homes \(0\) and \(19\)
+agree at their respective seals \(7\) on seeds \(33200\) and \(88975\).
+Splitting the vacancy and double across the pairs gives eleven reversals in four
+active writes on seed \(466426\) \cite{ophUnisonSpindle}. \tagRecorded\ (1) \design{R}
+Reweighting the first two openings at fixed compatible appointments leaves the
+entire parity and reversal record unchanged in distribution. Neither the count
+of homes nor the stop measures proper volume.
+
+The spacetime paper turns a calibrated regional balance into geometry and
 states which premises lead from it to Einstein's equation \cite{ophEinstein}. On
 the records of the Unison Spindle law the balance of entropy and area has not been
 read (Section~\ref{sec:chain}, step~12).
@@ -2112,6 +2146,8 @@ The last sign at each seal, Section~\ref{sec:seals} & recorded &
 \spindleref{seal.json}{seal forecasts}, \loomref{SEAL.md}{control law}\\
 Whose wait sets an arriving sign, Section~\ref{sec:arrivals} & recorded,
 prospective & \spindleref{CLOCK_TRIAL.md}{paired clock trial}\\
+Intervals between decisions & recorded, retrospective &
+\spindleref{registration/PERIOD.md}{near and far groups}, \spindleref{registration/decision_intervals.py}{comparison of readers}\\
 Directions on the sky, Section~\ref{sec:sky} & recorded &
 \spindleref{SPREAD.md}{slow band}, \spindleref{LAUNCH.md}{launch words},
 \spindleref{TWO_CENTRES.md}{two centres}, \spindleref{COMMON_READ.md}{common read},
@@ -2157,6 +2193,8 @@ Entropy against open completions, \eqref{eq:ceiling} & proved, Lean &
 \lean{count\_\allowbreak{}balance}}\\
 The balance contact by contact, \eqref{eq:gate} & proved, Lean &
 \lawref{proofs/common/loggate/Gate.lean}{\lean{fair}}\\
+Openings at fixed total load & calculation, recorded &
+\coderef{finite_screen_audit/README.md}{exact weights}, \spindleref{conditional_entropy/OPENING.md}{settled controls}\\
 The chain, Table~\ref{tab:chain} & theorems and readings & the links in the table,
 \spindleref{COAST.md}{carried clock}, \spindleref{SHELL_WAVE.md}{transparent shell},
 \spindleref{OUTGOING.md}{outgoing field}, \spindleref{SHELL.md}{static shell},
@@ -2321,6 +2359,10 @@ Cohort, Unison Loom & \texttt{bac10280c2c4290091d6b02abd11de17a8baa23c5f7947859e
 \end{tabular}}\par
 \smallskip
 
+\noindent\textbf{Audit contribution.}
+Stig Norland derived the comparison at fixed total load and checked the sensitivity
+of the two-message intervals to the reader and the choice of histories \cite{norland}.
+
 \noindent\textbf{Code availability.}
 The law, its readers and every calculation of this paper are in the public OPH
 repository \cite{ophrepo}, collected for the law in \cite{ophUnisonSpindle} and for
@@ -2350,12 +2392,12 @@ B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, D.~Matscheko, and D.~A.~Fr
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}.
 
 \bibitem{ophParticles}
-B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, D.~A.~Friedman, and S.~Norland,
 \emph{Particles from Observer Consistency: Excitations That Observers Can Tell Apart}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf}.
 
 \bibitem{ophEinstein}
-B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko, and B.~de La Fourni\`ere,
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko, B.~de La Fourni\`ere, and S.~Norland,
 \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
 
@@ -2371,7 +2413,7 @@ B.~M\"uller,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
 
 \bibitem{ophDark}
-B.~M\"uller and D.~Matscheko,
+B.~M\"uller, D.~Matscheko, and S.~Norland,
 \emph{Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf}.
 
@@ -2532,6 +2574,10 @@ S.~D.~Bartlett, B.~C.~Sanders, S.~L.~Braunstein, and K.~Nemoto, ``Efficient
 classical simulation of continuous variable quantum information processes,''
 \emph{Physical Review Letters} \textbf{88} (2002), 097904.
 \url{https://doi.org/10.1103/PhysRevLett.88.097904}. arXiv:quant-ph/0109047.
+
+\bibitem{norland}
+S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
+\href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
 
 \end{thebibliography}
 

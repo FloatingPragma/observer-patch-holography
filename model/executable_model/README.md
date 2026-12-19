@@ -1,6 +1,6 @@
 # The fixed carrier
 
-The fixed cell and the spheres of the executable model.
+The fixed cell and the spheres of the executable model. [Model authors and audit](../README.md#executable-model-authors)
 
 | File | What it fixes |
 | --- | --- |

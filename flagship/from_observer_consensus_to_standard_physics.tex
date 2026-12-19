@@ -21,7 +21,7 @@
 \hypersetup{
   colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
   pdftitle={Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics},
-  pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Ben Cassie; Peter Nguyen; Jinwook Kim; David Matscheko; Daniel Ari Friedman; Jonathan Hill; William T. Glynn; Maarten Antonie Visser; Kale Arnav Anirudha; Brieuc de La Fourni\`ere; Piotr Mamenas},
+  pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Ben Cassie; Peter Nguyen; Jinwook Kim; David Matscheko; Daniel Ari Friedman; Jonathan Hill; William T. Glynn; Maarten Antonie Visser; Kale Arnav Anirudha; Brieuc de La Fourni\`ere; Piotr Mamenas; Stig Norland},
   pdfsubject={Finite observer-patch reconstruction in foundations of physics},
   pdfkeywords={foundations of physics, Observer Patch Holography, finite consensus, self-reference, quantum records, holography, emergent spacetime, gauge structure, Einstein field equation},
   pdflang={en-GB}
@@ -70,7 +70,8 @@ Finite Consensus and the Reconstruction of Standard Physics}
 \normalsize Maarten Antonie Visser\\[0.5em]
 \normalsize Kale Arnav Anirudha\qquad
 \normalsize Brieuc de La Fourni\`ere\qquad
-\normalsize Piotr Mamenas}
+\normalsize Piotr Mamenas\qquad
+\normalsize Stig Norland}
 \date{\small\OPHPaperReleaseDate\quad\textperiodcentered\quad Paper release: \OPHPaperReleaseID}
 
 \begin{document}
@@ -1663,7 +1664,7 @@ shape. Its answer is Einstein's equation, and its source is the plain fact that 
 
 \begin{proposition}[Inside and boundary share one stock]
 \label{prop:stock}
-Let a ball and what lies outside it be read together in \(Z\) equally likely joint records, and let the record \(i\) of the inside occur in \(d_i\) of them. Let \(p\) be any distribution of the inside records, \(S=-\sum_ip_i\ln p_i\) its entropy and
+Count each of the \(Z\) possible joint records of a ball and its exterior once. Let the record \(i\) of the inside occur in \(d_i>0\) of them. Let \(p\) be any distribution of the inside records, \(S=-\sum_ip_i\ln p_i\) its entropy and
 \(K=\sum_ip_i\ln d_i\) the mean logarithm of the number of possibilities that the inside leaves open outside. With \(p^*_i=d_i/Z\),
 \begin{equation}
  S+K=\ln Z-\sum_ip_i\ln\frac{p_i}{p_i^*}\;\le\;\ln Z ,
@@ -1674,14 +1675,24 @@ with equality exactly at \(p=p^*\). \tagLean
 
 \begin{intuition}
 The whole story has to fit on the pages. Think of one page that holds a room. Some of its lines say what is in the room. The rest are free, and they say how much could be different outside. Inside and outside draw on one
-stock of lines. When no line is left unused, the page is full. From then on, one more line about the inside is one line less for the rest.
+stock of lines. The page is full when the frequencies match the shares of the stock. At those weights a small gain inside costs the same amount outside to first order.
 \end{intuition}
 
 \begin{proof}
 Insert \(\ln d_i=\ln Z+\ln p^*_i\). The subtracted sum is the relative entropy of \(p\) and \(p^*\). It is nonnegative and vanishes only for \(p=p^*\).
 \end{proof}
 
-At \(p=p^*\) the boundary is \emph{full}: every joint record is in use. The openness \(K\) becomes an area when it is read evenly from all sides. A message that crosses the boundary of a ball
+A \emph{full} boundary requires the weights \(p_i=d_i/Z\). Giving every record positive probability does not guarantee these weights.
+
+\paragraph{A test on the opening loads.} Norland \cite{norland} takes the twenty homes of the smallest Spindle sphere
+with weights \(1,5,1\) for loads \(0,1,2\) and fixes their sum at twenty. On four homes the records \(1111\) and \(0211\)
+leave the same sixteen units outside. Counting each outside load string once gives the same \(d\) for both.
+The two extra singles make \(1111\) twenty-five times as likely. Moving probability \(t\) from \(1111\) to \(0211\)
+therefore gives \((S+K)'(0)=\ln 25\). Move the vacancy and double from an outside pair to the first two homes, leaving singles in their place.
+When each pair meets first at both ends, each gives two singles. A reader of reversals alone misses the change.
+This comparison tests the preparation. Applying the area theorem also requires an independent match of proper volumes.
+
+\paragraph{Reading the openness.} The openness \(K\) becomes an area when it is read evenly from all sides. A message that crosses the boundary of a ball
 evenly arrives with a probability proportional to the area of the boundary. A receiver built on this makes the openness linear in the area, \(K=K_0+\eta A\), and
 \begin{equation}
  S+\eta A\;\le\;\mathcal C,\qquad \eta=\frac{\ln2}{4\pi L^2},
@@ -1932,8 +1943,8 @@ space a field theory on the boundary holds the whole interior, as Maldacena prop
 held together by entanglement \cite{vanraamsdonk2010}, and the first law of entanglement for boundary balls gives the linear Einstein equation inside \cite{faulkner2014}. Verlinde read Newton's law
 as an entropic force on holographic screens \cite{verlinde2011}. Jacobson
 derived Einstein's equation from heat flowing through local horizons \cite{jacobson95} and from the entanglement of small balls, maximal at fixed volume \cite{jacobson16}. The chain
-here has the shape of the last argument, and Lemma~\ref{lem:entropy} is the same first law. What OPH adds is the reason for the maximum: inside and outside share one finite stock of
-records that observers can count. The surface that holds the ball is the observer's own patch, with its own time, and no boundary at infinity.
+here has the shape of the last argument, and Lemma~\ref{lem:entropy} is the same first law. The finite stock shared by inside and outside gives the bound. Its saturation is a test of
+the preparation against the completion counts. The surface that holds the ball is the observer's own patch, with its own time, and no boundary at infinity.
 
 \begin{intuition}
 Quantum theory and gravity resist being joined when fields live on a fixed stage and gravity is the stage moving. Here there is
@@ -2423,6 +2434,7 @@ Ruler and clock (Theorem~\ref{thm:static-patch})&\tagProved\ \tagSupplied&text; 
 The clock of a home, and what the records select (Section~\ref{sec:ruler-clock})&\tagLean\ \tagRecorded\ \tagOpen&\leanref{ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock}{common\_random\_time}, \spindleref{Fringes.lean}{\texttt{of\_probabilities}}, \spindleref{CLOCK.md}{signs}, \spindleref{WINDING.md}{turns}, \spindleref{CLOCK_TRIAL.md}{cohort}, \spindleref{RADAR.md}{charts}, \spindleref{INBOXES.md}{inboxes}\\
 One metric (Theorem~\ref{thm:metric})&\tagProved&text; \cite[Theorem~3.13]{ophSpacetime}\\
 One stock, read as area (Proposition~\ref{prop:stock})&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/TileCapacity}{fixed\_volume\_capacity\_bound}, \lawref{proofs/common/settled/sky/Sky.lean}{\texttt{capacity}}, \cite[Propositions~6.1 and~6.2]{ophSpacetime}\\
+The opening at fixed total load&\tagProved&\coderef{finite_screen_audit/README.md}{load weights and completion counts}, \cite{norland}\\
 Entropy for area (Theorem~\ref{thm:trade})&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_on\_fixed\_volume\_path}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{two\_stock\_area\_interval}, \cite[Theorem~7.1, Proposition~7.3]{ophSpacetime}\\
 The exact first variation (Section~\ref{sec:boundary})&\tagLean\ \tagOpen&\lawref{proofs/common/settled/survival/Balance.lean}{\texttt{cut}, \texttt{matched}}, \spindleref{LABELLED_RULER.md}{labelled ruler}\\
 Ten balls (Theorem~\ref{thm:ten-balls}, Corollary~\ref{cor:einstein})&\tagLean\ \tagProved&\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{tensor\_tendsto\_zero}; the lemmas in the text; \cite[Theorem~8.4, Corollary~8.5]{ophSpacetime}\\
@@ -2481,8 +2493,9 @@ consensus-paper material, asynchronous-agreement analysis, repair-map definition
 surface. Brieuc de La Fourni\`ere contributed finite Lean constructions on causal order and cell symmetry, including the
 reconstruction of an order from its recorded sources and the identification of the antipodal action on the ports, and
 external comparison controls. Piotr Mamenas contributed, with Maarten Antonie Visser, the Mamenas--Visser candidate law
-to the search for the repair law. All authors reviewed and approved the manuscript. All authors agree to be accountable for
-all aspects of the work.
+to the search for the repair law. Stig Norland tested entropy stationarity under a fixed total load, identified a
+change invisible to the local reversal reading and compared the intervals between separate receiver decisions
+\cite{norland}.
 
 \smallskip
 \noindent\textbf{Corresponding author.}
@@ -2533,7 +2546,7 @@ B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/reality_as_consensus_protocol.pdf}.
 
 \bibitem{ophExecutable}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, and S.~Norland,
 \emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers
 Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
@@ -2549,12 +2562,12 @@ B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, D.~Matscheko, and D.~A.~Fr
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}.
 
 \bibitem{ophParticles}
-B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, D.~A.~Friedman, and S.~Norland,
 \emph{Particles from Observer Consistency: Excitations That Observers Can Tell Apart}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf}.
 
 \bibitem{ophSpacetime}
-B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko, and B.~de La Fourni\`ere,
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko, B.~de La Fourni\`ere, and S.~Norland,
 \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
 
@@ -2564,7 +2577,7 @@ B.~M\"uller,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
 
 \bibitem{ophDark}
-B.~M\"uller and D.~Matscheko,
+B.~M\"uller, D.~Matscheko, and S.~Norland,
 \emph{Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf}.
 
@@ -2875,6 +2888,10 @@ DESI Collaboration, ``DESI DR2 Results II: Measurements of Baryon Acoustic Oscil
 A.~G.~Riess et al., ``A comprehensive measurement of the local value of the Hubble constant with
 1~km~s\(^{-1}\)~Mpc\(^{-1}\) uncertainty from the Hubble Space Telescope and the SH0ES team,'' \emph{Astrophysical Journal
 Letters} \textbf{934} (2022), L7. \url{https://arxiv.org/abs/2112.04510}.
+
+\bibitem{norland}
+S.~Norland, \emph{OPH investigations}, finite screen and receiver audit, 2026.
+\href{https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md}{Audit, experiments and reproduction instructions}.
 
 \end{thebibliography}}
 

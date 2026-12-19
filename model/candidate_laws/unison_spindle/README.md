@@ -86,6 +86,11 @@ one comparison can hide or reveal the outcomes of one or two later
 contacts. The [whole transaction history](conditional_entropy/INCIDENCE.md)
 also has an exact count. At a given preparation and stop, each
 extra revealed sign halves the probability of the record.
+On [two 20-home settlements](conditional_entropy/OPENING.md),
+homes 0 and 19 see the same parities and reversals at all 30
+contacts. The signed transfers tell them which pair balanced.
+Stig Norland’s [opening calculation](../../../code/finite_screen_audit/README.md)
+shows why a regional entropy change can escape this detector.
 On L2-824093, either receiver can [test one price for area](conditional_entropy/PRICE.md)
 using 268 such comparisons. The first radial model with a scalar
 surface correction fails this test. The ordinary area comparison
