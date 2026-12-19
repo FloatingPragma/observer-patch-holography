@@ -20,8 +20,9 @@ Z = -ndtri(.0005)
 
 def fieller(trace, variance):
     """Invert the normal pivot including both tails if the area can vanish."""
-    middle = LAGS.mean()
-    lag = LAGS-middle
+    labels = np.arange(1, len(trace)+1)
+    middle = labels.mean()
+    lag = labels-middle
     mass, moment = trace.sum(), trace@lag
     a = mass**2-Z**2*variance*len(trace)
     b = -2*moment*mass
@@ -47,10 +48,17 @@ def summarize(sample, band, j):
     readings = np.stack([traces for _, traces in data])
     trace, control = readings.sum(axis=0)
     hits = int((readings[:, 0].sum(axis=1) > 0).sum())
-    sigma = np.sqrt(3*loops*choice.LENGTH)
-    return dict(loops=loops, hits=hits, tail=float(binom.sf(hits-1, len(data), .5)),
-                z=float(trace.sum()/sigma), side_z=float(control.sum()/sigma),
-                trace=trace.tolist(), side=control.tolist(), centroid=fieller(trace, 3*loops))
+    sigma = np.sqrt(3*loops*len(trace))
+    result = dict(loops=loops, hits=hits, tail=float(binom.sf(hits-1, len(data), .5)),
+                  z=float(trace.sum()/sigma), side_z=float(control.sum()/sigma),
+                  trace=trace.tolist(), side=control.tolist(), centroid=fieller(trace, 3*loops))
+    if len(trace) == choice.LONG:
+        late = readings[:, :, choice.LENGTH:].sum(axis=2)
+        sd = np.sqrt(3*loops*(choice.LONG-choice.LENGTH))
+        recovered = int((late[:, 0] > 0).sum())
+        result['extra'] = dict(hits=recovered, tail=float(binom.sf(recovered-1, len(data), .5)),
+                               z=float(late[:, 0].sum()/sd), side_z=float(late[:, 1].sum()/sd))
+    return result
 
 
 def change(groups):
@@ -76,7 +84,7 @@ def audit_fields(root, key, tape):
         np.testing.assert_array_equal(raw[col], tape[col], strict=True)
 
 
-def report(roots):
+def report(roots, *, extended=False):
     cases, sample = {}, []
     for pin, root in zip(PINS, roots, strict=True):
         book = (root/'manifest.json').read_bytes()
@@ -84,7 +92,7 @@ def report(roots):
             raise ValueError('different records')
         for key, row in json.loads(book).items():
             info, tape, _ = trial.read(root, key, row)
-            status, records = choice.measure(info, tape)
+            status, records = choice.measure(info, tape, extended=extended)
             cases[key] = status
             if records is not None:
                 audit_fields(root, key, tape)
@@ -105,4 +113,6 @@ def report(roots):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('roots', type=Path, nargs=3)
-    print(json.dumps(report(parser.parse_args().roots), indent=2, allow_nan=False))
+    parser.add_argument('--extended', action='store_true')
+    args = parser.parse_args()
+    print(json.dumps(report(args.roots, extended=args.extended), indent=2, allow_nan=False))

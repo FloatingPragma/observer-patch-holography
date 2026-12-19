@@ -13,6 +13,7 @@ from ...unison_loom import balance, connection, later, reader
 from .. import spread
 
 LENGTH = 32
+LONG = 48
 STOP = 128
 
 
@@ -67,7 +68,7 @@ def disclosed(info, bits, pair):
     return ledger
 
 
-def forecasts(mesh, initial, ledger, sender, when):
+def forecasts(mesh, initial, ledger, sender, when, length=LENGTH):
     """Positive and negative settings. Nothing after the last requested meter enters."""
     link = initial
     electric = np.zeros_like(initial)
@@ -77,7 +78,7 @@ def forecasts(mesh, initial, ledger, sender, when):
     for bit in (1, 0):
         v, field = link, electric
         expected = []
-        for j in range(LENGTH):
+        for j in range(length):
             gain = ledger[when+j].copy()
             if j < 2:
                 gain[sender] += (1-2*j)*bit
@@ -87,8 +88,8 @@ def forecasts(mesh, initial, ledger, sender, when):
     return out
 
 
-def axes(info, initial_contrast, pair, ledger, first):
-    """Use only the first contrast, public geometry and the disclosed ledger."""
+def axes(info, initial_contrast, pair, ledger, first, *, second=None):
+    """The extended windows can overlap. Then disclose only the opposite bit."""
     u, t, e = pair
     layout = reader.layout(info)
     mesh = connection.Mesh(info)
@@ -104,7 +105,10 @@ def axes(info, initial_contrast, pair, ledger, first):
         settings = ledger.copy()
         if k == u:
             settings[t:t+2, e] += int(first)*np.array([1, -1])
-        positive, negative = forecasts(mesh, link, settings, e, k)
+        elif second is not None:
+            settings[u:u+2, e] += int(second)*np.array([1, -1])
+        length = LENGTH if second is None else LONG
+        positive, negative = forecasts(mesh, link, settings, e, k, length)
         # A fixed orientation in the unresolved bins, independent of the actual sign.
         main, side = spread.axes(positive, negative, 1)
         for axis in (main, side):
@@ -113,7 +117,7 @@ def axes(info, initial_contrast, pair, ledger, first):
         yield k, bands, main, side
 
 
-def measure(info, tape):
+def measure(info, tape, *, extended=False):
     bits = tape['lo'] > tape['hi']
     pair = choose(info, bits)
     if pair is None:
@@ -122,10 +126,13 @@ def measure(info, tape):
     if ledger is None:
         return 'selection changes', None
     u, t, e = pair
-    settings = axes(info, tape['lo'][0]-tape['hi'][0], pair, ledger, bits[t, e])
+    if extended and u+LONG >= info['passes']:
+        return 'short follow-up', None
+    settings = axes(info, tape['lo'][0]-tape['hi'][0], pair, ledger, bits[t, e],
+                    second=bits[u, e] if extended else None)
     matches = []
     for k, bands, main, side in settings:
-        y = tape['rate'][k+1:k+1+LENGTH]
+        y = tape['rate'][k+1:k+1+len(main)]
         sign = 2*int(bits[k, e])-1
         readings = [spread.dot(y, axis) for axis in (main, side)]
         result = dict(label=k+1, sign=sign)

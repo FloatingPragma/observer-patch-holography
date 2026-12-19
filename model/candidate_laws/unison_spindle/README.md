@@ -46,6 +46,7 @@ law has not been found.
 
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock drift without an expansion law](clock_drift/README.md)
+· [Two hidden signals on the same loops](paired_signals/README.md)
 · [Reading a hand after a charged return with a different instrument](return_clock/README.md)
 · [How much can a clock turn during a pulse?](joint_port/README.md)
 · [What a late Loom owner can recover](clock_drift/LATE_SIGNS.md)

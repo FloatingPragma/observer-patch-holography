@@ -78,3 +78,54 @@ def test_centroid_keeps_weak_and_disconnected_cases():
     assert read.change(groups) == [-1, 7]
     groups[0]['centroid'] = [[None, None]]
     assert read.change(groups) == [None, None]
+
+
+def test_extended_hides_the_tested_setting_when_windows_overlap(archive):
+    info, tape, _ = archive
+    bits = tape['lo'] > tape['hi']
+    pair = choice.choose(info, bits)
+    ledger = choice.disclosed(info, bits, pair)
+    contrast = tape['lo'][0]-tape['hi'][0]
+    def orientation(i, j):
+        return [v[2] for v in choice.axes(info, contrast, pair, ledger, i, second=j)]
+    first, repeat = orientation(0, 0)
+    np.testing.assert_array_equal(first, orientation(1, 0)[0])
+    np.testing.assert_array_equal(repeat, orientation(0, 1)[1])
+    assert first.shape[0] == repeat.shape[0] == choice.LONG
+    assert pair[0]-pair[1] < choice.LONG
+
+
+def test_inclusion_and_hidden_bit_scores():
+    short, long = [json.loads((read.HERE/name).read_bytes())
+                   for name in ('pairs.json', 'extended.json')]
+    pins = [booking.digest(p) for p in read.PINS]
+    assert short['manifests'] == long['manifests'] == pins
+    runs = {k:v for pin in read.PINS for k, v in json.loads(pin.read_bytes()).items()}
+    assert set(short['cases']) == set(long['cases']) == set(runs)
+    for key, case in short['cases'].items():
+        extra = long['cases'][key]
+        if not isinstance(case, dict):
+            assert case == extra
+            continue
+        a, b = case['launches']
+        assert b['label']-a['label'] >= choice.LENGTH
+        assert b['label']+choice.LENGTH <= min(choice.STOP, runs[key]['writes'])
+        if b['label']+choice.LONG > runs[key]['writes']:
+            assert extra == 'short follow-up'
+        else:
+            assert case['edge'] == extra['edge'] and case['homes'] == extra['homes']
+            for x, y in zip(case['launches'], extra['launches'], strict=True):
+                assert (x['label'], x['sign']) == (y['label'], y['sign'])
+    for panel in (short, long):
+        cases = [v for v in panel['cases'].values() if isinstance(v, dict)]
+        assert len(cases) == panel['count']
+        for i, epoch in enumerate(('first', 'repeat')):
+            for j, band in enumerate(('near', 'far')):
+                group = panel['groups'][epoch+'_'+band]
+                sums = [r['launches'][i]['sums'][j] for r in cases]
+                assert group['hits'] == sum(x > 0 for x in sums)
+                assert sum(group['trace']) == pytest.approx(sum(sums))
+                trace = np.array(group['trace'])
+                assert read.fieller(trace, 3*group['loops']) == group['centroid']
+                assert abs(group['side_z']) < read.Z
+        assert read.change(panel['groups'].values()) == panel['change']
