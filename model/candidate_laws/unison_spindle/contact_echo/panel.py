@@ -27,6 +27,6 @@ if __name__ == '__main__':
     parser.add_argument('root', type=Path)
     parser.add_argument('ldc', type=Path)
     parser.add_argument('--workers', type=int, default=1, choices=range(1, 5))
-    args = parser.parse_args()
     parser.add_argument('--relay', action='store_true', help='use the later relay assignments')
+    args = parser.parse_args()
     generate(args.root, args.ldc, args.workers, RELAYS if args.relay else GROUPS)
