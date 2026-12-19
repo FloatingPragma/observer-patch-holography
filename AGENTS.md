@@ -4,11 +4,11 @@
 
 **Cosmology starts with what a late observer measures today.** Keep three histories distinct. The **repair history** includes events that may precede the observer’s emergence. The **observer’s history** contains the measurements and comparisons it records on its own clock, including any traces of those earlier events. A **cosmological history** is an effective reconstruction that explains those readings and predicts others. OPH has no global clock that turns repair order into cosmic time.
 
-The repository holds the reference law of OPH, the [Unison Arc law](model/candidate_laws/unison/round_screen/README.md), the other laws under investigation, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
+The repository holds the reference law of OPH, the [Unison Spindle law](model/candidate_laws/unison_spindle/README.md), its control, the [Unison Loom law](model/candidate_laws/unison_loom/README.md), the other laws under investigation, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
 
 ## The law search
 
-The reference law is the Unison Arc law. Other laws are under investigation in [model/candidate_laws/](model/candidate_laws/README.md). The Unison family of repair laws (`unison*` folders) is the leading candidate family, with Unison Arc as its reference member: in these laws observers reconstruct a quantum field from their own records, and a reconstruction of de Sitter space with gravity has been shown only conditionally. Present it in those words, with the conditions named. The final law settles every sphere by its own repair, gives observers records whose effective description has the measured fields, particles and gravity, and discharges every premise of the theorem chain. That law has not been found. The search for it is work in progress.
+The reference law is the Unison Spindle law, and the Unison Loom law is its control. The two differ only in the free turn of the hand: Loom turns the group of two levels by one phase, Spindle turns the whole five-level hand at two rates, so one Spindle sign carries two clock frequencies. On the same booking every record that does not involve the hand is identical. Other laws are under investigation in [model/candidate_laws/](model/candidate_laws/README.md). The Unison family of repair laws (`unison*` folders) is the leading candidate family: in these laws observers reconstruct effective field descriptions of their own records, a three-dimensional reconstruction with gravity is shown only conditionally, and holographic decoding into three dimensions is work in progress. Present it in those words, with the conditions named. Never present the observers' universe as strictly de Sitter: de Sitter is the vacuum case and one optional comparison. The final law settles every sphere by its own repair, gives observers records whose effective description has the measured fields, particles and gravity, and discharges every premise of the theorem chain. That law has not been found. The search for it is work in progress.
 
 Keep the code, records and evidence of each law in its own folder. A reading belongs to the law whose records produced it. Say on every surface that presents the executable model which law it ran and that the final law has not been found.
 
@@ -45,7 +45,7 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Records and simulator
 
-Use release `20261218-spectra-v1` for readings of the Unison Arc law on complete spheres. Check the run manifest and cite its SHA-256 with the preparation and observer address. [How to get the records](docs/research/LSS202_DATA.md) · [Replay guide](model/candidate_laws/unison/round_screen/spectra/README.md)
+Use the settled spheres of the Unison Spindle law for readings of the reference law, with the Loom records at the same bookings as the control. Check the run manifest and cite its SHA-256 with the preparation and observer address. [How to get the records](docs/research/LSS202_DATA.md) · [Replay guide](model/candidate_laws/unison_spindle/README.md#replay)
 
 Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
 
@@ -79,7 +79,7 @@ Level 202 is part of the OPH architecture, and its size belongs to premise A1. T
 
 ## Tracking progress
 
-The [premise table](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support) of the reference law states what its records support, question by question, and its [premises](model/candidate_laws/unison/PREMISES.md) list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
+The [chain on the reference law](README.md#the-chain-on-the-reference-law) states what its records support, step by step, the [law's page](model/candidate_laws/unison_spindle/README.md) gives each result with its test design, and the [premises](model/candidate_laws/unison/PREMISES.md) of the family list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
 When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 

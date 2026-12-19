@@ -27,13 +27,18 @@ triangle holds one native observer: an icosahedral cell with twelve ports, the
 echosahedron. Native observers are not conscious and do not think. Each one
 executes a single fixed repair rule. Two neighbours compare their loads of
 zero, one or two units and even them out. The Unison family of repair laws is
-the leading candidate family. In its reference member, the
-[Unison Arc law](../model/candidate_laws/unison/round_screen/README.md), a fair
-coin made of two noisy readings of the same corner difference settles an odd
-unit. In these laws observers reconstruct a quantum field from their own
-records, and a reconstruction of de Sitter space with gravity has been shown
-only conditionally. Other laws are under investigation, and the final law, the
-one that unifies the theory and discharges all premises, has not been found. The sphere
+the leading candidate family. In its reference law, the
+[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), a fair
+coin made of two noisy readings of the same field component on a seam settles
+an odd unit, and every home carries a five-level quantum hand that it reads
+when its load changes. Its control, the
+[Unison Loom law](../model/candidate_laws/unison_loom/README.md), differs only
+in the free turn of that hand. In these laws observers reconstruct effective
+field descriptions of their own records, a three-dimensional reconstruction
+with gravity is shown only conditionally, and holographic decoding into three
+dimensions is work in progress. Other laws are under investigation, and the
+final law, the one that unifies the theory and discharges all premises, has not
+been found. The sphere
 starts from a random opening, which is to say from nothing, and the cells repair
 until nothing is left to repair. What their repairs leave standing are the laws
 of physics.
@@ -74,9 +79,9 @@ homes received on spheres that the reference law's own repair settled.
 
 | Part | Proved | Recorded on the reference law | Open link |
 | --- | --- | --- | --- |
-| 1 · Layer 1 | Every order of work that respects the drawn priorities ends in one shared history, for every finite network ([Lean](../model/candidate_laws/unison/Consensus.lean)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([event algebras](../extra/machine_checked_finite_event_algebras.pdf)). | Twenty complete spheres of 20 to 5,120 homes settle by the law's own repair, and every pass gives the same records under an early and a late legal schedule. | The final law. On the reference law every record comes out the same as with a plain two-level clock, and no gauge field travels between cells, so no record shows the forces. The loops and fluxes that select the global form of the group, and which lasting excitation is which known particle |
-| 2 · Patch is history | The journal after *k* rounds is the contact ball of radius *k* ([Lean](../Lean/Geometry/ObserverReceiptShells.lean)). With a declared time step, a patch of the screen field carries a free quantum field in 2+1 dimensions ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A version reaches each receiver one contact per version after it was written, and two receivers far apart reconstruct the same active history from different arrival orders. Each receiver fits five zonal profiles of the readings delivered to it on the first 64 writes. On a sphere of 1,280 homes the sphere-wide average of the rate readings after a recorded pulse is predicted on the 156 held writes with an error of 0.027% of the signal. Calculated: on the quiet writes of one history the exact probabilities of 1,152 readings differ from those of measurements on a calibrated 2+1 quantum field by at most 0.00645 in total variation. | A classical Gaussian description fits the same readings |
-| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. Given a ruler and a clock, the ball is a static de Sitter patch. Balances of entropy and area, read on small balls in ten frames, give Einstein's equation, and the balance holds wherever a ball's records fill its boundary ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). By its fair rule each repair of the reference law sits at such an entropy ceiling ([dark-matter paper](../cosmology/oph_dark_matter_paper.pdf)). | On the record clock, one tick per record, each of five recorded round trips between two homes lasts six ticks, as for a reflector at rest in the static de Sitter patch. The sign records of the private hands favour that clock over a logarithmic one by at least 59 nats on each of three histories. The records bound how far the field is from quiet and from isotropic. Calculated: with the wave equation inside supplied, the two channels of the round field carry a 3+1 continuation. | A ruler and the clock rate of a resting reflector or a released probe, which tell de Sitter space from flat space. The field at the depth the continuation predicts. The areas, clocks and ten frames that turn the entropy ceiling into the balance on the law's records |
+| 1 · Layer 1 | Every order of work that respects the drawn priorities ends in one shared history, for every finite network ([Lean](../model/candidate_laws/unison/Consensus.lean)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([event algebras](../extra/machine_checked_finite_event_algebras.pdf)). | Complete spheres settle by the law's own repair, and every pass gives the same records under an early and a late legal schedule. The link field on each seam follows every transfer, with gain 1.152 where the law predicts one, and keeps the Gauss balance, with gain 0.996 ± 0.008. | The final law. The field never acts back on the loads, so free motion of matter is open. The loops and fluxes that select the global form of the group, and which lasting excitation is which known particle |
+| 2 · Patch is history | The journal after *k* rounds is the contact ball of radius *k* ([Lean](../Lean/Geometry/ObserverReceiptShells.lean)). With a declared time step, a patch of the screen field carries a free quantum field in 2+1 dimensions ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A version reaches each receiver one contact per version after it was written, and two receivers far apart reconstruct the same active history from different arrival orders. Accumulating the measured impulses predicts the paired electric reports within their noise. On the two lowest angular bands a driven 2+1D quantum field with a supplied small action describes the reports. | The theorem's quiet face-step field on the law's links. A classical Gaussian description fits the same readings |
+| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. In the vacuum case, given a ruler and a clock, the ball is a static de Sitter patch. Balances of entropy and area, read on small balls in ten frames, give Einstein's equation, and the balance holds wherever a ball's records fill its boundary ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | The first and the last home agree on the order of service and on every transfer. The signs of the private hands carry two frequencies, and on every sphere of 320 homes they reject each clock with 1 to 78 extra turns per write once the fractional turn is fixed. Home 0 can continue its incoming reports into a regular field in a ball, and the loop reports resolve three angular directions on three of four such spheres. All appointments fit a supplied chart that expands, holds steady or contracts. | The two-channel reconstruction on the law's records; holographic decoding into three dimensions is work in progress. A ruler and the clock rate of a resting reflector or a released probe, which tell a static patch from expansion and from flat space. The areas, clocks and ten frames that turn the budget of entropy and area into the balance on the law's records |
 | 4 · Layer 2 | The pooled journal of a patch is the ball around the patch: a patch of observers is an observer ([Lean](../Lean/Geometry/PatchObserver.lean)). | Recorded: strict repairs end, and what they leave is what repair cannot remove. | Hypothesis: stars, life and minds form on this sphere. A sphere of that size is beyond simulation. |
 | 5 · Self-reference | The premises have a model that runs, so they hold together without contradiction, and one specification gives one history. | Calculated: the size of the level 202 sphere gives values for the cosmological constant, the expansion rate and the age. | Experiment: predictions that differ from the classical theories, fixed before the data are read |
 
@@ -85,24 +90,24 @@ homes received on spheres that the reference law's own repair settled.
 The hypothesis is that each observer recovers a growing three-dimensional
 view from its own records on the two-dimensional screen. It measures a
 distance and two angles. A growing view alone leaves the geometry open.
-Clocks, light returns and free motion can test a de Sitter reading against
-other geometries. A separate prediction is that the boundary area of a
+Clocks, light returns and free motion can test which geometries agree with
+the records, a static de Sitter patch among them. A separate prediction is that the boundary area of a
 region at fixed volume shrinks as the entropy inside grows.
 
 On the reference law the records give the first half in part. The receivers
-agree on one order of events, each journal is a ball of contacts, and on the
-record clock, one tick per record, each of five recorded round trips between two
-homes lasts six ticks. A reflector at rest in the static de Sitter patch returns
-every probe after the same time, and so does one in flat space. A ruler and the
-clock rate of a resting reflector tell the two apart, and with them the readings
-make the static de Sitter patch, which is proved. For the second half the step
-from the balance of entropy and area to Einstein's equation is a theorem, and so
-is the balance wherever a ball's records fill its boundary. Each fair coin of the
-reference law sits at such a ceiling for its own repair, and the areas, clocks
-and ten frames that turn this into the balance have not been read on its
-records. Two steps have no proof: that the ruler and clock are those of
-independent instruments, and the same balance away from the centre of a ball in
-ten frames.
+agree on one order of events, and each journal is a ball of contacts. Home 0
+can continue its incoming reports into a regular field in a ball, and its loop
+reports resolve three angular directions. The records select neither a static
+patch nor expansion: every appointment fits a supplied chart that expands,
+holds steady or contracts, and a flat geometry fits as well. A ruler and the
+clock rate of a resting reflector would tell them apart, and in the vacuum case
+the readings then make the static de Sitter patch, which is proved. For the
+second half the step from the balance of entropy and area to Einstein's
+equation is a theorem, and so is the balance wherever a ball's records fill its
+boundary. The areas, clocks and ten frames that turn this into the balance have
+not been read on the law's records. Two steps have no proof: that the ruler and
+clock are those of independent instruments, and the same balance away from the
+centre of a ball in ten frames.
 
 Match shared events before comparing observers. Distinguish growth of the
 surveyed region, changing distances between bodies and the inferred horizon
@@ -234,8 +239,8 @@ independence beyond the constraints.
 | Area of one cell | 1.63097 Planck areas | Set by the electromagnetic coupling, a fixed point forced by self-consistency |
 | Cosmological constant | 1.0708 × 10⁻⁵² m⁻² | 1.7% below the Planck satellite's value; 4.3 standard deviations below the DESI DR2 and microwave fit |
 | Expansion rate, with Planck's matter fraction 0.3153 | 66.79 km/s/Mpc | Planck 67.4 ± 0.5; distance ladder 73.04 ± 1.04, 6.0 standard deviations higher |
-| Age and start of cosmic acceleration, same input | 13.92 billion years, redshift 0.63 | Follow from the two rows above |
-| Dark energy equation of state | w = −1 at every epoch | The same as a cosmological constant |
+| Age and start of acceleration that the ΛCDM reconstruction assigns, same input | 13.92 billion years, redshift 0.63 | Follow from the two rows above |
+| Dark energy equation of state | w = −1 | The same as a cosmological constant |
 
 One split more or fewer changes the cosmological constant by a factor of four.
 `python3 -m model cosmology` recomputes these values, and
@@ -244,16 +249,16 @@ One split more or fewer changes the cosmological constant by a factor of four.
 ## Open premises
 
 Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
-uses one says so where it is stated. The [premise table](../model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
-of the reference law says which of them its records support. The final law, the
+uses one says so where it is stated. The [chain on the reference law](../README.md#the-chain-on-the-reference-law)
+says which of them its records support. The final law, the
 one that discharges all premises, has not been found.
 
 **Declared pieces of the construction.** They define the model; no record of the law returns them.
 
 | Premise | What it assumes | Used in |
 | --- | --- | --- |
-| Twelve ports | Each cell answers through twelve ports; they belong to the architecture of the cell. In the reference law the private clock of a home runs on the five-level code of the echosahedron, and every load change turns it by an element of SU(3) × SU(2). Every record comes out the same as with a plain two-level clock, and no gauge field travels between homes. | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
-| Round chart and instrument | The round metric of the screen, the pin coefficient m = √(3/2)/(2R), the instrument precision s = h = 1/3, full enrolment of the homes and the thermal opening are supplied. The receivers' decoders use the mode shapes of the round chart. | [Model](../paper/executable_observer_construction.pdf) |
+| Twelve ports | Each cell answers through twelve ports; they belong to the architecture of the cell. In the reference law the private hand of a home runs on the five-level code of the echosahedron, every comparison turns it by an element of S(U(3) × U(2)), and the links between homes carry the hands. The link field follows the transfers and never acts back on the loads. | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
+| Hand, field and instrument | The five-level hand with its opening state and detector, the axis and the two rates of its free turn, the instrument precision s = h = 1/3, the charge direction, the loop action with its drift, the opening links and field, the port colouring, full enrolment of the homes and the reference of the modular clock are supplied. Readers add charts, clock conversions and areas, each named where it is used. | [Model](../paper/executable_observer_construction.pdf) |
 | Unit of time | One active write of a home is assigned one Planck time by convention. Delivery and seals are excluded. | [Model](../paper/executable_observer_construction.pdf) |
 | Map to the fine-structure constant | The map from the coupling read inside one cell to the measured constant, with its running and matching, is declared. For each declared map the fixed point that self-consistency forces is unique. It sets the area of one cell, P l_P² with P = 1.6309682414, and the same P sets the vacuum and the spectral slope. The coupling is no input from observation. | [Fine structure](../extra/fine_structure_constant_derivation.pdf), [vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
 
@@ -264,7 +269,7 @@ one that discharges all premises, has not been found.
 | Level 202 | The sphere of 20 × 4²⁰² cells. Distance ratios and stellar ages select it: the band around its expansion rate excludes both neighbouring levels. That our Universe runs on it is the hypothesis. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |
 | Matter share | Ω_m = 0.3153 from Planck 2018, with pressureless matter conserved. It enters the present expansion rate and age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
 | Area calibration | A full surface holds area/(4G_N) records, with η = ln 2/(4πL²), so G_N ln 2 = πL². This fixes the coupling and predicts no number. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
-| Ruler and clock | Observers read distinguishability distance as proper length and the rate of a paired-tally clock as the lapse. Under these readings a ball is the static de Sitter patch. One returned signal and one independent duration on the same events would establish them. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Ruler and clock | Observers read distinguishability distance as proper length and the rate of a paired-tally clock as the lapse. Under these readings an empty ball is the static de Sitter patch, the vacuum case. One returned signal and one independent duration on the same events would establish them. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
 
 **Physical premises that a measurement on the law can close.**
 
@@ -277,8 +282,8 @@ one that discharges all premises, has not been found.
 | Global form of the gauge group | Carrying the code round closed routes at many sizes selects one of the four groups with the algebra su(3) ⊕ su(2) ⊕ u(1). | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
 | Spin and chirality | Matter of the law carries spin 1/2 and a chirality that observers read in the reconstructed 3+1 field. No excitation of the reference law is identified with a known particle. | [Particles](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf) |
 | Fixed screen count | The number of screen states stays fixed while distances grow, and the vacuum density is inversely proportional to it. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [de Sitter](../extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf) |
-| Screen as horizon | The whole screen is the observers' de Sitter horizon, its area 12π/Λ as an observer measures it with its own ruler and clock. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
-| Flat history with matter | The background is a flat expansion of pressureless matter and vacuum. It turns the vacuum rate into the present rate and age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |
+| Screen as horizon | The whole screen is the horizon that a late observer reads, its area 12π/Λ as that observer measures it with its own ruler and clock. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
+| Flat history with matter | The late observer's readings are reconstructed as a flat expansion of pressureless matter and vacuum, the ΛCDM fit. That reconstruction turns the vacuum term into the present expansion rate and an age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |
 | Loss rate of the sky spectrum | The large-scale sky spectrum loses the fraction P/48 of its power per factor e in scale. With it n_s = 0.96602. | [Early sky](../cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf) |
 | The whole record gravitates | The ten-frame bounds hold for the whole record of a ball, shared records included. | [Dark sector](../cosmology/oph_dark_matter_paper.pdf) |
 | Galactic composition rules | The extra mass of a source scales with radius and its square adds over sources. The two rules leave one constant a₀, fitted to galaxies. | [Dark sector](../cosmology/oph_dark_matter_paper.pdf) |
