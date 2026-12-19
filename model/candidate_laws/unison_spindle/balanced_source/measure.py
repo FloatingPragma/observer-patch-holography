@@ -11,7 +11,7 @@ import numpy as np
 from ...chime import sphere
 from .. import overlap_clock, trial_booking as booking
 from ..registration.fresh import ARMS
-from . import panel, predict
+from . import masked, panel, predict
 
 MATCHED = ('11', '02', '20')
 
@@ -142,9 +142,25 @@ def one(job):
     models = {tag: predict.forecast(*data[tag][:2]) for tag in MATCHED}
     errors = {k: max(v.errors[k] for v in models.values()) for k in models['11'].errors}
     errors['contrast'] = drift
+    settings = masked.disclose(test[0], test[1], (a, b))
+    decoded = {name: masked.decode(settings, name) for name in MATCHED}
+    ranking = masked.classify(settings, decoded, test[1:])
+    errors['single_delivery'] = masked.check(decoded, models)
     counts = Counter(eligible=1, full_ball=int(not other), writes=ordinary[0]['passes'])
     far = coupled(data, models, a, b, counts, errors)
     scores = score(data, models, (a, b), target, far)
+    for channel in ('rate', 'close', *ARMS):
+        vs = [ranking[target][channel]-ranking[tag][channel] for tag in ('11', target[::-1])]
+        reference = [scores[f'outside_{channel}_{k}']['log_gain'] for k in ('ordinary', 'reverse')]
+        np.testing.assert_allclose(vs, reference, rtol=0., atol=1.e-6)
+        errors['ranking'] = max(errors.get('ranking', 0.), float(abs(np.subtract(vs, reference)).max()))
+        counts[channel+'_leading'] += int(min(vs) > 1.e-6)
+        counts[channel+'_resolved'] += int(min(vs) > np.log(2*len(panel.KEYS)*4/.01))
+        counts[channel+'_reverse_tie'] += int(abs(vs[1]) <= 1.e-6)
+        counts[channel+'_orientation'] += int(vs[1] > 1.e-6)
+        other_margin = max(min(line[channel]-v[channel] for k, v in ranking.items() if k != tag)
+                           for tag, line in ranking.items() if tag != target)
+        counts[channel+'_wrong'] += int(other_margin > np.log(2*len(panel.KEYS)*4/.01))
     return key, dict(sites=[a, b], target=target, counts=counts, errors=errors, scores=scores)
 
 

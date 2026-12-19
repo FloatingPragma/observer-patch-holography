@@ -1,5 +1,7 @@
 """Use shipped deliveries, analytic controls and deliberate detector changes."""
 
+import json
+
 import numpy as np
 import pytest
 from scipy.integrate import quad
@@ -10,7 +12,7 @@ from model.candidate_laws.unison_dwell.read import receive
 from model.candidate_laws.unison_loom import law as loom
 from model.candidate_laws.unison_spindle import clock, overlap_clock
 from model.candidate_laws.unison_spindle.balanced_source import (
-    calibration, exposure, measure, panel, predict,
+    calibration, exposure, masked, measure, panel, predict,
 )
 
 
@@ -64,6 +66,26 @@ def test_direct_clocks_and_withholding(archive):
     for i in [0., .1, 1., 10., 50.]:
         expected = quad(lambda s: np.exp(-i*s*s/(24*(1+s*s))), 0., 1.)[0]
         np.testing.assert_allclose(calibration.rates(i)['integrated'], expected)
+
+
+def test_hidden_source_does_not_enter_the_forecast(archive):
+    info, tape, h, alt = archive
+    i, j = next((a, b) for a, (b, _, _) in enumerate(info['partners'])
+                if info['partners'][b][0] == a and
+                info['initial_loads'][a] == info['initial_loads'][b] == 1)
+    other = dict(info, initial_loads=list(info['initial_loads']), records=None)
+    other['initial_loads'][i], other['initial_loads'][j] = 2, 0
+    settings = masked.disclose(other, {k: tape[k] for k in ('lo', 'hi')}, (i, j))
+    assert set(settings.chart) == {'partners', 'neighbors', 'ballots', 'level', 'faces'}
+    assert np.count_nonzero(settings.initial == -1) == 2
+    result = masked.decode(settings, '11')
+    assert masked.check({'11': result}, {'11': predict.forecast(info, tape)}) < 1.e-8
+    original = masked.classify(settings, {'11': result}, (tape, h, alt))
+    local = h.copy()
+    local[:, [i, j]] *= -1
+    assert masked.classify(settings, {'11': result}, (tape, local, alt)) == original
+    with pytest.raises(ValueError, match='unmasked'):
+        masked.decode(settings._replace(initial=np.array(info['initial_loads'])), '11')
 
 
 def test_age_one_uses_departure_power(archive):
@@ -148,3 +170,24 @@ def test_gaussian_and_rotation(archive):
         assert np.count_nonzero(phase[:, 1] != 1.) == 2
         np.testing.assert_allclose(abs(phase), 1.)
         np.testing.assert_allclose(phase, predict.rotation(grid, edge, -1).conj())
+
+
+def test_pooled_gain_decisions():
+    result = json.loads((panel.HERE/'calibration.json').read_bytes())
+    assert result['kernel'] == panel.KERNEL
+    sources = list(result['sources'].values())
+    assert sum(v['starts'] for v in sources) == 1680
+    assert sum(v['kept'] for v in sources) == 1259375
+    assert sum(v['total'] for v in sources) == 2302523
+    limit = np.log(1600.)
+    assert result['limit'] == pytest.approx(limit)
+    assert len(result['tests']['pooled']) == 16
+    for label, test in result['tests']['pooled'].items():
+        assert test['groups'] == (320 if '_source_' in label else 24)
+        allowed = [r for r in range(101) if test['log_bound'] >
+                   limit+test['linear']*(r/100)+test['quadratic']*(r/100)**2]
+        assert test['excluded_percent'] == max(allowed, default=0)
+        if label.startswith('spindle_'):
+            assert 39 in allowed
+        elif label.endswith('_integrated') and label != 'loom_source_previous_integrated':
+            assert not allowed
