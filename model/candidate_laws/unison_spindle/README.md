@@ -1,5 +1,14 @@
 # Unison Spindle
 
+**Can two receivers agree on locations?** On one Level 2
+preparation, receivers 0 and 319 [match all 162 loop records](contact_echo/AGREEMENT.md)
+from two independently noisy sets of readings. The reported
+groupings then identify all 480 contacts and 320 homes. A
+separate electric test agrees. The [first electric changes](contact_echo/FRONT.md)
+on four contacts exclude direct Euclidean travel at one
+speed under the tested readout, even with separate constant
+clock rates. These results leave physical depth open.
+
 **Can clock calibration rescue the radial wave?** On [the
 sixteen paired surveys](WAVE_STEP.md), let the current transfer
 and its predecessor drive the wave with any two signed gains.

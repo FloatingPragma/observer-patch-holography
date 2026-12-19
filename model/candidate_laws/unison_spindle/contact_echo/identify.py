@@ -64,31 +64,45 @@ def reports(data):
     return np.column_stack((data['rate'].reshape(91, 648), data['close']))
 
 
-def audit(root):
-    ref = json.loads((crossed.HERE/'front.json').read_bytes())
-    digest = sha256()
-    for name in (*front.NAMES, *(f'fresh-{j}' for j in range(64))):
-        for h in blind.manifest(root/name).values():
-            digest.update(bytes.fromhex(h))
-    if digest.hexdigest() != ref['manifests_sha256']:
-        raise ValueError('changed experiment')
-    controls = [front.read(root/name)[-1] for name in front.ARMS]
+def bank(root, base, offset):
+    """Verify every delivery and check the input draws outside the matcher."""
+    controls = [front.read(base/name) for name in front.ARMS]
     original = np.random.default_rng(4286093)
     original.integers(7, size=320)
     original.permutation(320)
     initial = np.stack(list(noise(original, True)))
-    observed = []
-    for i in range(64):
-        sample = front.read(root/f'fresh-{i}')[-1]
-        base = controls[i % 4]
+    closes, loops = [], []
+    for i in range(offset, offset+64):
+        _, words, _, _, sample = front.read(root/f'fresh-{i}')
+        _, history, _, _, paired = controls[i % 4]
+        np.testing.assert_array_equal(words, history)
         for k in ('lo', 'hi'):
-            np.testing.assert_array_equal(sample[k], base[k])
+            np.testing.assert_array_equal(sample[k], paired[k])
         fresh = np.stack(list(noise(np.random.default_rng([4286093, 939, i]), False)))
-        gap = (reports(sample)-reports(base))-(fresh-initial)
+        gap = (reports(sample)-reports(paired))-(fresh-initial)
         np.testing.assert_allclose(gap, 0., rtol=0., atol=1.e-13)
-        observed.append(sample['close'])
-    result = evaluate(np.stack([c['close'] for c in controls]), np.reshape(observed, (16, 4, 91, 480)))
-    return dict(manifests_sha256=digest.hexdigest(), prefixes=result)
+        closes.append(sample['close'])
+        loops.append(sample['rate'])
+    templates = np.stack([c[-1]['close'] for c in controls])
+    return templates, np.reshape(closes, (16, 4, 91, 480)), np.reshape(loops, (16, 4, 91, 162, 4))
+
+
+def manifests(root, offset):
+    digest = sha256()
+    names = list(front.NAMES) if offset == 0 else []
+    for name in names+[f'fresh-{j}' for j in range(offset, offset+64)]:
+        for h in blind.manifest(root/name).values():
+            digest.update(bytes.fromhex(h))
+    return digest.hexdigest()
+
+
+def audit(root):
+    ref = json.loads((crossed.HERE/'front.json').read_bytes())
+    digest = manifests(root, 0)
+    if digest != ref['manifests_sha256']:
+        raise ValueError('changed experiment')
+    templates, closes, _ = bank(root, root, 0)
+    return dict(manifests_sha256=digest, prefixes=evaluate(templates, closes))
 
 
 if __name__ == '__main__':

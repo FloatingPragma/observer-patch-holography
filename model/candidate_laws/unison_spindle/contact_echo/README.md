@@ -39,6 +39,12 @@ with changed transactions](CROSSED.md#does-the-field-reach-beyond-the-changed-tr
 leaves the local result unresolved. A pooled response remains
 after also excluding the neighbouring homes.
 
+**What if the later transfers agree everywhere?** Two isolated
+[pulses](FRONT.md) interact at an unchanged contact. Their
+first responses also test straight travel with independent
+clock rates. The interaction lets two receivers [match anonymous
+measurements](AGREEMENT.md) across independent detector draws.
+
 ## 1 · What is a trip?
 
 A local load comparison decides which end gets an extra unit.
