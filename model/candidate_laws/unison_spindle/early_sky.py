@@ -25,13 +25,21 @@ def transfers(z):
     return [1-(1+z)**(-1/p) for p in (1, 2)]
 
 
-def distances():
+def acoustic_data():
     means = BAO/'desi_gaussian_bao_ALL_GCcomb_mean.txt'
+    matrix = BAO/'desi_gaussian_bao_ALL_GCcomb_cov.txt'
+    if any(view.trial_booking.digest(p) != PINS[p] for p in (means, matrix)):
+        raise ValueError('unexpected acoustic measurements')
     z, d = np.loadtxt(means, usecols=(0, 1), unpack=True)
     label = np.loadtxt(means, usecols=2, dtype=str, skiprows=1)
-    cov = np.loadtxt(BAO/'desi_gaussian_bao_ALL_GCcomb_cov.txt')
+    cov = np.loadtxt(matrix)
     m, h = (np.flatnonzero(label == key) for key in ('DM_over_rs', 'DH_over_rs'))
     np.testing.assert_array_equal(z[m], z[h])
+    return z, d, cov, m, h
+
+
+def distances():
+    z, d, cov, m, h = acoustic_data()
     i, j = m[0], m[-1]
     # A flat distance chart with the same ruler in every direction.
     # Predict transverse differences from the radial data alone.

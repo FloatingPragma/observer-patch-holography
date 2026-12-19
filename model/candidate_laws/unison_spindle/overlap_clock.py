@@ -26,10 +26,10 @@ def periods(power):
     return rates
 
 
-def prepare(info,contrast):
+def prepare(info,contrast,*,stop=None):
     mesh = reader.layout(info)
     n = mesh.n
-    length = min(info['passes'],STOP)
+    length = min(info['passes'],STOP if stop is None else stop)
     codes = sphere._codes(info).reshape(n,-1,3)[:,:length].astype(int)
     mask = (codes//27!=codes//3%3).any(axis=2).T
     if contrast.shape!=(length,len(mesh.pair)):
@@ -49,14 +49,20 @@ def predicted(info,contrast):
     mesh,mask,links,move,power = prepare(info,contrast)
     rates = periods(power)
     durations = np.stack(list(rates.values()))
-    hand = np.tile(reader.RESET,(len(rates),mesh.n,1))
+    p = propagate(mesh,mask,links,move,contrast,LOW*durations,LOW*durations*RHO)
+    return mask,rates,dict(zip(rates,p,strict=True))
+
+
+def propagate(mesh,mask,links,move,contrast,low,high):
+    """Rotate the two components at separately specified local angles."""
+    hand = np.tile(reader.RESET,(len(low),mesh.n,1))
     out = []
     for t,active in enumerate(mask):
-        angle = LOW*durations[:,t,:,None]
+        angle = low[:,t,:,None]
         initial = hand[:,:,:3]
         fixed = initial@clock.AXIS
         hand[:,:,:3] = fixed+np.exp(-1j*angle)*(initial-fixed)
-        hand[:,:,3:] *= np.exp(-1j*angle*RHO)
+        hand[:,:,3:] *= np.exp(-1j*high[:,t,:,None])
         turn = reader.pulses(ports.H[mesh.port],contrast[t]/np.sqrt(12))
         for edges in mesh.visits:
             i,j = mesh.pair[edges].T
@@ -73,7 +79,7 @@ def predicted(info,contrast):
     p = np.concatenate(out,axis=1)
     if not np.isfinite(p).all() or np.max(p)>1+1.e-8:
         raise ArithmeticError('invalid response')
-    return mask,rates,dict(zip(rates,np.minimum(p,1.),strict=True))
+    return np.minimum(p,1.)
 
 
 def evaluate(fixed,p,plus):

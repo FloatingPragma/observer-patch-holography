@@ -1,0 +1,179 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "manifests": {
+    "spindle": "ff4086e9d313c86c8fbd8adb5278ffda89832bc6db207ac0b48d86ea66373a14",
+    "loom": "c4ea019a97d8017e21a1ab3f26a1ea56be876238f16ca820116ca9f82deeed73"
+  },
+  "tests": [
+    "far_sum",
+    "far_difference",
+    "until_return",
+    "early",
+    "near"
+  ],
+  "mirrors": 120,
+  "results": {
+    "ring": {
+      "far_sum": {
+        "correct": 75,
+        "wrong": 18,
+        "abstain": 3,
+        "tail": 9.576848535407965e-10
+      },
+      "far_difference": {
+        "correct": 81,
+        "wrong": 12,
+        "abstain": 3,
+        "tail": 4.9143751057374086e-14
+      },
+      "until_return": {
+        "correct": 46,
+        "wrong": 47,
+        "abstain": 3,
+        "tail": 0.5820769326842568
+      },
+      "early": {
+        "correct": 32,
+        "wrong": 38,
+        "abstain": 26,
+        "tail": 0.7985184624769601
+      },
+      "near": {
+        "correct": 89,
+        "wrong": 7,
+        "abstain": 0,
+        "tail": 1.6295763949688364e-19
+      }
+    },
+    "electric": {
+      "far_sum": {
+        "correct": 75,
+        "wrong": 17,
+        "abstain": 4,
+        "tail": 3.6464492882102277e-10
+      },
+      "far_difference": {
+        "correct": 78,
+        "wrong": 14,
+        "abstain": 4,
+        "tail": 3.081093378063221e-12
+      },
+      "until_return": {
+        "correct": 43,
+        "wrong": 49,
+        "abstain": 4,
+        "tail": 0.7671462771134689
+      },
+      "early": {
+        "correct": 27,
+        "wrong": 43,
+        "abstain": 26,
+        "tail": 0.9793042856630423
+      },
+      "near": {
+        "correct": 90,
+        "wrong": 6,
+        "abstain": 0,
+        "tail": 1.2516279988463237e-20
+      }
+    }
+  },
+  "records": {
+    "L2-1538093": {"reports": 60, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 10, "seam": 425, "sign": 1},
+    "L2-1539093": {"reports": 78, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, 1, -1, 1], "report": 2, "seam": 406, "sign": 1},
+    "L2-1540093": {"reports": 37, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, 1, 1, 1], "report": 2, "seam": 334, "sign": 1},
+    "L2-1541093": {"reports": 45, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, 1, 1, -1], "report": 2, "seam": 376, "sign": -1},
+    "L2-1542093": {"reports": 32, "ring": [1, -1, 1, 0, 1], "electric": [-1, 1, 1, 0, 1], "report": 12, "seam": 361, "sign": 1},
+    "L2-1543093": {"reports": 27, "ring": [-1, -1, 1, 0, -1], "electric": [1, 1, -1, 0, -1], "report": 6, "seam": 469, "sign": -1},
+    "L2-1544093": {"reports": 79, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, -1, 1, 1], "report": 8, "seam": 301, "sign": 1},
+    "L2-1545093": {"reports": 47, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, -1, 1, -1], "report": 6, "seam": 427, "sign": -1},
+    "L2-1546093": {"reports": 89, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, 1, -1, 1], "report": 4, "seam": 425, "sign": 1},
+    "L2-1547093": {"reports": 29, "ring": [-1, 1, 1, 0, 1], "electric": [-1, 1, 1, 0, 1], "report": 2, "seam": 361, "sign": 1},
+    "L2-1548093": {"reports": 55, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, -1, 1, -1], "report": 2, "seam": 471, "sign": -1},
+    "L2-1549093": {"reports": 16, "ring": [1, 1, -1, 0, -1], "electric": [-1, -1, -1, 0, -1], "report": 4, "seam": 398, "sign": -1},
+    "L2-1550093": {"reports": 107, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, -1, 1, -1], "report": 4, "seam": 331, "sign": -1},
+    "L2-1551093": {"reports": 94, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, -1, -1], "report": 2, "seam": 244, "sign": -1},
+    "L2-1552093": {"reports": 433, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, -1, 1, -1], "report": 4, "seam": 240, "sign": -1},
+    "L2-1553093": {"reports": 90, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, 1, -1, 1], "report": 16, "seam": 375, "sign": 1},
+    "L2-1554093": {"reports": 22, "ring": [-1, -1, -1, 0, 1], "electric": [1, 1, -1, 0, 1], "report": 2, "seam": 375, "sign": 1},
+    "L2-1555093": {"reports": 36, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, 1, 1, -1], "report": 2, "seam": 338, "sign": -1},
+    "L2-1556093": {"reports": 31, "ring": [1, -1, 1, 0, -1], "electric": [1, 1, -1, 0, -1], "report": 2, "seam": 430, "sign": -1},
+    "L2-1557093": {"reports": 67, "ring": [1, 1, -1, 1, 1], "electric": [1, 1, -1, 1, 1], "report": 6, "seam": 361, "sign": 1},
+    "L2-1558093": {"reports": 27, "ring": [0, 0, 0, 0, 1], "electric": [0, 0, 0, 0, 1], "report": 20, "seam": 345, "sign": -1},
+    "L2-1559093": {"reports": 145, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, 1, -1, 1], "report": 6, "seam": 471, "sign": 1},
+    "L2-1560093": {"reports": 132, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, 1, 1, -1], "report": 6, "seam": 440, "sign": -1},
+    "L2-1561093": {"reports": 29, "ring": [-1, -1, -1, 0, 1], "electric": [-1, -1, 1, 0, -1], "report": 2, "seam": 277, "sign": 1},
+    "L2-1562093": {"reports": 31, "ring": [-1, -1, -1, 0, -1], "electric": [1, 1, 1, 0, -1], "report": 2, "seam": 427, "sign": -1},
+    "L2-1563093": {"reports": 98, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, 1, -1, 1], "report": 2, "seam": 430, "sign": 1},
+    "L2-1564093": {"reports": 109, "ring": [-1, 1, 1, 0, 1], "electric": [-1, 1, 1, 0, -1], "report": 98, "seam": 453, "sign": -1},
+    "L2-1565093": {"reports": 22, "ring": [-1, 1, 1, 0, 1], "electric": [1, 1, 1, 0, 1], "report": 4, "seam": 277, "sign": 1},
+    "L2-1566093": {"reports": 33, "ring": [1, 1, -1, 0, 1], "electric": [1, 1, -1, 0, 1], "report": 4, "seam": 304, "sign": 1},
+    "L2-1567093": {"reports": 64, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, -1, -1, -1], "report": 16, "seam": 431, "sign": -1},
+    "L2-1568093": {"reports": 35, "ring": [-1, -1, 1, 1, -1], "electric": [-1, 1, -1, -1, -1], "report": 2, "seam": 410, "sign": -1},
+    "L2-1569093": {"reports": 97, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, -1, -1, -1], "report": 12, "seam": 437, "sign": -1},
+    "L2-1570093": {"reports": 41, "ring": [1, 1, 1, 1, -1], "electric": [1, -1, 1, 1, -1], "report": 8, "seam": 240, "sign": -1},
+    "L2-1571093": {"reports": 195, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 4, "seam": 459, "sign": -1},
+    "L2-1572093": {"reports": 283, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, -1, 1, -1], "report": 18, "seam": 259, "sign": -1},
+    "L2-1573093": {"reports": 24, "ring": [-1, 1, -1, 0, 1], "electric": [1, -1, 1, 0, 1], "report": 2, "seam": 285, "sign": 1},
+    "L2-1574093": {"reports": 145, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 4, "seam": 262, "sign": 1},
+    "L2-1575093": {"reports": 63, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, 1, -1, -1], "report": 22, "seam": 457, "sign": -1},
+    "L2-1576093": {"reports": 61, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, -1, 1, -1], "report": 28, "seam": 353, "sign": -1},
+    "L2-1577093": {"reports": 25, "ring": [1, -1, -1, 0, 1], "electric": [1, 1, -1, 0, 1], "report": 4, "seam": 364, "sign": -1},
+    "L2-1578093": {"reports": 51, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 2, "seam": 390, "sign": 1},
+    "L2-1579093": {"reports": 61, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 6, "seam": 465, "sign": 1},
+    "L2-1580093": {"reports": 53, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, -1, 1, -1], "report": 2, "seam": 391, "sign": -1},
+    "L2-1581093": {"reports": 30, "ring": [-1, -1, -1, 0, -1], "electric": [1, 1, 1, 0, -1], "report": 2, "seam": 289, "sign": -1},
+    "L2-1582093": {"reports": 31, "ring": [-1, -1, -1, 0, 1], "electric": [-1, -1, -1, 0, -1], "report": 16, "seam": 439, "sign": -1},
+    "L2-1583093": {"reports": 86, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, 1, -1, -1], "report": 2, "seam": 322, "sign": -1},
+    "L2-1584093": {"reports": 18, "ring": [1, 1, 1, 0, -1], "electric": [1, -1, 1, 0, 1], "report": 6, "seam": 423, "sign": -1},
+    "L2-1585093": {"reports": 110, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, 1, 1, 1], "report": 4, "seam": 319, "sign": 1},
+    "L2-1586093": {"reports": 69, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 22, "seam": 429, "sign": -1},
+    "L2-1587093": {"reports": 103, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, -1, -1], "report": 4, "seam": 455, "sign": -1},
+    "L2-1588093": {"reports": 31, "ring": [1, -1, 1, 0, 1], "electric": [-1, 1, 1, 0, 1], "report": 8, "seam": 447, "sign": 1},
+    "L2-1589093": {"reports": 95, "ring": [1, 1, -1, 1, 1], "electric": [1, 1, -1, -1, 1], "report": 2, "seam": 361, "sign": 1},
+    "L2-1590093": {"reports": 87, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 2, "seam": 395, "sign": -1},
+    "L2-1591093": {"reports": 302, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, 1, -1, -1], "report": 22, "seam": 265, "sign": -1},
+    "L2-1592093": {"reports": 39, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, -1, -1, 1], "report": 2, "seam": 319, "sign": 1},
+    "L2-1593093": {"reports": 15, "ring": [-1, -1, -1, 0, 1], "electric": [-1, -1, -1, 0, 1], "report": 2, "seam": 433, "sign": 1},
+    "L2-1594093": {"reports": 134, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 6, "seam": 274, "sign": -1},
+    "L2-1595093": {"reports": 330, "ring": [1, 1, -1, 1, 1], "electric": [1, 1, -1, 1, 1], "report": 2, "seam": 316, "sign": 1},
+    "L2-1596093": {"reports": 32, "ring": [-1, 1, 1, 0, -1], "electric": [-1, 1, 1, 0, -1], "report": 4, "seam": 323, "sign": -1},
+    "L2-1597093": {"reports": 20, "ring": [0, 0, 0, 0, 1], "electric": [0, 0, 0, 0, -1], "report": 14, "seam": 250, "sign": -1},
+    "L2-1598093": {"reports": 216, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, -1, 1, -1], "report": 8, "seam": 259, "sign": -1},
+    "L2-1599093": {"reports": 99, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, 1, 1, 1], "report": 28, "seam": 346, "sign": 1},
+    "L2-1600093": {"reports": 38, "ring": [1, -1, -1, -1, -1], "electric": [-1, 1, 1, 1, -1], "report": 4, "seam": 475, "sign": -1},
+    "L2-1601093": {"reports": 39, "ring": [1, -1, 1, -1, -1], "electric": [1, -1, -1, -1, -1], "report": 6, "seam": 365, "sign": -1},
+    "L2-1602093": {"reports": 118, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, 1, 1, 1], "report": 2, "seam": 292, "sign": 1},
+    "L2-1603093": {"reports": 206, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 4, "seam": 449, "sign": 1},
+    "L2-1604093": {"reports": 67, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 6, "seam": 376, "sign": 1},
+    "L2-1605093": {"reports": 34, "ring": [1, -1, 1, -1, -1], "electric": [-1, -1, 1, 1, -1], "report": 2, "seam": 439, "sign": -1},
+    "L2-1606093": {"reports": 46, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, -1, 1, -1], "report": 2, "seam": 455, "sign": -1},
+    "L2-1607093": {"reports": 104, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, -1, 1, 1], "report": 2, "seam": 466, "sign": 1},
+    "L2-1608093": {"reports": 14, "ring": [1, -1, -1, 0, 1], "electric": [0, 0, 0, 0, 1], "report": 6, "seam": 368, "sign": -1},
+    "L2-1609093": {"reports": 362, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, 1, -1, 1], "report": 4, "seam": 441, "sign": 1},
+    "L2-1610093": {"reports": 46, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, -1, -1, -1], "report": 4, "seam": 259, "sign": -1},
+    "L2-1611093": {"reports": 25, "ring": [0, 0, 0, 0, -1], "electric": [0, 0, 0, 0, -1], "report": 18, "seam": 292, "sign": -1},
+    "L2-1612093": {"reports": 33, "ring": [-1, 1, -1, -1, -1], "electric": [1, -1, -1, -1, -1], "report": 2, "seam": 280, "sign": -1},
+    "L2-1613093": {"reports": 68, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 14, "seam": 446, "sign": -1},
+    "L2-1614093": {"reports": 44, "ring": [-1, -1, -1, -1, -1], "electric": [-1, 1, -1, 1, -1], "report": 8, "seam": 398, "sign": -1},
+    "L2-1615093": {"reports": 30, "ring": [-1, 1, -1, 0, 1], "electric": [-1, 1, -1, 0, 1], "report": 2, "seam": 241, "sign": 1},
+    "L2-1616093": {"reports": 13, "ring": [1, 1, 1, 0, 1], "electric": [1, -1, -1, 0, 1], "report": 4, "seam": 432, "sign": -1},
+    "L2-1617093": {"reports": 170, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, -1, -1, 1], "report": 2, "seam": 426, "sign": 1},
+    "L2-1618093": {"reports": 59, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, -1, -1], "report": 14, "seam": 406, "sign": -1},
+    "L2-1619093": {"reports": 62, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, 1, -1, -1], "report": 2, "seam": 295, "sign": -1},
+    "L2-1620093": {"reports": 36, "ring": [-1, -1, 1, -1, -1], "electric": [-1, -1, 1, -1, -1], "report": 2, "seam": 353, "sign": -1},
+    "L2-1621093": {"reports": 89, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, 1, -1, 1], "report": 4, "seam": 353, "sign": 1},
+    "L2-1622093": {"reports": 101, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, 1, 1, 1], "report": 4, "seam": 280, "sign": 1},
+    "L2-1623093": {"reports": 98, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 10, "seam": 468, "sign": -1},
+    "L2-1624093": {"reports": 84, "ring": [1, 1, -1, 1, 1], "electric": [1, 1, -1, -1, 1], "report": 2, "seam": 391, "sign": 1},
+    "L2-1625093": {"reports": 21, "ring": [-1, 1, -1, 0, 1], "electric": [1, 1, -1, 0, 1], "report": 2, "seam": 406, "sign": 1},
+    "L2-1626093": {"reports": 75, "ring": [1, 1, 1, 1, 1], "electric": [1, 1, 1, 1, 1], "report": 2, "seam": 429, "sign": 1},
+    "L2-1627093": {"reports": 580, "ring": [-1, -1, -1, 1, -1], "electric": [-1, -1, 1, 1, -1], "report": 4, "seam": 304, "sign": -1},
+    "L2-1628093": {"reports": 117, "ring": [-1, -1, -1, -1, -1], "electric": [-1, -1, 1, 1, -1], "report": 2, "seam": 331, "sign": -1},
+    "L2-1629093": {"reports": 41, "ring": [1, 1, 1, -1, 1], "electric": [-1, -1, 1, 1, 1], "report": 10, "seam": 289, "sign": 1},
+    "L2-1630093": {"reports": 38, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, -1, 1, -1], "report": 6, "seam": 265, "sign": -1},
+    "L2-1631093": {"reports": 38, "ring": [-1, -1, 1, 1, -1], "electric": [-1, -1, 1, -1, -1], "report": 2, "seam": 420, "sign": -1},
+    "L2-1632093": {"reports": 105, "ring": [1, 1, -1, -1, 1], "electric": [1, 1, -1, 1, 1], "report": 2, "seam": 466, "sign": 1},
+    "L2-1633093": {"reports": 72, "ring": [1, 1, 1, -1, 1], "electric": [1, 1, -1, -1, 1], "report": 6, "seam": 361, "sign": 1}
+  }
+}

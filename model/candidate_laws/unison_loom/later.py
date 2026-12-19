@@ -26,12 +26,12 @@ def candidates(mesh,loads):
             occupied.update(near[x]|near[y])
 
 
-def marked(info,tape):
+def splits(info,tape):
+    """Yield each tested choice when both visits are available."""
     mesh = reader.layout(info)
     codes = sphere._codes(info).reshape(mesh.n,-1,3).transpose(1,0,2).astype(int)
     col,side = endpoints(info)
     coin = (tape['lo']>tape['hi']).astype(int)
-    changed,accepted = 0,[]
     for t in range(1,len(codes)-1,2):
         for e in candidates(mesh,codes[t,:,0]//27):
             a,b = mesh.pair[e]
@@ -39,7 +39,6 @@ def marked(info,tape):
             origin = codes[t,a,i]
             if (origin//27+origin//9%3)%2!=1:
                 continue
-            changed += 1
             ok = True
             bit = int(coin[t,e])
             if origin//3%3-origin%3!=2*bit-1:
@@ -55,8 +54,15 @@ def marked(info,tape):
                     alt = u+v+d
                     if not 0<=u+d<=2 or alt//2+(alt%2)*winner!=code//3%3+d:
                         ok = False
-            if ok:
-                accepted.append([t,e,bit])
+            yield t,e,bit,ok
+
+
+def marked(info,tape):
+    changed,accepted = 0,[]
+    for t,e,bit,ok in splits(info,tape):
+        changed += 1
+        if ok:
+            accepted.append([t,e,bit])
     return changed,accepted
 
 

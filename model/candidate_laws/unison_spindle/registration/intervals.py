@@ -9,7 +9,7 @@ from scipy.stats import f
 from . import crossing, fresh, predict, split, station
 
 
-def spectral_cover(d, bits, angles, size=2048):
+def spectral_cover(d, bits, angles, size=2048, *, limit=crossing.LIMIT):
     """Bound the likelihood ratio on the full two-angle torus."""
     ref = predict.predict(d, angles)
     # Set the third angle to zero. A common dummy multiplicity groups equal ages.
@@ -29,7 +29,7 @@ def spectral_cover(d, bits, angles, size=2048):
     for j in range(2):
         lower -= r*np.abs(mesh(-1j*freq[:, j]*z))
     lower -= .5*r*r*curvature
-    cells = np.argwhere(lower <= crossing.LIMIT+1.e-6)
+    cells = np.argwhere(lower <= limit+1.e-6)
     if not len(cells):
         raise ArithmeticError('even the frozen pair failed')
     left = offset+2*r*cells.min(axis=0)-r
