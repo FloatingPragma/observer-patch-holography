@@ -316,3 +316,32 @@ separate risk of 0.001 across the same comparisons and all
 three wrong words. Check a reversal of the answer and a
 missing signal. Record the delay in reports to a decision.
 A decision time can vary with noise and pulse shape.
+
+## Can an independent meter time the two decisions?
+
+Use the first separate calibrated decisions under both
+field calculations. Read the interval between them at the
+same near and far groups of the fourteen settlements. Also
+read the interval between launches at the source. Keep a
+contact in a receiving group when both its corners belong
+to that group. Use the sending contact at the source.
+Check disjointness and retain all failures. The events
+are the detected marks in this experiment. They need no
+simultaneous starting signals.
+
+Take mean openings minus the preceding closings between
+the marks. Square the accumulated residual per contact
+and average over the contacts. This tests integrated
+variance even for varying rates within the interval.
+Also sum individual squares before averaging over contacts.
+That comparison tests a common variance per report in
+each interval. Compare all three pairs of instruments
+by the geometric mean of the fourteen duration ratios,
+allowing a separate common scale on each sphere. Invert
+the log chi-square error bound at risk 0.001 per ratio.
+
+Report the ratios of the label counts separately. Repeat
+the comparison at the standalone bookings. As a sensitivity
+control, halve the far interval at its midpoint, rounding
+down. An interpretation as a frequency shift also needs
+calibration of the source and station response delays.
