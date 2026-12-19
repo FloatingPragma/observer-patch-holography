@@ -44,14 +44,14 @@ def paths(mesh, pack, order=(0, 1, 2, 3)):
     return options, np.asarray(sorted(taken, key=taken.get))
 
 
-def starts(info):
+def starts(info, stop=24):
     """An exchange triggers a measurement. Earlier silent writes stayed put."""
     m = reader.layout(info)
     ask = launch_signal.mask(info)
     words = sphere._codes(info).reshape(m.n, -1, 3).astype(int)
     origins, ages = [], []
     elapsed = np.zeros(m.n, int)
-    for k in range(min(info['passes'], 24)):
+    for k in range(min(info['passes'], stop)):
         elapsed += 1
         owner = np.arange(m.n)
         for edges in m.visits:
@@ -71,8 +71,8 @@ def chance(d, theta):
     """One low angle per path of a reset hand. Also return its derivative."""
     a = d['age']
     theta = np.broadcast_to(theta, a.shape)
-    k = np.arange(25)
-    terms = d['poly'][:, :25]*np.exp(-1j*theta[:, None]*k)
+    k = np.arange(d['poly'].shape[1])
+    terms = d['poly']*np.exp(-1j*theta[:, None]*k)
     high = d['high']*np.exp(-1j*theta*RHO*a)
     amp = terms.sum(axis=1)+high
     deriv = -1j*((terms*k).sum(axis=1)+RHO*a*high)

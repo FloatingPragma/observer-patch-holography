@@ -367,3 +367,79 @@ assert_no_sorry tail
 assert_no_sorry diagonal
 assert_no_sorry reachable
 end Spindle.Launch
+
+namespace Spindle.Exchange
+
+/-- The relay epoch drops out of a round trip inequality. Only the
+order of reception and later transmission at the relay is needed. -/
+theorem budget {a b c d r : ℝ} (outward : r ≤ b-a)
+    (respond : b ≤ c) (inward : r ≤ d-c) : 2*r ≤ d-a := by
+  linarith
+
+noncomputable def ratio (b c : ℝ) : ℝ := (b+c)/(1+b*c)
+
+/-- Equal comoving distances for two direct rays emitted at different
+local dates. b is exp(-H times the emission gap), c the lag factor. -/
+theorem reciprocal {u v b c : ℝ} (hb : 0 < b) (hc : 0 < c)
+    (rays : u-v*c = b*(v-u*c)) :
+    u = ratio b c * v := by
+  unfold ratio
+  have h : 0 < 1+b*c := by positivity
+  field_simp
+  linarith
+
+theorem strict {b c d : ℝ} (p : 0 < b) (q : b < 1)
+    (u : 0 < c) (v : c < d) : ratio b c < ratio b d := by
+  have w : 0 < d := u.trans v
+  unfold ratio
+  rw [div_lt_div_iff₀ (by positivity) (by positivity)]
+  have h : 0 < (1-b)*(1+b)*(d-c) :=
+    mul_pos (mul_pos (by linarith) (by positivity)) (by linarith)
+  linarith
+
+/-- A triangle of three exchanges cannot close the inferred epoch ratios
+when the first two lags match and the third is at least as long. -/
+theorem cycle {a b c d : ℝ} (pa : 0 < a) (qa : a < 1)
+    (pb : 0 < b) (qb : b < 1) (pc : 0 < c) (qc : c < 1)
+    (pd : 0 < d) (le : d ≤ c) :
+    ratio a c * ratio b d < ratio (a*b) c := by
+  have m : ratio b d ≤ ratio b c := by
+    rcases le.eq_or_lt with rfl | h
+    · exact le_rfl
+    · exact (strict pb qb pd h).le
+  apply lt_of_le_of_lt (mul_le_mul_of_nonneg_left m
+    (show 0 ≤ ratio a c by unfold ratio; positivity))
+  unfold ratio
+  rw [div_mul_div_comm, div_lt_div_iff₀ (by positivity) (by positivity)]
+  have h : 0 < c*(1-a)*(1-b)*(1-c)*(1-a*b) := by
+    have h₁ : 0 < 1-a := by linarith
+    have h₂ : 0 < 1-b := by linarith
+    have h₃ : 0 < 1-c := by linarith
+    have h₄ : 0 < 1-a*b := by nlinarith
+    positivity
+  linarith
+
+assert_no_sorry budget
+assert_no_sorry reciprocal
+assert_no_sorry strict
+assert_no_sorry cycle
+end Spindle.Exchange
+
+namespace Spindle.Exchange
+
+/-- A static relay has low angle theta / cosh(s * theta), where
+s = 2 pi times its optical distance in periods divided by log 3.
+The bound holds even for an arbitrarily fast central hand. -/
+theorem relay_limit (theta s : ℝ) (pos : 0 < s) :
+    theta / Real.cosh (s * theta) ≤ 2 / (Real.exp 1 * s) := by
+  have h := Real.add_one_le_exp (s*theta-1)
+  have h' : s*theta ≤ Real.exp (s*theta) / Real.exp 1 := by
+    rw [← Real.exp_sub]
+    linarith
+  have h'' := (le_div_iff₀ (Real.exp_pos 1)).mp h'
+  rw [div_le_div_iff₀ (Real.cosh_pos _) (mul_pos (Real.exp_pos 1) pos),
+    Real.cosh_eq]
+  linarith [Real.exp_pos (-(s*theta))]
+
+assert_no_sorry relay_limit
+end Spindle.Exchange
