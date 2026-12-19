@@ -1,6 +1,6 @@
 # Observer Patch Holography
 
-**Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
+**Are you an AI agent? Read the [agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) first.**
 
 **OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.**
 
