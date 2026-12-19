@@ -5,7 +5,7 @@ import numpy as np
 import pytest
 
 from .. import clock, clock_trial as trial, law
-from . import calibrate, fresh, predict
+from . import calibrate, fresh, predict, replay, split
 
 
 def test_linear_decomposition_uses_only_one_label_ages():
@@ -36,6 +36,37 @@ def test_linear_decomposition_uses_only_one_label_ages():
     flipped = predict.score(data, tags[use], answers, rate, alt)
     assert result == flipped
     assert result['all']['count'] == result['vacancy']['count']+result['double']['count']
+    direct = replay.direct(info, tape, np.array([rate, alt]))
+    for i, a in enumerate((rate, alt)):
+        np.testing.assert_allclose(direct[:, i], predict.predict(data, a), atol=1.e-7, rtol=0.)
+
+
+def test_projected_torus_and_derivatives():
+    key = 'L2-7093'
+    entry = json.loads((law.HERE/'manifest.json').read_bytes())[key]
+    info, tape, h = trial.read(law.HERE, key, entry)
+    d, _ = calibrate.records(info, tape, h)
+    W = split.weights(d, (.74, .11))
+    np.testing.assert_allclose(np.linalg.norm(W, axis=1), 1., atol=1.e-12)
+    C = split.coefficients(d, W)
+    x, y = np.array([.1, 1., 1., 1., 5.]), np.array([.19, .23, .79, .84, 5.9])
+    val, dx, dy = split.evaluate(C, x, y)
+
+    def projected(a, b):
+        return W@(abs(clock.amplitude(d, a, b))**2)
+
+    for k, (a, b) in enumerate(zip(x, y, strict=True)):
+        np.testing.assert_allclose(val[:, k], projected(a, b), atol=1.e-11, rtol=0.)
+        u = (projected(a+1.e-6, b)-projected(a-1.e-6, b))/2.e-6
+        v = (projected(a, b+1.e-6)-projected(a, b-1.e-6))/2.e-6
+        np.testing.assert_allclose(dx[:, k], u, atol=1.e-7, rtol=0.)
+        np.testing.assert_allclose(dy[:, k], v, atol=1.e-7, rtol=0.)
+    # Give a cell an exact solution near a corner and check every subdivision.
+    C[:, 0, 0] -= projected(.001, 6.28)
+    for depth in range(1, split.DEPTH+1):
+        r = np.pi/2**depth
+        candidate = np.floor(np.array([[.001, 6.28]])/(2*r)).astype(int)
+        assert len(split.allowed(C, candidate, r, 0.)) == 1
 
 
 def test_fit_recovers_six_coefficients_without_unit_or_ratio_constraints():
