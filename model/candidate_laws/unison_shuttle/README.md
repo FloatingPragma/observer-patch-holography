@@ -26,6 +26,45 @@ are tests on actual deliveries.
 | Is there a 3+1D description with particles? | [A conserved current on localized paths](current/README.md) fits the flux changes in a supplied chart. The records also fit transport on the contact network. |
 | Does this establish gravity? | The [flux bound](current/README.md#what-would-require-gravity) and [optical bound](optics/README.md) have different physical premises. Neither set is complete. |
 
+### What one receiver can test beyond charge balance
+
+On [two ordinary L3 settlements](circulation/L3.md), observer 0
+distinguishes both signed currents. The forecasts of 5,220 and
+4,339 withheld hand signs respectively beat alternatives
+allowing a new relative phase on every exchange. Observer 1279
+reproduces both comparisons. Only the longer history distinguishes
+the calibrated phase turn from a one-write delay and resolves
+[opposite directions of magnetic response](circulation/MIXED.md).
+Surface transport still fits these readings.
+
+On both surveys the [average response on the smoothest
+15 graph modes](circulation/SMOOTH.md) is positive in
+every quarter. In the first three modes it weakens in
+every direction from the first to the last quarter. A
+single gain cannot explain it. The change has no independent
+calibration as a physical expansion.
+
+On [sixteen ordinary L1 settlements](circulation/SOURCES.md)
+the receiver at 0 can remove every charge gradient and test
+the remaining field against the actual signed moves. Thirteen
+histories resolve the current contribution. Five distinguish
+the positive and negative currents separately. Those same five
+reject a [vacuum wave prediction](circulation/BALL.md) for every
+constant step in a proposed three-dimensional filling.
+The [phase comparison](circulation/COMPACT.md) separates
+a magnetic turn from the intensity reading.
+
+On [separate conditional histories](circulation/README.md)
+a rotating group and a group reversing every second write
+make the same number of transfers and agree in position at
+the even cuts. Their terminal electric readings differ by a
+large amount. [Arbitrarily many rotations](circulation/GROWTH.md)
+exclude a common linear budget for the calibrated central
+cost on all histories. [Dilution by expansion](circulation/VOLUME.md)
+faces a further constraint if the recorded transfers are causal
+passages between fixed comoving stations. Neither the physical
+conversion nor a gravitational response is established.
+
 ### Two charges in one receiver's history
 
 [Receiver 0 on L1-910326](rest/ONE.md) uses its own sealed inbox.

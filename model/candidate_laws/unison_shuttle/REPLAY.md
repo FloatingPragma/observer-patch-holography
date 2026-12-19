@@ -19,7 +19,11 @@ Counts of executions are separate from counts of independent starts.
 | [Twins](twins/sample/manifest.json) | 32 | 2,372 | Sixteen neutral L1 starts with two futures each |
 | [Interference](fringe/sample/manifest.json) | 32 | 2,372 | Same neutral starts and continuations with extra detectors |
 | [Rests](rest/sample/manifest.json) | 32 | 1,970 | Fresh neutral starts, native instruments only |
-| **Total** | **228** | **18,569** | Includes Spindle comparisons and repeated starts |
+| [Circulation](circulation/sample/manifest.json) | 5 | 1,279 | One ordinary L1 continuation and four conditioned prefixes with ordinary tails |
+| [Source test](circulation/fresh/manifest.json) | 16 | 782 | Ordinary neutral L1 starts, no offer selection |
+| [Held sphere](circulation/level3/manifest.json) | 1 | 4,388 | Ordinary neutral L3 start, no offer selection |
+| [Fresh L3](circulation/level3_repeat/manifest.json) | 1 | 514 | Same three tests on a second neutral start |
+| **Total** | **251** | **25,532** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -28,8 +32,8 @@ comparison words, `pass.npz` with the instruments and `versions.npz`
 with the hand and journal commitments. The [reader](records.py)
 uses the saved files to check execution and deliver packets. It
 then works from each receiver's copy. Home numbers 0 and 319
-refer to L2. The L1 receivers are 0 and 79. A receiver has the shared survey at its
-seal. It had no advance knowledge of later writes during repair.
+refer to L2. The L1 receivers are 0 and 79. The L3 receivers
+are 0 and 1279. A receiver has the shared survey at its seal. It had no advance knowledge of later writes during repair.
 The conditional forecasts reconstruct earlier available inputs
 from that survey. The clock of each origin counts its own writes.
 
@@ -92,10 +96,20 @@ python -m "$s.rest.distance"
 python -m "$s.rest.overlap"
 python -m "$s.rest.one"
 python -m "$s.rest.views"
+python -m "$s.circulation.route"
+python -m "$s.circulation.read"
+python -m "$s.circulation.noise"
+python -m "$s.circulation.volume"
+python -m "$s.circulation.sources"
+python -m "$s.circulation.certificate"
+python -m "$s.circulation.induction"
+python -m "$s.circulation.wave"
+python -m "$s.circulation.gap"
+python -m "$s.circulation.compact"
 python -m pytest -q model/candidate_laws/unison_shuttle
 python -m "$s.exits.test_exits"
 python -m "$s.quiet.test_ambiguous"
-for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book fringe/Bound redshift/Depth comoving/Balance rest/Rest rest/Aperture rest/Expansion
+for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book fringe/Bound redshift/Depth comoving/Balance rest/Rest rest/Aperture rest/Expansion circulation/Growth circulation/Expansion circulation/Step circulation/Curvature
 do
   (cd Lean && lake env lean "../model/candidate_laws/unison_shuttle/$proof.lean")
 done
@@ -123,10 +137,55 @@ python -m "$s.twins.run" ../large-defect-collider "$work/twins"
 python -m "$s.fringe.run" ../large-defect-collider "$work/fringe"
 diff -qr -x receipts.json "$work/fringe" model/candidate_laws/unison_shuttle/fringe/sample
 python -m "$s.rest.run" ../large-defect-collider "$work/rest"
+python -m "$s.circulation.run" ../large-defect-collider "$work/circulation"
+python -m "$s.circulation.fresh" ../large-defect-collider "$work/fresh"
+diff -qr "$work/circulation" model/candidate_laws/unison_shuttle/circulation/sample
+diff -qr "$work/fresh" model/candidate_laws/unison_shuttle/circulation/fresh
 for panel in initial routes quiet pulse repeat twins rest
 do
   python -m "$s.records" "$work/$panel"
 done
+~~~
+
+The circulation readers print their results. To verify the five
+input tapes with the simulator from before the experiment, run
+`python -m model.candidate_laws.unison_shuttle.circulation.replay`
+in a checkout with Git object `e3e3f705a0`. The replay verifies
+the original source digest and supplies only the raw permutations.
+The [noise audit](circulation/noise.py) also uses the original
+random stream. These are implementation checks outside the
+receiver's evidence.
+
+## Repeat the held L3 reading
+
+The [L3 archive](circulation/level3/manifest.json) pins the
+three raw files by digest. Its 271 MiB detector file stays
+outside Git. Shared workspace copies for the two runs are under
+`../runs/shuttle-L3-717002` and `../runs/shuttle-L3-818010`.
+To regenerate both, use the same
+Collider checkout as above. The readers print JSON. The four
+audits compare against the stored reports using receiver 1279.
+
+~~~sh
+s=model.candidate_laws.unison_shuttle
+work=$(mktemp -d)
+python -m "$s.circulation.larger" ../large-defect-collider "$work/level3"
+python -m "$s.circulation.joint" "$work/level3"
+python -m "$s.circulation.hand" "$work/level3"
+python -m "$s.circulation.slope" "$work/level3"
+python -m "$s.circulation.neighbor" "$work/level3"
+python -m "$s.circulation.sign" "$work/level3"
+python -m "$s.circulation.both" "$work/level3"
+python -m "$s.circulation.power" "$work/level3"
+python -m "$s.circulation.mixed" "$work/level3"
+python -m "$s.circulation.audit_l3" "$work/level3"
+python -m "$s.circulation.audit_sign" "$work/level3"
+python -m "$s.circulation.replicate" ../large-defect-collider "$work/repeat3"
+python -m "$s.circulation.replicate" "$work/repeat3"
+python -m "$s.circulation.audit_repeat" "$work/repeat3"
+python -m "$s.circulation.duration" "$work/level3" "$work/repeat3"
+python -m "$s.circulation.smooth" "$work/level3" "$work/repeat3"
+python -m "$s.circulation.audit_smooth" "$work/level3" "$work/repeat3"
 ~~~
 
 The saved records use NumPy 2.3.5. Each manifest pins the file

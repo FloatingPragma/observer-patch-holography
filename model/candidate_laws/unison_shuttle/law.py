@@ -43,6 +43,7 @@ def simulate(
     meter_stream=None,
     continuation=None,
     probe=None,
+    offer_order=None,
 ):
     """Run to consent. Fixed and late are full replay controls."""
     rng = np.random.default_rng(seed)
@@ -97,7 +98,27 @@ def simulate(
         first = sphere._layers(order, peers, late)
         second = sphere._layers(order, peers, not late)
         writes.idx, writes.layers = ids, first
+        # Optional conditional sampling of independent offer pairs. Fix the
+        # sign before the draw. Only its order may change. A frozen tape can
+        # also supply the raw swap mask, without seeing the comparisons.
+        rank = None
+        if offer_order is not None:
+            if (
+                fixed
+                or polarity
+                or any(
+                    x is not None for x in (meter_stream, exchange, continuation, probe)
+                )
+            ):
+                raise ValueError("offer conditioning requires unmodified Shuttle")
+            rank = offer_order(len(journal), tuple(order), ids.copy(), loads.copy())
         errors = np.sqrt(2 / field.S) * rng.normal(size=(2, m))
+        if rank is not None:
+            mode, mask = rank
+            if mode not in ("sign", "swap") or mask.shape != (m,) or mask.dtype != bool:
+                raise ValueError("invalid offer permutation")
+            flip = mask if mode == "swap" else mask != (errors[0] > errors[1])
+            errors[:, flip] = errors[::-1, flip]
         fresh = meters is not None and len(journal) >= exchange[0]
         if fresh:
             # Keep the old contrast. Replace the independent common error
@@ -198,6 +219,7 @@ def settle(
     meter_stream=None,
     continuation=None,
     probe=None,
+    offer_order=None,
 ):
     """Use the Collider at every pass, sending both new orders and new slots."""
     with Popen(
@@ -226,6 +248,7 @@ def settle(
                 meter_stream=meter_stream,
                 continuation=continuation,
                 probe=probe,
+                offer_order=offer_order,
             )
         finally:
             proc.stdin.close()
