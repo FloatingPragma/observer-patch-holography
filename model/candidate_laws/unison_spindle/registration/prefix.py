@@ -138,12 +138,13 @@ def decode(times, pair, scores):
     return result
 
 
-def compare(pair, info, tape, ledger):
-    times, fields = forecasts(info, tape['lo'][0]-tape['hi'][0], pair, ledger)
-    second = alternate(info, tape['lo'][0]-tape['hi'][0], pair, ledger, times)
+def decode_both(pair, layout, initial, ledger, readings):
+    """Only the public layout, first contrasts, erased gains and loop readings."""
+    times, fields = forecasts(layout, initial, pair, ledger)
+    second = alternate(layout, initial, pair, ledger, times)
     answer, original, residuals = {}, {}, {}
-    for band, mask in groups(info, pair[2]).items():
-        y = tape['rate'][times][:, mask]
+    for band, mask in groups(layout, pair[2]).items():
+        y = readings[times][:, mask]
         panel = fields[:, :, mask]
         scores = increments(panel, y, second[:, :, mask])
         original[band] = {name:decode(times, pair, s)
@@ -151,15 +152,24 @@ def compare(pair, info, tape, ledger):
         answer[band] = {name:decode(times, pair, s)
                         for name, s in zip(READERS, scores, strict=True)}
         residuals[band] = ((panel-y)**2).sum(axis=(1, 2, 3))/3, y.size
+    return answer, original, residuals, len(times), float(abs(fields-second).max())
 
+
+def compare(pair, info, tape, ledger):
     u, t, e = pair
+    if not 0 < t < u or u+choice.LONG >= len(ledger):
+        raise ValueError('missing initial or final comparison')
+    layout = {key:info[key] for key in ('level', 'faces', 'neighbors', 'partners', 'ballots')}
+    initial = tape['lo'][0]-tape['hi'][0]
+    answer, original, residuals, size, error = decode_both(
+        pair, layout, initial, ledger, tape['rate'])
     truth = (tape['lo'][[t, u], e] > tape['hi'][[t, u], e]).astype(int)
     index = int(2*truth[0]+truth[1])
     tails = {}
     for name, (values, n) in residuals.items():
         tails[name] = float(2*min(chi2.cdf(values[index], n), chi2.sf(values[index], n)))
-    return dict(launch=[t+1, u+1, e], truth=[*truth.tolist(), index], union=len(times),
-                decisions=answer, residual_tail=tails, max_difference=float(abs(fields-second).max()),
+    return dict(launch=[t+1, u+1, e], truth=[*truth.tolist(), index], union=size,
+                decisions=answer, residual_tail=tails, max_difference=error,
                 original=original if original != answer else None)
 
 
