@@ -146,3 +146,17 @@ Compare two consecutive 24-label spans on the same settlements
 that reach label 48. Include only reset intervals wholly in
 each span. Treat each test at risk 0.001. Record the matched
 Loom control and any lack of timing information.
+
+## Can an electrical calibration transfer across these two windows?
+
+Use the same 88 complete histories and labels 1–24 and
+25–48 as for exchanged hands. Compare the electric kick on
+each window, including the last closing. At the ordinary
+kick use the three position and five direction comparisons
+of the [clock survey](../clock_drift/uniformity.py). Test
+them separately and together. Recompute the field projections
+with the opposite contact convention. Compare measured turn
+per kick between windows for all transfers and separately
+for retained charge. Use the same angle cover and individual
+risk 0.001. Keep the two rates free. Do not equate growth
+of the surveyed region with change in this ratio.

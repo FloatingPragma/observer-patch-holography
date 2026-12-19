@@ -154,6 +154,30 @@ The matched Loom score is zero in every group. On the Spindle
 charged group even the variable-rate test excludes departures
 from zero bounded everywhere by 0.1509 radians modulo a turn.
 
+## Does one electrical comparison work in both windows?
+
+On the 88 matched settlements use all 24 reports in each
+window. Include the first opening and last closing with
+variance 3. The other levels average two independent readings
+with variance 1.5 after averaging. Reverse every contact sign
+and check the same [calculation](transfer.py) from the upper
+homes' transactions.
+
+The [kick intervals](transfer.json) are 0.3309–0.3424 and
+0.3266–0.3423. At the specified kick of one third, test
+position and direction dependence with the [three-mode
+survey](../clock_drift/uniformity.py). The joint eight-component
+tests have tails 0.690 and 0.580. This probes only three position
+and five even direction components of this meter.
+
+Form the late divided by early ratio of triplet angle per kick.
+On the first turn the outer bound is 0.690–1.405 using all
+exchanges, or 0.154–4.310 using the hand on retained charges
+and the same entire field panel. Each bound uses four intervals
+at total risk at most 0.004. Both admit a stable relative rate.
+The [conversion to a geometric scale](../clock_drift/README.md)
+requires independent physical calibrations for both standards.
+
 ## 2b · What the turn can establish
 
 The pulse sequence makes a triplet rotation measurable without a
@@ -187,11 +211,12 @@ python -B -m "$p.hands" temp/native
 python -B -m "$p.terminal" temp/native
 python -B -m "$p.shared" temp/native
 python -B -m "$p.exchange" temp/native
+python -B -m "$p.transfer" temp/native
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison_spindle/registration
 lean model/candidate_laws/unison_spindle/registration/Projection.lean
 ~~~
 
-Compare the printed outputs with the six JSON files in that order,
+Compare the printed outputs with the seven JSON files in that order,
 starting with [calibration](calibration.json) and
 [transmissions](transmissions.json). The hand conversion uses
 the deposited transmission centroids. The small tests use the

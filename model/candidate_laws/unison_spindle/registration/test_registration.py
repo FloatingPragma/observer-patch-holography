@@ -10,7 +10,7 @@ from .. import clock, clock_trial as trial, law
 from ..clock_drift import instruments
 from ..clock_drift.test_drift import fixed_home
 from ..paired_signals import choice
-from . import meters, signals, bounds, hands, read
+from . import meters, signals, bounds, hands, read, transfer
 
 HERE = Path(__file__).parent
 
@@ -173,6 +173,22 @@ def test_deposited_calibration():
                 assert row['mean'][0] < lag < row['mean'][1]
                 assert row['gain'][0] < 1
                 assert row['gain'][1] is None or row['gain'][1] > 1
+
+
+def test_field_transfer_with_both_endpoint_errors():
+    key = 'L2-7093'
+    base = law.HERE
+    entry = json.loads((base/'manifest.json').read_bytes())[key]
+    info, tape, h = trial.read(base, key, entry)
+    sample = list(transfer.readings(info, tape, h))
+    for moments, (score, cov) in sample:
+        assert instruments.residual(moments, 1/3) == pytest.approx(score[0]/np.sqrt(cov[0, 0]))
+    data = json.loads((HERE/'transfer.json').read_bytes())
+    inp = json.loads((HERE/'exchange.json').read_bytes())['result']
+    for name, suffix in [('all', ''), ('charged', '_charged')]:
+        r = transfer.ratios(inp, data['kicks'], suffix)
+        np.testing.assert_allclose(r['ratio'], data[name]['ratio'], rtol=1.e-10)
+        assert r['ratio'][0] < 1 < r['ratio'][1]
 
 
 def test_archived_choice_and_centroid_controls():
