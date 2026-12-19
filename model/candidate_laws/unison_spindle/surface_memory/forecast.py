@@ -79,6 +79,7 @@ class Forecast:
     direct: np.ndarray
     reversed_p: np.ndarray
     held: np.ndarray
+    electric: np.ndarray
 
 
 def trajectory(k, u, r, x, p, drive):
@@ -120,4 +121,4 @@ def predict(data):
     blank = np.zeros(CUT-1)
     return Forecast(b, st, q, r, period, long, lag,
                     trajectory(k, u, r, x, p, blank),
-                    trajectory(k, u, r, x, -p, blank), u*x)
+                    trajectory(k, u, r, x, -p, blank), u*x, p)
