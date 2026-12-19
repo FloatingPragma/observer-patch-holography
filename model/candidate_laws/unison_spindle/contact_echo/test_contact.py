@@ -1,6 +1,6 @@
 """On checked-in deliveries, challenge the choices, the clocks and the forecast cut."""
 
-from dataclasses import replace
+from dataclasses import asdict, replace
 import json
 
 import numpy as np
@@ -8,11 +8,10 @@ import pytest
 
 from ...unison_loom import balance, law as loom
 from .. import clock, clock_trial as trial, law
-from . import audit, meters, opening, rates, routes, timing
+from . import audit, joint, meters, opening, pair_check, rates, routes, timing
 
 
 def test_either_station_can_run_arbitrarily():
-    from . import joint
     p = np.array([.92, .1, .95, .95])
     q = np.array([.2, .8, .15, .16])
     design = joint.design(np.array([0, 0, 1, 1]), p, q, 2)
@@ -38,8 +37,9 @@ def test_two_launches_one_exact_reception():
         answer = shared_arrival.resolve(base)
         assert answer['markers'] == [((127, 1, 16), (186, 11, 12)),
                                      ((127, 4, 16), (186, 11, 12))]
-        assert answer['meetings'] == 17
-        assert answer['assignments'] == [[0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 0, 0]]
+        assert answer['meetings'] == [17, 23]
+        assert answer['assignments'] == (
+            [[0, 1, 2, 1]]*4 + [[1, 1, 2, 1]]*2 + [[1, 0, 1, 1], [1, 0, 1, 0]])
 
 
 def records(base):
@@ -98,11 +98,18 @@ def test_local_clock_cuts(archive):
     assert np.any(data['age'] > data['exposure'])
     assert data['span'][:, :, 1].sum() == data['exposure'].sum()
     assert data['span'][0, :, 0].tolist() == [23, 1]
-    bits = timing.answers(data, h, records(loom.HERE)[2])
-    np.testing.assert_array_equal(timing.answers(data, -h, -records(loom.HERE)[2]), ~bits)
+    other = records(loom.HERE)[2]
+    bits = timing.answers(data, h, other)
+    np.testing.assert_array_equal(timing.answers(data, -h, -other), ~bits)
     stats = rates.compare(dict(**data, bits=bits), data['selected'] % 2 == 0)
     assert stats['spindle']['informative_delay'] > 0
     assert stats['loom']['informative_delay'] == 0
+    counts, logs = pair_check.check(info, tape, h, other,
+                                    [asdict(r) for r in trips], learned)
+    np.testing.assert_array_equal(counts[:, :2], data['span'][:, :, :2].sum(axis=0))
+    for k, (tables, use, j) in joint.predictions(data).items():
+        np.testing.assert_allclose(joint.score(tables, bits[use, j])[:, 1], logs[k],
+                                   atol=1.e-7, rtol=0.)
     for j, arm in enumerate(('spindle', 'loom')):
         use = data['selected'] % 2 == 0
         ref = rates.logged(data['forecast'][use, j], bits[use, j]).sum()

@@ -1,4 +1,4 @@
-"""An archived two-input example. Only the original allocation was observed."""
+"""Three gated comparisons. Only the original allocation was observed."""
 
 from itertools import product
 import json
@@ -14,12 +14,12 @@ KEY = 'L2-7093'
 SOURCE, STATION, CONTACT = 127, 186, 458
 
 
-def assignments(circuit, words, flips, gate, stop):
-    """Four complete transfer lists. Change no other decision."""
+def assignments(circuit, words, flips, gate, relay, stop):
+    """Eight complete transfer lists through reunion. Change no other decision."""
     out = {}
-    for pair in product((0, 1), repeat=2):
+    for choices in product((0, 1), repeat=3):
         bits = flips.copy()
-        bits[[0, 3], gate] = pair
+        bits[[0, 3, 12], [gate, gate, relay]] = choices
         for layers in circuit.orders:
             loads = words[:, 0, 0]//27
             history = []
@@ -30,10 +30,10 @@ def assignments(circuit, words, flips, gate, stop):
                     raise ValueError('changed termination')
             np.testing.assert_array_equal(loads, words[:, stop, 2]//3 % 3)
             new = np.stack(history, axis=1)
-            if pair in out:
-                np.testing.assert_array_equal(out[pair], new)
-            out[pair] = new
-    np.testing.assert_array_equal(out[1, 1], words[:, :stop+1])
+            if choices in out:
+                np.testing.assert_array_equal(out[choices], new)
+            out[choices] = new
+    np.testing.assert_array_equal(out[1, 1, 1], words[:, :stop+1])
     return out
 
 
@@ -58,17 +58,28 @@ def resolve(base):
             and first.path[first.path.index((first.receive, 257, STATION)):] ==
             second.path[second.path.index((second.receive, 257, STATION)):]):
         raise ValueError('different arrivals')
-    table = assignments(c, words, bits, gate, first.matched)
+    relay, = np.flatnonzero(c.index == 120)
+    if c.order[relay] != (STATION, 257) or not bits[12, relay]:
+        raise ValueError('different relay comparison')
+    codes = words[c.ends[0], :, c.slots[0]].T.tolist()
+    stop, paths = c.trace(codes, bits.tolist(), 12, int(relay))
+    expected = [(12, 257), (13, 259), (14, 258), (14, 121), (15, 126), (16, SOURCE)]
+    if paths[1][:len(expected)] != expected or stop != 23:
+        raise ValueError('different return from the relay')
+    table = assignments(c, words, bits, gate, relay, stop)
     # First digit records the incoming load and second digit its peer.
     slot = info['partners'][SOURCE].index(124)
+    send = info['partners'][STATION].index(257)
     rows = []
     for v in table.values():
         u = int(v[SOURCE, 3, slot])
+        r = int(v[STATION, 12, send])
         rows.append([u//27+u//9 % 3,
                      int(v[STATION, first.receive, 2])//3 % 3,
+                     r//27+r//9 % 3,
                      int(v[SOURCE, first.back, 2])//3 % 3])
     return dict(manifest=booking.digest(path), markers=[r.markers() for r in trips],
-                meetings=first.matched, assignments=rows)
+                meetings=[first.matched, stop], assignments=rows)
 
 
 if __name__ == '__main__':

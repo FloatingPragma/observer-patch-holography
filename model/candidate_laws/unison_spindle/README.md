@@ -1,5 +1,12 @@
 # Unison Spindle
 
+**Can a home and relay both read a clock during a return?**
+On 768 settled Level 2 spheres the [contact comparison](contact_echo/README.md)
+requires a response at both ends on at least 60 of 3,278 selected
+trips under the calibrated hand model. The same test permits a
+deferred turn at one end on every trip. Two departures can also
+affect the same arrival, so the response alone gives no range.
+
 **Can home 319 measure its distance to home 0?** We fitted the
 other fourteen pairs among six homes and withheld the return at
 both ends. One sphere gives evidence of a response through the
