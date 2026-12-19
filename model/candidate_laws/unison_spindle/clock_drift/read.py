@@ -33,24 +33,36 @@ def survey(info, receipts):
     return rows
 
 
-def read(name):
-    base = trial.ROOTS[name]/'clock_replica'
-    if booking.digest(base/'manifest.json') != MANIFEST[name]:
+def read(name, fresh=None):
+    base = trial.ROOTS[name]/'clock_replica' if fresh is None else fresh/name
+    digest = booking.digest(base/'manifest.json')
+    if fresh is None and digest != MANIFEST[name]:
         raise ValueError('different clock archive')
     book = json.loads((base/'manifest.json').read_bytes())
+    keys = [f'L2-{s}' for s in (booking.SEEDS if fresh is None else range(122093, 138093, 1000))]
+    if set(book) != set(keys):
+        raise ValueError('incomplete paired comparison')
     records = []
     survey_rows = []
     inboxes = []
-    for seed in booking.SEEDS:
-        key = f'L2-{seed}'
+    accepted = []
+    for key in keys:
+        log = json.loads((base/'records'/key/'home.json').read_bytes())
+        if log['level'] != 2 or key != f"L2-{log['seed']}":
+            raise ValueError('wrong paired preparation')
         info, tape, signs = trial.read(base, key, book[key])
+        if info['passes'] < 31:
+            continue
+        accepted.append(key)
         d, coeff, sky = meter.records(info, tape, signs, spatial=True)
         records.append((d, coeff))
         survey_rows.append(sky)
         inboxes.append(survey(info, book[key]['receipts']))
+    if not inboxes:
+        raise ValueError('no complete windows')
     if any(v != inboxes[0] for v in inboxes):
         raise ValueError('different delivery profiles')
-    return records, inboxes[0], uniformity.summarize(survey_rows)
+    return records, inboxes[0], uniformity.summarize(survey_rows), digest, accepted
 
 
 def hull(parts):
@@ -92,23 +104,25 @@ def compare(records, spindle):
     return dict(windows=rows, **differences(rows))
 
 
-def report():
-    spindle, inbox, sky = read('spindle')
-    loom, other, control = read('loom')
-    if inbox != other or sky != control:
+def report(fresh=None):
+    spindle, inbox, sky, a_digest, active = read('spindle', fresh)
+    loom, other, control, b_digest, matched = read('loom', fresh)
+    if inbox != other or sky != control or active != matched:
         raise ValueError('different receiving clocks')
     for (a, x), (b, y) in zip(spindle, loom, strict=True):
         np.testing.assert_array_equal(x, y)
         for k in ('age', 'receiver', 'write', 'stay'):
             np.testing.assert_array_equal(a[k], b[k])
-    return dict(manifests=MANIFEST, received=inbox, uniformity=sky,
+    return dict(manifests=dict(spindle=a_digest, loom=b_digest), received=inbox, uniformity=sky,
+                included=active,
                 spindle=compare(spindle, True), loom=compare(loom, False))
 
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--fresh', type=Path)
     args = parser.parse_args()
-    result = report()
+    result = report(args.fresh)
     args.output.write_bytes((json.dumps(result, indent=2, allow_nan=False)+'\n').encode())
     print(result)

@@ -15,6 +15,9 @@ It leaves a choice of elapsed times and geometries. The final
 law has not been found.
 
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
+· [Clock drift without an expansion law](clock_drift/README.md)
+· [What a late Loom owner can recover](clock_drift/LATE_SIGNS.md)
+· [Electric feedback as a separate experiment](electric_response/README.md)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
 · [Can one write carry both reports?](SPACING.md) · [A de Sitter sky](SHELL.md)

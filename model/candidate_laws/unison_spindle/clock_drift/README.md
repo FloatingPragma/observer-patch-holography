@@ -11,6 +11,12 @@ calibration and a measurement of what the field interval times.
 · [Spatial checks](uniformity.py) · [Independent replay](test_drift.py)
 · [Finite calibration argument](ClockDrift.lean)
 
+**[Late signs from the owners](LATE_SIGNS.md).** A separate comparison
+uses the local sign at sealing. On the new preparations it resolves
+turns in all three windows without reconstructing the moving links.
+The [paired repeat](comparison_fresh.json) narrows the allowed
+Spindle ratio to 0.7718–1.2851. Its acceleration bounds still span zero.
+
 ## 2a · What the receivers get
 
 Use the [eight paired settlements](../CLOCK_TRIAL.md) L2-106093 through
