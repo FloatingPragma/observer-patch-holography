@@ -13,6 +13,25 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Does a return measure a distance?
+
+[Observer 397](one_write/LARGE.md) detects a changed remote
+offer in a specified slot on a fresh L3 sphere. An interior
+shortcut in a [flat ball](one_write/GEOMETRY.md) still takes
+at least 3.789 writes at the proposed gauge scale. The observed
+return takes at most two. In a [follow-up](one_write/FORK.md)
+a shorter path gives the same record on arrival. The
+[smaller spheres](one_write/ORDINARY.md) and
+[controlled circuits](one_write/README.md) give other tests
+of this reading.
+
+[Two field responses](field_front/README.md) constrain
+instrument timing. [Five receivers](receipt_ring/README.md)
+bound the extra time in packet delivery. A
+[directional question](angular_ruler/README.md) reproduces
+a sign law of the spacetime paper. None establishes the
+physical distance between contacts.
+
 ## Can a clock report identify what arrived?
 
 [Two released hands](paired_clock/README.md) distinguish leg

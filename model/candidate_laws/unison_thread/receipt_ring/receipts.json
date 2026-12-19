@@ -1,0 +1,768 @@
+{
+ "manifests": [
+  "e204b540077cc5fcde3b0b7d413629b0679870eafd8d1555c16c2bc9acc1c143",
+  "a43a5c39892a747c0cdf0079d9edf3613fa51e3f72f2bff7c34fe5cc813839fa"
+ ],
+ "panels": {
+  "L2-pp": {
+   "stop": 72,
+   "active_sha256": "5d34f30f0520d6ce61e4b2d9b3876762a19ea4c646c8c2e8fb9b16dc8b6ce5c9",
+   "homes": [
+    0,
+    16,
+    32,
+    48,
+    64
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      72,
+      73,
+      74,
+      74,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "6c09677c00a3c3087d96233750093bdb8a1ffa1f274235035f8ce0dec3ebcbdb",
+     "private_seal_sign": -1,
+     "local_root": "4acf643c8f0c16c227602de648e08dbc316cd6a245a594c060f66a2c7e2c1144"
+    },
+    {
+     "receiver": 16,
+     "arrivals": [
+      73,
+      72,
+      73,
+      74,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "9bbdd71ee2accfa426d93cb2d22a1542cf07099beadb7dfb3b561d52d2a13448",
+     "private_seal_sign": -1,
+     "local_root": "7b518c6a2bc3366cc229ba4dd79048e586ac02d9a00fa03956976009c2785921"
+    },
+    {
+     "receiver": 32,
+     "arrivals": [
+      74,
+      73,
+      72,
+      73,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "72c33a3e7def4acc43166e683705fb479079713b2e8fa46d19163dcf50fa56d3",
+     "private_seal_sign": 1,
+     "local_root": "c068d5543b408fbf86164a72bde4a5bd8cb415ac1121954f2e4a4c28a38e4a7c"
+    },
+    {
+     "receiver": 48,
+     "arrivals": [
+      74,
+      74,
+      73,
+      72,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "3ed8f48f91e1a6cd0f5ef5e81652939641d23e565851aaf1f692bf0371f774ca",
+     "private_seal_sign": -1,
+     "local_root": "ae353863cee4c2d12a1ffab8836743b6d12da0d8307fefff7798ef7787875866"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      73,
+      74,
+      74,
+      73,
+      72
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "9f4b3e0da4786eb67565cd68225fed147cbba36f57d626f231d2a6e7f791bf25",
+     "private_seal_sign": 1,
+     "local_root": "5425761f110304084f9ad7950175bb1a9887e67bfc7d1ec88812264f44bb28cd"
+    }
+   ],
+   "controlled": [
+    {
+     "transfers": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "full_launch_at_2": 4,
+     "full_reply_at_0": 6,
+     "intervening_contacts_at_3": [
+      1,
+      4
+     ]
+    },
+    {
+     "transfers": [
+      6,
+      7,
+      10,
+      11
+     ],
+     "full_launch_at_2": 8,
+     "full_reply_at_0": 12,
+     "intervening_contacts_at_3": [
+      2,
+      3
+     ]
+    },
+    {
+     "transfers": [
+      12,
+      13,
+      18,
+      19
+     ],
+     "full_launch_at_2": 14,
+     "full_reply_at_0": 20,
+     "intervening_contacts_at_3": [
+      2,
+      2
+     ]
+    },
+    {
+     "transfers": [
+      20,
+      21,
+      29,
+      30
+     ],
+     "full_launch_at_2": 22,
+     "full_reply_at_0": 31,
+     "intervening_contacts_at_3": [
+      2,
+      4
+     ]
+    },
+    {
+     "transfers": [
+      31,
+      33,
+      34,
+      36
+     ],
+     "full_launch_at_2": 33,
+     "full_reply_at_0": 36,
+     "intervening_contacts_at_3": [
+      5,
+      5
+     ]
+    },
+    {
+     "transfers": [
+      37,
+      39,
+      42,
+      44
+     ],
+     "full_launch_at_2": 39,
+     "full_reply_at_0": 44,
+     "intervening_contacts_at_3": [
+      4,
+      6
+     ]
+    },
+    {
+     "transfers": [
+      45,
+      47,
+      52,
+      54
+     ],
+     "full_launch_at_2": 47,
+     "full_reply_at_0": 54,
+     "intervening_contacts_at_3": [
+      5,
+      7
+     ]
+    },
+    {
+     "transfers": [
+      55,
+      57,
+      65,
+      67
+     ],
+     "full_launch_at_2": 57,
+     "full_reply_at_0": 67,
+     "intervening_contacts_at_3": [
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  "L2-pm": {
+   "stop": 72,
+   "active_sha256": "70acbffc8bcb5671964bfa4bfca7d99f79d5834a780269f9174c0cd6dd88951c",
+   "homes": [
+    0,
+    16,
+    32,
+    48,
+    64
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      72,
+      73,
+      74,
+      74,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "fa7d6b681f2ba8f5faf25e44c8698a94711a9b4ade584873a3145fbd807a38b7",
+     "private_seal_sign": -1,
+     "local_root": "912e5596640c309817ead6c4bc435f07effe75180b935dcb014a7aeb13d4e6c3"
+    },
+    {
+     "receiver": 16,
+     "arrivals": [
+      73,
+      72,
+      73,
+      74,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "cc86d7fec7809a03e1ab55e032e6a774c33dda129e2b38118695d7b6f138ad1e",
+     "private_seal_sign": -1,
+     "local_root": "75f8ba7b0ed6f2c35832a8143a0ada8d1ae30dcd6f1cbecf95642d60d1127fe2"
+    },
+    {
+     "receiver": 32,
+     "arrivals": [
+      74,
+      73,
+      72,
+      73,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "934125af9adbc658dc794e515706689684a3f9ca2e25643ef481db4b4e2b13b9",
+     "private_seal_sign": 1,
+     "local_root": "1b89e4510918647bee91cf7607fb14ef9182fc360a8c3e73c5d6ffdf11878b96"
+    },
+    {
+     "receiver": 48,
+     "arrivals": [
+      74,
+      74,
+      73,
+      72,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "3a4c9ed048f54a463dc91b64ce4526bb727cbf29e618b97d05567c942ea97645",
+     "private_seal_sign": -1,
+     "local_root": "204a69e77a72a672b89c2abc2342ca4925ecf7ba38956fb1075b9feafe9daac6"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      73,
+      74,
+      74,
+      73,
+      72
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "4b9f4001eee14f3a7e6fd749c3141b281271791a23e5fdead1c2117c60f5de4f",
+     "private_seal_sign": 1,
+     "local_root": "4a3a99439e0057bc36d52dc9796108dd47315d23f480ca5a5127966b605f9359"
+    }
+   ],
+   "controlled": []
+  },
+  "L3-pp": {
+   "stop": 70,
+   "active_sha256": "23bce38a77bc3c550201fb238519d46d9bd30bffc7b773d01eee154b82cccb6e",
+   "homes": [
+    0,
+    64,
+    128,
+    192,
+    256
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      70,
+      71,
+      72,
+      72,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "4ba656899367308144f72b57cae47588e1ceeb045fcb14603bd4d9d1dd18a97d",
+     "private_seal_sign": -1,
+     "local_root": "2f0995e5a339bcfcc96d3c655e340874971eb3757c907ad3ce5a4e29c637e724"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      71,
+      70,
+      71,
+      72,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "d9766e86c1dca44a256d8d8add4909fd109c590e0b64b21468cad8fa2d9245a1",
+     "private_seal_sign": -1,
+     "local_root": "ae64c0b95eea3c68777ae9386f0eaa031ab5a491fe22e37fc08ff99a06f829ac"
+    },
+    {
+     "receiver": 128,
+     "arrivals": [
+      72,
+      71,
+      70,
+      71,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "e754e5b30cc5d7b6d2672c02806c07aa4f004b9a97d4f0f5eacdf7cf7121cf46",
+     "private_seal_sign": -1,
+     "local_root": "dcb9c4c3a3bc14567a9375875969180804c5bc153ec0252f48cc46749fa18a07"
+    },
+    {
+     "receiver": 192,
+     "arrivals": [
+      72,
+      72,
+      71,
+      70,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "e409c8c67729bc51ac6d2c1126ce3e5a9de1828da3876ad53619f2f2650126dd",
+     "private_seal_sign": -1,
+     "local_root": "6ec446fd210e417474a75a9d678ab31f6dd924d97bcf89ea9f733f998e3fc73f"
+    },
+    {
+     "receiver": 256,
+     "arrivals": [
+      71,
+      72,
+      72,
+      71,
+      70
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "4528dc1403fb2dbd028debdec8ae73112e27aff32767f6415ac27cdb7fbccd56",
+     "private_seal_sign": 1,
+     "local_root": "2213c624e6c17fff4eca30194782c8193bd9b09d3e90a82aa0075a916d15c925"
+    }
+   ],
+   "controlled": [
+    {
+     "transfers": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "full_launch_at_2": 4,
+     "full_reply_at_0": 6,
+     "intervening_contacts_at_3": [
+      2,
+      3
+     ]
+    },
+    {
+     "transfers": [
+      6,
+      7,
+      10,
+      11
+     ],
+     "full_launch_at_2": 8,
+     "full_reply_at_0": 12,
+     "intervening_contacts_at_3": [
+      4,
+      2
+     ]
+    },
+    {
+     "transfers": [
+      12,
+      13,
+      18,
+      19
+     ],
+     "full_launch_at_2": 14,
+     "full_reply_at_0": 20,
+     "intervening_contacts_at_3": [
+      0,
+      0
+     ]
+    },
+    {
+     "transfers": [
+      20,
+      21,
+      29,
+      30
+     ],
+     "full_launch_at_2": 22,
+     "full_reply_at_0": 31,
+     "intervening_contacts_at_3": [
+      4,
+      0
+     ]
+    },
+    {
+     "transfers": [
+      31,
+      33,
+      34,
+      36
+     ],
+     "full_launch_at_2": 33,
+     "full_reply_at_0": 36,
+     "intervening_contacts_at_3": [
+      7,
+      6
+     ]
+    },
+    {
+     "transfers": [
+      37,
+      39,
+      42,
+      44
+     ],
+     "full_launch_at_2": 39,
+     "full_reply_at_0": 44,
+     "intervening_contacts_at_3": [
+      4,
+      5
+     ]
+    },
+    {
+     "transfers": [
+      45,
+      47,
+      52,
+      54
+     ],
+     "full_launch_at_2": 47,
+     "full_reply_at_0": 54,
+     "intervening_contacts_at_3": [
+      5,
+      5
+     ]
+    },
+    {
+     "transfers": [
+      55,
+      57,
+      65,
+      67
+     ],
+     "full_launch_at_2": 57,
+     "full_reply_at_0": 67,
+     "intervening_contacts_at_3": [
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  "L3-pm": {
+   "stop": 70,
+   "active_sha256": "d765db251748efffc042b204546669fe966eeaeb91e04e485aaf3b5d7c1b220f",
+   "homes": [
+    0,
+    64,
+    128,
+    192,
+    256
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      70,
+      71,
+      72,
+      72,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "52ef24964f1d57a6aec122ae2c6571e2a19f9257bec76ea86ac02e83de976ca1",
+     "private_seal_sign": -1,
+     "local_root": "5e7c157130374614adef2d78227c2c94e6aa190a1d6f10c7a19a07d3e8d887c6"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      71,
+      70,
+      71,
+      72,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "9fcdd5fbd4612257a40a1ba7cd8cd0c47fcc753e45775702af9e64bbb485fe4b",
+     "private_seal_sign": -1,
+     "local_root": "033af7bbafdc9c7f2d2ef3597f08180a6e3151973037ddb2ade9a2f71ad558f5"
+    },
+    {
+     "receiver": 128,
+     "arrivals": [
+      72,
+      71,
+      70,
+      71,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "d30fa786520d6c335c2717ec126cdd6c4c1b5651863f3c385646933956df942a",
+     "private_seal_sign": -1,
+     "local_root": "c0127887882c26e0eeaf774c6c03ddaa41e39023ca1959baed40b12ff2a7d388"
+    },
+    {
+     "receiver": 192,
+     "arrivals": [
+      72,
+      72,
+      71,
+      70,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "54cc2d97d99757d528765b406cc2c5a76c6bb3ae5f38fcdd4858ae85f331ffa4",
+     "private_seal_sign": -1,
+     "local_root": "3f308f3cfbf4846c43e6fb7755e3fd57b8d59967affa857044b7f7e03db365a9"
+    },
+    {
+     "receiver": 256,
+     "arrivals": [
+      71,
+      72,
+      72,
+      71,
+      70
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "aaf3150169b66d1b2da60fa471857c69bc1349df0bcfab54623f151d862577bd",
+     "private_seal_sign": 1,
+     "local_root": "0c6dc32ec389cdb57727912770aface6279375f42f550b459d8e30616598d5e8"
+    }
+   ],
+   "controlled": []
+  },
+  "L2-blank": {
+   "stop": 72,
+   "active_sha256": "8a3c14d9c9dcdf7c30342bc60ee8dea4de8a61096791a1d1f10c5b6e36073025",
+   "homes": [
+    0,
+    16,
+    32,
+    48,
+    64
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      72,
+      73,
+      74,
+      74,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "1994d4835da86df3516ab8dad6618a15f0395e7261860df6cfdc4b19f1f19253",
+     "private_seal_sign": -1,
+     "local_root": "64828877c514c3c18e823c04dbc1b8631b12999ac4f8f1fdca03d2fa8b574a12"
+    },
+    {
+     "receiver": 16,
+     "arrivals": [
+      73,
+      72,
+      73,
+      74,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "7ed0b38209d27a847d2c85b12d6739d992c70f249e8af7d14dfcee1b001711ac",
+     "private_seal_sign": -1,
+     "local_root": "59126423d84313f726b0fb3a1a7b642ca12fbe67e254a91006dda4484ce19cf8"
+    },
+    {
+     "receiver": 32,
+     "arrivals": [
+      74,
+      73,
+      72,
+      73,
+      74
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "2cc81fc3ee5c9fae9facd757d0f9eb80912a62a1cd859d4a470c72501bf23c25",
+     "private_seal_sign": -1,
+     "local_root": "3f77a793cf2b243131ac2b741a6dd69aaaf70a7ee8b96364cf99b96d44ea42b1"
+    },
+    {
+     "receiver": 48,
+     "arrivals": [
+      74,
+      74,
+      73,
+      72,
+      73
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "9318ac5392ce21be78823ed16f5f56e557a142d8440d872c0a4eb9387d5cba66",
+     "private_seal_sign": -1,
+     "local_root": "e13db375919d4f947acae6d78d7b918b107f6b435be62c4180d1255c5bdf8143"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      73,
+      74,
+      74,
+      73,
+      72
+     ],
+     "last": 95,
+     "seal": 96,
+     "origin_root": "de10a60cc96a4d9ec9e2e28ba7fe4a0bac8b75f66dd6b6b2e0b0b420c0c4ebc4",
+     "private_seal_sign": -1,
+     "local_root": "a773d7dfc3477bab39edc8575250c916688dda0ca4deb8514146eb4b0fec47b3"
+    }
+   ],
+   "controlled": []
+  },
+  "L3-blank": {
+   "stop": 70,
+   "active_sha256": "e7bc8e782c143e7136bf3f1cfecaf67dc6b9efd6beeb88809eaf0c4b3460567a",
+   "homes": [
+    0,
+    64,
+    128,
+    192,
+    256
+   ],
+   "receipts": [
+    {
+     "receiver": 0,
+     "arrivals": [
+      70,
+      71,
+      72,
+      72,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "461458250296b2ce3c4dc852c8615c14f7260b5749aded2b3a8e07da98fd4fcd",
+     "private_seal_sign": -1,
+     "local_root": "1d8e975130613cf758b724ff197c0f5a668bbf6c80009571df25e47a33de3714"
+    },
+    {
+     "receiver": 64,
+     "arrivals": [
+      71,
+      70,
+      71,
+      72,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "609a200d60da62113873d638ce0bc5738223f31813942872c502e52408d740cd",
+     "private_seal_sign": -1,
+     "local_root": "9116c66c897859b290b0be71a726743561e288a6267b82b5585c25598fa38544"
+    },
+    {
+     "receiver": 128,
+     "arrivals": [
+      72,
+      71,
+      70,
+      71,
+      72
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "0683e1fc7309a3637dbc6cf279f3bcd4977e1ec025b72a080550a67228769ffc",
+     "private_seal_sign": -1,
+     "local_root": "d0a9931a6d7fb118b1df842dcd3c05e6807705b07d2985bf511ab66f831fabb0"
+    },
+    {
+     "receiver": 192,
+     "arrivals": [
+      72,
+      72,
+      71,
+      70,
+      71
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "c5842e4bd73aee7ae61118522c4f8dba35ddbe31edbd1db6e662021841fe2331",
+     "private_seal_sign": -1,
+     "local_root": "93845325f56302b759778b41af3f02edcec4890bfe03f3afbc2fb1b729093bd4"
+    },
+    {
+     "receiver": 256,
+     "arrivals": [
+      71,
+      72,
+      72,
+      71,
+      70
+     ],
+     "last": 117,
+     "seal": 118,
+     "origin_root": "e4b955b4c1b598a0432922fdf76d25cf12bf0fc54293746b08c43d0e398cca94",
+     "private_seal_sign": -1,
+     "local_root": "ac5066f63451144e798f37bb0643eb88a28f21f8484fd7654efcfd3cface763c"
+    }
+   ],
+   "controlled": []
+  }
+ }
+}

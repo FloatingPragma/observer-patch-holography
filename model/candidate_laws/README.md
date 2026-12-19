@@ -58,6 +58,13 @@ alone can misidentify that arrival.
 gives 5/64 in a specified laboratory mixture. [Two ordinary returns](unison_thread/transverse_area/README.md)
 constrain delay but leave the physical range open.
 
+On a [new random L3 sphere](unison_thread/one_write/LARGE.md),
+397 sees a return within two writes. A proposed round placement
+needs at least 3.789. Reversing the offer at 440 removes the
+arrival as predicted. A [shorter path](unison_thread/one_write/FORK.md)
+can give 397 the same record at return. This constrains the
+placement of the contacts. Physical distance remains open.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

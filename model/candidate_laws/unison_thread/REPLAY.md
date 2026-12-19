@@ -6,6 +6,11 @@
 
 ## New measurements
 
+* [Contact routes and local prediction](one_write/REPLAY.md)
+  cover 51 fresh settlements. The [directional question](angular_ruler/REPLAY.md),
+  [field response](field_front/README.md#replay) and
+  [five receipts](receipt_ring/README.md) use earlier complete
+  settlements.
 * [Two clocks and an arrival](paired_clock/REPLAY.md) cover 246
   complete controlled executions. [Ordinary repeats](repeated_return/README.md),
   [transverse travel](transverse_area/README.md) and

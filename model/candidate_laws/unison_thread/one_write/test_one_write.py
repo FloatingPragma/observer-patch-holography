@@ -119,3 +119,49 @@ def test_altered_witnesses():
     w[t, 216, 0] = 40  # two singles instead of the requested vacancy
     with pytest.raises(ValueError, match="lost path"):
         traced()
+
+
+def test_original_larger_forecast():
+    v = load("large-results")
+    assert v["trace"]["appointments"] == 1632000
+    assert v["lower"] > 3.789 and v["writes"] == 2
+    assert all(v["prediction"].values())
+    arms = v["comparisons"]
+    assert arms["original"]["start_home"][-1] == [40, 28, 10]
+    assert arms["far"]["start_home"][-1] == [40, 40, 40]
+    assert arms["far"]["first_A_change"] == 55
+    assert arms["far"]["first_return"][-1] == [58, 394, 397]
+    assert (
+        arms["launch"]["first_return"] is None and arms["both"]["first_return"] is None
+    )
+    assert load("large-mirror")["selection"] == s.digest(s.HERE / "chosen.json")
+
+
+def test_local_versus_settled_record():
+    from . import distinguish
+
+    v = load("past")
+    assert len({x["root54"] for x in v.values()}) == 1
+    assert v["original"]["root55"] != v["meter"]["root55"]
+    assert v["original"]["probability"]["hit"] == "1/64"
+    for k in ("meter", "short", "shortfar"):
+        assert v[k]["changed_at_54"] == [394, 441]
+        assert v[k]["changed_imports"] == [394]
+        assert v[k]["probability"]["hit"] == "17/128"
+        assert all(v[k]["equal_fresh_at_397"].values())
+        assert len(v[k]["first_return"]) == (8 if k == "meter" else 4)
+    score = distinguish.report()
+    assert score == load("distinguish")
+    assert 0.56 < score["best_equal_prior"] < 0.561
+    assert v["meter"]["next_394"] == [30, 28, 12]
+    assert v["short"]["next_394"] == [28, 10, 12]
+
+
+def test_opposite_travel_verdicts_one_version():
+    from . import location
+
+    score = location.report()
+    assert score == load("location")
+    assert score["shared_vertex"] == 153
+    assert max(score["short_lengths_per_interval"]) < 0.01
+    assert score["long_minimum"] > score["available"] == 2
