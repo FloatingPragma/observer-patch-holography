@@ -63,11 +63,12 @@ sphere compare numbers with three neighbours by one fixed rule and write down wh
 share stable laws and one history, up to names, and that twelve faithful ports leave the gauge algebra of the Standard Model.
 Each observer reads its history as a quantum field in two directions of space, with Born's rule, and all share one causal order.
 Two readings of that field open a ball around each observer. If the ruler and clock that observers make from records are
-those of independent instruments, the ball is de Sitter space, and where its boundary is full it obeys Einstein's equation. Our
-program runs the Unison Arc law, the reference member of the Unison family of repair laws, our leading candidate family. Its
-observers read such a field from their records, while a reconstruction of de Sitter space with gravity has been shown only
-conditionally. Other laws are under investigation, and the final law has not been found. The sphere split \(202\) times gives
-a cosmological constant \(1.7\) percent below Planck's value, while galaxy distances ask for more. To its observers the emerging world would look like ours, and our hypothesis is that we are those observers.
+those of independent instruments, the ball obeys Einstein's equation where its boundary is full, and in the vacuum case it is a
+static patch of de Sitter space. Our program runs the Unison Spindle law, the reference member of the Unison family of repair
+laws, our leading candidate family. Its observers agree on one history and describe their records by a driven field, while a
+three-dimensional reconstruction with gravity is shown only conditionally and the final law has not been found. For a late
+observer whose horizon is the screen of a sphere split \(202\) times, the cosmological constant lies \(1.7\) percent below
+Planck's value, while galaxy distances ask for more. To its observers the emerging world would look like ours, and our hypothesis is that we are those observers.
 \end{abstract}
 
 %======================================================================
@@ -112,8 +113,9 @@ of them (Section~\ref{sec:quantum}). Time has a direction because a fair coin fo
 (Section~\ref{sec:third}). The forces have the algebra of the Standard Model because twelve faithful ports leave no other
 (Section~\ref{sec:gauge}), and charges come in fixed steps because they count what crossed a seam
 (Section~\ref{sec:lasts}). Matter curves space because a full boundary trades entropy for area (Section~\ref{sec:stock}).
-Empty space is de Sitter space because each observer's ball grows inside a horizon (Section~\ref{sec:ruler-clock}), and
-the cosmological constant is small because the screen is large (Section~\ref{sec:horizon}). Galaxies show extra gravity
+Each observer's ball grows inside a horizon, and where it holds only the vacuum a ruler and a clock read it as a static patch
+of de Sitter space (Section~\ref{sec:ruler-clock}). The cosmological constant is small because the screen is large
+(Section~\ref{sec:horizon}). Galaxies show extra gravity
 because lists of what shines omit what regions share (Section~\ref{sec:source}). Quantum fields and gravity fit together
 because they are two readings of the same records (Section~\ref{sec:centre}). And the beginning needs no cause outside,
 because the screen starts at random and the repairs make the rest (Section~\ref{sec:settling}).
@@ -121,9 +123,10 @@ because the screen starts at random and the repairs make the rest (Section~\ref{
 Each reason is followed by its proof: the theorem by paper and number, with a tag that says how it is known
 (Section~\ref{sec:the-model}), and the reading of the model where the records carry it. Calibrations are what observers agree
 on, as sailors agree on the nautical mile, and each reading names those it uses. One premise awaits a formal proof: that the
-ruler and the clock that observers make from their records are those of independent instruments. The de Sitter form of the
-observers' space and Einstein's equation as a law of their world are conditional on it, marked
-\tagConditional[ruler and clock], and the places where the case is weaker are collected in Section~\ref{sec:end}.
+ruler and the clock that observers make from their records are those of independent instruments. The geometry that they give,
+the vacuum case included, and Einstein's equation as a law of the observers' world are conditional on it, marked
+\tagConditional[ruler and clock]. At each step we name what the executable law must supply and what its settled spheres show,
+and Section~\ref{sec:end} collects the status of every step and the places where the case is weaker.
 
 \begin{figure}[t]
 \centering
@@ -141,13 +144,15 @@ observers' space and Einstein's equation as a law of their world are conditional
   \mbox{(Section~\ref{sec:architecture})} \tagModel\ \tagLean\ \tagProved}
 \chainbox{c}{[yshift=-3.5mm]b.south west}{ophnative}{3}{Histories read as fields.}{The patch around an observer is its history.
   Its records obey the quantum rules, it reads as a quantum field in two directions of space, and who read whom is one
-  causal set for all. \mbox{(Section~\ref{sec:readout})} \tagLean\ \tagProved\ \tagRecorded}
+  causal set for all. On the law a driven field with a supplied action describes the records, and a classical field fits as
+  well. \mbox{(Section~\ref{sec:readout})} \tagLean\ \tagProved\ \tagRecorded}
 \chainbox{d}{[yshift=-3.5mm]c.south west}{ophchecked}{4}{A holographic world.}{Two readings of the patch hold the field of a
-  ball around the observer. With a ruler and a clock made of records the ball is de Sitter space, and full boundaries give
-  Einstein's equation. Echoes on the law fit a de Sitter clock, and a constant delay as well.
-  \mbox{(Section~\ref{sec:holo})} \tagProved\ \tagLean\ \tagPrepared\ \tagConditional[ruler and clock]}
-\chainbox{e}{[yshift=-3.5mm]d.south west}{ophdeclared}{5}{The sphere of level 202.}{Its screen is the horizon of every observer
-  and fixes \(\Lambda=12\pi/A\). Hypothesis: we are its observers, and we rebuild it in our subjective future.
+  ball around the observer. Full boundaries give Einstein's equation, and in the vacuum case a ruler and a clock made of
+  records read the ball as a static de Sitter patch. On the law the reading in three dimensions is conditional, and the
+  records select neither a static nor an expanding chart. \mbox{(Section~\ref{sec:holo})} \tagProved\ \tagLean\ \tagRecorded\
+  \tagConditional[ruler and clock]}
+\chainbox{e}{[yshift=-3.5mm]d.south west}{ophdeclared}{5}{The sphere of level 202.}{Read as a late observer's horizon, its
+  screen fixes \(\Lambda=12\pi/A\). Hypothesis: we are its observers, and we rebuild it in our subjective future.
   \mbox{(Section~\ref{sec:sphere})} \tagLean\ \tagModel}
 \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[oph arrow] (\u.south) -- (\v.north);
 \draw[oph arrow=ophdeclared,line width=1.3pt,rounded corners=7pt]
@@ -222,7 +227,7 @@ and~\ref{sec:holo} show what its observers record. The fifth is part of our hypo
 
 The \emph{account} \(s\) of a sphere is a finite text. It holds the number of splits, the rule, and a seed from which the
 opening, the order of the contacts and every noise of the readings are drawn. In our runs the seed is one integer of a
-pseudorandom generator, and every draw is computed from it \cite{ophUnisonArc}. \tagModel\ Write
+pseudorandom generator, and every draw is computed from it \cite{ophUnisonSpindle}. \tagModel\ Write
 \(R(s)\) for the history that the account generates: for every cell its contacts in their order, its readings, its coins
 and its journal. Let \(U=R(s)\), and let the observers in \(U\) recover an account \(s'\) and run it. Then \(T(U)=R(s')\),
 and three statements hold.
@@ -240,10 +245,10 @@ do two things at once.
 \end{intuition}
 
 The proof is short. (a) A set of premises that something satisfies contains no contradiction, and here something satisfies
-them. The Unison Arc law is a finite program. Each of its contacts acts on the two loads as the fair repair
+them. The Unison Spindle law is a finite program. Each of its contacts acts on the two loads as the fair repair
 \cite[Corollary~3.5]{ophExecutable}, every legal order of its work writes the same records, and its private hand carries the
-twelve ports of the code \cite[Sections~4 and~5]{ophExecutable}. \tagProved\ It has run and settled on twenty complete spheres
-of levels \(0\) to \(4\) \cite{ophSimulationData}. \tagRecorded\ (b) is the consensus theorem of Section~\ref{sec:one-history}. (c)
+twelve ports of the code \cite[Sections~4 and~5]{ophExecutable}. \tagProved\ It has run and settled on sixteen complete spheres
+of \(80\) and \(320\) homes \cite{ophUnisonSpindle,ophSimulationData}. \tagRecorded\ (b) is the consensus theorem of Section~\ref{sec:one-history}. (c)
 Equal histories contain equal cells, readings, contacts and coins, and conversely these data fix the outcome of every repair
 when its turn comes, and by (b) nothing else has a say. \tagProved
 
@@ -251,19 +256,20 @@ Which equality do we claim? The exact one: the builders recover the seed with th
 different seed would start another history with the same laws, and everything that this paper says about laws holds for every seed.
 
 How much can be recovered from inside? A finished journal holds the first reading of every cell that a chain of contacts joins to
-its observer \cite[Theorem~7.3]{ophConsensus}. \tagLean\ On the Unison Arc law every home holds at its seal the stop version of
-every home \cite[Theorem~7.1]{ophExecutable}. \tagLean\ Anonymous words about who sits next to whom fix the whole network of
+its observer \cite[Theorem~7.3]{ophConsensus}. \tagLean\ On the Unison Spindle law every home binds at its seal the stop record
+of every home \cite[Theorem~7.1]{ophExecutable}. \tagLean\ Anonymous words about who sits next to whom fix the whole network of
 contacts \cite[Proposition~10.2]{ophExecutable}. \tagLean\ The rule can be recognised, because four demands that records can test
-leave one fair repair (Section~\ref{sec:fair}). And the coins can be read: the homes of the law record every incoming and outgoing
-load, so the receivers of a settled sphere find every coin in the records \cite[Section~10.4]{ophExecutable}.
+leave one fair repair (Section~\ref{sec:fair}). And the coins can be read: every contact of the law writes the loads of both
+homes before and after, with the two readings that placed the spare unit, so the receivers of a settled sphere find every coin
+in the records \cite[Section~3]{ophExecutable}.
 
 \subsection{A solution, and a rigid one}
 \label{sec:rigid}
 
 We prove that the premises of the architecture of Section~\ref{sec:architecture} hold together, because a law that meets them
 runs. The architecture is a candidate solution of \eqref{eq:loop}: a universe that creates itself without contradiction. We do
-not prove that it is the only solution, and we do not claim it. Every consistent solution is a valid universe. The Unison Arc
-law runs the architecture, and the final law, the one that unifies the theory and discharges all premises, has not been found.
+not prove that it is the only solution, and we do not claim it. Every consistent solution is a valid universe. The Unison
+Spindle law runs the architecture, with the Unison Loom law as its control, and the final law, the one that unifies the theory and discharges all premises, has not been found.
 The cell, the law and the \(202\) splits have no justification beyond this: they are what we, the observers, recover.
 
 Ours is a rigid solution, in which nothing can be changed alone. Twelve ports that answer faithfully force the algebra
@@ -289,16 +295,17 @@ proves that it meets the requirement, and reads off the first laws.
 {\let\section\subsection
 \input{tex_fragments/THE_MODEL.tex}}
 
-\paragraph{The runs.} The law has run on twenty complete spheres of levels \(0\) to \(4\), each settled by the law's own repair
-\cite{ophSimulationData}. \tagRecorded\ Statements about the runs are statements about what named homes wrote. One settled sphere
-of level~\(3\) also carries a recorded pulse and five probes \cite[Section~8]{ophExecutable}. \tagPrepared\ No record of the
-level-\(202\) sphere under this law is published.
+\paragraph{The runs.} Statements about the runs are statements about what named homes wrote on spheres that the law's own
+repair settled \cite{ophUnisonSpindle,ophSimulationData}. \tagRecorded\ Where a reading is shared by the two laws because it
+uses no sign of a hand, we cite the control law \cite{ophUnisonLoom}. No record of the level-\(202\) sphere under this law is
+published.
 
 \paragraph{What the model declares.} The icosahedral screen and its level, the opening, the rule of one pass and the journals
 make up the law; nothing below assumes that they could not be otherwise. The law also takes pieces that no record of it
-selects, among them the round chart of the screen with its weak pin, the precision and the step of its instruments, the phase
-that turns a reading into a kick, the unit of action of the corner memories and the twelve-port class of the private hand. A clock, a ruler,
-a unit of energy and the area of one cell are calibrations \cite[Section~13]{ophExecutable}. \tagSupplied
+selects, among them the five-level hand with its opening state and its analyser, the spectrum of the free turn, the precision and
+the step of its instruments, the charge direction, the loop action and the turn of the links, the colouring of the ports and the
+modular reference of the clock. A clock, a ruler, a unit of energy and the area of one cell are calibrations
+\cite{ophUnisonSpindle}, \cite[Section~14]{ophExecutable}. \tagSupplied
 
 \subsection{One fair rule}
 \label{sec:fair}
@@ -332,8 +339,8 @@ That quiet state is where the fleet settles.
 \end{intuition}
 
 The screen starts at random: every cell draws its load on its own, \(0\), \(1\) or \(2\) with the chances \(\frac17\),
-\(\frac57\) and \(\frac17\), the order of priorities is uniformly random, and the corner memories open in a thermal state
-\cite[Definition~3.1]{ophExecutable}. \tagModel\ Such a start says nothing, since no cell tells anything about another.
+\(\frac57\) and \(\frac17\), the order of priorities is uniformly random, the field on the seams opens at zero and every hand
+opens in one fixed state \cite[Definition~3.1]{ophExecutable}. \tagModel\ Such a start says nothing, since no cell tells anything about another.
 
 From there the work settles. Let \(\mu\) be a whole number that every repair lowers. At most \(\mu(x_0)\) attempts change the
 state, so every order of work comes to rest. If the order is fair, the resting state is settled, and if from every unsettled
@@ -424,13 +431,16 @@ repairs to states \(x\) and \(y\). Both have smaller numbers, so each of them ha
 continued to a common state, whose end is therefore the end of both. The two ends were one. This is Newman's lemma
 \cite{newman42}, and everybody who has merged two versions of a document knows the question behind it.
 
-The Unison Arc law meets both conditions on every finite sphere. Each contact is served once. Contacts without a common cell cannot
-disturb each other, and sealed ballots put the others in order. So for the same coins the loads, the seams and all records
-are the same in every order of work \cite[Theorem~6.1]{ophConsensus}, and so are the settled journals, with all their versions
+The Unison Spindle law meets both conditions on every finite sphere. Each contact is served once. Contacts without a common cell
+cannot disturb each other, sealed ballots put the others in order, and the hand of a home turns in the fixed order of its own
+contacts. So for the same coins the loads, the seams, the hands and all records are the same in every order of work \cite[Theorem~6.1]{ophConsensus}, and so are the settled journals, with all their versions
 and suppliers \cite[Theorem~7.3]{ophConsensus}. \tagLean\ The same holds however the work is split among machines, with
 restarts and rollbacks \cite[Theorem~10.1]{ophConsensus}, and small errors in each block of work keep the outcome close
 \cite[Theorem~10.2]{ophConsensus}. \tagProved\ Where the given records fix the answer, every observer who holds them computes
-the same one \cite[Corollary~4.4]{ophConsensus}. There is no master copy, and none is needed.
+the same one \cite[Corollary~4.4]{ophConsensus}. There is no master copy, and none is needed. On the reference law these
+premises are discharged on sixteen settled spheres. Every pass is computed under an early and a late legal schedule and must
+write identical codes, and a second program replays the archive byte for byte. \tagModel\ Home~\(0\) and the last home of each
+sphere hold equal digests of the active history \cite{ophUnisonSpindle}. \tagRecorded
 
 \subsection{The same universe up to gauge}
 \label{sec:gauge}
@@ -485,14 +495,21 @@ algebra that respects this is \(1+3+8\).}
 \label{fig:twelve}
 \end{figure}
 
-In the Unison Arc law the private hand of every home has an implementation on five levels, three colour levels and a pair,
-where a load change turns the hand through the twelve ports, and these ports meet the four demands
-\cite[Proposition~5.1]{ophGauge}, \cite[Section~5.1]{ophExecutable}. \tagProved\ The twelve ports belong to the architecture of the cell. \tagModel\ With the declared charges every colour-neutral pattern carries a whole electric charge
+In the Unison Spindle law the private hand of every home lives on five levels, three colour levels and a pair. The two homes of
+a contact turn their hands through the twelve ports in opposite directions, and when a unit crosses, the hands change homes
+through the link of the seam, a turn in \(\mathrm S(\mathrm U(3)\times\mathrm U(2))\). These ports meet the four demands
+\cite[Proposition~5.1]{ophGauge}, \cite[Section~5.1]{ophExecutable}. \tagProved\ The free turn of the hand at every write is
+\(e^{-i\pi G/6}\) with \(G=(I_3-n_1n_1^{\mathsf T})\oplus\rho I_2\), built from port~\(1\) and its opposite, and
+\(\rho=\frac{3+\sqrt5}2\). Its eigenvalues \(0,1,1,\rho,\rho\) are the gaps of the Laplacian of a five-cycle divided by the
+smallest one that is not zero, and twelve turns act on each block as one phase \cite{ophUnisonSpindle}. \tagModel\ The twelve ports belong to the architecture of the cell. \tagModel\ With the declared charges every colour-neutral pattern carries a whole electric charge
 \cite[Theorem~6.2]{ophGauge}. \tagProved\ The thirty-two patterns of one cell hold the fields of one generation and their
 mirror images, and anomaly freedom keeps exactly one of the two sets \cite[Propositions~8.1 and~8.2]{ophGauge}. \tagProved\ With
 the couplings to one doublet the hypercharges of a generation follow from anomaly freedom up to one common factor
-\cite[Theorem~8.3]{ophGauge}. \tagProved\ The hand of the law stays with its home, so its records hold no loops of carry rules,
-and which loops and fluxes select the global form of the group has not been shown. \tagOpen
+\cite[Theorem~8.3]{ophGauge}. \tagProved\ On the reference law this step holds by construction on the declared code. Its link
+field responds to every transfer with the measured gain \(1.152\) where the law predicts one, and changes the loops of
+neighbours where nothing crossed \cite{ophUnisonSpindle,ophUnisonLoom}. \tagRecorded\ The field never acts back on the loads,
+and on the records of the control law all four groups with this algebra fit, so which loops and fluxes select the global form
+of the group has not been shown \cite{ophUnisonLoom}. \tagOpen
 
 \subsection{What lasts}
 \label{sec:lasts}
@@ -512,12 +529,13 @@ the colour number, the weak number and the charge, and each move writes its char
 \cite[Proposition~4.1]{ophParticles}. So the seams around a region add up to the charge within, and neighbours read it from
 outside \cite[Theorem~4.2]{ophParticles}. A double that meets an empty cell can break up in one way only, into a single of charge
 \(0\) and a single of charge \(-1\) \cite[Theorem~5.1]{ophParticles}. A single beside an empty cell cannot be evened out, and a
-fair coin moves it \cite[Proposition~6.1]{ophParticles}. \tagProved\ On the Unison Arc law the units are blank, and what repair
-cannot remove is a count. Every exchange keeps the excess \(n_2-n_0\) of doubles over vacancies, a vacancy and a double vanish
+fair coin moves it \cite[Proposition~6.1]{ophParticles}. \tagProved\ On the reference law every transfer also moves an
+electric reading on its seam, and on the spheres of \(320\) homes the readings around a home follow its change of load with
+the gain \(0.996\pm0.008\) \cite{ophUnisonLoom}. \tagRecorded\ Its units are blank, and what repair cannot remove is a count. Every exchange keeps the excess \(n_2-n_0\) of doubles over vacancies, a vacancy and a double vanish
 together, and the settled sphere holds \(|n_2-n_0|\) homes of one kind, which every receiver locates in its own records
 \cite[Proposition~7.1]{ophParticles}. \tagProved
 
-The last pattern is a pair. The repair of the Unison Arc law stops at the first agreed load minimum, so to ask about late times
+The last pattern is a pair. The repair of the reference law stops at the first agreed load minimum, so to ask about late times
 let cells of the labelled code go on without being read. This free evolution is declared. \tagSupplied\ Take two neighbours with
 unlike charges that may trade places while nobody writes it down, and ask one of them much later which charge it holds. If the order had been noted once, even on a slip that was never read, the answer
 would be close to a fair coin from then on. If nobody noted it, the chance keeps swinging. For the charges of the labelled code the
@@ -558,8 +576,9 @@ observers. If we are such patches, our history is written in the same way, and w
 
 How literally is this meant? Below the count at which news could first arrive by a route that leaves a patch, the homes in an
 observer's journal, the count at which each arrived and the neighbour that supplied it are fixed by the seams inside the patch
-\cite[Proposition~10.1]{ophExecutable}. \tagLean\ On every settled sphere of the Unison Arc law two homes with different arrival
-records, home~\(0\) and the last home, rebuild the same history \cite[Section~7]{ophConsensus}. \tagRecorded\ A journal is fixed
+\cite[Proposition~10.1]{ophExecutable}. \tagLean\ On every settled sphere of the reference law two homes with different arrival
+records, home~\(0\) and the last home, rebuild the same history, and on one sphere of \(320\) homes each of them holds the
+other's complete active packet \(13\) versions after the stop, their distance in contacts \cite{ophUnisonSpindle}. \tagRecorded\ A journal is fixed
 by the records at the surface of the patch around its observer \cite[Theorem~4.1]{ophSpacetime}. \tagLean\ An observer's past is
 written on its patch of surface, and somebody else can read it there.
 
@@ -599,9 +618,12 @@ pair can do more than entries: two observers who compare their answers reach a c
 notebooks stop at \(2\), and nothing is sent between them by asking \cite[Theorems~6.1 to~6.4]{ophEvents}. \tagLean\ These
 statements are proved for finite algebras of events.
 
-The records of the Unison Arc law meet the premises of Born's rule: no action at one home signals elsewhere, every set of records has the
-Born weight of one positive effect, and loads and the signs of a hand are sharp records, while the field readings are unsharp
-\cite[Proposition~6.1]{ophExecutable}. \tagLean\ So the observers of the law weigh their records by \eqref{eq:born}. A written record is read
+On the reference law Born's rule is built into the instrument: the read of a hand is a sharp projector with its Born
+probability, followed by a reset, loads are sharp records and the field readings are unsharp \cite{ophUnisonSpindle}.
+\tagSupplied\ No sign of a hand acts on later loads or fields, so no action at one home signals elsewhere, and every set of
+records has the Born weight of one positive effect \cite[Proposition~6.1]{ophExecutable}. \tagLean\ So the observers of the law
+weigh their records by \eqref{eq:born}. A flexible classical model of the signs gives the same probabilities, and no Bell test
+has been run on the law. \tagOpen A written record is read
 again with certainty by everybody, while expectations belong to the observer who holds them \cite[Propositions~9.1
 and~9.2]{ophConsensus}. \tagProved
 
@@ -614,16 +636,17 @@ at a steady speed. From high above nobody can tell how the lamps are worked. Wha
 only the jitter that quantum theory demands is a quantum field.
 \end{intuition}
 
-In the Unison Arc law every corner keeps a memory, a position and a rate, and every pass of repair reads these memories and moves
-them. The motion has hardly a choice of form. The \emph{step of the screen field} holds a value on every seam and one on every
+The seams of the Unison Spindle law carry an electric reading that every pass moves, and the motion of such readings has
+hardly a choice of form. The \emph{step of the screen field} holds a value on every seam and one on every
 ring of cells around a corner, advanced in two alternating half steps, the laws of Faraday and Amp\`ere on the screen. It can be
 run backwards, keeps every cell's balance and a positive energy, and changes nothing beyond the rings it can reach
 \cite[Theorem~6.1]{ophMicro}. \tagProved\ On ever finer screens its modes become those of a wave on the sphere
-\cite[Theorem~7.2]{ophMicro}. Half a kick from the seam readings of the corner positions, an advance of the positions by one
-third of the rates and a second half kick make every pass of the law this step in symmetric form \cite[Section~6]{ophMicro}. \tagModel\ Its unsharp
-readings, round chart, weak pins and the phase that turns a reading into a kick are choices of the law, and so is the unit of
-action of the memories \cite[Definition~3.2]{ophExecutable}. \tagSupplied\ The runs open the memories in a thermal state, while
-what follows starts from the state of lowest energy, the quiet state \cite[Corollary~8.1]{ophMicro}.
+\cite[Theorem~7.2]{ophMicro}. The reference law moves its seam readings in a related way. In every pass the electric matrix of
+a seam gains the load that crossed it along a fixed charge direction and loses one third of the pull of the loop products at its
+two corners, and the link of the seam then turns by one third of this matrix \cite[Definition~3.2]{ophExecutable}. \tagModel\
+The loop action, the turn of the link, the charge direction and the step are choices of the law \cite{ophUnisonSpindle}.
+\tagSupplied\ Whether this driven field meets the hypotheses of the theorem below is open, and what follows starts from the state
+of lowest energy, the quiet state \cite[Corollary~8.1]{ophMicro}.
 
 From there a theorem takes over. When a patch recedes from the twelve corners of the screen and the cells get finer, the
 correlations of its seam readings converge to those of the free quantum field \(\phi\) of waves at one fixed speed, in two directions of space and one
@@ -642,17 +665,19 @@ that only count.
 The same step carries one such field for each of the twelve directions of Section~\ref{sec:gauge}. Together they are the free gauge
 field with the algebra~\eqref{eq:algebra}, so observers who compare records on a fine screen find a continuum field theory with the
 symmetry of the Standard Model, in two directions of space \cite[Theorems~7.2 and~7.3]{ophGauge}. \tagProved\ The theorem needs
-carry rules between cells, and the Unison Arc law carries no hand from home to home, so its records hold no such field.
-\tagOpen
+carry rules between cells that move by this step. The reference law carries every hand through the links of its seams, and
+whether its link field moves by this step has not been shown. \tagOpen
 
-\paragraph{What the homes of the law record.} Receivers who hold the records of a settled sphere of the Unison Arc law describe
-their readings after a pulse by a few modes with fixed frequencies in their own count. On the sphere of level~3 with seed 1804
-such a fit predicts the average of the rate readings on 156 withheld writes within 0.027 per cent of the signal. Thirteen of the
-twenty settled histories resolve a frequency that passes the withheld and two-detector checks, the other seven are too short to
-fit, and an independent control reader passes 58 of 65 paired time profiles and none after a registered shuffle
-\cite[Section~8.2]{ophExecutable}. \tagRecorded\ So the field description fits the records with held predictions, and a classical
-Gaussian description fits the same readings. A calculation bounds the difference in probability between the law and the quantum
-field of the round screen, on 1,152 quiet readings of four modes, by 0.00645 \cite[Section~9.1]{ophExecutable}. \tagModel
+\paragraph{What the homes of the law record.} On the four settled spheres of \(320\) homes the summed impulses that the homes
+measured predict their paired electric reports, with a whitened residual of \(3{,}384.77\) on \(3{,}360\) components, and worse
+without the transfers or the loop force \cite[Section~8.3]{ophExecutable}. \tagRecorded\ On these records, which the two laws
+share, a driven field in two directions of space and one of time describes the two lowest angular bands, and with a supplied
+small action its quantum description predicts \(3{,}672\) withheld measurements; without the nonlinear response it loses
+\(1{,}387\) nats, and the fourth band misses by \(4.58\) standard deviations \cite{ophUnisonLoom}. A classical field fits as
+well, within \(0.0014\) nats, and with no rescaling the quantum current predicts far more fluctuation than recorded
+\cite[Section~8.4]{ophExecutable}. \tagRecorded\ \tagConditional[a supplied action] So the field description fits the records
+with held predictions, the action that makes it quantum is supplied, and the link field of the law has not been shown to meet
+the hypotheses of the patch theorem. \tagOpen
 
 \subsection{Why histories carry an action}
 \label{sec:action}
@@ -716,8 +741,9 @@ Let \((i,m)\) be version \(m\) of the journal of observer \(i\), and let \(d(i,j
 \end{equation}
 \cite[Proposition~8.1]{ophConsensus}. Separate histories fit together exactly when they agree on this order, and all observers who
 compare their journals find the same one \cite[Theorem~8.2 and Corollary~8.3]{ophConsensus}. \tagLean\ On every settled sphere
-of the Unison Arc law every version reached every receiver exactly \(d(i,j)\) versions after it was written, and the receivers
-agree on one history \cite[Section~8.5]{ophExecutable}. \tagRecorded\ The order is less than a time. It says that this came before that, and never by how much: every assignment of increasing durations fits it
+of the reference law home~\(0\) and the last home place the active records in this one order: they agree on the appointment
+order, on the matched ends of each transfer and on the records each write imports, and a home receives its last packet at the
+active stop plus its largest distance \cite[Section~8.2]{ophExecutable}. \tagRecorded\ The order is less than a time. It says that this came before that, and never by how much: every assignment of increasing durations fits it
 \cite[Proposition~8.4]{ophConsensus}. There is no universal clock and no moment that is the present for everybody. The order of
 cause and effect is the part of time on which all observers in relativity agree, and here it comes first. It can also be read
 off what observers know: one event precedes another exactly when everything in the region that the first can have heard of
@@ -746,7 +772,7 @@ time run in equal steps. It is right when one event precedes another exactly if 
 between them. Take an observer, its three neighbours, two contacts apart from one another, a far observer, and the first record
 of one more cell, which reaches the five of them at suitable counts. A flat sheet has no room for this order: two neighbours that
 are two contacts apart would be squeezed into one narrow wedge of the sheet. In three directions of space there is room, in a
-chart with equal steps and in one that expands as de Sitter space does \cite[Proposition~3.3]{ophSpacetime}. \tagProved\ The
+chart with equal steps and in an expanding de Sitter chart \cite[Proposition~3.3]{ophSpacetime}. \tagProved\ The
 surface has two directions, and the story told by such records has three.
 
 \Needspace{9\baselineskip}
@@ -838,7 +864,8 @@ an observer that has nothing except a surface finds itself inside a room of thre
 \end{intuition}
 
 This section proves that every observer experiences itself in a holographic world of four dimensions that grows out of its own
-place as a ball, and that the observers together reconstruct a de Sitter universe with gravity. Holography means here that the
+place as a ball, and that the observers together reconstruct a shared spacetime with gravity, which in the vacuum case is a static
+de Sitter patch. Each step names what the reference law must supply. Holography means here that the
 inside is stored nowhere else: it is the way in which readings of the surface fit together. The third direction is a theorem
 (Section~\ref{sec:third}), and some shared orders of events need it (Section~\ref{sec:order}).
 
@@ -850,9 +877,11 @@ observers first hear of a cell fit a code of four numbers per cell. Then every o
 and three further numbers. At every count these three coordinates lie in a solid around zero, and zero is the observer
 (Figure~\ref{fig:ball}). Larger counts have larger solids around the same centre, and one fixed shift turns the table of one
 observer into the table of another \cite[Theorem~11.1]{ophExecutable}. \tagLean\ Four numbers are also the fewest that will do,
-if the counts are distances in one space \cite[Theorem~11.2]{ophExecutable}. \tagProved\ On the settled spheres of the Unison
-Arc law this premise has not been tested, while the six homes around a corner need three coordinates
-\cite[Proposition~11.3]{ophExecutable}. \tagModel\ So every observer whose counts meet the premise finds itself at the centre of
+if the counts are distances in one space \cite[Theorem~11.2]{ophExecutable}. \tagProved\ On the settled spheres of the
+reference law this premise has not been tested. The six homes around a corner need three coordinates
+\cite[Proposition~11.3]{ophExecutable}, \tagModel\ and on three of the four spheres of \(320\) homes the slow band of the loop
+reports responds along three directions \cite[Section~8.8]{ophExecutable}; a curved screen can carry that whole signal.
+\tagRecorded\ So every observer whose counts meet the premise finds itself at the centre of
 nested balls \cite[Theorem~4.2]{ophSpacetime}, and from matched surface records two groups of observers recover a common chart
 of three dimensions with ranges and angles about any surveyed cell \cite[Theorem~4.3]{ophSpacetime}. \tagLean\ Each sailor is
 at the centre of its own horizon, and all of them are right.
@@ -893,6 +922,13 @@ that leaves the observer \cite[Proposition~4.11]{ophSpacetime}. \tagProved\ The 
 They are two free conformal fields of dimensions one and two, equivalently the conformally coupled free field in a patch of
 anti-de Sitter space of four dimensions, once with each boundary condition \cite[Proposition~4.9]{ophSpacetime}. \tagProved
 
+\paragraph{The ball on the law.} On the reference law two channels of one free field have not been found: a finite transparent
+shell forgets the pulses too soon, and a second meter read as the outgoing field misses at the rate of the hand
+\cite{ophUnisonSpindle}. \tagOpen\ From one incoming channel observer~\(0\) continues its reports into a regular field in a ball,
+and in an exploratory analysis a fixed missing axis is excluded at the rate of the hand on three of the four spheres of \(320\)
+homes. \tagConditional[the continuation and the clock] An angular field on the surface can encode all of these coefficients, so
+holographic decoding into three dimensions on the law has not been achieved.
+
 \begin{figure}[ht]
 \centering
 \resizebox{0.95\textwidth}{!}{\input{tex_fragments/figures/FIG_THIRD_DIRECTION.tex}}
@@ -901,16 +937,17 @@ together have frequency to spare. (c) The surplus \(q\) is motion in a third dir
 \label{fig:third}
 \end{figure}
 
-\subsection{A ruler and a clock make de Sitter space}
+\subsection{A ruler and a clock: the vacuum case}
 \label{sec:ruler-clock}
 
 \begin{intuition}
-Why does empty space carry a small positive energy that makes its expansion speed up? That seems to call for a substance in a
-container. Here there is none. Each observer's ball grows out of its own place as news keeps arriving, and the finite screen
+Why does a region with nothing in it have an edge? On a stage that would call for a substance in a container. Here there is
+none. Each observer's ball grows out of its own place as news keeps arriving, and the finite screen
 bounds it, so there is an edge beyond which no news will ever come: a horizon. How far is a ship that you cannot see? Let
 two ships count as close when their signals are easily confused and as far apart when they are easily told apart: that is
 the ruler. For a clock, write a tick whenever a pair of answers passes a fixed test. Read with this ruler and clock, a
-growing ball with a horizon is a patch of de Sitter space, whose horizon Gibbons and Hawking found to be warm.
+growing ball with a horizon and nothing else in it is a patch of de Sitter space, whose horizon Gibbons and Hawking found to be
+warm. A late observer's world holds matter as well, so this is the vacuum case of its description.
 \end{intuition}
 
 A record can be prepared in many ways, and the ways that observers can tell apart fill a ball \(|u|<1\). Let the distance between two
@@ -923,29 +960,43 @@ resting clock. \tagSupplied\ Then
  ds^2=-(1-r^2)\,dt^2+a^2\Bigl(\frac{dr^2}{1-r^2}+r^2\,d\Omega^2\Bigr),\qquad 0\le r<1 ,
  \label{eq:static}
 \end{equation}
-with \(r=0\) at the observer and \(r=1\) at the edge \cite[Theorem~5.6]{ophSpacetime}. \tagProved\ This is the static patch of
-\emph{de Sitter space}, the world that holds nothing except a cosmological constant, as seen by somebody who stays at home. Light
-from the edge never arrives.
+with \(r=0\) at the observer and \(r=1\) at the edge \cite[Theorem~5.6]{ophSpacetime}. \tagProved\ This is the vacuum case: the
+static patch of \emph{de Sitter space}, the solution of Einstein's equation with a cosmological constant and no matter, as seen by
+somebody who stays at home. Light from the edge never arrives. For a late observer whose world holds matter it is one comparison
+among others.
 
 Ruler and clock are two different readings, and one space has to fit both. Observers in motion relative to each other test the
 space as a whole. Three overlapping surveys from three distances fix the metric, \eqref{eq:static} and no other, once they agree
 on their depths \cite[Theorem~5.8]{ophSpacetime}. \tagLean\ A common error in the reference count leaves no round metric at rest
-that fits all three, so their agreement is a test that can fail. On the Unison Arc law the three surveys have not been taken. And
-comoving observers whose clocks are modular flows find the expanding branch of de Sitter space once the separation of neighbours
-grows \cite[Proposition~5.10]{ophSpacetime}. \tagProved
+that fits all three, so their agreement is a test that can fail. On the reference law the three surveys have not been taken.
+Comoving observers whose clocks are modular flows find the expanding chart of de Sitter space once the separation of neighbours
+grows \cite[Proposition~5.10]{ophSpacetime}. \tagProved\ The static and the expanding chart are effective descriptions of a
+growing survey of records.
 
-\paragraph{Five round trips on the law.} On a settled sphere of the Unison Arc law with \(1{,}280\) homes, home~\(0\) probes
-home~\(15\) after the writes \(173\), \(177\), \(181\), \(185\) and \(189\) and detects the answers at \(179\), \(183\), \(187\),
-\(191\) and \(195\). Muting the fifth answer removes the fifth detection \cite[Section~8.3]{ophExecutable}. \tagPrepared\ On a
-proposed logarithmic clock the trips fit a de Sitter echo law closely, and as each takes exactly six writes, a constant delay fits
-them as well \cite[Section~8.4]{ophExecutable}. The records do not select the clock. \tagConditional[ruler and clock]
+\paragraph{The clock that every home carries.} The hand of a home of the reference law turns at every write the home admits,
+with the two frequencies of Section~\ref{sec:gauge}, so its count of versions is its own clock. Two exact fringes with an
+irrational ratio of frequencies fix one common elapsed time \cite[Proposition~9.1]{ophExecutable}. \tagLean\ The first six
+destinations of a home give a response of full rank, but each archived detector returned one sign, so exact fringes are a
+hypothesis. With the fractional turn fixed, the signs through write \(52\) reject every faster clock with \(1\) to \(78\) extra
+whole turns at a likelihood ratio of \(20\) on each sphere of \(320\) homes, and fitted freely they give \(0.52763\) and \(1.37197\)
+radians per write, where the hand turns by \(0.52360\) and \(1.37080\) \cite[Section~8.5]{ophExecutable}. On \(1{,}600\) seals
+the running clock forecasts the last sign better than a stopped hand, and on the cohort, with the test fixed before the runs, the
+reset history of an arriving sign predicts it where the wait at the receiving home misses, on both laws
+\cite[Sections~8.6 and~8.7]{ophExecutable}. \tagRecorded\ Integer reads never close the count: with the fractional turn free
+\(55\) extra turns survive, and \(832{,}040\) extra turns per write move every decision based on the signs by at most \(0.513\)
+percentage points \cite[Proposition~9.2]{ophExecutable}. How this count relates to a physical clock is open. \tagOpen
+
+\paragraph{What the records of the law select.} All active appointments of a sphere fit a supplied chart in three dimensions
+that expands, holds steady or contracts, or without physical misses a line \cite{ophUnisonSpindle}, each an effective description
+of a growing survey of records. The modular conversion of the turn gives \(2.995\) where two inboxes allow at most
+\(0.00011591\), a direct optical conversion is challenged on the cohort, and at a millionth of the distances any chart and a line
+agree on every sign within \(0.002859\). The records select neither a static nor an expanding chart. \tagConditional[ruler and clock]
 
 \paragraph{The premise that awaits a formal proof.} These results are proved for the ruler and the clock that observers make from
 their records. That these are the ruler and the clock of independent instruments, an area survey and a clock that read the same
-events, awaits a formal proof. It is the natural reading. The volume that an observer reconstructs from the screen grows, because
-its journal only grows, and a space whose surveyed volume grows about every observer in the same way is what an observer in an
-empty universe that expands sees. The de Sitter form of the observers' space is conditional on this identification.
-\tagConditional[ruler and clock]
+events, awaits a formal proof. It is the natural reading. The volume that an observer reconstructs from the screen grows,
+because its journal only grows, and in the same way about every observer. The static de Sitter form of the vacuum case is
+conditional on this identification. \tagConditional[ruler and clock]
 
 \subsection{One order and one clock leave one spacetime}
 \label{sec:metric}
@@ -986,8 +1037,7 @@ Let the records inside a ball and the records outside be read together in \(Z\) 
 \end{equation}
 with equality exactly at \(p=p^*\) \cite[Proposition~6.1]{ophSpacetime}. \tagLean\ The proof is to insert \(\ln d_i=\ln Z+\ln p^*_i\):
 the subtracted sum is a relative entropy, which is never negative. At equality the boundary is \emph{full}: every joint case is in
-use. Each fair coin of the Unison Arc law sits at the top of such a bound for its own repair, with the logarithm of a frequency in place of
-the openness \cite[Proposition~5.6]{ophDark}. \tagModel
+use.
 
 For a ball measured with the ruler of Section~\ref{sec:ruler-clock}, a receiver that counts what crosses its boundary makes the
 openness grow in step with the area, \(K=\eta A\) plus a constant, with \(\eta=\ln2/(4\pi L^2)\) \cite[Proposition~6.2]{ophSpacetime}.
@@ -1017,8 +1067,11 @@ the right, what is inside and what the boundary holds share one fixed stock. Whe
 
 Readings can test the exchange. The inner pair of the ball counts how often its unit changes seats and forecasts from this count
 alone how the area changes, other observers survey the boundary, and a control that keeps the radius in place of the volume must
-miss the forecast \cite[Section~7.2]{ophSpacetime}. \tagProved\ No observer of the Unison Arc law has read the areas, clocks and
-ten frames that would turn its records into the balance \eqref{eq:balance}.
+miss the forecast \cite[Section~7.2]{ophSpacetime}. \tagProved\ On the reference law observers who label a ruler by the first
+contacts find that the change of its statistical curvature at the centre equals the mean relative entropy of three contact reports,
+on 342 of 651 trials \cite{ophUnisonSpindle}. The observer sets the survey parameter, a Gaussian relative entropy is no change of
+entropy, and that this ruler measures proper distance has not been established. \tagSupplied\ No observer of the reference law has
+read the areas, clocks and ten frames that would turn its records into the balance \eqref{eq:balance}. \tagOpen
 
 Agreement alone does not make gravity. There are two geometries over the same records of consensus, one that satisfies Einstein's
 equation and one that does not \cite[Proposition~8.1]{ophSpacetime}. \tagLean\ What decides is the full boundary.
@@ -1069,7 +1122,7 @@ that the journal reads and the area that the ruler loses cancel at order \(\ell^
 \tagLean\ Every observer surveys its own ball with its own central reference, so the theorem holds at the event of every
 observer that makes the comparison.
 
-Ten surveys predict a held eleventh setting, a test that can fail. On the Unison Arc law this test has not been made.
+Ten surveys predict a held eleventh setting, a test that can fail. On the reference law this test has not been made. \tagOpen
 Table~\ref{tab:premises} lists each premise of the tower with what discharges it.
 
 \begin{table}[ht]
@@ -1084,14 +1137,14 @@ Table~\ref{tab:premises} lists each premise of the tower with what discharges it
 Premise & Discharged by & Kind\\
 \midrule
 A smooth Lorentzian description & one causal order, three directions, counts of four-volume, one light cone, the static patch, one
-metric from order and clocks (Sections~\ref{sec:order}, \ref{sec:ruler-clock}, \ref{sec:metric}); on the law one recorded order, and
-echoes that fit a de Sitter clock and a constant delay & \tagLean\ \tagProved\ \tagRecorded\ \tagPrepared\\
+metric from order and clocks (Sections~\ref{sec:order}, \ref{sec:ruler-clock}, \ref{sec:metric}); on the law one recorded order,
+while the records select neither a static nor an expanding chart & \tagLean\ \tagProved\ \tagRecorded\ \tagConditional[ruler and clock]\\
 Area at fixed volume & a geometric identity of the reconstructed metric; at the centre the paired area difference & \tagProved\ \tagLean\\
 Entropy of a small ball is energy & the first law for the reconstructed field; at the centre the action per report and the entropy in
 bits & \tagProved\ \tagLean\\
 A full boundary & the stock identity; area as openness; the trade at fixed volume; at the centre the cancellation of
-Theorem~9.1 of \cite{ophSpacetime}; on the law each fair coin at its own ceiling, while the balance has not been read & \tagLean\
-\tagProved\ \tagModel\ \tagOpen\\
+Theorem~9.1 of \cite{ophSpacetime}; on the law a labelled ruler that reads relative entropy, while the balance has not been read &
+\tagLean\ \tagProved\ \tagSupplied\ \tagOpen\\
 Ten states of motion & ten filter settings at the central event & \tagLean\\
 One exchange rate & \(\eta=\ln2/(4\pi L^2)\) from the angular survey, the same for every ball and frame & \tagSupplied\\
 Ruler and clock are the instruments' own & one area survey and one independent clock on the source's own events, in ten frames &
@@ -1115,7 +1168,8 @@ enclose, and where every ball is full the energy component of Einstein's equatio
 \cite[Proposition~10.2]{ophSpacetime}. Resting clocks nearer the source run slower, echoes return late, and light that passes at
 the distance \(b\) is turned by four times the source's gravitational length over \(b\) \cite[Proposition~10.3]{ophSpacetime}.
 \tagProved\ A source that only moves inwards changes nothing far away, and readings can test it: surveys between its two places
-must find the share that moved, and surveys outside must find no change. On the Unison Arc law this comparison has not been made.
+must find the share that moved, and surveys outside must find no change. On the reference law this comparison has not been made.
+\tagOpen
 
 \begin{intuition}
 Stars at the edges of galaxies move too fast for the matter that shines. The usual inference, an unseen substance, assumes that
@@ -1127,12 +1181,12 @@ listed or not, so what regions hold in common pulls as well.
 \paragraph{Gravity beyond the list.} Astronomers count matter region by region: so many stars here, so much gas there. What two
 regions have in common is on neither list, so the lists miss a part of the entropy. Where the boundary is full, the missing part
 acts on clocks, orbits and light at the ordinary strength of gravity \cite[Theorem~10.5 and Corollary~10.6]{ophSpacetime},
-\cite[Theorem~5.3]{ophDark}. \tagLean\ The Unison Arc law writes such shared records at every contact, and whether a named
-observer of that law reads the omitted entropy has not been tested. Two supplied rules for how shared records compose give one law
+\cite[Theorem~5.3]{ophDark}. \tagLean\ On the reference law no named observer has read the omitted entropy, and a direct test on
+the shared records of the control law is retrospective and identifies no mass \cite{ophUnisonLoom}. \tagOpen\ Two supplied rules for how shared records compose give one law
 for galaxies with one fitted constant \cite[Theorem~6.1]{ophDark}. \tagLean\ \tagSupplied\ With the constant fitted on some
 spiral galaxies, it gives the accelerations of others typically within a factor of \(1.4\). It makes six slowly turning dwarf
 galaxies turn about twice too fast, bends light too little far from galaxies, and admits no common constant inside ten of \(115\)
-galaxies \cite[Section~7]{ophDark}. In a flat universe the expansion asks the same source for at least \(1.28\) times as much as
+galaxies \cite[Section~7]{ophDark}. A flat expanding reconstruction asks the same source for at least \(1.28\) times as much as
 the baryons \cite[Proposition~8.3]{ophDark}. The theorem stands, and the two rules are on trial.
 
 %======================================================================
@@ -1143,8 +1197,9 @@ the baryons \cite[Proposition~8.3]{ophDark}. The theorem stands, and the two rul
 Why is the cosmological constant so small, about \(10^{-122}\) in Planck units? Field theory, which pictures the vacuum as a
 container full of fluctuating fields, estimates a value some \(120\) orders of magnitude larger. Here there is no such container. How many
 ships are in the fleet? No crew can count them from outside, but if no lamp can be seen beyond the last ship, the edge of
-what any crew sees is the size of the fleet. A large fleet has a far edge and a slow expansion, and a fleet that neither
-gains nor loses ships expands at a pace that never changes. The cosmological constant measures the size of the screen, and
+what any crew sees is the size of the fleet. That edge sets the vacuum term in the description that the crews make of their
+logbooks: the farther the edge, the weaker the term, and a fleet that neither gains nor loses ships gives every reading the same
+term. The cosmological constant measures the size of the screen, and
 one split more or fewer would change it by a factor of four.
 \end{intuition}
 
@@ -1156,7 +1211,7 @@ four \(202\) times,
 \end{equation}
 cells. This section shows what that number gives, with its precision, and states the hypothesis.
 
-\subsection{The screen is every observer's horizon}
+\subsection{The screen as a late observer's horizon}
 \label{sec:horizon}
 
 A cell has the area \(P_\star\ell_P^2\), with the Planck length \(\ell_P\) and \(P_\star=1.63097\). The value is the fixed point
@@ -1165,8 +1220,15 @@ gives the same answer along a declared chain of steps \cite[Theorem~3]{ophAlpha}
 observation. Two declared chains give areas \(2.4\) parts in a
 million apart, the coupling returned by the chain used here lies \(2.5\) parts in a million from the measured one, and
 nothing below depends on that difference at the precision quoted. The screen bounds the world that every observer reconstructs: no record
-that an observer can ever read lies outside it, and the ball of Section~\ref{sec:ruler-clock} ends at a horizon. So the horizon of
-every observer is the whole screen, of area \(A=NP_\star\ell_P^2\). \tagModel
+that an observer can ever read lies outside it, and in the vacuum case the ball of Section~\ref{sec:ruler-clock} ends at a horizon.
+We take as a premise that the horizon which a late observer reads is the whole screen, of area \(A=NP_\star\ell_P^2\).
+\tagSupplied\ No record of the reference law supplies this premise or reaches level~\(202\).
+
+\paragraph{Three histories.} A late observer such as us measures today a microwave background with its acoustic peaks, the
+distances and redshifts of galaxies, the abundances of light elements and the ages of stars, on its own clock: the observer's
+history. Some records trace repair events that came before the observer emerged, and which records depend on which events belongs
+to the repair history, which has no global clock. A cosmological history such as \(\Lambda\)CDM is an effective reconstruction
+that explains the readings and predicts others, the observer's description and never the past of a container.
 
 A horizon in a space empty but for a constant \(\Lambda>0\) has the radius \(\sqrt{3/\Lambda}\): distances between free observers
 grow as \(e^{Ht}\) with \(H=c\sqrt{\Lambda/3}\), and a signal sent at the time \(t\) covers at most \(\int_t^\infty c\,e^{-Hs}ds\), which
@@ -1176,19 +1238,19 @@ gives
  \Lambda=\frac{12\pi}{A},\qquad \Lambda\,\ell_P^2=\frac{12\pi}{N\,P_\star}=2.79729\times10^{-122}
  \label{eq:lambda}
 \end{equation}
-\cite[Theorem~6.1]{ophVacuum}. \tagLean\ No condition enters beyond the solution itself. Table~\ref{tab:values} lists what follows for a
-universe empty except for \(\Lambda\). The number \(\Lambda\ell_P^2\) is a pure number. Values in metres and seconds carry the uncertainty
+\cite[Theorem~6.1]{ophVacuum}. \tagLean\ No further condition enters. Table~\ref{tab:values} lists what follows in the vacuum case,
+a universe empty except for \(\Lambda\). The number \(\Lambda\ell_P^2\) is a pure number. Values in metres and seconds carry the uncertainty
 of the measured Planck length, \(1.1\) parts in \(10^5\). The cosmological constant is one of the smallest numbers in physics, and it has
 no accepted explanation. Here it is small because the screen is large, and nothing is balanced against anything else to make it so.
 Banks and Bousso tied it to a count of states before us \cite{banks2001,bousso2000}.
-And as cells are neither added nor lost, the vacuum is the same at every epoch: a vacuum density that is a fixed amount over the number
-of cells has \(w=-1\) exactly when that number is constant \cite[Theorem~6.3]{ophVacuum}. \tagLean
+And as cells are neither added nor lost, every reading of the vacuum term, at any redshift, gives the same value: a vacuum density
+that is a fixed amount over the number of cells has \(w=-1\) exactly when that number is constant \cite[Theorem~6.3]{ophVacuum}. \tagLean
 
 \begin{table}[ht]
 \centering
 \small
 \renewcommand{\arraystretch}{1.12}
-\caption{What the screen of level \(202\) gives for a universe empty except for \(\Lambda\) \cite[Section~6]{ophVacuum}.}
+\caption{What the screen of level \(202\) gives in the vacuum case, a universe empty except for \(\Lambda\) \cite[Section~6]{ophVacuum}.}
 \label{tab:values}
 \begin{tabular}{@{}lll@{}}
 \toprule
@@ -1229,23 +1291,22 @@ test. A sharp comparison is a test, because nothing is left to adjust: one split
   \node[font=\footnotesize,text=\c!90!black,anchor=north,align=flush center] at (\x,-0.15)
     {\textbf{\l\ splits}\\\(\h\)};}
 \node[anchor=west,align=left,font=\footnotesize,text width=4.9cm] at (9.75,2.2)
-  {\textbf{One split more, four times the cells.}\\[3pt] The next sphere has twice the radius. Its edge is twice as far away, and empty
-   space expands half as fast. The numbers give this rate in \(\kmsMpc\).\\[5pt] Distances and ages of galaxies put it between
+  {\textbf{One split more, four times the cells.}\\[3pt] The next sphere has twice the radius. Its edge is twice as far away, and the
+   vacuum rate is half as large. The numbers give this rate in \(\kmsMpc\).\\[5pt] Distances and ages of galaxies put it between
    \(39\) and \(91\). One sphere fits.};
 \end{tikzpicture}
-\caption{Three sizes of the screen, with the rate at which empty space expands for the observers of each. Cells are drawn far too
-large.}
+\caption{Three sizes of the screen, with the expansion rate of the vacuum case for each. Cells are drawn far too large.}
 \label{fig:sizes}
 \end{figure}
 
 \subsection{Comparison with the sky}
 \label{sec:sky}
 
-The sky is not empty, and what astronomers read is the expansion of vacuum and matter together. In a flat universe of matter and a
-constant vacuum the present rate is \(H_0=H_\Lambda/\sqrt{1-\Omega_m}\), where \(\Omega_m\) is the present share of matter
+The sky is not empty. Astronomers read redshifts, distances and the microwave background today and reconstruct from them an
+expansion of vacuum and matter together. In a flat reconstruction with matter and a constant vacuum the present rate is \(H_0=H_\Lambda/\sqrt{1-\Omega_m}\), where \(\Omega_m\) is the present share of matter
 \cite[Proposition~8.1]{ophVacuum}, and the screen does not fix this share. With the matter share of the Planck satellite,
-\(\Omega_m=0.3153\pm0.0073\) \cite{planck}, the screen gives \(H_0=66.79\pm0.36\kmsMpc\), an age of \(13.92\) billion years on the clock of
-a freely floating observer, and the onset of acceleration at redshift \(0.63\) \cite[Section~8]{ophVacuum}. Table~\ref{tab:sky} sets the
+\(\Omega_m=0.3153\pm0.0073\) \cite{planck}, the screen gives \(H_0=66.79\pm0.36\kmsMpc\), and the \(\Lambda\)CDM reconstruction with these values assigns an age of
+\(13.92\) billion years and puts the onset of acceleration at redshift \(0.63\) \cite[Section~8]{ophVacuum}. Table~\ref{tab:sky} sets the
 numbers beside the sky, with galaxy distances from the Dark Energy Spectroscopic Instrument (DESI).
 
 \begin{table}[ht]
@@ -1271,8 +1332,8 @@ Reading & Screen & Measured & Difference\\
 The microwave sky agrees with the screen. Galaxy distances combined with the microwave sky place the vacuum rate three percent
 higher, and with the survey's own scale and a free share of matter the best fit of the screen reaches \(\chi^2=21.6\) for twelve degrees of
 freedom, where a correct theory stays below \(21.0\) in \(95\) percent of all cases \cite[Section~8]{ophVacuum}. The distance ladder lies
-further away. Fits that let the vacuum change with time prefer a change at \(2.8\) to \(4.2\) standard deviations \cite{desi}, while a
-screen of fixed size allows none. These comparisons pass through fits of the standard cosmological model, and we list the
+further away. Fits in which the vacuum term differs between redshifts prefer a difference at \(2.8\) to \(4.2\) standard deviations
+\cite{desi}, while a screen of fixed size allows none. These comparisons pass through fits of the standard cosmological model, and we list the
 mismatches as they stand. A constant vacuum in the third data release of DESI is registered in advance \cite{custody}.
 
 \subsection{Composite observers on stable laws}
@@ -1372,7 +1433,8 @@ call it science, and one question it can ask is how the machine works.
 We do not claim to prove that we live in the level-\(202\) sphere. What we show is that the holographic world that emerges in that
 sphere would be indistinguishable, to the observers inside it, from our Universe: they find one history and stable laws, records that
 obey the quantum rules, the gauge algebra of the Standard Model, a ball of three directions of space around each of them in a
-shared spacetime of four, de Sitter space with gravity under the premise of Section~\ref{sec:ruler-clock}, and a cosmological
+shared spacetime of four with gravity, a static de Sitter patch in the vacuum case under the premise of
+Section~\ref{sec:ruler-clock}, and a cosmological
 constant within \(1.7\) percent of Planck's value, with the mismatches of Table~\ref{tab:sky}.
 
 The hypothesis goes one step further: we are those observers. Each of us is a patch of the screen whose journal only grows. Version
@@ -1407,7 +1469,8 @@ hologram of a static patch on its horizon \cite{shaghouliansusskind2022}, and Ch
 observables of a static patch tied to an observer form an algebra whose entropy is largest for empty de Sitter space \cite{clpw2023}. OPH
 takes the place of the hologram, at each observer's horizon, and the observer as part of what is described. The direction differs: these
 works start from de Sitter space and find a finite entropy and an observer in it, while OPH starts from a finite screen and its
-observers, and the static patch is what their ruler and clock read.
+observers, and the static patch is what their ruler and clock read in the vacuum case; for a late observer whose world holds matter it
+is one comparison.
 
 \paragraph{Thermodynamics of spacetime.} Jacobson derived Einstein's equation as an equation of state from the entropy of horizons
 \cite{jacobson95} and from the equilibrium of entanglement in small balls \cite{jacobson16}, and with Visser extended it to diamonds in de
@@ -1468,7 +1531,8 @@ by \(3\pi/\Lambda\) in Planck units \cite{bousso2000}. Cohen, Kaplan and Nelson,
 through holography \cite{cohenKaplanNelson1999,li2004}. OPH agrees with Banks that the constant is an input and adds a definite count
 with a definite cell area, so the value can be tested. Sorkin and collaborators tied the constant to a count of the elements of a causal
 set, through unimodular gravity; there it fluctuates by about the inverse square root of the four-volume \cite{ahmed2004}. The two
-accounts part on a test: in everpresent \(\Lambda\) the constant changes with time, and on a fixed screen it does not.
+accounts part on a test: in everpresent \(\Lambda\) the constant fluctuates along the reconstructed history, and on a fixed screen
+every reading gives the same value.
 
 \paragraph{The extra gravity of galaxies.} Milgrom proposed a law for galaxies with one acceleration scale \cite{milgrom1983}, McGaugh,
 Lelli and Schombert found that the accelerations of rotating galaxies follow one relation \cite{mls2016,sparc2016}, and Verlinde derived a
@@ -1493,16 +1557,21 @@ Our architecture is a candidate solution of \(T(U)=U\), and a rigid one; its pre
 solution is excluded. Its fair repair settles from a random screen into one history, one universe up to gauge, the algebra
 \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) and patterns that last; its journals are balls whose records obey the quantum rules,
 read as a field in two directions of space and share one causal set. Two readings of a patch hold
-a ball of three directions; with a ruler and a clock made of records the ball is de Sitter space, and full boundaries give
-Einstein's equation. The screen of level \(202\) gives \(\Lambda\ell_P^2=2.79729\times10^{-122}\). Our hypothesis is that we are
+a ball of three directions; with a ruler and a clock made of records the ball of the vacuum case is a static de Sitter patch, and
+full boundaries give Einstein's equation. Read as a late observer's horizon, the screen of level \(202\) gives
+\(\Lambda\ell_P^2=2.79729\times10^{-122}\). Our hypothesis is that we are
 its observers, and what we claim is that the world that emerges in it would be indistinguishable, to its observers, from our
 Universe.
 
-The Unison Arc law is the reference member of the Unison family of repair laws, our leading candidate family. In these laws
-observers reconstruct a quantum field in two space dimensions and one time from their own records: the field description fits
-the records with held predictions, and a classical Gaussian description fits the same readings. A reconstruction of de Sitter
-space with gravity has been shown only conditionally. Other laws are under investigation, and the final law, the one that unifies
-the theory and discharges all premises, has not been found.
+On the reference law one history, settlement, the light cone as an order of journals and the shared causal order are discharged
+on sixteen settled spheres. The fair coin and the gauge algebra hold by construction on the declared code, and the global form of
+the group is open. The Born rule is built into the instrument. The field in two space dimensions and one time is conditional on a
+supplied action, and a classical field fits as well. The physical clock is open. A three-dimensional reconstruction with gravity
+is shown only conditionally, and holographic decoding into three dimensions has not been achieved. The records select neither a
+static nor an expanding chart. The balance of entropy and area and the dark sector are open. The value of \(\Lambda\) is a theorem
+with declared premises, and the coupling a theorem with a declared map. The final law, the one that unifies the theory and
+discharges all premises, has not been found, and we are searching for it. It must produce exactly the measured
+particle spectrum and meet all \(31\) criteria of OpenWave.
 
 \paragraph{Where the case is weaker.}
 \begin{itemize}[leftmargin=1.3em,itemsep=2pt,topsep=3pt]
@@ -1513,22 +1582,22 @@ faster expansion than \(66.79\kmsMpc\) (Table~\ref{tab:sky}).
 select its \(202\) splits (Section~\ref{sec:rungs}). The coupling is no input from observation. The map from the coupling read inside
 one cell to the measured constant is declared, and for each declared map self-consistency forces one fixed point, which sets the area
 \(P_\star\ell_P^2\) of one cell (Section~\ref{sec:horizon}).
-\item \emph{Conditional proofs.} De Sitter space is proved given the ruler and the clock, and that these are the instruments' own awaits a
-formal proof \tagConditional[ruler and clock]; on the Unison Arc law the records do not select the clock. Einstein's equation follows by
-theorem from the balance of entropy and area on small balls in ten frames. The balance itself is proved wherever the records of a ball
-fill its boundary \cite[Theorem~7.1]{ophSpacetime}, and each fair coin of the reference law sits at the top of such a bound for its own repair
-\cite[Proposition~5.6]{ophDark}. No observer of the reference law has read the areas, clocks and ten frames that would turn its records
-into the balance.
-\item \emph{Identifications.} Without pulses the records of the reference law equal those of a two-level clock, and among them we do not detect the measured
-particle spectrum. Which excitations are the electron, the quarks and the photon, and which loops and fluxes select the global form of
-the gauge group, has not been shown. \tagOpen
+\item \emph{Conditional proofs.} The static de Sitter patch of the vacuum case is proved given the ruler and the clock, and that these
+are the instruments' own awaits a formal proof \tagConditional[ruler and clock]; on the reference law the physical clock is open.
+Einstein's equation follows by theorem from the balance of entropy and area on small balls in ten frames. The balance itself is proved
+wherever the records of a ball fill its boundary \cite[Theorem~7.1]{ophSpacetime}. No observer of the reference law has read the
+areas, clocks and ten frames that would turn its records into the balance.
+\item \emph{Identifications.} Among the records of the reference law we do not detect the measured particle spectrum. Which
+excitations are the electron, the quarks and the photon, and which loops and fluxes select the global form of the gauge group, has
+not been shown. On the reference law the field never acts back on the loads, and the action that makes it quantum is supplied.
+\tagOpen
 \end{itemize}
 
 \paragraph{What decides.} Experiment. Two things have to be pinned down for it: the exact repair rule, and the reconstruction of the fields
 that observers find inside. Where those fields differ from what general relativity and the Standard Model say, there is a test. Our
 predictions are frozen on the Bitcoin blockchain before the data that decide them are read, together with the result that would refute them
-\cite{custody,nakamoto2008}, and a miss is published as prominently as a hit. One failure would be plain: if the strength of the vacuum
-changes with time, our horizon is no screen of fixed size.
+\cite{custody,nakamoto2008}, and a miss is published as prominently as a hit. One failure would be plain: if readings of the vacuum term
+differ between redshifts, our horizon is no screen of fixed size.
 
 General relativity and quantum field theory lose nothing in this account. They are the descriptions that observers make of what
 they agree on, as the flat map is the description that serves a walk across town, and OPH recovers them, gravity under the premise of Section~\ref{sec:ruler-clock}.
@@ -1551,10 +1620,10 @@ Step and kind & Source\\
 \bottomrule
 \endfoot
 The loop closes, recovering the journals (Section~\ref{sec:closes})\newline \tagProved\ \tagLean\ \tagRecorded & text;
-\lawref{round_screen/README.md}{settled runs}, \cite{ophSimulationData}; \cite[Theorem~7.3]{ophConsensus};
-\cite[Theorem~7.1, Proposition~10.2, Section~10.4]{ophExecutable}\\
-The law and its runs (Section~\ref{sec:architecture})\newline \tagModel\ \tagRecorded\ \tagSupplied & \lawref{SPEC.md}{specification},
-\cite[Sections~3, 8 and~13]{ophExecutable}, \cite{ophUnisonArc}, \cite{ophSimulationData}\\
+\spindleref{manifest.json}{settled runs}, \cite{ophSimulationData}; \cite[Theorem~7.3]{ophConsensus};
+\cite[Section~3, Theorem~7.1, Proposition~10.2]{ophExecutable}\\
+The law and its runs (Section~\ref{sec:architecture})\newline \tagModel\ \tagRecorded\ \tagSupplied & \spindleref{README.md}{reference law}, \loomref{README.md}{control law},
+\lawref{SPEC.md}{settlement}, \cite[Sections~3, 8 and~13]{ophExecutable}, \cite{ophUnisonSpindle,ophUnisonLoom,ophSimulationData}\\
 One fair repair (Section~\ref{sec:fair})\newline \tagProved\ \tagLean & \cite[Theorem~3.1]{ophMicro}; \cite[Propositions~3.4 and~3.6,
 Corollary~3.5]{ophExecutable}\\
 Settling (Section~\ref{sec:settling})\newline \tagLean & \cite[Theorem~4.8]{ophConsensus}, Theorem~7.3; \cite[Theorem~4.1]{ophExecutable}\\
@@ -1575,9 +1644,10 @@ Loops and names (Section~\ref{sec:gauge})\newline \tagProved\ \tagLean & \cite[T
 Theorem~5.3; \leanref{Screen/HolonomyInterference}{holonomy\_rechart\_conjugate}\\
 Twelve answers, charges, one generation (Section~\ref{sec:gauge})\newline \tagProved\ \tagLean & \cite[Theorem~4.2]{ophGauge}, Lemma~4.1, Proposition~4.3; \leanref{Screen/A5Commutant}{commutant\_decomposition}, \leanref{Screen/A5OPH}{sum\_eq\_eleven}; charges and one generation: \cite[Theorem~6.2, Propositions~8.1 and~8.2, Theorem~8.3]{ophGauge}\\
 The ports of the law (Section~\ref{sec:gauge})\newline \tagProved\ \tagSupplied & \cite[Proposition~5.1]{ophGauge};
-\leanref{Screen/Z6Descent}{kernel\_on\_realized\_weights}, \lawref{ports/README.md}{twelve ports}, \cite[Section~5.1]{ophExecutable}\\
+\leanref{Screen/Z6Descent}{kernel\_on\_realized\_weights}, \lawref{ports/README.md}{twelve ports}, \spindleref{README.md}{free turn},
+\spindleref{RECIPROCAL.md}{response to transfers}, \cite[Section~5.1]{ophExecutable}\\
 What lasts, locality (Section~\ref{sec:lasts})\newline \tagProved\ \tagLean\ \tagSupplied & \cite[Theorem~8.2]{ophParticles}, Proposition~4.1, Theorems~4.2 and~5.1, Propositions~6.1 and~7.1, Section~8; \lawref{proofs/openwave/row_04/PairWindow.lean}{\texttt{distinguish}}; locality: \cite[Theorem~7.4]{ophConsensus},
-Proposition~7.5; \leanref{ObserverPatchHolography/Locality/NoSignalling}{ptraceFst\_local\_kraus}\\
+Proposition~7.5; \leanref{ObserverPatchHolography/Locality/NoSignalling}{ptraceFst\_local\_kraus}; \loomref{BALANCE.md}{Gauss gain}\\
 A journal is a ball (Section~\ref{sec:ball-of-contacts})\newline \tagLean & \cite[Theorem~7.1]{ophConsensus}, Corollary~7.2;
 \leanref{Geometry/ObserverReceiptShells}{holds\_iff\_graph\_ball}, \leanref{Geometry/PatchObserver}{pool\_iff\_ball},
 \leanref{Geometry/PatchObserver}{patches\_agree}\\
@@ -1590,15 +1660,16 @@ Corollary~5.3, Theorems~6.1 to~6.4; \cite[Proposition~6.1]{ophExecutable}; \lean
 \leanref{EventAlgebra/ProductSplitSeparability}{productDiagonal\_slotLocal\_chsh\_le\_two}\\
 The field on a patch (Section~\ref{sec:field})\newline \tagModel\ \tagProved\ \tagSupplied & \cite[Theorem~6.1]{ophMicro}, Section~6,
 Theorem~7.2; \cite[Theorem~4.4]{ophSpacetime}; \cite[Theorem~7.3]{ophGauge}; \leanref{Screen/AreaWeightedFaceStep}{step\_stable}\\
-A field read from the records of the law (Section~\ref{sec:field})\newline \tagRecorded\ \tagModel & \cite[Sections~8.2
-and~9.1]{ophExecutable}; \lawref{round_screen/FIELD.md}{field description}, \lawref{round_screen/spectra/README.md}{replay}\\
+A field read from the records of the law (Section~\ref{sec:field})\newline \tagRecorded\ \tagConditional & \cite[Sections~8.3
+and~8.4]{ophExecutable}; \spindleref{HORIZON.md}{electric reports}, \spindleref{NULL_CURRENT.md}{quantum current},
+\loomref{QUANTUM_SURFACE.md}{field description}, \loomref{RELATIVITY.md}{two lowest bands}, \loomref{GAUGE.md}{four groups}\\
 The action of a history (Theorem~\ref{thm:action})\newline \tagLean & proof above;
 \leanref{InformationProjection/LogTransitionAction}{markov\_\allowbreak path\_\allowbreak law\_\allowbreak eq\_\allowbreak gibbs},
 \leanref{InformationProjection/LogTransitionAction}{action\_\allowbreak unique\_\allowbreak up\_\allowbreak to\_\allowbreak gauge},
 \leanref{InformationProjection/PathGibbs}{modal\_\allowbreak path\_\allowbreak least\_\allowbreak action},
 \leanref{Variational/DiscreteEulerLagrange}{stationary\_\allowbreak localAction\_\allowbreak discreteEulerLagrange},
 \leanref{Variational/DiscreteNoether}{noether\_\allowbreak current\_\allowbreak constant\_\allowbreak on\_\allowbreak finite\_\allowbreak chain}\\
-One causal order (Section~\ref{sec:order})\newline \tagLean\ \tagRecorded & \cite[Corollary~8.3]{ophConsensus}, Proposition~8.1, Theorem~8.2, Proposition~8.4; \cite[Theorem~3.4]{ophSpacetime}; \cite[Theorem~7.3, Section~8.5]{ophExecutable};
+One causal order (Section~\ref{sec:order})\newline \tagLean\ \tagRecorded & \cite[Corollary~8.3]{ophConsensus}, Proposition~8.1, Theorem~8.2, Proposition~8.4; \cite[Theorem~3.4]{ophSpacetime}; \cite[Theorem~7.2, Section~8.2]{ophExecutable};
 \leanref{Geometry/SourceNetLayeredOrder}{layerPrec\_iff\_reflTransGen}, \leanref{EventAlgebra/ObserverProtocol}{shared\_order\_least},
 \holoref{diamonds/Diamonds.lean}{\texttt{diamond\_iff}}\\
 Counts, light cone and Lorentz group (Section~\ref{sec:order})\newline \tagProved\ \tagLean & \cite[Propositions~3.5 to~3.8, Theorems~3.9
@@ -1609,35 +1680,43 @@ and~3.11, Proposition~3.12]{ophSpacetime}; \leanref{Geometry/SourceNetCausalCone
 Three directions (Section~\ref{sec:order})\newline \tagProved & \cite[Proposition~3.3]{ophSpacetime}\\
 Any order and any protocol can be drawn (Section~\ref{sec:drawings})\newline \tagProved & Theorems~\ref{thm:drawing}
 and~\ref{thm:protocol}, proofs above; \cite[Theorem~8.2]{ophConsensus}\\
-The inside-out ball (Section~\ref{sec:journal-ball})\newline \tagLean\ \tagProved\ \tagModel & \cite[Theorems~11.1 and~11.2, Proposition~11.3]{ophExecutable}; \cite[Theorems~4.2 and~4.3]{ophSpacetime}; \holoref{receivers/InsideOut.lean}{\texttt{recover\_read}},
+The inside-out ball (Section~\ref{sec:journal-ball})\newline \tagLean\ \tagProved\ \tagModel & \cite[Theorems~11.1 and~11.2, Proposition~11.3, Section~8.8]{ophExecutable}; \spindleref{SPREAD.md}{slow band};
+\cite[Theorems~4.2 and~4.3]{ophSpacetime}; \holoref{receivers/InsideOut.lean}{\texttt{recover\_read}},
 \holoref{receivers/FourReadings.lean}{\texttt{fourIndependent}},
 \leanref{ObserverPatchHolography/EinsteinBranch/SurfaceHistoryReconstruction}{rank\_three}\\
-Two readings and the ball (Section~\ref{sec:third})\newline \tagProved & \cite[Theorem~4.7]{ophSpacetime}, Lemma~4.5, Proposition~4.6, Theorem~4.8, Propositions~4.9 and~4.11\\
-Ruler, clock and de Sitter space (Section~\ref{sec:ruler-clock})\newline \tagProved\ \tagLean\ \tagSupplied\
+Two readings and the ball (Section~\ref{sec:third})\newline \tagProved\ \tagOpen & \cite[Theorem~4.7]{ophSpacetime}, Lemma~4.5,
+Proposition~4.6, Theorem~4.8, Propositions~4.9 and~4.11; \spindleref{SHELL_WAVE.md}{shell}, \spindleref{OUTGOING.md}{outgoing},
+\spindleref{HORIZON.md}{incoming}\\
+Ruler and clock: the vacuum case (Section~\ref{sec:ruler-clock})\newline \tagProved\ \tagLean\ \tagSupplied\
 \tagConditional[ruler and clock] & \cite[Theorem~5.6]{ophSpacetime},
 Propositions~5.4, 5.5 and~5.10, Theorem~5.8;
 \holoref{common/settled/skytime/Interval.lean}{\texttt{return\_rate}},
 \holoref{common/settled/scopes/Overlap.lean}{\texttt{common\_pole}, \texttt{metric}}\\
-Five round trips on the law (Section~\ref{sec:ruler-clock})\newline \tagPrepared & \cite[Sections~8.3 and~8.4]{ophExecutable};
-\lawref{round_screen/RADAR.md}{five round trips}, \lawref{round_screen/NEIGHBOURS.md}{two local clocks}\\
+The clock of a home, and what the records select (Section~\ref{sec:ruler-clock})\newline \tagLean\ \tagRecorded\ \tagOpen &
+\cite[Propositions~9.1 and~9.2, Sections~8.5 to~8.7]{ophExecutable};
+\leanref{ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock}{common\_random\_time}, \spindleref{Fringes.lean}{\texttt{of\_probabilities}},
+\spindleref{CLOCK.md}{signs}, \spindleref{WINDING.md}{turns}, \spindleref{CLOCK_TRIAL.md}{cohort}, \spindleref{RADAR.md}{charts},
+\spindleref{INBOXES.md}{inboxes}, \spindleref{COAST.md}{small distances}\\
 Order and clocks leave one metric (Section~\ref{sec:metric})\newline \tagProved & \cite[Theorem~3.13]{ophSpacetime}, \cite{hawkingkingmccarthy1976,malament1977}\\
-One stock, read as area (Section~\ref{sec:stock})\newline \tagLean\ \tagProved\ \tagModel & \cite[Proposition~6.1]{ophSpacetime}, Propositions~6.2 and~6.3; \leanref{ObserverPatchHolography/EinsteinBranch/TileCapacity}{fixed\_volume\_capacity\_bound},
-\holoref{common/settled/sky/Sky.lean}{\texttt{capacity}}; the fair coin at its ceiling: \cite[Proposition~5.6]{ophDark}\\
+One stock, read as area (Section~\ref{sec:stock})\newline \tagLean\ \tagProved & \cite[Proposition~6.1]{ophSpacetime}, Propositions~6.2 and~6.3; \leanref{ObserverPatchHolography/EinsteinBranch/TileCapacity}{fixed\_volume\_capacity\_bound},
+\holoref{common/settled/sky/Sky.lean}{\texttt{capacity}}\\
 Entropy for area (Section~\ref{sec:stock})\newline \tagLean\ \tagOpen & \cite[Theorem~7.1]{ophSpacetime}, Theorem~7.2, Propositions~7.3 and~8.1;
 \leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_on\_fixed\_volume\_path},
 \leanref{ObserverPatchHolography/EinsteinBranch/Consensus}{bare\_consensus\_not\_einstein\_complete},
-\holoref{common/settled/survival/Balance.lean}{\texttt{cut}, \texttt{matched}}; \cite[Section~12]{ophExecutable}\\
+\holoref{common/settled/survival/Balance.lean}{\texttt{cut}, \texttt{matched}}; \cite[Section~12]{ophExecutable};
+\spindleref{LABELLED_RULER.md}{labelled ruler}\\
 Ten balls (Section~\ref{sec:einstein})\newline \tagLean\ \tagProved & \cite[Theorem~8.4]{ophSpacetime}, Lemmas~8.2 and~8.3, Corollary~8.5; \leanref{ObserverPatchHolography/EinsteinBranch/SmallBall}{fixedVolumeAreaCoefficient},
 \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound}\\
 Einstein at the centre (Section~\ref{sec:centre})\newline \tagProved\ \tagLean\ \tagOpen & \cite[Theorem~9.1]{ophSpacetime}, Table~1, Proposition~8.8;
 \holoref{common/settled/scopes/Window.lean}{\texttt{sharp}, \texttt{bound}}\\
 Around a source (Section~\ref{sec:source})\newline \tagProved & \cite[Theorem~10.1]{ophSpacetime},
 Propositions~10.2 and~10.3; \leanref{ObserverPatchHolography/EinsteinBranch/StaticMassFlux}{mass\_flux}\\
-Shared records gravitate (Section~\ref{sec:source})\newline \tagLean\ \tagSupplied & \cite[Theorem~10.5, Corollary~10.6]{ophSpacetime};
+Shared records gravitate (Section~\ref{sec:source})\newline \tagLean\ \tagSupplied\ \tagOpen & \cite[Theorem~10.5, Corollary~10.6]{ophSpacetime};
 \cite[Theorem~5.3]{ophDark}, Theorem~6.1;
 \leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{overlap\_response\_difference\_bound},
-\leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{shared\_record\_tensor\_bound}\\
-The count fixes the vacuum (Section~\ref{sec:horizon})\newline \tagLean\ \tagModel & \cite[Theorem~6.1]{ophVacuum},
+\leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{shared\_record\_tensor\_bound};
+\loomref{GRAVITY_DIRECT.md}{direct test}\\
+The count fixes the vacuum (Section~\ref{sec:horizon})\newline \tagLean\ \tagSupplied & \cite[Theorem~6.1]{ophVacuum},
 Theorem~6.3; area of a cell in \cite[Theorem~3]{ophAlpha};
 \leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{level202\_amplitudes\_from\_\allowbreak horizon\_area},
 \leanref{ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw}{w\_eq\_drift},
@@ -1662,7 +1741,7 @@ B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Unison Arc Law, Agreed Journals and What Observers Measure}, 2026.
+\emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
 
 \bibitem{ophMicro}
@@ -1705,14 +1784,18 @@ B.~M\"uller, A.~Osika, and D.~A.~Friedman,
 \emph{The Fine-Structure Constant as an OPH Pixel Fixed Point}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/fine_structure_constant_derivation.pdf}.
 
-\bibitem{ophUnisonArc}
-B.~M\"uller et al., \emph{The Unison Arc law: specification, runs and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison/round_screen}.
+\bibitem{ophUnisonSpindle}
+B.~M\"uller et al., \emph{The Unison Spindle law: specification, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}.
+
+\bibitem{ophUnisonLoom}
+B.~M\"uller et al., \emph{The Unison Loom law: control law, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom}.
 
 \bibitem{ophSimulationData}
-Pragma Research, \emph{Simulation data of the Unison Arc law}, 2026. Release 20261218-spectra-v1, manifest SHA-256
-\nolinkurl{a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8}.
-\url{https://floatingpragma.ai/experiments/lss202-data.html}.
+Pragma Research, \emph{Simulation data of the Unison Spindle law}, 2026. Archive manifest SHA-256
+\nolinkurl{ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767}.
+\url{https://floatingpragma.ai/experiments/lss202-data.html#data-spindle}.
 
 \bibitem{ophrepo}
 FloatingPragma, \emph{Observer Patch Holography: papers, Lean library and executable model}, 2026.
@@ -2072,10 +2155,12 @@ Alexander Osika, \href{mailto:alex@snrgystudios.com}{\texttt{alex@snrgystudios.c
 
 \noindent\textbf{Data Availability declaration:} Source manuscripts, public
 PDFs, simulation code, and implementation notes are available through the OPH
-repository and its linked public artifacts. The runs of the Unison Arc law on twenty complete settled spheres of levels
-\(0\) to \(4\), with the journals and records of their homes, are published with checksums in a public archive~\cite{ophSimulationData}. Hardware and prototype evidence supports no claim of this manuscript; the finite receipts, verifier code and configurations behind the stated implementation claims are in the repository.
+repository and its linked public artifacts. The runs of the Unison Spindle law on eight settled spheres of \(80\) and \(320\)
+homes, with the journals and records of their homes, are published with checksums in a public archive~\cite{ophSimulationData}, and
+the cohort of eight fresh spheres, run on the reference law and on its control, is in the folder of the reference law with its
+manifests~\cite{ophUnisonSpindle}. Hardware and prototype evidence supports no claim of this manuscript; the finite receipts, verifier code and configurations behind the stated implementation claims are in the repository.
 
-\noindent\textbf{Code Availability declaration:} The code is in the OPH repository, and the executable model, the Unison Arc law with its specification, proofs and tests, is in its model directory \cite{ophrepo,ophUnisonArc}.
+\noindent\textbf{Code Availability declaration:} The code is in the OPH repository, and the executable model, the Unison Spindle law with its control the Unison Loom law, their code, proofs and tests, is in its model directory \cite{ophrepo,ophUnisonSpindle,ophUnisonLoom}.
 
 \noindent\textbf{Ethics declaration:} not applicable.
 

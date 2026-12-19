@@ -14,7 +14,10 @@ order of a Lorentzian metric unchanged, and the causal order fixes the
 metric up to such a factor (Hawking, King and McCarthy 1976; Malament 1977).
 On the spatially flat family the conformal factor is the entire background,
 so every profile $\sigma$ has the causal order of flat space in comoving
-coordinates. The layered read law of the source-net construction places an
+coordinates. Each profile is an effective chart that observers fit to a
+growing survey of their records; none is the past of a container, and a
+causal order supplies no elapsed time. The layered read law of the
+source-net construction places an
 event at every $(j,s)$ for a site $s$ in a population $S$, lets $(j+1,t)$
 read $(j,s)$ whenever $\|t-s\|\le a$, and takes the reflexive transitive
 closure of the reads as the order. Written in comoving coordinates with the
@@ -149,9 +152,9 @@ by this calculation.
 \begin{corollary}[Redshift as a count ratio]
 \label{flrw:redshift}
 Let two congruent comoving diamonds, with the same comoving cells and the
-same conformal ticks, lie at the emission epoch, of scale $\sigma_e$, and
-at the reception epoch, of scale $\sigma_0$, the profile being constant
-across each. Their masses are $n_e=\kappa\sigma_e^4$ and
+same conformal ticks, lie where the chart places the emission, at scale
+$\sigma_e$, and where it places the reception, at scale $\sigma_0$, the
+profile being constant across each. Their masses are $n_e=\kappa\sigma_e^4$ and
 $n_0=\kappa\sigma_0^4$ with the common factor
 $\kappa=\rho\Delta\sum_{(j,s)\in I}v_s$, and
 \begin{equation}
@@ -171,10 +174,13 @@ On this family the scale-factor profile is a statement about record
 production: a comoving cell of volume $v$ produces
 $\rho\,\sigma(\eta)^4\,\Delta\,v$ records per conformal tick, and a profile
 $\sigma(\eta)$ is the same datum as a record-production rate per comoving
-cell. The de Sitter profile $\sigma(\eta)=-1/(H\eta)$ on $\eta<0$ solves
-$d\sigma/d\eta=H\sigma^2$, and its record density per comoving cell is
-$n(\eta)\propto(H\eta)^{-4}$; the vacuum of a screen of fixed area,
-$w=-1$, corresponds to this profile. The Lean module
+cell. In the vacuum case, a description with a constant vacuum term and
+no matter, the de Sitter profile $\sigma(\eta)=-1/(H\eta)$ on $\eta<0$
+solves $d\sigma/d\eta=H\sigma^2$, and its record density per comoving cell
+is $n(\eta)\propto(H\eta)^{-4}$; the vacuum of a screen of fixed area,
+$w=-1$, corresponds to this profile. A late observer's description with
+matter uses another profile, and the de Sitter profile is one comparison
+among them. The Lean module
 \texttt{SourceNetConformalRecordDensity} checks the
 order invariance, the mass identity and sandwich, the clock enclosure
 \eqref{flrw:eq-clock-enclosure}, the redshift identity and the de Sitter

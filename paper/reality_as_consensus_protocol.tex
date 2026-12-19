@@ -51,16 +51,17 @@ that are possible at the same moment can be brought together again, then every
 fair order of work ends in the same place. One thing stands in the way: a loop of
 comparisons that does not close, like the day that goes missing on a trip around
 the world. Such loops are exactly what no change of private conventions can hide,
-and this freedom is gauge freedom. The Unison Arc law, the reference law of
+and this freedom is gauge freedom. The Unison Spindle law, the reference law of
 Observer Patch Holography, meets the conditions. Its native observers do not think.
 They execute one fixed repair rule, end with the same records in every legal order of
-work and rebuild one shared history. The
+work and rebuild one shared history. On every settled sphere of the law two
+receivers with different arrival records rebuild the same one. The
 patch around each observer, a ball of contacts, holds its history, and nothing
 beyond it can reach the observer. Who read whose record is one causal order that
 all share, and it has no durations. Written records commute, and running the work
 on many machines, or with small errors, changes nothing that observers read.
-Other laws are under investigation, and the final law, the one that unifies the
-theory and discharges all premises, has not been found.
+The final law, the one that unifies the theory and discharges all premises, has
+not been found, and we are searching for it.
 \end{abstract}
 
 \section{The argument in one page}
@@ -102,7 +103,7 @@ some entry unchanged (Theorem~\ref{thm:holonomy}). \tagProved
 \item Renaming entries in private changes no comparison. The loops, up to one
 common renaming, are all that a renaming cannot hide
 (Theorem~\ref{thm:gauge}). This is the content of gauge freedom. \tagProved
-\item In the Unison Arc law the evening-out of loads in a pass has one outcome for
+\item In the Unison Spindle law the evening-out of loads in a pass has one outcome for
 every order that respects the sealed priority (Theorem~\ref{thm:pass}). \tagLean
 \item The journals have one outcome for every order of work, and the journal of
 an observer after \(k\) rounds is the ball of cells within \(k\) contacts
@@ -657,16 +658,29 @@ reads and no repair touches is a copy of the same kind, and it changes no fact.
 
 \subsection{Closed loops in the model}
 
-In the Unison Arc law every loop closes. Loads, readings and journal entries are
-copied as they stand, so their carry rule is \(1\) on every contact. The private
-hand of a home is turned at every load change from \(n\) to \(m\) by
-\(R_{mn}=F_mF_n^\dagger\), where \(F_n\) is a fixed frame for load \(n\)
-\lawref{ports/README.md}{five-level hand} \tagModel. On the three loads of a home
-these turns are a carry rule of the kind of Theorem~\ref{thm:gauge}: they
-telescope, so around every sequence of load changes that returns to the starting
-load their product is the identity, and renaming by the frames \(F_n\) removes
-them. Nothing stands in the way of a shared record. The next two sections prove
-that the law reaches it.
+In the Unison Spindle law loads, readings and journal entries are copied as they
+stand, so their carry rule is \(1\) on every contact, and every loop of them closes.
+The private hand of a home is a vector of five levels, and it is carried by a rule of
+the kind of Theorem~\ref{thm:gauge}. Every seam holds a link, a unitary matrix with
+one block of three levels and one block of two, and when a moved unit leaves an odd
+total the two hands change homes through it \spindleref{README.md}{the law}
+\tagModel. Around each corner the links of its five or six seams multiply to a loop
+product. Renaming the frame of the hand at every home conjugates this product, so
+the traces of its two blocks are what no renaming can hide, and these traces are
+what the homes read at their corners and write into their journals
+\loomref{connection.py}{loop readings} \tagModel. The loops need not close: the
+links move with every transfer and with the loops themselves. They stand in no way of
+a shared record. The records are the readings, copied as they stand, and the loops
+are among the things that the records report.
+
+At every write the hand also makes one free turn. This turn is the one difference
+between Spindle and its control, the Unison Loom law \loomref{README.md}{control
+law}. Loom turns only the block of two levels, by a fixed phase per write. Spindle
+turns the whole hand with two frequencies, so a home's own signs can detect extra
+whole turns of its clock that a single phase hides \spindleref{CLOCK.md}{clock}.
+Everything else is shared: on every booking the loads, the transfers and the field
+readings of the two laws are identical, and only the hand signs differ. The next two
+sections prove that the law reaches its shared record.
 
 \section{The law evens out loads: one pass, any order}
 \label{sec:loads}
@@ -682,10 +696,10 @@ and needs no timetable.
 \end{intuition}
 
 Fix one pass on a prepared sphere: which neighbours share a seam, the loads at the
-start of the pass, and the sealed ballots. In the Unison Arc law every home visits
+start of the pass, and the sealed ballots. In the Unison Spindle law every home visits
 its neighbours in decreasing priority of the neighbour, so the ballots give every
 contact a \emph{priority}, and two contacts of one cell never have the same one
-\cite{ophUnisonArc}. Call a contact \emph{written} once it has met. It is \emph{ready} when it is
+\cite{ophUnisonSpindle}. Call a contact \emph{written} once it has met. It is \emph{ready} when it is
 unwritten and every contact of higher priority at its two ends is written. Writing a
 contact replaces the two loads by the evened-out ones, gives an odd unit to the end
 with the higher of the two readings of the seam, and leaves a record of the two
@@ -714,18 +728,20 @@ exactly when all are written. Theorem~\ref{thm:confluence} gives one outcome.
 \end{proof}
 
 The theorem holds for any finite set of contacts and any rule of writing, so the
-size of the sphere plays no role. In the Unison Arc law the unit that moves kicks
-the corner memory that was read, and these kicks are translations that commute with
-each other, so the kicks of a pass leave the same memories in every order. On every
-pass of the settled runs, an early and a late legal schedule give the same records,
-a check of the law \tagModel.
+size of the sphere plays no role. In the Unison Spindle law the readings of a pass
+are taken before any load moves, and the field of the seams moves only after every
+contact of the pass is written, so the field takes no part in the order of the
+writes. The turns of a contact act on the hands of its two homes. Two contacts that
+share no home act on different hands, and the contacts of one home act in the order
+of its priorities. On every pass of the settled runs, an early and a late legal
+schedule give the same load records, a check of the law \tagModel.
 
 \paragraph{What the pass does to the loads.}
 Measure how uneven the loads are by the sum of their squares. Equal loads and
 loads one apart keep this sum, and a double beside an empty cell lowers it from
 \(4\) to \(2\). So no write makes the loads less even, and every pair that is two
 apart when it meets is repaired. A later appointment can open such a gap again, so
-one pass need not finish the work. The Unison Arc law runs passes while a vacancy
+one pass need not finish the work. The Unison Spindle law runs passes while a vacancy
 and a double both exist anywhere, which the homes agree on by flooding two presence
 bits from neighbour to neighbour, and it stops at the first agreed state without
 both. Each strict repair keeps the total load and lowers the sum of squares by two,
@@ -898,7 +914,7 @@ Wolfram: when every order of updates gives one causal graph, a change in the ord
 updates acts like a change of reference frame and leaves the graph
 alone~\cite{wolfram2020,gorard2020}. Here the independence is a theorem about one
 fixed law on every finite sphere, checked in Lean, and on every settled sphere of the
-Unison Arc law two receivers with different arrival records rebuild one history.
+Unison Spindle law two receivers with different arrival records rebuild one history.
 \end{intuition}
 
 \begin{proof}
@@ -942,8 +958,8 @@ comparisons give a spacetime is the subject of the spacetime
 paper~\cite{ophSpacetime}, which also proves that a cone of influence kept by the sixty
 rotations of the cell and by one boost is the round light cone.
 
-\paragraph{The journals of the Unison Arc law.}
-In the Unison Arc law every home commits one version per pass, and every version
+\paragraph{The journals of the Unison Spindle law.}
+In the Unison Spindle law every home commits one version per pass, and every version
 references the previous versions of its home and of its three neighbours. A version reaches
 receiver \(i\) from origin \(j\) exactly \(d(i,j)\) versions after it was written,
 one contact per version. So version \(R\) of the journal of \(i\) holds the record
@@ -951,13 +967,14 @@ that \(j\) wrote at its version \(r\) exactly when \(r+d(i,j)\le R\), the form o
 Theorem~\ref{thm:journal-ball} for records written during the work. \tagLean\
 After the last active version \(T\) the versions keep flooding, and home \(i\)
 seals at version \(T+e_i+1\), with a seal that binds the digest of every home's
-stop version \lawref{SPEC.md}{specification of the law} \tagModel. On twenty settled
-spheres of levels \(0\) to \(4\), with \(20\) to \(5{,}120\) homes and four seeds
-per level, home \(0\) and the last home keep distinct arrival records and rebuild
-the same active history, with equal digests \tagRecorded\ \cite{ophSimulationData}.
-On one settled sphere of level \(3\) with \(1{,}280\) homes and \(195\) active
-writes, home \(0\) seals at version \(243\) and home \(15\) at version \(240\), and
-both hold the same active history. \tagRecorded
+stop version \lawref{versions.py}{delivery and seal} \tagModel. On eight settled
+spheres, four of \(80\) and four of \(320\) homes, home \(0\) and the last home keep
+distinct arrival records and rebuild the same active history, with equal digests
+\tagRecorded\ \cite{ophSimulationData}. On one settled sphere of \(320\) homes with
+\(165\) active writes, home \(0\) receives its last news at version \(188\) and seals
+at \(189\), and home \(319\) at \(186\) and \(187\), as the formula requires for
+their eccentricities \(23\) and \(21\). Both hold the same active history.
+\tagRecorded
 
 \paragraph{Nothing beyond the ball can matter.}
 The journal is one case of a general bound. For a set \(S\) of cells let
@@ -1039,10 +1056,12 @@ cyclic shift: \(\operatorname{Tr}_A\bigl((K_r\otimes1)M(K_r^\dagger\otimes1)\big
 \(r\) gives \(\operatorname{Tr}_AM\). (c) Direct computation.
 \end{proof}
 
-The comparisons of the Unison Arc law are complete families of this kind. Each
-noisy reading of a corner memory has Gaussian Kraus factors whose squares
-integrate to the identity, and the kick that follows a moved unit is unitary
-\lawref{round_screen/FIELD.md}{field instrument} \tagModel. So an observer with
+The comparisons of the Unison Spindle law are complete families of this kind. Each
+noisy reading of an electric matrix or of a loop is a Gaussian kernel whose rows
+integrate to one, as in (a). The pulses, the free turn and the links that act on a
+hand are unitary, and the read of a hand is a pair of projectors that add to the
+identity, followed by a reset, as in (b) \spindleref{README.md}{the law} \tagModel.
+So an observer with
 separate records keeps the same statistics when the outcomes of a comparison are
 summed. The proposition is standard algebra; what the law adds is that its
 comparisons have this form.
@@ -1132,7 +1151,7 @@ dispute. All three together cannot be right. This is a loop that does not close,
 like those of Section~\ref{sec:holonomy}. In the model it cannot happen.
 
 \begin{corollary}[One causal order for all observers]\label{cor:shared-order}
-In the Unison Arc law, observer \(j\) reads from its own journal which
+In the Unison Spindle law, observer \(j\) reads from its own journal which
 records of any other observer \(i\) precede its own:
 \[
  (i,m)\preceq(j,n)\quad\Longleftrightarrow\quad
@@ -1152,10 +1171,10 @@ of reads returns to its start, and Theorem~\ref{thm:least-shared-witnessed-order
 gives the least order.
 \end{proof}
 
-The journals record who read whose version. Within a pass the shared corner
-memories and the agreement on whether to continue add further dependencies, and
-the full causal order of the law contains them as well
-\lawref{SPEC.md}{specification of the law}.
+The journals record who read whose version. Within a pass the links that
+neighbouring seams share around a corner and the agreement on whether to continue
+add further dependencies, and the full causal order of the law contains them as well
+\spindleref{README.md}{specification of the law}.
 
 \begin{intuition}
 Observers in relative motion disagree about which distant events happen at the same
@@ -1173,7 +1192,7 @@ order is the past of the observers themselves, that each of them reads its part 
 its own journal, and that the parts are proved to agree. The theorem is checked in
 Lean, and so are the two facts that the corollary combines
 (Theorem~\ref{thm:journal-ball} and Proposition~\ref{prop:receipt-order}). On
-the settled spheres of the Unison Arc law, two receivers rebuild one history from
+the settled spheres of the Unison Spindle law, two receivers rebuild one history from
 what each of them received.
 \end{intuition}
 
@@ -1184,12 +1203,17 @@ the version number counts all the reads, while the credited suppliers alone woul
 leave out some of them.
 
 \paragraph{Two receivers on settled spheres.}
-On each of twenty settled spheres of the Unison Arc law, of levels \(0\) to \(4\)
-with four seeds per level, home \(0\) and the last home keep distinct arrival
-records. Each rebuilds the active history from what it received, and the two
-histories are equal, with equal
+On each of the eight settled spheres of the Unison Spindle law, home \(0\) and the
+last home keep distinct arrival records. Each rebuilds the active history from what
+it received. The two agree on the order of the appointments, on the matched ends of
+every transfer and on the earlier records that each write imports, with equal
 digests \tagRecorded\ \cite{ophSimulationData}. So the order among the active
-records is fixed by what each receiver holds, and both find the same one.
+records is fixed by what each receiver holds, and both find the same one. On the
+sphere of \(320\) homes with \(165\) active writes, homes \(0\) and \(319\) are
+\(13\) contacts apart. Each records the other's last active record at its own
+version \(178=165+13\), so \(t_0(319)=t_{319}(0)\), as the corollary requires
+\spindleref{INBOXES.md}{two inboxes} \tagRecorded. Delivery keeps the last hand
+sign of each home private to that home.
 
 \subsection{An order has no durations}
 
@@ -1342,14 +1366,14 @@ The trace rule and the update are supplied here. The paper on event
 algebras~\cite{ophEvents} proves that they are the only choices: a rule that adds
 over effects is a trace with one state, and the only update that leaves every
 state certain of \(E\) as it is is \(X\mapsto\hat P_EX\hat P_E\). In the
-Unison Arc law both ends of a contact read the incoming loads sharply: the
-projections \(\lvert n\rangle\langle n\rvert\otimes I_5\) onto the incoming load
-\(n\) add to the identity, their tensor products read the ordered pair, and the
-branches are L\"uders updates \lawref{ports/README.md}{sharp load reports}
-\tagModel. The sign of the private hand is read sharply as well. The noisy
-readings of the corner memories are unsharp effects, with the update of the field
-instrument \lawref{round_screen/FIELD.md}{field instrument}. No derivation of the
-trace rule from the frequencies of the runs alone is given here.
+Unison Spindle law the loads are exact: both ends of a contact write the incoming
+and the outgoing loads of both sides into a code. The sign of the private hand is
+read sharply. A projector onto a fixed ray, chosen by the parity of the home, gives
+the probability of each outcome by the Born rule, and the hand is reset on either
+outcome \spindleref{README.md}{the hand read} \tagModel. The rule is built into
+the instrument. The noisy readings of the electric field and of the loops are
+unsharp Gaussian effects \loomref{connection.py}{field readings}. No derivation of
+the trace rule from the frequencies of the runs alone is given here.
 
 \paragraph{Whose expectation.}
 Let the branches \(\gamma\) of a complete network of instruments leave the
@@ -1388,9 +1412,9 @@ Forgetting a record averages the expectation and disturbs nothing. Two observers
 with different private histories can hold different states, and the protected
 copies of one outcome agree exactly. So conditioning is relative to an observer,
 while which record says what, and the order of Section~\ref{sec:consensus-universe},
-are shared. Wigner's friend fits this. A home can act coherently on a corner
-memory that it shares with its neighbours, but the journal of an observer admits
-only reading and copying.
+are shared. Wigner's friend fits this. A home acts coherently on its own hand,
+and the links of its seams carry that hand to a neighbour, but the journal of an
+observer admits only reading and copying.
 An interference experiment on a whole observer and every copy of its journal would
 need an operation that undoes those writes, and the law has none. No joint
 assignment is made across the incompatible experiments of the friend and of
@@ -1438,11 +1462,12 @@ everything reachable from \(x\) has the outcome \(N(x)\). A settled state
 reachable from \(P(d_0)\) is its outcome.
 \end{proof}
 
-The settled runs of the Unison Arc law meet the conditions on their journals. On
-every pass an early and a late legal schedule give the same records \tagModel, and
-on twenty settled spheres home \(0\) and the last home rebuild the same active
-history from distinct arrival records (Section~\ref{sec:observer-journal})
-\tagRecorded.
+The settled runs of the Unison Spindle law meet the conditions on their journals. On
+every pass an early and a late legal schedule give the same load records \tagModel.
+Two independent implementations, which serve the contacts in different legal
+orders, write the same record files byte for byte, and on all eight settled spheres
+home \(0\) and the last home rebuild the same active history from distinct arrival
+records (Section~\ref{sec:observer-journal}) \tagRecorded.
 
 Noise is the next question. Let \(D(q)\) be the distance of a state \(q\) to the
 settled states, and cut a run into blocks of work, each long enough to act on every
@@ -1476,9 +1501,9 @@ The contraction has to be certified for the law of each block as it is run. A
 block that is chosen after its own random outcome is seen does not meet it: for one
 fair coin \(U\), the maps with outputs \(U\) and \(1-U\) each have expected
 distance \(1/2\) from the value \(0\), and choosing whichever of the two gives \(1\)
-has distance \(1\). In the runs of the Unison Arc law the loads and the journals
-are exact, so for them \(\varepsilon=\beta=0\). The readings of the corner
-memories sample an ideal continuous Gaussian instrument.
+has distance \(1\). In the runs of the Unison Spindle law the loads and the journals
+are exact, so for them \(\varepsilon=\beta=0\). The readings of the electric field
+and of the loops sample ideal continuous Gaussian instruments.
 
 \paragraph{A coarser screen.}
 Let a finer system with outcome map \(N_s\) and a coarser one with \(N_r\) both
@@ -1500,7 +1525,7 @@ A run from \(x\) to \(N_s(x)\) is sent to a run from \(\rho(x)\) to
 Settling the fine screen and then reading it coarsely gives what settling the
 coarse screen gives. If the two sides agree only up to an error at each step of a
 tower of screens, the errors add along the tower, and where they vanish the coarse
-outcomes have one limit~\cite{observableNormalForms}. In the Unison Arc law the
+outcomes have one limit~\cite{observableNormalForms}. In the Unison Spindle law the
 screen of level \(L+1\) divides each triangular home of level \(L\) into four, so
 every home of the finer sphere lies in exactly one home of the coarser one
 \tagModel. No rule is given here that carries the work of the law from a sphere to
@@ -1602,7 +1627,7 @@ proved to be the same in every order of work, with expectations left relative
 \paragraph{What is new.}
 A fixed law is shown to give its native observers one shared history in every order
 of work, on every finite sphere, with the proofs checked in Lean, and on the settled
-spheres of the Unison Arc law two receivers with distinct arrival records rebuild
+spheres of the Unison Spindle law two receivers with distinct arrival records rebuild
 that history. The journals of the law are balls of contacts, and the causal order
 read off them is the same for all observers.
 
@@ -1619,7 +1644,7 @@ what remains when neighbours compare, correct and copy, in any order they like.
 Observers who only compare and repair reach one outcome in every order of work
 when repairs lower the disagreement and can be joined. A loop that does not close
 is the one obstruction that repair cannot remove, and it is exactly what private
-names cannot hide. The Unison Arc law, the reference law, meets the premises on
+names cannot hide. The Unison Spindle law, the reference law, meets the premises on
 every finite sphere. Its native observers execute one fixed rule, and the settled
 sphere holds one shared history. The loads, the records of every contact and the
 journals that an observer compares with a neighbour do not depend on the order in
@@ -1631,10 +1656,55 @@ again with certainty, while expectations stay with each observer. The outcome is
 the same on many machines, close to it under small errors in every block of work,
 and compatible with coarser reading wherever the work maps to coarser work.
 
+\paragraph{The chain on the reference law.} Table~\ref{tab:chain} takes the four
+steps of this paper in turn. For each it names the theorem, the premise that a law
+must supply and what the records of the Unison Spindle law show. A premise is
+\emph{discharged} when a record of the law shows it on the stated domain.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}@{}}
+\toprule
+Step & Theorem & Premise the law supplies & What the records of the reference law show & Status\\
+\midrule
+One history & Theorems~\ref{thm:confluence}, \ref{thm:pass} and~\ref{thm:journals} &
+Events that share no cell commute; fixed ballots; a finite network &
+Every pass is computed under two legal schedules with equal load records. Two
+implementations write the same files byte for byte. Both receivers hold equal active
+digests on all eight spheres, and eight further spheres of \(320\) homes pass the same
+checks. & Discharged on sixteen spheres\\
+Settlement & Strict repair ends (Section~\ref{sec:loads}) &
+Evening out lowers the sum of squared loads by two at each strict pair &
+All sixteen spheres settle by the law's own repair, and a checker counts the strict
+pairs. & Discharged\\
+Light cone & Theorems~\ref{thm:journal-ball} and~\ref{thm:support},
+Proposition~\ref{prop:nosignal} &
+Each version references the previous versions of the neighbours &
+Each version hashes its three neighbours' previous roots. Every receiver's last news
+arrives at the active stop plus its eccentricity. Homes \(0\) and \(319\) receive
+each other's last active record \(13\) versions after the stop, at distance
+\(13\). & Discharged as an order of journals. The timing of physical signals is
+open\\
+Shared causal order & Theorem~\ref{thm:least-shared-witnessed-order},
+Corollaries~\ref{cor:patch} and~\ref{cor:shared-order} & No chain of reads returns
+to its start &
+Home \(0\) and the last home agree on the order of the appointments, the matched ends
+of every transfer and the imports of every write, on all eight spheres. &
+Discharged. Order only, no elapsed time\\
+\bottomrule
+\end{tabular}
+\caption{The theorems of this paper and the records of the Unison Spindle
+law~\cite{ophUnisonSpindle,ophSimulationData}.}
+\label{tab:chain}
+\end{table}
+
 The remaining link leads from this order to a spacetime: observers have to
-calibrate clocks and ranges on the records that the order connects. Other laws are
-under investigation, and the final law, the one that unifies the theory and
-discharges all premises, has not been found.
+calibrate clocks and ranges on the records that the order connects. On the reference
+law these calibrations are open, and the order supplies no elapsed time. The final
+law, the one that unifies the theory and discharges all premises, has not been
+found, and we are searching for it.
 
 \section*{Where to check each step}
 
@@ -1665,9 +1735,10 @@ Renaming and loops, Theorem~\ref{thm:gauge}(a) & \tagLean &
 \leanref{Screen/HolonomyInterference}{holonomy\_\allowbreak{}rechart\_\allowbreak{}conjugate}\\
 Renaming and loops, Theorem~\ref{thm:gauge}(b) & \tagProved & this paper\\
 Up to hidden details, Theorem~\ref{thm:hidden} & \tagProved & this paper\\
-Closed loops of the hand, Section~\ref{sec:holonomy} & \tagModel & \lawref{ports/README.md}{five-level hand}\\
-The law, Section~\ref{sec:loads} & \tagModel & \lawref{SPEC.md}{specification of the law},
-\lawref{round_screen/README.md}{runs of the law}\\
+Links, loops and the hand in the law, Section~\ref{sec:holonomy} & \tagModel &
+\spindleref{law.py}{the hand}, \loomref{connection.py}{links and loop readings}\\
+The law, Section~\ref{sec:loads} & \tagModel & \spindleref{README.md}{specification and runs of the law},
+\lawref{SPEC.md}{settlement}\\
 One pass, one outcome, Theorem~\ref{thm:pass} & \tagLean &
 \lawref{Consensus.lean}{\texttt{Pass.one\_outcome}}, \lawref{Consensus.lean}{\texttt{Pass.written\_iff}},
 \leanref{Geometry/RepairEventJournal}{MultiRoundDAG.\allowbreak{}one\_\allowbreak{}outcome},
@@ -1676,7 +1747,7 @@ Strict repair ends, Section~\ref{sec:loads} & \tagLean &
 \leanref{Geometry/RepairEventJournal}{strictStep\_\allowbreak{}drops\_\allowbreak{}mu},
 \leanref{Geometry/RepairEventJournal}{strict\_\allowbreak{}settling\_\allowbreak{}normalizes}\\
 Early and late legal schedules on every pass, settlement, Section~\ref{sec:loads} & \tagModel &
-\lawref{SPEC.md}{specification of the law}\\
+\loomref{law.py}{two schedules per pass}, \lawref{SPEC.md}{settlement}\\
 A journal is a ball, Theorem~\ref{thm:journal-ball} & \tagLean &
 \lawref{Consensus.lean}{\texttt{Journal.known\_iff}},
 \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak{}iff\_\allowbreak{}graph\_\allowbreak{}ball},
@@ -1721,16 +1792,18 @@ Records, Proposition~\ref{prop:records}(a), (b) & \tagLean &
 \leanref{EventAlgebra/NativePublicEventGrammar}{same\_\allowbreak{}effect\_\allowbreak{}same\_\allowbreak{}probability},
 \leanref{EventAlgebra/Lueders}{bornWeight\_\allowbreak{}luedersUpdate\_\allowbreak{}self}\\
 Records in the law, Section~\ref{sec:records} & \tagModel &
-\lawref{ports/README.md}{sharp load reports}, \lawref{round_screen/FIELD.md}{field instrument}\\
+\spindleref{README.md}{sharp hand read}, \loomref{connection.py}{Gaussian field readings}\\
 Records under small errors, expectations, Propositions~\ref{prop:records}(c), \ref{prop:relative} & \tagProved & this paper\\
 Distributed runs, Theorem~\ref{thm:distributed} & \tagProved & this paper\\
 Small errors, Theorem~\ref{thm:noisy}(a) for one finite kernel & \tagLean &
 \leanref{ObservableNormalForms/Stochastic}{finite\_\allowbreak{}markov\_\allowbreak{}drift\_\allowbreak{}iteration}\\
 Small errors, Theorem~\ref{thm:noisy}; coarse reading, Theorem~\ref{thm:coarse} & \tagProved & this paper\\
-Two receivers rebuild one active history on twenty settled spheres & \tagRecorded &
-\lawref{round_screen/spectra/README.md}{settled spheres}, \cite{ophSimulationData}\\
-Seals and the active history on one sphere of level \(3\) & \tagRecorded &
-\lawref{round_screen/README.md}{runs of the law}\\
+Two receivers rebuild one active history on eight settled spheres & \tagRecorded &
+\spindleref{manifest.json}{eight settled spheres}, \cite{ophSimulationData}\\
+Last news and seals on one sphere of \(320\) homes; mutual receipt at distance \(13\) & \tagRecorded &
+\spindleref{manifest.json}{receipts}, \spindleref{INBOXES.md}{two inboxes}\\
+The chain on the reference law, Table~\ref{tab:chain} & \tagRecorded, \tagModel &
+\spindleref{README.md}{runs of the law}, \spindleref{CLOCK_TRIAL.md}{eight further spheres}\\
 \bottomrule
 \end{longtable}}
 
@@ -1908,7 +1981,7 @@ and Rewrite Systems},
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de~La~Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Unison Arc Law, Agreed Journals and What Observers Measure},
+\emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure},
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
@@ -1936,17 +2009,17 @@ Pragma Research,
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography}
 
-\bibitem{ophUnisonArc}
+\bibitem{ophUnisonSpindle}
 B.~M\"uller et al.,
-\emph{The Unison Arc law: specification, runs and observer records},
+\emph{The Unison Spindle law: specification, runs and observer records},
 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison/round_screen}
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}
 
 \bibitem{ophSimulationData}
 Pragma Research,
-\emph{Simulation data of the Unison Arc law},
+\emph{Simulation data of the Unison Spindle law},
 2026.
-\url{https://floatingpragma.ai/experiments/lss202-data.html}
+\url{https://floatingpragma.ai/experiments/lss202-data.html#data-spindle}
 
 \end{thebibliography}
 

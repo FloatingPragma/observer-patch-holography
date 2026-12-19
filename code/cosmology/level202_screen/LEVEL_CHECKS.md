@@ -4,7 +4,7 @@ At the fixed cell area, adjacent levels change the vacuum rate by a factor of tw
 
 ## What the model fixes
 
-For the uniform refinement, the number of cells is $20\,4^L$. Taking $L=202$, a calibrated proper area $P_\star\ell_P^2$ per cell and identifying the complete screen area with one round four-dimensional de Sitter horizon gives
+For the uniform refinement, the number of cells is $20\,4^L$. Taking $L=202$, a calibrated proper area $P_\star\ell_P^2$ per cell and taking the complete screen area as the horizon that a late observer reads, with the round horizon relation of the vacuum case, gives
 $$
  A_L=20\,4^L P_\star\ell_P^2,\qquad \Lambda_L=12\pi/A_L,\qquad H_{\Lambda,L}=c\sqrt{\Lambda_L/3}.
 $$
@@ -12,7 +12,7 @@ At the stated calibration this yields $1.0708228\times10^{-52}\,\mathrm{m}^{-2}$
 
 ## Which integer do the measurements admit?
 
-Use the flat dust-plus-constant-vacuum background, on which $H_\Lambda=H_0\sqrt{1-\Omega_m}$. Level 201 predicts 110.535, Level 202 predicts 55.267 and Level 203 predicts 27.634 km/s/Mpc. Monotonicity tests **all** nonnegative integer levels. The following intervals use km/s/Mpc. The lens intervals are central posterior intervals under the collaboration's lens, kinematic and cosmological priors.
+Use the flat dust-plus-constant-vacuum background, one effective reconstruction of the readings, on which $H_\Lambda=H_0\sqrt{1-\Omega_m}$. Level 201 predicts 110.535, Level 202 predicts 55.267 and Level 203 predicts 27.634 km/s/Mpc. Monotonicity tests **all** nonnegative integer levels. The following intervals use km/s/Mpc. The lens intervals are central posterior intervals under the collaboration's lens, kinematic and cosmological priors.
 
 | Observer data and uncertainty construction | Vacuum-rate interval | Admitted levels |
 |---|---:|---|
