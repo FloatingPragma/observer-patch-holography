@@ -25,6 +25,13 @@ The steering mechanism is a design choice. Its strength, the
 effect after cancellation and the predictions of withheld meters
 are tests on actual deliveries.
 
+Four further tests examine [what a moving clock can keep](hand_test/README.md),
+[which phases its signs resolve](balance_test/README.md),
+[which transfers affect loop readings](neutral/README.md) and
+[whether counting repairs gives a spacetime volume](diamond_test/README.md).
+[Thread](../unison_thread/README.md) changes when the clock is read
+and compares the resulting records with Shuttle on the same opening.
+
 On [one settled L3 sphere](beacon/RETURNS.md), a double leaves
 home 0, reaches 572 and comes back after 264 writes on 0's own
 clock. The electric readings distinguish the path from its

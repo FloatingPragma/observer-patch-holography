@@ -1,0 +1,29 @@
+{
+ "plan": "6bc7456b8180366f8dbc27c319636611d0f8f38401767a5f887c0c5d9c7dafbb",
+ "collision": "871dfa6dab3b422de314751a773b610b6da8f4c211b465e349ef551e164c46c3",
+ "active": "4fc45636f48f3a501285bc5c013821cfba3320962f6b75304793312f3f9aedca",
+ "pairs": 157,
+ "error": 3.452793606584237e-14,
+ "padding": 1e-07,
+ "tv": {
+  "mean": 0.10819551005672427,
+  "maximum": 0.3677592037520785,
+  "above": 157
+ },
+ "log_direct_over_positive": {
+  "actual": 7.587016254540224,
+  "low": 7.586859013761573,
+  "high": 7.587173494517881
+ },
+ "log_direct_over_negative": {
+  "actual": 17.59089512111639,
+  "low": 17.59070094397669,
+  "high": 17.591089297928754
+ },
+ "predicted_only": {
+  "mean_absolute_slope": 0.1348098685648178,
+  "mean_absolute_change_positive": 0.13222201441020734,
+  "mean_absolute_change_unread_slope": 0.10262607703306352,
+  "slope_identity_error": 6.661338147750939e-16
+ }
+}

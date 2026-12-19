@@ -1,0 +1,106 @@
+# Unison Thread
+
+**Can a reading after a charge disappears tell the observer
+what happened to its hand while it moved?** On one fully
+settled sphere, home 0 distinguishes a phase retained across
+moves from a specific loss of phase. The retained model
+underpredicts the number of positive readings. Independent
+numerical forecasts drift apart at late times. Keep both
+limitations in interpreting the result.
+
+[Why change the trigger?](../unison_shuttle/hand_test/README.md)
+· [Law](law.py) · [All results](RESULTS.md) · [Reproduce](REPLAY.md)
+· [What the source must do](SOURCE.md)
+· [Measuring the exchange current](EXCHANGE.md)
+· [Why the transfer needs a separate check](TRANSFER.md)
+
+## 1 · Let the moving hand finish its trip
+
+A home can hold zero, one or two units. Call zero a vacancy
+and two a double. Each carries a five-level clock, the hand.
+In [Shuttle](../unison_shuttle/README.md) any change of load
+triggers a sharp read at the end of that write and resets the
+hand. **Thread adds just one condition. Read and reset only
+if that changed home ends the write with one unit.**
+
+Take a double moving to a single. The hands turn and cross
+through the actual link. At the new address the double keeps
+its hand. If the other home ends with one unit, it reads the
+hand it received. When a double meets a vacancy both become
+singles. Each released hand goes on through the remaining slots
+of that write, then reports at its final home. A hand still on
+a discrepancy at consent has no active release sign. Every
+home keeps its ordinary private seal read.
+
+The [trigger](law.py) is computed from the three local
+comparison words. [The same function](../unison/versions.py)
+runs at measurement and at commitment replay. An unmeasured hand
+writes no sign. There is no new parameter, detector axis, clock
+rate or hidden appointment.
+
+### Which earlier proofs transfer?
+
+Fix the original opening, non-hand noises and ballots. The
+[priority and settlement proof](../unison_shuttle/README.md#settlement-agreement-and-scope)
+still applies. The list of measurements cannot affect a later
+priority, field impulse or load. The sign generator is separate.
+Induct on completed writes to see that every non-hand repair,
+appointment and field reading agrees with Shuttle under those
+common inputs. The journal roots need not agree across laws.
+
+At fixed priorities, incomparable contacts have disjoint hands
+and loads. Once all three local contacts are complete, the
+trigger depends only on that local word. Both the order proof
+and the fresh fair decision on an odd load survive. On the
+[thirteen actual starts](REPLAY.md) the Collider forward service
+and a second legal order agree on all words, meters, signs and
+seals. Two receivers reconstruct the same active history on
+each. The sharp instrument, reference clock, link dynamics and
+initial preparation remain stipulated. Fairness does not select
+those choices by maximum entropy.
+
+## 2a · A prediction from home 0's own delivery
+
+[Start 1503001](phase/manifest.json) has 1,280 homes and 272
+active writes. Home 0 seals at its own write 320. Its delivered
+records contain the earlier signs, including those of other
+homes. They let it compute the odds of a release from the actual
+comparisons and transfers **through that release**, withholding
+the sign itself. A path forecast before the contacts would be
+a different test. No outside observer supplies readings from
+another preparation.
+
+The [one-history plan](PHASE_PLAN.md) uses releases through
+active label 22 after moves on at least two earlier writes.
+Each origin counts $\pi/(6\log3)$ per active write on its
+reference clock. In 150 such readings, retaining phase between
+the three- and two-level blocks beats erasing it once at the
+last earlier moving close. The conservative log likelihood ratio
+is **7.746**, above the two-sided threshold **5.298**.
+
+There are **42 positive signs against 29.16 expected**. A
+[retrospective count check](counts.json) gives a doubled smaller
+tail of 0.00783. Conditioning both models on the observed total
+leaves a log advantage of 8.068 for the locations of the signs.
+The full absolute calibration needs another check. The result
+identifies sensitivity to the specified memory change. A
+classical instrument tracking the same amplitudes can reproduce
+these probabilities.
+
+## 2b · What can another receiver agree on?
+
+Home 1279 seals at 316. It agrees on the 314 releases within
+the window and the 150 selected readings. The [two readers](RESULTS.md)
+give probabilities within $5.4\times10^{-14}$ there. Over the
+whole history their discrepancy reaches 0.294. The 22-label
+window was fixed before this sphere ran. No full-history
+numerical equivalence is claimed.
+
+Of the 150 readings, 57 avoid a meeting with a like charge.
+The remainder use the law's specified hand assignments at such
+meetings. An unobserved individual tag could be ambiguous there.
+The surviving measurement is a memory test. Stable particle
+identity, mass, autonomous propagation, independent depth, a
+universal clock shift and a source of gravity remain open.
+The [source test](SOURCE.md) explains why keeping the hand alone
+cannot make it influence the other observers' ranges.

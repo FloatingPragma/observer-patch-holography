@@ -287,3 +287,11 @@ do
     lake env lean "../model/candidate_laws/unison_shuttle/transit/$proof.lean"
 done
 ~~~
+
+The comparisons of [clock memory](hand_test/README.md),
+[phase sensitivity](balance_test/README.md),
+[transfer effects on loops](neutral/README.md) and
+[diamond volumes](diamond_test/README.md) reuse existing deliveries.
+Each page gives the checks on its own subset.
+The [matched Thread control](../unison_thread/REPLAY.md)
+requires a separate Shuttle settlement.

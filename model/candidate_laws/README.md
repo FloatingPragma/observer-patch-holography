@@ -4,6 +4,8 @@
 
 **[Unison Shuttle](unison_shuttle/README.md)** tests one change to Spindle. The previous electric reading orders the next fair contacts. On small settled spheres, [the route taken by a disappearing pair](unison_shuttle/relay/README.md) can change where a third charge moves. Receivers also [distinguish equal-length paths](unison_shuttle/quiet/AMBIGUOUS.md) from later meters given the other transfers. The [localized current](unison_shuttle/current/README.md) fits the flux measurements in a supplied three-dimensional chart. Independent depth, a conserved energy source and gravity remain open.
 
+**[Unison Thread](unison_thread/README.md)** delays a sharp read while a vacancy or a double is moving. On [one settled L3 sphere](unison_thread/RESULTS.md) the release signs favour retained phase over a specified phase loss. The model underpredicts positive signs. [A matched run](unison_thread/SOURCE.md) leaves every contact, electric reading and loop report unchanged. A reciprocal effect on another body remains open.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

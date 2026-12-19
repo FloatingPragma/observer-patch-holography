@@ -1,0 +1,81 @@
+# Reproducing the Thread settlements and readings
+
+[Law](law.py) · [Runner](run.py) · [Results](RESULTS.md) · [Matched control](SOURCE.md)
+
+## 1 · Complete repairs
+
+Each start runs from its random opening through consent. A second
+legal service order replays every active write and delivery. The
+runner compares the complete histories, arrays and seals and
+checks the deliveries to home 0 and the last home. These checks
+give two views of each start. They do not double the sample.
+
+| Panel | Starts | Active writes | Strict repairs | Question |
+|---|---:|---:|---:|---|
+| [Sample](sample/manifest.json) | 4 L1, 4 L2 | 474 | 211 | [Full history](PLAN.md), including two failed checks |
+| [Prefix](prefix/manifest.json) | 4 L2 | 324 | 153 | [Early releases](PREFIX_PLAN.md) on fresh starts |
+| [Phase](phase/manifest.json) | 1 L3 | 272 | 179 | [Phase loss](PHASE_PLAN.md) on a fresh start |
+
+The first 22 active labels select reports in the last two
+panels. They never truncate the settlement. Each folder contains
+the home comparisons in `home.json`, meters in `pass.npz` and
+versioned records in `versions.npz`. Each manifest binds the plan,
+kernel, files and deliveries. Run from the repository root with
+Python, NumPy (here 2.3.5), the project dependencies and Node.
+The sibling Collider checkout must contain commit
+`1510d6f5e11f963990f80451bf813f30eab4ccac`. The runner extracts
+`docs/arc/kernel/sphere.js` from that commit and checks its digest.
+
+~~~sh
+set -e
+p=model.candidate_laws.unison_thread
+d=model/candidate_laws/unison_thread
+work=$(mktemp -d)
+for panel in sample prefix phase
+do
+    python -m "$p.run" ../large-defect-collider "$work/$panel"
+    cmp "$work/$panel/manifest.json" "$d/$panel/manifest.json"
+done
+python -m "$p.control" "$work/shuttle" ../large-defect-collider
+python -m "$p.control" "$work/shuttle" > "$work/control.json"
+cmp "$work/control.json" "$d/control.json"
+~~~
+
+The output folder name chooses the panel. The second control
+command reuses the saved Shuttle run at L3-1503001. It compares
+the non-hand records with the delivered Thread data on that same
+opening. The two laws have different active read masks.
+
+## 2a and 2b · Score the delivered records
+
+To use the archived records alone, set `p`, `d` and `work` as
+above and start here. The reader verifies file hashes, rebuilds
+commitments and checks delivery before extracting the observations.
+Preparation seeds are withheld from the detector calculation.
+
+~~~sh
+python -m "$p.score" "$d/sample" > "$work/first.json"
+python -m "$p.score" "$d/sample" --native > "$work/diagnostic.json"
+python -m "$p.score" "$d/prefix" > "$work/prefix.json"
+python -m "$p.score" "$d/phase" > "$work/phase.json"
+python -m "$p.counts" > "$work/counts.json"
+python -m "$p.port_test" > "$work/ports.json"
+python -m "$p.collision" > "$work/collision.json"
+python -m "$p.exchange" > "$work/exchange.json"
+for name in first diagnostic prefix phase counts ports collision exchange
+do
+    cmp "$work/$name.json" "$d/$name.json"
+done
+python -m pytest -q "$d"
+(cd Lean && lake env lean "../$d/Source.lean")
+~~~
+
+Byte comparisons target the original numerical environment.
+Investigate any difference before crediting a result. The
+`--native` calculation shares the simulator's link arithmetic.
+It diagnoses sensitivity to rounding and cannot replace the
+two failed full-history checks. The [port comparison](PORT_PLAN.md)
+and the calculations for [symmetry](COLLISION.md) and
+[directional exchange](EXCHANGE.md) use the existing release
+signs. They predict different instruments. None adds a measured
+intervention or another independent sphere.

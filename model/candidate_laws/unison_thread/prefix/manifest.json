@@ -1,0 +1,124 @@
+{
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "kernel_sha256": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "numpy": "2.3.5",
+ "plan": "54f08724e0b21812b97f9fc087742d2ceaa1463f941d71971c7852b2436d97a7",
+ "cases": {
+  "L2-1492001": {
+   "writes": 29,
+   "strict": 37,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 29,
+     "last_receipt": 52,
+     "seal": 53,
+     "active_sha256": "8d822da0d101ff1b98fd477e18617c4662256384a150086ee38aa9ad4e2f638f",
+     "local_sha256": "21ec731f933f10f50109a3f326b9dbee7206d8c1868d112b6f28762e3b93bdd7"
+    },
+    {
+     "receiver": 319,
+     "first": 0,
+     "last_repair": 29,
+     "last_receipt": 50,
+     "seal": 51,
+     "active_sha256": "8d822da0d101ff1b98fd477e18617c4662256384a150086ee38aa9ad4e2f638f",
+     "local_sha256": "78f1cfa188259aa0bba530c6946dcb62f8f5e65853ac95b103c722b10c62d59f"
+    }
+   ],
+   "files": {
+    "home.json": "72759ed4682bd59f0314be00aa17ed6182f189659a8800259eda1a0719020ce9",
+    "pass.npz": "11c455b115373bf7dbf727708bd564a175a1fd30b483456cf7839d0f0c479e86",
+    "versions.npz": "482b90bb2e06393955c5149192b526625e0c460848547f292f5ada8208d8fe13"
+   }
+  },
+  "L2-1492002": {
+   "writes": 24,
+   "strict": 37,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 24,
+     "last_receipt": 47,
+     "seal": 48,
+     "active_sha256": "72a44a96b49ee6226a3e5169e0f195bfb0f16b1a0dd677e28f89504f5f2d0810",
+     "local_sha256": "2ad58d328a6757b281e10d71e17ccc9220c1a806e1fbc6d8c732deda948c1696"
+    },
+    {
+     "receiver": 319,
+     "first": 0,
+     "last_repair": 24,
+     "last_receipt": 45,
+     "seal": 46,
+     "active_sha256": "72a44a96b49ee6226a3e5169e0f195bfb0f16b1a0dd677e28f89504f5f2d0810",
+     "local_sha256": "f574e91fbcea2210135858b469ac601921a04e37d240d53d232e01dcb282837e"
+    }
+   ],
+   "files": {
+    "home.json": "6276dae81b98612656d316c013b3c5d39f089d0083406e0704a0341e33d75e05",
+    "pass.npz": "b4ea2180999dc2414c945e80b2c8044f64bce54c1eb2b8e8a8c72ea936a80310",
+    "versions.npz": "c491f590561a1d77a7f6146c2bd860893978892227bcf0a176577486d4a8dd49"
+   }
+  },
+  "L2-1492003": {
+   "writes": 138,
+   "strict": 42,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 138,
+     "last_receipt": 161,
+     "seal": 162,
+     "active_sha256": "3a44217754cd1e4dc1bdba8ae8df779b8d48b1815d18870b1c5eb2693862df6d",
+     "local_sha256": "38d3a6038267be87511b80788919138ed039384c9e989d6696b3392ea881414f"
+    },
+    {
+     "receiver": 319,
+     "first": 0,
+     "last_repair": 138,
+     "last_receipt": 159,
+     "seal": 160,
+     "active_sha256": "3a44217754cd1e4dc1bdba8ae8df779b8d48b1815d18870b1c5eb2693862df6d",
+     "local_sha256": "da1c436244570c410a11921690509e111fc76cfefffbc83c902bc964f60153ac"
+    }
+   ],
+   "files": {
+    "home.json": "f77be960858cde10633b59875abe16437bffc113db699fc053ffec536ce34626",
+    "pass.npz": "02642cf518330ba24dadaf5d259c666f566a3aab94066f2c822736c04140cfec",
+    "versions.npz": "8fa2f95743269f33a7ea9b6233343dfce0def0ee3ebb30b0e9a22cf74d4e6b6c"
+   }
+  },
+  "L2-1492004": {
+   "writes": 133,
+   "strict": 37,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 133,
+     "last_receipt": 156,
+     "seal": 157,
+     "active_sha256": "469ec1f9b8932ff2655b84dc1011b9fbb57a9e70f4eb4651668328832aca8a18",
+     "local_sha256": "39f6ae1494bcabae12555a401f3009133eddfba858c5b3b5f180351b67af05ef"
+    },
+    {
+     "receiver": 319,
+     "first": 0,
+     "last_repair": 133,
+     "last_receipt": 154,
+     "seal": 155,
+     "active_sha256": "469ec1f9b8932ff2655b84dc1011b9fbb57a9e70f4eb4651668328832aca8a18",
+     "local_sha256": "aaf8c268b3d6f0b6fb3af93aea5d85ce8aa650efc33e66d8ed89e8e8fc5165c2"
+    }
+   ],
+   "files": {
+    "home.json": "4b8523fccc82a409c2aed40fc7becd7434b9ac9dbaf862adf886e7ea2f7ad1aa",
+    "pass.npz": "845bb75996a64c47d19267294ae2be86c0b42ea2b8ebd9260950e9aacad0b4e6",
+    "versions.npz": "5440421ff32f104dc6b58c0f8e5586422c3ebe3693f880545e8821e6d99ddf3d"
+   }
+  }
+ }
+}

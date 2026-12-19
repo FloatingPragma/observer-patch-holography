@@ -1,5 +1,7 @@
 """Local phase, record append and transmission by previous-version references."""
 
+from contextlib import contextmanager
+from contextvars import ContextVar
 from hashlib import sha256
 
 import numpy as np
@@ -10,8 +12,26 @@ THETA = np.pi / 6
 DU = THETA / np.log(3)
 
 
-def changes(codes):
+def load_changes(codes):
     return (codes // 3 % 3 != codes // 27).any(axis=-1)
+
+
+_active_read = ContextVar("active_read", default=load_changes)
+
+
+@contextmanager
+def active_reads(trigger):
+    """Scope one candidate's active read mask to its writer or replay."""
+    token = _active_read.set(trigger)
+    try:
+        yield
+    finally:
+        _active_read.reset(token)
+
+
+def changes(codes):
+    """The same rule governs the physical read and the commitment check."""
+    return _active_read.get()(codes)
 
 
 def hashes(*arrays):
