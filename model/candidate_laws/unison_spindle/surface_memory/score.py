@@ -11,7 +11,7 @@ from .. import trial_booking as booking
 from ..paired_signals.standalone import KERNEL
 from ..registration import fresh, split
 from .forecast import predict, trajectory
-from .reports import ALPHA, CUT, S, loops, prefix, transfers
+from .reports import ALPHA, CUT, H, S, loops, prefix, transfers
 
 KEYS = [f'L2-{seed}' for seed in range(1378093, 1442093, 1000)]
 CONTROLS = ('zero', 'constant', 'reverse', 'transfers')
@@ -31,7 +31,7 @@ def contrast(basis, answer, proposed, control, rows, columns):
     return float(advantage), float(4*ALPHA/S*squared)
 
 
-def compare(basis, forecast, lag, loop, forced):
+def compare(basis, forecast, lag, loop, electric, forced):
     columns = np.flatnonzero((lag > 0) & (lag <= len(loop)))
     rows = lag[columns]-1
     answer = loop[rows, columns]
@@ -41,8 +41,16 @@ def compare(basis, forecast, lag, loop, forced):
                     (direct, forecast.held[columns]),
                     (direct, forecast.reversed_p[rows, columns]),
                     (direct+response, response)]
+    tests = [contrast(basis, answer, a, b, rows, columns) for a, b in alternatives]
+    y = electric[rows, columns]
+    scale = H*basis.k[columns]
+    second = []
+    for a, b in alternatives:
+        gain = np.sum((y-b)**2-(y-a)**2)
+        variance = (8/S)*np.sum(((a-b)/scale)**2)
+        second.append((float(gain), float(variance)))
     return dict(scheduled=int(np.count_nonzero(lag)), observed=len(columns),
-                tests=[contrast(basis, answer, a, b, rows, columns) for a, b in alternatives])
+                loop=tests, electric=second)
 
 
 def evaluate(info, tape):
@@ -57,15 +65,26 @@ def evaluate(info, tape):
     basis = data.basis
     stop = min(n, 2*CUT)
     loop = loops(tape['rate'][CUT:stop], basis)
-    drive = transfers(info, slice(CUT, max(CUT, stop-1)), basis)
+    span = slice(CUT, stop)
+    drive = transfers(info, span, basis)
     k = basis.k
-    forced = trajectory(k, forecast.coefficient*k, forecast.r, 0*k, 0*k, drive)
+    opening = (tape['lo'][span]+tape['hi'][span])/2
+    electric = ((opening-tape['close'][span])@basis.seams+drive)/(H*k)
+    forced = trajectory(k, forecast.coefficient*k, forecast.r, 0*k, 0*k, drive[:-1])
     panels = {}
     for name, mask in [('all', True), ('long', forecast.long)]:
         for label, horizon in zip(('half', 'full'), forecast.lag, strict=True):
-            panels[name+'_'+label] = compare(basis, forecast, horizon*mask, loop, forced)
+            panels[name+'_'+label] = compare(basis, forecast, horizon*mask, loop, electric, forced)
     return dict(writes=n, status='frozen', gain=forecast.gain,
                 coefficient=float(forecast.coefficient), panels=panels)
+
+
+def bounds(values):
+    a, v = np.array(values).reshape(-1, 2).T
+    radius = LIMIT*np.sqrt(v.sum())
+    drop = a.sum()-a
+    return dict(improved=int(np.sum(a > 0)), advantage=float(a.sum()), radius=float(radius),
+                omit_one=[float(min(drop)), float(max(drop))] if len(a) else None)
 
 
 def summarize(records):
@@ -77,12 +96,10 @@ def summarize(records):
         hits = [row for row in panel if row['observed']]
         tests = {}
         for j, control in enumerate(CONTROLS):
-            a, v = np.array([row['tests'][j] for row in hits]).reshape(-1, 2).T
-            radius = LIMIT*np.sqrt(v.sum())
-            drop = a.sum()-a
-            tests[control] = dict(improved=int(np.sum(a > 0)), advantage=float(a.sum()),
-                                  radius=float(radius),
-                                  omit_one=[float(min(drop)), float(max(drop))] if len(a) else None)
+            first = [row['loop'][j] for row in hits]
+            second = [row['electric'][j] for row in hits]
+            diff = [(a-b, u+v) for (a, u), (b, v) in zip(first, second, strict=True)]
+            tests[control] = dict(loop=bounds(first), electric=bounds(second), difference=bounds(diff))
         result[name] = dict(starts=len(hits), scheduled=sum(r['scheduled'] for r in panel),
                             observed=sum(r['observed'] for r in panel), tests=tests)
     return result
@@ -95,6 +112,18 @@ def read(root, pins):
                 short=sum(r['status'] == 'short' for r in records.values()),
                 failed=sum(r['status'] == 'calibration' for r in records.values()),
                 panels=summarize(records), records=records)
+
+
+def save(results):
+    """Keep the per-start contributions available for independent aggregation."""
+    header = {k:v for k, v in results.items() if k != 'records'}
+    lines = [json.dumps(header, allow_nan=False, indent=2).rstrip()[:-1].rstrip()+',',
+             '  "records": {']
+    for key, row in results['records'].items():
+        lines.append(f'    "{key}": '+json.dumps(row, allow_nan=False)+',')
+    lines[-1] = lines[-1].removesuffix(',')
+    with RECEIPT.open('x', encoding='utf8', newline='\n') as out:
+        out.write('\n'.join(lines+['  }', '}', '']))
 
 
 if __name__ == '__main__':
@@ -111,8 +140,6 @@ if __name__ == '__main__':
         pins = json.loads(RECEIPT.read_bytes())['manifests']
     results = read(args.root, pins)
     if args.register:
-        with RECEIPT.open('x', encoding='utf8', newline='\n') as out:
-            json.dump(results, out, allow_nan=False, sort_keys=True)
-            out.write('\n')
+        save(results)
     print(json.dumps({k:v for k, v in results.items() if k != 'records'},
                      indent=2, allow_nan=False))
