@@ -82,7 +82,7 @@ Chop a network into three pieces of exactly this shape: a region, which is the *
 
 ## Rebuilding from the collar
 
-If the collar screens exactly, a map acting on the collar can reconstruct the joint state of cap, collar and exterior from the cap and collar, preserving their correlations. A corresponding map reconstructs the cap from the collar and exterior. These are **recovery maps**. Dénes Petz wrote down a canonical construction for a specified process and reference state; under the exact screening condition it reverses the loss of the missing region on that state.
+Imagine the notes left in the doorway of the two rooms. If those notes preserve all the information about how the contents of the far room are related to the near room, a rule can recover the relevant description of the far room using them. The mathematical condition for the boundary strip, our collar, to do that job exactly is the screening condition from the last section. Under it, a map acting on the collar can reconstruct the joint state of cap, collar and exterior from the cap and collar, preserving their correlations. A corresponding map reconstructs the cap from the collar and exterior. These are **recovery maps**. Dénes Petz wrote down a canonical construction for a specified process and reference state; under the exact screening condition it reverses the loss of the missing region on that state.
 
 That is what local repair looks like in quantum form. A patch that disagrees with its neighbor rewrites itself from the data on the interface they share, and a recovery map says exactly how much such a rewrite can restore.
 

@@ -1,6 +1,6 @@
 # 19. Why Can't You Ask Everything At Once?
 
-At Petco Park in San Diego on the night of 24 September 2010, Aroldis Chapman of the Cincinnati Reds released a fastball that the stadium's tracking system clocked at 105.1 miles an hour, which is 169.1 kilometers an hour.
+You can see where a baseball is and how fast it is traveling at the same moment. Aroldis Chapman put the instruments at Petco Park in San Diego to work on 24 September 2010. His fastball for the Cincinnati Reds came off the mound at 105.1 miles an hour, or 169.1 kilometers an hour.
 
 Two instruments were pointed at that ball. A radar gun read its speed off the shift in a returned microwave pulse. A camera read its position off the light coming back from it. Both worked, at the same moment, on the same object, and neither one spoiled the other's answer. Run the radar first and the camera second, or the camera first and the radar second, and the pair of numbers comes out the same. Nobody at the ballpark has to decide which instrument goes first, because the ball has a position and a speed and both can be read off.
 
@@ -122,7 +122,7 @@ A courtroom artist settles the same question every working day, with a few minut
 
 ## Sorting the mail
 
-Watch what writing a record does to an algebra.
+Imagine two routes a parcel could have taken before reaching your door. A tracking receipt tells you which route was actually taken. Whenever an observer writes a record that distinguishes two alternatives, the questions it can ask while keeping that record have a similar structure. Watch what the writing does to the collection of questions.
 
 Take a complete list of exclusive alternatives, and take any question at all. Cut the question into the pieces that live inside each alternative, keep those, and delete every piece that straddles two of them. That operation is called **pinching**, a mail room: letters keep their contents, they go into labeled bins, and what is destroyed is every comparison that only made sense between two bins.
 

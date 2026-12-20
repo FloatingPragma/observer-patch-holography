@@ -57,3 +57,32 @@ checks the mechanical part.
 - The book explains the physics to a reader who has never opened a paper.
 - Acronyms are spelled out at first use. "A₅" with a subscript is a group and no
   axiom.
+
+## Teaching OPH to a general reader
+
+- Begin with a phenomenon, measurement, question or familiar activity the
+  intended reader can picture. Explain the idea in ordinary words and show
+  what can be observed before giving it a technical name. Do the same for
+  standard physics terminology the reader may not know.
+- The trade book assumes no specialist physics, mathematics or programming
+  education. Its introduction explains computation, the simulation hypothesis
+  and the meaning of those ideas in this proposal. Leave the detailed observer
+  construction, named laws, geometry and mathematics to the chapters that
+  teach them.
+- Check the order of explanations across chapters, headings, captions,
+  sidebars and summaries. A prerequisite must be explained before a passage
+  relies on it. Introduce a term when its meaning solves a problem the reader
+  understands. Use familiar language for previews and give a brief reminder
+  when a difficult concept returns after several chapters.
+- Keep the reader inside the world being explained. Start with what an observer
+  actually measures, compares and records. Distinguish a measured premise, a
+  proved implication, a supplied assumption and a proposed physical reading.
+  When the premises of a finite proof have been established, explain the
+  predicted observation even if it is beyond the resolution of the experiment.
+- Let the chapter's subject determine its form. Vary the openings and the ways
+  ideas are developed: an experiment the reader can try, an everyday puzzle,
+  an observation, dialogue, a historical scene or a mathematical surprise.
+  Preserve the author's humor. Use names and dates when they serve the story.
+  Avoid repeating a fixed narrative structure or adding a ritual recap to every
+  chapter. A motivated general reader should be able to follow the argument
+  even when some of the exact arithmetic takes sustained attention.

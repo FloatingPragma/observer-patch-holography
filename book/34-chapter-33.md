@@ -1,6 +1,6 @@
 # 33. Why Was Newton Right for Two Hundred Years?
 
-Yaakov Fein, Markus Arndt and six colleagues sent molecules down a two-meter tube in a laboratory at the University of Vienna in 2019 and collected what came out the far end. The molecules were tailored oligoporphyrins, up to two thousand atoms apiece, weighing more than twenty-five thousand atomic mass units, which is roughly a small protein. What arrived at the detector was a pattern of light and dark bands. The wavelength that produced it was 53 femtometers, five orders of magnitude smaller than the molecules doing the interfering.
+Why does a kitchen chair stay in one place while a single electron behaves like a wave? You might expect the change to happen somewhere along the journey from little objects to big ones. Try something in between. Yaakov Fein, Markus Arndt and six colleagues sent molecules up to two thousand atoms apiece, about the mass of a small protein, down a two-meter tube at the University of Vienna in 2019. The detector drew the bright and dark interference bands we first met in chapter one. The wavelength was 53 femtometers (millionths of a billionth of a meter), about a hundred thousand times smaller than the molecules themselves.
 
 Seven years later the mark moved again. In January 2026 Sebastian Pedalino, Stefan Gerlich, Markus Arndt and their colleagues in Vienna reported bands from clusters of sodium, more than seven thousand atoms apiece and heavier than 170,000 atomic mass units, in *Nature*.
 

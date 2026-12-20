@@ -38,7 +38,7 @@ Chapter thirteen made that blindness a property of the wiring rather than a fail
 
 ## One integral
 
-An act reaches some observers and misses others. Take the ones it reaches, all of them together, as a single assembly of patches, which is what chapter thirty-six called a federation. Then ask what the act does to the repair load of that assembly over a horizon long enough to contain the consequences.
+Imagine adding up the cost to everyone downstream of the mine in Butte, as well as the cost to its owners. Treat the people, organisms and systems affected as one group of observers for the purposes of the calculation. Chapter thirty-six called a group of observers acting together a federation. Count the mismatch each observer has to deal with, the repair load, over a span long enough to include the consequences of the decision.
 
 The quantity that answers fits on one line.
 

@@ -1,6 +1,6 @@
 # 21. Why Does Time Feel Like It's Moving?
 
-Augustine was in his forties and a year or two into the bishopric of Hippo Regius, a port on the North African coast that is Annaba in Algeria today, when he wrote the eleventh book of the *Confessions*. The thirteen books took him from about 397 to about 400. Twelve of them are about his life and his God. The eleventh is about time, and in its fourteenth chapter it comes apart in his hands.
+How long is the present? By the time you have read this sentence, part of what we just called the present has become the past. Augustine, bishop of Hippo in North Africa, ran into the same problem in the eleventh book of his *Confessions*, written about the year 400. His difficulty was putting into words something he used every day.
 
 "What then is time? If no one asks me, I know; if I want to explain it to a questioner, I do not know."
 
@@ -14,7 +14,7 @@ Chapter sixteen pulled three objects out of the single word and answered two of 
 
 ## An algebra and a state
 
-An observer holds an algebra of questions, which is everything it can ask about its own patch, carrying the brackets that record which pairs can be asked together and which cannot. And it holds a state, which is the odds it puts on every one of them.
+The thermometer from chapter three answers one question about the room. Chapter nineteen added instruments that can ask several different questions, including ones where asking in a different order changes the outcome. The algebra of an observer is that collection of questions and the mathematical rules for combining them. Its state gives the odds of the answers. We are going to ask whether the odds themselves can tell us something about a clock.
 
 That pair fixed the floor under position and momentum, and put the ceiling on separated agreement at 2√2 and not a thousandth higher. It also decided which part of the world is classical, by collecting the questions that commute with everything into a center and letting the records live there.
 

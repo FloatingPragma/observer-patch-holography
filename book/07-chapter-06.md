@@ -96,13 +96,13 @@ Gerard Toulouse gave the phenomenon its name in 1977, while working on spin glas
 
 Frustration is the coin problem in a material, and a measurable one. It changes the heat capacity, it shows up in neutron scattering, and it is the reason a class of magnets never orders properly no matter how carefully they are cooled. The obstruction lives in the loops, exactly where the arithmetic said it would.
 
-## Twelve patches
+## Twelve little observers
 
 The triangle is small enough to be dismissed as a puzzle. So take a small universe built for teaching, large enough to have loops worth the name and small enough to check every state of it.
 
-Twelve observers. Wire them as the corners of an icosahedron, the twenty-sided solid, so that each observer has exactly five neighbors and there are thirty edges in all. Each edge is an overlap in chapter four's sense: two observers with something they can both check, and no way to reach each other except by checking it. Alice and Bob's overlap was the stretch of Barcelona street they could both see. Here it is one comparison, which is as small as an overlap can get and still be one. Twelve corners, thirty edges. The count above says the graph has thirty minus twelve plus one, which is nineteen independent loops, so nineteen conditions have to hold at once for the thing to be settable.
+Twelve observers, each with its own little piece of the arrangement, which we will call a **patch**. Take a twenty-sided die if you have one, or picture a solid with twenty triangular faces. It is called an icosahedron. Wire the observers together as its corners, so that each observer has exactly five neighbors and there are thirty edges in all. Each edge is an overlap in chapter four's sense: two observers with something they can both check, and no way to reach each other except by checking it. Alice and Bob's overlap was the stretch of Barcelona street they could both see. Here it is one comparison, which is as small as an overlap can get and still be one. Twelve corners, thirty edges. The count above says the graph has thirty minus twelve plus one, which is nineteen independent loops, so nineteen conditions have to hold at once for the thing to be settable.
 
-Each observer holds one bit. That is four thousand and ninety-six arrangements. Flipping all twelve at once changes no comparison anywhere, so there are two thousand and forty-eight distinct states.
+Each observer holds one of two possible answers, just as with a coin. One answer of this kind is called a **bit**. That is four thousand and ninety-six arrangements. Flipping all twelve at once changes no comparison anywhere, so there are two thousand and forty-eight distinct states.
 
 Each of the thirty overlaps holds a record of the kind the corridor produced: same or different, the relation between two bits and nothing about either one. The thirty used here are a set whose nineteen loop sums all come out zero, so by the argument above the bits can satisfy them.
 
@@ -110,7 +110,7 @@ Two thousand and forty-eight is a number you can exhaust. So exhaust it.
 
 First the machine needs a move. The one used here is the spanning tree of two sections ago, run as a procedure: take eleven of the thirty edges, enough to reach all twelve observers without closing a loop, and root them at one observer. An observer repairs by copying its parent's bit through the record on the edge between them. That is the whole move. The remaining nineteen edges are never repaired against. They are the conditions being checked.
 
-That move is a demonstration engine and no law. Nothing up to this point says repair has to work this way, and chapter nine is where the move an observer actually makes gets derived from four plain demands on a repair. What this one buys is a machine small enough to enumerate. The wiring is borrowed from further on: the native observers of the simulated world have three neighbors each, and twelve corners wired five to a corner are what sits inside a single one of them, the twelve ports of one cell that chapter thirteen opens up.
+This is a demonstration. Chapter nine will work out a rule for settling disagreements under four plain demands, and chapter ten builds a separate model to test that rule. The twelve dots here are twelve complete observers for the purposes of the exercise. Later the same pattern of connections will help us understand the workings of a single observer.
 
 It also stops. Repairs run outward from the root. An observer that has just been fixed can be unsettled again if its parent changes later, but its parent sits nearer the root, and nothing unsettles the root at all, so agreement sets from the root outward and every run runs out of work. A run can only stop when every observer agrees with its parent, and with the root pinned that leaves exactly one assignment.
 
