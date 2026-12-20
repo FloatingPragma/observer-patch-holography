@@ -18,7 +18,7 @@ This is a test plan for any candidate. No row awards a grade. Each row gives the
 
 **The goal is a predictive 3+1D account of the observations.** An observer can infer three spatial directions, distances and change on its clock directly. A 2+1D continuum, two holographic field channels and a holographic reconstruction are **optional**. Record an unused route as *unused*. It contributes neither a success nor a failure. When an argument uses a theorem, every hypothesis of that theorem still applies.
 
-The [original six-law audit](README.md#record-audit-of-the-candidates) gives dated, operation-specific grades. The following table maps those same ten questions to tests on a new law. The eight common questions assess the OPH candidate. The other two test possible intermediate descriptions. Even a positive answer to all eight leaves separate tests of [matter](#ports-current-and-matter), [energy](#energy-and-entropy), [gravity](#gravity) and [physical predictions](#from-a-finite-result-to-a-physical-prediction).
+The [original six-law audit](EVIDENCE.md#record-audit-of-the-candidates) gives dated, operation-specific grades. The following table maps those same ten questions to tests on a new law. The eight common questions assess the OPH candidate. The other two test possible intermediate descriptions. Even a positive answer to all eight leaves separate tests of [matter](#ports-current-and-matter), [energy](#energy-and-entropy), [gravity](#gravity) and [physical predictions](#from-a-finite-result-to-a-physical-prediction).
 
 | Criterion | Scope and detailed tests | Smallest comparison and reason to stop |
 |---|---|---|
