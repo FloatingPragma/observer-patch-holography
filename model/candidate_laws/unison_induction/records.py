@@ -16,7 +16,7 @@ def mask(code):
     return (code[..., -1] // 3 % 3 == 1) & (code // 27 != code // 3 % 3).any(axis=-1)
 
 
-def inspect(inbox):
+def inspect(inbox, carry=False):
     items = sorted(inbox, key=lambda p: p["home"])
     n = len(items)
 
@@ -61,7 +61,9 @@ def inspect(inbox):
             x[:, pos] = p[k]
     require(all(np.isfinite(x).all() for x in series.values()), "absent meter")
     lab = np.stack(col("lab"), axis=1)
-    require(lab.shape == (T, n, 6) and lab.dtype == np.dtype("<i4"), "apparatus columns")
+    require(
+        lab.shape == (T, n, 9 if carry else 6) and lab.dtype == np.dtype("<i4"), "apparatus columns"
+    )
     raw = np.stack(col("codes"))
     require(raw.dtype == np.uint8 and raw.shape == (n, 3 * T), "contact dimensions")
     code = raw.reshape(n, T, 3).transpose(1, 0, 2).astype(int)
@@ -119,6 +121,8 @@ def inspect(inbox):
             n_changed += int(row != base)
             for s, j in enumerate(row):
                 r = m[j, :3].tolist().index(i)
+                if carry:
+                    require(m[i, 6 + s] in (-3, 0, 3) and m[i, 6 + s] == -m[j, 6 + r], "carry mismatch")
                 require([old[i, s], new[i, s]] == [partner[j, r], other[j, r]], "mirror record")
                 e = slot[i, log["neighbors"][i].index(j)]
                 a, b = (series[k][t, e] for k in ("lo", "hi"))
@@ -153,7 +157,7 @@ def receive(sample, arm, homes=(0, 6)):
     return verify_delivery(sample, "unison_induction_" + arm, homes)
 
 
-def verify_delivery(sample, label, homes):
+def verify_delivery(sample, label, homes, *, carry=False):
     require(bool(homes), "no receivers")
     log, tape, book = sample
     require(log["law"] == label and log["schedules_checked"] == 2, "archive parameters")
@@ -167,7 +171,7 @@ def verify_delivery(sample, label, homes):
             "different packets",
         )
     with versions.active_reads(mask):
-        active, result = inspect(inboxes[0][0])
+        active, result = inspect(inboxes[0][0], carry)
     T = result["log"]["passes"]
     for h, (inbox, routes) in zip(homes, inboxes, strict=True):
         require(inbox[0]["home"] == h, "recipient address")

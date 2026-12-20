@@ -162,9 +162,14 @@ def _run(carrier, level, seed, arm, forward, fixture, coil):
         before = transport
         loops, grad = mesh.evaluate(transport)
         rate = field.channels(loops) + rng.normal(size=(mesh.size, 4)) / np.sqrt(field.S)
-        transport, electric = mesh.step(transport, electric, gain, grad)
-        # A link update uses the opening loop and this link's gain only.
-        matter.contact(first, idx, codes, turns, before, transport)
+        if carrier.carry_columns:
+            matter.contact(first, idx, codes, turns, before)
+            extra, stamps = matter.carry(peers)
+            transport, electric = mesh.step(transport, electric, gain + extra, grad)
+        else:
+            transport, electric = mesh.step(transport, electric, gain, grad)
+            # A link update uses the opening loop and this link's gain only.
+            matter.contact(first, idx, codes, turns, before, transport)
         close = matter.meter(field.central(electric), rng.normal(size=m), field.S)
         bands = matter.close(codes)
         high = bands > 0
@@ -176,6 +181,8 @@ def _run(carrier, level, seed, arm, forward, fixture, coil):
         lab = np.column_stack(
             [peers, abs(bands), settings if not reports else np.full(n, -1), gate]
         ).astype("<i4")
+        if carrier.carry_columns:
+            lab = np.column_stack([lab, stamps]).astype("<i4")
         writer.pending = bands
         writer.repair(codes, lo, hi, rate, close, flags[-1], lab)
         reports.append((codes, lo, hi, rate, close, lab))
@@ -197,7 +204,14 @@ def _run(carrier, level, seed, arm, forward, fixture, coil):
     log["last_pass_gain"] = sphere.last_pass_gain(log).tolist()
     tape = {}
     for col, (name, shape) in enumerate(
-        [("lo", (m,)), ("hi", (m,)), ("rate", (mesh.size, 4)), ("close", (m,)), ("lab", (n, 6))], 1
+        [
+            ("lo", (m,)),
+            ("hi", (m,)),
+            ("rate", (mesh.size, 4)),
+            ("close", (m,)),
+            ("lab", (n, 6 + carrier.carry_columns)),
+        ],
+        1,
     ):
         tape[name] = np.asarray(
             [r[col] for r in reports], dtype="<i4" if name == "lab" else float

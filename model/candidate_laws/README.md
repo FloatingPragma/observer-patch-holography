@@ -69,6 +69,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Induction](unison_induction/README.md) | A third home reads a phase change through the electric field. An isolated carrier follows the same route with its free turn disabled. |
 | Small experiment | [Unison Crossing](unison_crossing/README.md) | Splitting a transfer across the field update changes which home captures the carrier. Survival over seven transfers depends on the apparatus. |
 | Small experiment | [Unison Work](unison_work/README.md) | The electric energy change predicts a crossing. With the routing apparatus removed, the charged carrier often stops early. |
+| Small experiment | [Unison Carry](unison_carry/README.md) | Recording excess flux removes a transport failure for one double and one vacancy. A tag on the load predicts the same endpoint. |
 
 ## What we have learned
 

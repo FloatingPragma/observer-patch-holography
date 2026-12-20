@@ -14,13 +14,13 @@ def trigger(codes):
     return versions.load_changes(codes) & (codes[..., -1] // 3 % 3 == 1)
 
 
-def shift(key, k, delta):
+def shift(key, k, delta, limit=1):
     """Update an edge of the sparse flux tuple. None denotes a blocked crossing."""
     if delta == 0:
         return key
     flux = dict(key)
     new = flux.get(k, 0) + delta
-    if abs(new) > 1:
+    if abs(new) > limit:
         return None
     if new:
         flux[k] = new
@@ -50,6 +50,9 @@ class Induction:
     law = "unison_induction"
     charges = CHARGE
     moving_hold = False
+    limit = 1
+    carry_columns = 0
+    committed = ()
 
     def __init__(self, opening, settings, rng, arm, edges):
         if (
@@ -85,8 +88,12 @@ class Induction:
 
             change(self.origin, self.q)
             change(end, -self.q)
+            for e, value in self.committed:
+                a, b = self.edges[e]
+                change(a, value)
+                change(b, -value)
             for e, j in key:
-                if abs(j) != 1:
+                if not 1 <= abs(j) <= self.limit:
                     raise ValueError("flux")
                 a, b = self.edges[e]
                 change(a, j)
@@ -165,7 +172,7 @@ class Induction:
                     continue
                 other, k, side, local, move, split = sites[h]
                 v *= local
-                nxt = shift(key, k, -side * self.q) if move or split else None
+                nxt = shift(key, k, -side * self.q, self.limit) if move or split else None
                 if nxt is None:
                     # At a flux boundary the missing two-state block is
                     # a singleton. The carrier stays even on load transfer.
