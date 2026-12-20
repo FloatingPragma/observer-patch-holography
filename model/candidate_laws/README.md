@@ -72,6 +72,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Measured motion | [Unison Tally](unison_tally/README.md) | A repair starts a moving clock. A short echo can miss a winding. The field has no influence on the route. |
 | Field response | [Unison Pressure](unison_pressure/README.md) | The last electric readings can change the next flight. [Two frequencies](unison_pressure/fringes/README.md) distinguish readings that one frequency leaves tied. |
 | Rest frequency | [Return field](unison_return_field/README.md) | One comparison gives a common frequency on free links. [Charged returns](unison_return_field/current/README.md) source the electric record and lose the uniform rest setting. |
+| Timing a transfer | [Opposed triplets](unison_opposed/README.md) | Two interference readings predict the motion of the charge center in one exchange. Timing both directions together needs an extra comparison. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
