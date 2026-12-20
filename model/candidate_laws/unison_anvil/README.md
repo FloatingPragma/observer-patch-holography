@@ -281,6 +281,12 @@ require a comparison that sees that phase, a test of
 spin against spatial rotation and an independent
 scale.
 
+The [interference experiment](interference/README.md)
+changes one of the two probes at each successful
+crossing and lets their comparison steer the charge.
+The next landing tests a relative phase. A finite
+orientation register reproduces those readings.
+
 ## Replay
 
 From the repository root set `output` to a new directory.
