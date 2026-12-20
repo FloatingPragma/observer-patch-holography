@@ -6,6 +6,13 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**What is missing from the exchange?** The hands can redirect
+motion through a measured sign. They remain separate conditional
+on their shared preparation. A [six-axis Bell comparison](bell/README.md)
+gives a precise target they cannot reach with independent late
+settings and separate local readouts. The comparison requires
+operations the current receipts do not contain.
+
 **Can a travelling phase redirect another excitation?** On a
 [selected encounter](latency/phase/README.md), the sign at 4
 changed which way a double left 3 in 11 of 90 eligible pairs.
