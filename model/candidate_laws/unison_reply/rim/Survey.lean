@@ -79,6 +79,48 @@ theorem exterior {p q : ℝ} (hp : 0.83 ≤ p) (hp' : p ≤ 0.84)
     (hasDerivAt_const (0:ℝ) area)
   linarith [gap hp hp' hq hq']
 
+/-- Pulse probabilities p and q, and two possible readings a and b.
+The area assigned before mixing need not be linear in a count. -/
+def meanRead (p q a b t : ℝ) :=
+  (1/2 - t) * (p * a + (1 - p) * b) + (1/2 + t) * (q * a + (1 - q) * b)
+
+theorem mean_slope (p q a b : ℝ) :
+    HasDerivAt (meanRead p q a b) ((p-q)*(b-a)) 0 := by
+  have ha := (hasDerivAt_id' (0:ℝ)).const_add ((1:ℝ)/2)
+  have hb := (hasDerivAt_const (0:ℝ) ((1:ℝ)/2)).sub (hasDerivAt_id' (0:ℝ))
+  unfold meanRead
+  convert (hb.mul_const (p*a+(1-p)*b)).add (ha.mul_const (q*a+(1-q)*b)) using 1
+  ring
+
+/-- The two actual neighbour counts share one endpoint. Balance on
+both admitted variations forces the calibration to lose a distinction. -/
+theorem plateau (f : ℕ → ℝ) (s k : ℝ) (nonzero : s ≠ 0)
+    (first : k * (f 39 - f 32) = s) (second : k * (f 39 - f 35) = s) :
+    f 32 = f 35 := by
+  have hk : k ≠ 0 := by
+    intro hk
+    apply nonzero
+    rw [← first, hk, zero_mul]
+  have he := mul_left_cancel₀ hk (first.trans second.symm)
+  linarith
+
+/-- Best possible worst residual of an affine area calibration, in
+entropy per unit shift of preparation weight. k includes all gains. -/
+theorem error_floor (s k : ℝ) :
+    3 * |s| ≤ 11 * max |7*k-s| |4*k-s| := by
+  let m := max |7*k-s| |4*k-s|
+  have h := abs_le.mp (show |7*k-s| ≤ m from le_max_left _ _)
+  have g := abs_le.mp (show |4*k-s| ≤ m from le_max_right _ _)
+  change 3 * |s| ≤ 11 * m
+  rcases le_total 0 s with pos | neg
+  · rw [abs_of_nonneg pos]
+    linarith
+  · rw [abs_of_nonpos neg]
+    linarith
+
+assert_no_sorry mean_slope
+assert_no_sorry plateau
+assert_no_sorry error_floor
 assert_no_sorry silent
 assert_no_sorry slope
 assert_no_sorry gap

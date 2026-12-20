@@ -8,6 +8,14 @@ controlled test observer 12 can distinguish two incoming preparations
 and observer 11 can recover the answer from the next contact order.
 [Clock comparison, simpler control and limits](crossing/README.md)
 
+**How often does another observer see a change?** On six ordinary
+starts, changing one detector input at a time changed 54 of 175
+next orders. Transfers changed in 16 pairs. Twelve pairs reached a
+separate instrument by consent. With fresh errors the observers identified
+the transfer history in 14 of 24 trials, consistent with chance. In a
+separate experiment one sensor distinguished two transfers while missing an entropy
+variation. [Measurements](rim/README.md) · [Limits on area from counts](rim/BALANCE.md)
+
 **Can the measured sign of a moving excitation change a later repair at another home?** Yes, on a selected 20-home preparation. The sign at home 11 changed which contact came first. With one controlled pair of offers the observer at 16 then received a vacancy at phase π and stayed single at phase zero. With the original offers it stayed single at both phases. The experiment shows how a classical report after a quantum measurement can change a later current. Coherent transfer to the second home remains open.
 
 [Candidate tests](../REQUIREMENTS.md#one-encounter) · [Rule and ordinary starts](PLAN.md) · [Appointment forecasts](FORECAST.md) · [Local information](LOCAL.md) · [Executed law](law.py) · [Independent delivery check](records.py)
@@ -84,7 +92,7 @@ Each of the six Reply starts, six Thread controls, three additional phase runs a
 | X2 · Current | Observer 16 saw a unit transfer in the selected exchange. The reversed cut, neutral comparison and full gauge response remain open. |
 | X3 · Energy | The priority has a work identity. No independent record pays the reset cost or measures recoil. |
 | X4 · Clock | Observer 11 recovered the sign in the return order. A third reunion predicted on independently calibrated clocks remains open. |
-| X5 · Gravity | The unchanged currents and closing meters miss an entropy variation in this sample. A measured volume and independent area response to the same source remain open. |
+| X5 · Gravity | [Two variations](rim/BALANCE.md) exclude a common strictly increasing area assignment to one causal count under the tested entropy and fixed-volume hypotheses. A measured proper volume, physical entropy and independent area response remain open. |
 | X6 · Memory | The three prices passed on six reserved starts. A constant price failed on four. The [allowed intervals](crossing/audit.json) leave multiple choices within this class. |
 
 These comparisons use different preparations. They supply no single

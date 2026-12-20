@@ -68,6 +68,8 @@ def remote(a, b, wa, wb, n, mesh, delta):
                     endpoints=endpoints,
                     contrast=diff[when - 1].tolist(),
                     sigma_distance=d,
+                    # Null vs shifted difference of two independent readings.
+                    # See forecast.py for the single and paired assignments.
                     fresh_success=float(ndtr(d / 2)),
                 )
             )
