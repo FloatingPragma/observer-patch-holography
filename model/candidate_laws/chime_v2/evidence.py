@@ -12,7 +12,7 @@ OUTPUT = ROOT / "comparisons.json"
 
 def hashes():
     return {
-        str(p.relative_to(ROOT)): sha256(p.read_bytes()).hexdigest()
+        p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest()
         for folder in ("channels_data", "static_data", "finite_data", "pulse_data")
         for p in sorted((ROOT / folder).glob("*"))
         if p.suffix in (".json", ".npz")

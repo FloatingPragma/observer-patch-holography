@@ -1,0 +1,45 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "preparation": "L2-4286093",
+  "sign": 1568,
+  "receivers": [
+    0,
+    319
+  ],
+  "files_on_ordinary": {
+    "home.json": "7cb63fb59e243004b70311a52e0f1504aeaa2ae155330d75c7ffb48c4adf342a",
+    "pass.npz": "1dc67d2ac70638c96bc311e7fbe60387e421cb58746d849482590d62c8b0d22b",
+    "versions.npz": "156475846118c1328532a0f92504ae833592949b080f31fa5006b22a7b28ab73"
+  },
+  "manifests_sha256": "b97547817dd2ae5f1e59f29ceb6decee0db659ad29b18366d9da725071a2dc12",
+  "action_error": 4.697232288299608e-12,
+  "amplitude_bound": 8.55707660497258e-13,
+  "probability_allowance": 1e-06,
+  "positive": [
+    37,
+    39,
+    57,
+    139,
+    200,
+    242
+  ],
+  "early": {
+    "n": 256,
+    "positive": 6,
+    "interval": [
+      0.005235270018219031,
+      0.06393062471733107
+    ],
+    "consistent": true
+  },
+  "late": {
+    "n": 32,
+    "positive": 0,
+    "interval": [
+      0.0,
+      0.17074972298248092
+    ],
+    "consistent": true
+  },
+  "precontact_lower": 0.07141837868709527
+}

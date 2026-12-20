@@ -1,0 +1,60 @@
+{
+  "manifests_sha256": "608958a2ea0be95f88f26821c077a392146f12323b37bf2546a4397218245407",
+  "prefixes": {
+    "6": {
+      "matched": {
+        "correct": 0,
+        "ties": 480,
+        "wrong": 0
+      },
+      "rotated": {
+        "correct": 0,
+        "ties": 480,
+        "wrong": 0
+      },
+      "split": {
+        "correct": 0,
+        "ties": 480,
+        "wrong": 0
+      }
+    },
+    "46": {
+      "matched": {
+        "correct": 19,
+        "ties": 0,
+        "wrong": 461
+      },
+      "rotated": {
+        "correct": 1,
+        "ties": 0,
+        "wrong": 479
+      },
+      "split": {
+        "correct": 0,
+        "ties": 0,
+        "wrong": 480
+      }
+    },
+    "91": {
+      "matched": {
+        "correct": 461,
+        "ties": 0,
+        "wrong": 19,
+        "retained": 480,
+        "singletons": 34,
+        "median_size": 19.0,
+        "largest_size": 217
+      },
+      "rotated": {
+        "correct": 3,
+        "ties": 0,
+        "wrong": 477
+      },
+      "split": {
+        "correct": 2,
+        "ties": 0,
+        "wrong": 478
+      }
+    }
+  }
+}

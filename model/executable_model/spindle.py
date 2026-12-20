@@ -72,7 +72,8 @@ def platform_tag():
 def write(folder, log, tape, book):
     """The three record files, written as ``unison_loom/law.py`` writes them."""
     folder.mkdir(parents=True, exist_ok=False)
-    (folder / 'home.json').write_text(json.dumps(log, sort_keys=True, separators=(',', ':')) + '\n')
+    (folder / 'home.json').write_text(json.dumps(log, sort_keys=True, separators=(',', ':')) + '\n',
+                                      encoding='utf-8', newline='\n')
     np.savez_compressed(folder / 'pass.npz', **tape)
     np.savez_compressed(folder / 'versions.npz', **book)
 

@@ -1,0 +1,115 @@
+{
+  "manifests": {
+    "spindle": "0f3f544ee6a6bb318c7700f25dd20ad015a34e218e64546166ff1fce121a46f9",
+    "loom": "3acf125422833006fc14a18709c6dedbebb2493789b39f70ca32e64776924ccc"
+  },
+  "reports": [
+    46,
+    41,
+    161,
+    33,
+    236,
+    140,
+    42,
+    74,
+    50,
+    106,
+    18,
+    30,
+    207,
+    52,
+    30,
+    27,
+    24,
+    63,
+    85,
+    92,
+    61,
+    89,
+    44,
+    105,
+    80,
+    26,
+    38,
+    101,
+    60,
+    86,
+    211,
+    15,
+    402,
+    35,
+    21,
+    427,
+    18,
+    21,
+    25,
+    51,
+    91,
+    55,
+    58,
+    14,
+    281,
+    42,
+    56,
+    53
+  ],
+  "positions": 512,
+  "prefixes": [
+    {
+      "width": 8,
+      "windows": 15360,
+      "short_starts": 0,
+      "unique": 15342,
+      "tied": 18,
+      "pairs": 9,
+      "risk_bound": 1.0
+    },
+    {
+      "width": 12,
+      "windows": 15360,
+      "short_starts": 0,
+      "unique": 15360,
+      "tied": 0,
+      "pairs": 0,
+      "risk_bound": 0.0017165020108222961
+    }
+  ],
+  "unrestricted": [
+    {
+      "width": 8,
+      "windows": 1211840,
+      "short_starts": 0,
+      "unique": 1127129,
+      "tied": 84711,
+      "pairs": 43933,
+      "risk_bound": 1.0
+    },
+    {
+      "width": 12,
+      "windows": 1150400,
+      "short_starts": 0,
+      "unique": 1150386,
+      "tied": 14,
+      "pairs": 7,
+      "risk_bound": 1.0
+    },
+    {
+      "width": 14,
+      "windows": 1119680,
+      "short_starts": 0,
+      "unique": 1119680,
+      "tied": 0,
+      "pairs": 0,
+      "risk_bound": 1.0
+    },
+    {
+      "width": 18,
+      "windows": 1059840,
+      "short_starts": 2,
+      "unique": 1059840,
+      "tied": 0,
+      "pairs": 0,
+      "risk_bound": 0.0017166135512525216
+    }
+  ]
+}

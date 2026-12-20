@@ -1,0 +1,112 @@
+{
+  "key": "L2-4286093",
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "receivers": [
+    0,
+    319
+  ],
+  "manifests_sha256": "8cbd00b92cf7f043fab3c4662b3595271244e51fdc59f38696822b256c3ea5f9",
+  "risk_per_test": 0.0025,
+  "tests": {
+    "out_27": {
+      "first": {
+        "correct": 51,
+        "total": 64,
+        "chance": 0.5,
+        "tail": 9.404810782147007e-07
+      },
+      "second": {
+        "correct": 36,
+        "total": 64,
+        "chance": 0.5,
+        "tail": 0.19086639739666886
+      },
+      "both": {
+        "correct": 30,
+        "total": 64,
+        "chance": 0.25,
+        "tail": 0.00012300744423127818
+      }
+    },
+    "out_35": {
+      "first": {
+        "correct": 59,
+        "total": 64,
+        "chance": 0.5,
+        "tail": 4.5014084690611633e-13
+      },
+      "second": {
+        "correct": 58,
+        "total": 64,
+        "chance": 0.5,
+        "tail": 4.5145094802225005e-12
+      },
+      "both": {
+        "correct": 53,
+        "total": 64,
+        "chance": 0.25,
+        "tail": 4.150748146602702e-22
+      }
+    },
+    "back_38": {
+      "first": {
+        "correct": 17,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 0.4300250329542905
+      },
+      "second": {
+        "correct": 10,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 0.9899691964965314
+      },
+      "both": {
+        "correct": 4,
+        "total": 32,
+        "chance": 0.25,
+        "tail": 0.9748385275870873
+      }
+    },
+    "back_52": {
+      "first": {
+        "correct": 31,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 7.683411240577698e-09
+      },
+      "second": {
+        "correct": 31,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 7.683411240577698e-09
+      },
+      "both": {
+        "correct": 30,
+        "total": 32,
+        "chance": 0.25,
+        "tail": 2.472523054353193e-16
+      }
+    },
+    "blank_52": {
+      "first": {
+        "correct": 21,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 0.055092082591727376
+      },
+      "second": {
+        "correct": 12,
+        "total": 32,
+        "chance": 0.5,
+        "tail": 0.9449079174082726
+      },
+      "both": {
+        "correct": 9,
+        "total": 32,
+        "chance": 0.25,
+        "tail": 0.4064883484973304
+      }
+    }
+  }
+}

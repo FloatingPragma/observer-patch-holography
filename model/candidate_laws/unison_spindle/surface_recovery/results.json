@@ -1,0 +1,1058 @@
+{
+  "banks": [
+    {
+      "widths": {
+        "1": {
+          "blocks": 46439,
+          "resolved": 337,
+          "terms": 804,
+          "min_excess": 24.60706346855497,
+          "min_score": 3.6405948805269825
+        },
+        "2": {
+          "blocks": 23079,
+          "resolved": 480,
+          "terms": 960,
+          "min_excess": 29.128247735713416,
+          "min_score": 8.00319966579116
+        },
+        "4": {
+          "blocks": 11388,
+          "resolved": 480,
+          "terms": 960,
+          "min_excess": 25.223401813963747,
+          "min_score": 8.379622736562649
+        },
+        "8": {
+          "blocks": 5564,
+          "resolved": 0,
+          "terms": 19,
+          "min_excess": 13.264075889513123,
+          "min_score": 0.3021342486379045
+        },
+        "16": {
+          "blocks": 2636,
+          "resolved": 0,
+          "terms": 0,
+          "min_excess": 3.035595146640169,
+          "min_score": -5.143384221874882
+        }
+      },
+      "free": {
+        "single_pair": 433,
+        "most_pairs": 321,
+        "smallest_score": 7.137312425601357,
+        "coarse_min": 6.444747067578167,
+        "coarse_pass": 960,
+        "smallest_norm_excess": 25.223401813963775,
+        "total_terms": 960
+      },
+      "degrees": {
+        "6": 150,
+        "5": 12
+      },
+      "edges": 480,
+      "faces": 320,
+      "euler": 2,
+      "held": {
+        "charges": {
+          "level": {
+            "positive": 320,
+            "unit": 320,
+            "min_score": 18.935962829079447,
+            "largest_unit_error": 3.6522441025599424,
+            "totals": [
+              3428,
+              7331
+            ]
+          },
+          "increment": {
+            "positive": 320,
+            "unit": 320,
+            "min_score": 7.533698775690909,
+            "largest_unit_error": 2.9808414213674275,
+            "totals": [
+              919,
+              1248
+            ]
+          }
+        },
+        "forces": {
+          "current": {
+            "chi2": 1877273.840847876,
+            "df": 1875360,
+            "passes": true
+          },
+          "delayed": {
+            "chi2": 1955996.1212551221,
+            "df": 1875360,
+            "passes": false
+          },
+          "permuted": {
+            "chi2": 2225833.779626243,
+            "df": 1875360,
+            "passes": false
+          }
+        }
+      },
+      "receiver": 0,
+      "manifests": {
+        "part0": {
+          "spindle": "3db4d67a8951840eeb3f747ba2acc33c20e9bf4b5e6d4ee5f771a471a3584681",
+          "loom": "ed3380e499711f05d52a9aceecdb4b9aca5c0285da04ead8c4dfe233b47e8f2c"
+        },
+        "part1": {
+          "spindle": "3df43177b088fc95007b8abb1afaddbb23f75f1e191098ef2b48c45d3e0a89f4",
+          "loom": "9ff7f7876e7b19fbcac04b63f6f2d5aa4b80a396f95a938318ba485292d150a6"
+        },
+        "part2": {
+          "spindle": "162f5393156c89f57931cd5484ccaa9bf635c2dc9c8df11f034ac62e18299021",
+          "loom": "efb11a2da928679e433baeeffdb60fca3e49749c462e1c5791b90bdce7f5102f"
+        },
+        "part3": {
+          "spindle": "9f066c0a303b910eb2c7e5c10c68e1df3677ec46146b47b1229be0772eba8788",
+          "loom": "9c422fa107a6f70ef8dcaba8a4b3a735a3500f8e202c8ef4dab2cd9e554c571f"
+        }
+      },
+      "hands": {
+        "charts": 120,
+        "patterns": 30,
+        "readings": [
+          29396,
+          29381,
+          29026,
+          29044
+        ],
+        "longest_chain": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "trials": {
+          "spindle": {
+            "retained": [
+              5,
+              64
+            ],
+            "trained": [
+              5,
+              64
+            ],
+            "trained_angles": [
+              0.5002184227179264,
+              1.4003202349626083
+            ],
+            "arcs": [
+              [
+                0.48381010477511227,
+                0.3333782205934306
+              ],
+              [
+                1.3738168752617375,
+                0.1650834427729254
+              ],
+              [
+                -0.8498858063601697,
+                0.08583269854985706
+              ]
+            ],
+            "min_excess_wrong": 255.74690060014018,
+            "cutoff": 4149.5577800756955,
+            "test_excess": {
+              "stopped": 1328.2619697749242,
+              "plane_stopped": 181.41845356123304,
+              "pair_stopped": 2200.41369571443,
+              "spindle": -3.3004849380986343,
+              "loom": 362.2086356714635
+            },
+            "outer_box": [
+              [
+                0.3558835427894687,
+                0.6810874698212248
+              ],
+              [
+                1.2540292940965116,
+                1.4810584507035869
+              ]
+            ],
+            "free_basis": [
+              5,
+              64,
+              81,
+              94
+            ],
+            "free_min_excess_wrong": 206.9718279776598
+          },
+          "loom": {
+            "retained": [
+              5,
+              64
+            ],
+            "trained": [
+              5,
+              64
+            ],
+            "trained_angles": [
+              0.004166447303248636,
+              0.5386653232908704
+            ],
+            "arcs": [
+              [
+                -0.06878310414315067,
+                0.37969024309557275
+              ],
+              [
+                0.549564337768729,
+                0.19809618729190215
+              ],
+              [
+                -0.5398034079673407,
+                0.10524802021759495
+              ]
+            ],
+            "min_excess_wrong": 255.94534658635257,
+            "cutoff": 4154.071112750324,
+            "test_excess": {
+              "stopped": 383.2250243353983,
+              "plane_stopped": -4.7355683979185415,
+              "pair_stopped": 383.2250243353983,
+              "spindle": 359.595242534896,
+              "loom": -4.7355683979185415
+            },
+            "outer_box": [
+              [
+                -0.2047864351827331,
+                0.19174759848570516
+              ],
+              [
+                0.37505830263803924,
+                0.6764855274575678
+              ]
+            ],
+            "free_basis": [
+              5,
+              64,
+              81,
+              94
+            ],
+            "free_min_excess_wrong": 234.04248435705085
+          }
+        },
+        "further": {
+          "readings": 7633,
+          "longest_chain": 10,
+          "trials": {
+            "spindle": {
+              "retained": [
+                5,
+                64
+              ],
+              "trained": [
+                5,
+                64
+              ],
+              "trained_angles": [
+                0.5002184227179264,
+                1.4003202349626083
+              ],
+              "arcs": [
+                [
+                  0.6525241946722926,
+                  0.7195636342007682
+                ],
+                [
+                  1.3430833644545188,
+                  0.3917233338551686
+                ],
+                [
+                  -0.8531033758775042,
+                  0.2007346492175889
+                ]
+              ],
+              "min_excess_wrong": 60.199388820665035,
+              "cutoff": 1069.103113030405,
+              "test_excess": {
+                "stopped": 351.2449383702897,
+                "plane_stopped": 47.32639260118867,
+                "pair_stopped": 587.5545292045495,
+                "spindle": -4.431303545412902,
+                "loom": 91.31945084159179
+              },
+              "outer_box": [
+                [
+                  0.14956312681885003,
+                  0.8375535101855602
+                ],
+                [
+                  1.0967962633382333,
+                  1.5876701154616386
+                ]
+              ]
+            },
+            "loom": {
+              "retained": [
+                5,
+                64
+              ],
+              "trained": [
+                5,
+                64
+              ],
+              "trained_angles": [
+                0.004166447303248636,
+                0.5386653232908704
+              ],
+              "arcs": [
+                [
+                  0.0467974263489252,
+                  0.7102255951071953
+                ],
+                [
+                  0.5199224460608923,
+                  0.34126006152212307
+                ],
+                [
+                  -0.5090832389274662,
+                  0.19257972546013136
+                ]
+              ],
+              "min_excess_wrong": 54.28974025653315,
+              "cutoff": 1095.2728795461662,
+              "test_excess": {
+                "stopped": 85.46145966047288,
+                "plane_stopped": -3.7155901421001545,
+                "pair_stopped": 85.46145966047288,
+                "spindle": 101.77411108155047,
+                "loom": -3.7155901421001545
+              },
+              "outer_box": [
+                [
+                  -0.3106311095468423,
+                  0.3781262642138105
+                ],
+                [
+                  0.2561747915769021,
+                  0.7769612690640773
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "widths": {
+        "1": {
+          "blocks": 46707,
+          "resolved": 345,
+          "terms": 811,
+          "min_excess": 24.534810819884314,
+          "min_score": 3.5505333675127417
+        },
+        "2": {
+          "blocks": 23202,
+          "resolved": 480,
+          "terms": 960,
+          "min_excess": 28.78878150799119,
+          "min_score": 7.121395726322641
+        },
+        "4": {
+          "blocks": 11453,
+          "resolved": 480,
+          "terms": 960,
+          "min_excess": 24.59091651635859,
+          "min_score": 7.791671724342906
+        },
+        "8": {
+          "blocks": 5573,
+          "resolved": 0,
+          "terms": 5,
+          "min_excess": 12.712112657639153,
+          "min_score": -0.7467247194993897
+        },
+        "16": {
+          "blocks": 2646,
+          "resolved": 0,
+          "terms": 0,
+          "min_excess": 3.2524421928116496,
+          "min_score": -5.091606590112784
+        }
+      },
+      "free": {
+        "single_pair": 432,
+        "most_pairs": 321,
+        "smallest_score": 6.272341671072338,
+        "coarse_min": 5.625931348491363,
+        "coarse_pass": 959,
+        "smallest_norm_excess": 24.59091651635859,
+        "total_terms": 960
+      },
+      "degrees": {
+        "6": 150,
+        "5": 12
+      },
+      "edges": 480,
+      "faces": 320,
+      "euler": 2,
+      "held": {
+        "charges": {
+          "level": {
+            "positive": 320,
+            "unit": 320,
+            "min_score": 18.478810231103907,
+            "largest_unit_error": 2.7361886208204824,
+            "totals": [
+              3262,
+              6803
+            ]
+          },
+          "increment": {
+            "positive": 320,
+            "unit": 320,
+            "min_score": 7.635741548013934,
+            "largest_unit_error": 2.8523469336875826,
+            "totals": [
+              930,
+              1199
+            ]
+          }
+        },
+        "forces": {
+          "current": {
+            "chi2": 1802270.4753124788,
+            "df": 1804800,
+            "passes": true
+          },
+          "delayed": {
+            "chi2": 1880349.0345968064,
+            "df": 1804800,
+            "passes": false
+          },
+          "permuted": {
+            "chi2": 2140987.815195367,
+            "df": 1804800,
+            "passes": false
+          }
+        }
+      },
+      "receiver": 319,
+      "manifests": {
+        "part0": {
+          "spindle": "710bfe83dfd4436d18ef2fae23ec113bb0babccffe9bb2d3cdf8fba1363f8093",
+          "loom": "0c353e1ce9081c95aea2b2a3537358dc2b16d42059bdfb8f2e686a454c996a22"
+        },
+        "part1": {
+          "spindle": "b00be309262a409f340ce2daf262bc0130b1643a8084ed145c6bedef9bfd3bcb",
+          "loom": "ce656da558a9e00b8d13982e0208d00957bc0b53df55df9020e223e2dd01e2d7"
+        },
+        "part2": {
+          "spindle": "e98a8653346329637712e603e5479232ab942d3cfc7c386a17983571e360abf3",
+          "loom": "e6ad03c75374e0b8f5210f13e78b7a88048ab7d5cf9452e80310e3538b8f3580"
+        },
+        "part3": {
+          "spindle": "bf8d5304fe64fd61fac42ccc4049fed847cf6625bef689f918f2606fae2941c9",
+          "loom": "da241ce3bc606f37786ad7b66449f966a61eb89a9f32ee0cd6315b8e8b6a4143"
+        }
+      },
+      "hands": {
+        "charts": 120,
+        "patterns": 30,
+        "readings": [
+          29592,
+          29420,
+          29345,
+          29393
+        ],
+        "longest_chain": [
+          11,
+          9,
+          9,
+          9
+        ],
+        "trials": {
+          "spindle": {
+            "retained": [
+              66,
+              118
+            ],
+            "trained": [
+              66,
+              118
+            ],
+            "trained_angles": [
+              0.5268103371288759,
+              1.3281138611786032
+            ],
+            "arcs": [
+              [
+                0.4113583834908353,
+                0.3602089596700451
+              ],
+              [
+                1.3233450306507202,
+                0.17456583778554052
+              ],
+              [
+                -0.8650000931018683,
+                0.09364143511137098
+              ]
+            ],
+            "min_excess_wrong": 284.402871305655,
+            "cutoff": 4173.644246690684,
+            "test_excess": {
+              "stopped": 1327.8022770153266,
+              "plane_stopped": 187.6730264691687,
+              "pair_stopped": 2218.353419442439,
+              "spindle": -3.1356950405343014,
+              "loom": 348.92440032429386
+            },
+            "outer_box": [
+              [
+                0.2638446955163302,
+                0.6227961998815703
+              ],
+              [
+                1.1826991874598294,
+                1.4350390270670172
+              ]
+            ],
+            "free_basis": [
+              52,
+              66,
+              84,
+              118
+            ],
+            "free_min_excess_wrong": 213.45829060596407
+          },
+          "loom": {
+            "retained": [
+              66,
+              118
+            ],
+            "trained": [
+              66,
+              118
+            ],
+            "trained_angles": [
+              0.018376502290679088,
+              0.5388853916325403
+            ],
+            "arcs": [
+              [
+                -0.07938710151757032,
+                0.3593205265623669
+              ],
+              [
+                0.561501211706365,
+                0.18179950550022136
+              ],
+              [
+                -0.5436284890329289,
+                0.09619334772180363
+              ]
+            ],
+            "min_excess_wrong": 270.64471333558413,
+            "cutoff": 4173.5091217277495,
+            "test_excess": {
+              "stopped": 402.81438948264076,
+              "plane_stopped": -3.5453902060644396,
+              "pair_stopped": 402.81438948264076,
+              "spindle": 357.02898017591906,
+              "loom": -3.5453902060644396
+            },
+            "outer_box": [
+              [
+                -0.18100973297050565,
+                0.17257283863713463
+              ],
+              [
+                0.40036898563815243,
+                0.6703496043060253
+              ]
+            ],
+            "free_basis": [
+              52,
+              66,
+              84,
+              118
+            ],
+            "free_min_excess_wrong": 217.573909938209
+          }
+        },
+        "further": {
+          "readings": 7633,
+          "longest_chain": 10,
+          "trials": {
+            "spindle": {
+              "retained": [
+                66,
+                118
+              ],
+              "trained": [
+                66,
+                118
+              ],
+              "trained_angles": [
+                0.5268103371288759,
+                1.3281138611786032
+              ],
+              "arcs": [
+                [
+                  0.6525241946723005,
+                  0.6767092605208194
+                ],
+                [
+                  1.3430833644545153,
+                  0.3712347251348019
+                ],
+                [
+                  -0.853103375877505,
+                  0.19061040013574448
+                ]
+              ],
+              "min_excess_wrong": 60.72002710218476,
+              "cutoff": 1068.5824747488857,
+              "test_excess": {
+                "stopped": 351.76557665180894,
+                "plane_stopped": 47.84703088270771,
+                "pair_stopped": 588.0751674860692,
+                "spindle": -3.9106652638934065,
+                "loom": 91.84008912311128
+              },
+              "outer_box": [
+                [
+                  0.17180584824319178,
+                  0.8183787503369895
+                ],
+                [
+                  1.112903061611033,
+                  1.5746312787646106
+                ]
+              ]
+            },
+            "loom": {
+              "retained": [
+                66,
+                118
+              ],
+              "trained": [
+                66,
+                118
+              ],
+              "trained_angles": [
+                0.018376502290679088,
+                0.5388853916325403
+              ],
+              "arcs": [
+                [
+                  0.046797426348929146,
+                  0.6869639544832469
+                ],
+                [
+                  0.5199224460608892,
+                  0.3315740822870548
+                ],
+                [
+                  -0.5090832389274684,
+                  0.1872553591305606
+                ]
+              ],
+              "min_excess_wrong": 54.52817980706641,
+              "cutoff": 1095.034439995634,
+              "test_excess": {
+                "stopped": 85.69989921100637,
+                "plane_stopped": -3.477150591567124,
+                "pair_stopped": 85.69989921100637,
+                "spindle": 102.01255063208328,
+                "loom": -3.477150591567124
+              },
+              "outer_box": [
+                [
+                  -0.3006602344255857,
+                  0.3681553890925538
+                ],
+                [
+                  0.264611685910273,
+                  0.7692913651246489
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "alignments": {
+    "total": 120,
+    "after_one": {
+      "2": 120,
+      "4": 30,
+      "10": 12
+    },
+    "after_two": {
+      "1": 11280,
+      "2": 1740,
+      "4": 15,
+      "10": 6
+    }
+  },
+  "relative_homes": {
+    "spindle": {
+      "retained": {
+        "maps": 2,
+        "minimum_images": 2,
+        "resolving_homes": 320
+      },
+      "free_basis": {
+        "maps": 4,
+        "minimum_images": 4,
+        "resolving_homes": 320
+      }
+    },
+    "loom": {
+      "retained": {
+        "maps": 2,
+        "minimum_images": 2,
+        "resolving_homes": 320
+      },
+      "free_basis": {
+        "maps": 4,
+        "minimum_images": 4,
+        "resolving_homes": 320
+      }
+    }
+  },
+  "common": {
+    "manifests": {
+      "spindle": "0f3f544ee6a6bb318c7700f25dd20ad015a34e218e64546166ff1fce121a46f9",
+      "loom": "3acf125422833006fc14a18709c6dedbebb2493789b39f70ca32e64776924ccc"
+    },
+    "starts": 48,
+    "homes_per_start": 320,
+    "tests": {
+      "spindle": {
+        "surface": {
+          "shared": {
+            "1": {
+              "unique": 0,
+              "fewest": 0,
+              "most": 0
+            },
+            "2": {
+              "unique": 16,
+              "fewest": 0,
+              "most": 2
+            },
+            "4": {
+              "unique": 873,
+              "fewest": 12,
+              "most": 25
+            },
+            "8": {
+              "unique": 2974,
+              "fewest": 46,
+              "most": 78
+            },
+            "full": {
+              "unique": 5358,
+              "fewest": 80,
+              "most": 120
+            }
+          },
+          "different": {
+            "missing": 8877,
+            "ambiguous": 5791,
+            "right_map": 3,
+            "wrong_map": 689
+          }
+        },
+        "free_basis": {
+          "shared": {
+            "1": {
+              "unique": 3707,
+              "fewest": 60,
+              "most": 92
+            },
+            "2": {
+              "unique": 8345,
+              "fewest": 149,
+              "most": 201
+            },
+            "4": {
+              "unique": 12106,
+              "fewest": 221,
+              "most": 276
+            },
+            "8": {
+              "unique": 14017,
+              "fewest": 262,
+              "most": 316
+            },
+            "full": {
+              "unique": 15283,
+              "fewest": 301,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 13569,
+            "ambiguous": 307,
+            "right_map": 365,
+            "wrong_map": 1119
+          }
+        },
+        "retained": {
+          "shared": {
+            "1": {
+              "unique": 9102,
+              "fewest": 158,
+              "most": 226
+            },
+            "2": {
+              "unique": 12212,
+              "fewest": 228,
+              "most": 278
+            },
+            "4": {
+              "unique": 13996,
+              "fewest": 266,
+              "most": 306
+            },
+            "8": {
+              "unique": 14814,
+              "fewest": 294,
+              "most": 320
+            },
+            "full": {
+              "unique": 15336,
+              "fewest": 314,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 14353,
+            "ambiguous": 56,
+            "right_map": 457,
+            "wrong_map": 494
+          }
+        }
+      },
+      "loom": {
+        "surface": {
+          "shared": {
+            "1": {
+              "unique": 0,
+              "fewest": 0,
+              "most": 0
+            },
+            "2": {
+              "unique": 10,
+              "fewest": 0,
+              "most": 2
+            },
+            "4": {
+              "unique": 897,
+              "fewest": 11,
+              "most": 25
+            },
+            "8": {
+              "unique": 3004,
+              "fewest": 47,
+              "most": 80
+            },
+            "full": {
+              "unique": 5353,
+              "fewest": 80,
+              "most": 120
+            }
+          },
+          "different": {
+            "missing": 9016,
+            "ambiguous": 5672,
+            "right_map": 7,
+            "wrong_map": 665
+          }
+        },
+        "free_basis": {
+          "shared": {
+            "1": {
+              "unique": 3821,
+              "fewest": 60,
+              "most": 95
+            },
+            "2": {
+              "unique": 8523,
+              "fewest": 141,
+              "most": 203
+            },
+            "4": {
+              "unique": 12189,
+              "fewest": 228,
+              "most": 284
+            },
+            "8": {
+              "unique": 14033,
+              "fewest": 263,
+              "most": 314
+            },
+            "full": {
+              "unique": 15279,
+              "fewest": 301,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 13616,
+            "ambiguous": 301,
+            "right_map": 363,
+            "wrong_map": 1080
+          }
+        },
+        "retained": {
+          "shared": {
+            "1": {
+              "unique": 9224,
+              "fewest": 148,
+              "most": 226
+            },
+            "2": {
+              "unique": 12256,
+              "fewest": 226,
+              "most": 276
+            },
+            "4": {
+              "unique": 14024,
+              "fewest": 268,
+              "most": 308
+            },
+            "8": {
+              "unique": 14806,
+              "fewest": 292,
+              "most": 318
+            },
+            "full": {
+              "unique": 15332,
+              "fewest": 312,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 14376,
+            "ambiguous": 57,
+            "right_map": 449,
+            "wrong_map": 478
+          }
+        }
+      },
+      "changes": {
+        "surface": {
+          "shared": {
+            "1": {
+              "unique": 208,
+              "fewest": 1,
+              "most": 8
+            },
+            "2": {
+              "unique": 1277,
+              "fewest": 15,
+              "most": 36
+            },
+            "4": {
+              "unique": 3094,
+              "fewest": 51,
+              "most": 85
+            },
+            "8": {
+              "unique": 4216,
+              "fewest": 75,
+              "most": 107
+            },
+            "full": {
+              "unique": 5515,
+              "fewest": 94,
+              "most": 120
+            }
+          },
+          "different": {
+            "missing": 11741,
+            "ambiguous": 3251,
+            "right_map": 3,
+            "wrong_map": 365
+          }
+        },
+        "free_basis": {
+          "shared": {
+            "1": {
+              "unique": 7597,
+              "fewest": 127,
+              "most": 183
+            },
+            "2": {
+              "unique": 10881,
+              "fewest": 195,
+              "most": 253
+            },
+            "4": {
+              "unique": 13119,
+              "fewest": 243,
+              "most": 296
+            },
+            "8": {
+              "unique": 14356,
+              "fewest": 271,
+              "most": 318
+            },
+            "full": {
+              "unique": 15293,
+              "fewest": 303,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 14061,
+            "ambiguous": 272,
+            "right_map": 248,
+            "wrong_map": 779
+          }
+        },
+        "retained": {
+          "shared": {
+            "1": {
+              "unique": 11110,
+              "fewest": 186,
+              "most": 256
+            },
+            "2": {
+              "unique": 13202,
+              "fewest": 248,
+              "most": 294
+            },
+            "4": {
+              "unique": 14360,
+              "fewest": 278,
+              "most": 310
+            },
+            "8": {
+              "unique": 14922,
+              "fewest": 294,
+              "most": 320
+            },
+            "full": {
+              "unique": 15336,
+              "fewest": 314,
+              "most": 320
+            }
+          },
+          "different": {
+            "missing": 14625,
+            "ambiguous": 52,
+            "right_map": 326,
+            "wrong_map": 357
+          }
+        }
+      }
+    }
+  },
+  "key_check": true
+}
