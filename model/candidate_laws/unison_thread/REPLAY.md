@@ -8,7 +8,9 @@
 
 * [Survey forecasts and nonlinear response](seat_wave/REPLAY.md)
   compare 21 ordinary L2 starts, four corresponding Shuttle
-  controls and 160 histories from the timed census.
+  controls and 160 histories from the timed census. The
+  [movement comparison](seat_wave/LAUNCH.md) adds three
+  ordinary L2 starts and one L3 start.
 * [Timed records](seat_diamond/README.md#reproduce) cover 1,906
   complete executions on one L2 preparation. The [depth
   comparison](seat_depth/README.md#reproduce-from-the-repository-root)

@@ -2,6 +2,7 @@
 
 import json
 from math import log
+import sys
 
 import numpy as np
 from scipy.optimize import brentq
@@ -238,14 +239,14 @@ def one(h, t):
     return out
 
 
-def report():
-    return {
-        k: one(h, t)
-        for k, h, t in settle.verified(
-            settle.MOTION, settle.LAUNCH, settle.launch_pin()
-        )
-    }
+def report(larger=False):
+    args = (
+        (settle.THREE, settle.LARGER, settle.larger_pin())
+        if larger
+        else (settle.MOTION, settle.LAUNCH, settle.launch_pin())
+    )
+    return {k: one(h, t) for k, h, t in settle.verified(*args)}
 
 
 if __name__ == "__main__":
-    print(json.dumps(report(), indent=2, allow_nan=False))
+    print(json.dumps(report("--larger" in sys.argv), indent=2, allow_nan=False))

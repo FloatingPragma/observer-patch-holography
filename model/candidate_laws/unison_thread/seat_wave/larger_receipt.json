@@ -1,0 +1,39 @@
+{
+  "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+  "kernel": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+  "source": "e816286518548fcd5c03bc691a77f0c77a625d8c5b73df68a1332609f193e6fa",
+  "numpy": "2.3.5",
+  "plan": "495c37d257ca0dc17f1ca15570db6bf5143a020e0b150079daa9b73a6718e9e5",
+  "wave": "21715c04ff992a05c39b9a23e8e861f18b0e5bc8f88fdecda4f0fa8ed95169f3",
+  "mixture": "cb9e018a04eb4e99f55ed649c42568aa817086fa8fa5f1475b372188f3f80b7c",
+  "launch": "0f5cb4a4b33a5aece13881e3e87034b92019f85f4a2e55faac8195372722da90",
+  "level": 3,
+  "larger": "db2ccc6c1106dd4e61ce80d622b5c1b5100034d6fc062852379f04fbea40b8d3",
+  "cases": {
+    "1963001": {
+      "writes": 125,
+      "strict": 178,
+      "full": "266a02152259dff898be8a7100e9083416d6b1305d34854b46b0a27f09f64def",
+      "seals": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 125,
+          "last_receipt": 172,
+          "seal": 173,
+          "active_sha256": "22e927d9afc3f984597df0e98660643fdacac025d8b77d44aa0d61002ae124ce",
+          "local_sha256": "5f87a46ceaefa132b323a73651fa353b55585f165ce700579b908770ffd57f67"
+        },
+        {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 125,
+          "last_receipt": 168,
+          "seal": 169,
+          "active_sha256": "22e927d9afc3f984597df0e98660643fdacac025d8b77d44aa0d61002ae124ce",
+          "local_sha256": "2a27f1a41c8f0e5912b87e2f0d6b3d96c482d4915663bf2d176df5c94c1c2b0c"
+        }
+      ]
+    }
+  }
+}

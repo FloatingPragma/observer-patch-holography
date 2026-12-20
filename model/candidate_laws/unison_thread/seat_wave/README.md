@@ -20,6 +20,12 @@ evolutions. The [finite impulse comparison](IMPULSE.md) and
 shared detector errors. [Reproduction and data](REPLAY.md)
 keep these three preparations separate.
 
+**What moves?** On [four further settlements](LAUNCH.md),
+the same decoder predicts the next loop and assigns probabilities
+to the first transfer. Only the larger sphere distinguishes
+joint from additive forecasts on both. The advantage for
+motion comes from vacancies.
+
 ## 1 · One ordinary observer at a time
 
 We used 18 L2 starts with 320 homes each. Three had been studied

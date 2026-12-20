@@ -54,6 +54,36 @@ do
 done
 ~~~
 
+## First departures
+
+The [four further deliveries](LAUNCH.md) have separate plans
+for [L2](LAUNCH_PLAN.md) and [L3](LARGER_PLAN.md). The
+[extracted reports](launch_reports.npz) have SHA-256
+`09c13f75a9454b3339f8d2017a93bbf16df7504c3c7a59de4a36eea9a99708d5`.
+For each start, `_prior` contains comparison words through
+the planned limit or the penultimate active write, whichever
+comes first. The `_through` prefix extends that by one write.
+The other arrays give actual appointment orders, first offer
+differences and loop readings. They include the unscored
+labels after the numerical stop.
+
+The independent reader uses the archived stopping points and
+a separate probability integral. The primary reader checks the
+entire deliveries and recomputes the stopping points. Record
+changes in numerical libraries if the stop changes.
+
+~~~sh
+set -e
+w=$(mktemp -d)
+python -m "$p.launch_check" | cmp - "$d/launch_check.json"
+python -m "$p.settle" ../large-defect-collider --launch | cmp - "$d/launch_receipts.json"
+python -m "$p.settle" ../large-defect-collider --larger | cmp - "$d/larger_receipt.json"
+python -m "$p.launch" | cmp - "$d/launch.json"
+python -m "$p.launch" --larger | cmp - "$d/larger.json"
+python -m "$p.launch_check" "$w/launch_reports.npz"
+cmp "$w/launch_reports.npz" "$d/launch_reports.npz"
+~~~
+
 ## Paired records
 
 [Impulses](impulses.npz) holds 160 compact extracts of fully

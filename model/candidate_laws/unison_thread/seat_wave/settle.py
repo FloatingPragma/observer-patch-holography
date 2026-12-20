@@ -19,6 +19,8 @@ MIX = {str(i): i for i in range(1952001, 1952004)}
 JOINT = HERE / "mixture.json"
 LAUNCH = {str(i): i for i in range(1962001, 1962004)}
 MOTION = HERE / "launch_receipts.json"
+LARGER = {"1963001": 1963001}
+THREE = HERE / "larger_receipt.json"
 
 
 def pin():
@@ -41,13 +43,26 @@ def launch_pin():
     return dict(**mix_pin(), launch=s.digest(HERE / "LAUNCH_PLAN.md"))
 
 
+def larger_pin():
+    return dict(**launch_pin(), level=3, larger=s.digest(HERE / "LARGER_PLAN.md"))
+
+
+def larger_case(job):
+    kernel, _, key, seed = job
+    sample = s.law.settle(3, seed, kernel)
+    s.check_replay(sample, s.law.simulate(3, seed, late=True))
+    _, meta = settle.packet(sample)
+    return key, meta
+
+
 def generate(repo, book, identity):
     with TemporaryDirectory() as tmp:
         target = Path(tmp) / "view"
-        s.repeat.generate(repo, target, book, identity, task=settle.one)
+        task = larger_case if identity.get("level") == 3 else settle.one
+        s.repeat.generate(repo, target, book, identity, task=task)
         obj = json.loads((target / "manifest.json").read_bytes())
         for case in obj["cases"].values():
-            del case["file"]
+            case.pop("file", None)
         print(json.dumps(obj, indent=2))
 
 
@@ -62,7 +77,7 @@ def verified(path, book, identity):
     if list(cases) != list(book) or obj != identity:
         raise ValueError("source")
     for key, seed in book.items():
-        sample = s.law.simulate(2, seed, late=True)
+        sample = s.law.simulate(identity.get("level", 2), seed, late=True)
         _, receipt = settle.packet(sample)
         if receipt != cases[key]:
             raise ValueError("different complete history")
@@ -71,7 +86,9 @@ def verified(path, book, identity):
 
 
 if __name__ == "__main__":
-    if "--launch" in sys.argv:
+    if "--larger" in sys.argv:
+        generate(Path(sys.argv[1]), LARGER, larger_pin())
+    elif "--launch" in sys.argv:
         generate(Path(sys.argv[1]), LAUNCH, launch_pin())
     elif "--mix" in sys.argv:
         generate(Path(sys.argv[1]), MIX, mix_pin())
