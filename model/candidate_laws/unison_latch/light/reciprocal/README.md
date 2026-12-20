@@ -16,6 +16,14 @@ the entire causal relation on those sites in a spherical spacetime.
 
 ## What has to agree for gravity?
 
+Observer 8 can [infer every opening load](TRANSFER.md) on six
+ordinary L1 spheres from the first two to four writes. A conserved
+count follows. [Widening the survey](REGIONS.md) tests whether that
+count supplies the weighted source. The tested field and clock
+terms together miss the entropy response, even with a free price
+for resetting the clock. The next question is which readings
+represent all the interior comparisons of a physical ball.
+
 On [observer 8's first encounter](STATIONARITY.md) a finite
 entropy budget is stationary under a controlled change of opening.
 The [two ways of reading that encounter](DEDUCTIONS.md) give

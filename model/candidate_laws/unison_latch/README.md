@@ -5,6 +5,11 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [One source at two radii](light/reciprocal/REGIONS.md).
+  Observer 8 can [infer the signed transfers](light/reciprocal/TRANSFER.md)
+  from offers and closes. The resulting conserved count and the
+  tested field and clock prices fail a regional entropy comparison
+  on one controlled opening.
 * [Which entropy can source gravity?](light/reciprocal/DEDUCTIONS.md)
   On one first contact at home 8, alternative readings carry the
   same information about the preparation and have different entropy
