@@ -6,6 +6,10 @@
 
 ## New measurements
 
+* [Transfer cost and the two-source comparison](seat_stress/REPLAY.md)
+  cover three ordinary L2 settlements and 104 controlled histories
+  on one other opening, including eight repeated masks.
+
 * [Joint repairs and hand responses](seat_joint/REPLAY.md)
   cover 456 contact, 1,280 fresh sign and 240 paired L2 executions.
 

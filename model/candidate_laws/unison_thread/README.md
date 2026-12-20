@@ -13,6 +13,18 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## What do the transfers cost?
+
+[Three complete ordinary spheres](seat_stress/README.md) let
+receiver 0 distinguish circulation from the same net charge
+changes with no circulation. A [finite first law](seat_stress/ENTROPY.md)
+prices the uncertainty of each load answer. The [local energy
+balance](seat_stress/ENERGY.md) separates work from the error
+of the finite field step. At 110, [two controlled
+variations](seat_stress/VOLUME.md) rule out one proposed
+statistical area at fixed statistical volume. A physical stress
+source and a spatial area measured in the same region remain open.
+
 ## When two independent choices meet
 
 At [105–107](seat_joint/README.md) a single contact ties the

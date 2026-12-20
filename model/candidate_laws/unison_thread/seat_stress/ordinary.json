@@ -1,0 +1,80 @@
+{
+ "1892001": {
+  "labels": 24,
+  "gains": 942,
+  "last": 127,
+  "count": 14904,
+  "chi_square": 14917.970921425076,
+  "z": 0.08092051374408811,
+  "compatible": true,
+  "rivals": {
+   "gradient": {
+    "expected": 1546.0940851121156,
+    "log_ratio": 1528.0007164414255,
+    "separated": true
+   },
+   "reversed": {
+    "expected": 2426.8174044154434,
+    "log_ratio": 2414.63800991871,
+    "separated": true
+   },
+   "omit_last": {
+    "expected": 741.4633111710837,
+    "log_ratio": 740.8577311943864,
+    "separated": true
+   }
+  }
+ },
+ "1892002": {
+  "labels": 24,
+  "gains": 1031,
+  "last": 120,
+  "count": 14904,
+  "chi_square": 14750.045579095755,
+  "z": -0.8917143296206926,
+  "compatible": true,
+  "rivals": {
+   "gradient": {
+    "expected": 1637.1164110267498,
+    "log_ratio": 1681.9101867316322,
+    "separated": true
+   },
+   "reversed": {
+    "expected": 2797.808351880622,
+    "log_ratio": 2743.1043064462165,
+    "separated": true
+   },
+   "omit_last": {
+    "expected": 813.2755081458055,
+    "log_ratio": 834.0148968539206,
+    "separated": true
+   }
+  }
+ },
+ "1892003": {
+  "labels": 24,
+  "gains": 1166,
+  "last": 184,
+  "count": 14904,
+  "chi_square": 14656.73674396175,
+  "z": -1.4321653597405593,
+  "compatible": true,
+  "rivals": {
+   "gradient": {
+    "expected": 1616.460233272307,
+    "log_ratio": 1574.1558719883096,
+    "separated": true
+   },
+   "reversed": {
+    "expected": 2665.127263881501,
+    "log_ratio": 2682.3676694315755,
+    "separated": true
+   },
+   "omit_last": {
+    "expected": 768.799274299421,
+    "log_ratio": 697.9423622409231,
+    "separated": true
+   }
+  }
+ }
+}

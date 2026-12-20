@@ -1,0 +1,318 @@
+{
+ "words": [
+  0,
+  40,
+  10,
+  30,
+  12,
+  28
+ ],
+ "checked": 7432,
+ "prefixes": [
+  {
+   "stop": 3,
+   "measured_splits": 0,
+   "empirical_slope_bits": -1.0,
+   "conditional_bits": [
+    162.13315423556656,
+    161.15978192361493,
+    161.911308254448,
+    161.38162790473348,
+    162.0937285312363,
+    161.84347406490537
+   ],
+   "extra_bits": 0.1610666092400379,
+   "model_slope_bits": -1.161066609240038,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 4,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    193.20665218320028,
+    193.04982058079236,
+    193.02173084556782,
+    193.41349422018214,
+    195.38826797680977,
+    192.84257697970486
+   ],
+   "extra_bits": 0.538281123569817,
+   "model_slope_bits": -1.538281123569817,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 5,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    223.87249762126868,
+    226.86247047115782,
+    226.0780251834392,
+    224.873448997216,
+    225.582912582847,
+    223.51499630842247
+   ],
+   "extra_bits": -0.35513827823206157,
+   "model_slope_bits": -0.6448617217679384,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 6,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    249.9001581785775,
+    253.84843659796238,
+    252.98737555581965,
+    250.9805411774622,
+    252.62168124534912,
+    249.45789911364255
+   ],
+   "extra_bits": -0.36242311520157955,
+   "model_slope_bits": -0.6375768847984205,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 7,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    278.37129755445625,
+    282.45554799459154,
+    281.3291293523142,
+    279.72950787126206,
+    278.6029804957311,
+    275.347217406692
+   ],
+   "extra_bits": -1.6612139930240346,
+   "model_slope_bits": 0.6612139930240346,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 8,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    306.5564519470473,
+    307.75753403707574,
+    306.02032940167766,
+    308.314214277665,
+    307.1350372152888,
+    300.7939851956214
+   ],
+   "extra_bits": -1.5911014694983123,
+   "model_slope_bits": 0.5911014694983123,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 9,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    333.37265224989676,
+    335.1741798550596,
+    332.2536201179224,
+    335.1281192777868,
+    333.63042573576195,
+    328.535990510582
+   ],
+   "extra_bits": -1.8863771419648856,
+   "model_slope_bits": 0.8863771419648856,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 10,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    361.1825066453809,
+    361.24160930905373,
+    357.01659851418697,
+    362.9615275629559,
+    361.06939973755925,
+    354.39832173613524
+   ],
+   "extra_bits": -2.3505960895080307,
+   "model_slope_bits": 1.3505960895080307,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 11,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    388.2346012806356,
+    387.7012035077587,
+    382.58349058388217,
+    390.90391488328385,
+    385.5299445788926,
+    381.0845332169356
+   ],
+   "extra_bits": -2.942431578448577,
+   "model_slope_bits": 1.942431578448577,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 12,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    406.28195778926505,
+    405.6310661922357,
+    400.36524521450104,
+    408.85737261304155,
+    404.48015622605345,
+    399.92168446750054
+   ],
+   "extra_bits": -2.5503973604762677,
+   "model_slope_bits": 1.5503973604762677,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 13,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    425.84181703125597,
+    424.01189923857106,
+    419.7175535588072,
+    428.05227239926575,
+    422.9919528632336,
+    416.5091261454131
+   ],
+   "extra_bits": -3.1091318932336094,
+   "model_slope_bits": 2.1091318932336094,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 14,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    440.2715443263532,
+    438.01470869374134,
+    432.0732866106599,
+    442.44445880689744,
+    437.89686699902427,
+    430.7427675398641
+   ],
+   "extra_bits": -3.353781520935854,
+   "model_slope_bits": 2.353781520935854,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 15,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    464.0610600384309,
+    463.91621104057566,
+    458.4243332785304,
+    466.2828194947373,
+    461.8787147822046,
+    454.9290986751549
+   ],
+   "extra_bits": -3.6098939818465396,
+   "model_slope_bits": 2.6098939818465396,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 16,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    489.1588155733182,
+    489.6722403310622,
+    484.27247517707207,
+    491.55535674205913,
+    487.082605105028,
+    478.92239320194284
+   ],
+   "extra_bits": -3.9573203956646807,
+   "model_slope_bits": 2.9573203956646807,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 17,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    507.88991766566625,
+    508.67955620684995,
+    503.7826394290052,
+    510.1061560854161,
+    502.91973024134654,
+    500.37597085934084
+   ],
+   "extra_bits": -3.9886127824809705,
+   "model_slope_bits": 2.9886127824809705,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 18,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    524.0764256016541,
+    524.5819338639542,
+    518.159282206279,
+    526.5859584875682,
+    515.2721191285707,
+    515.6794046312746
+   ],
+   "extra_bits": -5.404988619381015,
+   "model_slope_bits": 4.404988619381015,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 19,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    542.5394053348032,
+    540.3196118470094,
+    532.9893813537619,
+    544.6723332126616,
+    532.5188818852828,
+    533.1873227836616
+   ],
+   "extra_bits": -5.5875287820642825,
+   "model_slope_bits": 4.5875287820642825,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 20,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    559.2428295018586,
+    561.9656461094387,
+    554.0306778599894,
+    563.7286618830244,
+    550.49528830262,
+    548.6332186322393
+   ],
+   "extra_bits": -6.382276136180394,
+   "model_slope_bits": 5.382276136180394,
+   "necessary_sign_and_size": false
+  },
+  {
+   "stop": 21,
+   "measured_splits": 1,
+   "empirical_slope_bits": -0.5,
+   "conditional_bits": [
+    580.0412822011639,
+    581.7678964343979,
+    571.0913881694668,
+    584.020300000447,
+    571.8671352279721,
+    566.6333391529105
+   ],
+   "extra_bits": -7.5015486800817825,
+   "model_slope_bits": 6.5015486800817825,
+   "necessary_sign_and_size": false
+  }
+ ],
+ "conditional_limit_bits": 1.0
+}

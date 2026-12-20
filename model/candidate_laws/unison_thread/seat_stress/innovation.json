@@ -1,0 +1,152 @@
+{
+ "1892001": {
+  "writes": 173,
+  "contacts": 83040,
+  "odd": 4190,
+  "lower_wins": 2086,
+  "cancellations": 43,
+  "expected_cost": 87.29166666666667,
+  "measured_cost": 92.1826287016886,
+  "meter_variances": [
+   6254.25,
+   9.75,
+   373.6616
+  ],
+  "surprisal_nats": 2904.2866865461706,
+  "measured_nats": 3067.0142006966275,
+  "standard_error_nats": 225.88791985722867,
+  "coefficient": 1.0560301140050246,
+  "standard_error": 0.07777741808466526,
+  "z": 0.7203905116010985,
+  "log_ratios": {
+   "0": 91.91603226356489,
+   "-1": 349.1397159446108
+  },
+  "pass_both": true,
+  "after_initialization": {
+   "writes": 172,
+   "contacts": 82560,
+   "odd": 4002,
+   "lower_wins": 1982,
+   "cancellations": 32,
+   "expected_cost": 83.375,
+   "measured_cost": 88.57034783382795,
+   "meter_variances": [
+    5960.25,
+    9.75,
+    355.4269333333333
+   ],
+   "surprisal_nats": 2773.975016600901,
+   "measured_nats": 2946.829770347112,
+   "standard_error_nats": 220.51105856856668,
+   "coefficient": 1.0623130174971869,
+   "standard_error": 0.07949280626138105,
+   "z": 0.783882472236479,
+   "log_ratios": {
+    "0": 88.98616283538634,
+    "-1": 336.2225529755877
+   },
+   "pass_both": true
+  }
+ },
+ "1892002": {
+  "writes": 60,
+  "contacts": 28800,
+  "odd": 3332,
+  "lower_wins": 1697,
+  "cancellations": 50,
+  "expected_cost": 69.41666666666667,
+  "measured_cost": 63.70135296572645,
+  "meter_variances": [
+   5010.75,
+   29.25,
+   296.1053333333333
+  ],
+  "surprisal_nats": 2309.566405625738,
+  "measured_nats": 2119.4118338902654,
+  "standard_error_nats": 202.5338644270627,
+  "coefficient": 0.9176665493261914,
+  "standard_error": 0.0876934579294721,
+  "z": -0.9388779119649462,
+  "log_ratios": {
+   "0": 54.31193841602107,
+   "-1": 238.6604778086846
+  },
+  "pass_both": true,
+  "after_initialization": {
+   "writes": 59,
+   "contacts": 28320,
+   "odd": 3134,
+   "lower_wins": 1586,
+   "cancellations": 35,
+   "expected_cost": 65.29166666666667,
+   "measured_cost": 60.201370829221254,
+   "meter_variances": [
+    4700.25,
+    29.25,
+    279.9298666666666
+   ],
+   "surprisal_nats": 2172.3232638748686,
+   "measured_nats": 2002.9637018936855,
+   "standard_error_nats": 196.23641568075394,
+   "coefficient": 0.9220375876843077,
+   "standard_error": 0.0903348129369652,
+   "z": -0.8630383988296269,
+   "log_ratios": {
+    "0": 51.7178941380671,
+    "-1": 225.9791248112513
+   },
+   "pass_both": true
+  }
+ },
+ "1892003": {
+  "writes": 34,
+  "contacts": 16320,
+  "odd": 3171,
+  "lower_wins": 1539,
+  "cancellations": 27,
+  "expected_cost": 66.0625,
+  "measured_cost": 64.46091940099676,
+  "meter_variances": [
+   4644.75,
+   53.25,
+   286.63786666666664
+  ],
+  "surprisal_nats": 2197.9697095555866,
+  "measured_nats": 2144.6834178769336,
+  "standard_error_nats": 195.75021987546452,
+  "coefficient": 0.9757565850671223,
+  "standard_error": 0.08905956211518666,
+  "z": -0.2722157436786197,
+  "log_ratios": {
+   "0": 59.98238046761528,
+   "-1": 246.04263846823972
+  },
+  "pass_both": true,
+  "after_initialization": {
+   "writes": 33,
+   "contacts": 15840,
+   "odd": 3018,
+   "lower_wins": 1467,
+   "cancellations": 18,
+   "expected_cost": 62.875,
+   "measured_cost": 60.87463770091134,
+   "meter_variances": [
+    4473.75,
+    53.25,
+    273.0450666666666
+   ],
+   "surprisal_nats": 2091.918190929915,
+   "measured_nats": 2025.3640075197527,
+   "standard_error_nats": 192.09148317291712,
+   "coefficient": 0.9681850926586297,
+   "standard_error": 0.09182552358203223,
+   "z": -0.346471287070293,
+   "log_ratios": {
+    "0": 55.52527966766271,
+    "-1": 229.64741459262882
+   },
+   "pass_both": true
+  }
+ }
+}
