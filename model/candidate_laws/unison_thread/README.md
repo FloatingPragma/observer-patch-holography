@@ -13,6 +13,27 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can appointments tell an observer the shape of spacetime?
+
+On each of two 1,280-home spheres, [six closing records](seat_dimension/README.md)
+show all 64 patterns of contact with other closes. This rules
+out exact flat 3+1 light cones for that order, with any choice
+of clocks. The [new signal experiment](seat_clock/SIGNAL.md)
+shows why a contact opportunity needs an independent test.
+Home 0 distinguishes two preparations from its own fresh
+meters over the full common window. It cannot do so at the
+proposed contact deadline.
+
+[Transported hands](seat_hands/README.md) and their
+[comparisons to 0](seat_radar/README.md) constrain the
+[clock rates](seat_clock/README.md). Across 8,181 recorded
+answers, [two variable travel times](seat_clock/RADIAL.md)
+lose to unit free turns. Allow timing uncertainty and one
+radial coordinate suffices for those central comparisons.
+The [reunited hand at 541](seat_reunion/README.md) separately
+tests how much the analyser can distinguish about its journey.
+Physical range, three spatial dimensions and gravity remain open.
+
 ## Can a single observer see a joint field response?
 
 **Yes, for the tested descriptions.** On two 1,280-home
@@ -24,6 +45,12 @@ Both signs contribute on the [independent repeat](seat_wave/STAY.md).
 Keeping only the first destinations that retain the load
 through close loses most of that information. Three smaller
 histories leave the movement comparison inconclusive.
+
+Following [all transfers to the next close](seat_path/README.md)
+recovers the advantage on each larger sphere, including
+when the comparison is restricted to certified destinations.
+A [fitted preference against returning](seat_path/RETURN.md)
+has no consistent advantage on later writes.
 
 On each of [three ordinary
 starts](seat_wave/MIX.md), receiver 0 can predict loop readings

@@ -1,0 +1,246 @@
+{
+  "manifest": "77455a89aac3bff84e862afc90d8d2196e4ccec6fd6f252cc58dce9da6e81240",
+  "reader_difference": [
+    6.383955863942248e-11,
+    6.374320515867282e-11
+  ],
+  "census": {
+    "releases": [
+      306,
+      306
+    ],
+    "released_in_both": 306,
+    "same_detector_and_label": 306,
+    "before_21": 284,
+    "since_21": {
+      "total": 22,
+      "motion_differs": [
+        1194
+      ],
+      "contact_words_differ": [
+        1194
+      ],
+      "changed_reading": 8,
+      "max_difference": 0.1456870637009662
+    },
+    "unambiguous": {
+      "total": 1,
+      "motion_differs": [
+        1194
+      ],
+      "contact_words_differ": [
+        1194
+      ],
+      "changed_reading": 1,
+      "max_difference": 0.1456870637009662
+    },
+    "earlier_max": 0.0
+  },
+  "target": {
+    "signs": [
+      -1,
+      -1
+    ],
+    "plus": [
+      0.21137399093762904,
+      0.06568692723666283
+    ],
+    "observed_probabilities": [
+      0.7886260090623709,
+      0.9343130727633372
+    ],
+    "live_transfers": [
+      32,
+      30
+    ],
+    "closes_since_20": [
+      [
+        543,
+        540,
+        541,
+        541
+      ],
+      [
+        543,
+        543,
+        541,
+        541
+      ]
+    ],
+    "cancellation": [
+      23,
+      945,
+      541,
+      538
+    ],
+    "total_variation": 0.1456870637009662,
+    "best_success": 0.5728435318504831,
+    "information_bits": 0.033517830974425955,
+    "ideal_detector_distance": 0.8472652624058316,
+    "ideal_detector_success": 0.9236326312029157
+  },
+  "matched": {
+    "changed_above_tolerance": [
+      {
+        "origin": 379,
+        "label": 61,
+        "detector": 689,
+        "plus": [
+          0.11444453707733483,
+          0.11444515291866689
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": true,
+        "local_bound": 7.595702611215079e-15
+      },
+      {
+        "origin": 480,
+        "label": 47,
+        "detector": 790,
+        "plus": [
+          0.5789617652622272,
+          0.5791296381646617
+        ],
+        "signs": [
+          -1,
+          1
+        ],
+        "same_contacts": true,
+        "local_bound": 2.69214776093699e-15
+      },
+      {
+        "origin": 713,
+        "label": 55,
+        "detector": 654,
+        "plus": [
+          0.18944046300763598,
+          0.1894541602165464
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": true,
+        "local_bound": 5.191999253235624e-15
+      },
+      {
+        "origin": 984,
+        "label": 47,
+        "detector": 791,
+        "plus": [
+          0.3101696634335302,
+          0.31021639137492707
+        ],
+        "signs": [
+          -1,
+          1
+        ],
+        "same_contacts": true,
+        "local_bound": 1.3140245023621022e-15
+      },
+      {
+        "origin": 1160,
+        "label": 31,
+        "detector": 1214,
+        "plus": [
+          0.03253669253725724,
+          0.03373287139135909
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": true,
+        "local_bound": 2.6280490047242047e-15
+      },
+      {
+        "origin": 1194,
+        "label": 23,
+        "detector": 541,
+        "plus": [
+          0.21137399093762904,
+          0.06568692723666283
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": false
+      },
+      {
+        "origin": 1200,
+        "label": 31,
+        "detector": 1209,
+        "plus": [
+          0.052993951638903955,
+          0.05299497927702733
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": true,
+        "local_bound": 1.6665676615324223e-15
+      },
+      {
+        "origin": 1256,
+        "label": 55,
+        "detector": 642,
+        "plus": [
+          0.1516941368319682,
+          0.15169386283348113
+        ],
+        "signs": [
+          -1,
+          -1
+        ],
+        "same_contacts": true,
+        "local_bound": 5.640690546725123e-15
+      }
+    ],
+    "max_contrast_change_same_contacts": 1.7763568394002505e-15,
+    "changed_actual_signs": 4,
+    "changed_ranks": [
+      [
+        480,
+        47,
+        790,
+        5842,
+        5853
+      ],
+      [
+        782,
+        27,
+        812,
+        3984,
+        3982
+      ],
+      [
+        849,
+        24,
+        1146,
+        3702,
+        3700
+      ],
+      [
+        984,
+        47,
+        791,
+        5843,
+        5854
+      ]
+    ],
+    "odds_floor": {
+      "plus": 3.1019095270936137,
+      "minus": 1.1826275480831507,
+      "release_count": 22
+    },
+    "variation_selected": 0.1456870637009663,
+    "variation_others": 0.0011961788541018337,
+    "omitted_bound": 2.055445109949705e-08,
+    "combined_numerical_allowance": 4.4e-06
+  }
+}

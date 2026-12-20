@@ -6,6 +6,13 @@
 
 ## New measurements
 
+* [Transported clocks and signal measurements](seat_clock/REPLAY.md)
+  use the same two ordinary L3 launch histories and four
+  matched executions on the second opening. They include the
+  [six-close test](seat_dimension/README.md), the [hand after
+  reunion](seat_reunion/README.md) and the [next destination
+  comparison](seat_path/README.md) on all five launch histories.
+
 * [Survey forecasts and nonlinear response](seat_wave/REPLAY.md)
   compare 21 ordinary L2 starts, four corresponding Shuttle
   controls and 160 histories from the timed census. The

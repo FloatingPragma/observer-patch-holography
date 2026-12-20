@@ -1,0 +1,114 @@
+{
+  "plan": "ac44bb4e017fffcc30bc56a71690db0bb30dade121e9c05ed07006ac4b50ab75",
+  "limit": 6.684611727667927,
+  "cases": {
+    "1963001": {
+      "labels": 65,
+      "released": 346,
+      "censored": 37,
+      "opportunities_on_released": 177,
+      "released_with_opportunity": 40,
+      "maximum_error": 7.781697508590923e-11,
+      "first_rerouted": {
+        "label": 1,
+        "detector": 46,
+        "origin": 41,
+        "other": 34,
+        "q": -1,
+        "observed": -1,
+        "ordinary_plus": 0.1986744174238216,
+        "exchange_plus": 0.760264825788721
+      },
+      "exchange": {
+        "signs": 128,
+        "plus": 26,
+        "expected_plus": 27.23072187731369,
+        "control_plus": 28.226616526748398,
+        "exposure": 30.58522594322471,
+        "full_over_control": 32.25903150095209,
+        "control_over_full": -32.259206109526474,
+        "with_opportunity": 36,
+        "changed_origin": 112,
+        "unchanged_probability": 0
+      },
+      "split": {
+        "signs": 149,
+        "plus": 26,
+        "expected_plus": 27.275139906756394,
+        "control_plus": 28.053188593051452,
+        "exposure": 0.8110567878667478,
+        "full_over_control": 0.6205736080931294,
+        "control_over_full": -0.6206848447067249,
+        "with_opportunity": 40,
+        "changed_origin": 0,
+        "unchanged_probability": 0
+      },
+      "split_without_like": {
+        "signs": 48,
+        "plus": 8,
+        "expected_plus": 8.10285346840174,
+        "control_plus": 8.092865574409657,
+        "exposure": 0.16693776039735309,
+        "full_over_control": 0.17582000726197874,
+        "control_over_full": -0.17585695872696389,
+        "with_opportunity": 4,
+        "changed_origin": 0,
+        "unchanged_probability": 0
+      }
+    },
+    "1973001": {
+      "labels": 63,
+      "released": 306,
+      "censored": 56,
+      "opportunities_on_released": 118,
+      "released_with_opportunity": 26,
+      "maximum_error": 6.383955863942248e-11,
+      "first_rerouted": {
+        "label": 1,
+        "detector": 34,
+        "origin": 34,
+        "other": 33,
+        "q": -1,
+        "observed": -1,
+        "ordinary_plus": 0.2487726489953695,
+        "exchange_plus": 0.14093722613136364
+      },
+      "exchange": {
+        "signs": 118,
+        "plus": 28,
+        "expected_plus": 29.487212607340986,
+        "control_plus": 27.519494528925804,
+        "exposure": 28.117324233132134,
+        "full_over_control": 26.205798969833182,
+        "control_over_full": -26.205915439996087,
+        "with_opportunity": 22,
+        "changed_origin": 105,
+        "unchanged_probability": 0
+      },
+      "split": {
+        "signs": 123,
+        "plus": 29,
+        "expected_plus": 28.67123357343878,
+        "control_plus": 27.383460878197802,
+        "exposure": 0.530510622542798,
+        "full_over_control": 2.1571595186050403,
+        "control_over_full": -2.157257318185581,
+        "with_opportunity": 26,
+        "changed_origin": 0,
+        "unchanged_probability": 0
+      },
+      "split_without_like": {
+        "signs": 48,
+        "plus": 11,
+        "expected_plus": 10.532309771715147,
+        "control_plus": 10.1296806366994,
+        "exposure": 0.1613759771497262,
+        "full_over_control": 1.3485204474968882,
+        "control_over_full": -1.3485675317925052,
+        "with_opportunity": 4,
+        "changed_origin": 0,
+        "unchanged_probability": 0
+      }
+    }
+  }
+}
