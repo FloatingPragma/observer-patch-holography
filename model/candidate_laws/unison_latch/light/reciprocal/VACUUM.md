@@ -10,6 +10,11 @@ without having to resolve a small gravitational deflection.
 [Actual Latch readings](SKY_FLUX.md) · [Field and aperture](BEAM.md) ·
 [Calculation](beam.py) · [Checks](test_sky_flux.py) · [Finite algebra](Beam.lean)
 
+The [general exposure calculation](APERTURE.md) shows which part
+of the gap persists when the time weights change. The
+[two-offer comparison](OFFERS.md) checks the additional noise
+needed for a second reading in one window.
+
 ## 2a · A variation the detector can describe
 
 The first opening has the reference output law $P_0=N(0,3I_6)$

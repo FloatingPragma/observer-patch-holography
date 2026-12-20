@@ -21,7 +21,9 @@ predict six opening averages on one sphere at a time. A
 [past light cone](BEAM.md) gives a conditional optical prediction.
 The [quantum detector](VACUUM.md) needs a separate entropy
 comparison. This detector differs from a [survey at a few
-positions](READOUT_COMPLETENESS.md).
+positions](READOUT_COMPLETENESS.md). [Changing the exposure](APERTURE.md)
+leaves a strict entropy gap under the direct Maxwell assumptions.
+The [two offers](OFFERS.md) test one attempted timing interpretation.
 
 Observer 8 can [infer every opening load](TRANSFER.md) on six
 ordinary L1 spheres from the first two to four writes. A conserved

@@ -11,7 +11,7 @@ the minimum.
 
 [Fields and beam calculation](beam.py) · [Predictions](beam.json) ·
 [Independent quadratures](test_sky_flux.py) · [Finite bounds](Beam.lean) ·
-[Quantum interpretation](VACUUM.md)
+[Quantum interpretation](VACUUM.md) · [Joint bound for both areas](APERTURE.md)
 
 ## 2a · Which instrument does the observer need?
 
