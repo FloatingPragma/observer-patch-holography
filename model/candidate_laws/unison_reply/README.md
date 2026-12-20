@@ -1,5 +1,12 @@
 # Unison Reply
 
+**Who pays for the field change?** Observer 0 distinguished an electric
+contribution from zero in 48 of 48 controlled settlements. In three
+fresh pairs, the same release orders, load changes and detector signs
+accompanied different field costs. Those readings alone cannot balance
+both releases. The independent clock comparison missed its threshold.
+[Work, clock and reset tests](cut_clock/README.md)
+
 **What is the smallest memory for the next appointment?** One ordinary
 settlement separates three cases in the tested rule. A minus sign,
 no reading and a plus sign each need a different price. Those prices
