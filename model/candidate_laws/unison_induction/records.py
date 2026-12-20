@@ -3,7 +3,7 @@
 from hashlib import sha256
 import numpy as np
 from ..chime import delivery, sphere, memory
-from ..unison import observer, versions
+from ..unison import candidate, observer, versions
 from .forecast import predict
 
 
@@ -16,7 +16,7 @@ def mask(code):
     return (code[..., -1] // 3 % 3 == 1) & (code // 27 != code // 3 % 3).any(axis=-1)
 
 
-def inspect(inbox, carry=False):
+def inspect(inbox, carry=False, protocol=None):
     items = sorted(inbox, key=lambda p: p["home"])
     n = len(items)
 
@@ -61,9 +61,12 @@ def inspect(inbox, carry=False):
             x[:, pos] = p[k]
     require(all(np.isfinite(x).all() for x in series.values()), "absent meter")
     lab = np.stack(col("lab"), axis=1)
-    require(
-        lab.shape == (T, n, 9 if carry else 6) and lab.dtype == np.dtype("<i4"), "apparatus columns"
-    )
+    width = 9 if carry else 6
+    visits = log["partners"]
+    if protocol is not None:
+        width += protocol.columns
+        visits = protocol.order(log, candidate.appointments(log))[0]
+    require(lab.shape == (T, n, width) and lab.dtype == np.dtype("<i4"), "apparatus columns")
     raw = np.stack(col("codes"))
     require(raw.dtype == np.uint8 and raw.shape == (n, 3 * T), "contact dimensions")
     code = raw.reshape(n, T, 3).transpose(1, 0, 2).astype(int)
@@ -109,12 +112,14 @@ def inspect(inbox, carry=False):
             return (
                 request(i, j)
                 or request(j, i)
-                or bool(t and opening[i] != opening[j] and (hands[t - 1, i] > 0 or hands[t - 1, j] > 0))
+                or bool(
+                    t and opening[i] != opening[j] and (hands[t - 1, i] > 0 or hands[t - 1, j] > 0)
+                )
             )
 
         flux = np.zeros(len(edges), int)
         for i, row in enumerate(m[:, :3].tolist()):
-            base = log["partners"][i]
+            base = visits[i]
             expected = sorted(base, key=lambda j: not fast(i, j))
             if row != expected:
                 raise ValueError("priority")
@@ -122,7 +127,9 @@ def inspect(inbox, carry=False):
             for s, j in enumerate(row):
                 r = m[j, :3].tolist().index(i)
                 if carry:
-                    require(m[i, 6 + s] in (-3, 0, 3) and m[i, 6 + s] == -m[j, 6 + r], "carry mismatch")
+                    require(
+                        m[i, 6 + s] in (-3, 0, 3) and m[i, 6 + s] == -m[j, 6 + r], "carry mismatch"
+                    )
                 require([old[i, s], new[i, s]] == [partner[j, r], other[j, r]], "mirror record")
                 e = slot[i, log["neighbors"][i].index(j)]
                 a, b = (series[k][t, e] for k in ("lo", "hi"))
@@ -139,7 +146,9 @@ def inspect(inbox, carry=False):
             times[t + 1],
             m
         )
-    require([int(0 in v) + 2 * int(2 in v) for v in charges] == times and times[-1] != 3, "stop word")
+    require(
+        [int(0 in v) + 2 * int(2 in v) for v in charges] == times and times[-1] != 3, "stop word"
+    )
     require(np.array_equal(replay.root, np.stack(col("root"))), "active commitment")
     return sha256(replay.root.tobytes()).hexdigest(), dict(
         log=log,
@@ -157,7 +166,7 @@ def receive(sample, arm, homes=(0, 6)):
     return verify_delivery(sample, "unison_induction_" + arm, homes)
 
 
-def verify_delivery(sample, label, homes, *, carry=False):
+def verify_delivery(sample, label, homes, *, carry=False, protocol=None):
     require(bool(homes), "no receivers")
     log, tape, book = sample
     require(log["law"] == label and log["schedules_checked"] == 2, "archive parameters")
@@ -171,7 +180,7 @@ def verify_delivery(sample, label, homes, *, carry=False):
             "different packets",
         )
     with versions.active_reads(mask):
-        active, result = inspect(inboxes[0][0], carry)
+        active, result = inspect(inboxes[0][0], carry, protocol)
     T = result["log"]["passes"]
     for h, (inbox, routes) in zip(homes, inboxes, strict=True):
         require(inbox[0]["home"] == h, "recipient address")
@@ -185,7 +194,9 @@ def verify_delivery(sample, label, homes, *, carry=False):
 def forecast(record, k, q):
     # Bound the forecasting function's input in both directions. No
     # recorded outcomes after the opening of the last comparison.
-    graph = {key: record["log"][key] for key in ("neighbors", "faces", "level", "partners", "ballots")}
+    graph = {
+        key: record["log"][key] for key in ("neighbors", "faces", "level", "partners", "ballots")
+    }
     history = record["series"]
     return predict(
         graph,

@@ -83,14 +83,14 @@ def settle(level, seed, arm="minus", forward=None, fixture=None):
     return execute(Induction, level, seed, arm, forward, fixture)
 
 
-def execute(carrier, level, seed, arm, forward, fixture, coil=None):
+def execute(carrier, level, seed, arm, forward, fixture, coil=None, *, protocol=None):
     if fixture is not None and level not in getattr(fixture, "levels", (0,)):
         raise ValueError("the supplied apparatus requires Level 0")
     with versions.active_reads(trigger):
-        return _run(carrier, level, seed, arm, forward, fixture, coil)
+        return _run(carrier, level, seed, arm, forward, fixture, coil, protocol)
 
 
-def _run(carrier, level, seed, arm, forward, fixture, coil):
+def _run(carrier, level, seed, arm, forward, fixture, coil, protocol):
     if arm not in carrier.charges:
         raise ValueError("unknown arm")
     rng = np.random.default_rng(seed)
@@ -126,6 +126,9 @@ def _run(carrier, level, seed, arm, forward, fixture, coil):
     hand = spindle.Spindle(log, flags[0], None)
     writer = Writer(log, flags[0], None)
     mesh = field.Mesh(log)
+    if protocol is not None:
+        # Keep the original link and port indices. Log actual visits in lab.
+        base = protocol.order(log, base)
     matter = carrier(loads, settings, np.random.default_rng([seed, 712, 0]), arm, mesh.ends)
     port = np.full(n, -1)
     m = len(mesh.ends)
