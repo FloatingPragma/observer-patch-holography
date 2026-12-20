@@ -45,8 +45,10 @@ class Loom(Weave):
         self.pending = self.read(versions.changes(codes))
 
 
-def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None):
-    rng = np.random.default_rng(seed)
+def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None,
+             draws=None):
+    """A supplied draw stream sets the preparation and meter inputs only."""
+    rng = np.random.default_rng(seed) if draws is None else draws
     faces = sphere.sphere(level).tolist()
     n = len(faces)
     initial = np.array([0, 1, 1, 1, 1, 1, 2], dtype=np.uint8)[rng.integers(7, size=n)]
