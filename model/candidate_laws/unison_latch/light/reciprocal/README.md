@@ -16,6 +16,13 @@ the entire causal relation on those sites in a spherical spacetime.
 
 ## What has to agree for gravity?
 
+The [distributed sky test](SKY_FLUX.md) uses earlier records to
+predict six opening averages on one sphere at a time. A
+[past light cone](BEAM.md) gives a conditional optical prediction.
+The [quantum detector](VACUUM.md) needs a separate entropy
+comparison. This detector differs from a [survey at a few
+positions](READOUT_COMPLETENESS.md).
+
 Observer 8 can [infer every opening load](TRANSFER.md) on six
 ordinary L1 spheres from the first two to four writes. A conserved
 count follows. [Widening the survey](REGIONS.md) tests whether that

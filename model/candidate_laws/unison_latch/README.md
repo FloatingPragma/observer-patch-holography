@@ -5,6 +5,13 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [Six readings and light focusing](light/reciprocal/SKY_FLUX.md).
+  Nine of fourteen ordinary histories resolve a sky signal.
+  A [conditional Maxwell description](light/reciprocal/BEAM.md)
+  gives a minimum optical response for any interpolation with
+  the specified exposure. The coupling and beam survey remain
+  open. [What the detector misses](light/reciprocal/VACUUM.md)
+  gives a lower bound on the missing entropy response.
 * [One source at two radii](light/reciprocal/REGIONS.md).
   Observer 8 can [infer the signed transfers](light/reciprocal/TRANSFER.md)
   from offers and closes. The resulting conserved count and the
