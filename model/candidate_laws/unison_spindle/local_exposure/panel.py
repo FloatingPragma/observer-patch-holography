@@ -2,6 +2,7 @@
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -14,6 +15,8 @@ from ..registration import fresh
 
 HERE = Path(__file__).parent
 KEYS = tuple(f'L2-{18300093+1000*i}' for i in range(128))
+REPEATS = tuple(f'L2-{18500093+1000*i}' for i in range(96))
+REPEAT_PLAN = '07a34b49481ae06a2b8f06ae5e61510b0ed99a8da9adba77d3dd4042ded0b906'
 PLAN = '001ec07de4cff615ab3568dbea803975eaee1978f833882df4713ac8053db5d0'
 
 
@@ -23,14 +26,15 @@ def digest(record):
                              allow_nan=False).encode()).hexdigest()
 
 
-def read(root, key, expected=None):
+def read(root, key, expected=None, *, repeat=False):
     """Check all six files, seals and both copies of each measured sign."""
     folder = root/key
     entry = json.loads((folder/'manifest.json').read_bytes())
     proof = digest(entry)
     if expected is not None and proof != expected:
         raise ValueError(f'changed manifest for {key}')
-    if entry['key'] != key or entry['ldc'] != standalone.KERNEL or entry['plan'] != PLAN:
+    design = REPEAT_PLAN if repeat else PLAN
+    if entry['key'] != key or entry['ldc'] != standalone.KERNEL or entry['plan'] != design:
         raise ValueError('wrong preparation, simulator or design')
     fresh.check({a: {key: entry[a]} for a in fresh.ARMS}, [key])
     for arm in fresh.ARMS:
@@ -47,14 +51,14 @@ def read(root, key, expected=None):
     return proof, info, tape, np.stack((signs, two[2]))
 
 
-def generate(job):
+def generate(job, *, repeat=False):
     """A completed measurement is a checkpoint. Verify it before reusing it."""
     root, ldc, key = job
     folder = root/key
     folder.mkdir(exist_ok=True, parents=True)
     file = folder/'manifest.json'
     if not file.exists():
-        entry = dict(key=key, ldc=standalone.KERNEL, plan=PLAN)
+        entry = dict(key=key, ldc=standalone.KERNEL, plan=REPEAT_PLAN if repeat else PLAN)
         for arm in fresh.ARMS:
             dest = folder/arm
             if not (dest/'records'/key).exists():
@@ -62,20 +66,21 @@ def generate(job):
             entry[arm] = fresh.deposit(dest, arm, ldc, [key])[key]
         fresh.check({a: {key: entry[a]} for a in fresh.ARMS}, [key])
         file.write_text(json.dumps(entry, indent=2), encoding='utf-8')
-    return key, read(root, key)[0]
+    return key, read(root, key, repeat=repeat)[0]
 
 
-def verify_plan():
-    text = (HERE/'PLAN.md').read_text(encoding='utf-8')
-    if sha256(text.encode()).hexdigest() != PLAN:
+def verify_plan(repeat=False):
+    text = (HERE/('REPEATS.md' if repeat else 'PLAN.md')).read_text(encoding='utf-8')
+    if sha256(text.encode()).hexdigest() != (REPEAT_PLAN if repeat else PLAN):
         raise ValueError('changed local design')
 
 
-def pins():
-    verify_plan()
-    data = json.loads((HERE/'panel.json').read_bytes())
-    if (data['kernel'] != standalone.KERNEL or data['plan'] != PLAN
-            or data['receivers'] != [0, 319] or list(data['manifests']) != list(KEYS)):
+def pins(repeat=False):
+    verify_plan(repeat)
+    data = json.loads((HERE/('repeats.json' if repeat else 'panel.json')).read_bytes())
+    keys, plan = (REPEATS, REPEAT_PLAN) if repeat else (KEYS, PLAN)
+    if (data['kernel'] != standalone.KERNEL or data['plan'] != plan
+            or data['receivers'] != [0, 319] or list(data['manifests']) != list(keys)):
         raise ValueError('changed panel')
     return data['manifests']
 
@@ -85,10 +90,12 @@ if __name__ == '__main__':
     parser.add_argument('root', type=Path)
     parser.add_argument('ldc', type=Path)
     parser.add_argument('--workers', type=int, default=1)
+    parser.add_argument('--repeat', action='store_true', help='use the separate repeat panel')
     args = parser.parse_args()
-    expected = pins()
+    expected = pins(args.repeat)
+    runner = partial(generate, repeat=args.repeat)
     with ProcessPoolExecutor(args.workers) as pool:
-        for key, got in pool.map(generate, [(args.root, args.ldc, key) for key in KEYS]):
+        for key, got in pool.map(runner, [(args.root, args.ldc, key) for key in expected]):
             if expected[key] != got:
                 raise ValueError(f'replay mismatch at {key}')
     print(f'{len(expected)} paired settlements match')
