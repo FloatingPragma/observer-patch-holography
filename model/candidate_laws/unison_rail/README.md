@@ -8,6 +8,12 @@ and its clock while stationary agree. The two clocks
 on that same charge then agree with the time along a
 path through six crossings.
 
+There is a limit to this result. At four homes a
+charge [uses all three pairs of contacts](JUNCTION.md)
+on consecutive visits. Fixed bearings require an
+impulse at one or more visits. The law guides the
+charge and leaves the recoil of the guide open.
+
 This is **Unison Rail**, an experimental restriction of
 [Unison Aperture](../unison_aperture/README.md). The
 weight and time are in model units. Neither the identity
