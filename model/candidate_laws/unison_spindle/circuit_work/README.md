@@ -137,6 +137,10 @@ to either energy above. The loads alone cannot pay for the field.
 An external source, a different energy calibration or feedback
 that changes the allowed transfers escapes the argument. A
 nonconserved field cost can describe a driven experiment.
+Two alternatives test the premises separately.
+[Reserve](../../unison_reserve/README.md) limits spending and
+fails the fair tie. [Ring](../../unison_ring/README.md) keeps
+the tie and changes which full turns the meter counts.
 The shared histories supply no identification of elapsed proper
 time, inertia, particle species or gravity.
 
