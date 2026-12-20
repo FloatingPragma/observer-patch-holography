@@ -5,6 +5,12 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [What observer 8 can infer](light/windows/README.md). On six
+  ordinary settlements earlier transfers improve predictions of
+  hidden loop readings. An expanding interior and a stationary
+  surface make the same predictions. A [clock away from the
+  screen](light/windows/CLOCKS.md) could distinguish geometries
+  that agree even on light returns.
 * [A later launch tests curvature](light/refinement/BUDGET.md).
   Four isolated trips at 8 exclude the inertial shell that fits
   the opening, under the stated direct travel assumptions. The

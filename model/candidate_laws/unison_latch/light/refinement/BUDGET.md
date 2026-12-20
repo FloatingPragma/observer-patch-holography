@@ -1,5 +1,11 @@
 # Does the later launch tell observer 8 anything about gravity?
 
+**[Two adjacent windows](../windows/BOUNDS.md)** give a stronger
+conditional inequality on six fresh openings. The [fifth-write
+test](../windows/COMPOSE.md) exposes a limit of identifying a
+loop response with causal reach. The [clock comparison](../windows/CLOCKS.md)
+shows why homogeneity matters to the geometric conclusion.
+
 **An empty inertial interior fits the opening. It misses the later
 arrival.** The conclusion applies to comoving stations on a geodesic
 sphere in a 3+1D homogeneous isotropic chart with direct light travel.

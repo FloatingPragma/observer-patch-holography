@@ -1,5 +1,10 @@
 # Which 3+1D account survives a second launch?
 
+**[Follow-up on independent openings](../windows/README.md).**
+Two timing windows remove the choice of the first two launch
+phases. The [single-history test](../windows/SINGLE.md) also
+shows exactly where a surface interpretation survives.
+
 **Observer 8's first signals fit an expanding shell of inertial
 clocks in flat spacetime. Four later trips on three openings reach
 the same detector too soon for that explanation.** A curved 3+1D

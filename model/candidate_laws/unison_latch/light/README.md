@@ -1,5 +1,10 @@
 # A curved 3+1D chart for observer 8's measured responses
 
+**[Six new ordinary histories](windows/SINGLE.md)** test predictions
+of four noisy readings at 8. [Separating the loop sample from the
+transfer](windows/COMPOSE.md) limits the interpretation of first
+changes as a causal boundary.
+
 **Scope after subdivision.** The point timing below works on 20
 homes. [Adding a loop detector](depth/README.md) exposes an
 ambiguity between depth and detector response. [On 80 and 320

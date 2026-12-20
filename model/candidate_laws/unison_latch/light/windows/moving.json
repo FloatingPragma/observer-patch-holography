@@ -1,0 +1,622 @@
+{
+  "receipts": {
+    "opening": "003081b604575a054f048f53c72e04e6c24136a199c17804b9c0da3a217ecee3",
+    "late": "5463b6a75d552dd7856b02691ad8fc21a8b4bde9dd3753300754ed36c24108fd",
+    "earlier": "e68e61faf59f47f3be3a8d5042ae53a9d9794966eb07a2251460babe1e1f17c8"
+  },
+  "thresholds": [
+    1e-10,
+    1e-12,
+    1e-08
+  ],
+  "results": {
+    "gain": {
+      "structure": [
+        {
+          "write": 0,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        },
+        {
+          "write": 2,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        },
+        {
+          "write": 3,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        }
+      ],
+      "scores": {
+        "aperture/w0": [
+          {
+            "isolated": 6048,
+            "matched": 6022
+          },
+          {
+            "isolated": 6048,
+            "matched": 6048
+          },
+          {
+            "isolated": 6048,
+            "matched": 4619
+          }
+        ],
+        "later/w0": [
+          {
+            "isolated": 84,
+            "matched": 84
+          },
+          {
+            "isolated": 84,
+            "matched": 84
+          },
+          {
+            "isolated": 84,
+            "matched": 72
+          }
+        ],
+        "later/w1": [
+          {
+            "unprepared": 84
+          },
+          {
+            "unprepared": 84
+          },
+          {
+            "unprepared": 84
+          }
+        ],
+        "later/w2": [
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          },
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          },
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          }
+        ],
+        "later/w3": [
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          },
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          },
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          }
+        ],
+        "repeat/w3": [
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          },
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          },
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          }
+        ],
+        "opening/w0": [
+          {
+            "isolated": 1512,
+            "matched": 1506
+          },
+          {
+            "isolated": 1512,
+            "matched": 1512
+          },
+          {
+            "isolated": 1492,
+            "matched": 1118,
+            "censored": 20
+          }
+        ],
+        "late/w2": [
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          },
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          },
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          }
+        ],
+        "late/w3": [
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          },
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          },
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          }
+        ]
+      },
+      "examples": [
+        {
+          "seed": 202612905,
+          "w": 3,
+          "edge": 68,
+          "vertex": 23,
+          "first": [
+            6,
+            6,
+            6
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 6
+        },
+        {
+          "seed": 202612905,
+          "w": 3,
+          "edge": 68,
+          "vertex": 25,
+          "first": [
+            6,
+            6,
+            6
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 6
+        },
+        {
+          "seed": 202612905,
+          "w": 2,
+          "edge": 75,
+          "vertex": 2,
+          "first": [
+            7,
+            7,
+            7
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 7
+        },
+        {
+          "seed": 202612905,
+          "w": 2,
+          "edge": 75,
+          "vertex": 16,
+          "first": [
+            4,
+            4,
+            4
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 4
+        },
+        {
+          "seed": 202612904,
+          "w": 3,
+          "edge": 69,
+          "vertex": 12,
+          "first": [
+            4,
+            4,
+            4
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 4
+        },
+        {
+          "seed": 202612904,
+          "w": 3,
+          "edge": 69,
+          "vertex": 17,
+          "first": [
+            5,
+            5,
+            5
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 5
+        }
+      ],
+      "radial_speed_max": 0.9809197383614063,
+      "proposed_w4": {
+        "angles_deg": [
+          36,
+          60,
+          72
+        ],
+        "predicted_t": [
+          5,
+          5,
+          6
+        ]
+      }
+    },
+    "loop": {
+      "structure": [
+        {
+          "write": 0,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        },
+        {
+          "write": 2,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        },
+        {
+          "write": 3,
+          "vertex_hits": 5040,
+          "vertex_total": 5040,
+          "offsite_hits": 14280,
+          "offsite_total": 14280
+        }
+      ],
+      "scores": {
+        "aperture/w0": [
+          {
+            "isolated": 6048,
+            "matched": 6022
+          },
+          {
+            "isolated": 6048,
+            "matched": 6048
+          },
+          {
+            "isolated": 6048,
+            "matched": 4619
+          }
+        ],
+        "later/w0": [
+          {
+            "isolated": 84,
+            "matched": 84
+          },
+          {
+            "isolated": 84,
+            "matched": 84
+          },
+          {
+            "isolated": 84,
+            "matched": 72
+          }
+        ],
+        "later/w1": [
+          {
+            "unprepared": 84
+          },
+          {
+            "unprepared": 84
+          },
+          {
+            "unprepared": 84
+          }
+        ],
+        "later/w2": [
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          },
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          },
+          {
+            "isolated": 50,
+            "matched": 50,
+            "confounded": 76,
+            "at_source": 6
+          }
+        ],
+        "later/w3": [
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          },
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          },
+          {
+            "isolated": 16,
+            "matched": 16,
+            "confounded": 26,
+            "at_source": 2
+          }
+        ],
+        "repeat/w3": [
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          },
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          },
+          {
+            "isolated": 120,
+            "matched": 120,
+            "confounded": 90,
+            "at_source": 10
+          }
+        ],
+        "opening/w0": [
+          {
+            "isolated": 1512,
+            "matched": 1506
+          },
+          {
+            "isolated": 1512,
+            "matched": 1512
+          },
+          {
+            "isolated": 1492,
+            "matched": 1118,
+            "censored": 20
+          }
+        ],
+        "late/w2": [
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          },
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          },
+          {
+            "isolated": 782,
+            "matched": 782,
+            "at_source": 54,
+            "confounded": 351,
+            "censored": 1
+          }
+        ],
+        "late/w3": [
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          },
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          },
+          {
+            "isolated": 651,
+            "matched": 651,
+            "at_source": 50,
+            "confounded": 382,
+            "censored": 17
+          }
+        ]
+      },
+      "examples": [
+        {
+          "seed": 202612905,
+          "w": 3,
+          "edge": 68,
+          "vertex": 23,
+          "first": [
+            6,
+            6,
+            6
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 6
+        },
+        {
+          "seed": 202612905,
+          "w": 3,
+          "edge": 68,
+          "vertex": 25,
+          "first": [
+            6,
+            6,
+            6
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 6
+        },
+        {
+          "seed": 202612905,
+          "w": 2,
+          "edge": 75,
+          "vertex": 2,
+          "first": [
+            7,
+            7,
+            7
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 7
+        },
+        {
+          "seed": 202612905,
+          "w": 2,
+          "edge": 75,
+          "vertex": 16,
+          "first": [
+            4,
+            4,
+            4
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 4
+        },
+        {
+          "seed": 202612904,
+          "w": 3,
+          "edge": 69,
+          "vertex": 12,
+          "first": [
+            4,
+            4,
+            4
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 4
+        },
+        {
+          "seed": 202612904,
+          "w": 3,
+          "edge": 69,
+          "vertex": 17,
+          "first": [
+            5,
+            5,
+            5
+          ],
+          "isolated": [
+            true,
+            true,
+            true
+          ],
+          "predicted": 5
+        }
+      ],
+      "radial_speed_max": 0.9999594997982283,
+      "proposed_w4": {
+        "angles_deg": [
+          36,
+          60,
+          72
+        ],
+        "predicted_t": [
+          6,
+          7,
+          7
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "receipts": {
+    "aperture": "201edadfff58cf61609b34add7804e75a4695a8ed0e306e2addee77825cc58f4",
+    "later": "b2a601b767a34928d44527ae41fc4bf399929fe91def3c25707f136c300d4992",
+    "repeat": "d08aee1d3a43099c8451ab4ae9965774f73442a5e1cab21b126028046f383e50"
+  },
+  "rows": [
+    {
+      "seed": 202612903,
+      "edge": 68,
+      "endpoints": [
+        14,
+        18
+      ],
+      "decoded_gain_changes": [
+        0.9999999999999915,
+        1.000000000000017
+      ],
+      "gain_change": 1,
+      "source_homes": [
+        10,
+        11
+      ],
+      "source_signs": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": 0.16666666666666652,
+          "midpoint_real": 1.4908175538867643e-16,
+          "modulus_change": 4.440892098500626e-16
+        },
+        {
+          "half_determinant_change": 0.16666666666666652,
+          "midpoint_real": -4.856617513569401e-16,
+          "modulus_change": -6.661338147750939e-16
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 14,
+          "bridge": 61,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          "predicted_close_change": 0.03861238235157012,
+          "close_change": -0.8340448305810142
+        },
+        {
+          "vertex": 18,
+          "bridge": 63,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": 0.08204103344469252,
+          "close_change": 0.08204103344469238
+        }
+      ],
+      "direct_changes": [
+        61
+      ],
+      "predicted": [
+        0.006708179887848331,
+        0.010356790165383628,
+        -0.009580176655279216,
+        -0.009770750331666134
+      ],
+      "observed": [
+        -0.03262346813909067,
+        0.2276898458980301,
+        -0.10461027775634957,
+        -0.26709635664572867
+      ],
+      "max_error": 0.25732560631406254,
+      "reversed_error": 0.27686775340480213,
+      "target_phase": {
+        "half_determinant_change": -0.17390477518218717,
+        "midpoint_real": -0.006639939281583326,
+        "modulus_change": -0.00666511995548924
+      }
+    },
+    {
+      "seed": 202612904,
+      "edge": 69,
+      "endpoints": [
+        14,
+        39
+      ],
+      "decoded_gain_changes": [
+        1.0000000000000209,
+        0.9999999999999934
+      ],
+      "gain_change": 1,
+      "source_homes": [
+        13,
+        15
+      ],
+      "source_signs": [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": -0.16666666666666696,
+          "midpoint_real": -2.952405456247567e-16,
+          "modulus_change": -4.440892098500626e-16
+        },
+        {
+          "half_determinant_change": -0.16666666666666696,
+          "midpoint_real": 1.68047955317555e-16,
+          "modulus_change": 4.440892098500626e-16
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 14,
+          "bridge": 61,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": -0.018733875686546823,
+          "close_change": -0.01873387568654683
+        }
+      ],
+      "direct_changes": [],
+      "predicted": [
+        0.010113136134443312,
+        0.0033080383967593607,
+        0.026729608883433675,
+        0.005028035226608635
+      ],
+      "observed": [
+        0.010113136134443756,
+        0.00330803839675875,
+        0.02672960888343301,
+        0.0050280352266085515
+      ],
+      "max_error": 6.661338147750939e-16,
+      "reversed_error": 0.05279451303556404,
+      "target_phase": {
+        "half_determinant_change": -0.003122312614424416,
+        "midpoint_real": 0.027077124190719358,
+        "modulus_change": 0.027077157187058498
+      }
+    },
+    {
+      "seed": 202612905,
+      "edge": 68,
+      "endpoints": [
+        14,
+        18
+      ],
+      "decoded_gain_changes": [
+        -0.9999999999999749,
+        -0.9999999999999768
+      ],
+      "gain_change": -1,
+      "source_homes": [
+        10,
+        11
+      ],
+      "source_signs": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": -0.16666666666666652,
+          "midpoint_real": 6.313265608084058e-16,
+          "modulus_change": 8.881784197001252e-16
+        },
+        {
+          "half_determinant_change": -0.16666666666666652,
+          "midpoint_real": 4.383486772667642e-16,
+          "modulus_change": 4.440892098500626e-16
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 14,
+          "bridge": 61,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": -0.09524487341407976,
+          "close_change": -0.09524487341407939
+        },
+        {
+          "vertex": 18,
+          "bridge": 63,
+          "gains": [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": -0.043929267293653436,
+          "close_change": 1.1033410204741139
+        }
+      ],
+      "direct_changes": [
+        5,
+        63
+      ],
+      "predicted": [
+        0.004078825292501254,
+        0.01581904617875929,
+        0.009693606947002387,
+        -0.012323906341973334
+      ],
+      "observed": [
+        0.23601512010864667,
+        0.5127208417671842,
+        0.39296341970204196,
+        -0.4675809119548986
+      ],
+      "max_error": 0.49690179558842495,
+      "reversed_error": 0.5260774092660816,
+      "target_phase": {
+        "half_determinant_change": -0.3418859343534044,
+        "midpoint_real": -0.003133280068970253,
+        "modulus_change": -0.0031796237356380708
+      }
+    },
+    {
+      "seed": 202612906,
+      "edge": 77,
+      "endpoints": [
+        18,
+        19
+      ],
+      "decoded_gain_changes": [
+        -0.99999999999998,
+        -0.9999999999999828
+      ],
+      "gain_change": -1,
+      "source_homes": [
+        37,
+        39
+      ],
+      "source_signs": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": -0.16666666666666674,
+          "midpoint_real": 4.673608314008073e-16,
+          "modulus_change": 2.220446049250313e-16
+        },
+        {
+          "half_determinant_change": 0.16666666666666652,
+          "midpoint_real": -4.12764384125767e-16,
+          "modulus_change": 8.881784197001252e-16
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 18,
+          "bridge": 63,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": -0.06843444310686045,
+          "close_change": -0.0684344431068602
+        }
+      ],
+      "direct_changes": [],
+      "predicted": [
+        0.0029313578500730353,
+        -0.01616808109506447,
+        0.006869582541352837,
+        0.011043283761908551
+      ],
+      "observed": [
+        0.0029313578500733684,
+        -0.016168081095065068,
+        0.006869582541352948,
+        0.011043283761908995
+      ],
+      "max_error": 5.967448757360216e-16,
+      "reversed_error": 0.03168766129318916,
+      "target_phase": {
+        "half_determinant_change": 0.01140574051781007,
+        "midpoint_real": 0.01291254521578048,
+        "modulus_change": -0.012912755194231518
+      }
+    },
+    {
+      "seed": 202612907,
+      "edge": 64,
+      "endpoints": [
+        13,
+        16
+      ],
+      "decoded_gain_changes": [
+        1.000000000000004,
+        1.0000000000000222
+      ],
+      "gain_change": 1,
+      "source_homes": [
+        0,
+        3
+      ],
+      "source_signs": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": -0.16666666666666663,
+          "midpoint_real": -7.728250885417686e-17,
+          "modulus_change": 0.0
+        },
+        {
+          "half_determinant_change": -0.16666666666666652,
+          "midpoint_real": -5.047612772538333e-16,
+          "modulus_change": -8.881784197001252e-16
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 13,
+          "bridge": 60,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": 0.0692936196235997,
+          "close_change": 0.06929361962359959
+        }
+      ],
+      "direct_changes": [],
+      "predicted": [
+        -0.009633245832728843,
+        0.017362592698653145,
+        -0.006344927265739986,
+        -0.009879457246150247
+      ],
+      "observed": [
+        -0.009633245832728399,
+        0.0173625926986537,
+        -0.006344927265740541,
+        -0.009879457246149359
+      ],
+      "max_error": 8.881784197001252e-16,
+      "reversed_error": 0.03374991934474414,
+      "target_phase": {
+        "half_determinant_change": -0.011548936603933302,
+        "midpoint_real": -0.0005678721351047083,
+        "modulus_change": -0.0005678816029379696
+      }
+    },
+    {
+      "seed": 202612907,
+      "edge": 68,
+      "endpoints": [
+        14,
+        18
+      ],
+      "decoded_gain_changes": [
+        0.9999999999999776,
+        1.0000000000000153
+      ],
+      "gain_change": 1,
+      "source_homes": [
+        10,
+        11
+      ],
+      "source_signs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "source_phase": [
+        {
+          "half_determinant_change": 0.16666666666666674,
+          "midpoint_real": 6.027631940255404e-16,
+          "modulus_change": 6.661338147750939e-16
+        },
+        {
+          "half_determinant_change": 0.16666666666666663,
+          "midpoint_real": -2.304922255589207e-16,
+          "modulus_change": 0.0
+        }
+      ],
+      "bridges": [
+        {
+          "vertex": 14,
+          "bridge": 61,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": 0.10306939760771927,
+          "close_change": 0.10306939760771971
+        },
+        {
+          "vertex": 18,
+          "bridge": 63,
+          "gains": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "predicted_close_change": 0.03904265556866482,
+          "close_change": 0.03904265556866493
+        }
+      ],
+      "direct_changes": [],
+      "predicted": [
+        0.004838329876402536,
+        -0.01618164758911189,
+        0.005484545689070863,
+        0.009352931144731791
+      ],
+      "observed": [
+        0.004838329876404757,
+        -0.01618164758911078,
+        0.005484545689069975,
+        0.009352931144732568
+      ],
+      "max_error": 2.220446049250313e-15,
+      "reversed_error": 0.03341241238862347,
+      "target_phase": {
+        "half_determinant_change": 0.010671123673175797,
+        "midpoint_real": 0.0002055090057556117,
+        "modulus_change": 0.00020551193102824605
+      }
+    }
+  ]
+}
