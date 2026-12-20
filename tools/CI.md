@@ -5,8 +5,7 @@ Two workflows. Each finishes in well under 30 minutes.
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
   - `law`: the tests of the model: a fresh settlement of the eight stored runs of the Unison Spindle law, the reference
-    law, and the tests of the laws under investigation. Two jobs share the suite. The listed Thread and Spindle
-    replay directories run on Apple silicon. The remaining directories run on Ubuntu. Both jobs must pass.
+    law, and the tests of the laws under investigation.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
   the whole library and checks the proofs kept beside the experiments, one Lean process per core.

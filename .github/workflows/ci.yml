@@ -46,21 +46,12 @@ jobs:
         run: python -m pytest -q tools paper/tools
 
   law:
-    name: ${{ matrix.name }}
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - name: Unison Spindle law and model tests
-            runner: ubuntu-latest
-          - name: Thread and Spindle numerical replays
-            runner: macos-26
-    runs-on: ${{ matrix.runner }}
+    name: Unison Spindle law and model tests
+    runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
-      VECLIB_MAXIMUM_THREADS: '1'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -73,23 +64,7 @@ jobs:
       # model/executable_model/test_spindle.py settles the eight stored Spindle runs again and compares home.json and
       # the integer receipts; the floating-point arrays depend on the BLAS build and are not compared here.
       - name: Tests of the model
-        shell: bash
-        run: |
-          # These suites replay sealed floating-point histories or forecasts derived from them.
-          # Use a single partition so every suite runs, with the original assertions on both hosts.
-          root=model/candidate_laws
-          native=(
-            "$root"/unison_thread/{field_front,first_move,radial}
-            "$root"/unison_thread/{seat_clock,seat_depth,seat_diamond,seat_joint,seat_range,seat_rim,seat_stress,seat_wave}
-            "$root"/unison_spindle/{dipole_clock,wall_balance}
-          )
-          if [[ "$RUNNER_OS" == macOS ]]; then
-            test "$(uname -m)" = arm64
-            args=("${native[@]}")
-          else
-            args=(model "${native[@]/#/--ignore=}")
-          fi
-          python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true "${args[@]}"
+        run: python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model
 
   papers:
     name: Papers and book
