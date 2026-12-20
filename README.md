@@ -4,6 +4,9 @@
 
 **OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.**
 
+Can the same rule that settles a disagreement between two neighbours also
+predict what an astronomer sees in the microwave sky?
+
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Left: the holographic screen is the level-202 sphere of area A, with a capacity of about 4.86 × 10¹²² bits and one native observer in every icosahedral cell, the echosahedron, which reads, records and acts. The patch of screen around observer P is P's history, which P describes as its own quantum field in two dimensions of space and one of time, and observer Q has its own patch and field. Where the patches overlap, the observers agree on shared records, which become shared facts. Right: the inside-out ball that P reconstructs as its own clock ticks. Shell k holds the reports that first reached P at tick k, and two channels of the patch field add a third direction, so the shells form a ball that grows out of P's frame. P measures ranges by round trips timed on its clock and bearings by the direction of arrival. The edge of the ball is the horizon, which is the screen, and its area A gives the vacuum term Λ = 12π/A. All that the ball holds must fit on the area of its horizon, so where entropy goes in at fixed volume the boundary pays in area and the shells around a source contract: gravity. Observer Q keeps its own clock, and P and Q agree where they can compare records. P has two subjective effective descriptions of what it records: a 2+1D quantum field on its patch, one per observer, whose Born rule gives the odds of P's records, and a 4D spacetime with gravity recovered holographically, proved given a ruler and a clock, with gravity from the surface limit and Einstein's equation by theorem in ten frames." width="100%">
 </p>
@@ -54,56 +57,53 @@ three things about a simple architecture that runs one fixed repair rule.
    Every value it gives must agree with measurement, and new predictions are
    [frozen](docs/FROZEN_PREDICTION_LADDER.md) before they are tested.
 
-So OPH proves no uniqueness. The architecture of the simulator and its size are
-designed so that one fixed rule reproduces exactly our Universe. The icosahedral
-cell with twelve ports is one such design choice, and its faithful answers form
-exactly the algebra of the forces of the Standard Model. The size of the sphere
-is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
-4.86 × 10¹²² bits. An observer who lives late in the repair history of that
-sphere reads a horizon 17.7 billion light-years away, and the horizon's area
-sets the vacuum term 1.7% below the value of the Planck fit. With the measured
-share of matter, 0.3153, the present expansion rate is 66.79 km/s/Mpc (Planck:
-67.4 ± 0.5), and the ΛCDM reconstruction with these values assigns an age of
-13.92 billion years (Planck: 13.8). Level 201 gives a horizon half as far and
-133.6 km/s/Mpc, level 203 one twice as far and 33.4 km/s/Mpc. From these
-observations we conclude that we inhabit the level 202 sphere.
+Consider one design choice. Split the sphere 202 times and it holds
+20 × 4²⁰² ≈ 8.3 × 10¹²² cells and about 4.86 × 10¹²² bits. If the screen
+is the observer’s horizon, the calibrated cell area gives a horizon radius of
+17.7 billion light-years. One fewer split halves it. One more doubles it.
+With the measured matter fraction of 0.3153, the corresponding ΛCDM fit gives
+an expansion rate of 66.79 km/s/Mpc and an age of 13.92 billion years.
+[The comparisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
+show why we study level 202 and where it conflicts with other measurements.
 
 ## What OPH claims
 
-**OPH is a candidate observers-first theory of everything.** It starts from the
-records that observers keep and compare, not from a stage of space and time.
-Observers in our Universe reverse engineer its architecture: a sphere of cells
-that begins in a random state, in which every cell runs one fixed local repair
-rule. The observers in that sphere share one history, their records obey the
-rules of quantum theory, the forces between them form the algebra
-su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional surface each of them
-reconstructs a three-dimensional space bounded by a horizon.
-Gravity is the balance of entropy and area on the boundary of each ball, and
-the size of the sphere sets the cosmological constant with nothing to tune.
+**One local rule must account for everything the observers can measure.**
+Start a sphere of cells at random. Each cell compares records with its
+neighbours and applies the same repair rule. Could observers inside that
+process recover the physics of our Universe?
 
-- **Rigorous mathematical logic.** Every step of that chain is a theorem with
-  its premises stated. [What OPH proves](#what-oph-proves)
-- **Machine-checked theorems.** Lean checks the proofs on every change, with no
-  admitted step and no axiom of our own. [Lean library](Lean/README.md)
-- **Proof by simulation.** The Unison family of repair laws is our leading
-  candidate family. Its reference law, Unison Spindle, settles spheres by its
-  own repair, its observers agree on one history, and the field they read from
-  their records follows the units that move. Its control, Unison Loom, differs
-  in one place: how a cell's private quantum hand turns between writes. A
-  three-dimensional reconstruction with gravity is shown only conditionally,
-  and holographic decoding into three dimensions is work in progress.
-  [The chain on the reference law](#the-chain-on-the-reference-law)
-- **Completeness.** One law has to carry the whole chain. That law has not been
-  found, and the search for it is work in progress.
-  [What is open](#what-is-open)
+The [eight core papers](paper/README.md) trace how observers can agree on a
+history, assign quantum probabilities and reconstruct space and time. Under
+their stated conditions, the [theorems](#what-oph-proves) recover the gauge
+algebra of the Standard Model and Einstein’s equation. You can inspect the
+assumptions in the [machine-checked proofs](Lean/README.md) and see
+[which ones the simulated observers can establish](model/candidate_laws/unison_spindle/CHAIN.md).
+
+**Try to break the field description.** On 16 spheres settled by Unison
+Spindle, a calibrated 2+1D field accounts for 24,888 withheld readings in
+the two lowest angular bands. It uses recorded transfers and a calculated
+polarization. On eight of those spheres, the round model
+[misses the next band by 18.4 standard deviations](model/candidate_laws/unison_spindle/CENTRED.md#a-predictive-limit).
+We then fixed a [prediction that accounts for the spacing between cells](model/candidate_laws/unison_spindle/spectroscopy/DESIGN.md).
+It passed all eight checks on [80,424 readings from 48 fresh runs](model/candidate_laws/unison_spindle/spectroscopy/README.md#four-tests-with-a-specified-source).
+A classical field also fits.
+
+**Test a prediction against the sky.** How does the strength of primordial
+fluctuations change with scale? One [timestamped prediction](docs/FROZEN_PREDICTION_LADDER.md#fz-15)
+fixes the spectral index at **nₛ ≈ 0.9660215**. It uses earlier data for
+calibration and assumes a particular loss of correlation with scale. If the
+first eligible Simons Observatory and Planck analysis excludes that value
+from its 99.73% credible interval, that branch fails. The test allows no
+substitute value or later release.
 
 ## What OPH proves
 
-Each result below names the paper that proves it with its premises stated, and
-the Lean files that check it on every change. Most of these theorems hold for
+Each result below names its paper and, where available, the Lean files
+that check the proof. Most of these theorems hold for
 every repair law that meets their premises. The runs of the reference law
 discharge some of those premises on its own records, as
-[the chain on the reference law](#the-chain-on-the-reference-law) shows.
+[the chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) shows.
 
 ### One history from many observers
 
@@ -312,9 +312,8 @@ This is the
 at work. Recover the rules of a universe from its own records, build the machine
 that runs them, and you get the same universe, builders included.
 
-Ours is one very specific solution, and a rigid one. Space has three directions,
-time runs forward for every observer, and the forces are exactly those of the
-Standard Model. Change one of them alone, and the rest cannot fit together.
+To describe our Universe, a solution has to give observers three directions
+of space, a forward direction of time and the forces of the Standard Model.
 
 The hypothesis is that ours is the level 202 sphere, and that the observers who
 build it are advanced layer 2 observers. From where we stand, they are future
@@ -336,11 +335,11 @@ humans. Three things speak for the hypothesis.
   or fewer misses it by a factor of four, so there is nothing to tune.
   [Constants and comparisons](cosmology/README.md)
 
-The proof has to come from experiment, and that work is in progress. We study
-which fields observers reconstruct and where their predictions part from general
-relativity and the Standard Model. Each prediction is
-[frozen on the Bitcoin blockchain](docs/FROZEN_PREDICTION_LADDER.md) before the
-data that decide it.
+**One law has to pass every test together.** Its observers must recover the
+measured particle spectrum and gravity from the same records. A reproducible
+contradiction with a necessary prediction [rules out that law](docs/BASIS.md#what-would-refute-this).
+We [publish the numbers and rejection rules](docs/FROZEN_PREDICTION_LADDER.md)
+before the observations that decide each test.
 [Main paper](flagship/from_observer_consensus_to_standard_physics.pdf) ·
 [The basis](docs/BASIS.md)
 
@@ -355,15 +354,8 @@ data that decide it.
 
 ## Run it
 
-From the repository root, with Python 3.11 or newer, NumPy and SciPy:
-
-```sh
-python3 -m model          # settle the eight archived Spindle spheres again with the full law and check every record of their history
-python3 -m model --full   # add the eight fresh spheres of the confirmation cohort
-```
-
-The [model guide](model/README.md) explains the layout, and the
-[reproduction guide](REPRODUCE.md) checks every result from a clean clone.
+The [model guide](model/README.md) shows how to replay the reference law or
+try a different one. The [reproduction guide](REPRODUCE.md) covers a clean checkout.
 
 ## Read it
 
@@ -383,106 +375,15 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**Anyone can join the search for the repair law. We welcome pull requests that add interesting new laws.** You can start with one idea, a laptop and a sphere of 20 observers.
+With **Unison Spindle**, our reference repair law, observers reconstruct a
+consensus causal set and an effective 2+1D continuum field at long wavelengths.
+Their records also admit a local 3+1D continuum with gravity if we supply
+the source and Einstein’s equation. OPH’s conditional gravity proofs tell us
+what to measure to derive that equation, including the balance of entropy and
+area at fixed volume. No candidate has completed the whole chain and met
+all 31 OpenWave criteria.
 
-Imagine two neighbours have three units between them. They can agree on who gets the spare. What does each remember? Can that memory change the next encounter in a way a third observer can predict? This is a small experiment anyone can try.
-
-We use **repair law** for the whole rule. Describe two parts separately. The **interaction** says what neighbours compare and exchange. The **memory rule** says what each observer can read, keep, pass on or reset, and how it affects later comparisons. One operation may do both.
-
-~~~sh
-python -m model run unison_spindle --observer 0
-python -m model run model/executable_model/example.py --observer 0
-~~~
-
-[Copy the editable example](model/executable_model/RUN.md#change-one-thing), change one part and compare what the same observer records. To [propose a law](model/executable_model/RUN.md#share-a-result), add it under [model/candidate_laws/](model/candidate_laws/README.md) with a short explanation, a command and a comparison others can reproduce. A law that isolates one effect is worth sharing. So is evidence that one of our [working criteria](model/candidate_laws/REQUIREMENTS.md) asks the wrong question.
-
-Our goal is one simple law whose observers recover a growing 3+1D world with gravity and the measured particle spectrum from their own records. They might do so directly or through holography. We also compare their predictions with the 31 [OpenWave](https://github.com/openwave-labs/openwave) readings. The runner reports observations without scoring them.
-
-[Unison Spindle](model/candidate_laws/unison_spindle/README.md) is the reference law and [Unison Loom](model/candidate_laws/unison_loom/README.md) is its control. No law has established the whole chain.
-
-### The chain on the reference law
-
-Each step pairs a theorem from [What OPH proves](#what-oph-proves) with what the
-records of the Spindle law show for its premise. Every reading is computed from
-packets that named cells received on spheres that the law's own repair settled.
-No reading opens the simulator's internal state, and calculations on the law
-are marked as calculations.
-
-| Step | Theorem | What the records of the Spindle law show | Standing |
-| --- | --- | --- | --- |
-| One history | Any order of repairs ends in the same agreed state. | Every pass is computed under an early and a late legal order with identical results, and the first and the last cell of every sphere rebuild the same history. | Discharged |
-| Settlement | A strict repair removes an empty cell and a double together. | Every sphere settles by the law's own repair, and a checker confirms each strict repair. | Discharged |
-| Light cone | News moves one contact per round. | Each version arrives one contact per version after it was written. On a sphere of 320 cells, cells 0 and 319 hold each other's last packets 13 versions after the last repair, the number of contacts between them. | Discharged as the order of journals |
-| Causal order | Separate histories fit into one order exactly when no chain of reads returns to its start. | The first and the last cell agree on the order of service, the two ends of every transfer and the records each write imports. | Discharged, as order without elapsed time |
-| Fair coin | Four plain requirements leave one fair repair rule. | Both cells read the same field component with equal, independent noise, and the gap decides the spare unit. | Built into the law |
-| Forces | Twelve faithful ports give su(3) ⊕ su(2) ⊕ u(1). | A calculation on the hand gives the twelve-dimensional algebra. The link field follows each transfer, with gain 1.152 where the law predicts one, and keeps the Gauss balance, with gain 0.996 ± 0.008. | Built into the declared code. The global form of the group is open, and the field never acts back on the units |
-| Born rule | Additive chances follow Tr(ρE). | The hand is read by a sharp projector with Born odds. | Built into the instrument |
-| Field on a patch | A quiet, fully enrolled patch reads as a 2+1D field. | On sixteen settled histories, with each receiver's write count as its modular clock, a Klein–Gordon field on the two lowest angular bands predicts 24,888 withheld readings within their noise ([test](model/candidate_laws/unison_spindle/CENTRED.md)). A classical field fits as well, and the third band fails. | Conditional |
-| Clock | Clocks that count events read proper time, and two exact fringes fix a common elapsed time. | The [transported hand](model/candidate_laws/unison_spindle/wall_clock/README.md) favours the incoming reset count over the receiver's wait. A continuous reading depends on the orientation of the ports between writes. With the fractional turn free, 55 extra turns fit the original four spheres together. | Open |
-| Third direction | Two channels of the patch field supply a third direction. | Cell 0 can continue its incoming reports into a regular field in a ball, and the loop reports resolve three angular directions on three of four spheres. A field on a curved surface can carry the same signal. | Conditional. Holographic decoding into three dimensions is work in progress |
-| Vacuum case | Given a ruler and a clock, an empty ball is a static de Sitter patch. | The records select neither a static patch nor expansion: all appointments fit a supplied chart that expands, holds steady or contracts. | Ruler and clock open |
-| Gravity | Entropy and area fill one budget at fixed volume, and ten frames give Einstein's equation. | The two-band readings admit a [local 3+1D geometry](model/candidate_laws/unison_spindle/wall_balance/README.md) with a supplied scalar source and Einstein equation. They predict a [directional area difference](model/candidate_laws/unison_spindle/wall_balance/MOVING.md) under those assumptions. Independent areas, coupling and entropy balance remain open. | Open |
-| Horizon | With the screen as the horizon, Λ = 12π/A. | The theorem uses Level 202 as its premise, and no record of this law at Level 202 enters it. | Theorem with declared premises |
-| Extra gravity | Omitted shared records act as a source at the ordinary strength. | No record of this law reads it. | Open |
-| Coupling | One fixed point for each declared map to the electromagnetic coupling. | Independent of the runs. | Theorem with a declared map |
-
-[The Spindle law and its evidence](model/candidate_laws/unison_spindle/README.md) ·
-[Clock](model/candidate_laws/unison_spindle/CLOCK.md) ·
-[Field](model/candidate_laws/unison_spindle/RECIPROCAL.md) ·
-[Directions](model/candidate_laws/unison_spindle/SPREAD.md) ·
-[Data and checksums](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
-
-**What the control shows.** Spindle and Loom share every record that does not
-involve the hand. On the same opening their loads, field readings and loop
-reports agree byte for byte, so a Loom result on those records holds for
-Spindle as well. A result that uses the signs is computed again on Spindle's
-signs. A single Loom sign carries one relative phase and cannot show extra
-whole turns of a cell's clock.
-
-### What is open
-
-- **Pieces of the rule.** The law declares the five-level hand and its
-  detector, the axis and the two rates of the free turn, the instrument
-  precision, the charge direction, the action of the field and its opening,
-  full enrolment and the reference of its modular clock. Choosing these pieces
-  is a design decision, and other choices are possible. One Planck time per
-  record and the action unit are conventions of units.
-- **The clock.** Signs alone never close the count of whole turns: 832,040
-  extra turns per write change any decision based on signs by at most 0.513
-  percentage points. Which reference and which relation tie the hand to a
-  physical clock is open.
-- **Quantum or classical.** On these readings a classical Gaussian description
-  gives the same joint odds as the quantum field, and the quantum action is
-  supplied. A non-Gaussian readout, or a Bell test with settings chosen
-  independently on each side, would separate the two.
-- **The third direction.** The reconstruction from two channels, the field and
-  its slope, is not established on this law. The continuation of the incoming
-  reports is conditional, and a flat geometry fits. Physical depth, light
-  travel time and a dimension independent of the chosen continuation are open.
-- **Range and expansion.** A ruler, the clock rate of a resting reflector or the
-  fall of a released probe would tell a static patch from expansion and from
-  flat space. None has been read on this law.
-- **Forces and matter.** The link field carries the hands and follows the
-  transfers, and it never acts back on the units: every allocation is a fair
-  coin. Free motion of matter and the global form of the gauge group are open.
-- **Gravity.** No observer has read the areas at fixed volume, the clocks and
-  the ten frames that turn the budget of entropy and area into Einstein's
-  equation.
-- **The particle spectrum.** Among the records of the reference law we do not
-  detect the measured particle spectrum. Which excitations would be the
-  electron, the quarks and the photon is open.
-- **Comparisons with ΛCDM fits.** The vacuum term comes out 1.7% below the value
-  of the Planck fit. The DESI fit wants a vacuum 4.3 standard deviations
-  stronger, and the distance ladder wants a faster present expansion than our
-  66.79 km/s/Mpc. Each fit is an effective reconstruction with its own
-  assumptions.
-
-The [Spindle law](model/candidate_laws/unison_spindle/README.md) gives every
-result with its test design, and the [basis](docs/BASIS.md#open-premises) lists
-the open premises of the theorems. Next come new and modified laws that close
-these links, predictions where the reconstructed fields part from general
-relativity and the Standard Model, fixed before the data, and the search for the
-measured particles among the excitations that observers of a law reconstruct.
+[Explore the candidate laws and join the search](model/candidate_laws/README.md)
 
 ## Where things are
 
@@ -497,7 +398,8 @@ measured particles among the excitations that observers of a law reconstruct.
 
 ## Contributing
 
-[Try your own repair law](model/executable_model/RUN.md) or check a prediction on an existing set of records. We welcome new laws, shorter proofs, independent replications and counterexamples. The
+[Propose a repair law](model/candidate_laws/README.md#how-we-search), replicate a result,
+shorten a proof or share a counterexample. The
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work. Main-branch PDFs are source previews; deposited releases
 keep their original bytes.

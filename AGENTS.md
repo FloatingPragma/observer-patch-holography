@@ -81,7 +81,7 @@ Level 202 is part of the OPH architecture, and its size belongs to premise A1. T
 
 ## Tracking progress
 
-The [chain on the reference law](README.md#the-chain-on-the-reference-law) states what its records support, step by step, the [law's page](model/candidate_laws/unison_spindle/README.md) gives each result with its test design, and the [premises](model/candidate_laws/unison/PREMISES.md) of the family list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
+The [chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) states what its records support, step by step, the [law's page](model/candidate_laws/unison_spindle/README.md) gives each result with its test design, and the [premises](model/candidate_laws/unison/PREMISES.md) of the family list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
 When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 
