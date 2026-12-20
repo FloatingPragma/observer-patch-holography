@@ -84,7 +84,7 @@ def settle(level, seed, arm="minus", forward=None, fixture=None):
 
 
 def execute(carrier, level, seed, arm, forward, fixture, coil=None):
-    if fixture is not None and level != 0:
+    if fixture is not None and level not in getattr(fixture, "levels", (0,)):
         raise ValueError("the supplied apparatus requires Level 0")
     with versions.active_reads(trigger):
         return _run(carrier, level, seed, arm, forward, fixture, coil)

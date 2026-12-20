@@ -7,13 +7,14 @@ from ..unison_induction.slot import Induction, phase
 
 class Crossing(Induction):
     law = "unison_crossing"
+    moving_hold = True
     charges = {"minus": -1, "plus": 1, "neutral": 0, "idle": -1, "frozen": -1}
 
     def transfer(self, incoming, outgoing):
         """Two balanced exchanges, with the local pulse and hold in between."""
         final = incoming if self.arm == "frozen" else phase(outgoing, self.q)
 
-        def amplitudes(k, side, local, original, opposite):
+        def amplitudes(k, side, local, original, opposite, change):
             # For the reverse crossing both link factors are conjugated.
             a = incoming[k] if side == 1 else incoming[k].conjugate()
             b = final[k] if side == 1 else final[k].conjugate()

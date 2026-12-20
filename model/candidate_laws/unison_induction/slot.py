@@ -49,6 +49,7 @@ class Induction:
 
     law = "unison_induction"
     charges = CHARGE
+    moving_hold = False
 
     def __init__(self, opening, settings, rng, arm, edges):
         if (
@@ -144,7 +145,7 @@ class Induction:
                 for h, other, side, value in ((i, j, 1, a), (j, i, -1, b)):
                     local = r[k] if side == 1 else r[k].conjugate()
                     if (
-                        (not move or cross is not None)
+                        (not move or self.moving_hold)
                         and value != 1
                         and not strict
                         and self.arm != "idle"
@@ -171,7 +172,9 @@ class Induction:
                     add(state, v)
                     continue
                 if move and cross is not None:
-                    stay, pass_on = cross(k, side, v, self.psi[state], sites[other][3])
+                    # Every nonzero link has j^2 = 1. Only this link changes.
+                    change = len(nxt) - len(key)
+                    stay, pass_on = cross(k, side, v, self.psi[state], sites[other][3], change)
                     add(state, stay)
                     add((other, nxt), pass_on)
                     continue
