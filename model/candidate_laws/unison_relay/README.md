@@ -6,6 +6,13 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**Can a path behave like a string?** Home 14 distinguished a direct
+exchange from a detour with the same endpoints in 79 of 96 trials.
+The [path and frequency tests](strings/README.md) trace that signal
+to a spreading response. A sum of earlier single-edge measurements
+gives 80 of 96. Physical tension and a transverse string spectrum
+remain open.
+
 **Can an observer locate the source?** In [1,504 controlled L0
 settlements](exchange/README.md) home 14 identified a remote pulse
 sign in 109 of 128 independent trials. The [angular reconstruction](exchange/DEPTH.md)
