@@ -5,6 +5,13 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [Can the split fix the joint phase?](light/reciprocal/PAIR_PRICE.md)
+  One correlation hypothesis selects the strict sign. It scores
+  best across 73 pairs, while two alternatives score higher on
+  the 14 mutual first encounters. At home 8 an [opening test](light/reciprocal/OPENING_LABEL.md)
+  separates initial and later writes. On a matched opening,
+  [two classes of field energy](light/reciprocal/SKY_SOURCE.md)
+  predict the wrong sign for the tested entropy variations.
 * [Six readings and light focusing](light/reciprocal/SKY_FLUX.md).
   Nine of fourteen ordinary histories resolve a sky signal.
   A [conditional Maxwell description](light/reciprocal/BEAM.md)

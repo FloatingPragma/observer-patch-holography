@@ -16,6 +16,14 @@ the entire causal relation on those sites in a spherical spacetime.
 
 ## What has to agree for gravity?
 
+An [observer with the clock label hidden](OPENING_LABEL.md)
+can still distinguish a first write from a later one. On a
+[matched opening at two radii](SKY_SOURCE.md), positive field
+energies in two broad classes fail to explain the measured
+entropy slopes. A [pair comparison](PAIR_PRICE.md) links the
+fair split to the strict phase under a separate correlation
+hypothesis. The complete journal has different entropy.
+
 The [distributed sky test](SKY_FLUX.md) uses earlier records to
 predict six opening averages on one sphere at a time. A
 [past light cone](BEAM.md) gives a conditional optical prediction.
