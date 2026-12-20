@@ -1,0 +1,950 @@
+{
+ "2000002": {
+  "input": {
+   "a": 6,
+   "ballot": 0,
+   "peers": [
+    0,
+    15,
+    16
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    -0.8188094177294007,
+    1.2311250789140573,
+    1.8489482796601684
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 6,
+   "b": 15,
+   "sign": -1,
+   "plus": [
+    15,
+    16,
+    0
+   ],
+   "minus": [
+    15,
+    16,
+    0
+   ],
+   "thread": [
+    15,
+    16,
+    0
+   ],
+   "predicted": [
+    15,
+    16,
+    0
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000008": {
+  "input": {
+   "a": 6,
+   "ballot": 0,
+   "peers": [
+    15,
+    16,
+    0
+   ],
+   "load": 2,
+   "after": [
+    1,
+    1,
+    1
+   ],
+   "close": [
+    -2.037269488639492,
+    -1.1274615901495264,
+    -0.16146552797283328
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 6,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000009": {
+  "input": {
+   "a": 4,
+   "ballot": 0,
+   "peers": [
+    0,
+    3,
+    7
+   ],
+   "load": 1,
+   "after": [
+    1,
+    0,
+    1
+   ],
+   "close": [
+    0.25554441844462555,
+    0.5447995631471281,
+    0.13408279945458773
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 4,
+   "b": 0,
+   "sign": -1,
+   "plus": [
+    0,
+    7,
+    3
+   ],
+   "minus": [
+    3,
+    0,
+    7
+   ],
+   "thread": [
+    3,
+    0,
+    7
+   ],
+   "predicted": [
+    3,
+    0,
+    7
+   ],
+   "switch": true,
+   "eligible": true,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000011": {
+  "input": {
+   "a": 10,
+   "ballot": 0,
+   "peers": [
+    15,
+    14,
+    11
+   ],
+   "load": 0,
+   "after": [
+    1,
+    0,
+    1
+   ],
+   "close": [
+    -2.2916980491704018,
+    0.13395768512742437,
+    -0.5355547245902371
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 10,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000020": {
+  "input": {
+   "a": 16,
+   "ballot": 0,
+   "peers": [
+    7,
+    6,
+    11
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    3.289202303620948,
+    -0.7395402483587471,
+    3.06427684139628
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 16,
+   "b": 7,
+   "sign": -1,
+   "plus": [
+    7,
+    6,
+    11
+   ],
+   "minus": [
+    7,
+    6,
+    11
+   ],
+   "thread": [
+    7,
+    6,
+    11
+   ],
+   "predicted": [
+    7,
+    6,
+    11
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000025": {
+  "input": {
+   "a": 7,
+   "ballot": 0,
+   "peers": [
+    17,
+    16,
+    4
+   ],
+   "load": 1,
+   "after": [
+    2,
+    1,
+    1
+   ],
+   "close": [
+    0.789717088163228,
+    -0.09309440008172637,
+    -0.8890992486290934
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 7,
+   "b": 16,
+   "sign": -1,
+   "plus": [
+    16,
+    4,
+    17
+   ],
+   "minus": [
+    16,
+    4,
+    17
+   ],
+   "thread": [
+    16,
+    4,
+    17
+   ],
+   "predicted": [
+    16,
+    4,
+    17
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000028": {
+  "input": {
+   "a": 6,
+   "ballot": 0,
+   "peers": [
+    16,
+    15,
+    0
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    -1.4227251301246926,
+    2.9124246824552023,
+    -2.9302127107522367
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 6,
+   "b": 15,
+   "sign": -1,
+   "plus": [
+    15,
+    0,
+    16
+   ],
+   "minus": [
+    15,
+    0,
+    16
+   ],
+   "thread": [
+    15,
+    0,
+    16
+   ],
+   "predicted": [
+    15,
+    0,
+    16
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000030": {
+  "input": {
+   "a": 1,
+   "ballot": 0,
+   "peers": [
+    2,
+    0,
+    5
+   ],
+   "load": 0,
+   "after": [
+    1,
+    1,
+    1
+   ],
+   "close": [
+    1.8558543653079334,
+    0.3998474022286973,
+    0.1287767696821931
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 1,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000035": {
+  "input": {
+   "a": 0,
+   "ballot": 0,
+   "peers": [
+    4,
+    1,
+    6
+   ],
+   "load": 1,
+   "after": [
+    2,
+    1,
+    1
+   ],
+   "close": [
+    1.5567943072468835,
+    -1.86615243411309,
+    -0.9433457536249839
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 0,
+   "b": 1,
+   "sign": -1,
+   "plus": [
+    1,
+    6,
+    4
+   ],
+   "minus": [
+    1,
+    6,
+    4
+   ],
+   "thread": [
+    1,
+    6,
+    4
+   ],
+   "predicted": [
+    1,
+    6,
+    4
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000040": {
+  "input": {
+   "a": 14,
+   "ballot": 0,
+   "peers": [
+    13,
+    10,
+    19
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    -3.539958556927515,
+    -0.3118502297551483,
+    -1.1793495586969769
+   ],
+   "sign": 1
+  },
+  "forecast": {
+   "a": 14,
+   "b": 10,
+   "sign": 1,
+   "plus": [
+    10,
+    19,
+    13
+   ],
+   "minus": [
+    10,
+    19,
+    13
+   ],
+   "thread": [
+    10,
+    19,
+    13
+   ],
+   "predicted": [
+    10,
+    19,
+    13
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000048": {
+  "input": {
+   "a": 9,
+   "ballot": 0,
+   "peers": [
+    18,
+    19,
+    2
+   ],
+   "load": 2,
+   "after": [
+    2,
+    1,
+    1
+   ],
+   "close": [
+    0.1469787020584668,
+    3.2835889705264365,
+    2.307814460394675
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 9,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000053": {
+  "input": {
+   "a": 0,
+   "ballot": 0,
+   "peers": [
+    1,
+    6,
+    4
+   ],
+   "load": 1,
+   "after": [
+    1,
+    1,
+    1
+   ],
+   "close": [
+    -0.36203796488002815,
+    -1.1058117712935056,
+    -0.5162210786602658
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 0,
+   "b": 1,
+   "sign": -1,
+   "plus": [
+    1,
+    6,
+    4
+   ],
+   "minus": [
+    1,
+    6,
+    4
+   ],
+   "thread": [
+    1,
+    6,
+    4
+   ],
+   "predicted": [
+    1,
+    6,
+    4
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000056": {
+  "input": {
+   "a": 7,
+   "ballot": 0,
+   "peers": [
+    16,
+    4,
+    17
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    -2.0404476590382385,
+    1.928705304395207,
+    0.41136592627767454
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 7,
+   "b": 4,
+   "sign": -1,
+   "plus": [
+    4,
+    17,
+    16
+   ],
+   "minus": [
+    4,
+    17,
+    16
+   ],
+   "thread": [
+    4,
+    17,
+    16
+   ],
+   "predicted": [
+    4,
+    17,
+    16
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000061": {
+  "input": {
+   "a": 8,
+   "ballot": 0,
+   "peers": [
+    3,
+    17,
+    18
+   ],
+   "load": 0,
+   "after": [
+    1,
+    1,
+    1
+   ],
+   "close": [
+    0.0294305696416247,
+    0.3109186825118432,
+    0.26783531803888105
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 8,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000064": {
+  "input": {
+   "a": 6,
+   "ballot": 0,
+   "peers": [
+    0,
+    16,
+    15
+   ],
+   "load": 1,
+   "after": [
+    1,
+    2,
+    2
+   ],
+   "close": [
+    -2.984448142373982,
+    -1.4280233933362063,
+    -0.9256374486769048
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 6,
+   "b": 16,
+   "sign": -1,
+   "plus": [
+    16,
+    0,
+    15
+   ],
+   "minus": [
+    16,
+    15,
+    0
+   ],
+   "thread": [
+    16,
+    15,
+    0
+   ],
+   "predicted": [
+    16,
+    15,
+    0
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000067": {
+  "input": {
+   "a": 4,
+   "ballot": 0,
+   "peers": [
+    7,
+    0,
+    3
+   ],
+   "load": 2,
+   "after": [
+    2,
+    1,
+    1
+   ],
+   "close": [
+    2.277018855951874,
+    0.3933692921701179,
+    0.7647687156900858
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 4,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000070": {
+  "input": {
+   "a": 4,
+   "ballot": 0,
+   "peers": [
+    7,
+    3,
+    0
+   ],
+   "load": 0,
+   "after": [
+    2,
+    0,
+    1
+   ],
+   "close": [
+    0.9925553762566037,
+    -2.732652933800346,
+    -2.427452882563643
+   ],
+   "sign": 0
+  },
+  "forecast": {
+   "a": 4,
+   "b": null,
+   "sign": 0,
+   "plus": null,
+   "minus": null,
+   "thread": null,
+   "predicted": null,
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": false
+  }
+ },
+ "2000071": {
+  "input": {
+   "a": 7,
+   "ballot": 0,
+   "peers": [
+    17,
+    4,
+    16
+   ],
+   "load": 1,
+   "after": [
+    1,
+    1,
+    0
+   ],
+   "close": [
+    -0.8166324939333051,
+    1.4980499974706962,
+    -1.3452190949353295
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 7,
+   "b": 17,
+   "sign": -1,
+   "plus": [
+    17,
+    4,
+    16
+   ],
+   "minus": [
+    17,
+    4,
+    16
+   ],
+   "thread": [
+    17,
+    4,
+    16
+   ],
+   "predicted": [
+    17,
+    4,
+    16
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000085": {
+  "input": {
+   "a": 3,
+   "ballot": 0,
+   "peers": [
+    2,
+    4,
+    8
+   ],
+   "load": 1,
+   "after": [
+    0,
+    1,
+    1
+   ],
+   "close": [
+    0.3606397287812461,
+    0.575174346810332,
+    0.2520388572129379
+   ],
+   "sign": 1
+  },
+  "forecast": {
+   "a": 3,
+   "b": 4,
+   "sign": 1,
+   "plus": [
+    4,
+    8,
+    2
+   ],
+   "minus": [
+    2,
+    4,
+    8
+   ],
+   "thread": [
+    4,
+    8,
+    2
+   ],
+   "predicted": [
+    4,
+    8,
+    2
+   ],
+   "switch": true,
+   "eligible": true,
+   "opposite": false,
+   "one_pair": false,
+   "thread_first": true
+  }
+ },
+ "2000091": {
+  "input": {
+   "a": 18,
+   "ballot": 0,
+   "peers": [
+    8,
+    13,
+    9
+   ],
+   "load": 1,
+   "after": [
+    1,
+    2,
+    0
+   ],
+   "close": [
+    -0.31249348704264074,
+    -1.339723636141911,
+    -1.34141541238307
+   ],
+   "sign": -1
+  },
+  "forecast": {
+   "a": 18,
+   "b": 13,
+   "sign": -1,
+   "plus": [
+    13,
+    8,
+    9
+   ],
+   "minus": [
+    13,
+    8,
+    9
+   ],
+   "thread": [
+    13,
+    8,
+    9
+   ],
+   "predicted": [
+    13,
+    8,
+    9
+   ],
+   "switch": false,
+   "eligible": false,
+   "opposite": true,
+   "one_pair": false,
+   "thread_first": true
+  }
+ }
+}
