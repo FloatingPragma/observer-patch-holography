@@ -1,0 +1,344 @@
+{
+ "source": "443d3a64c4120283c5dd945ec85ee52c6c59622086f296a94e59cad862f40b51",
+ "counts": {
+  "signal0": 96,
+  "signalPi": 96,
+  "quiet0": 96,
+  "quietPi": 96,
+  "clock": 96
+ },
+ "groups": {
+  "signal0+": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "signal0-": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "signalPi-": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "quiet0-": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "quiet0+": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "quietPi-": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "clock+": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  },
+  "clock-": {
+   "distinct": 1,
+   "answers": [
+    -1,
+    1
+   ]
+  }
+ },
+ "intervals": {
+  "imports": {
+   "plus": 10,
+   "minus": 10,
+   "extra_minus": [],
+   "extra_plus": []
+  },
+  "slots": {
+   "plus": 22,
+   "minus": 33,
+   "extra_minus": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     12
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     3,
+     19
+    ]
+   ],
+   "extra_plus": []
+  },
+  "neighbors": {
+   "plus": 32,
+   "minus": 39,
+   "extra_minus": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     3,
+     19
+    ]
+   ],
+   "extra_plus": []
+  },
+  "loops": {
+   "plus": 32,
+   "minus": 39,
+   "extra_minus": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     3,
+     19
+    ]
+   ],
+   "extra_plus": []
+  },
+  "early_corner": {
+   "plus": 38,
+   "minus": 39,
+   "extra_minus": [
+    [
+     3,
+     9
+    ]
+   ],
+   "extra_plus": []
+  },
+  "late_corner": {
+   "plus": 42,
+   "minus": 42,
+   "extra_minus": [],
+   "extra_plus": []
+  }
+ },
+ "branches": {
+  "a00l": {
+   "imports": 10,
+   "slots": 22,
+   "neighbors": 32,
+   "loops": 32,
+   "early_corner": 38,
+   "late_corner": 42
+  },
+  "a00h": {
+   "imports": 10,
+   "slots": 33,
+   "neighbors": 39,
+   "loops": 39,
+   "early_corner": 39,
+   "late_corner": 42
+  },
+  "a01l": {
+   "imports": 10,
+   "slots": 25,
+   "neighbors": 35,
+   "loops": 35,
+   "early_corner": 39,
+   "late_corner": 41
+  },
+  "a01h": {
+   "imports": 10,
+   "slots": 34,
+   "neighbors": 39,
+   "loops": 39,
+   "early_corner": 39,
+   "late_corner": 41
+  },
+  "a10l": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 42
+  },
+  "a10h": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 42
+  },
+  "a11l": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 41
+  },
+  "a11h": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 41
+  },
+  "b00l": {
+   "imports": 10,
+   "slots": 22,
+   "neighbors": 32,
+   "loops": 32,
+   "early_corner": 38,
+   "late_corner": 42
+  },
+  "b00h": {
+   "imports": 10,
+   "slots": 33,
+   "neighbors": 39,
+   "loops": 39,
+   "early_corner": 39,
+   "late_corner": 42
+  },
+  "b01l": {
+   "imports": 10,
+   "slots": 25,
+   "neighbors": 35,
+   "loops": 35,
+   "early_corner": 39,
+   "late_corner": 41
+  },
+  "b01h": {
+   "imports": 10,
+   "slots": 34,
+   "neighbors": 39,
+   "loops": 39,
+   "early_corner": 39,
+   "late_corner": 41
+  },
+  "b10l": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 42
+  },
+  "b10h": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 42
+  },
+  "b11l": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 41
+  },
+  "b11h": {
+   "imports": 10,
+   "slots": 20,
+   "neighbors": 31,
+   "loops": 31,
+   "early_corner": 37,
+   "late_corner": 41
+  }
+ }
+}
