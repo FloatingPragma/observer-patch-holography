@@ -267,7 +267,7 @@ An upper bound here belongs to the single exponential and
 calibrated port settings. For $N$ equal alternating pieces
 the triplet evolution at $x+2\pi N$ is identical to that
 at $x$. The doublet phase can stay fixed in this test.
-Moreover, for Hermitian $J,L$ the error of one split
+For Hermitian $J,L$ the error of one split
 step of size $t$ is at most $t^2\|[J,L]\|/2$. Differentiate
 $e^{i(1-s)t(J+L)}e^{istJ}e^{istL}$ and bound the inner
 commutator by integrating the conjugation of $L$ through
@@ -338,4 +338,4 @@ It makes no numerical simulation claim about such large
 angles. The other repair and field records do not depend
 on the hand. This family changes the allowed operations,
 so exclusions for the single exponential and either
-single separated order can still hold.
+single separated order can hold.

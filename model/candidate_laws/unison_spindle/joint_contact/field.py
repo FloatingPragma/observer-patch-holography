@@ -141,8 +141,11 @@ def transfer(data, values, training, phase):
                 compatible=bool(max(checks) <= LIMIT))
 
 
-def run(earlier, experiment, workers):
-    reference = json.loads((panel.HERE/'results.json').read_bytes())
+def run(earlier, experiment, study_path, workers):
+    reference = json.loads(study_path.read_bytes())
+    if (reference['kernel'] != panel.KERNEL or reference['arms'] != list(panel.ARMS)
+            or reference['calibration_sha256'] != booking.digest(bounds.LEARNED)):
+        raise ValueError('incompatible clock study')
     prior = calibration(earlier, workers)
     out = dict(training=prior, risk=RISK, cutoff=LIMIT, levels={})
     for level, keys in panel.KEYS.items():
@@ -164,8 +167,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('earlier', type=Path)
     parser.add_argument('experiment', type=Path)
+    parser.add_argument('--study', type=Path, required=True, help='fresh clock study JSON')
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--workers', type=int, default=1, choices=range(1, 5))
     args = parser.parse_args()
-    result = run(args.earlier, args.experiment, args.workers)
+    result = run(args.earlier, args.experiment, args.study, args.workers)
     args.out.write_bytes((json.dumps(result, indent=2, allow_nan=False)+'\n').encode())

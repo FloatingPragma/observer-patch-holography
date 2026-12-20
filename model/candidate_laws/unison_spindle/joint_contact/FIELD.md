@@ -32,7 +32,7 @@ $$
 
 Write $d$ for the unknown mean of $Y$. Test a common
 nonnegative gain $b$ through the mean $bd$ of $X$.
-The factor $1/3$ in the reference kick already enters
+The factor $1/3$ in the reference kick enters
 $C$, giving nominal gain one. This test takes the source
 coefficient, the loop reader and the electric calibration
 as supplied.
@@ -85,12 +85,12 @@ Use every surviving interval for inference. Only the
 point forecast uses the smallest positive finite root
 of the signed score.
 
-### Transfer to the new operation
+### Transfer to the joint operation
 
 First take the [earlier Spindle pair](../registration/BLIND.md)
 on its learned branch. Divide both angles by the gain
 estimate on [96 different Spindle settlements](../contact_phase/README.md).
-Multiply that pair by the new field estimate on each
+Multiply that pair by the measured field gain on each
 selection. The field errors are independent of the hand
 draws given the settings. Test the resulting sign forecast
 along both angular derivatives and the difference from a

@@ -261,3 +261,26 @@ def test_omissions_are_simultaneous():
             assert counts['sources'] <= len(set(home[bad]))
             assert counts['settlements'] <= len(set(booking[bad]))
     assert window.omit(window.LIMIT, np.array([window.LIMIT])) == 0
+
+
+def test_wrong_panel_rejected_before_field_calibration(tmp_path):
+    path = tmp_path/'study.json'
+    for key in ('kernel', 'calibration_sha256', 'arms'):
+        header = dict(kernel=panel.KERNEL, calibration_sha256=study.booking.digest(bounds.LEARNED),
+                      arms=panel.ARMS)
+        header[key] = 'other instrument'
+        path.write_text(json.dumps(header), encoding='utf8')
+        with pytest.raises(ValueError, match='incompatible clock study'):
+            field.run(tmp_path, tmp_path, path, 1)
+
+
+def test_wrong_delivery_rejected_before_extraction():
+    root = panel.HERE.parent
+    key = 'L1-6092'
+    entry = json.loads((root/'manifest.json').read_bytes())[key]
+    entry['receipts'][0]['receiver'] = 1
+    with pytest.raises(ValueError, match='unmatched receivers'):
+        study.read(root/'records'/key, entry, 1)
+    entry['files']['pass.npz'] = 'another record'
+    with pytest.raises(ValueError, match='different record files'):
+        study.read(root/'records'/key, entry, 1)
