@@ -1,0 +1,81 @@
+{
+  "manifests": {
+    "part0": {
+      "spindle": "710bfe83dfd4436d18ef2fae23ec113bb0babccffe9bb2d3cdf8fba1363f8093",
+      "loom": "0c353e1ce9081c95aea2b2a3537358dc2b16d42059bdfb8f2e686a454c996a22"
+    },
+    "part1": {
+      "spindle": "b00be309262a409f340ce2daf262bc0130b1643a8084ed145c6bedef9bfd3bcb",
+      "loom": "ce656da558a9e00b8d13982e0208d00957bc0b53df55df9020e223e2dd01e2d7"
+    },
+    "part2": {
+      "spindle": "e98a8653346329637712e603e5479232ab942d3cfc7c386a17983571e360abf3",
+      "loom": "e6ad03c75374e0b8f5210f13e78b7a88048ab7d5cf9452e80310e3538b8f3580"
+    },
+    "part3": {
+      "spindle": "bf8d5304fe64fd61fac42ccc4049fed847cf6625bef689f918f2606fae2941c9",
+      "loom": "da241ce3bc606f37786ad7b66449f966a61eb89a9f32ee0cd6315b8e8b6a4143"
+    }
+  },
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "receivers": [
+    0,
+    319
+  ],
+  "starts": 768,
+  "counts": {
+    "pairs": 540,
+    "trials": 22632,
+    "odd": 2647,
+    "first": 662,
+    "enabled": 210,
+    "prefix_agrees": 202,
+    "even": 400,
+    "peer": 40,
+    "same": 46,
+    "enabled_returned": 47,
+    "strict_same": 46,
+    "slots_2_1": 20,
+    "source": 52,
+    "slots_1_1": 8,
+    "slots_2_2": 4,
+    "still_odd": 48,
+    "still_odd_returned": 11,
+    "slots_1_2": 15,
+    "terminal": 4
+  },
+  "histories": 40,
+  "cases_sha256": "c90bd46f51a121397dc4cab587d28a90752030890ba41cfea45b140563254cc2",
+  "example": "L2-4202093",
+  "first": {
+    "t": 18,
+    "out": {
+      "source": 133,
+      "peer": 298,
+      "middle": 301,
+      "target": 293,
+      "slot": 2,
+      "gate": 105
+    },
+    "back": {
+      "source": 293,
+      "peer": 138,
+      "middle": 141,
+      "target": 133,
+      "slot": 1,
+      "gate": 69
+    },
+    "thresholds": [
+      1,
+      1
+    ],
+    "readings": [
+      2,
+      2
+    ],
+    "signs": [
+      1,
+      1
+    ]
+  }
+}

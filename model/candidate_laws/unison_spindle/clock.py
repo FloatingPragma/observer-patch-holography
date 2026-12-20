@@ -19,8 +19,12 @@ DTYPE = [('write', int), ('receiver', int), ('age', int), ('stay', bool),
          ('plus', bool), ('poly', complex, (STOP+1,)), ('high', complex)]
 
 
-def design(info, contrast, signs, *, native=False, stop_wait=False):
-    """Amplitudes in the free phases. With stop_wait only firing addresses turn."""
+def design(info, contrast, signs, *, native=False, stop_wait=False, window=None):
+    """Amplitudes in the free phases. With stop_wait only firing addresses turn.
+
+    With window=(mask, low, high), hold the unmarked openings at the
+    supplied angles. The degree and age then count only marked turns.
+    """
     m = reader.layout(info)
     if native:
         from ..unison_loom.connection import Mesh
@@ -29,6 +33,11 @@ def design(info, contrast, signs, *, native=False, stop_wait=False):
     n, stop = m.n, min(info['passes'], STOP)
     codes = sphere._codes(info).reshape(n, -1, 3)[:, :stop].astype(int)
     ask = (codes//27 != codes//3 % 3).any(axis=2).T
+    if window is not None:
+        marked, low, high = window
+        if (stop_wait or marked.dtype != bool or marked.shape != ask.shape
+                or not np.isfinite([low, high]).all()):
+            raise ValueError('incompatible turn window')
     if (contrast.shape != (stop, len(m.pair)) or
             not np.array_equal(ask, signs != 0) or not np.isin(signs, [-1, 0, 1]).all()):
         raise ValueError('damaged delivery')
@@ -51,7 +60,7 @@ def design(info, contrast, signs, *, native=False, stop_wait=False):
         gain = code//3 % 3 - code//27
         swaps = (gain != 0) & ((code//27 + code//9 % 3) % 2 == 1)
         stay = np.ones(n, bool)
-        age += ask[k] if stop_wait else 1
+        age += marked[k] if window is not None else (ask[k] if stop_wait else 1)
         # Split each pre-contact triplet. Keep the doublet coefficient at
         # degree zero throughout and attach its phase at the final read.
         new = np.zeros((n, 5, k+2), complex)
@@ -62,6 +71,12 @@ def design(info, contrast, signs, *, native=False, stop_wait=False):
         new[:, :3, :-1] = fixed
         new[:, :3, 1:] += hand[:, :3] - fixed
         new[:, 3:, 0] = hand[:, 3:, 0]
+        if window is not None:
+            outside = ~marked[k]
+            free = hand[outside, :3]-fixed[outside]
+            new[outside, :3, :-1] = fixed[outside]+np.exp(-1j*low)*free
+            new[outside, :3, -1] = 0
+            new[outside, 3:, 0] *= np.exp(-1j*high)
         hand = new
         for edges in m.visits:
             i, j = m.pair[edges].T

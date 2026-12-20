@@ -19,7 +19,7 @@ def load(path):
 
 def hashes():
     return {
-        str(file.relative_to(ROOT)): sha256(file.read_bytes()).hexdigest()
+        file.relative_to(ROOT).as_posix(): sha256(file.read_bytes()).hexdigest()
         for folder in ("records", "wave")
         for file in sorted((ROOT / folder).rglob("*"))
         if file.suffix in (".json", ".npz", ".npy")

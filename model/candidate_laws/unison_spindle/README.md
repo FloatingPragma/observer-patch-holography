@@ -8,6 +8,103 @@ is free, each of the eight held timing records permits every
 centroid in the 32-write window. The [six-station experiment](SIX.md)
 leaves a curved surface and three spatial coordinates compatible.
 
+**Can a hand rule out missed turns?** On a [separate
+instrument](joint_contact/README.md) the turn and first
+port pulse act together. On 90,501 Level 2 signs the
+common triplet angle lies between 0.421875 and 0.671875
+radians under that calibration. A [field reading](joint_contact/FIELD.md)
+predicts 0.50423 radians. A constant rate also fits.
+A finer sequence of alternating operations can hide
+extra turns even through the private seals. The result
+leaves the winding of the ordinary Spindle hand open.
+The final law has not been found.
+
+**Can the observers time each leg of a return?** In [96
+repetitions of two returns](ordered_clock/README.md), receivers
+0 and 319 place complete hand readings on all four Spindle
+legs. Each requires motion. Only one complete hand reading
+falls within the leg from B37 to A41. Splitting that leg at
+B38 leaves neither part with a complete reading. The sum of
+complete hand signals cannot assign a time to every meeting.
+A [second analyser](ordered_clock/DETECTOR.md) can distinguish
+motion up to that contact from motion confined to its far
+side. In the other readings a single turn per hand fails
+even with a free choice of when and how far to turn.
+
+**Can receivers recognise a launch from the first report?**
+In [128 paired experiments](source_front/README.md) at Level 2,
+electric readings at least two steps away identify the hidden
+orientation in 117 ordinary settlements. Comparing the two
+launches across the panel resolves a response at three steps.
+Even detectors at the same distance need several time profiles.
+The first-report forecast overstates later amplitudes.
+
+**Can the receivers identify a changed source after its loads
+rejoin?** In [76 new experiments](balanced_source/README.md)
+the outside loop readings resolve the changed pair in 72 cases.
+Hand signs also carry the change through crossings. A [separate
+test](balanced_source/METHOD.md) on 1,259,375 one-turn readings
+excludes both electrical clock conversions on Spindle even
+with a different calibration at every sending home.
+
+**Can a statistical survey check the entropy reading?** The
+[two components of one loop](independent_rim/README.md)
+give separate detector noise for a statistical radius and
+an entropy reader. The comparison leaves proper volume open.
+
+**Can two partners time the same meeting?** On [96 new paired
+settlements](contact_phase/README.md) a clock that places shared
+meetings across a whole period fails on Spindle. With the tested
+order and calibration the meetings occupy at most 17.49% of
+the period. Zero still fits. The same test gives exactly equal
+forecasts throughout on Loom.
+
+**Can the receivers recover connections and line up local reports?**
+On unrelated Level 2 preparations, [two receivers](surface_recovery/README.md)
+infer all 480 contacts under a two-loop response assumption.
+The first hand readings leave two relative maps. In a separate
+[comparison of anonymous fragments](surface_recovery/OFFSETS.md)
+eleven local reports fix all relative report offsets within
+each of 48 groups. A conversion to elapsed time remains open.
+
+**Can two receivers agree on locations?** On one Level 2
+preparation, receivers 0 and 319 [match all 162 loop records](contact_echo/AGREEMENT.md)
+from two independently noisy sets of readings. The reported
+groupings then identify all 480 contacts and 320 homes. A
+separate electric test agrees. The [first electric changes](contact_echo/FRONT.md)
+on four contacts exclude direct Euclidean travel at one
+speed under the tested readout, even with separate constant
+clock rates. These results leave physical depth open.
+
+**Can clock calibration rescue the radial wave?** On [the
+sixteen paired surveys](WAVE_STEP.md), let the current transfer
+and its predecessor drive the wave with any two signed gains.
+Thirteen surveys exclude every constant step in the tested ball
+geometry, including all four Level 6 starts. The other three
+admit explicit settings on these readings.
+
+**Can a home and relay both read a clock during a return?**
+On 768 settled Level 2 spheres the [contact comparison](contact_echo/README.md)
+requires a response at both ends on at least 60 of 3,278 selected
+trips under the calibrated hand model. The same test permits a
+deferred turn at one end on every trip. Two departures can also
+affect the same arrival, so the response alone gives no range.
+
+**When can the sender see a reply?** On [a second panel](contact_echo/RELAY.md)
+the sender’s loop meter distinguishes 112 of 165 enabled replies
+before its first changed transfer. Selecting these cases uses
+later comparisons. A separate forecast made before the reply
+resolves a mean response in both load and electric readings.
+
+**Can the later launch arrive first?** At homes 7 and 78 the
+[two transaction responses](contact_echo/CROSSED.md) arrive
+in reverse order. On repeated preparations the [Spindle hand
+readings](contact_echo/INTERVALS.md) require at least 0.429
+radians of extra motion during the longer trip, allowing the
+rate to vary. The analogue meters respond earlier. A shared
+corner limits the inference about propagation. The measurements
+leave the conversion to proper time open.
+
 **Which readings admit a 2+1D continuum description?** A driven
 Klein–Gordon field predicts 24,888 projected electric and loop
 readings through settlement on sixteen spheres. It uses two angular
@@ -369,6 +466,45 @@ There is no independent beam area reading in the archive.
 two sealed arrivals to the angular impulse. Under the comoving
 placement, identifying the oscillator and bulk action fails even
 with a correlated auxiliary and the specified thermal reference.
+
+**Does a random allocation turn a neighbouring meter?**
+Across [74,260 allocations](two_readings/ALLOCATION.md)
+the real loop reports predict the sign and average strength
+of a response on other contacts. Both the imaginary loop
+reports and the separate electric readings resolve it.
+The earlier reports and the choices with even totals leave
+zero response possible.
+
+**[Can home 0 predict the readings of six other homes?](field_forecast/README.md)**
+Across 384 paired Level 2 starts the two detector types
+resolve two directions in the pooled forecast. Both also
+detect opening choices two corner steps away with transfers
+fixed. With the same sources, two or three reports of shift
+fit both sets of measured profiles. Separate hand signs
+constrain the ratio of the two groups' Spindle turn rates
+to 0.9700 through 1.0298 under the constant calibration.
+Physical transit time remains open.
+
+**[Does a later choice interact with the launch?](field_return/README.md)**
+On 376 marked Level 2 histories both meters reject
+adding two separate effects at the sender. A second
+survey detects the opening choice three corner steps
+away with later transfers hidden. Across 714,721 hand
+signs per law the rates remain compatible with a
+separate measured impulse scale. Extending the observation
+by four reports shifts every return centroid.
+
+**What could supply the two readings for depth?** The real
+loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
+as ensemble responses at every corner. The first calibration
+accounts for the contact shared by neighbouring rings. Its
+spatial covariance falls at least exponentially in corner
+steps. At Level 2 the pooled responses are still distinct
+five reports later. The local measurements reject the
+stationary, time-reversal invariant interpretation for two
+even readings with fixed linear calibrations. This test
+allows uneven intervals and a changing common gain.
+A field in a ball needs additional correlations.
 
 ## Which contact did the survey read?
 

@@ -1,0 +1,109 @@
+{
+  "records_sha256": "b97547817dd2ae5f1e59f29ceb6decee0db659ad29b18366d9da725071a2dc12",
+  "signs": 1728,
+  "calibration_error": 1.082592349099798e-11,
+  "cases": {
+    "close": {
+      "detector": {
+        "log_evidence": 379.29022271664667,
+        "informative": 63,
+        "excludes": true
+      },
+      "combined": {
+        "log_evidence": 785.071894798506,
+        "informative": 63,
+        "excludes": true
+      },
+      "loom": {
+        "log_evidence": -1344.3672216575949,
+        "informative": 63,
+        "excludes": false
+      },
+      "stopped": {
+        "log_evidence": -299.5685262690574,
+        "informative": 63,
+        "excludes": false
+      }
+    },
+    "opening": {
+      "detector": {
+        "log_evidence": 400.9865874092985,
+        "informative": 46,
+        "excludes": true
+      },
+      "combined": {
+        "log_evidence": 840.1547277362325,
+        "informative": 46,
+        "excludes": true
+      },
+      "loom": {
+        "log_evidence": -1219.7581740682076,
+        "informative": 46,
+        "excludes": false
+      },
+      "stopped": {
+        "log_evidence": -191.88554270041473,
+        "informative": 46,
+        "excludes": false
+      }
+    },
+    "any": {
+      "detector": {
+        "log_evidence": 5.44764342667272,
+        "informative": 4,
+        "excludes": true,
+        "weights": [
+          2,
+          2,
+          1,
+          3
+        ],
+        "observed": 1291,
+        "tail": 0.0007940528247160579,
+        "rounded_tail": 0.00079425490225856
+      },
+      "combined": {
+        "log_evidence": 14.534908169858905,
+        "informative": 4,
+        "excludes": true,
+        "weights": [
+          2,
+          2,
+          1,
+          3
+        ],
+        "observed": 2629,
+        "tail": 9.682109181385086e-09,
+        "rounded_tail": 9.687993935597399e-09
+      },
+      "loom": {
+        "log_evidence": -46.37123119968886,
+        "informative": 4,
+        "excludes": false,
+        "weights": [
+          2,
+          2,
+          1,
+          3
+        ],
+        "observed": 671,
+        "tail": 1.0,
+        "rounded_tail": 1.0
+      },
+      "stopped": {
+        "log_evidence": -7.184237502079039,
+        "informative": 4,
+        "excludes": false,
+        "weights": [
+          2,
+          2,
+          1,
+          3
+        ],
+        "observed": 113,
+        "tail": 0.9999999999999906,
+        "rounded_tail": 0.9999999999999908
+      }
+    }
+  }
+}

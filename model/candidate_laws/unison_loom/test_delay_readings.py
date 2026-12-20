@@ -4,6 +4,7 @@ import json
 import math
 
 import numpy as np
+from scipy.linalg import expm
 from scipy.special import erf, erfinv
 
 from . import connection, reader, delay_readings as dr
@@ -22,7 +23,7 @@ def serial(x):
     return 0
 
 
-def independent(info,z,flux):
+def independent(info,z,flux,*,native=False):
     from ..chime import ports
     mesh = connection.Mesh(info)
     ids = reader.layout(info).port
@@ -33,7 +34,13 @@ def independent(info,z,flux):
     for q in flux:
         face,grad = mesh.evaluate(links)
         loops.append(connection.channels(face))
-        links,electric = mesh.step(links,electric,q,grad)
+        if native:
+            links,electric = mesh.step(links,electric,q,grad)
+        else:
+            # A contrast of order 5e-9 can amplify platform differences in
+            # the eigenvectors. Exponentiate the full generator directly.
+            electric = electric + q[:,None,None]*connection.Y - connection.H*grad
+            links = links @ expm(connection.H*electric)
         readings.append(connection.central(electric))
     return dict(loops=np.array(loops),electric=np.array(readings))
 
@@ -71,7 +78,11 @@ def test_delivered_readings():
                 phase = d.copy()
                 residual = np.ldexp(np.floor(np.ldexp(u%.5,40))+.5,-40)
                 phase[edges] = np.sign(d[edges])*np.sqrt(2)*erfinv(residual+.5*(bits^bits[0]^i))
-                settings.append(independent(info,phase,j[:t]))
+                forecast = independent(info,phase,j[:t])
+                native = independent(info,phase,j[:t],native=True)
+                for channel in targets:
+                    np.testing.assert_allclose(forecast[channel],native[channel],atol=1.e-6,rtol=0.)
+                settings.append(forecast)
             for name,raw in targets.items():
                 a,b = [p[name] for p in settings]
                 for index,ids in enumerate(run['corner_sets' if name=='loops' else 'seam_sets']):
