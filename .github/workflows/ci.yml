@@ -54,7 +54,7 @@ jobs:
           - name: Unison Spindle law and model tests
             runner: ubuntu-latest
           - name: Thread and Spindle numerical replays
-            runner: macos-15
+            runner: macos-26
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 25
     env:
