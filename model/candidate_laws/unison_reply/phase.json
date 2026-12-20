@@ -1,0 +1,656 @@
+{
+ "1990001": {
+  "routes": [
+   {
+    "origin": 1,
+    "q": -1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "release": 1,
+    "site": 1,
+    "sign": -1
+   },
+   {
+    "origin": 5,
+    "q": 1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     5,
+     0,
+     1
+    ],
+    "release": 1,
+    "site": 5,
+    "sign": -1
+   },
+   {
+    "origin": 10,
+    "q": 1,
+    "moves": 1,
+    "like": false,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 11,
+    "q": 1,
+    "moves": 0,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 14,
+    "q": 1,
+    "moves": 2,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 16,
+    "q": 1,
+    "moves": 3,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 18,
+    "q": 1,
+    "moves": 0,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0
+   ],
+   "positive": 0,
+   "negative": 0
+  }
+ },
+ "1990002": {
+  "routes": [
+   {
+    "origin": 2,
+    "q": -1,
+    "moves": 1,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 3,
+    "q": -1,
+    "moves": 1,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 6,
+    "q": -1,
+    "moves": 1,
+    "like": false,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 11,
+    "q": 1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     1,
+     12,
+     2,
+     17
+    ],
+    "release": 1,
+    "site": 12,
+    "sign": -1
+   },
+   {
+    "origin": 13,
+    "q": 1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     13,
+     0,
+     18
+    ],
+    "release": 1,
+    "site": 14,
+    "sign": -1
+   },
+   {
+    "origin": 14,
+    "q": -1,
+    "moves": 1,
+    "like": false,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 17,
+    "q": -1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     17,
+     2,
+     12
+    ],
+    "release": 1,
+    "site": 17,
+    "sign": 1
+   },
+   {
+    "origin": 18,
+    "q": -1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     18,
+     0,
+     13
+    ],
+    "release": 1,
+    "site": 18,
+    "sign": -1
+   },
+   {
+    "origin": 19,
+    "q": -1,
+    "moves": 0,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0
+   ],
+   "positive": 0,
+   "negative": 0
+  }
+ },
+ "1990003": {
+  "routes": [
+   {
+    "origin": 0,
+    "q": -1,
+    "moves": 2,
+    "like": false,
+    "cancelled": [
+     2,
+     0,
+     1,
+     6
+    ],
+    "release": 2,
+    "site": 0,
+    "sign": -1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 9,
+    "q": 1,
+    "moves": 18,
+    "like": false,
+    "cancelled": [
+     12,
+     17,
+     1,
+     7
+    ],
+    "release": 12,
+    "site": 17,
+    "sign": -1
+   },
+   {
+    "origin": 10,
+    "q": -1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     2,
+     11,
+     0,
+     16
+    ],
+    "release": 2,
+    "site": 11,
+    "sign": 1,
+    "changed_lists": [
+     11
+    ],
+    "other_means": {
+     "5": 0.03125,
+     "10": 0.03125,
+     "14": 0.015625,
+     "15": 0.03125,
+     "16": 0.25,
+     "19": 0.015625
+    }
+   },
+   {
+    "origin": 11,
+    "q": 1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     2,
+     16,
+     0,
+     11
+    ],
+    "release": 2,
+    "site": 16,
+    "sign": -1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 15,
+    "q": 1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     2,
+     6,
+     0,
+     0
+    ],
+    "release": 2,
+    "site": 6,
+    "sign": -1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 17,
+    "q": -1,
+    "moves": 21,
+    "like": false,
+    "cancelled": [
+     12,
+     7,
+     2,
+     17
+    ],
+    "release": 12,
+    "site": 7,
+    "sign": 1
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0,
+    -0.5,
+    -0.5,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.5,
+    0.0,
+    0.0
+   ],
+   "positive": 1,
+   "negative": 3
+  }
+ },
+ "1990004": {
+  "routes": [
+   {
+    "origin": 2,
+    "q": 1,
+    "moves": 2,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 6,
+    "q": 1,
+    "moves": 6,
+    "like": false,
+    "cancelled": [
+     3,
+     13,
+     2,
+     12
+    ],
+    "release": 3,
+    "site": 13,
+    "sign": -1
+   },
+   {
+    "origin": 8,
+    "q": 1,
+    "moves": 5,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 9,
+    "q": 1,
+    "moves": 5,
+    "like": true,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 10,
+    "q": 1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     10,
+     2,
+     15
+    ],
+    "release": 1,
+    "site": 10,
+    "sign": -1
+   },
+   {
+    "origin": 12,
+    "q": 1,
+    "moves": 0,
+    "like": true,
+    "cancelled": [
+     1,
+     12,
+     1,
+     11
+    ],
+    "release": 1,
+    "site": 12,
+    "sign": 1
+   },
+   {
+    "origin": 13,
+    "q": -1,
+    "moves": 4,
+    "like": false,
+    "cancelled": [
+     3,
+     12,
+     2,
+     13
+    ],
+    "release": 3,
+    "site": 12,
+    "sign": -1
+   },
+   {
+    "origin": 15,
+    "q": -1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     15,
+     0,
+     10
+    ],
+    "release": 1,
+    "site": 15,
+    "sign": -1
+   },
+   {
+    "origin": 16,
+    "q": -1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     1,
+     11,
+     2,
+     12
+    ],
+    "release": 1,
+    "site": 11,
+    "sign": -1,
+    "changed_lists": [
+     11
+    ],
+    "other_means": {
+     "5": -0.03125,
+     "6": -0.015625,
+     "7": -0.03125,
+     "10": -0.0625,
+     "12": -0.015625,
+     "13": -0.015625,
+     "14": -0.015625,
+     "15": -0.015625,
+     "16": -0.03125,
+     "17": -0.015625
+    }
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0,
+    -1.0,
+    0.5
+   ],
+   "positive": 1,
+   "negative": 2
+  }
+ },
+ "1990005": {
+  "routes": [
+   {
+    "origin": 2,
+    "q": -1,
+    "moves": 8,
+    "like": true,
+    "cancelled": [
+     4,
+     5,
+     0,
+     19
+    ],
+    "release": 4,
+    "site": 5,
+    "sign": -1
+   },
+   {
+    "origin": 4,
+    "q": 1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     2,
+     7,
+     1,
+     4
+    ],
+    "release": 2,
+    "site": 7,
+    "sign": -1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 8,
+    "q": -1,
+    "moves": 2,
+    "like": true,
+    "cancelled": [
+     2,
+     4,
+     1,
+     7
+    ],
+    "release": 2,
+    "site": 4,
+    "sign": -1
+   },
+   {
+    "origin": 11,
+    "q": -1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     11,
+     0,
+     12
+    ],
+    "release": 1,
+    "site": 11,
+    "sign": 1
+   },
+   {
+    "origin": 12,
+    "q": 1,
+    "moves": 0,
+    "like": false,
+    "cancelled": [
+     1,
+     12,
+     2,
+     11
+    ],
+    "release": 1,
+    "site": 12,
+    "sign": -1
+   },
+   {
+    "origin": 13,
+    "q": 1,
+    "moves": 7,
+    "like": false,
+    "cancelled": [
+     4,
+     19,
+     0,
+     5
+    ],
+    "release": 4,
+    "site": 19,
+    "sign": 1
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive": 2,
+   "negative": 0
+  }
+ },
+ "1990006": {
+  "routes": [
+   {
+    "origin": 3,
+    "q": -1,
+    "moves": 1,
+    "like": false,
+    "cancelled": [
+     2,
+     8,
+     0,
+     3
+    ],
+    "release": 2,
+    "site": 8,
+    "sign": 1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 9,
+    "q": 1,
+    "moves": 2,
+    "like": false,
+    "cancelled": [
+     2,
+     3,
+     0,
+     8
+    ],
+    "release": 2,
+    "site": 3,
+    "sign": -1,
+    "changed_lists": [],
+    "other_means": {}
+   },
+   {
+    "origin": 10,
+    "q": -1,
+    "moves": 3,
+    "like": false,
+    "cancelled": null,
+    "release": null
+   },
+   {
+    "origin": 11,
+    "q": 1,
+    "moves": 5,
+    "like": false,
+    "cancelled": [
+     3,
+     2,
+     2,
+     3
+    ],
+    "release": 3,
+    "site": 2,
+    "sign": -1
+   },
+   {
+    "origin": 16,
+    "q": -1,
+    "moves": 5,
+    "like": false,
+    "cancelled": [
+     3,
+     3,
+     2,
+     2
+    ],
+    "release": 3,
+    "site": 3,
+    "sign": 1
+   }
+  ],
+  "reset": {
+   "removed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "positive": 0,
+   "negative": 0
+  }
+ }
+}
