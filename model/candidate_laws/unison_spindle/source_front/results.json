@@ -1,0 +1,1493 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "panel_sha256": "7dea497dd6134c02e9ade40de83eec502ea4c33db2fde119a065015ca1bcc96c",
+  "starts": 128,
+  "first": "L2-5202093",
+  "last": "L2-5329093",
+  "risk": 0.0003846153846153846,
+  "selected": 10472,
+  "omitted": [],
+  "short": [],
+  "maxima": {
+    "contrast": 3.552713678800501e-15,
+    "forecasts": 8.612971447163886e-12,
+    "magnitude": 1.0658141036401503e-14
+  },
+  "tests": {
+    "ring_first": {
+      "wins": 80,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0029626033033715747,
+      "lower": 0
+    },
+    "ring_two": {
+      "wins": 97,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.0779977134665415e-09,
+      "lower": 33
+    },
+    "ring_three": {
+      "wins": 83,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0004979984371356306,
+      "lower": 0
+    },
+    "ring_four": {
+      "wins": 75,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0315043913041671,
+      "lower": 0
+    },
+    "ring_early": {
+      "wins": 60,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.7867802517779879,
+      "lower": 0
+    },
+    "ring_opening_12": {
+      "wins": 85,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.00012926329863413385,
+      "lower": 4,
+      "median_minimum": 9.034140824910512
+    },
+    "ring_opening_13": {
+      "wins": 69,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.2132197482220121,
+      "lower": 0,
+      "median_minimum": 5.552980643697497
+    },
+    "ring_opening_123": {
+      "wins": 63,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.604496275298561,
+      "lower": 0,
+      "median_minimum": 4.037546112590709
+    },
+    "ring_opening_1234": {
+      "wins": 65,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.46480695391499244,
+      "lower": 0,
+      "median_minimum": 1.4540962556103603
+    },
+    "ring_transfers_12": {
+      "wins": 128,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.938735877055719e-39,
+      "lower": 117,
+      "median_minimum": 9.487174857616601
+    },
+    "ring_transfers_13": {
+      "wins": 126,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.426514213684907e-35,
+      "lower": 110,
+      "median_minimum": 6.007891222127583
+    },
+    "ring_transfers_123": {
+      "wins": 116,
+      "ties": 0,
+      "missing": 0,
+      "tail": 7.760297741953771e-23,
+      "lower": 81,
+      "median_minimum": 4.519542316727294
+    },
+    "ring_transfers_1234": {
+      "wins": 88,
+      "ties": 0,
+      "missing": 0,
+      "tail": 1.3314978748715794e-05,
+      "lower": 11,
+      "median_minimum": 1.4779297654171195
+    },
+    "electric_first": {
+      "wins": 124,
+      "ties": 0,
+      "missing": 0,
+      "tail": 3.237791337733303e-32,
+      "lower": 103
+    },
+    "electric_two": {
+      "wins": 117,
+      "ties": 0,
+      "missing": 0,
+      "tail": 7.878396318751689e-24,
+      "lower": 83
+    },
+    "electric_three": {
+      "wins": 82,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0009312342621495225,
+      "lower": 0
+    },
+    "electric_four": {
+      "wins": 66,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.3955037247014391,
+      "lower": 0
+    },
+    "electric_early": {
+      "wins": 70,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.16546791447110692,
+      "lower": 0
+    },
+    "electric_opening_12": {
+      "wins": 107,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.2378625125006303e-15,
+      "lower": 58,
+      "median_minimum": 8.733094477050475
+    },
+    "electric_opening_13": {
+      "wins": 90,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.461423779718757e-06,
+      "lower": 16,
+      "median_minimum": 5.362128458718523
+    },
+    "electric_opening_123": {
+      "wins": 82,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0009312342621495225,
+      "lower": 0,
+      "median_minimum": 3.9185810751340697
+    },
+    "electric_opening_1234": {
+      "wins": 69,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.2132197482220121,
+      "lower": 0,
+      "median_minimum": 1.2025662977753373
+    },
+    "electric_transfers_12": {
+      "wins": 128,
+      "ties": 0,
+      "missing": 0,
+      "tail": 2.938735877055719e-39,
+      "lower": 117,
+      "median_minimum": 8.727331050965052
+    },
+    "electric_transfers_13": {
+      "wins": 123,
+      "ties": 0,
+      "missing": 0,
+      "tail": 8.098686849208071e-31,
+      "lower": 100,
+      "median_minimum": 5.64792198493268
+    },
+    "electric_transfers_123": {
+      "wins": 118,
+      "ties": 0,
+      "missing": 0,
+      "tail": 7.271572314915841e-25,
+      "lower": 86,
+      "median_minimum": 3.885007420768625
+    },
+    "electric_transfers_1234": {
+      "wins": 80,
+      "ties": 0,
+      "missing": 0,
+      "tail": 0.0029626033033715747,
+      "lower": 0,
+      "median_minimum": 1.165794958176245
+    }
+  },
+  "distance_risk": 0.0001388888888888889,
+  "local": {
+    "ring_opening_d1_k2": {
+      "wins": 105,
+      "missing": 0,
+      "ties": 0,
+      "lower": 50,
+      "separation": 0.959022803133842
+    },
+    "ring_opening_d1_k3": {
+      "wins": 79,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d1_k4": {
+      "wins": 72,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d2_k2": {
+      "wins": 74,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d2_k3": {
+      "wins": 77,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d2_k4": {
+      "wins": 62,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d3_k2": {
+      "wins": 64,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d3_k3": {
+      "wins": 59,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_opening_d3_k4": {
+      "wins": 63,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "ring_transfers_d1_k2": {
+      "wins": 128,
+      "missing": 0,
+      "ties": 0,
+      "lower": 116,
+      "separation": 3.6699011971363107
+    },
+    "ring_transfers_d1_k3": {
+      "wins": 127,
+      "missing": 0,
+      "ties": 0,
+      "lower": 112,
+      "separation": 3.2442577303712024
+    },
+    "ring_transfers_d1_k4": {
+      "wins": 126,
+      "missing": 0,
+      "ties": 0,
+      "lower": 108,
+      "separation": 2.9953087132070153
+    },
+    "ring_transfers_d2_k2": {
+      "wins": 127,
+      "missing": 0,
+      "ties": 0,
+      "lower": 112,
+      "separation": 3.2442577303712024
+    },
+    "ring_transfers_d2_k3": {
+      "wins": 124,
+      "missing": 0,
+      "ties": 0,
+      "lower": 101,
+      "separation": 2.6353159723500474
+    },
+    "ring_transfers_d2_k4": {
+      "wins": 115,
+      "missing": 0,
+      "ties": 0,
+      "lower": 76,
+      "separation": 1.6655465211502845
+    },
+    "ring_transfers_d3_k2": {
+      "wins": 121,
+      "missing": 0,
+      "ties": 0,
+      "lower": 92,
+      "separation": 2.241015642513898
+    },
+    "ring_transfers_d3_k3": {
+      "wins": 93,
+      "missing": 0,
+      "ties": 0,
+      "lower": 20,
+      "separation": 0.27929009115549924
+    },
+    "ring_transfers_d3_k4": {
+      "wins": 77,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_opening_d1_k2": {
+      "wins": 125,
+      "missing": 0,
+      "ties": 0,
+      "lower": 105,
+      "separation": 2.8001700712168875
+    },
+    "electric_opening_d1_k3": {
+      "wins": 120,
+      "missing": 0,
+      "ties": 0,
+      "lower": 89,
+      "separation": 2.130565672312551
+    },
+    "electric_opening_d1_k4": {
+      "wins": 97,
+      "missing": 0,
+      "ties": 0,
+      "lower": 30,
+      "separation": 0.4938596000868928
+    },
+    "electric_opening_d2_k2": {
+      "wins": 98,
+      "missing": 0,
+      "ties": 0,
+      "lower": 32,
+      "separation": 0.5490580877335814
+    },
+    "electric_opening_d2_k3": {
+      "wins": 72,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_opening_d2_k4": {
+      "wins": 69,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_opening_d3_k2": {
+      "wins": 72,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_opening_d3_k3": {
+      "wins": 63,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_opening_d3_k4": {
+      "wins": 60,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_transfers_d1_k2": {
+      "wins": 128,
+      "missing": 0,
+      "ties": 0,
+      "lower": 116,
+      "separation": 3.6699011971363107
+    },
+    "electric_transfers_d1_k3": {
+      "wins": 128,
+      "missing": 0,
+      "ties": 0,
+      "lower": 116,
+      "separation": 3.6699011971363107
+    },
+    "electric_transfers_d1_k4": {
+      "wins": 128,
+      "missing": 0,
+      "ties": 0,
+      "lower": 116,
+      "separation": 3.6699011971363107
+    },
+    "electric_transfers_d2_k2": {
+      "wins": 127,
+      "missing": 0,
+      "ties": 0,
+      "lower": 112,
+      "separation": 3.2442577303712024
+    },
+    "electric_transfers_d2_k3": {
+      "wins": 111,
+      "missing": 0,
+      "ties": 0,
+      "lower": 65,
+      "separation": 1.3585206116416595
+    },
+    "electric_transfers_d2_k4": {
+      "wins": 90,
+      "missing": 0,
+      "ties": 0,
+      "lower": 13,
+      "separation": 0.12374429125361515
+    },
+    "electric_transfers_d3_k2": {
+      "wins": 114,
+      "missing": 0,
+      "ties": 0,
+      "lower": 73,
+      "separation": 1.5846961119889982
+    },
+    "electric_transfers_d3_k3": {
+      "wins": 84,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    },
+    "electric_transfers_d3_k4": {
+      "wins": 68,
+      "missing": 0,
+      "ties": 0,
+      "lower": 0,
+      "separation": 0.0
+    }
+  },
+  "timing": {
+    "tail": 4.464285714285714e-05,
+    "cutoff": 3.9180026787853977,
+    "intervals": {
+      "ring_1": {
+        "1": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 0.7351491672299421,
+          "forecast": 11.136517351077986,
+          "projected": 13.884879030092092,
+          "lower": 4.287771656210246,
+          "upper": 23.481986403973938,
+          "disclosed": 11.136517351077984
+        },
+        "2": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 0.9999999999999946,
+          "forecast": 28.52653323356788,
+          "projected": 28.268718263626667,
+          "lower": 18.67161088974482,
+          "upper": 37.865825637508514,
+          "disclosed": 28.16543359052789
+        },
+        "3": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 38.387355962942195,
+          "projected": 38.32203374567441,
+          "lower": 28.724926371792563,
+          "upper": 47.91914111955626,
+          "disclosed": 36.244415826666355
+        },
+        "4": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 43.44506193583168,
+          "projected": 31.231962251802244,
+          "lower": 21.634854877920397,
+          "upper": 40.82906962568409,
+          "disclosed": 35.812201825036546
+        },
+        "5": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 52.88506382829372,
+          "projected": 36.626664623774815,
+          "lower": 27.029557249892967,
+          "upper": 46.22377199765666,
+          "disclosed": 37.56112209962774
+        },
+        "6": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 63.31864967894051,
+          "projected": 39.47340249787429,
+          "lower": 29.876295123992442,
+          "upper": 49.07050987175614,
+          "disclosed": 39.98326528875511
+        },
+        "7": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 69.18524716997204,
+          "projected": 37.96895892625579,
+          "lower": 28.37185155237394,
+          "upper": 47.566066300137635,
+          "disclosed": 37.293768729643894
+        },
+        "8": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 73.16564447264605,
+          "projected": 36.97035479152794,
+          "lower": 27.37324741764609,
+          "upper": 46.567462165409786,
+          "disclosed": 35.68336885759798
+        },
+        "9": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 77.37372300682722,
+          "projected": 32.08646121714855,
+          "lower": 22.489353843266706,
+          "upper": 41.6835685910304,
+          "disclosed": 34.393865118707005
+        },
+        "10": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 80.37463241615417,
+          "projected": 29.22503495324023,
+          "lower": 19.627927579358385,
+          "upper": 38.82214232712207,
+          "disclosed": 31.01046475056273
+        },
+        "11": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 81.95268212498291,
+          "projected": 26.71065646818613,
+          "lower": 17.113549094304283,
+          "upper": 36.30776384206798,
+          "disclosed": 27.598182885664265
+        },
+        "12": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 83.63854365919684,
+          "projected": 25.37688515242396,
+          "lower": 15.779777778542114,
+          "upper": 34.97399252630581,
+          "disclosed": 23.962527079395173
+        },
+        "13": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 83.8624753998479,
+          "projected": 20.39360901827377,
+          "lower": 10.796501644391926,
+          "upper": 29.99071639215562,
+          "disclosed": 19.858723718330275
+        },
+        "14": {
+          "starts": 128,
+          "readings": 10832,
+          "best_power": 1.0,
+          "forecast": 84.06495458590403,
+          "projected": 14.539528553672888,
+          "lower": 4.942421179791042,
+          "upper": 24.136635927554735,
+          "disclosed": 17.150767274587995
+        }
+      },
+      "ring_2": {
+        "2": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 0.00043565598077347173,
+          "forecast": 1.4425430215856478,
+          "projected": 6.7804835787860975,
+          "lower": -2.8166237950957482,
+          "upper": 16.377590952667944,
+          "disclosed": 1.4259684060330788
+        },
+        "3": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 0.06583239364618135,
+          "forecast": 5.937678069794442,
+          "projected": 4.1719852496887775,
+          "lower": -5.425122124193068,
+          "upper": 13.769092623570623,
+          "disclosed": 5.665756924368939
+        },
+        "4": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 0.907285735343573,
+          "forecast": 12.968620038370906,
+          "projected": 10.01590407559543,
+          "lower": 0.41879670171358363,
+          "upper": 19.613011449477277,
+          "disclosed": 11.493368149423425
+        },
+        "5": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 0.9999988238374583,
+          "forecast": 21.268510229813746,
+          "projected": 14.068727643651428,
+          "lower": 4.471620269769582,
+          "upper": 23.665835017533276,
+          "disclosed": 15.650585373741826
+        },
+        "6": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 0.9999999999999999,
+          "forecast": 29.348650955716636,
+          "projected": 17.308886852069065,
+          "lower": 7.7117794781872195,
+          "upper": 26.905994225950913,
+          "disclosed": 16.589913955769365
+        },
+        "7": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 37.14070692171015,
+          "projected": 13.238951717926911,
+          "lower": 3.641844344045065,
+          "upper": 22.836059091808757,
+          "disclosed": 14.313782991536959
+        },
+        "8": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 44.34848576002399,
+          "projected": 12.010122988528845,
+          "lower": 2.4130156146469997,
+          "upper": 21.60723036241069,
+          "disclosed": 13.874863740458029
+        },
+        "9": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 50.65495165200879,
+          "projected": 13.587283231048543,
+          "lower": 3.9901758571666974,
+          "upper": 23.18439060493039,
+          "disclosed": 15.26105155966331
+        },
+        "10": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 56.344774849452506,
+          "projected": 15.48599457725949,
+          "lower": 5.888887203377644,
+          "upper": 25.083101951141337,
+          "disclosed": 14.90073990185102
+        },
+        "11": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 60.71384961315322,
+          "projected": 10.511184889575278,
+          "lower": 0.9140775156934318,
+          "upper": 20.108292263457123,
+          "disclosed": 13.004577065665757
+        },
+        "12": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 64.80511413532503,
+          "projected": 6.861201623529225,
+          "lower": -2.7359057503526207,
+          "upper": 16.45830899741107,
+          "disclosed": 13.301920933464618
+        },
+        "13": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 68.4741659281847,
+          "projected": 13.824549025561096,
+          "lower": 4.22744165167925,
+          "upper": 23.42165639944294,
+          "disclosed": 11.486421498793469
+        },
+        "14": {
+          "starts": 128,
+          "readings": 10300,
+          "best_power": 1.0,
+          "forecast": 70.94756454429462,
+          "projected": 10.376654575390962,
+          "lower": 0.779547201509116,
+          "upper": 19.973761949272806,
+          "disclosed": 11.03861215910002
+        }
+      },
+      "ring_3": {
+        "3": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 6.408535942108759e-05,
+          "forecast": 0.2176096907733623,
+          "projected": 3.358844404102336,
+          "lower": -6.23826296977951,
+          "upper": 12.955951777984183,
+          "disclosed": 0.20618441726888712
+        },
+        "4": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.00026598368994755175,
+          "forecast": 1.1246123615458439,
+          "projected": -0.05412201111914934,
+          "lower": -9.651229385000995,
+          "upper": 9.542985362762696,
+          "disclosed": 1.0082648390651063
+        },
+        "5": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.004040169735567621,
+          "forecast": 3.186621664569684,
+          "projected": 3.5138397037320486,
+          "lower": -6.083267670149797,
+          "upper": 13.110947077613893,
+          "disclosed": 2.560779851294652
+        },
+        "6": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.10767754550925945,
+          "forecast": 6.78951553183288,
+          "projected": 0.8149206099102025,
+          "lower": -8.782186763971643,
+          "upper": 10.412027983792049,
+          "disclosed": 4.602952714874897
+        },
+        "7": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.7610765836633354,
+          "forecast": 11.739393015673508,
+          "projected": 6.155121522404935,
+          "lower": -3.441985851476911,
+          "upper": 15.75222889628678,
+          "disclosed": 6.371276891271471
+        },
+        "8": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.9994647961190938,
+          "forecast": 17.74179307777761,
+          "projected": 10.682184445223864,
+          "lower": 1.0850770713420186,
+          "upper": 20.27929181910571,
+          "disclosed": 6.7432269307243065
+        },
+        "9": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.9999999993778251,
+          "forecast": 24.70246848863872,
+          "projected": 6.0912592884559755,
+          "lower": -3.5058480854258702,
+          "upper": 15.68836666233782,
+          "disclosed": 5.63343239376282
+        },
+        "10": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 31.65552922008977,
+          "projected": 7.916465381724276,
+          "lower": -1.68064199215757,
+          "upper": 17.51357275560612,
+          "disclosed": 5.168785108873345
+        },
+        "11": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 37.9100391366693,
+          "projected": 2.5144901786705636,
+          "lower": -7.082617195211283,
+          "upper": 12.111597552552409,
+          "disclosed": 5.360499535149038
+        },
+        "12": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 43.0177938264066,
+          "projected": 1.5204752488862374,
+          "lower": -8.076632124995609,
+          "upper": 11.117582622768083,
+          "disclosed": 5.197400002241364
+        },
+        "13": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 48.358054371371445,
+          "projected": 4.618910572738769,
+          "lower": -4.978196801143077,
+          "upper": 14.216017946620614,
+          "disclosed": 5.440875674457981
+        },
+        "14": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 52.73692726934263,
+          "projected": 5.549990594464126,
+          "lower": -4.04711677941772,
+          "upper": 15.147097968345971,
+          "disclosed": 4.580808550327196
+        }
+      },
+      "ring_4": {
+        "4": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 4.696663288650842e-05,
+          "forecast": 0.03085792806176092,
+          "projected": 0.8497276495756104,
+          "lower": -8.747379724306235,
+          "upper": 10.446835023457457,
+          "disclosed": 0.027245431325907635
+        },
+        "5": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 6.139495613140668e-05,
+          "forecast": 0.19653690811702174,
+          "projected": -1.7942504753043178,
+          "lower": -11.391357849186164,
+          "upper": 7.802856898577528,
+          "disclosed": 0.15985250949640242
+        },
+        "6": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.00013821508270799198,
+          "forecast": 0.7191148862072025,
+          "projected": 7.156669493623012,
+          "lower": -2.440437880258834,
+          "upper": 16.753776867504858,
+          "disclosed": 0.5204440855496297
+        },
+        "7": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.0006980603230404118,
+          "forecast": 1.902894734998709,
+          "projected": 6.649663582146114,
+          "lower": -2.947443791735732,
+          "upper": 16.24677095602796,
+          "disclosed": 1.139411439951653
+        },
+        "8": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.0076264558918906385,
+          "forecast": 3.9615368519626872,
+          "projected": -0.688559852629139,
+          "lower": -10.285667226510984,
+          "upper": 8.908547521252707,
+          "disclosed": 1.8701153434694546
+        },
+        "9": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.10655613286367466,
+          "forecast": 6.921680026020447,
+          "projected": 3.8934157273815164,
+          "lower": -5.70369164650033,
+          "upper": 13.490523101263362,
+          "disclosed": 2.46775485030614
+        },
+        "10": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.6309769997370441,
+          "forecast": 10.643815225974938,
+          "projected": -0.8922655576484401,
+          "lower": -10.489372931530285,
+          "upper": 8.704841816233406,
+          "disclosed": 2.412586167174371
+        },
+        "11": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.9921088906765207,
+          "forecast": 15.3817599111363,
+          "projected": 3.7311247426178555,
+          "lower": -5.86598263126399,
+          "upper": 13.328232116499702,
+          "disclosed": 2.287016465686226
+        },
+        "12": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.9999996666519624,
+          "forecast": 20.678258445074448,
+          "projected": 7.094662900398586,
+          "lower": -2.5024444734832594,
+          "upper": 16.691770274280433,
+          "disclosed": 2.456411681598938
+        },
+        "13": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 0.9999999999999953,
+          "forecast": 25.991760374068352,
+          "projected": 0.653701887071744,
+          "lower": -8.943405486810102,
+          "upper": 10.25080926095359,
+          "disclosed": 2.282401133067786
+        },
+        "14": {
+          "starts": 128,
+          "readings": 10240,
+          "best_power": 1.0,
+          "forecast": 31.28731051977826,
+          "projected": 3.425370963824806,
+          "lower": -6.17173641005704,
+          "upper": 13.022478337706652,
+          "disclosed": 1.7736195554837582
+        }
+      },
+      "electric_1": {
+        "1": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 45.672241369959124,
+          "projected": 50.10736608618154,
+          "lower": 40.510258712299695,
+          "upper": 59.70447346006339,
+          "disclosed": 45.67224136995913
+        },
+        "2": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 79.87078270296688,
+          "projected": 79.40449460989878,
+          "lower": 69.80738723601694,
+          "upper": 89.00160198378062,
+          "disclosed": 79.87078270296688
+        },
+        "3": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 82.28300551306108,
+          "projected": 81.48359335688143,
+          "lower": 71.88648598299959,
+          "upper": 91.08070073076327,
+          "disclosed": 82.18509014357517
+        },
+        "4": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 70.09555738005253,
+          "projected": 69.19057580468025,
+          "lower": 59.5934684307984,
+          "upper": 78.78768317856209,
+          "disclosed": 69.32884423784645
+        },
+        "5": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 68.7147607473478,
+          "projected": 63.31015792186637,
+          "lower": 53.71305054798452,
+          "upper": 72.90726529574822,
+          "disclosed": 64.335737133301
+        },
+        "6": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 73.04797233821549,
+          "projected": 63.60100214923745,
+          "lower": 54.003894775355604,
+          "upper": 73.1981095231193,
+          "disclosed": 62.15135858034457
+        },
+        "7": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 73.23954589284122,
+          "projected": 54.77134248830913,
+          "lower": 45.17423511442728,
+          "upper": 64.36844986219097,
+          "disclosed": 54.37817866986579
+        },
+        "8": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 72.29499474997226,
+          "projected": 49.34910878680634,
+          "lower": 39.75200141292449,
+          "upper": 58.94621616068819,
+          "disclosed": 46.99944109662581
+        },
+        "9": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 71.7096997347164,
+          "projected": 43.55831053367558,
+          "lower": 33.96120315979373,
+          "upper": 53.15541790755743,
+          "disclosed": 42.30925964127053
+        },
+        "10": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 71.26141898869001,
+          "projected": 36.184523311463074,
+          "lower": 26.587415937581227,
+          "upper": 45.78163068534492,
+          "disclosed": 36.63840124850773
+        },
+        "11": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 71.27483034561257,
+          "projected": 34.29558662796137,
+          "lower": 24.698479254079523,
+          "upper": 43.89269400184322,
+          "disclosed": 32.16688629029586
+        },
+        "12": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 70.8190247433936,
+          "projected": 30.56415151549762,
+          "lower": 20.967044141615773,
+          "upper": 40.16125888937947,
+          "disclosed": 28.93014044748037
+        },
+        "13": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 69.40772431229746,
+          "projected": 25.326765421705087,
+          "lower": 15.729658047823241,
+          "upper": 34.92387279558693,
+          "disclosed": 24.468598971096103
+        },
+        "14": {
+          "starts": 128,
+          "readings": 11013,
+          "best_power": 1.0,
+          "forecast": 68.42703546747722,
+          "projected": 18.825641528358,
+          "lower": 9.228534154476153,
+          "upper": 28.422748902239846,
+          "disclosed": 20.392721988959014
+        }
+      },
+      "electric_2": {
+        "2": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 0.009758052679825217,
+          "forecast": 3.876267250555265,
+          "projected": 5.12869483989119,
+          "lower": -4.468412533990656,
+          "upper": 14.725802213773036,
+          "disclosed": 3.8762672505552653
+        },
+        "3": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 0.9163052680843492,
+          "forecast": 13.042365093547962,
+          "projected": 14.843544644261655,
+          "lower": 5.2464372703798094,
+          "upper": 24.440652018143503,
+          "disclosed": 12.93038955522498
+        },
+        "4": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 0.9999994847221505,
+          "forecast": 21.649751740923755,
+          "projected": 20.228426700629235,
+          "lower": 10.63131932674739,
+          "upper": 29.825534074511083,
+          "disclosed": 21.141433312310525
+        },
+        "5": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 0.9999999999996295,
+          "forecast": 26.804667106762867,
+          "projected": 28.308660004833264,
+          "lower": 18.711552630951417,
+          "upper": 37.90576737871511,
+          "disclosed": 25.192870917239166
+        },
+        "6": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 30.19555828679647,
+          "projected": 23.441651510989242,
+          "lower": 13.844544137107397,
+          "upper": 33.038758884871086,
+          "disclosed": 25.649908260484146
+        },
+        "7": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 35.29992913645246,
+          "projected": 23.452121905885317,
+          "lower": 13.855014532003471,
+          "upper": 33.04922927976716,
+          "disclosed": 25.887479087583355
+        },
+        "8": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 40.90272062008513,
+          "projected": 26.354268108949483,
+          "lower": 16.757160735067636,
+          "upper": 35.95137548283133,
+          "disclosed": 25.29036107177432
+        },
+        "9": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 44.35313185791537,
+          "projected": 19.48835868851005,
+          "lower": 9.891251314628205,
+          "upper": 29.085466062391895,
+          "disclosed": 22.209678449160982
+        },
+        "10": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 45.7560674670517,
+          "projected": 20.699998480215598,
+          "lower": 11.102891106333752,
+          "upper": 30.297105854097445,
+          "disclosed": 18.490007956703625
+        },
+        "11": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 46.37004037377255,
+          "projected": 14.243680575405481,
+          "lower": 4.646573201523635,
+          "upper": 23.840787949287325,
+          "disclosed": 15.870255401178087
+        },
+        "12": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 47.71070188127156,
+          "projected": 13.829589466952347,
+          "lower": 4.232482093070502,
+          "upper": 23.426696840834193,
+          "disclosed": 13.79234914975385
+        },
+        "13": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 49.22605614504467,
+          "projected": 11.084022977326633,
+          "lower": 1.4869156034447872,
+          "upper": 20.68113035120848,
+          "disclosed": 11.100671890015088
+        },
+        "14": {
+          "starts": 128,
+          "readings": 7925,
+          "best_power": 1.0,
+          "forecast": 50.09379475351393,
+          "projected": 6.722187967927015,
+          "lower": -2.874919405954831,
+          "upper": 16.31929534180886,
+          "disclosed": 9.302931541146393
+        }
+      },
+      "electric_3": {
+        "3": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.0001006222341928091,
+          "forecast": 0.4965903348390453,
+          "projected": -2.8892341728886892,
+          "lower": -12.486341546770536,
+          "upper": 6.7078732009931565,
+          "disclosed": 0.4883841312500582
+        },
+        "4": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.0011274675520547366,
+          "forecast": 2.135276611336817,
+          "projected": 4.777774332840189,
+          "lower": -4.819333041041657,
+          "upper": 14.374881706722036,
+          "disclosed": 2.0451711454173287
+        },
+        "5": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.03728781457553552,
+          "forecast": 5.2598991558516195,
+          "projected": 6.269501607908002,
+          "lower": -3.3276057659738436,
+          "upper": 15.866608981789849,
+          "disclosed": 4.767254554106293
+        },
+        "6": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.5553826860450817,
+          "forecast": 10.002017461989599,
+          "projected": 2.4182887136037463,
+          "lower": -7.1788186602780995,
+          "upper": 12.015396087485591,
+          "disclosed": 8.24490994921897
+        },
+        "7": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.990628834772804,
+          "forecast": 15.195171697429087,
+          "projected": 14.243748820182926,
+          "lower": 4.64664144630108,
+          "upper": 23.84085619406477,
+          "disclosed": 11.306575821399296
+        },
+        "8": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.9999943528048144,
+          "forecast": 20.040304217603428,
+          "projected": 13.778002566177642,
+          "lower": 4.180895192295797,
+          "upper": 23.375109940059488,
+          "disclosed": 12.020149228624467
+        },
+        "9": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.9999999996242397,
+          "forecast": 24.29171960034138,
+          "projected": 9.995638973877801,
+          "lower": 0.39853159999595533,
+          "upper": 19.592746347759647,
+          "disclosed": 10.308944888948341
+        },
+        "10": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 0.9999999999999989,
+          "forecast": 28.138886218753957,
+          "projected": 11.729766483931636,
+          "lower": 2.13265911004979,
+          "upper": 21.32687385781348,
+          "disclosed": 8.720495288138418
+        },
+        "11": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 1.0,
+          "forecast": 31.87479448764517,
+          "projected": 9.751704749894243,
+          "lower": 0.1545973760123971,
+          "upper": 19.34881212377609,
+          "disclosed": 8.72781927852297
+        },
+        "12": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 1.0,
+          "forecast": 35.01057187410287,
+          "projected": 8.461635213460958,
+          "lower": -1.1354721604208873,
+          "upper": 18.058742587342806,
+          "disclosed": 8.65387927351325
+        },
+        "13": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 1.0,
+          "forecast": 37.482847602101245,
+          "projected": 9.38618845941477,
+          "lower": -0.21091891446707578,
+          "upper": 18.983295833296616,
+          "disclosed": 7.862680957069251
+        },
+        "14": {
+          "starts": 128,
+          "readings": 7710,
+          "best_power": 1.0,
+          "forecast": 39.39733012070959,
+          "projected": 8.672913587089605,
+          "lower": -0.924193786792241,
+          "upper": 18.27002096097145,
+          "disclosed": 6.7828664368025136
+        }
+      },
+      "electric_4": {
+        "4": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 4.977099466593465e-05,
+          "forecast": 0.06526372190313712,
+          "projected": 0.7166190164230242,
+          "lower": -8.880488357458821,
+          "upper": 10.31372639030487,
+          "disclosed": 0.061308184093011565
+        },
+        "5": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 8.285712945004272e-05,
+          "forecast": 0.37106108745570054,
+          "projected": -4.18149400114269,
+          "lower": -13.778601375024536,
+          "upper": 5.4156133727391556,
+          "disclosed": 0.33728129913208654
+        },
+        "6": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.00031068999006953927,
+          "forecast": 1.234109617691449,
+          "projected": 2.3228775749199118,
+          "lower": -7.274229798961934,
+          "upper": 11.919984948801758,
+          "disclosed": 1.0494021189614073
+        },
+        "7": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.0027943044743223826,
+          "forecast": 2.9243412398629656,
+          "projected": 2.5415462421902655,
+          "lower": -7.05556113169158,
+          "upper": 12.138653616072112,
+          "disclosed": 2.1618636021433244
+        },
+        "8": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.03191516204579373,
+          "forecast": 5.333565331655799,
+          "projected": 4.838325282347365,
+          "lower": -4.7587820915344805,
+          "upper": 14.43543265622921,
+          "disclosed": 3.4915540093211317
+        },
+        "9": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.2474154461243946,
+          "forecast": 8.264248341477519,
+          "projected": 1.6426473845661165,
+          "lower": -7.95445998931573,
+          "upper": 11.239754758447962,
+          "disclosed": 4.569411936543391
+        },
+        "10": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.7756426739667127,
+          "forecast": 11.52394717361107,
+          "projected": 4.053898865980738,
+          "lower": -5.543208507901108,
+          "upper": 13.651006239862584,
+          "disclosed": 4.509228948628522
+        },
+        "11": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.9902553095900843,
+          "forecast": 14.889255116528552,
+          "projected": 2.786129391911146,
+          "lower": -6.8109779819707,
+          "upper": 12.383236765792992,
+          "disclosed": 4.007398994403599
+        },
+        "12": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.9999761206101208,
+          "forecast": 18.516484235993648,
+          "projected": 2.135066692070201,
+          "lower": -7.462040681811645,
+          "upper": 11.732174065952046,
+          "disclosed": 3.894915146167952
+        },
+        "13": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.9999999974746496,
+          "forecast": 22.71608820579765,
+          "projected": 0.8492116591522433,
+          "lower": -8.747895714729603,
+          "upper": 10.446319033034088,
+          "disclosed": 3.463005964128948
+        },
+        "14": {
+          "starts": 128,
+          "readings": 7680,
+          "best_power": 0.9999999999999677,
+          "forecast": 26.509691108181435,
+          "projected": 3.6090943044728703,
+          "lower": -5.988013069408975,
+          "upper": 13.206201678354716,
+          "disclosed": 3.1251416377889076
+        }
+      }
+    }
+  }
+}

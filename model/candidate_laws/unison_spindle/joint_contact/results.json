@@ -1,0 +1,706 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "calibration_sha256": "d0a48ef63ed2ce49d41f311232a2b9c1ce58aed65ebd75d464e6ebb0d2ea2ff6",
+  "arms": [
+    "joint",
+    "spindle",
+    "loom"
+  ],
+  "risk": 1e-05,
+  "one_sided": 2.3992629560940406,
+  "two_sided": 2.470432416150073,
+  "levels": {
+    "1": {
+      "receivers": [
+        0,
+        79
+      ],
+      "runs": 48,
+      "writes": 1163,
+      "signs": 13440,
+      "discrepancy": 2.4647839325098175e-11,
+      "split_alternative": {
+        "openings": 75840,
+        "port_bound": 6,
+        "extra_turns": 701408733,
+        "tv_numerator": 45048960,
+        "tv_denominator": 58918333572
+      },
+      "manifests_sha256": "729b8d9c0030af8ae45247af7331d213e78a0b1af6ca8c736d2cab7de72e4cbd",
+      "all": {
+        "n": 7454,
+        "commuting": 2480,
+        "tests": {
+          "split": {
+            "bound": 5.673639047264279e-06,
+            "margin": [
+              1.3627935283812131,
+              0.18558592284757833,
+              -0.35625217614903737
+            ]
+          },
+          "after": {
+            "bound": 5.856297831951005e-06,
+            "margin": [
+              0.8400035978049831,
+              2.665134973645962,
+              0.20997588228326353
+            ]
+          },
+          "fast": {
+            "bound": 1.5129646169368753,
+            "margin": [
+              3.151466231646234,
+              2.8831974233086104,
+              3.1039989238879526
+            ]
+          }
+        },
+        "depth": [
+          [
+            4,
+            11,
+            51
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            8,
+            8,
+            11
+          ],
+          [
+            15,
+            14,
+            20
+          ],
+          [
+            29,
+            27,
+            37
+          ],
+          [
+            57,
+            52,
+            73
+          ]
+        ],
+        "answers": {
+          "joint": {
+            "positive": 2051,
+            "forecast": 2048.86449507136,
+            "forecasts": [
+              0.024726022865608276,
+              0.10845147089551727,
+              0.2788356430597283
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                -0.0625,
+                0.828125
+              ]
+            ]
+          },
+          "spindle": {
+            "positive": 2115,
+            "forecast": 2058.064599799166,
+            "forecasts": [
+              0.6594501898524607,
+              0.48120317884173425,
+              0.11546693197640844
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                0.140625,
+                0.953125
+              ]
+            ]
+          },
+          "loom": {
+            "positive": 2286,
+            "forecast": 2278.495537328976,
+            "forecasts": [
+              0.08691240504199452,
+              0.46459487646608233,
+              0.22138321670721814
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                -0.625,
+                0.515625
+              ]
+            ]
+          }
+        },
+        "resolves": false,
+        "independent": [
+          {
+            "rate": 64.0,
+            "informative": 163,
+            "log_evidence": [
+              6.926751266524029,
+              2.1392562360302136,
+              0.36193209560565975
+            ],
+            "excludes": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "rate": 25.132741228718345,
+            "informative": 158,
+            "log_evidence": [
+              6.610753222150116,
+              1.943292063784277,
+              0.1502285690697427
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "rate": 12.566370614359172,
+            "informative": 148,
+            "log_evidence": [
+              6.124635968643172,
+              1.6365563472084013,
+              -0.14236635558446764
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "rate": 6.283185307179586,
+            "informative": 121,
+            "log_evidence": [
+              4.923282110124553,
+              1.023832241658809,
+              -0.7772670475376806
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "rate": 3.141592653589793,
+            "informative": 86,
+            "log_evidence": [
+              2.7699971617246923,
+              -0.037807945415607946,
+              -1.4255034188918874
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          }
+        ]
+      }
+    },
+    "2": {
+      "receivers": [
+        0,
+        319
+      ],
+      "runs": 96,
+      "writes": 9167,
+      "signs": 174702,
+      "discrepancy": 4.6445491896918156e-10,
+      "split_alternative": {
+        "openings": 1274880,
+        "port_bound": 6,
+        "extra_turns": 12586269025,
+        "tv_numerator": 757278720,
+        "tv_denominator": 1057246598100
+      },
+      "manifests_sha256": "389b1662190d7c01f6c376454867fffaa640f4b299f43cf79a27330261d97cd2",
+      "all": {
+        "n": 90501,
+        "commuting": 29699,
+        "tests": {
+          "split": {
+            "bound": 1.9177674490501774e-05,
+            "margin": [
+              4.514945174292744,
+              -0.8678964470767631,
+              0.1412080042756097
+            ]
+          },
+          "after": {
+            "bound": 1.9725499313267285e-05,
+            "margin": [
+              4.543726651739834,
+              8.10877177090656,
+              -0.31658165907179286
+            ]
+          },
+          "fast": {
+            "bound": 5.188215508715673,
+            "margin": [
+              10.620836773925369,
+              9.441910267303705,
+              9.576309658212686
+            ]
+          }
+        },
+        "depth": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            5,
+            5,
+            11
+          ],
+          [
+            9,
+            9,
+            22
+          ],
+          [
+            16,
+            16,
+            43
+          ]
+        ],
+        "answers": {
+          "joint": {
+            "positive": 23883,
+            "forecast": 23650.448843731632,
+            "forecasts": [
+              0.7729918457813781,
+              0.14215824143534878,
+              0.0036863786487483187
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                0.421875,
+                0.671875
+              ]
+            ]
+          },
+          "spindle": {
+            "positive": 23692,
+            "forecast": 23754.136383139623,
+            "forecasts": [
+              0.20651710191788739,
+              0.1980668407695878,
+              0.8136027500209835
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                0.359375,
+                0.609375
+              ]
+            ]
+          },
+          "loom": {
+            "positive": 25387,
+            "forecast": 25464.239232994252,
+            "forecasts": [
+              0.2567203961859531,
+              0.8107242928336722,
+              0.20974915840698624
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                -0.171875,
+                0.5
+              ]
+            ]
+          }
+        },
+        "resolves": true,
+        "independent": [
+          {
+            "rate": 64.0,
+            "informative": 2037,
+            "log_evidence": [
+              22.929550995288082,
+              16.593029262504274,
+              -3.553665690051133
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 25.132741228718345,
+            "informative": 1956,
+            "log_evidence": [
+              21.39138500719372,
+              15.254188783154063,
+              -3.9023230406372704
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 12.566370614359172,
+            "informative": 1836,
+            "log_evidence": [
+              18.33027144226037,
+              13.265360708543426,
+              -4.150692695928029
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 6.283185307179586,
+            "informative": 1596,
+            "log_evidence": [
+              12.568318630874728,
+              10.274121484241988,
+              -4.352834577644842
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 3.141592653589793,
+            "informative": 1104,
+            "log_evidence": [
+              3.5326285204404257,
+              3.7085046693495514,
+              -4.218454239155193
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          }
+        ],
+        "window": {
+          "cutoff": 7.600902459542082,
+          "slow": 0.0625,
+          "ratio": {
+            "informative": 1386,
+            "joint": {
+              "log_evidence": 10.232422594780576,
+              "signs": 8,
+              "sources": 5,
+              "settlements": 2
+            },
+            "spindle": {
+              "log_evidence": 7.079815562850037,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "loom": {
+              "log_evidence": -8.616082675035466,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            }
+          },
+          "free": {
+            "informative": 421,
+            "joint": {
+              "log_evidence": 1.5810006978943878,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "spindle": {
+              "log_evidence": -0.7697183817915171,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "loom": {
+              "log_evidence": -3.054337074795944,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            }
+          }
+        }
+      },
+      "moving": {
+        "n": 54957,
+        "commuting": 18113,
+        "tests": {
+          "split": {
+            "bound": 1.4670696432935193e-05,
+            "margin": [
+              3.8393032454494844,
+              -0.6762809088546835,
+              -0.03713060572671554
+            ]
+          },
+          "after": {
+            "bound": 1.5147295133060498e-05,
+            "margin": [
+              2.8004988759942306,
+              6.330366841878082,
+              -0.14756048343494574
+            ]
+          },
+          "fast": {
+            "bound": 4.059559475761726,
+            "margin": [
+              8.42891590849479,
+              6.9342226451506574,
+              7.472260648586041
+            ]
+          }
+        },
+        "depth": [
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            10,
+            11,
+            23
+          ],
+          [
+            20,
+            20,
+            45
+          ]
+        ],
+        "answers": {
+          "joint": {
+            "positive": 14075,
+            "forecast": 13962.625919241429,
+            "forecasts": [
+              0.4793286671780107,
+              0.15586104339838563,
+              0.46391150207986603
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                0.375,
+                0.6875
+              ]
+            ]
+          },
+          "spindle": {
+            "positive": 13996,
+            "forecast": 14013.771052674165,
+            "forecasts": [
+              0.07578221921778756,
+              0.5679219819386162,
+              0.6539723915674915
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                0.328125,
+                0.640625
+              ]
+            ]
+          },
+          "loom": {
+            "positive": 14901,
+            "forecast": 14904.092085827873,
+            "forecasts": [
+              0.01316641240385052,
+              0.3486415450994666,
+              0.005283989478721625
+            ],
+            "compatible": true,
+            "outside": false,
+            "inside": [
+              [
+                -0.203125,
+                0.5
+              ]
+            ]
+          }
+        },
+        "resolves": true,
+        "independent": [
+          {
+            "rate": 64.0,
+            "informative": 1227,
+            "log_evidence": [
+              15.236841352240873,
+              10.915212279215979,
+              1.0581916315893523
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 25.132741228718345,
+            "informative": 1180,
+            "log_evidence": [
+              13.80022380044835,
+              10.47511068168484,
+              0.6063807652207345
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 12.566370614359172,
+            "informative": 1102,
+            "log_evidence": [
+              11.558249052191087,
+              9.827148894318555,
+              -0.051297639148543794
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 6.283185307179586,
+            "informative": 955,
+            "log_evidence": [
+              7.687691933236181,
+              8.793804721758477,
+              -1.1894948864751456
+            ],
+            "excludes": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "rate": 3.141592653589793,
+            "informative": 663,
+            "log_evidence": [
+              2.401657520895114,
+              4.524850092421943,
+              -1.855072118723001
+            ],
+            "excludes": [
+              false,
+              false,
+              false
+            ]
+          }
+        ],
+        "window": {
+          "cutoff": 7.600902459542082,
+          "slow": 0.0625,
+          "ratio": {
+            "informative": 832,
+            "joint": {
+              "log_evidence": 7.472940872228689,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "spindle": {
+              "log_evidence": 5.31568938539113,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "loom": {
+              "log_evidence": -2.6569396315482554,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            }
+          },
+          "free": {
+            "informative": 241,
+            "joint": {
+              "log_evidence": 1.5679539333901666,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "spindle": {
+              "log_evidence": -0.5847271516111475,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            },
+            "loom": {
+              "log_evidence": -1.2785252147585604,
+              "signs": 0,
+              "sources": 0,
+              "settlements": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

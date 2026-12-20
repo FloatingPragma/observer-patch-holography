@@ -1,5 +1,57 @@
 # Unison Spindle
 
+**Can home 319 measure its distance to home 0?** We fitted the
+other fourteen pairs among six homes and withheld the return at
+both ends. One sphere gives evidence of a response through the
+partner under the calibrated interaction. Once the signal strength
+is free, each of the eight held timing records permits every
+centroid in the 32-write window. The [six-station experiment](SIX.md)
+leaves a curved surface and three spatial coordinates compatible.
+
+**Can a hand rule out missed turns?** On a [separate
+instrument](joint_contact/README.md) the turn and first
+port pulse act together. On 90,501 Level 2 signs the
+common triplet angle lies between 0.421875 and 0.671875
+radians under that calibration. A [field reading](joint_contact/FIELD.md)
+predicts 0.50423 radians. A constant rate also fits.
+A finer sequence of alternating operations can hide
+extra turns even through the private seals. The result
+leaves the winding of the ordinary Spindle hand open.
+The final law has not been found.
+
+**Can the observers time each leg of a return?** In [96
+repetitions of two returns](ordered_clock/README.md), receivers
+0 and 319 place complete hand readings on all four Spindle
+legs. Each requires motion. Only one complete hand reading
+falls within the leg from B37 to A41. Splitting that leg at
+B38 leaves neither part with a complete reading. The sum of
+complete hand signals cannot assign a time to every meeting.
+A [second analyser](ordered_clock/DETECTOR.md) can distinguish
+motion up to that contact from motion confined to its far
+side. In the other readings a single turn per hand fails
+even with a free choice of when and how far to turn.
+
+**Can receivers recognise a launch from the first report?**
+In [128 paired experiments](source_front/README.md) at Level 2,
+electric readings at least two steps away identify the hidden
+orientation in 117 ordinary settlements. Comparing the two
+launches across the panel resolves a response at three steps.
+Even detectors at the same distance need several time profiles.
+The first-report forecast overstates later amplitudes.
+
+**Can the receivers identify a changed source after its loads
+rejoin?** In [76 new experiments](balanced_source/README.md)
+the outside loop readings resolve the changed pair in 72 cases.
+Hand signs also carry the change through crossings. A [separate
+test](balanced_source/METHOD.md) on 1,259,375 one-turn readings
+excludes both electrical clock conversions on Spindle even
+with a different calibration at every sending home.
+
+**Can a statistical survey check the entropy reading?** The
+[two components of one loop](independent_rim/README.md)
+give separate detector noise for a statistical radius and
+an entropy reader. The comparison leaves proper volume open.
+
 **Can two partners time the same meeting?** On [96 new paired
 settlements](contact_phase/README.md) a clock that places shared
 meetings across a whole period fails on Spindle. With the tested
@@ -52,14 +104,6 @@ radians of extra motion during the longer trip, allowing the
 rate to vary. The analogue meters respond earlier. A shared
 corner limits the inference about propagation. The measurements
 leave the conversion to proper time open.
-
-**Can home 319 measure its distance to home 0?** We fitted the
-other fourteen pairs among six homes and withheld the return at
-both ends. One sphere gives evidence of a response through the
-partner under the calibrated interaction. Once the signal strength
-is free, each of the eight held timing records permits every
-centroid in the 32-write window. The [six-station experiment](SIX.md)
-leaves a curved surface and three spatial coordinates compatible.
 
 **Which readings admit a 2+1D continuum description?** A driven
 Klein–Gordon field predicts 24,888 projected electric and loop
