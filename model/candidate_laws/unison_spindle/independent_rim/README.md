@@ -128,7 +128,7 @@ $$
 
 If the peak exceeded one it would exceed one on an interval.
 Thus $d\le9/2$ and $D_2\ge9$. Our split attains both bounds.
-The [Lean algebra](Split.lean) checks the variance trade and
+The [Lean algebra](RimNoise.lean) checks the variance trade and
 the last implication. The transform argument uses a continuum
 of specified settings. A finite list of settings alone need
 not identify this reader.
@@ -231,5 +231,5 @@ python -B -m "$p.study" temp/rims --out temp/measurements.json
 python -B -m "$p.opening" temp/contacts temp/relays temp/shared temp/meetings temp/rims --workers 4 --out temp/opening.json
 python -B -m "$p.audit" temp/rims --out temp/controls.json
 python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/unison_spindle/independent_rim
-lean model/candidate_laws/unison_spindle/independent_rim/Split.lean
+lean model/candidate_laws/unison_spindle/independent_rim/RimNoise.lean
 ~~~
