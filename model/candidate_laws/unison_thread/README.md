@@ -15,6 +15,14 @@ late times. Reliable calibration across openings remains open.
 
 ## Can appointments tell an observer the shape of spacetime?
 
+On each of two settlements [a finite 3+1 chart](seat_dimension/SIGNED.md)
+fits a selected panel of sharp readings, one moving route
+and every active tick of observer 0. The panel needs three
+spatial coordinates. Adding more sharp readings reveals a
+limit. Seven sources and 64 queries on each sphere rule out
+the same exact identification of contact paths with causal
+access, even allowing all the coordinates to change.
+
 On each of two 1,280-home spheres, [six closing records](seat_dimension/README.md)
 show all 64 patterns of contact with other closes. This rules
 out exact flat 3+1 light cones for that order, with any choice

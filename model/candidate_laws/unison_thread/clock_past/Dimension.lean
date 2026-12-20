@@ -121,6 +121,64 @@ theorem obstruction {R : E → E → Prop} {source : Fin (d + 3) → E}
   rw [Fintype.card_fin] at h
   omega
 
+/-- One of each pair of complementary masks suffices after adding one
+coordinate to the lift. This uses no values of any recorded hand sign. -/
+def HalfPattern (x : I → Event d) : Prop :=
+  ∀ s : Set I, ∃ p : Event d,
+    (∀ i, i ∈ s ↔ 0 ≤ interval (x i) p) ∨
+    (∀ i, i ∉ s ↔ 0 ≤ interval (x i) p)
+
+def squareLift (p : Event d) : (ℝ × Event d) × ℝ :=
+  (lift p, interval p 0)
+
+private theorem support_zero (w f : I → ℝ)
+    (hw : ∑ i, w i = 0) (hf : ∑ i, w i * f i = 0)
+    (yes : ∀ i, 0 < w i → 0 ≤ f i)
+    (no : ∀ i, w i < 0 → f i < 0) : ∀ i, w i = 0 := by
+  have h (i : I) (_ : i ∈ univ) : 0 ≤ w i * f i := by
+    rcases lt_trichotomy (w i) 0 with hi | hi | hi
+    · exact (mul_pos_of_neg_of_neg hi (no i hi)).le
+    · simp [hi]
+    · exact mul_nonneg hi.le (yes i hi)
+  have pos (i : I) (_ : i ∈ univ) : 0 ≤ w i := by
+    by_contra! hi
+    exact (mul_pos_of_neg_of_neg hi (no i hi)).ne'
+      ((sum_eq_zero_iff_of_nonneg h).mp hf i (mem_univ i))
+  exact fun i => (sum_eq_zero_iff_of_nonneg pos).mp hw i (mem_univ i)
+
+theorem half_independent {x : I → Event d} (sh : HalfPattern x) :
+    LinearIndependent ℝ (fun i => squareLift (x i)) := by
+  refine Fintype.linearIndependent_iff.mpr fun w dep k => ?_
+  have aff : ∑ i, w i • lift (x i) = 0 := by
+    simpa [squareLift, Prod.fst_sum] using congrArg Prod.fst dep
+  have hw : ∑ i, w i = 0 := by
+    simpa [lift, Prod.fst_sum] using congrArg Prod.fst aff
+  obtain ⟨p,hp⟩ := sh {i | 0 ≤ w i}
+  let f (i : I) := interval (x i) p
+  have hf : ∑ i, w i * f i = 0 := by
+    unfold f
+    rw [constant x w aff p 0]
+    simpa [squareLift, Prod.snd_sum] using congrArg Prod.snd dep
+  rcases hp with same | opposite
+  · exact support_zero w f hw hf
+      (fun i hi => (same i).mp hi.le)
+      (fun i hi => lt_of_not_ge (mt (same i).mpr (not_le.mpr hi))) k
+  · have hz := support_zero (fun i => -w i) f
+      (by simp [sum_neg_distrib, hw]) (by simp [neg_mul, sum_neg_distrib, hf])
+      (fun i hi => (opposite i).mp (not_le.mpr (neg_pos.mp hi)))
+      (fun i hi => lt_of_not_ge (fun he => (opposite i).mpr he (neg_neg_iff_pos.mp hi).le)) k
+    exact neg_eq_zero.mp hz
+
+theorem half_obstruction {x : Fin (d + 4) → Event d} : ¬ HalfPattern x := by
+  intro sh
+  have h := (half_independent sh).fintype_card_le_finrank
+  simp only [Event, Module.finrank_prod, Module.finrank_self, Module.finrank_pi,
+    Fintype.card_fin] at h
+  omega
+
+assert_no_sorry half_independent
+assert_no_sorry half_obstruction
+
 assert_no_sorry constant
 assert_no_sorry independent
 assert_no_sorry order_bound

@@ -7,6 +7,12 @@ comparisons exactly. Changing clock rates or moving the observers
 cannot fix the conflict. The question is whether the chart must
 also reproduce every **absence** of a contact path.
 
+[Sharp measurements and moving clocks](SIGNED.md) show the
+boundary of the result. Smaller panels fit exactly in 3+1,
+including every central tick. Seven selected sharp readings
+per sphere with 64 sharp queries exclude the full exact
+interpretation even when every tested event has a hand sign.
+
 [Reader](read.py) · [Witnesses and counts](results.json) ·
 [Independent sweep](test_read.py) · [Finite proof](../clock_past/Dimension.lean)
 
