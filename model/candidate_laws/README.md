@@ -17,7 +17,9 @@
 | [Finite quantum memory](REQUIREMENTS.md#quantum-measurement-and-memory) | The stated memory suffices to predict future comparisons, with all additional storage and precision accounted for. |
 | [Shared causal set agreed by observers](REQUIREMENTS.md#repair-and-agreed-records) | Observers can match events and combine their witnessed dependencies into a consistent partial order. Elapsed time requires a clock. |
 
-A direct 3+1D reconstruction is sufficient if it predicts the observations. Holography is optional. Every route must still explain the measured particle spectrum, gravity, laboratory and sky observations and all 31 OpenWave readings. **No candidate has done this.**
+These are working criteria. A direct 3+1D reconstruction is sufficient if it predicts the observations. Holography is optional. Our targets include the measured particle spectrum, gravity, laboratory and sky observations and the 31 OpenWave readings. **No candidate has met all these targets.**
+
+**[Try your own law](../executable_model/RUN.md)** and tell us which observation it explains or which criterion you would change. Describe the interaction and its [memory rule](REQUIREMENTS.md#what-the-memory-rule-must-specify) separately, even if one operation does both. Pull requests are welcome.
 
 [**Smallest test for every item**](REQUIREMENTS.md) · [Start with one encounter](REQUIREMENTS.md#one-encounter) · [How to report evidence](REQUIREMENTS.md#record-one-answer)
 

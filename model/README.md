@@ -17,9 +17,17 @@ python -m model
 
 The [runner](executable_model/spindle.py) settles each sphere again and compares the integer history and the receipts at the first and last homes. Use `--full` for eight additional runs or `python -m model carrier` to check the wiring.
 
-The [default adapter](executable_model/laws.py) accepts only Unison Spindle. To compare a different rule, use its [candidate page](candidate_laws/README.md#laws-and-data) and replay instructions. Changing the default requires an adapter that runs that law and checks its own receipts.
+## Try a different law
 
-[Replay precision and clocks](REFERENCE.md#replay-precision) · [Evaluation](evaluation/README.md) · [Data](../docs/research/LSS202_DATA.md)
+```sh
+python -m model run --list
+python -m model run unison_reply --level 0 --observer 16
+python -m model run model/executable_model/example.py
+```
+
+[Copy the example and change its rule](executable_model/RUN.md). The experiment command returns the selected observer’s records as JSON. It assigns no score. The default replay remains Spindle.
+
+[Replay precision and clocks](REFERENCE.md#replay-precision) · [Data](../docs/research/LSS202_DATA.md)
 
 ## Cosmological carrier and calibrated postdictions
 

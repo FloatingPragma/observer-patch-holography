@@ -1,24 +1,19 @@
-"""Replay the Unison Spindle law, check the fixed carrier or print the level 202 vacuum values.
+"""Replay the Spindle reference, run a candidate, or inspect the carrier.
 
-The Unison family of repair laws is the leading candidate family. Unison Spindle is its reference law and Unison Loom
-its control; the two differ only in the free turn of the hand. In these laws observers reconstruct
-effective field descriptions of their own records, a three-dimensional reconstruction with gravity is shown only
-conditionally, and holographic decoding into three dimensions is work in progress. Other laws are under investigation.
-The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law
-is work in progress.
-
-    python -m model            # settle the eight stored runs of Levels 1 and 2 again and compare them with the records
-    python -m model --full     # the eight fresh Level 2 runs of the confirmation cohort as well
-    python -m model --arrays   # compare the floating-point arrays byte for byte too (they depend on the platform)
-    python -m model carrier    # the checks of the fixed carrier
-    python -m model cosmology  # the level 202 vacuum values, with the screen read as a late observer's horizon
+    python -m model                 replay eight reference runs
+    python -m model --full          include the confirmation cohort
+    python -m model --arrays        also compare platform-dependent array bytes
+    python -m model run --list      show candidates with a small-sphere runner
+    python -m model run --help      run a named law or trusted Python file
+    python -m model carrier         check the fixed carrier
+    python -m model cosmology       print the separate Level 202 calculation
 """
 from __future__ import annotations
 
 import json
 import sys
 
-COMMANDS = ('carrier', 'cosmology')
+COMMANDS = ('carrier', 'cosmology', 'run')
 
 
 def main(argv=None):
@@ -29,6 +24,9 @@ def main(argv=None):
             print(__doc__)
         from .executable_model import laws
         return laws.load().run(rest)
+    if command == 'run':
+        from .executable_model import experiment
+        return experiment.run(rest)
     if rest:
         raise SystemExit(f'usage: python -m model {command}')
     if command == 'cosmology':

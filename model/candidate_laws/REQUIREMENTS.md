@@ -4,7 +4,7 @@
 
 [Candidate index](README.md) · [Three premises](../../docs/BASIS.md#the-three-premises) · [Proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) · [Reference evidence](../../README.md#the-chain-on-the-reference-law) · [Observable definitions](../../docs/INTERPRETATION_AND_TERMS.md)
 
-This is a test plan for any candidate. No row awards a grade. Each row gives the smallest experiment or finite calculation to try first. Sizes are working choices. A proof of minimal size would need a specified class of alternatives.
+These are working hypotheses for the search. Propose corrections with an observer comparison or a proof. The [runner](../executable_model/RUN.md) exports records. No row awards a grade. Each row gives the smallest experiment or finite calculation to try first. Sizes are working choices. A proof of minimal size would need a specified class of alternatives.
 
 | What one encounter should explain | First decisive question | Detailed tests |
 |---|---|---|
@@ -34,6 +34,18 @@ The [original six-law audit](EVIDENCE.md#record-audit-of-the-candidates) gives d
 | Shared causal set agreed by observers | Common · [R7–R9](#repair-and-agreed-records), [H5](#surface-records-and-three-dimensional-reconstruction) | Match three observers round one overlap cycle. A cycle in the union rejects a shared order. Preserve all undetermined event pairs. Agreement alone leaves elapsed time and curvature open. |
 
 **First direct test.** Try one complete L0 settlement with an observer A, three identifiable targets and a second observer B. Before opening B's held record, use A's calibrated signal returns and bearings to predict a target-to-target range that B can check. Reserve a later return to the same target. Compare a plane, an extra spatial direction and a static geometry with changing visibility or processing delay. Insufficient paths or precision leave the reading unresolved. H3 gives a stronger range-only check. Then test a freely moving excitation and an independently measured source on the same chart. A chart alone supplies neither particles nor gravity.
+
+## What the memory rule must specify
+
+Use **repair law** for the whole proposal. Specify the interaction and its memory rule separately so another researcher can change one and hold the other fixed. A single operation can implement both. These questions use the existing tests.
+
+| Question | Smallest check |
+|---|---|
+| What can each observer read and retain? | On one contact list the incoming reports, private memory, public outcome and next local version. Compare the two ends and check that a subsequent reset preserves the agreed record (R7, Q1). |
+| What survives a measurement? | Resolve a degenerate sharp outcome before reset. Compare two inputs with the same sign and different relative phase (Q3–Q4). |
+| Which memory can affect the next repair? | Hold the opening fixed, vary one retained report through a legal preparation and predict a second home’s next contact. Remove that report in a separate control (X1, X6, R10). |
+| How much memory and work are required? | Count quantum levels, classical storage, precision and maximum history separately. Vary an omitted register and test the next reading. Track the cost of erasure in an independent account (Q5, E2). |
+| Which writes advance a clock? | Compare an active repair with a delivery or wait. Reserve a third shared event to test the elapsed-time conversion (T1–T4). |
 
 ## How to read a result
 

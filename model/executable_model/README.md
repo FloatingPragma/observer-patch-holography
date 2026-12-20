@@ -1,5 +1,7 @@
 # The fixed carrier
 
+[Run a candidate or write your own law](RUN.md) · [Editable example](example.py)
+
 The fixed cell and the spheres of the executable model. [Model authors and audit](../README.md#executable-model-authors)
 
 | File | What it fixes |

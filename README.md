@@ -383,17 +383,22 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-We are searching for the repair law whose observers record exactly what we
-experience and measure, in the holographic space they reconstruct from their
-records. That law must produce exactly the measured particle spectrum and meet
-all 31 criteria of [OpenWave](https://github.com/openwave-labs/openwave), an
-open-source simulator that holds every model of fundamental physics to the same
-tests. The reference law is the
-[Unison Spindle law](model/candidate_laws/unison_spindle/README.md), and the
-[Unison Loom law](model/candidate_laws/unison_loom/README.md) is its control.
-Both belong to the Unison family. Other laws are under investigation. The final
-law, the one that unifies the theory and discharges all premises, has not been
-found.
+**Anyone can join the search for the repair law. We welcome pull requests that add interesting new laws.** You can start with one idea, a laptop and a sphere of 20 observers.
+
+Imagine two neighbours have three units between them. They can agree on who gets the spare. What does each remember? Can that memory change the next encounter in a way a third observer can predict? This is a small experiment anyone can try.
+
+We use **repair law** for the whole rule. Describe two parts separately. The **interaction** says what neighbours compare and exchange. The **memory rule** says what each observer can read, keep, pass on or reset, and how it affects later comparisons. One operation may do both.
+
+~~~sh
+python -m model run unison_spindle --observer 0
+python -m model run model/executable_model/example.py --observer 0
+~~~
+
+[Copy the editable example](model/executable_model/RUN.md#change-one-thing), change one part and compare what the same observer records. To [propose a law](model/executable_model/RUN.md#share-a-result), add it under [model/candidate_laws/](model/candidate_laws/README.md) with a short explanation, a command and a comparison others can reproduce. A law that isolates one effect is worth sharing. So is evidence that one of our [working criteria](model/candidate_laws/REQUIREMENTS.md) asks the wrong question.
+
+Our goal is one simple law whose observers recover a growing 3+1D world with gravity and the measured particle spectrum from their own records. They might do so directly or through holography. We also compare their predictions with the 31 [OpenWave](https://github.com/openwave-labs/openwave) readings. The runner reports observations without scoring them.
+
+[Unison Spindle](model/candidate_laws/unison_spindle/README.md) is the reference law and [Unison Loom](model/candidate_laws/unison_loom/README.md) is its control. No law has established the whole chain.
 
 ### The chain on the reference law
 
@@ -492,9 +497,7 @@ measured particles among the excitations that observers of a law reconstruct.
 
 ## Contributing
 
-The most valuable contributions are an experiment that measures one of the last
-links on a law's own records, a law that discharges more premises, a shorter
-proof, and a failure shown on the observers' records. The
+[Try your own repair law](model/executable_model/RUN.md) or check a prediction on an existing set of records. We welcome new laws, shorter proofs, independent replications and counterexamples. The
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work. Main-branch PDFs are source previews; deposited releases
 keep their original bytes.
