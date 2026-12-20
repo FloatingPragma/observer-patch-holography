@@ -24,7 +24,9 @@ keep these three preparations separate.
 the same decoder predicts the next loop and assigns probabilities
 to the first transfer. Only the larger sphere distinguishes
 joint from additive forecasts on both. The advantage for
-motion comes from vacancies.
+motion there comes from vacancies. An [independent
+repeat](STAY.md) also resolves both comparisons. Retention
+at the first destination is a much weaker test.
 
 ## 1 · One ordinary observer at a time
 

@@ -13,6 +13,10 @@ leave the movement comparison against addition open.
 · [Larger test fixed after L2](LARGER_PLAN.md) · [Result](larger.json)
 · [Second calculation](launch_check.json) · [Replay](REPLAY.md)
 
+The [separate repeat and retention test](STAY.md) adds a
+second L3 sphere and follows the load through the receiving
+home's close.
+
 ## 1 · Which histories did the observer get?
 
 Every run used [Thread](../law.py) with ordinary random

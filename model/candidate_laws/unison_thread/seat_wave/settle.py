@@ -21,6 +21,8 @@ LAUNCH = {str(i): i for i in range(1962001, 1962004)}
 MOTION = HERE / "launch_receipts.json"
 LARGER = {"1963001": 1963001}
 THREE = HERE / "larger_receipt.json"
+STAY = {"1973001": 1973001}
+HOLD = HERE / "stay_receipt.json"
 
 
 def pin():
@@ -45,6 +47,10 @@ def launch_pin():
 
 def larger_pin():
     return dict(**launch_pin(), level=3, larger=s.digest(HERE / "LARGER_PLAN.md"))
+
+
+def stay_pin():
+    return dict(**larger_pin(), stay=s.digest(HERE / "STAY_PLAN.md"))
 
 
 def larger_case(job):
@@ -86,7 +92,9 @@ def verified(path, book, identity):
 
 
 if __name__ == "__main__":
-    if "--larger" in sys.argv:
+    if "--stay" in sys.argv:
+        generate(Path(sys.argv[1]), STAY, stay_pin())
+    elif "--larger" in sys.argv:
         generate(Path(sys.argv[1]), LARGER, larger_pin())
     elif "--launch" in sys.argv:
         generate(Path(sys.argv[1]), LAUNCH, launch_pin())

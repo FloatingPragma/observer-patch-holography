@@ -1,0 +1,44 @@
+{
+  "1973001": {
+    "writes": 652,
+    "labels": 63,
+    "max_difference": 9.909886289349856e-08,
+    "stopped_difference": 1.1091043866651162e-07,
+    "loop": {
+      "log_ratio": 27705.867255283974,
+      "expected": 28200.905265554087,
+      "verdict": "full"
+    },
+    "readings": 161784,
+    "trials": 602,
+    "double": 395,
+    "miss": 74,
+    "home0": 0,
+    "motion": {
+      "additive": {
+        "log_ratio": 10.836045653620161,
+        "expected": 11.653183188994461,
+        "verdict": "full"
+      },
+      "symmetric": {
+        "log_ratio": 5.775654143759678,
+        "expected": 9.817934025488057,
+        "verdict": "unresolved"
+      },
+      "uniform": {
+        "log_ratio": 5.794824646956664,
+        "expected": 9.91406708037521,
+        "verdict": "unresolved"
+      }
+    },
+    "extra": {
+      "high": 194,
+      "low": 173,
+      "expected_high": 182.85264635060162,
+      "log_odds_bounds": [
+        -0.3173273343810716,
+        0.5712118870762521
+      ]
+    }
+  }
+}

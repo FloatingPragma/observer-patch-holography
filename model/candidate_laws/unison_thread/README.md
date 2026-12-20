@@ -15,14 +15,17 @@ late times. Reliable calibration across openings remains open.
 
 ## Can a single observer see a joint field response?
 
-On [one 1,280-home settlement](seat_wave/LAUNCH.md), the same
-field forecast beats additive responses on both withheld loop
-readings and **631 first movements including misses**. Receiver
-0 can make the comparison from other homes' reports at seal.
-Vacancies account for the movement advantage. The three new
-smaller histories leave this comparison inconclusive.
+**Yes, for the tested descriptions.** On two 1,280-home
+settlements the same forecast beats additive responses on both
+withheld loop readings and first movements, including misses.
+Receiver 0 compares other homes' reports at seal. Vacancies
+carry the movement result on the [first sphere](seat_wave/LAUNCH.md).
+Both signs contribute on the [independent repeat](seat_wave/STAY.md).
+Keeping only the first destinations that retain the load
+through close loses most of that information. Three smaller
+histories leave the movement comparison inconclusive.
 
-**Yes, for the tested descriptions.** On each of [three ordinary
+On each of [three ordinary
 starts](seat_wave/MIX.md), receiver 0 can predict loop readings
 from earlier recorded comparisons. Moving doubles and vacancies
 have to be treated together to beat the tested separate models.

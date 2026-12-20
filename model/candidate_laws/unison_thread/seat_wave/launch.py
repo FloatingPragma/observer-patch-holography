@@ -239,14 +239,21 @@ def one(h, t):
     return out
 
 
-def report(larger=False):
-    args = (
-        (settle.THREE, settle.LARGER, settle.larger_pin())
-        if larger
-        else (settle.MOTION, settle.LAUNCH, settle.launch_pin())
-    )
+def report(larger=False, repeat=False):
+    if repeat:
+        args = settle.HOLD, settle.STAY, settle.stay_pin()
+    elif larger:
+        args = settle.THREE, settle.LARGER, settle.larger_pin()
+    else:
+        args = settle.MOTION, settle.LAUNCH, settle.launch_pin()
     return {k: one(h, t) for k, h, t in settle.verified(*args)}
 
 
 if __name__ == "__main__":
-    print(json.dumps(report("--larger" in sys.argv), indent=2, allow_nan=False))
+    print(
+        json.dumps(
+            report("--larger" in sys.argv, "--repeat" in sys.argv),
+            indent=2,
+            allow_nan=False,
+        )
+    )

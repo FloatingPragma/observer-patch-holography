@@ -84,6 +84,32 @@ python -m "$p.launch_check" "$w/launch_reports.npz"
 cmp "$w/launch_reports.npz" "$d/launch_reports.npz"
 ~~~
 
+## Retention and the second larger sphere
+
+The [retention test](STAY.md) uses the four starts above and
+one fresh L3 settlement. The [compact copy](stay_reports.npz)
+has SHA-256
+`ff12d48fa43daa61bf514c17788feacb8db086cfb5496fa41dcb96bc04812b8f`.
+For each start, `_rows` gives the zero-based close, home
+and sign. The `_y` and `_stay` outcomes use neighbour
+indices 0–2 with 3 for no such destination. The `_closing`
+and `_at` arrays contain signed closing readings and slots
+at the three prospective receivers. The `_signed` arrays
+are the two forecasts. The fresh start also includes the
+measured prefix through write 97. The full checks regenerate
+complete histories including the unscored suffixes.
+
+~~~sh
+set -e
+w=$(mktemp -d)
+python -m "$p.stay" | cmp - "$d/stay.json"
+python -m "$p.coarse" | cmp - "$d/coarse.json"
+python -m "$p.settle" ../large-defect-collider --stay | cmp - "$d/stay_receipt.json"
+python -m "$p.launch" --repeat | cmp - "$d/repeat_launch.json"
+python -m "$p.stay" "$w/stay_reports.npz"
+cmp "$w/stay_reports.npz" "$d/stay_reports.npz"
+~~~
+
 ## Paired records
 
 [Impulses](impulses.npz) holds 160 compact extracts of fully
