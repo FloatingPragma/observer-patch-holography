@@ -150,11 +150,13 @@ def inspect(inbox):
 
 
 def receive(sample, arm, homes=(0, 6)):
+    return verify_delivery(sample, "unison_induction_" + arm, homes)
+
+
+def verify_delivery(sample, label, homes):
     require(bool(homes), "no receivers")
     log, tape, book = sample
-    require(
-        log["law"] == "unison_induction_" + arm and log["schedules_checked"] == 2, "archive parameters"
-    )
+    require(log["law"] == label and log["schedules_checked"] == 2, "archive parameters")
     packets = list(observer.packets(log, tape, book))
     # All deliveries contain exactly the same addressed packets. Replay
     # their common contents once, then verify each private seal.

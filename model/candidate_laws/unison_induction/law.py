@@ -13,7 +13,7 @@ from ..chime import sphere
 from ..unison import candidate, versions
 from ..unison_loom import connection as field
 from ..unison_spindle import law as spindle
-from .slot import CHARGE, Induction, trigger
+from .slot import Induction, trigger
 
 KERNEL = "5e1371f8276a9b01989c3dbc855c178da660f31d"
 
@@ -80,14 +80,18 @@ def collider(root):
 
 def settle(level, seed, arm="minus", forward=None, fixture=None):
     """Use a Collider service for release, and reversed NumPy layers for replay."""
+    return execute(Induction, level, seed, arm, forward, fixture)
+
+
+def execute(carrier, level, seed, arm, forward, fixture, coil=None):
     if fixture is not None and level != 0:
         raise ValueError("the supplied apparatus requires Level 0")
     with versions.active_reads(trigger):
-        return _run(level, seed, arm, forward, fixture)
+        return _run(carrier, level, seed, arm, forward, fixture, coil)
 
 
-def _run(level, seed, arm, forward, fixture):
-    if arm not in CHARGE:
+def _run(carrier, level, seed, arm, forward, fixture, coil):
+    if arm not in carrier.charges:
         raise ValueError("unknown arm")
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
@@ -122,10 +126,12 @@ def _run(level, seed, arm, forward, fixture):
     hand = spindle.Spindle(log, flags[0], None)
     writer = Writer(log, flags[0], None)
     mesh = field.Mesh(log)
-    matter = Induction(loads, settings, np.random.default_rng([seed, 712, 0]), arm, mesh.ends)
+    matter = carrier(loads, settings, np.random.default_rng([seed, 712, 0]), arm, mesh.ends)
     port = np.full(n, -1)
     m = len(mesh.ends)
     electric = np.zeros((m, 5, 5), complex)
+    if coil is not None:
+        coil(mesh, electric)
     transport = high = None
     reports = []
     while flags[-1] == 3:
@@ -153,10 +159,12 @@ def _run(level, seed, arm, forward, fixture):
         turns = hand.turns(lo, hi)
         if transport is None:
             transport = turns.copy()
-        matter.contact(first, idx, codes, turns, transport)
+        before = transport
         loops, grad = mesh.evaluate(transport)
         rate = field.channels(loops) + rng.normal(size=(mesh.size, 4)) / np.sqrt(field.S)
         transport, electric = mesh.step(transport, electric, gain, grad)
+        # A link update uses the opening loop and this link's gain only.
+        matter.contact(first, idx, codes, turns, before, transport)
         close = matter.meter(field.central(electric), rng.normal(size=m), field.S)
         bands = matter.close(codes)
         high = bands > 0
@@ -184,7 +192,7 @@ def _run(level, seed, arm, forward, fixture):
         schedules_checked=2,
         strict_repairs=min(opening.count(0), opening.count(2)),
         flood=flood,
-        law="unison_induction_" + arm,
+        law=carrier.law + "_" + arm,
     )
     log["last_pass_gain"] = sphere.last_pass_gain(log).tolist()
     tape = {}

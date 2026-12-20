@@ -47,6 +47,9 @@ class Induction:
     Each outstanding central flux is -1, 0 or 1. No branch cutoff.
     """
 
+    law = "unison_induction"
+    charges = CHARGE
+
     def __init__(self, opening, settings, rng, arm, edges):
         if (
             not np.isin(settings, [0, 1]).all()
@@ -58,7 +61,7 @@ class Induction:
         self.psi = {(self.origin, ()): 1.0 + 0j}
         self.rng = rng
         self.arm = arm
-        self.q = CHARGE[arm]
+        self.q = self.charges[arm]
         self.edges = edges
         self.step = phase(spindle.STEP, self.q)
 
@@ -119,9 +122,14 @@ class Induction:
         self.verify()
         return base + noise
 
-    def contact(self, layers, idx, codes, turns, transport):
+    def transfer(self, incoming, outgoing):
+        """A single exchange uses just the incoming link. No intermediate hold."""
+        return None
+
+    def contact(self, layers, idx, codes, turns, transport, after=None):
         r = phase(turns, self.q)
         u = phase(transport, self.q)
+        cross = self.transfer(u, after)
         # Each batch has disjoint endpoints. Each basis state can meet
         # at most one contact in a batch.
         for ids, ii, jj, ll, _ in layers:
@@ -135,7 +143,12 @@ class Induction:
                 split = a == b != 1
                 for h, other, side, value in ((i, j, 1, a), (j, i, -1, b)):
                     local = r[k] if side == 1 else r[k].conjugate()
-                    if not move and value != 1 and not strict and self.arm != "idle":
+                    if (
+                        (not move or cross is not None)
+                        and value != 1
+                        and not strict
+                        and self.arm != "idle"
+                    ):
                         local *= self.step
                     sites[h] = (other, k, side, local, move, split)
             out = {}
@@ -156,6 +169,11 @@ class Induction:
                     # At a flux boundary the missing two-state block is
                     # a singleton. The carrier stays even on load transfer.
                     add(state, v)
+                    continue
+                if move and cross is not None:
+                    stay, pass_on = cross(k, side, v, self.psi[state], sites[other][3])
+                    add(state, stay)
+                    add((other, nxt), pass_on)
                     continue
                 if split:
                     add(state, v / np.sqrt(2.0))
