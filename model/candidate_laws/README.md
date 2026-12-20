@@ -19,7 +19,7 @@
 
 These are working criteria. A direct 3+1D reconstruction is sufficient if it predicts the observations. Holography is optional. Our targets include the measured particle spectrum, gravity, laboratory and sky observations and the 31 OpenWave readings. **No candidate has met all these targets.**
 
-**[Try your own law](../executable_model/RUN.md)** and tell us which observation it explains or which criterion you would change. Describe the interaction and its [memory rule](REQUIREMENTS.md#what-the-memory-rule-must-specify) separately, even if one operation does both. Pull requests are welcome.
+[Join the search](#how-we-search) · [Current laws](#current-laws) · [What we have learned](#what-we-have-learned)
 
 [**Smallest test for every item**](REQUIREMENTS.md) · [Start with one encounter](REQUIREMENTS.md#one-encounter) · [How to report evidence](REQUIREMENTS.md#record-one-answer)
 
@@ -73,6 +73,17 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 * **A field can predict observations without fixing the geometry.** Measured transfers predict electric readings. A classical description also fits the tested low modes. [Two depth profiles](unison_thread/radial/CONES.md) fit the same eight components and predict different focusing.
 * **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
 * **The missing comparison is physical.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
+
+## How we search
+
+Start with a measurement. Suppose two neighbours share three units. One keeps the spare. Can a third observer predict which neighbour it will encounter carrying that unit, using only what it has recorded so far?
+
+1. **Work backwards from the prediction.** Name the observer, its clock and the reading to withhold. Find the first premise in the [theorem chain](../../README.md#the-chain-on-the-reference-law) that the law still needs to establish.
+2. **Describe one repair law in two parts.** The interaction says what neighbours compare and exchange. The [memory rule](REQUIREMENTS.md#what-the-memory-rule-must-specify) says what each can read, keep, share or reset, and how that changes later encounters. One operation can do both.
+3. **Try the smallest decisive test.** Start with a finite proof or a complete 20-home sphere. Run the proposed rule through settlement. Use only reports available to the observer by the prediction time. At seal, compare with the withheld reading and with another home’s account of the event.
+4. **Try to prove yourself wrong.** Change one rule or remove one memory. Check whether a simpler account predicts the same observations. Keep the failures and state which assumptions the experiment could distinguish. A counterexample to one of our criteria is valuable too.
+
+[Try the editable example](../executable_model/RUN.md#change-one-thing) or [share a new law](../executable_model/RUN.md#share-a-result). We welcome pull requests under `model/candidate_laws/` with a short explanation, a reproducible example and the comparison it tests. A contribution can settle just one question. The runner exports the observer’s readings without grading the law.
 
 ## Laws and data
 

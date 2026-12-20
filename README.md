@@ -355,15 +355,8 @@ data that decide it.
 
 ## Run it
 
-From the repository root, with Python 3.11 or newer, NumPy and SciPy:
-
-```sh
-python3 -m model          # settle the eight archived Spindle spheres again with the full law and check every record of their history
-python3 -m model --full   # add the eight fresh spheres of the confirmation cohort
-```
-
-The [model guide](model/README.md) explains the layout, and the
-[reproduction guide](REPRODUCE.md) checks every result from a clean clone.
+The [model guide](model/README.md) shows how to replay the reference law or
+try a different one. The [reproduction guide](REPRODUCE.md) covers a clean checkout.
 
 ## Read it
 
@@ -383,24 +376,27 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**Anyone can join the search for the repair law. We welcome pull requests that add interesting new laws.** You can start with one idea, a laptop and a sphere of 20 observers.
+[**Unison Spindle**](model/candidate_laws/unison_spindle/README.md) is our reference
+repair law. On 16 settled spheres, observers can use an
+[effective 2+1D continuum field](model/candidate_laws/unison_spindle/CENTRED.md)
+to predict readings in the two lowest angular bands. The same records admit a
+[conditional local 3+1D description with gravity](model/candidate_laws/unison_spindle/wall_balance/README.md)
+if we supply a scalar source and Einstein’s equation.
 
-Imagine two neighbours have three units between them. They can agree on who gets the spare. What does each remember? Can that memory change the next encounter in a way a third observer can predict? This is a small experiment anyone can try.
+We have tested [several laws](model/candidate_laws/README.md#laws-and-data).
+[Loom](model/candidate_laws/unison_loom/RELATIVITY.md), for example, reproduces
+similar field behaviour. Spindle’s fit fails on the next band. The origin of
+gravity and the measured particle spectrum remain open. No candidate has
+established the full OPH chain and
+met all [31 OpenWave criteria](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md).
 
-We use **repair law** for the whole rule. Describe two parts separately. The **interaction** says what neighbours compare and exchange. The **memory rule** says what each observer can read, keep, pass on or reset, and how it affects later comparisons. One operation may do both.
-
-~~~sh
-python -m model run unison_spindle --observer 0
-python -m model run model/executable_model/example.py --observer 0
-~~~
-
-[Copy the editable example](model/executable_model/RUN.md#change-one-thing), change one part and compare what the same observer records. To [propose a law](model/executable_model/RUN.md#share-a-result), add it under [model/candidate_laws/](model/candidate_laws/README.md) with a short explanation, a command and a comparison others can reproduce. A law that isolates one effect is worth sharing. So is evidence that one of our [working criteria](model/candidate_laws/REQUIREMENTS.md) asks the wrong question.
-
-Our goal is one simple law whose observers recover a growing 3+1D world with gravity and the measured particle spectrum from their own records. They might do so directly or through holography. We also compare their predictions with the 31 [OpenWave](https://github.com/openwave-labs/openwave) readings. The runner reports observations without scoring them.
-
-[Unison Spindle](model/candidate_laws/unison_spindle/README.md) is the reference law and [Unison Loom](model/candidate_laws/unison_loom/README.md) is its control. No law has established the whole chain.
+**Anyone can [join the search](model/candidate_laws/README.md#how-we-search).**
+We welcome pull requests with new laws and experiments that challenge our assumptions.
 
 ### The chain on the reference law
+
+<details>
+<summary>Compare the theorem premises with Spindle’s recorded measurements</summary>
 
 Each step pairs a theorem from [What OPH proves](#what-oph-proves) with what the
 records of the Spindle law show for its premise. Every reading is computed from
@@ -439,7 +435,12 @@ Spindle as well. A result that uses the signs is computed again on Spindle's
 signs. A single Loom sign carries one relative phase and cannot show extra
 whole turns of a cell's clock.
 
+</details>
+
 ### What is open
+
+<details>
+<summary>See the remaining assumptions and the observations that could decide them</summary>
 
 - **Pieces of the rule.** The law declares the five-level hand and its
   detector, the axis and the two rates of the free turn, the instrument
@@ -477,12 +478,10 @@ whole turns of a cell's clock.
   66.79 km/s/Mpc. Each fit is an effective reconstruction with its own
   assumptions.
 
-The [Spindle law](model/candidate_laws/unison_spindle/README.md) gives every
-result with its test design, and the [basis](docs/BASIS.md#open-premises) lists
-the open premises of the theorems. Next come new and modified laws that close
-these links, predictions where the reconstructed fields part from general
-relativity and the Standard Model, fixed before the data, and the search for the
-measured particles among the excitations that observers of a law reconstruct.
+[Spindle experiments](model/candidate_laws/unison_spindle/README.md) ·
+[Open theorem premises](docs/BASIS.md#open-premises)
+
+</details>
 
 ## Where things are
 
@@ -497,7 +496,8 @@ measured particles among the excitations that observers of a law reconstruct.
 
 ## Contributing
 
-[Try your own repair law](model/executable_model/RUN.md) or check a prediction on an existing set of records. We welcome new laws, shorter proofs, independent replications and counterexamples. The
+[Propose a repair law](model/candidate_laws/README.md#how-we-search), replicate a result,
+shorten a proof or share a counterexample. The
 [research issues](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 set out the work. Main-branch PDFs are source previews; deposited releases
 keep their original bytes.
