@@ -66,6 +66,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
 | Finite work test | [Unison Reserve](unison_reserve/README.md) | A pair can pay for a field change. The split probabilities fail conditional fairness. |
 | Fair contact test | [Unison Ring](unison_ring/README.md) | Ring bounds the central electric cost while keeping the same ideal paths and hand signs. |
+| Recoil and clock test | [Unison Pair](unison_pair/README.md) | A new neutral packet gives three rest readings. Which signal sets the range remains open. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
