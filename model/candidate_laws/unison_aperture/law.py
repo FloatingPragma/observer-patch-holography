@@ -121,6 +121,10 @@ class Field:
     def monitor_piece(self, A, t, d, gain=None):
         """Observe the two directed flows and amplitude gains, including waits."""
 
+    def crossing(self, i, j, dest, q, a, b):
+        """Beam powers leaving the junction. None means capture at the home."""
+        return a, b
+
     def move(self, pulse):
         """One unit of service. The shared turn acts before the first transfer."""
         i, j, x, q, A, phase = pulse
@@ -186,6 +190,15 @@ class Field:
 
                 else:
                     dest = way[i]
+                powers = self.crossing(i, j, dest, q, a, b)
+                if powers is None:
+                    return None
+                if powers != (a, b):
+                    f, h = powers
+                    gain = np.sqrt([f / a, h / b])
+                    self.monitor_piece(A, 0.0, 0.0, gain)
+                    A = A * gain[:, None]
+                    a, b = f, h
                 i, j, x = j, dest, 0.0
         else:
             raise ValueError("chatter")
