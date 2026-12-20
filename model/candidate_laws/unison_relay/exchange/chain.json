@@ -1,0 +1,64 @@
+{
+ "receipt": "d09f3a5c74bba1097c3296112369fe92c164f06070d02979175691e0ed1e1489",
+ "matrix": [
+  [
+   6,
+   -2,
+   0
+  ],
+  [
+   -1,
+   4,
+   -1
+  ],
+  [
+   0,
+   -2,
+   6
+  ]
+ ],
+ "moments": [
+  0,
+  0,
+  2,
+  32,
+  352
+ ],
+ "determinant": -8,
+ "spectrum": [
+  2.7639320225002106,
+  6.0,
+  7.236067977499789
+ ],
+ "frequency_squared": [
+  0.3804331415397731,
+  0.8598764213286575,
+  1.054232061944378
+ ],
+ "speed_squared": 0.1198608199472211,
+ "mass_squared": 0.1407115016453309,
+ "third_round": 1.5790413410119841,
+ "surface_error": 4.996003610813204e-16,
+ "paired_error": 1.2857770403940094e-14,
+ "n": 128,
+ "exact": {
+  "correct": 109,
+  "max_mean_error": 0.0,
+  "expected_log_ratio": 0.0,
+  "observed_log_ratio": 0.0
+ },
+ "controls": {
+  "linear": {
+   "correct": 109,
+   "max_mean_error": 0.007590647720269551,
+   "expected_log_ratio": 0.019893734312978414,
+   "observed_log_ratio": 0.16618214971442433
+  },
+  "two": {
+   "correct": 99,
+   "max_mean_error": 0.1754946320405671,
+   "expected_log_ratio": 41.54963869448907,
+   "observed_log_ratio": 44.819347466167336
+  }
+ }
+}

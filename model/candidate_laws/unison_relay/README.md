@@ -6,6 +6,15 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**Can an observer locate the source?** In [1,504 controlled L0
+settlements](exchange/README.md) home 14 identified a remote pulse
+sign in 109 of 128 independent trials. The [angular reconstruction](exchange/DEPTH.md)
+recovers screen angles and predicts later readings. The [detector
+and information tests](exchange/READINGS.md) show exactly which
+missing measurements a partial record can reproduce on this
+preparation. The [gravity test](exchange/DIAMONDS.md) still needs
+independent measurements of time, area and volume.
+
 **One sign at home 9 identified an earlier current in 49 of 64 trials.**
 The same decision on Reply gave 29 of 64. An independent comparison
 against noisy closing meters missed its threshold. On a separate selected
