@@ -134,9 +134,26 @@ the common free generator commutes with the link, and the sum of its
 two expectations is invariant under the swap. A next test should measure
 an interaction or detector cost independently of the field residual.
 
-## Evidence and replay
+## Follow the return back to its sender
 
-There are **444 complete executions**, including repeats and controls,
+On the same 20-home preparation, a change to 13's offer affects a sign
+at 5 and returns to 13 within two of its own active intervals. The local
+word at 13 identified the hidden setting 44/64 times under fixed offers.
+Fresh offers greatly weaken the association. During a controlled hold,
+13's electric meters alone read the sign at 5 in 32/32 new trials.
+After release the local charge at settlement identified it in 14/32.
+
+[Return, field and release](echo/README.md) · [Observer-centred clock
+test](echo/GEOMETRY.md). Two causal chains bound relative clock rates
+under a stationary interpretation. Placing 5 at the inferred rim would
+require a faster interior optical path. Its radial position remains
+unmeasured. The [free continuations](echo/TRANSPORT.md) show a signed current
+on 212 identifiable movements in a fresh repeat. This follow-up has
+309 further complete executions and its own replay instructions.
+
+## Earlier evidence and replay
+
+The earlier panels contain **444 complete executions**, including repeats and controls,
 of which 304 use Relay and 140 use Reply. There are 341 distinct active
 record digests. The acquisition checks the pinned Collider at every
 write, a complete opposite-order replay, 2,720 local seals in total
