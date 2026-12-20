@@ -1,0 +1,1723 @@
+{
+ "receipt": "d4cea395ed2559639b534afe6df7c7778ccca4a6e460a977f07a234587d202a1",
+ "settled": 56,
+ "seals": 1120,
+ "writes": 2703,
+ "joint": {
+  "attempts": 34,
+  "draws": 46,
+  "target_met": 34,
+  "prior_all": 34,
+  "orders": 34,
+  "complemented_words": 34,
+  "movement": 34,
+  "same_duration": 29,
+  "through_consent": 29
+ },
+ "single": {
+  "attempts": 22,
+  "draws": 22,
+  "target_met": 22,
+  "prior_all": 0,
+  "orders": 9,
+  "complemented_words": 9,
+  "movement": 10,
+  "same_duration": 9,
+  "through_consent": 8
+ },
+ "isolated": {
+  "attempts": 46,
+  "adjacent": 36,
+  "reranked": 35,
+  "movement": 34
+ },
+ "rows": [
+  {
+   "name": "4-1-all",
+   "homes": [
+    16
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    11
+   ],
+   "changed_lists": [
+    16
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 41,
+   "treated": 40
+  },
+  {
+   "name": "4-2-all",
+   "homes": [
+    16
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    11
+   ],
+   "changed_lists": [
+    16
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 45,
+   "mirror": 48,
+   "treated": 45
+  },
+  {
+   "name": "9-0-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9,
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "9-1-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9,
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "9-2-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9,
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "10-0-all",
+   "homes": [
+    14
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    19
+   ],
+   "changed_lists": [
+    14
+   ],
+   "write": 51,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 57,
+   "mirror": 53,
+   "treated": 57
+  },
+  {
+   "name": "12-0-all",
+   "homes": [
+    1,
+    10,
+    15
+   ],
+   "targets": [
+    1,
+    -1,
+    1
+   ],
+   "observed": [
+    1,
+    -1,
+    1
+   ],
+   "adjacent": [
+    0
+   ],
+   "changed_lists": [
+    0
+   ],
+   "write": 45,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 46,
+   "mirror": 55,
+   "treated": 46
+  },
+  {
+   "name": "12-0-1",
+   "homes": [
+    1
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    0
+   ],
+   "changed_lists": [
+    0
+   ],
+   "write": 45,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 46,
+   "mirror": 55,
+   "treated": 46
+  },
+  {
+   "name": "12-0-10",
+   "homes": [
+    10
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 45,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 45,
+   "original": 46,
+   "mirror": 55,
+   "treated": 55
+  },
+  {
+   "name": "12-0-15",
+   "homes": [
+    15
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 45,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 45,
+   "original": 46,
+   "mirror": 55,
+   "treated": 55
+  },
+  {
+   "name": "12-1-all",
+   "homes": [
+    10
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    11
+   ],
+   "changed_lists": [
+    10,
+    11
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 55,
+   "mirror": 48,
+   "treated": 55
+  },
+  {
+   "name": "12-2-all",
+   "homes": [
+    10
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    11
+   ],
+   "changed_lists": [
+    10,
+    11
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 55,
+   "mirror": 48,
+   "treated": 55
+  },
+  {
+   "name": "20-0-all",
+   "homes": [
+    8,
+    16
+   ],
+   "targets": [
+    -1,
+    1
+   ],
+   "observed": [
+    -1,
+    1
+   ],
+   "adjacent": [
+    7,
+    17
+   ],
+   "changed_lists": [
+    7,
+    17
+   ],
+   "write": 45,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 45,
+   "mirror": 46,
+   "treated": 45
+  },
+  {
+   "name": "20-0-8",
+   "homes": [
+    8
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    17
+   ],
+   "changed_lists": [
+    17
+   ],
+   "write": 45,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 45,
+   "original": 45,
+   "mirror": 46,
+   "treated": 46
+  },
+  {
+   "name": "20-0-16",
+   "homes": [
+    16
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    7
+   ],
+   "changed_lists": [
+    7
+   ],
+   "write": 45,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 45,
+   "mirror": 46,
+   "treated": 45
+  },
+  {
+   "name": "21-0-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    14
+   ],
+   "changed_lists": [
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "21-1-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    14
+   ],
+   "changed_lists": [
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "21-2-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    14
+   ],
+   "changed_lists": [
+    19
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 40,
+   "mirror": 40,
+   "treated": 40
+  },
+  {
+   "name": "25-0-all",
+   "homes": [
+    3,
+    13,
+    14
+   ],
+   "targets": [
+    1,
+    -1,
+    -1
+   ],
+   "observed": [
+    1,
+    -1,
+    -1
+   ],
+   "adjacent": [
+    4,
+    19
+   ],
+   "changed_lists": [
+    3
+   ],
+   "write": 43,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 45,
+   "mirror": 44,
+   "treated": 45
+  },
+  {
+   "name": "25-0-3",
+   "homes": [
+    3
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    4
+   ],
+   "changed_lists": [
+    3
+   ],
+   "write": 43,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 45,
+   "mirror": 44,
+   "treated": 45
+  },
+  {
+   "name": "25-0-13",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 43,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 43,
+   "original": 45,
+   "mirror": 44,
+   "treated": 44
+  },
+  {
+   "name": "25-0-14",
+   "homes": [
+    14
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    19
+   ],
+   "changed_lists": [],
+   "write": 43,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 43,
+   "original": 45,
+   "mirror": 44,
+   "treated": 44
+  },
+  {
+   "name": "26-2-all",
+   "homes": [
+    5,
+    18
+   ],
+   "targets": [
+    -1,
+    1
+   ],
+   "observed": [
+    -1,
+    1
+   ],
+   "adjacent": [
+    19
+   ],
+   "changed_lists": [
+    5
+   ],
+   "write": 43,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 56,
+   "mirror": 45,
+   "treated": 56
+  },
+  {
+   "name": "26-2-5",
+   "homes": [
+    5
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    19
+   ],
+   "changed_lists": [
+    5
+   ],
+   "write": 43,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 56,
+   "mirror": 45,
+   "treated": 56
+  },
+  {
+   "name": "26-2-18",
+   "homes": [
+    18
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 43,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 43,
+   "original": 56,
+   "mirror": 45,
+   "treated": 45
+  },
+  {
+   "name": "32-1-all",
+   "homes": [
+    8,
+    18
+   ],
+   "targets": [
+    -1,
+    -1
+   ],
+   "observed": [
+    -1,
+    -1
+   ],
+   "adjacent": [
+    13
+   ],
+   "changed_lists": [
+    13
+   ],
+   "write": 44,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 50,
+   "mirror": 46,
+   "treated": 50
+  },
+  {
+   "name": "32-1-8",
+   "homes": [
+    8
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 44,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 44,
+   "original": 50,
+   "mirror": 46,
+   "treated": 46
+  },
+  {
+   "name": "32-1-18",
+   "homes": [
+    18
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    13
+   ],
+   "changed_lists": [
+    13
+   ],
+   "write": 44,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 50,
+   "mirror": 46,
+   "treated": 50
+  },
+  {
+   "name": "32-2-all",
+   "homes": [
+    11
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    16
+   ],
+   "changed_lists": [
+    16
+   ],
+   "write": 55,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 59,
+   "mirror": 56,
+   "treated": 59
+  },
+  {
+   "name": "46-0-all",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 39,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 44,
+   "original": 50,
+   "mirror": 43,
+   "treated": 46
+  },
+  {
+   "name": "46-1-all",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 39,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 44,
+   "original": 49,
+   "mirror": 43,
+   "treated": 46
+  },
+  {
+   "name": "48-0-all",
+   "homes": [
+    1,
+    9
+   ],
+   "targets": [
+    -1,
+    1
+   ],
+   "observed": [
+    -1,
+    1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 47,
+   "mirror": 47,
+   "treated": 47
+  },
+  {
+   "name": "48-0-1",
+   "homes": [
+    1
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": true,
+   "through_consent": false,
+   "next_break": 41,
+   "original": 47,
+   "mirror": 47,
+   "treated": 47
+  },
+  {
+   "name": "48-0-9",
+   "homes": [
+    9
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 47,
+   "mirror": 47,
+   "treated": 47
+  },
+  {
+   "name": "49-1-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    5
+   ],
+   "changed_lists": [
+    19
+   ],
+   "write": 39,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 43,
+   "mirror": 43,
+   "treated": 43
+  },
+  {
+   "name": "50-2-all",
+   "homes": [
+    12
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    13
+   ],
+   "changed_lists": [
+    12,
+    13
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 42,
+   "original": 55,
+   "mirror": 46,
+   "treated": 46
+  },
+  {
+   "name": "51-1-all",
+   "homes": [
+    14,
+    18
+   ],
+   "targets": [
+    -1,
+    1
+   ],
+   "observed": [
+    -1,
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 42,
+   "original": 48,
+   "mirror": 56,
+   "treated": 53
+  },
+  {
+   "name": "51-1-14",
+   "homes": [
+    14
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 41,
+   "original": 48,
+   "mirror": 56,
+   "treated": 56
+  },
+  {
+   "name": "51-1-18",
+   "homes": [
+    18
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 42,
+   "original": 48,
+   "mirror": 56,
+   "treated": 53
+  },
+  {
+   "name": "51-2-all",
+   "homes": [
+    14,
+    18
+   ],
+   "targets": [
+    -1,
+    1
+   ],
+   "observed": [
+    -1,
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 42,
+   "original": 48,
+   "mirror": 53,
+   "treated": 47
+  },
+  {
+   "name": "51-2-14",
+   "homes": [
+    14
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 41,
+   "original": 48,
+   "mirror": 53,
+   "treated": 53
+  },
+  {
+   "name": "51-2-18",
+   "homes": [
+    18
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9
+   ],
+   "write": 41,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 42,
+   "original": 48,
+   "mirror": 53,
+   "treated": 47
+  },
+  {
+   "name": "53-1-all",
+   "homes": [
+    16
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    7
+   ],
+   "changed_lists": [
+    16
+   ],
+   "write": 38,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 39,
+   "mirror": 39,
+   "treated": 39
+  },
+  {
+   "name": "53-2-all",
+   "homes": [
+    7,
+    16
+   ],
+   "targets": [
+    -1,
+    -1
+   ],
+   "observed": [
+    -1,
+    -1
+   ],
+   "adjacent": [
+    6
+   ],
+   "changed_lists": [
+    6,
+    16
+   ],
+   "write": 39,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 39,
+   "mirror": 41,
+   "treated": 39
+  },
+  {
+   "name": "53-2-7",
+   "homes": [
+    7
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 39,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 39,
+   "original": 39,
+   "mirror": 41,
+   "treated": 41
+  },
+  {
+   "name": "53-2-16",
+   "homes": [
+    16
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    6
+   ],
+   "changed_lists": [
+    6,
+    16
+   ],
+   "write": 39,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 39,
+   "mirror": 41,
+   "treated": 39
+  },
+  {
+   "name": "54-0-all",
+   "homes": [
+    11,
+    16
+   ],
+   "targets": [
+    -1,
+    -1
+   ],
+   "observed": [
+    -1,
+    -1
+   ],
+   "adjacent": [
+    6
+   ],
+   "changed_lists": [
+    6
+   ],
+   "write": 56,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 58,
+   "mirror": 69,
+   "treated": 58
+  },
+  {
+   "name": "54-0-11",
+   "homes": [
+    11
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [],
+   "changed_lists": [],
+   "write": 56,
+   "target_met": true,
+   "prior_all": false,
+   "orders": false,
+   "complemented_words": false,
+   "movement": false,
+   "same_duration": false,
+   "through_consent": false,
+   "next_break": 56,
+   "original": 58,
+   "mirror": 69,
+   "treated": 69
+  },
+  {
+   "name": "54-0-16",
+   "homes": [
+    16
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    6
+   ],
+   "changed_lists": [
+    6
+   ],
+   "write": 56,
+   "target_met": true,
+   "prior_all": false,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 58,
+   "mirror": 69,
+   "treated": 58
+  },
+  {
+   "name": "55-0-all",
+   "homes": [
+    11
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    10
+   ],
+   "changed_lists": [
+    11
+   ],
+   "write": 57,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 61,
+   "mirror": 61,
+   "treated": 61
+  },
+  {
+   "name": "57-1-all",
+   "homes": [
+    17
+   ],
+   "targets": [
+    1
+   ],
+   "observed": [
+    1
+   ],
+   "adjacent": [
+    12
+   ],
+   "changed_lists": [
+    17
+   ],
+   "write": 44,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 47,
+   "mirror": 46,
+   "treated": 47
+  },
+  {
+   "name": "61-0-all",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 49,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 53,
+   "mirror": 50,
+   "treated": 53
+  },
+  {
+   "name": "61-1-all",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 49,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 53,
+   "mirror": 58,
+   "treated": 53
+  },
+  {
+   "name": "61-2-all",
+   "homes": [
+    13
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    18
+   ],
+   "changed_lists": [
+    18
+   ],
+   "write": 49,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 53,
+   "mirror": 59,
+   "treated": 53
+  },
+  {
+   "name": "62-0-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9,
+    19
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 46,
+   "mirror": 44,
+   "treated": 46
+  },
+  {
+   "name": "62-1-all",
+   "homes": [
+    19
+   ],
+   "targets": [
+    -1
+   ],
+   "observed": [
+    -1
+   ],
+   "adjacent": [
+    9
+   ],
+   "changed_lists": [
+    9,
+    19
+   ],
+   "write": 40,
+   "target_met": true,
+   "prior_all": true,
+   "orders": true,
+   "complemented_words": true,
+   "movement": true,
+   "same_duration": true,
+   "through_consent": true,
+   "next_break": null,
+   "original": 46,
+   "mirror": 44,
+   "treated": 46
+  }
+ ]
+}

@@ -6,6 +6,14 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**Can two observers compare their clocks?** On [48 fresh L0
+settlements](belt/MAIL.md) each receiver distinguished intervals
+of 95 and 97 writes at the other station in 43 cases, using its
+own noisy records. A [single reversible transfer](belt/LATE_PROOF.md)
+also gives a two-way clock constraint. The [gravity comparison](belt/DELAY.md)
+still admits flat and curved interpretations. The [source test](belt/README.md)
+shows what a periodic field alone misses.
+
 **What do ordinary starts predict?** On [192 random L0 settlements](strings/HEAT.md)
 the measured transfers and opening comparisons predict a change
 in the next loop readings. The [circle description](strings/SCALAR.md)
