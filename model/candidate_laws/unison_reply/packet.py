@@ -48,7 +48,7 @@ def pin():
     )
 
 
-def settle(base, seed, *, control=False, phase=None, exchange=None):
+def settle(base, seed, *, control=False, phase=None, exchange=None, extra=()):
     if control and (phase is not None or exchange is not None):
         raise ValueError("ordinary control only")
     driver, reader = (thread, thread) if control else (law, records)
@@ -64,18 +64,25 @@ def settle(base, seed, *, control=False, phase=None, exchange=None):
             np.testing.assert_array_equal(v, y[k], strict=True)
     reader.audit(*sample)
     info, tape, hand, seal = reader.deliver(*sample, 0)
-    last, two, again, end = reader.deliver(*sample, 19)
-    if info != last or "seed" in info or seal["active_sha256"] != end["active_sha256"]:
-        raise ValueError("disagreement")
-    np.testing.assert_array_equal(hand, again, strict=True)
-    for k, v in tape.items():
-        np.testing.assert_array_equal(v, two[k], strict=True)
+    seals = [seal]
+    for home in (19, *extra):
+        last, two, again, end = reader.deliver(*sample, home)
+        if (
+            info != last
+            or "seed" in info
+            or seal["active_sha256"] != end["active_sha256"]
+        ):
+            raise ValueError("disagreement")
+        np.testing.assert_array_equal(hand, again, strict=True)
+        for k, v in tape.items():
+            np.testing.assert_array_equal(v, two[k], strict=True)
+        seals.append(end)
     meta = dict(
         law=sample[0]["law"],
         full=full_digest(sample),
         writes=info["passes"],
         strict=info["strict_repairs"],
-        seals=[seal, end],
+        seals=seals,
     )
     return meta, dict(
         info=np.array(json.dumps(info, sort_keys=True)), hand=hand, **tape

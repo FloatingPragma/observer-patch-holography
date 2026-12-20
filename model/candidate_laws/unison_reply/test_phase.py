@@ -114,6 +114,6 @@ def test_controls_reject_wrong_orders_and_interventions():
     with pytest.raises(ValueError):
         records.verify(info, {**tape, "lab": wrong}, h)
     with pytest.raises(ValueError, match="unknown offer"):
-        law.simulate(0, 1990003, exchange=(3, 10))
+        law.simulate(0, 1990003, exchange=(3, 11))
     with pytest.raises(ValueError, match="settled before"):
         law.simulate(0, 1990001, exchange=exchange.EXCHANGE)

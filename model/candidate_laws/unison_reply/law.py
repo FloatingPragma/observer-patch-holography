@@ -65,7 +65,9 @@ def _run(level, seed, forward, late, phase, exchange):
     writes = spindle.Spindle(log, flags[0], np.random.default_rng([seed, 638]))
     mesh = field.Mesh(log)
     m = len(mesh.ends)
-    if exchange is not None and (level != 0 or exchange != (3, 9)):
+    if exchange is not None and (
+        level != 0 or exchange not in ((3, 9), (3, 10), (3, 9, 10))
+    ):
         raise ValueError("unknown offer control")
     # An optional intervention changes only one incoming preparation.
     if phase is not None:
@@ -88,8 +90,8 @@ def _run(level, seed, forward, late, phase, exchange):
         lo, hi = field.central(electric) + errors
         # Supplied control acts on the two actual offers before either is used.
         if exchange is not None and len(journal) + 1 == exchange[0]:
-            e = exchange[1]
-            lo[e], hi[e] = hi[e], lo[e]
+            for e in exchange[1:]:
+                lo[e], hi[e] = hi[e], lo[e]
         if (lo == hi).any():
             raise ArithmeticError("opening tie")
         coins = (lo[ids] > hi[ids]).astype(np.uint8)
