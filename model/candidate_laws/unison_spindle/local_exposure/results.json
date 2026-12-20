@@ -1,225 +1,20 @@
 {
   "plan": "001ec07de4cff615ab3568dbea803975eaee1978f833882df4713ac8053db5d0",
   "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
-  "receivers": [
-    0,
-    319
-  ],
-  "homes": [
-    0,
-    4,
-    8,
-    12,
-    18,
-    21,
-    24,
-    34,
-    37,
-    40,
-    50,
-    53,
-    56,
-    69,
-    82,
-    85,
-    88,
-    98,
-    101,
-    104,
-    114,
-    117,
-    120,
-    130,
-    133,
-    136,
-    146,
-    149,
-    152,
-    160,
-    165,
-    169,
-    178,
-    181,
-    187,
-    194,
-    197,
-    203,
-    210,
-    213,
-    219,
-    229,
-    233,
-    255,
-    271,
-    287,
-    303,
-    319
-  ],
-  "passes": [
-    70,
-    29,
-    91,
-    58,
-    53,
-    58,
-    119,
-    14,
-    31,
-    77,
-    27,
-    55,
-    122,
-    73,
-    59,
-    176,
-    33,
-    21,
-    100,
-    48,
-    32,
-    59,
-    83,
-    233,
-    115,
-    44,
-    84,
-    14,
-    90,
-    93,
-    172,
-    28,
-    15,
-    39,
-    33,
-    137,
-    52,
-    85,
-    270,
-    69,
-    164,
-    86,
-    61,
-    125,
-    70,
-    151,
-    45,
-    60,
-    40,
-    101,
-    50,
-    37,
-    92,
-    38,
-    40,
-    75,
-    51,
-    319,
-    92,
-    31,
-    37,
-    26,
-    91,
-    55,
-    284,
-    106,
-    44,
-    23,
-    39,
-    217,
-    482,
-    23,
-    46,
-    117,
-    150,
-    34,
-    190,
-    136,
-    29,
-    84,
-    62,
-    533,
-    28,
-    31,
-    69,
-    45,
-    87,
-    24,
-    28,
-    44,
-    31,
-    17,
-    26,
-    31,
-    121,
-    40,
-    26,
-    42,
-    26,
-    17,
-    69,
-    92,
-    61,
-    43,
-    95,
-    91,
-    29,
-    67,
-    25,
-    42,
-    143,
-    96,
-    52,
-    47,
-    51,
-    76,
-    41,
-    133,
-    46,
-    33,
-    35,
-    85,
-    54,
-    65,
-    15,
-    116,
-    18,
-    56
-  ],
+  "receivers": [0, 319],
+  "homes": [0, 4, 8, 12, 18, 21, 24, 34, 37, 40, 50, 53, 56, 69, 82, 85, 88, 98, 101, 104, 114, 117, 120, 130, 133, 136, 146, 149, 152, 160, 165, 169, 178, 181, 187, 194, 197, 203, 210, 213, 219, 229, 233, 255, 271, 287, 303, 319],
+  "passes": [70, 29, 91, 58, 53, 58, 119, 14, 31, 77, 27, 55, 122, 73, 59, 176, 33, 21, 100, 48, 32, 59, 83, 233, 115, 44, 84, 14, 90, 93, 172, 28, 15, 39, 33, 137, 52, 85, 270, 69, 164, 86, 61, 125, 70, 151, 45, 60, 40, 101, 50, 37, 92, 38, 40, 75, 51, 319, 92, 31, 37, 26, 91, 55, 284, 106, 44, 23, 39, 217, 482, 23, 46, 117, 150, 34, 190, 136, 29, 84, 62, 533, 28, 31, 69, 45, 87, 24, 28, 44, 31, 17, 26, 31, 121, 40, 26, 42, 26, 17, 69, 92, 61, 43, 95, 91, 29, 67, 25, 42, 143, 96, 52, 47, 51, 76, 41, 133, 46, 33, 35, 85, 54, 65, 15, 116, 18, 56],
   "manifests": "20076e23081a7bfb4c3d1104b54a0e866ac0c5826210b4c690497b3adeda254c",
   "calibration": "d0a48ef63ed2ce49d41f311232a2b9c1ce58aed65ebd75d464e6ebb0d2ea2ff6",
   "checked": {
-    "L2-18300093": {
-      "field": 3.552713678800501e-15,
-      "phases": 6.827871601444713e-14
-    },
-    "L2-18316093": {
-      "field": 2.6645352591003757e-15,
-      "phases": 1.7180701306074297e-13
-    },
-    "L2-18332093": {
-      "field": 1.7763568394002505e-15,
-      "phases": 1.4099832412739488e-14
-    },
-    "L2-18348093": {
-      "field": 2.6645352591003757e-15,
-      "phases": 3.794742298168785e-13
-    },
-    "L2-18364093": {
-      "field": 3.552713678800501e-15,
-      "phases": 2.6895152771544417e-14
-    },
-    "L2-18380093": {
-      "field": 3.552713678800501e-15,
-      "phases": 7.294165271787278e-14
-    },
-    "L2-18396093": {
-      "field": 2.6645352591003757e-15,
-      "phases": 6.583622536027178e-14
-    },
-    "L2-18412093": {
-      "field": 2.6645352591003757e-15,
-      "phases": 1.074140776324839e-13
-    }
+    "L2-18300093": {"field": 3.552713678800501e-15, "phases": 6.827871601444713e-14},
+    "L2-18316093": {"field": 2.6645352591003757e-15, "phases": 1.7180701306074297e-13},
+    "L2-18332093": {"field": 1.7763568394002505e-15, "phases": 1.4099832412739488e-14},
+    "L2-18348093": {"field": 2.6645352591003757e-15, "phases": 3.794742298168785e-13},
+    "L2-18364093": {"field": 3.552713678800501e-15, "phases": 2.6895152771544417e-14},
+    "L2-18380093": {"field": 3.552713678800501e-15, "phases": 7.294165271787278e-14},
+    "L2-18396093": {"field": 2.6645352591003757e-15, "phases": 6.583622536027178e-14},
+    "L2-18412093": {"field": 2.6645352591003757e-15, "phases": 1.074140776324839e-13}
   },
   "4-16": {
     "starts": 120,
@@ -227,613 +22,123 @@
     "meters": {
       "first": {
         "contact-close": {
-          "-1": {
-            "log_e": 4.169969897426769,
-            "reject": false,
-            "positive": 2976,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 3.0250707398602343,
-            "reject": false,
-            "positive": 2962,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": 1.0486265921184104,
-            "reject": false,
-            "positive": 2949,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -1.1107049412083865,
-            "reject": false,
-            "positive": 2934,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -2.7080181869905964,
-            "reject": false,
-            "positive": 2896,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.156989902885334,
-            "reject": false,
-            "positive": 2888,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 4.169969897426769, "reject": false, "positive": 2976, "ties": 0},
+          "0": {"log_e": 3.0250707398602343, "reject": false, "positive": 2962, "ties": 0},
+          "0.5": {"log_e": 1.0486265921184104, "reject": false, "positive": 2949, "ties": 0},
+          "1": {"log_e": -1.1107049412083865, "reject": false, "positive": 2934, "ties": 0},
+          "1.5": {"log_e": -2.7080181869905964, "reject": false, "positive": 2896, "ties": 0},
+          "2": {"log_e": -3.156989902885334, "reject": false, "positive": 2888, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-close": {
-          "-1": {
-            "log_e": 10.715303230378604,
-            "reject": true,
-            "positive": 3007,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 6.466709704543522,
-            "reject": false,
-            "positive": 2972,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": 2.479366553581204,
-            "reject": false,
-            "positive": 2974,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -1.47502654668488,
-            "reject": false,
-            "positive": 2965,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -3.2573350907778273,
-            "reject": false,
-            "positive": 2910,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -2.5269229962543753,
-            "reject": false,
-            "positive": 2870,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.53466796875,
-              null
-            ]
-          ]
+          "-1": {"log_e": 10.715303230378604, "reject": true, "positive": 3007, "ties": 0},
+          "0": {"log_e": 6.466709704543522, "reject": false, "positive": 2972, "ties": 0},
+          "0.5": {"log_e": 2.479366553581204, "reject": false, "positive": 2974, "ties": 0},
+          "1": {"log_e": -1.47502654668488, "reject": false, "positive": 2965, "ties": 0},
+          "1.5": {"log_e": -3.2573350907778273, "reject": false, "positive": 2910, "ties": 0},
+          "2": {"log_e": -2.5269229962543753, "reject": false, "positive": 2870, "ties": 0},
+          "cover": [[0.53466796875, null]]
         },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        },
+        "fixed-close": {"cover": [[0.0, null]]},
         "contact-open": {
-          "-1": {
-            "log_e": -0.22054146374482375,
-            "reject": false,
-            "positive": 2963,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -1.891035232011923,
-            "reject": false,
-            "positive": 2912,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -4.0053192650196285,
-            "reject": false,
-            "positive": 2882,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -2.5305111952976467,
-            "reject": false,
-            "positive": 2835,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -0.5962167182969282,
-            "reject": false,
-            "positive": 2830,
-            "ties": 0
-          },
-          "2": {
-            "log_e": 0.3324681145462338,
-            "reject": false,
-            "positive": 2825,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": -0.22054146374482375, "reject": false, "positive": 2963, "ties": 0},
+          "0": {"log_e": -1.891035232011923, "reject": false, "positive": 2912, "ties": 0},
+          "0.5": {"log_e": -4.0053192650196285, "reject": false, "positive": 2882, "ties": 0},
+          "1": {"log_e": -2.5305111952976467, "reject": false, "positive": 2835, "ties": 0},
+          "1.5": {"log_e": -0.5962167182969282, "reject": false, "positive": 2830, "ties": 0},
+          "2": {"log_e": 0.3324681145462338, "reject": false, "positive": 2825, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-open": {
-          "-1": {
-            "log_e": 4.76022947096974,
-            "reject": false,
-            "positive": 2973,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 2.057319785890391,
-            "reject": false,
-            "positive": 2930,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -0.9927485171742623,
-            "reject": false,
-            "positive": 2940,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.4551634894060395,
-            "reject": false,
-            "positive": 2907,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -2.131912407789938,
-            "reject": false,
-            "positive": 2860,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -0.7993341575972699,
-            "reject": false,
-            "positive": 2866,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 4.76022947096974, "reject": false, "positive": 2973, "ties": 0},
+          "0": {"log_e": 2.057319785890391, "reject": false, "positive": 2930, "ties": 0},
+          "0.5": {"log_e": -0.9927485171742623, "reject": false, "positive": 2940, "ties": 0},
+          "1": {"log_e": -3.4551634894060395, "reject": false, "positive": 2907, "ties": 0},
+          "1.5": {"log_e": -2.131912407789938, "reject": false, "positive": 2860, "ties": 0},
+          "2": {"log_e": -0.7993341575972699, "reject": false, "positive": 2866, "ties": 0},
+          "cover": [[0.0, null]]
         },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        }
+        "fixed-open": {"cover": [[0.0, null]]}
       },
       "last": {
         "contact-close": {
-          "-1": {
-            "log_e": 4.909772169716232,
-            "reject": false,
-            "positive": 2978,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 2.1282327776196053,
-            "reject": false,
-            "positive": 2948,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -1.5020866291502437,
-            "reject": false,
-            "positive": 2939,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.5018894683977058,
-            "reject": false,
-            "positive": 2917,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -1.708882311779822,
-            "reject": false,
-            "positive": 2894,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -0.35900331375291783,
-            "reject": false,
-            "positive": 2842,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 4.909772169716232, "reject": false, "positive": 2978, "ties": 0},
+          "0": {"log_e": 2.1282327776196053, "reject": false, "positive": 2948, "ties": 0},
+          "0.5": {"log_e": -1.5020866291502437, "reject": false, "positive": 2939, "ties": 0},
+          "1": {"log_e": -3.5018894683977058, "reject": false, "positive": 2917, "ties": 0},
+          "1.5": {"log_e": -1.708882311779822, "reject": false, "positive": 2894, "ties": 0},
+          "2": {"log_e": -0.35900331375291783, "reject": false, "positive": 2842, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-close": {
-          "-1": {
-            "log_e": 9.09007695391808,
-            "reject": false,
-            "positive": 2965,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 2.397714174415601,
-            "reject": false,
-            "positive": 2881,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -2.8872255081238687,
-            "reject": false,
-            "positive": 2852,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -1.0439184707573808,
-            "reject": false,
-            "positive": 2825,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": 3.28930464131888,
-            "reject": false,
-            "positive": 2780,
-            "ties": 0
-          },
-          "2": {
-            "log_e": 6.243218084519549,
-            "reject": false,
-            "positive": 2772,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.23681640625,
-              98.6987951807229
-            ]
-          ]
+          "-1": {"log_e": 9.09007695391808, "reject": false, "positive": 2965, "ties": 0},
+          "0": {"log_e": 2.397714174415601, "reject": false, "positive": 2881, "ties": 0},
+          "0.5": {"log_e": -2.8872255081238687, "reject": false, "positive": 2852, "ties": 0},
+          "1": {"log_e": -1.0439184707573808, "reject": false, "positive": 2825, "ties": 0},
+          "1.5": {"log_e": 3.28930464131888, "reject": false, "positive": 2780, "ties": 0},
+          "2": {"log_e": 6.243218084519549, "reject": false, "positive": 2772, "ties": 0},
+          "cover": [[0.23681640625, 98.6987951807229]]
         },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        },
+        "fixed-close": {"cover": [[0.0, null]]},
         "contact-open": {
-          "-1": {
-            "log_e": 2.49942171324691,
-            "reject": false,
-            "positive": 2904,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 0.6532751434226127,
-            "reject": false,
-            "positive": 2903,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -1.842240930669981,
-            "reject": false,
-            "positive": 2900,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.451750891879386,
-            "reject": false,
-            "positive": 2875,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -2.469094577473131,
-            "reject": false,
-            "positive": 2869,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -1.4185819225103633,
-            "reject": false,
-            "positive": 2843,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 2.49942171324691, "reject": false, "positive": 2904, "ties": 0},
+          "0": {"log_e": 0.6532751434226127, "reject": false, "positive": 2903, "ties": 0},
+          "0.5": {"log_e": -1.842240930669981, "reject": false, "positive": 2900, "ties": 0},
+          "1": {"log_e": -3.451750891879386, "reject": false, "positive": 2875, "ties": 0},
+          "1.5": {"log_e": -2.469094577473131, "reject": false, "positive": 2869, "ties": 0},
+          "2": {"log_e": -1.4185819225103633, "reject": false, "positive": 2843, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-open": {
-          "-1": {
-            "log_e": 12.366901286256402,
-            "reject": true,
-            "positive": 3011,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 5.816058071263315,
-            "reject": false,
-            "positive": 2956,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": 0.31502811271698583,
-            "reject": false,
-            "positive": 2901,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.313919568767863,
-            "reject": false,
-            "positive": 2894,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -1.5122834529259475,
-            "reject": false,
-            "positive": 2842,
-            "ties": 0
-          },
-          "2": {
-            "log_e": 0.4827081198948471,
-            "reject": false,
-            "positive": 2827,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.60205078125,
-              null
-            ]
-          ]
+          "-1": {"log_e": 12.366901286256402, "reject": true, "positive": 3011, "ties": 0},
+          "0": {"log_e": 5.816058071263315, "reject": false, "positive": 2956, "ties": 0},
+          "0.5": {"log_e": 0.31502811271698583, "reject": false, "positive": 2901, "ties": 0},
+          "1": {"log_e": -3.313919568767863, "reject": false, "positive": 2894, "ties": 0},
+          "1.5": {"log_e": -1.5122834529259475, "reject": false, "positive": 2842, "ties": 0},
+          "2": {"log_e": 0.4827081198948471, "reject": false, "positive": 2827, "ties": 0},
+          "cover": [[0.60205078125, null]]
         },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        }
+        "fixed-open": {"cover": [[0.0, null]]}
       },
       "equal": {
         "contact-close": {
-          "0": {
-            "log_e": -1.3650683891312578,
-            "reject": false,
-            "positive": 2924,
-            "ties": 0
-          }
+          "0": {"log_e": -1.3650683891312578, "reject": false, "positive": 2924, "ties": 0}
         },
         "bisector-close": {
-          "0": {
-            "log_e": -2.176242016247414,
-            "reject": false,
-            "positive": 2958,
-            "ties": 0
-          }
+          "0": {"log_e": -2.176242016247414, "reject": false, "positive": 2958, "ties": 0}
         },
         "contact-open": {
-          "0": {
-            "log_e": -3.052503070560396,
-            "reject": false,
-            "positive": 2899,
-            "ties": 0
-          }
+          "0": {"log_e": -3.052503070560396, "reject": false, "positive": 2899, "ties": 0}
         },
         "bisector-open": {
-          "0": {
-            "log_e": -4.054261082956581,
-            "reject": false,
-            "positive": 2867,
-            "ties": 0
-          }
+          "0": {"log_e": -4.054261082956581, "reject": false, "positive": 2867, "ties": 0}
         }
       }
     },
     "hidden": {
       "first": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 1.7866961326670712
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 4.443100581918866
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 2.6854701140022934
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.8716222941109866
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 0.9689414873662128
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.2125522983197585
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.7866961326670712},
+        "bisector-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 4.443100581918866},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 2.6854701140022934},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.8716222941109866},
+        "bisector-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.9689414873662128},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.2125522983197585}
       },
       "last": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 0.311708108591048
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 1.661148192402405
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.236313691361158
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 0.3133298359831507
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.088043212890625,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 4.369188723685543
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 0.3253502699689612
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.311708108591048},
+        "bisector-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.661148192402405},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.236313691361158},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.3133298359831507},
+        "bisector-open": {"cover": [[0.088043212890625, null]], "decision": "unresolved", "log_equal": 4.369188723685543},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.3253502699689612}
       },
       "equal": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.9001359572015126
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.1055473471384314
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.36167849484143133
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.0941626073220307
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.1756155701959954
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.0905367608992174
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.9001359572015126},
+        "bisector-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.1055473471384314},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.36167849484143133},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.0941626073220307},
+        "bisector-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.1756155701959954},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.0905367608992174}
       }
     },
     "hands": {
@@ -843,76 +148,13 @@
         "openings": 92160,
         "covered": 24075,
         "uncovered": 68085,
-        "stop": {
-          "log": [
-            1763.092134452638,
-            901.4052023708554
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "-1": {
-          "log": [
-            1656.880390082855,
-            835.9412517031126
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0": {
-          "log": [
-            1329.8914724003694,
-            680.2331578247816
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0.5": {
-          "log": [
-            907.4839599179612,
-            496.02157598602423
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "1": {
-          "log": [
-            0.14705248966712287,
-            0.03655250740431589
-          ],
-          "reject": [
-            false,
-            false
-          ]
-        },
-        "1.5": {
-          "log": [
-            1582.5007114818882,
-            961.568813112882
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "2": {
-          "log": [
-            3089.275149205092,
-            2723.5461261997752
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [1763.092134452638, 901.4052023708554], "reject": [true, true]},
+        "-1": {"log": [1656.880390082855, 835.9412517031126], "reject": [true, true]},
+        "0": {"log": [1329.8914724003694, 680.2331578247816], "reject": [true, true]},
+        "0.5": {"log": [907.4839599179612, 496.02157598602423], "reject": [true, true]},
+        "1": {"log": [0.14705248966712287, 0.03655250740431589], "reject": [false, false]},
+        "1.5": {"log": [1582.5007114818882, 961.568813112882], "reject": [true, true]},
+        "2": {"log": [3089.275149205092, 2723.5461261997752], "reject": [true, true]}
       },
       "first-S": {
         "signs": 5082,
@@ -920,16 +162,7 @@
         "openings": 23040,
         "covered": 7010,
         "uncovered": 16030,
-        "stop": {
-          "log": [
-            1171.5500705298045,
-            390.791763816134
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [1171.5500705298045, 390.791763816134], "reject": [true, true]}
       },
       "last-L": {
         "signs": 15304,
@@ -937,76 +170,13 @@
         "openings": 92160,
         "covered": 37766,
         "uncovered": 54394,
-        "stop": {
-          "log": [
-            3169.6460951619842,
-            1625.4445616985868
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "-1": {
-          "log": [
-            2987.9905024236446,
-            1536.7410475215138
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0": {
-          "log": [
-            2354.192345246262,
-            1227.1376827006454
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0.5": {
-          "log": [
-            1531.4939659759907,
-            804.0566388861474
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "1": {
-          "log": [
-            0.29054339678580215,
-            0.05075679972955867
-          ],
-          "reject": [
-            false,
-            false
-          ]
-        },
-        "1.5": {
-          "log": [
-            2869.8504586378012,
-            1719.7307917145392
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "2": {
-          "log": [
-            5390.396648731803,
-            4985.732834709232
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [3169.6460951619842, 1625.4445616985868], "reject": [true, true]},
+        "-1": {"log": [2987.9905024236446, 1536.7410475215138], "reject": [true, true]},
+        "0": {"log": [2354.192345246262, 1227.1376827006454], "reject": [true, true]},
+        "0.5": {"log": [1531.4939659759907, 804.0566388861474], "reject": [true, true]},
+        "1": {"log": [0.29054339678580215, 0.05075679972955867], "reject": [false, false]},
+        "1.5": {"log": [2869.8504586378012, 1719.7307917145392], "reject": [true, true]},
+        "2": {"log": [5390.396648731803, 4985.732834709232], "reject": [true, true]}
       },
       "last-S": {
         "signs": 1402,
@@ -1014,16 +184,7 @@
         "openings": 23040,
         "covered": 1794,
         "uncovered": 21246,
-        "stop": {
-          "log": [
-            173.7714338908782,
-            80.84963638333737
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [173.7714338908782, 80.84963638333737], "reject": [true, true]}
       },
       "equal-L": {
         "signs": 4637,
@@ -1031,16 +192,7 @@
         "openings": 57600,
         "covered": 8604,
         "uncovered": 48996,
-        "stop": {
-          "log": [
-            716.357810609304,
-            367.32859253864103
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [716.357810609304, 367.32859253864103], "reject": [true, true]}
       },
       "equal-S": {
         "signs": 10919,
@@ -1048,248 +200,35 @@
         "openings": 57600,
         "covered": 21540,
         "uncovered": 36060,
-        "stop": {
-          "log": [
-            2294.247468925229,
-            1159.5039873681383
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [2294.247468925229, 1159.5039873681383], "reject": [true, true]}
       }
     },
     "exposure": {
       "first": {
-        "close": [
-          {
-            "pairs": 5760,
-            "impulse": 2618.534275550889,
-            "absolute": 12089.093907931547,
-            "force": 708.8210976511045,
-            "bound": 2141.1542827912444,
-            "estimate": 3.694210406868818,
-            "cover": [
-              [
-                2.4932912680711,
-                5.404602917440971
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 4247.084618783418,
-            "absolute": 12968.848893093797,
-            "force": 252.92590442599516,
-            "bound": 2178.6458087411957,
-            "estimate": 16.7918135092647,
-            "cover": [
-              [
-                9.437252867299227,
-                59.87965744974236
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 5760,
-            "impulse": 2750.352496046816,
-            "absolute": 12076.818060589652,
-            "force": 689.5341666422128,
-            "bound": 2164.9754723216292,
-            "estimate": 3.9887109719886094,
-            "cover": [
-              [
-                2.71980559792827,
-                5.848156323880929
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 4204.047255235055,
-            "absolute": 12868.169833138705,
-            "force": 245.93837629251647,
-            "bound": 2170.7999298727755,
-            "estimate": 17.093905061139406,
-            "cover": [
-              [
-                9.499619497737013,
-                65.3508716423577
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 5760, "impulse": 2618.534275550889, "absolute": 12089.093907931547, "force": 708.8210976511045, "bound": 2141.1542827912444, "estimate": 3.694210406868818, "cover": [[2.4932912680711, 5.404602917440971]]}, {"pairs": 5760, "impulse": 4247.084618783418, "absolute": 12968.848893093797, "force": 252.92590442599516, "bound": 2178.6458087411957, "estimate": 16.7918135092647, "cover": [[9.437252867299227, 59.87965744974236]]}],
+        "open": [{"pairs": 5760, "impulse": 2750.352496046816, "absolute": 12076.818060589652, "force": 689.5341666422128, "bound": 2164.9754723216292, "estimate": 3.9887109719886094, "cover": [[2.71980559792827, 5.848156323880929]]}, {"pairs": 5760, "impulse": 4204.047255235055, "absolute": 12868.169833138705, "force": 245.93837629251647, "bound": 2170.7999298727755, "estimate": 17.093905061139406, "cover": [[9.499619497737013, 65.3508716423577]]}]
       },
       "last": {
-        "close": [
-          {
-            "pairs": 5760,
-            "impulse": 4020.7560721143805,
-            "absolute": 12715.233606142221,
-            "force": 249.2850901937431,
-            "bound": 2172.0403301335814,
-            "estimate": 16.129147832264938,
-            "cover": [
-              [
-                8.98118609017636,
-                59.51688116811912
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 3287.6479866368654,
-            "absolute": 12493.061314805102,
-            "force": 769.2222014278282,
-            "bound": 2140.1341673659863,
-            "estimate": 4.273989986943099,
-            "cover": [
-              [
-                3.08814708465282,
-                5.954920655976918
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 5760,
-            "impulse": 4115.840853683967,
-            "absolute": 12701.3422719109,
-            "force": 213.182327459264,
-            "bound": 2164.148592348401,
-            "estimate": 19.30667003563156,
-            "cover": [
-              [
-                10.09158222090588,
-                128.2105603647454
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 3238.89136823064,
-            "absolute": 12387.721902133486,
-            "force": 791.1590335123656,
-            "bound": 2168.6559147584126,
-            "estimate": 4.093856267875146,
-            "cover": [
-              [
-                2.9562747308202026,
-                5.684597216068645
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 5760, "impulse": 4020.7560721143805, "absolute": 12715.233606142221, "force": 249.2850901937431, "bound": 2172.0403301335814, "estimate": 16.129147832264938, "cover": [[8.98118609017636, 59.51688116811912]]}, {"pairs": 5760, "impulse": 3287.6479866368654, "absolute": 12493.061314805102, "force": 769.2222014278282, "bound": 2140.1341673659863, "estimate": 4.273989986943099, "cover": [[3.08814708465282, 5.954920655976918]]}],
+        "open": [{"pairs": 5760, "impulse": 4115.840853683967, "absolute": 12701.3422719109, "force": 213.182327459264, "bound": 2164.148592348401, "estimate": 19.30667003563156, "cover": [[10.09158222090588, 128.2105603647454]]}, {"pairs": 5760, "impulse": 3238.89136823064, "absolute": 12387.721902133486, "force": 791.1590335123656, "bound": 2168.6559147584126, "estimate": 4.093856267875146, "cover": [[2.9562747308202026, 5.684597216068645]]}]
       },
       "equal": {
-        "close": [
-          {
-            "pairs": 5760,
-            "impulse": 3145.9911920968734,
-            "absolute": 12247.546695620847,
-            "force": 307.68955918979316,
-            "bound": 2137.2426606665995,
-            "estimate": 10.224562706582843,
-            "cover": [
-              [
-                6.001569145917216,
-                25.062585439813088
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 2915.361526796958,
-            "absolute": 12268.523741074088,
-            "force": 288.96371270868644,
-            "bound": 2136.9998894649057,
-            "estimate": 10.08902294156231,
-            "cover": [
-              [
-                5.731284885717679,
-                27.20667253982878
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 5760,
-            "impulse": 3052.0354358569593,
-            "absolute": 12115.947114783905,
-            "force": 310.7933883250644,
-            "bound": 2151.938395688897,
-            "estimate": 9.820142739538527,
-            "cover": [
-              [
-                5.750058338550275,
-                23.88329902289406
-              ]
-            ]
-          },
-          {
-            "pairs": 5760,
-            "impulse": 2966.5163351931137,
-            "absolute": 12239.780082886606,
-            "force": 289.61914907287905,
-            "bound": 2170.0351579863755,
-            "estimate": 10.242818351926816,
-            "cover": [
-              [
-                5.824489583401129,
-                27.84705429235615
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 5760, "impulse": 3145.9911920968734, "absolute": 12247.546695620847, "force": 307.68955918979316, "bound": 2137.2426606665995, "estimate": 10.224562706582843, "cover": [[6.001569145917216, 25.062585439813088]]}, {"pairs": 5760, "impulse": 2915.361526796958, "absolute": 12268.523741074088, "force": 288.96371270868644, "bound": 2136.9998894649057, "estimate": 10.08902294156231, "cover": [[5.731284885717679, 27.20667253982878]]}],
+        "open": [{"pairs": 5760, "impulse": 3052.0354358569593, "absolute": 12115.947114783905, "force": 310.7933883250644, "bound": 2151.938395688897, "estimate": 9.820142739538527, "cover": [[5.750058338550275, 23.88329902289406]]}, {"pairs": 5760, "impulse": 2966.5163351931137, "absolute": 12239.780082886606, "force": 289.61914907287905, "bound": 2170.0351579863755, "estimate": 10.242818351926816, "cover": [[5.824489583401129, 27.84705429235615]]}]
       }
     },
     "checks": {
       "first": {
-        "repeat": {
-          "total": 34471.75023451622,
-          "df": 34560,
-          "p": 0.7388178725483748,
-          "reject": false
-        },
-        "surface": {
-          "total": 34581.179197967394,
-          "df": 34560,
-          "p": 0.9337903255112853,
-          "reject": false
-        }
+        "repeat": {"total": 34471.75023451622, "df": 34560, "p": 0.7388178725483748, "reject": false},
+        "surface": {"total": 34581.179197967394, "df": 34560, "p": 0.9337903255112853, "reject": false}
       },
       "last": {
-        "repeat": {
-          "total": 34043.5806363382,
-          "df": 34560,
-          "p": 0.04865543980050297,
-          "reject": false
-        },
-        "surface": {
-          "total": 34646.87712694617,
-          "df": 34560,
-          "p": 0.7393554011551079,
-          "reject": false
-        }
+        "repeat": {"total": 34043.5806363382, "df": 34560, "p": 0.04865543980050297, "reject": false},
+        "surface": {"total": 34646.87712694617, "df": 34560, "p": 0.7393554011551079, "reject": false}
       },
       "equal": {
-        "repeat": {
-          "total": 34475.673016110944,
-          "df": 34560,
-          "p": 0.7501257719623183,
-          "reject": false
-        },
-        "surface": {
-          "total": 34322.43603958342,
-          "df": 34560,
-          "p": 0.3664480327408515,
-          "reject": false
-        }
+        "repeat": {"total": 34475.673016110944, "df": 34560, "p": 0.7501257719623183, "reject": false},
+        "surface": {"total": 34322.43603958342, "df": 34560, "p": 0.3664480327408515, "reject": false}
       }
     }
   },
@@ -1299,613 +238,123 @@
     "meters": {
       "first": {
         "contact-close": {
-          "-1": {
-            "log_e": -1.9381695571205126,
-            "reject": false,
-            "positive": 3112,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -1.975687454517911,
-            "reject": false,
-            "positive": 3078,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -2.7019709584812652,
-            "reject": false,
-            "positive": 3048,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -2.5552262759535784,
-            "reject": false,
-            "positive": 3074,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -2.678730509860177,
-            "reject": false,
-            "positive": 3095,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -2.8063668789557683,
-            "reject": false,
-            "positive": 3085,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": -1.9381695571205126, "reject": false, "positive": 3112, "ties": 0},
+          "0": {"log_e": -1.975687454517911, "reject": false, "positive": 3078, "ties": 0},
+          "0.5": {"log_e": -2.7019709584812652, "reject": false, "positive": 3048, "ties": 0},
+          "1": {"log_e": -2.5552262759535784, "reject": false, "positive": 3074, "ties": 0},
+          "1.5": {"log_e": -2.678730509860177, "reject": false, "positive": 3095, "ties": 0},
+          "2": {"log_e": -2.8063668789557683, "reject": false, "positive": 3085, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-close": {
-          "-1": {
-            "log_e": 2.191681066036369,
-            "reject": false,
-            "positive": 3112,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 0.9283390093101533,
-            "reject": false,
-            "positive": 3104,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -1.4710000899544078,
-            "reject": false,
-            "positive": 3091,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -2.7907055885672123,
-            "reject": false,
-            "positive": 3101,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -3.369233712460537,
-            "reject": false,
-            "positive": 3076,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.1137838676687797,
-            "reject": false,
-            "positive": 3074,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 2.191681066036369, "reject": false, "positive": 3112, "ties": 0},
+          "0": {"log_e": 0.9283390093101533, "reject": false, "positive": 3104, "ties": 0},
+          "0.5": {"log_e": -1.4710000899544078, "reject": false, "positive": 3091, "ties": 0},
+          "1": {"log_e": -2.7907055885672123, "reject": false, "positive": 3101, "ties": 0},
+          "1.5": {"log_e": -3.369233712460537, "reject": false, "positive": 3076, "ties": 0},
+          "2": {"log_e": -3.1137838676687797, "reject": false, "positive": 3074, "ties": 0},
+          "cover": [[0.0, null]]
         },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        },
+        "fixed-close": {"cover": [[0.0, null]]},
         "contact-open": {
-          "-1": {
-            "log_e": 1.1409279001112922,
-            "reject": false,
-            "positive": 3154,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -0.09891344518290746,
-            "reject": false,
-            "positive": 3133,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -1.9149950892720686,
-            "reject": false,
-            "positive": 3137,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -2.97909316259388,
-            "reject": false,
-            "positive": 3124,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -3.351571982034764,
-            "reject": false,
-            "positive": 3116,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.029107879784493,
-            "reject": false,
-            "positive": 3106,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 1.1409279001112922, "reject": false, "positive": 3154, "ties": 0},
+          "0": {"log_e": -0.09891344518290746, "reject": false, "positive": 3133, "ties": 0},
+          "0.5": {"log_e": -1.9149950892720686, "reject": false, "positive": 3137, "ties": 0},
+          "1": {"log_e": -2.97909316259388, "reject": false, "positive": 3124, "ties": 0},
+          "1.5": {"log_e": -3.351571982034764, "reject": false, "positive": 3116, "ties": 0},
+          "2": {"log_e": -3.029107879784493, "reject": false, "positive": 3106, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-open": {
-          "-1": {
-            "log_e": 5.509731376278317,
-            "reject": false,
-            "positive": 3198,
-            "ties": 0
-          },
-          "0": {
-            "log_e": 3.6107280752935496,
-            "reject": false,
-            "positive": 3152,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": 1.310883974947585,
-            "reject": false,
-            "positive": 3134,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -1.3692795452469384,
-            "reject": false,
-            "positive": 3129,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -2.953713798605133,
-            "reject": false,
-            "positive": 3118,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.280504541344872,
-            "reject": false,
-            "positive": 3087,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 5.509731376278317, "reject": false, "positive": 3198, "ties": 0},
+          "0": {"log_e": 3.6107280752935496, "reject": false, "positive": 3152, "ties": 0},
+          "0.5": {"log_e": 1.310883974947585, "reject": false, "positive": 3134, "ties": 0},
+          "1": {"log_e": -1.3692795452469384, "reject": false, "positive": 3129, "ties": 0},
+          "1.5": {"log_e": -2.953713798605133, "reject": false, "positive": 3118, "ties": 0},
+          "2": {"log_e": -3.280504541344872, "reject": false, "positive": 3087, "ties": 0},
+          "cover": [[0.0, null]]
         },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        }
+        "fixed-open": {"cover": [[0.0, null]]}
       },
       "last": {
         "contact-close": {
-          "-1": {
-            "log_e": -2.720611917957326,
-            "reject": false,
-            "positive": 3064,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -3.7101541064810135,
-            "reject": false,
-            "positive": 3065,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -4.122433050393647,
-            "reject": false,
-            "positive": 3038,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -2.133146566347846,
-            "reject": false,
-            "positive": 3019,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -1.062553258431017,
-            "reject": false,
-            "positive": 3044,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -0.623020743334207,
-            "reject": false,
-            "positive": 3044,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": -2.720611917957326, "reject": false, "positive": 3064, "ties": 0},
+          "0": {"log_e": -3.7101541064810135, "reject": false, "positive": 3065, "ties": 0},
+          "0.5": {"log_e": -4.122433050393647, "reject": false, "positive": 3038, "ties": 0},
+          "1": {"log_e": -2.133146566347846, "reject": false, "positive": 3019, "ties": 0},
+          "1.5": {"log_e": -1.062553258431017, "reject": false, "positive": 3044, "ties": 0},
+          "2": {"log_e": -0.623020743334207, "reject": false, "positive": 3044, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-close": {
-          "-1": {
-            "log_e": -0.875417325409598,
-            "reject": false,
-            "positive": 3131,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -1.5874196379401748,
-            "reject": false,
-            "positive": 3052,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -2.602335115959767,
-            "reject": false,
-            "positive": 3079,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.1941934986401836,
-            "reject": false,
-            "positive": 3058,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -3.3345281310548263,
-            "reject": false,
-            "positive": 3021,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.184834393072197,
-            "reject": false,
-            "positive": 3032,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": -0.875417325409598, "reject": false, "positive": 3131, "ties": 0},
+          "0": {"log_e": -1.5874196379401748, "reject": false, "positive": 3052, "ties": 0},
+          "0.5": {"log_e": -2.602335115959767, "reject": false, "positive": 3079, "ties": 0},
+          "1": {"log_e": -3.1941934986401836, "reject": false, "positive": 3058, "ties": 0},
+          "1.5": {"log_e": -3.3345281310548263, "reject": false, "positive": 3021, "ties": 0},
+          "2": {"log_e": -3.184834393072197, "reject": false, "positive": 3032, "ties": 0},
+          "cover": [[0.0, null]]
         },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        },
+        "fixed-close": {"cover": [[0.0, null]]},
         "contact-open": {
-          "-1": {
-            "log_e": -1.2464066683297834,
-            "reject": false,
-            "positive": 3125,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -1.759307470703022,
-            "reject": false,
-            "positive": 3132,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -2.941240107813097,
-            "reject": false,
-            "positive": 3096,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -3.302907843284187,
-            "reject": false,
-            "positive": 3066,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": -3.3262495030757293,
-            "reject": false,
-            "positive": 3084,
-            "ties": 0
-          },
-          "2": {
-            "log_e": -3.2653400025234216,
-            "reject": false,
-            "positive": 3086,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": -1.2464066683297834, "reject": false, "positive": 3125, "ties": 0},
+          "0": {"log_e": -1.759307470703022, "reject": false, "positive": 3132, "ties": 0},
+          "0.5": {"log_e": -2.941240107813097, "reject": false, "positive": 3096, "ties": 0},
+          "1": {"log_e": -3.302907843284187, "reject": false, "positive": 3066, "ties": 0},
+          "1.5": {"log_e": -3.3262495030757293, "reject": false, "positive": 3084, "ties": 0},
+          "2": {"log_e": -3.2653400025234216, "reject": false, "positive": 3086, "ties": 0},
+          "cover": [[0.0, null]]
         },
         "bisector-open": {
-          "-1": {
-            "log_e": 1.6267167979378852,
-            "reject": false,
-            "positive": 3118,
-            "ties": 0
-          },
-          "0": {
-            "log_e": -1.1726305323107966,
-            "reject": false,
-            "positive": 3120,
-            "ties": 0
-          },
-          "0.5": {
-            "log_e": -4.1968832800224325,
-            "reject": false,
-            "positive": 3050,
-            "ties": 0
-          },
-          "1": {
-            "log_e": -1.9205676164984737,
-            "reject": false,
-            "positive": 2986,
-            "ties": 0
-          },
-          "1.5": {
-            "log_e": 0.2973081352311038,
-            "reject": false,
-            "positive": 2985,
-            "ties": 0
-          },
-          "2": {
-            "log_e": 1.426753565145415,
-            "reject": false,
-            "positive": 2964,
-            "ties": 0
-          },
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
+          "-1": {"log_e": 1.6267167979378852, "reject": false, "positive": 3118, "ties": 0},
+          "0": {"log_e": -1.1726305323107966, "reject": false, "positive": 3120, "ties": 0},
+          "0.5": {"log_e": -4.1968832800224325, "reject": false, "positive": 3050, "ties": 0},
+          "1": {"log_e": -1.9205676164984737, "reject": false, "positive": 2986, "ties": 0},
+          "1.5": {"log_e": 0.2973081352311038, "reject": false, "positive": 2985, "ties": 0},
+          "2": {"log_e": 1.426753565145415, "reject": false, "positive": 2964, "ties": 0},
+          "cover": [[0.0, null]]
         },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ]
-        }
+        "fixed-open": {"cover": [[0.0, null]]}
       },
       "equal": {
         "contact-close": {
-          "0": {
-            "log_e": -4.369539827903299,
-            "reject": false,
-            "positive": 3037,
-            "ties": 0
-          }
+          "0": {"log_e": -4.369539827903299, "reject": false, "positive": 3037, "ties": 0}
         },
         "bisector-close": {
-          "0": {
-            "log_e": -4.57035191866978,
-            "reject": false,
-            "positive": 3069,
-            "ties": 0
-          }
+          "0": {"log_e": -4.57035191866978, "reject": false, "positive": 3069, "ties": 0}
         },
         "contact-open": {
-          "0": {
-            "log_e": -3.954198690958666,
-            "reject": false,
-            "positive": 3034,
-            "ties": 0
-          }
+          "0": {"log_e": -3.954198690958666, "reject": false, "positive": 3034, "ties": 0}
         },
         "bisector-open": {
-          "0": {
-            "log_e": -4.527633181266671,
-            "reject": false,
-            "positive": 3066,
-            "ties": 0
-          }
+          "0": {"log_e": -4.527633181266671, "reject": false, "positive": 3066, "ties": 0}
         }
       }
     },
     "hidden": {
       "first": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.6208305742885489
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 1.5992538748704135
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.4113746271418612
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 0.7048553431249047
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": 2.9305756716147613
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.3880324245906763
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.6208305742885489},
+        "bisector-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.5992538748704135},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.4113746271418612},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.7048553431249047},
+        "bisector-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 2.9305756716147613},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.3880324245906763}
       },
       "last": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.3300148710023987
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.12956809437219174
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.4273368476986252
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.8741121719816691
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -0.3686518901188611
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.4013740229871718
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.3300148710023987},
+        "bisector-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.12956809437219174},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.4273368476986252},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.8741121719816691},
+        "bisector-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.3686518901188611},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.4013740229871718}
       },
       "equal": {
-        "contact-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.366902358014895
-        },
-        "bisector-close": {
-          "cover": [
-            [
-              0.1120147705078125,
-              5.862420610072458
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.392335074275811
-        },
-        "fixed-close": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.2736712170170439
-        },
-        "contact-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.3722012388283584
-        },
-        "bisector-open": {
-          "cover": [
-            [
-              0.1453704833984375,
-              11.987561734040607
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.3708651378561252
-        },
-        "fixed-open": {
-          "cover": [
-            [
-              0.0,
-              null
-            ]
-          ],
-          "decision": "unresolved",
-          "log_equal": -1.3631867743505195
-        }
+        "contact-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.366902358014895},
+        "bisector-close": {"cover": [[0.1120147705078125, 5.862420610072458]], "decision": "unresolved", "log_equal": -1.392335074275811},
+        "fixed-close": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.2736712170170439},
+        "contact-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.3722012388283584},
+        "bisector-open": {"cover": [[0.1453704833984375, 11.987561734040607]], "decision": "unresolved", "log_equal": -1.3708651378561252},
+        "fixed-open": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.3631867743505195}
       }
     },
     "hands": {
@@ -1915,76 +364,13 @@
         "openings": 49152,
         "covered": 11267,
         "uncovered": 37885,
-        "stop": {
-          "log": [
-            1288.7312670610572,
-            640.9153660167769
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "-1": {
-          "log": [
-            1204.1893543590281,
-            595.8093750787571
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0": {
-          "log": [
-            946.9360611489321,
-            421.16082686898443
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0.5": {
-          "log": [
-            596.7848309464132,
-            210.5181004635001
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "1": {
-          "log": [
-            0.09255087464261039,
-            -0.00020679863667251246
-          ],
-          "reject": [
-            false,
-            false
-          ]
-        },
-        "1.5": {
-          "log": [
-            1151.9960339864158,
-            622.9066616739482
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "2": {
-          "log": [
-            2405.6207460191413,
-            2263.95970376943
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [1288.7312670610572, 640.9153660167769], "reject": [true, true]},
+        "-1": {"log": [1204.1893543590281, 595.8093750787571], "reject": [true, true]},
+        "0": {"log": [946.9360611489321, 421.16082686898443], "reject": [true, true]},
+        "0.5": {"log": [596.7848309464132, 210.5181004635001], "reject": [true, true]},
+        "1": {"log": [0.09255087464261039, -0.00020679863667251246], "reject": [false, false]},
+        "1.5": {"log": [1151.9960339864158, 622.9066616739482], "reject": [true, true]},
+        "2": {"log": [2405.6207460191413, 2263.95970376943], "reject": [true, true]}
       },
       "first-S": {
         "signs": 2838,
@@ -1992,16 +378,7 @@
         "openings": 12288,
         "covered": 3258,
         "uncovered": 9030,
-        "stop": {
-          "log": [
-            599.8656160742154,
-            198.5173196110488
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [599.8656160742154, 198.5173196110488], "reject": [true, true]}
       },
       "last-L": {
         "signs": 9722,
@@ -2009,76 +386,13 @@
         "openings": 49152,
         "covered": 17245,
         "uncovered": 31907,
-        "stop": {
-          "log": [
-            2067.1699385116485,
-            973.775490857564
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "-1": {
-          "log": [
-            1929.7140446196672,
-            899.8773562720985
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0": {
-          "log": [
-            1493.0457708609974,
-            646.0712857244746
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "0.5": {
-          "log": [
-            898.7206894598673,
-            321.17235458424756
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "1": {
-          "log": [
-            0.07437897171842243,
-            -0.01386438594778974
-          ],
-          "reject": [
-            false,
-            false
-          ]
-        },
-        "1.5": {
-          "log": [
-            1909.5059893780165,
-            1008.928103063601
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        },
-        "2": {
-          "log": [
-            3742.0593399085947,
-            3667.288041184151
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [2067.1699385116485, 973.775490857564], "reject": [true, true]},
+        "-1": {"log": [1929.7140446196672, 899.8773562720985], "reject": [true, true]},
+        "0": {"log": [1493.0457708609974, 646.0712857244746], "reject": [true, true]},
+        "0.5": {"log": [898.7206894598673, 321.17235458424756], "reject": [true, true]},
+        "1": {"log": [0.07437897171842243, -0.01386438594778974], "reject": [false, false]},
+        "1.5": {"log": [1909.5059893780165, 1008.928103063601], "reject": [true, true]},
+        "2": {"log": [3742.0593399085947, 3667.288041184151], "reject": [true, true]}
       },
       "last-S": {
         "signs": 957,
@@ -2086,16 +400,7 @@
         "openings": 12288,
         "covered": 1082,
         "uncovered": 11206,
-        "stop": {
-          "log": [
-            159.93926313048206,
-            41.26137231134021
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [159.93926313048206, 41.26137231134021], "reject": [true, true]}
       },
       "equal-L": {
         "signs": 3201,
@@ -2103,16 +408,7 @@
         "openings": 30720,
         "covered": 4492,
         "uncovered": 26228,
-        "stop": {
-          "log": [
-            588.4870645935986,
-            229.0942907097302
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [588.4870645935986, 229.0942907097302], "reject": [true, true]}
       },
       "equal-S": {
         "signs": 6632,
@@ -2120,248 +416,35 @@
         "openings": 30720,
         "covered": 9849,
         "uncovered": 20871,
-        "stop": {
-          "log": [
-            1470.4011241298454,
-            563.7218025626216
-          ],
-          "reject": [
-            true,
-            true
-          ]
-        }
+        "stop": {"log": [1470.4011241298454, 563.7218025626216], "reject": [true, true]}
       }
     },
     "exposure": {
       "first": {
-        "close": [
-          {
-            "pairs": 6144,
-            "impulse": 1560.896168048429,
-            "absolute": 12625.847646218612,
-            "force": 778.4159945107681,
-            "bound": 2261.3281110206863,
-            "estimate": 2.0052210887951336,
-            "cover": [
-              [
-                1.0156899080558317,
-                3.2348698179864925
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 3296.3262641759065,
-            "absolute": 13158.781211832098,
-            "force": 411.66431409307995,
-            "bound": 2284.367608711757,
-            "estimate": 8.007316037188946,
-            "cover": [
-              [
-                5.081389599750614,
-                15.038483452192034
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 6144,
-            "impulse": 1664.8451072038836,
-            "absolute": 12493.811411090828,
-            "force": 715.709619233141,
-            "bound": 2260.1848630183867,
-            "estimate": 2.3261460548591057,
-            "cover": [
-              [
-                1.2347440753470822,
-                3.75050769211602
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 3140.5063734072073,
-            "absolute": 13159.729918561145,
-            "force": 432.9145493384634,
-            "bound": 2307.467497368839,
-            "estimate": 7.2543331662246375,
-            "cover": [
-              [
-                4.617782730521342,
-                13.214124983055443
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 6144, "impulse": 1560.896168048429, "absolute": 12625.847646218612, "force": 778.4159945107681, "bound": 2261.3281110206863, "estimate": 2.0052210887951336, "cover": [[1.0156899080558317, 3.2348698179864925]]}, {"pairs": 6144, "impulse": 3296.3262641759065, "absolute": 13158.781211832098, "force": 411.66431409307995, "bound": 2284.367608711757, "estimate": 8.007316037188946, "cover": [[5.081389599750614, 15.038483452192034]]}],
+        "open": [{"pairs": 6144, "impulse": 1664.8451072038836, "absolute": 12493.811411090828, "force": 715.709619233141, "bound": 2260.1848630183867, "estimate": 2.3261460548591057, "cover": [[1.2347440753470822, 3.75050769211602]]}, {"pairs": 6144, "impulse": 3140.5063734072073, "absolute": 13159.729918561145, "force": 432.9145493384634, "bound": 2307.467497368839, "estimate": 7.2543331662246375, "cover": [[4.617782730521342, 13.214124983055443]]}]
       },
       "last": {
-        "close": [
-          {
-            "pairs": 6144,
-            "impulse": 2972.3702592960253,
-            "absolute": 13130.487839499625,
-            "force": 388.3320278730271,
-            "bound": 2273.099633735096,
-            "estimate": 7.654198072655242,
-            "cover": [
-              [
-                4.6983800057604626,
-                15.135351709015369
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 1851.0399424083193,
-            "absolute": 12488.468241719649,
-            "force": 879.4958297691012,
-            "bound": 2257.1584566986257,
-            "estimate": 2.1046602834879646,
-            "cover": [
-              [
-                1.217603343188634,
-                3.1862329428861154
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 6144,
-            "impulse": 2903.752841288212,
-            "absolute": 12959.042570814738,
-            "force": 402.1577425583018,
-            "bound": 2288.3096168840993,
-            "estimate": 7.220432516892916,
-            "cover": [
-              [
-                4.4478555656578775,
-                13.92868634234542
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 1858.6486401878863,
-            "absolute": 12411.448051875741,
-            "force": 946.9122448917667,
-            "bound": 2247.631128447326,
-            "estimate": 1.9628520490833152,
-            "cover": [
-              [
-                1.1431526280075541,
-                2.937381952814921
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 6144, "impulse": 2972.3702592960253, "absolute": 13130.487839499625, "force": 388.3320278730271, "bound": 2273.099633735096, "estimate": 7.654198072655242, "cover": [[4.6983800057604626, 15.135351709015369]]}, {"pairs": 6144, "impulse": 1851.0399424083193, "absolute": 12488.468241719649, "force": 879.4958297691012, "bound": 2257.1584566986257, "estimate": 2.1046602834879646, "cover": [[1.217603343188634, 3.1862329428861154]]}],
+        "open": [{"pairs": 6144, "impulse": 2903.752841288212, "absolute": 12959.042570814738, "force": 402.1577425583018, "bound": 2288.3096168840993, "estimate": 7.220432516892916, "cover": [[4.4478555656578775, 13.92868634234542]]}, {"pairs": 6144, "impulse": 1858.6486401878863, "absolute": 12411.448051875741, "force": 946.9122448917667, "bound": 2247.631128447326, "estimate": 1.9628520490833152, "cover": [[1.1431526280075541, 2.937381952814921]]}]
       },
       "equal": {
-        "close": [
-          {
-            "pairs": 6144,
-            "impulse": 3770.5470392101424,
-            "absolute": 13309.42565309921,
-            "force": 783.1430223972229,
-            "bound": 2297.914700692275,
-            "estimate": 4.8146340213418375,
-            "cover": [
-              [
-                3.5414133014569584,
-                6.666794620106238
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 4347.47277626854,
-            "absolute": 13561.809279601417,
-            "force": 895.286470996044,
-            "bound": 2330.8811888239106,
-            "estimate": 4.855957190363653,
-            "cover": [
-              [
-                3.7142796127242605,
-                6.444814035137544
-              ]
-            ]
-          }
-        ],
-        "open": [
-          {
-            "pairs": 6144,
-            "impulse": 3813.5641823007277,
-            "absolute": 13330.622094410439,
-            "force": 732.7786043165705,
-            "bound": 2287.482905116649,
-            "estimate": 5.204251543148516,
-            "cover": [
-              [
-                3.8004852785487424,
-                7.325451127744927
-              ]
-            ]
-          },
-          {
-            "pairs": 6144,
-            "impulse": 4348.987519229797,
-            "absolute": 13288.505448208412,
-            "force": 894.0838472423368,
-            "bound": 2332.1418977153244,
-            "estimate": 4.864183077061034,
-            "cover": [
-              [
-                3.72000387115796,
-                6.457826505192895
-              ]
-            ]
-          }
-        ]
+        "close": [{"pairs": 6144, "impulse": 3770.5470392101424, "absolute": 13309.42565309921, "force": 783.1430223972229, "bound": 2297.914700692275, "estimate": 4.8146340213418375, "cover": [[3.5414133014569584, 6.666794620106238]]}, {"pairs": 6144, "impulse": 4347.47277626854, "absolute": 13561.809279601417, "force": 895.286470996044, "bound": 2330.8811888239106, "estimate": 4.855957190363653, "cover": [[3.7142796127242605, 6.444814035137544]]}],
+        "open": [{"pairs": 6144, "impulse": 3813.5641823007277, "absolute": 13330.622094410439, "force": 732.7786043165705, "bound": 2287.482905116649, "estimate": 5.204251543148516, "cover": [[3.8004852785487424, 7.325451127744927]]}, {"pairs": 6144, "impulse": 4348.987519229797, "absolute": 13288.505448208412, "force": 894.0838472423368, "bound": 2332.1418977153244, "estimate": 4.864183077061034, "cover": [[3.72000387115796, 6.457826505192895]]}]
       }
     },
     "checks": {
       "first": {
-        "repeat": {
-          "total": 37061.56866842599,
-          "df": 36864,
-          "p": 0.46614012033593594,
-          "reject": false
-        },
-        "surface": {
-          "total": 36983.71015968478,
-          "df": 36864,
-          "p": 0.6578723904188772,
-          "reject": false
-        }
+        "repeat": {"total": 37061.56866842599, "df": 36864, "p": 0.46614012033593594, "reject": false},
+        "surface": {"total": 36983.71015968478, "df": 36864, "p": 0.6578723904188772, "reject": false}
       },
       "last": {
-        "repeat": {
-          "total": 37264.317345261006,
-          "df": 36864,
-          "p": 0.14116735657354829,
-          "reject": false
-        },
-        "surface": {
-          "total": 37040.90714392488,
-          "df": 36864,
-          "p": 0.5137968607352633,
-          "reject": false
-        }
+        "repeat": {"total": 37264.317345261006, "df": 36864, "p": 0.14116735657354829, "reject": false},
+        "surface": {"total": 37040.90714392488, "df": 36864, "p": 0.5137968607352633, "reject": false}
       },
       "equal": {
-        "repeat": {
-          "total": 36819.52130662797,
-          "df": 36864,
-          "p": 0.8717636355336802,
-          "reject": false
-        },
-        "surface": {
-          "total": 36604.77599646829,
-          "df": 36864,
-          "p": 0.33984434709462635,
-          "reject": false
-        }
+        "repeat": {"total": 36819.52130662797, "df": 36864, "p": 0.8717636355336802, "reject": false},
+        "surface": {"total": 36604.77599646829, "df": 36864, "p": 0.33984434709462635, "reject": false}
       }
     }
   }

@@ -2,7 +2,6 @@
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-import json
 from pathlib import Path
 
 import numpy as np
@@ -77,5 +76,5 @@ if __name__ == '__main__':
     parser.add_argument('--workers', type=int, default=1)
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
-    args.out.write_text(json.dumps(run(args.root, args.workers), allow_nan=False,
-                                    indent=2)+'\n', encoding='utf-8')
+    args.out.write_text(panel.dump(run(args.root, args.workers))+'\n',
+                        encoding='utf-8', newline='\n')

@@ -2,7 +2,6 @@
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-import json
 from pathlib import Path
 
 import numpy as np
@@ -94,15 +93,6 @@ def run(root, workers, repeat):
     return result
 
 
-def dump(result, depth=0):
-    """Keep each inversion on a single line in the evidence file."""
-    if depth == 4 or not isinstance(result, dict):
-        return json.dumps(result, allow_nan=False)
-    padding = '  '*depth
-    rows = [padding+'  '+json.dumps(k)+': '+dump(v, depth+1) for k, v in result.items()]
-    return '{\n'+',\n'.join(rows)+'\n'+padding+'}'
-
-
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('root', type=Path)
@@ -110,5 +100,5 @@ if __name__ == '__main__':
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--workers', type=int, default=1)
     args = parser.parse_args()
-    args.out.write_text(dump(run(args.root, args.workers, not args.development))+'\n',
+    args.out.write_text(panel.dump(run(args.root, args.workers, not args.development))+'\n',
                         encoding='utf-8', newline='\n')

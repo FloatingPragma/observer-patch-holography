@@ -20,6 +20,19 @@ REPEAT_PLAN = '07a34b49481ae06a2b8f06ae5e61510b0ed99a8da9adba77d3dd4042ded0b906'
 PLAN = '001ec07de4cff615ab3568dbea803975eaee1978f833882df4713ac8053db5d0'
 
 
+def dump(result, depth=0):
+    """Keep individual readings together in a diff of the evidence files."""
+    if not isinstance(result, dict):
+        return json.dumps(result, allow_nan=False)
+    if not any(isinstance(v, dict) for v in result.values()):
+        row = json.dumps(result, allow_nan=False)
+        if len(row) <= 180:
+            return row
+    padding = '  '*depth
+    rows = [padding+'  '+json.dumps(k)+': '+dump(v, depth+1) for k, v in result.items()]
+    return '{\n'+',\n'.join(rows)+'\n'+padding+'}'
+
+
 def digest(record):
     """Cover both sets of receipts and the individual file digests across hosts."""
     return sha256(json.dumps(record, sort_keys=True, separators=(',', ':'),

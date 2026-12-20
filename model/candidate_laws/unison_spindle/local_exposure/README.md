@@ -1,10 +1,11 @@
 # Can the receivers read an interval without its report count?
 
-**Yes, when the stations share a calibration.** On new settlements
-the receivers distinguish 4 from 16 and 2 from 8 in either order
-using the impulse and mean force. Letting each pair have its own
-unrestricted gain leaves equal exposure possible. A surface response
-of one unit per report fits every calibrated interval.
+**The impulse and mean force distinguish 4 from 16 and 2 from 8
+in either order.** This first experiment uses a shared calibration.
+In a [second experiment on 96 new settings](GROUPS.md) each station
+can have its own stable gain. Letting that gain change freely at
+every preparation leaves the order open on the new settings.
+A surface response of one unit per report fits both experiments.
 
 ## 1 · Substrate
 
@@ -170,9 +171,9 @@ identity or rest mass.
 From the repository root set `LDC` to a clean checkout of the
 [specified Collider commit](https://github.com/muellerberndt/large-defect-collider/tree/5e1371f8276a9b01989c3dbc855c178da660f31d).
 Use a fresh output directory for a full replay. On restart
-the [generator](panel.py) checks existing paired receipts against
-their pins and runs incomplete bookings. The [study](study.py)
-reads both deliveries again.
+the [generator](panel.py) checks completed paired receipts against
+their pins. It needs a clean destination for each new run.
+The [study](study.py) reads both deliveries again.
 
 ```sh
 p=model.candidate_laws.unison_spindle.local_exposure

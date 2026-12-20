@@ -65,9 +65,9 @@ def test_individual_groups_recover_the_first_reader(axis, swap):
 
 def test_summary_round_trip():
     tree = {'selection': [1, 4], 'a': {'b': {'c': {'d': {'cover': [[0., None]]}}}}}
-    assert json.loads(grouped.dump(tree)) == tree
+    assert json.loads(panel.dump(tree)) == tree
     with pytest.raises(ValueError):
-        grouped.dump({'bad': float('nan')})
+        panel.dump({'bad': float('nan')})
 
 
 @pytest.mark.parametrize('which', ['home', 'preparation'])
@@ -89,3 +89,70 @@ def test_unstable_calibration_can_reverse_a_pooled_reading(which):
     assert test_gain(which)['decision'] == 'unresolved'
     assert test_gain('pair')['decision'] == 'unresolved'
     assert test_gain('all')['decision'] == 'earlier'
+
+
+def test_repeated_settings_are_distinct():
+    first, second = panel.pins(), panel.pins(True)
+    assert len(set(second.values())) == 96
+    assert set(first.values()).isdisjoint(second.values())
+
+
+@pytest.mark.parametrize('repeat', [False, True])
+def test_evidence_and_unresolved_cases(repeat):
+    record = json.loads((panel.HERE/('repeat_results.json' if repeat else 'grouped.json')).read_bytes())
+    original = json.loads((panel.HERE/'results.json').read_bytes())
+    pins = panel.pins(repeat)
+    assert record['plan'] == (panel.REPEAT_PLAN if repeat else panel.PLAN)
+    assert record['manifests'] == panel.digest(list(pins.values()))
+    assert record['kernel'] == panel.standalone.KERNEL
+    assert record['homes'] == original['homes']
+    assert record['receivers'] == [0, 319]
+    assert len(record['passes']) == len(pins)
+    if not repeat:
+        assert record['passes'] == original['passes']
+    counts = {}
+    choices = ('own', 'bisector') if repeat else ('own', 'bisector', 'contact', 'fixed')
+    total = 0
+    for code, needed in [('4-16', 23), ('2-8', 13)]:
+        results = record[code]
+        assert results['starts'] == sum(v >= needed for v in record['passes'])
+        for index, (order, target) in enumerate([('first', .25), ('last', 4.), ('equal', 1.)]):
+            expected = {a+'-'+t for a in choices for t in ('open', 'close')}
+            assert set(results[order]) == expected
+            for name, entries in results[order].items():
+                assert set(entries) == set(grouped.GROUPS)
+                axis = name.split('-')[0]
+                for group, result in entries.items():
+                    total += 1
+                    cover = result['cover']
+                    assert any(a <= target and (b is None or b >= target) for a, b in cover)
+                    dec = result['decision']
+                    if dec == 'unresolved':
+                        assert result['log_equal'] < ratio.LIMIT
+                    else:
+                        assert dec == ('later' if index == 0 else 'earlier')
+                        assert index != 2 and result['log_equal'] > ratio.LIMIT
+                        if index == 0:
+                            assert cover[-1][1] < 1
+                        else:
+                            assert cover[0][0] > 1
+                    decisions = counts.setdefault(group, {method: [0, 0] for method in choices})
+                    decisions[axis][int(needed == 13)] += int(dec != 'unresolved')
+                    if not repeat and group == 'pair' and axis != 'own':
+                        previous = original[code]['hidden'][order][name]
+                        assert previous['decision'] == dec
+                        assert result['log_equal'] == pytest.approx(previous['log_equal'], abs=1.e-8)
+    assert total == (96 if repeat else 192)
+    if repeat:
+        assert counts == {
+            'home': {'own': [4, 4], 'bisector': [4, 3]},
+            'preparation': {'own': [4, 3], 'bisector': [3, 3]},
+            'pair': {'own': [0, 0], 'bisector': [0, 0]},
+            'all': {'own': [4, 4], 'bisector': [4, 4]},
+        }
+    else:
+        full = {'own': [4, 4], 'bisector': [4, 4], 'contact': [4, 4], 'fixed': [1, 0]}
+        assert counts == {'home': full, 'all': full,
+                          'preparation': dict(full, contact=[4, 1]),
+                          'pair': {'own': [1, 0], 'bisector': [0, 0],
+                                   'contact': [0, 0], 'fixed': [0, 0]}}
