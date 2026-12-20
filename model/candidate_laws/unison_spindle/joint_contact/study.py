@@ -53,8 +53,23 @@ def one(job):
     signs = np.stack(arms)
     data = response.collect(info, tape, signs)
     total, err = audit.verify(info, tape, signs, data, seed)
+    contrasts = tape['lo'][:48]-tape['hi'][:48]
     return data, dict(key=key, writes=info['passes'], signs=total, one=len(data),
+                      openings=len(contrasts)*len(info['faces']),
+                      port_bound=int(np.ceil(np.max(abs(contrasts))/3)),
                       discrepancy=err, manifest=sha256(raw).hexdigest())
+
+
+def ambiguity(entries):
+    """A fixed-ratio split imitates all signs, including those after long waits."""
+    m = sum(e['openings'] for e in entries)
+    z = max(e['port_bound'] for e in entries)
+    numerator = m*(11*z+528)
+    previous, n = 0, 1
+    while 84*n <= 1000*numerator:
+        previous, n = n, previous+n
+    return dict(openings=m, port_bound=z, extra_turns=n,
+                tv_numerator=numerator, tv_denominator=84*n)
 
 
 def gather(root, level, workers):
@@ -67,7 +82,14 @@ def gather(root, level, workers):
                       writes=sum(e['writes'] for e in entries),
                       signs=sum(e['signs'] for e in entries),
                       discrepancy=max(e['discrepancy'] for e in entries),
+                      split_alternative=ambiguity(entries),
                       manifests_sha256=digest.hexdigest())
+
+
+def compare(data):
+    results = local.measure(data)
+    audit.check_scores(data, results)
+    return dict(**bounds.measure(data), independent=results)
 
 
 def measure(root, workers):
@@ -76,11 +98,11 @@ def measure(root, workers):
                   two_sided=float(bounds.TWO), levels={})
     for level in panel.KEYS:
         data, stats = gather(root, level, workers)
-        stats['all'] = dict(**bounds.measure(data), independent=local.measure(data))
+        stats['all'] = compare(data)
         if level == 2:
             charged = ((data['before'] == data['after']) & (data['after'] != 1)
                        & (data['start'] != data['end']))
-            stats['moving'] = dict(**bounds.measure(data[charged]), independent=local.measure(data[charged]))
+            stats['moving'] = compare(data[charged])
         result['levels'][level] = stats
         print('checked level', level, flush=True)
     return result

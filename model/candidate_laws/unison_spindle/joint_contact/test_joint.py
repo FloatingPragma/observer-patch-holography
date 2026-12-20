@@ -10,7 +10,7 @@ from scipy.linalg import expm
 from model.candidate_laws.chime import ports
 from model.candidate_laws.unison_spindle import clock
 from model.candidate_laws.unison_spindle.joint_contact import (
-    audit, bounds, local, panel, response, study,
+    audit, bounds, field, local, panel, response, study,
 )
 
 
@@ -95,6 +95,8 @@ def test_tail_bound_and_tilt_intervals(rows):
     z = abs(model.z)*model.coupled
     for rate in local.RATES:
         lower, upper = local.fast_band(model, rate)
+        np.testing.assert_allclose((lower, upper), audit.rotated_band(data, rate),
+                                   rtol=0., atol=1.e-12)
         for x, y in product([rate, -rate, 1.01*rate, -123., 1.e4], [-2., 0., 1.]):
             p = model.probability(x, y)
             assert np.all((lower <= p+1.e-9) & (p <= upper+1.e-9))
@@ -132,3 +134,95 @@ def test_least_favourable_independent_signs():
         probability = np.prod(np.where(outcomes, q, 1-np.array(q)), axis=1)
         assert probability@np.exp(score['log_evidence']) <= 1.+1.e-12
     assert bounds.ranges([(0., .5), (.5, 1.), (1.5, 2.)]) == [[0., 1.], [1.5, 2.]]
+
+
+def test_fixed_ratio_split(rows):
+    # Compare literal products with the generator. Shift BOTH frequencies.
+    from decimal import Decimal, localcontext
+
+    x = clock.LOW
+    g = np.zeros((5, 5))
+    g[:3, :3] = np.eye(3)-clock.AXIS
+    g[3:, 3:] = np.eye(2)*clock.RHO
+    for port in np.unique(rows['port']):
+        sample = rows[rows['port'] == port]
+        row = sample[abs(sample['z']).argmax()]
+        h = row['z']*ports.H[port]
+        for n in (8, 34, 144):
+            u = np.linalg.matrix_power(expm(1j*h/n)@expm(-1j*(x/n+2*np.pi)*g), n)
+            target = expm(1j*(h-x*g))
+            assert np.linalg.norm(u-target, ord=2) <= (np.pi*abs(row['z'])/24+2*np.pi)/n
+    result = study.ambiguity([dict(openings=1400000, port_bound=6),
+                              dict(openings=31011, port_bound=4)])
+    n = result['extra_turns']
+    assert 1000*result['tv_numerator'] < result['tv_denominator'] == 84*n
+    with localcontext() as ctx:
+        ctx.prec = 60
+        turns = n*(3+Decimal(5).sqrt())/2
+        assert n*abs(turns-round(turns)) < 1
+
+
+def test_identical_arms_and_strict_stopping(rows):
+    checks = study.compare(rows)
+    for check in checks['tests'].values():
+        np.testing.assert_allclose(check['margin'], check['margin'][0])
+    answers = list(checks['answers'].values())
+    assert all(a['inside'] == answers[0]['inside'] for a in answers)
+    allowed = np.ones(3, bool)
+    for row in local.measure(rows):
+        np.testing.assert_allclose(row['log_evidence'], row['log_evidence'][0])
+        allowed &= np.exp(row['log_evidence']) > 1000
+        np.testing.assert_array_equal(row['excludes'], allowed)
+
+
+def test_field_with_other_endpoint_and_dense_ring_matrix(archive, rows):
+    from model.candidate_laws.chime import sphere
+
+    info, tape, signs = archive
+    values = field.contacts(info, tape, rows)
+    # The field uses no signs, and duplicate appearances do not add measurements.
+    opposed = response.collect(info, tape, -signs[:1])
+    np.testing.assert_allclose(field.contacts(info, tape, np.repeat(opposed, 2)), values)
+    grid = response.reader.layout(info)
+    words = sphere._codes(info).reshape(grid.n, -1, 3).astype(int)
+    edge = {int(home): e for e, pair in enumerate(grid.pair)
+            for k, home in enumerate(pair) if grid.slot[e, k] == 0}
+    t, e = np.unique([(row['report'], edge[row['start']]) for row in rows], axis=0).T
+    assert len(e) == values[0]
+    B = np.zeros((len(grid.pair), grid.corners))
+    for corner, ids, backward in grid.rings:
+        B[ids, corner[:, None]] = np.where(backward, -2., 2.)/ids.shape[1]
+    code = words[grid.pair[e, 1], t, grid.slot[e, 1]]
+    x = code//27-code//3 % 3+(tape['lo'][t, e]+tape['hi'][t, e])/2-tape['close'][t, e]
+    rate = tape['rate'][t]
+    y = (B[e]*(.4*rate[:, :, 1]-.6*rate[:, :, 3])).sum(axis=1)
+    G = (39/25)*(B[e]@B[e].T)*(t[:, None] == t)
+    assert np.any(G-np.diag(np.diag(G)))
+    for v in (0., .2, .5, .9, 1.):
+        w = (1-v)*y+v*G@x/6
+        score = w@((1-v)*x-v*y)
+        variance = (1-v)**2*6*(w@w)+v*v*(w@G@w)
+        np.testing.assert_allclose(np.polynomial.polynomial.polyval(v, values[1:4]),
+                                   score, rtol=1.e-11, atol=1.e-11)
+        np.testing.assert_allclose(np.polynomial.polynomial.polyval(v, values[4:]),
+                                   variance, rtol=1.e-11, atol=1.e-11)
+
+
+def test_field_weak_signal_and_transfer(rows):
+    weak = field.estimate(np.zeros(9))
+    assert weak['gain'] is None and weak['cover'] == [[0., None]]
+    hand = dict(inside=[[.4, .6]], outside=False)
+    phase = dict(answers=dict(joint=hand))
+    assert field.quotient(hand, weak) is None
+    failed = field.transfer(rows, [np.zeros(9)], weak, phase)
+    assert not failed['compatible']
+    # The positive root in v is 1/3, hence b=1/2.
+    strong = np.array([300., 200., -600., 0., 10., 0., 0., 0., 0.])
+    trained = field.estimate(strong)
+    measured = field.transfer(rows, [strong], trained, phase)
+    assert abs(trained['gain']-.5) < 1.e-12
+    a, b = trained['cover'][0]
+    assert 0 < a < .5 < b < 1
+    np.testing.assert_allclose(measured['angle_per_gain'], [[.4/b, .6/a]])
+    np.testing.assert_allclose(measured['predictions'], bounds.calibration()['spindle'])
+    assert field.quotient(dict(hand, outside=True), trained) is None
