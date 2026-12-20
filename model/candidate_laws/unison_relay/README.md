@@ -6,6 +6,20 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**What do ordinary starts predict?** On [192 random L0 settlements](strings/HEAT.md)
+the measured transfers and opening comparisons predict a change
+in the next loop readings. The [circle description](strings/SCALAR.md)
+uses the same current and a scalar. Two routes with identical initial
+phases separate on the next write. The [magnetic flux test](strings/FLUX.md)
+finds no conserved nonzero momentum in the proposed assignment.
+
+**Can a sender range a response?** Home 1 identified the responding
+home in [144 of 192 controlled trials](radar/README.md). A round surface
+and a three-dimensional optical ball both reproduce the visible lags.
+The [clock and gravity comparison](radar/OPTICAL.md) excludes a proposed
+central clock placement and shows why the boundary times allow both
+signs of volume change.
+
 **Can a path behave like a string?** Home 14 distinguished a direct
 exchange from a detour with the same endpoints in 79 of 96 trials.
 The [path and frequency tests](strings/README.md) trace that signal

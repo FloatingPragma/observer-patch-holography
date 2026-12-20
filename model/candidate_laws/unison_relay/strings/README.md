@@ -12,6 +12,22 @@ confinement, a physical tension and a string spectrum open.
 [Deliveries](paths.npz) · [Receipts](receipts.json) ·
 [Reader](read.py) · [Scores](read.json) · [Tests](test_paths.py)
 
+## What would connect this to string theory or M-theory?
+
+* [One circle and an integer route](SCALAR.md). The central electric
+  response admits a dual scalar description. The measured route matters
+  even when the first circle coordinates and endpoint charges agree.
+  [Counting magnetic flux](FLUX.md) then tests a proposed conserved
+  momentum. The principal integer changes in 88 of 127 random histories
+  with at least two writes.
+* [From turns to loop response](HEAT.md). On 192 unconditioned L0
+  starts the opening has a circle heat kernel. The measured next
+  response distinguishes the force and exchange from fresh diffusion.
+* [Eight directions](TRIALITY.md). After separating the uniform and
+  slow angular channels the remaining eight admit a finite spin
+  symmetry. The [oscillator test](EIGHT.md) distinguishes a five
+  and a three from one common vibration on the known paths.
+
 ## Which string theory prediction?
 
 There are three useful questions for reverse engineering.
@@ -204,5 +220,14 @@ python -B -m "$base.runs" ../large-defect-collider
 python -B -m "$base.read"
 python -B -m "$base.add"
 python -B -m "$base.modes"
+python -B -m "$base.random_runs" ../large-defect-collider
+python -B -m "$base.validation_runs" ../large-defect-collider
+for task in heat scalar flux triality eight
+do
+    python -B -m "$base.$task"
+done
+python -B -c 'import json
+from model.candidate_laws.unison_relay.strings import heat, validation_runs
+print(json.dumps(heat.report(validation_runs), indent=1))'
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison_relay/strings
 ~~~
