@@ -824,6 +824,17 @@ orders all eight unequal comparisons and leaves the equal controls
 open. Letting each gain vary freely between preparations leaves
 all eight unresolved. A constant response per report still fits.
 
+## Can two patches recognize the same mark?
+
+Homes 0 and 160 use [disjoint groups of readings](patch_signals/README.md)
+to distinguish the third and fourth marks. Both are right in 341
+of 448 comparisons. In a separate experiment they share the first
+20 reports of transfers. One later panel at an unknown mark then
+identifies an opening sign on the opposite patch in 814 and 800
+of 1,268 queries. The field response beats the early instrument
+in both directions. No reply or physical duration follows from
+these comparisons.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
