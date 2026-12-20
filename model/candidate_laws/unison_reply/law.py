@@ -38,7 +38,7 @@ def priority(base, loads, last_close, previous):
     return visits, order, ids[keys]
 
 
-def _run(level, seed, forward, late, phase):
+def _run(level, seed, forward, late, phase, exchange):
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
     n = len(faces)
@@ -65,6 +65,8 @@ def _run(level, seed, forward, late, phase):
     writes = spindle.Spindle(log, flags[0], np.random.default_rng([seed, 638]))
     mesh = field.Mesh(log)
     m = len(mesh.ends)
+    if exchange is not None and (level != 0 or exchange != (3, 9)):
+        raise ValueError("unknown offer control")
     # An optional intervention changes only one incoming preparation.
     if phase is not None:
         home, angle = phase
@@ -84,6 +86,10 @@ def _run(level, seed, forward, late, phase):
         writes.idx, writes.layers = ids, first
         errors = np.sqrt(2 / field.S) * rng.normal(size=(2, m))
         lo, hi = field.central(electric) + errors
+        # Supplied control acts on the two actual offers before either is used.
+        if exchange is not None and len(journal) + 1 == exchange[0]:
+            e = exchange[1]
+            lo[e], hi[e] = hi[e], lo[e]
         if (lo == hi).any():
             raise ArithmeticError("opening tie")
         coins = (lo[ids] > hi[ids]).astype(np.uint8)
@@ -113,6 +119,8 @@ def _run(level, seed, forward, late, phase):
         readings.append((lo, hi, rate, last, observed))
         journal.append(codes)
     t = len(journal)
+    if exchange is not None and t < exchange[0]:
+        raise ValueError("sphere settled before the offer control")
     raw = np.concatenate(journal, axis=1).tobytes() if journal else b""
     log.update(
         passes=t,
@@ -145,12 +153,12 @@ def _run(level, seed, forward, late, phase):
     return log, tape, book
 
 
-def simulate(level, seed, *, late=True, phase=None):
+def simulate(level, seed, *, late=True, phase=None, exchange=None):
     with versions.active_reads(trigger):
-        return _run(level, seed, None, late, phase)
+        return _run(level, seed, None, late, phase, exchange)
 
 
-def settle(level, seed, collider, *, phase=None):
+def settle(level, seed, collider, *, phase=None, exchange=None):
     """Use the Collider at every pass, sending both new orders and new slots."""
     with Popen(
         ["node", spindle.HERE / "repair.mjs", collider],
@@ -170,7 +178,7 @@ def settle(level, seed, collider, *, phase=None):
 
         try:
             with versions.active_reads(trigger):
-                return _run(level, seed, serve, False, phase)
+                return _run(level, seed, serve, False, phase, exchange)
         finally:
             proc.stdin.close()
             if proc.wait():

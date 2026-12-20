@@ -48,11 +48,11 @@ def pin():
     )
 
 
-def settle(base, seed, *, control=False, phase=None):
-    if control and phase is not None:
+def settle(base, seed, *, control=False, phase=None, exchange=None):
+    if control and (phase is not None or exchange is not None):
         raise ValueError("ordinary control only")
     driver, reader = (thread, thread) if control else (law, records)
-    opts = {} if control else dict(phase=phase)
+    opts = {} if control else dict(phase=phase, exchange=exchange)
     sample = driver.settle(0, seed, base, **opts)
     late = driver.simulate(0, seed, late=True, **opts)
     if sample[0] != late[0] or full_digest(sample) != full_digest(late):
