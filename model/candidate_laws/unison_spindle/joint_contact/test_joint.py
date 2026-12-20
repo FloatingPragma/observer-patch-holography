@@ -10,7 +10,7 @@ from scipy.linalg import expm
 from model.candidate_laws.chime import ports
 from model.candidate_laws.unison_spindle import clock
 from model.candidate_laws.unison_spindle.joint_contact import (
-    audit, bounds, field, local, panel, response, seals, study, window,
+    audit, bounds, field, local, panel, response, seals, station, study, window,
 )
 
 
@@ -301,3 +301,57 @@ def test_delivery_bound_covers_every_private_read():
     books[2, 1] = -1
     with pytest.raises(AssertionError):
         seals.count(tape, seal, books, 2)
+
+
+def test_stationary_contacts_exhausted():
+    # Every three-slot report and its two reply choices at each slot.
+    # This includes counterfactual tuples, independent of any law output.
+    cases = []
+    resident = []
+    for initial in range(3):
+        for peers in product(range(3), repeat=3):
+            for choices in product((0, 1), repeat=3):
+                a, crossed, row = initial, False, []
+                for b, bit in zip(peers, choices, strict=True):
+                    x = (a+b)//2 + (a+b)%2*bit
+                    y = a+b-x
+                    if a != x and a == y:
+                        crossed = True
+                    row.append(27*a+9*b+3*x+y)
+                    a = x
+                cases.append(row)
+                resident.append(not crossed and a != initial)
+    _, stayed, _, _ = station.classify(np.array(cases)[:, None, :])
+    np.testing.assert_array_equal(stayed[:, 0], resident)
+    assert stayed.any()
+
+
+def test_stationary_budget_and_an_exchange_control():
+    # 0 meets 2, then a later 1 meets 2 and takes the double, then 2 meets 0.
+    # No second strict hit is possible until the odd exchange in the middle.
+    words = np.array([[[22, 40, 40], [52, 80, 80], [58, 40, 40]]])
+    fired, stayed, fresh, strict = station.classify(words)
+    assert fired.all() and strict == 2
+    assert stayed.tolist() == fresh.tolist() == [[True, False, True]]
+    with pytest.raises(ValueError, match='broken home history'):
+        station.classify(words[:, ::2])
+
+
+def test_stationary_cross_check_from_peer(archive):
+    from model.candidate_laws.chime import sphere
+
+    info, _, signs = archive
+    grid = response.reader.layout(info)
+    words = sphere._codes(info).astype(int).reshape(grid.n, -1, 3)
+    fired, stayed, fresh, endpoints = station.classify(words)
+    received = np.zeros_like(fired)
+    moved = np.zeros_like(fired)
+    for (a, b), (u, v) in zip(grid.pair, grid.slot, strict=True):
+        for i, peer, slot in ((a, b, v), (b, a, u)):
+            x = words[peer, :, slot]
+            received[i] |= x%3 != x//9 % 3
+            moved[i] |= (x%3 == x//27) & (x%3 != x//9 % 3)
+    np.testing.assert_array_equal(received, signs[0].T != 0)
+    np.testing.assert_array_equal(stayed, received & ~moved)
+    np.testing.assert_array_equal(fresh[:, 1:], stayed[:, 1:] & received[:, :-1])
+    assert stayed.sum() <= endpoints == 2*info['strict_repairs']

@@ -206,6 +206,14 @@ A physical clock must also predict the intervals between
 independently identified returns. These data establish
 no such ranging relation, proper time or particle mass.
 
+**Can the same home supply repeated readings?**
+A [limit on stationary hands](STATION.md) follows from
+the transfer rule on all three arms. A home can record
+at most one active sign between exchanges. On 424
+enabled relay candidates the two stations never both
+have a fresh single-opening reading that stays at home
+and uses a mixing port inside the respective intervals.
+
 ## Replay
 
 Use Python with the model requirements, Node and a clean

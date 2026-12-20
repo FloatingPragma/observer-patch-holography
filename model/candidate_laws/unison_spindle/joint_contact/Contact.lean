@@ -95,4 +95,46 @@ entry K. Clear the electric variance denominator. -/
 theorem orthogonal {F : Type} [CommRing F] (v K : F) :
     (1-v)*(v*K)*6 - v*(1-v)*K*6 = 0 := by grind
 
+section Station
+
+/-- A transfer changes the local load. On an odd total this
+also exchanges the hands, so exclude such a change here. -/
+def stays (a b x : Nat) : Prop :=
+  a ≤ 2 ∧ b ≤ 2 ∧ (a+b)/2 ≤ x ∧ x ≤ (a+b+1)/2 ∧
+  ((a+b)%2 = 1 → x = a)
+
+/-- The only remaining change consumes a vacancy and a double. -/
+theorem consumes (a b x : Nat) (h : stays a b x) (changed : x ≠ a) :
+    x = 1 ∧ a ≠ 1 ∧ ((a = 0 ∧ b = 2) ∨ (a = 2 ∧ b = 0)) := by
+  unfold stays at h
+  omega
+
+/-- A finite sequence of local contacts without an exchange.
+Count contact changes even if the detector groups several contacts. -/
+inductive Resident : Nat → Nat → Nat → Prop
+  | start (a : Nat) : Resident a a 0
+  | step {a u v b k : Nat} (path : Resident a u k) (repair : stays u b v) :
+      Resident a v (k + if v = u then 0 else 1)
+
+/-- At most one active sign in a whole stretch without an exchange. -/
+theorem one_change {a v k : Nat} (h : Resident a v k) :
+    (k = 0 ∧ a = v) ∨ (k = 1 ∧ v = 1 ∧ a ≠ 1) := by
+  induction h with
+  | start => omega
+  | @step u v b k _ repair ih =>
+    by_cases same : v = u
+    · rw [if_pos same]
+      omega
+    · have change := consumes u b v repair same
+      rw [if_neg same]
+      omega
+
+/-- With an odd input, reversing the reply exchanges the hand
+in exactly one of the two assignments. -/
+theorem reply (a b : Nat) (ha : a ≤ 2) (hb : b ≤ 2) (odd : (a+b)%2 = 1) :
+    (a = (a+b)/2 ∧ a ≠ (a+b+1)/2) ∨ (a ≠ (a+b)/2 ∧ a = (a+b+1)/2) := by
+  omega
+
+end Station
+
 end Spindle.JointContact

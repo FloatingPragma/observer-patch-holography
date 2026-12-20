@@ -1,0 +1,48 @@
+{
+  "1": {
+    "manifest": "729b8d9c0030af8ae45247af7331d213e78a0b1af6ca8c736d2cab7de72e4cbd",
+    "homes": 80,
+    "settlements": 48,
+    "totals": {
+      "active": 14442,
+      "strict_endpoints": 912,
+      "stayed": 519,
+      "fresh": 475,
+      "mixing": 324
+    }
+  },
+  "2": {
+    "manifest": "389b1662190d7c01f6c376454867fffaa640f4b299f43cf79a27330261d97cd2",
+    "homes": 320,
+    "settlements": 96,
+    "totals": {
+      "active": 224427,
+      "strict_endpoints": 7988,
+      "stayed": 4525,
+      "fresh": 4146,
+      "mixing": 2799
+    },
+    "relay": {
+      "candidates": {
+        "cases": 926,
+        "settlements": 88
+      },
+      "enabled": {
+        "cases": 424,
+        "settlements": 84
+      },
+      "at_sender": {
+        "cases": 9,
+        "settlements": 5
+      },
+      "at_relay": {
+        "cases": 11,
+        "settlements": 7
+      },
+      "both": {
+        "cases": 0,
+        "settlements": 0
+      }
+    }
+  }
+}
