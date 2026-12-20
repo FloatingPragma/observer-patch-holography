@@ -10,7 +10,7 @@ from scipy.linalg import expm
 from model.candidate_laws.chime import ports
 from model.candidate_laws.unison_spindle import clock
 from model.candidate_laws.unison_spindle.joint_contact import (
-    audit, bounds, field, local, panel, response, study, window,
+    audit, bounds, field, local, panel, response, seals, study, window,
 )
 
 
@@ -284,3 +284,20 @@ def test_wrong_delivery_rejected_before_extraction():
     entry['files']['pass.npz'] = 'another record'
     with pytest.raises(ValueError, match='different record files'):
         study.read(root/'records'/key, entry, 1)
+
+
+def test_delivery_bound_covers_every_private_read():
+    lo = np.array([[-7., 8., 0.], [1., -2., 3.]])
+    tape = dict(lo=lo, hi=-lo)
+    books = np.array([[0, -1], [1, 0], [1, 0], [0, -1]])
+    seal = np.array([3, 4])
+    counts = seals.count(tape, seal, books, 2)
+    assert counts == dict(openings=4, delivery=3, port_bound=6)
+    result = seals.bound([counts, dict(openings=80, delivery=12, port_bound=5)])
+    assert result['openings'] == 99 and result['delivery'] == 15
+    turns = result['extra_turns']
+    worst = (84*np.pi*6/24 + 99*2*np.pi)/turns
+    assert worst < result['tv_numerator']/result['tv_denominator'] < .001
+    books[2, 1] = -1
+    with pytest.raises(AssertionError):
+        seals.count(tape, seal, books, 2)

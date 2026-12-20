@@ -339,3 +339,38 @@ angles. The other repair and field records do not depend
 on the hand. This family changes the allowed operations,
 so exclusions for the single exponential and either
 single separated order can hold.
+
+### Through the last private read
+
+The same argument covers whole journals. The
+[delivery rule](https://github.com/muellerberndt/large-defect-collider/blob/5e1371f8276a9b01989c3dbc855c178da660f31d/docs/kernel/versions.js)
+advances a home until it seals. Each delivery turn uses
+the free hand alone, so put $z=0$ and use the same extra
+$2\pi N$ as during active repair. On a connected graph of
+$n$ homes every home knows the full set of origins within
+$n-1$ forwarding steps and seals by the next step. The
+[Spindle hand](https://github.com/muellerberndt/large-defect-collider/blob/5e1371f8276a9b01989c3dbc855c178da660f31d/docs/kernel/spindle.js)
+is read at that seal, even if its last reset preceded
+delivery. The delivery length and the decision to seal
+are independent of the signs.
+
+The [complete count](seals.py) checks all seal indices and
+the private firing mask in the three bound files for each
+joint settlement. It sums turns through each local seal.
+Use the same conservative $Z$ even for pure delivery.
+Conditional on the recorded settings the ideal operations
+admit a coupling of **all** the binary outcomes with
+failure probability at most the displayed bound. When
+every sign agrees, every subsequent record commitment and
+delivered packet also agrees. Any test using those records
+therefore changes its acceptance probability by at most
+that amount. This includes a comparison of all private
+seals, stronger than the shared interface of the two named
+receivers. The count is an audit of the full construction.
+It attributes no access to another home's seal to a receiver.
+
+The bound concerns the exact ideal probability laws at
+these settings. The check of finite precision on the first
+48 reports does not extend to an execution of the split
+alternative. Neither a common draw in this argument nor
+an individual pseudorandom seed is an observer input.

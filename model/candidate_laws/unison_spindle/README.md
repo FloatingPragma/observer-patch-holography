@@ -1,5 +1,16 @@
 # Unison Spindle
 
+**Can a hand rule out missed turns?** On a [separate
+instrument](joint_contact/README.md) the turn and first
+port pulse act together. On 90,501 Level 2 signs the
+common triplet angle lies between 0.421875 and 0.671875
+radians under that calibration. A [field reading](joint_contact/FIELD.md)
+predicts 0.50423 radians. A constant rate also fits.
+A finer sequence of alternating operations can hide
+extra turns even through the private seals. The result
+leaves the winding of the ordinary Spindle hand open.
+The final law has not been found.
+
 **Can the observers time each leg of a return?** In [96
 repetitions of two returns](ordered_clock/README.md), receivers
 0 and 319 place complete hand readings on all four Spindle
