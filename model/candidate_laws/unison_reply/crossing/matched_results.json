@@ -1,0 +1,379 @@
+{
+ "cases": {
+  "replysignal0": {
+   "hand11": 1,
+   "order11": [
+    16,
+    10,
+    12
+   ],
+   "words11": [
+    40,
+    40,
+    28
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": 1,
+   "order4": [
+    16,
+    12,
+    10
+   ],
+   "rank12": 1,
+   "writes": 12
+  },
+  "threadsignal0": {
+   "hand11": 1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 4
+  },
+  "replysignalPi": {
+   "hand11": -1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 12
+  },
+  "threadsignalPi": {
+   "hand11": -1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 4
+  },
+  "replyquiet0": {
+   "hand11": 1,
+   "order11": [
+    16,
+    10,
+    12
+   ],
+   "words11": [
+    40,
+    40,
+    28
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 12
+  },
+  "threadquiet0": {
+   "hand11": 1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 4
+  },
+  "replyquietPi": {
+   "hand11": -1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 12
+  },
+  "threadquietPi": {
+   "hand11": -1,
+   "order11": [
+    12,
+    16,
+    10
+   ],
+   "words11": [
+    28,
+    10,
+    10
+   ],
+   "before12": [
+    11,
+    17,
+    13
+   ],
+   "words12": [
+    12,
+    40,
+    40
+   ],
+   "hand12": -1,
+   "order4": [
+    12,
+    16,
+    10
+   ],
+   "rank12": -1,
+   "writes": 4
+  }
+ },
+ "active": {
+  "reply": [
+   [
+    0,
+    8,
+    9,
+    10,
+    15,
+    17,
+    19
+   ],
+   [
+    0,
+    4,
+    5,
+    6,
+    8,
+    11,
+    16,
+    17,
+    18
+   ],
+   [
+    5,
+    12,
+    19
+   ]
+  ],
+  "thread": [
+   [
+    0,
+    8,
+    9,
+    10,
+    15,
+    17,
+    19
+   ],
+   [
+    0,
+    4,
+    5,
+    6,
+    8,
+    11,
+    16,
+    17,
+    18
+   ],
+   [
+    12,
+    19
+   ]
+  ]
+ },
+ "cross_law": {
+  "signal0": {
+   "same_draw_address": false,
+   "same_crossing": true,
+   "different_gains": [
+    [
+     2,
+     5
+    ]
+   ],
+   "different_closes": [
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  "signalPi": {
+   "same_draw_address": false,
+   "same_crossing": true,
+   "different_gains": [
+    [
+     2,
+     5
+    ]
+   ],
+   "different_closes": [
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  "quiet0": {
+   "same_draw_address": false,
+   "same_crossing": true,
+   "different_gains": [
+    [
+     2,
+     5
+    ]
+   ],
+   "different_closes": [
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  "quietPi": {
+   "same_draw_address": false,
+   "same_crossing": true,
+   "different_gains": [
+    [
+     2,
+     5
+    ]
+   ],
+   "different_closes": [
+    [
+     2,
+     5
+    ]
+   ]
+  }
+ },
+ "equal_after2": {
+  "replysignal": false,
+  "replyquiet": false,
+  "threadsignal": true,
+  "threadquiet": true
+ }
+}

@@ -147,7 +147,7 @@ def report():
     panel = load()
     meta = json.loads(BOOK.read_text())["cases"]
     out = {key: outcome(arm) for key, arm in panel.items()}
-    first = out["replysignal0"]
+    comparisons = {}
     for key, r in out.items():
         seals = meta[key]["seals"]
         if (
@@ -156,19 +156,34 @@ def report():
             or meta[key]["law"] != (law.LAW if key.startswith("reply") else THREAD.LAW)
         ):
             raise ValueError("receipt")
+        family = "reply" if key.startswith("reply") else "thread"
+        first = out[family + "signal0"]
         if any(r[k] != first[k] for k in ("active", "gain", "before12", "words12")):
-            raise ValueError("unmatched transport")
+            raise ValueError("unmatched transport within a law")
     for name in SETTINGS:
         a, b = [panel[tag + name] for tag in ("reply", "thread")]
-        for col in ("lo", "hi", "rate", "close"):
+        for col in ("lo", "hi", "rate"):
             np.testing.assert_array_equal(a[1][col][:3], b[1][col][:3])
         np.testing.assert_array_equal(a[2][:2], b[2][:2])
+        left, right = out["reply" + name], out["thread" + name]
+        comparisons[name] = dict(
+            same_draw_address=left["active"] == right["active"],
+            same_crossing=left["words12"] == right["words12"]
+            and left["before12"] == right["before12"],
+            different_gains=np.argwhere(
+                np.array(left["gain"]) != right["gain"]
+            ).tolist(),
+            different_closes=np.argwhere(
+                a[1]["close"][:3] != b[1]["close"][:3]
+            ).tolist(),
+        )
     return dict(
         cases={
             key: {k: v for k, v in row.items() if k not in ("gain", "active")}
             for key, row in out.items()
         },
-        active=first["active"],
+        active={tag: out[tag + "signal0"]["active"] for tag in ("reply", "thread")},
+        cross_law=comparisons,
         equal_after2={
             case: same_after_two(panel[case + "0"], panel[case + "Pi"])
             for case in ("replysignal", "replyquiet", "threadsignal", "threadquiet")
