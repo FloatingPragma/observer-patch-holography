@@ -1,0 +1,61 @@
+{
+  "key": "L2-4286093",
+  "receivers": [
+    0,
+    319
+  ],
+  "banks_sha256": [
+    "608958a2ea0be95f88f26821c077a392146f12323b37bf2546a4397218245407",
+    "3df158c241c2b3c5b89bd0e75d6d9776e03a598a6f8c5471c7980ccee893a75d"
+  ],
+  "6": {
+    "nearest": 0,
+    "ties": 0,
+    "edges": 26244,
+    "correct": 162,
+    "supported": 26244,
+    "forced": 0,
+    "largest": 162
+  },
+  "46": {
+    "nearest": 28,
+    "ties": 0,
+    "edges": 24762,
+    "correct": 162,
+    "supported": 24762,
+    "forced": 0,
+    "largest": 162
+  },
+  "rotated": {
+    "nearest": 1,
+    "ties": 0,
+    "edges": 3,
+    "correct": 0,
+    "supported": 0,
+    "forced": 0,
+    "largest": 0
+  },
+  "91": {
+    "nearest": 162,
+    "ties": 0,
+    "edges": 167,
+    "correct": 162,
+    "supported": 162,
+    "forced": 162,
+    "largest": 1
+  },
+  "independent": {
+    "electric": {
+      "chi2": 43537.05502410624,
+      "df": 43680,
+      "passes": true
+    },
+    "shifted": {
+      "chi2": 68307.48274905908,
+      "df": 43680,
+      "passes": false
+    },
+    "contacts": 480,
+    "homes": 320
+  }
+}

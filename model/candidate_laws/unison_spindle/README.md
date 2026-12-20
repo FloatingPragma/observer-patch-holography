@@ -1,5 +1,58 @@
 # Unison Spindle
 
+**Can two partners time the same meeting?** On [96 new paired
+settlements](contact_phase/README.md) a clock that places shared
+meetings across a whole period fails on Spindle. With the tested
+order and calibration the meetings occupy at most 17.49% of
+the period. Zero still fits. The same test gives exactly equal
+forecasts throughout on Loom.
+
+**Can the receivers recover connections and line up local reports?**
+On unrelated Level 2 preparations, [two receivers](surface_recovery/README.md)
+infer all 480 contacts under a two-loop response assumption.
+The first hand readings leave two relative maps. In a separate
+[comparison of anonymous fragments](surface_recovery/OFFSETS.md)
+eleven local reports fix all relative report offsets within
+each of 48 groups. A conversion to elapsed time remains open.
+
+**Can two receivers agree on locations?** On one Level 2
+preparation, receivers 0 and 319 [match all 162 loop records](contact_echo/AGREEMENT.md)
+from two independently noisy sets of readings. The reported
+groupings then identify all 480 contacts and 320 homes. A
+separate electric test agrees. The [first electric changes](contact_echo/FRONT.md)
+on four contacts exclude direct Euclidean travel at one
+speed under the tested readout, even with separate constant
+clock rates. These results leave physical depth open.
+
+**Can clock calibration rescue the radial wave?** On [the
+sixteen paired surveys](WAVE_STEP.md), let the current transfer
+and its predecessor drive the wave with any two signed gains.
+Thirteen surveys exclude every constant step in the tested ball
+geometry, including all four Level 6 starts. The other three
+admit explicit settings on these readings.
+
+**Can a home and relay both read a clock during a return?**
+On 768 settled Level 2 spheres the [contact comparison](contact_echo/README.md)
+requires a response at both ends on at least 60 of 3,278 selected
+trips under the calibrated hand model. The same test permits a
+deferred turn at one end on every trip. Two departures can also
+affect the same arrival, so the response alone gives no range.
+
+**When can the sender see a reply?** On [a second panel](contact_echo/RELAY.md)
+the sender’s loop meter distinguishes 112 of 165 enabled replies
+before its first changed transfer. Selecting these cases uses
+later comparisons. A separate forecast made before the reply
+resolves a mean response in both load and electric readings.
+
+**Can the later launch arrive first?** At homes 7 and 78 the
+[two transaction responses](contact_echo/CROSSED.md) arrive
+in reverse order. On repeated preparations the [Spindle hand
+readings](contact_echo/INTERVALS.md) require at least 0.429
+radians of extra motion during the longer trip, allowing the
+rate to vary. The analogue meters respond earlier. A shared
+corner limits the inference about propagation. The measurements
+leave the conversion to proper time open.
+
 **Can home 319 measure its distance to home 0?** We fitted the
 other fourteen pairs among six homes and withheld the return at
 both ends. One sphere gives evidence of a response through the

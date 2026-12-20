@@ -1,0 +1,142 @@
+{
+  "manifests": {
+    "spindle": "0f3f544ee6a6bb318c7700f25dd20ad015a34e218e64546166ff1fce121a46f9",
+    "loom": "3acf125422833006fc14a18709c6dedbebb2493789b39f70ca32e64776924ccc"
+  },
+  "tests": {
+    "11": {
+      "signed": {
+        "options": 23258,
+        "forced": [
+          23016,
+          23036
+        ],
+        "unresolved_options": 8,
+        "unresolved_pairs": 4,
+        "component_sizes": {
+          "320": 48
+        },
+        "offsets_fixed_by_window": 15360,
+        "pairing_completions": 4,
+        "correct_pairs_and_offsets": 23036,
+        "changes_checked": 224714,
+        "shifted_domain": 201678,
+        "shifted_mismatches": 31595,
+        "given_count": {
+          "options": 23258,
+          "forced": [
+            23016,
+            23040
+          ],
+          "unresolved_options": 0,
+          "unresolved_pairs": 0,
+          "component_sizes": {
+            "320": 48
+          },
+          "offsets_fixed_by_window": 15360,
+          "pairing_completions": 1,
+          "correct_pairs_and_offsets": 23040,
+          "changes_checked": 224754,
+          "shifted_domain": 201714,
+          "shifted_mismatches": 31599
+        }
+      },
+      "order_only": {
+        "options": 82220,
+        "forced": [
+          5655,
+          15675,
+          22272,
+          22453
+        ],
+        "unresolved_options": 1436,
+        "unresolved_pairs": 587,
+        "component_sizes": {
+          "320": 48
+        },
+        "offsets_fixed_by_window": 15360,
+        "correct_pairs_and_offsets": 22453,
+        "changes_checked": 219349,
+        "shifted_domain": 196896,
+        "shifted_mismatches": 30856,
+        "given_count": {
+          "options": 82220,
+          "forced": [
+            5655,
+            15675,
+            22272,
+            22453,
+            23030
+          ],
+          "unresolved_options": 22,
+          "unresolved_pairs": 10,
+          "component_sizes": {
+            "320": 48
+          },
+          "offsets_fixed_by_window": 15360,
+          "pairing_completions": 48,
+          "correct_pairs_and_offsets": 23030,
+          "changes_checked": 224665,
+          "shifted_domain": 201635,
+          "shifted_mismatches": 31584
+        }
+      }
+    },
+    "10": {
+      "signed": {
+        "options": 72707,
+        "forced": [
+          7016,
+          20951,
+          22818
+        ],
+        "unresolved_options": 453,
+        "unresolved_pairs": 222,
+        "component_sizes": {
+          "320": 48
+        },
+        "offsets_fixed_by_window": 15360,
+        "correct_pairs_and_offsets": 22818,
+        "changes_checked": 191618,
+        "shifted_domain": 168800,
+        "shifted_mismatches": 26230,
+        "given_count": {
+          "options": 72707,
+          "forced": [
+            7016,
+            20951,
+            22818,
+            23030
+          ],
+          "unresolved_options": 20,
+          "unresolved_pairs": 10,
+          "component_sizes": {
+            "320": 48
+          },
+          "offsets_fixed_by_window": 15360,
+          "pairing_completions": 32,
+          "correct_pairs_and_offsets": 23030,
+          "changes_checked": 193303,
+          "shifted_domain": 170273,
+          "shifted_mismatches": 26456
+        }
+      },
+      "order_only": {
+        "options": 3453643,
+        "forced": [
+          0
+        ],
+        "unresolved_options": 3453643,
+        "unresolved_pairs": 23040,
+        "component_sizes": {
+          "1": 15360
+        },
+        "offsets_fixed_by_window": 0,
+        "correct_pairs_and_offsets": 0,
+        "changes_checked": 0,
+        "shifted_domain": 0,
+        "shifted_mismatches": 0
+      }
+    }
+  }
+}

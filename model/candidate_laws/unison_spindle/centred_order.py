@@ -167,7 +167,7 @@ def check(law, path, cache):
     hist = consensus.seals(d, T, root, book)
     if sum(hist.values()) != N:
         raise ValueError('missing seal')
-    return dict(files={str(p.relative_to(LAWS)):sha256(p.read_bytes()).hexdigest()
+    return dict(files={p.relative_to(LAWS).as_posix():sha256(p.read_bytes()).hexdigest()
                        for p in files(law, path)}, graph=signature, homes=N, corners=corners,
                 writes=T, diameter=int(d.max()), seals=hist, receivers=list(peers),
                 active_sha256=root, signs=int(np.count_nonzero(signs)), events=N*(T+1),
