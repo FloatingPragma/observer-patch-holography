@@ -75,6 +75,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Timing a transfer | [Opposed triplets](unison_opposed/README.md) | Two interference readings predict the motion of the charge center in one exchange. Timing both directions together needs an extra comparison. |
 | Following overlapping clocks | [Unison Duplex](unison_duplex/README.md) | The total electric current reveals individual transfers and rest cycles. The oscillation drops out of the bid for motion. |
 | Weighing a guided signal | [Unison Counterflow](unison_counterflow/README.md) | Electric work and whole clock marks measure an inertial weight. It predicts transfers and clock phases on other trips. The taps help set the weight. |
+| Following charges from a repair | [Unison Aperture](unison_aperture/README.md) | Strict repairs release opposite charges. A receiver can weigh them from their motion. Three responses to port turns affect the clock. Their spatial meaning remains open. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
