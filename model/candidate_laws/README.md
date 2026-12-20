@@ -64,6 +64,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 |---|---|---|
 | Executable reference | [Unison Spindle](unison_spindle/README.md) | A five-level clock with two frequencies records signs as neighbours repair their loads. |
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
+| Finite work test | [Unison Reserve](unison_reserve/README.md) | A pair can pay for a field change. The split probabilities fail conditional fairness. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
