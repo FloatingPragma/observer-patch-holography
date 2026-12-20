@@ -17,10 +17,10 @@ and an independent distance on this same preparation remains open.
 
 ## What was run
 
-All 1,238 retained executions start at the opening of a full L0
+All 1,302 retained executions start at the opening of a full L0
 sphere under [Relay](../law.py). Each runs to consent with opposite
 service replay and all twenty recipients checked. The receipts
-contain 6,525 active writes and 24,760 receiver seals. Several
+contain 7,272 active writes and 26,040 receiver seals. Several
 measurements share the same opening or draw streams. Counts
 include controlled repeats and one replay of an ordinary path.
 
@@ -34,6 +34,7 @@ include controlled repeats and one replay of an ordinary path.
 | [Phase reversals](phase/README.md) | 144 | Two reversals change a later transfer on the ordinary continuations. |
 | [Fresh trials](phase/FRESH.md) | 192 | The sign predicts which site receives a third travelling double. |
 | [Remote offer](phase/NEIGHBORS.md) | 4 | A change beyond the nearest neighbours alters the field cost of the same reroute. |
+| [Local work measurement](phase/WORK.md) | 64 | Home 3 resolves different work at two exits in independent repetitions. |
 
 Three further readers use existing settlements. The [range
 audit](range/README.md) compares 600 visible electric responses

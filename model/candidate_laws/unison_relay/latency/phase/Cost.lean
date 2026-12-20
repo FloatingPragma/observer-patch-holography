@@ -1,4 +1,5 @@
 import Mathlib.Data.Real.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Util.AssertNoSorry
@@ -57,6 +58,39 @@ theorem shared_prefix {History : Type} (price : History → ℝ)
   have q := (abs_le.mp h.2).2
   linarith
 
+/-- A change at each home can depend on at most one of the two
+interventions. Separate accounts for every home, even with different
+functions, then predict the same phase contrast in both settings. -/
+theorem additive {I History : Type} (homes : Finset I)
+    (pay : I → History → ℝ) (x y u v : I → History)
+    (separate : ∀ i ∈ homes, (x i = y i ∧ u i = v i) ∨ (x i = u i ∧ y i = v i)) :
+    (∑ i ∈ homes, pay i (y i)) - (∑ i ∈ homes, pay i (x i)) =
+    (∑ i ∈ homes, pay i (v i)) - (∑ i ∈ homes, pay i (u i)) := by
+  rw [← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib]
+  apply Finset.sum_congr rfl
+  intro i hi
+  rcases separate i hi with ⟨h, k⟩ | ⟨h, k⟩
+  · rw [h, k, sub_self, sub_self]
+  · rw [h, k]
+
+/-- Measured limits on a phase contrast force an error on at least
+one individual history when fitting equal contrasts. -/
+theorem four_errors (x y u v a b c d ε : ℝ)
+    (equal : b-a = d-c) (gap : 4*ε < (y-x)-(v-u)) :
+    ε < |x-a| ∨ ε < |y-b| ∨ ε < |u-c| ∨ ε < |v-d| := by
+  by_contra! h
+  linarith [(abs_le.mp h.1).1, (abs_le.mp h.2.1).2,
+    (abs_le.mp h.2.2.1).2, (abs_le.mp h.2.2.2).1]
+
+/-- Opening central levels a,b and levels after the common force
+but before the current c,d on the two alternative exits. -/
+theorem midpoint (a b c d : ℝ) :
+    (-(b+d-1)+(a+c-1))/12 = ((a-b)/6 + (c-d)/6)/2 := by
+  ring
+
+assert_no_sorry additive
+assert_no_sorry four_errors
+assert_no_sorry midpoint
 assert_no_sorry shared_prefix
 assert_no_sorry destinations
 assert_no_sorry same_entropy

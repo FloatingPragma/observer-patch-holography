@@ -12,7 +12,9 @@ changed which way a double left 3 in 11 of 90 eligible pairs.
 All eleven predicted ring responses appeared. The calibrated
 field cost depends on [records two contacts away](latency/phase/NEIGHBORS.md)
 even when all immediate neighbours agree through that write.
-Its compensating energy and gravitational effect remain open.
+Home 3 can [measure the work difference](latency/phase/WORK.md)
+on 64 independent repeats. Its compensating energy and
+gravitational effect remain open.
 
 **Which clock readings survive a change of detector?** A
 [return to 5](latency/gates/README.md) requires over 1.99983

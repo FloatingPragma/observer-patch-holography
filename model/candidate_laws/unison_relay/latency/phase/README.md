@@ -12,8 +12,9 @@ field term $K+V$ by **0.32782 to 0.43800**. A constant payment
 for the same change of destination fails even on two of the
 observed cases. Even the [full local histories through the
 third close](NEIGHBORS.md) of 3 and its three neighbours leave
-two different costs possible. The exchange of physical energy
-remains open.
+two different costs possible. On 64 new settlements home 3
+[resolves a work difference](WORK.md) between its two exits.
+The source of the work remains open.
 
 [Search plan](PLAN.md) · [Reruns](runs.py) · [Receipts](receipts.json)
 and [deliveries](changes.npz) · [Reader](read.py) · [All cases](read.json)
