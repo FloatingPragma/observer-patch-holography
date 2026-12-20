@@ -13,6 +13,26 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can a single observer see a joint field response?
+
+**Yes, for the tested descriptions.** On each of [three ordinary
+starts](seat_wave/MIX.md), receiver 0 can predict loop readings
+from earlier recorded comparisons. Moving doubles and vacancies
+have to be treated together to beat the tested separate models.
+The [paired controls](seat_wave/IMPULSE.md) explain one source
+of nonlinearity. [The same action](seat_wave/POTENTIAL.md)
+predicts both real and imaginary changes there.
+
+A [single-frequency comparison](seat_wave/README.md) fails on
+four individual histories even after allowing arbitrary frequency
+and transfer coefficient in the stated band. A [quiet tangent
+response](seat_depth/README.md) still has one frequency per
+tested angular mode. [Timed records](seat_diamond/README.md)
+leave the proposed gravitational entropy short at two scales.
+The [field comparison](seat_diamond/INFLUENCE.md) also finds
+a dependence earlier than the first changed journal import.
+These tests leave the spatial radius and gravity open.
+
 ## What do the transfers cost?
 
 [Three complete ordinary spheres](seat_stress/README.md) let

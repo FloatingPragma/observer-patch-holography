@@ -6,6 +6,14 @@
 
 ## New measurements
 
+* [Survey forecasts and nonlinear response](seat_wave/REPLAY.md)
+  compare 21 ordinary L2 starts, four corresponding Shuttle
+  controls and 160 histories from the timed census.
+* [Timed records](seat_diamond/README.md#reproduce) cover 1,906
+  complete executions on one L2 preparation. The [depth
+  comparison](seat_depth/README.md#reproduce-from-the-repository-root)
+  uses 36 separate controlled L1 and L2 executions.
+
 * [Transfer cost and the two-source comparison](seat_stress/REPLAY.md)
   cover three ordinary L2 settlements and 104 controlled histories
   on one other opening, including eight repeated masks.

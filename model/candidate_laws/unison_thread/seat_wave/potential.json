@@ -1,0 +1,851 @@
+{
+  "0": {
+    "pairs": {
+      "count": 190,
+      "positive": 88,
+      "negative": 102,
+      "error": 1.2004286453759505e-15
+    },
+    "isolated": [
+      {
+        "edge": 171,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.09475934569496765,
+        "excess": 0.0011626195295212096,
+        "reference_error": 1.6089560239684886e-16,
+        "total": 0.02199595286285454
+      },
+      {
+        "edge": 308,
+        "gain": -1,
+        "incoming": 1,
+        "measured_difference": -0.10193603682472578,
+        "excess": 0.0011925863127457477,
+        "reference_error": 9.64939933512099e-17,
+        "total": 0.02202591964607908
+      }
+    ],
+    "covered": 28,
+    "missing": 1,
+    "both": 20,
+    "predictions": 123,
+    "positive": 0,
+    "negative": 20,
+    "work_error": 8.881784197001252e-16,
+    "magnitude": 0.30378765718866224,
+    "force": 0.3747156170289573,
+    "energy_error": 1.1657341758564144e-15,
+    "force_error": 3.3306690738754696e-16,
+    "quadratic_error": 0.009362100029535192,
+    "linear_force_error": 0.056363416027856744,
+    "unseen_error": 4.4242074104630714e-15,
+    "rings": [
+      {
+        "ring": 4,
+        "first": [
+          22
+        ],
+        "minimum": -1.0,
+        "maximum": 1.0,
+        "lower": 0.6389965230155307,
+        "upper": 0.7343114269742146,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 30,
+        "first": [
+          170
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.34245262127657045,
+        "upper": 0.6618776743473234,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          22
+        ],
+        "minimum": -3.0,
+        "maximum": 1.0,
+        "lower": 0.2294275302540689,
+        "upper": 0.27886395408801173,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          22
+        ],
+        "minimum": -2.0,
+        "maximum": 0.0,
+        "lower": 0.21150710461245809,
+        "upper": 0.3986596552903069,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8116414142408525,
+        "upper": 0.8258268695322211,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 150,
+        "first": [
+          170
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.49058188474076975,
+        "upper": 0.5442790655503824,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          171
+        ],
+        "minimum": -3.0,
+        "maximum": 1.0,
+        "lower": 0.060838710163602414,
+        "upper": 0.1232216112339638,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 152,
+        "first": [
+          170
+        ],
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "lower": 0.7399794992640196,
+        "upper": 0.7473382401524664,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.9015253036756857,
+        "upper": 0.9290787097003969,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  },
+  "1": {
+    "pairs": {
+      "count": 190,
+      "positive": 115,
+      "negative": 75,
+      "error": 1.817990202823694e-15
+    },
+    "isolated": [
+      {
+        "edge": 170,
+        "gain": -1,
+        "incoming": 1,
+        "measured_difference": -0.07245062585571457,
+        "excess": 0.0024931547484677843,
+        "reference_error": 9.107298248878237e-17,
+        "total": 0.023326488081801117
+      },
+      {
+        "edge": 314,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.0777883367434656,
+        "excess": 0.0005842022938457932,
+        "reference_error": 8.955509944730267e-17,
+        "total": 0.021417535627179126
+      },
+      {
+        "edge": 470,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": 0.028237959680373015,
+        "excess": 0.002351903763611972,
+        "reference_error": 1.968911145233676e-16,
+        "total": 0.023185237096945303
+      }
+    ],
+    "covered": 27,
+    "missing": 5,
+    "both": 20,
+    "predictions": 124,
+    "positive": 0,
+    "negative": 20,
+    "work_error": 9.992007221626409e-16,
+    "magnitude": 0.3329486772175153,
+    "force": 0.5059981161590408,
+    "energy_error": 1.2212453270876722e-15,
+    "force_error": 4.3021142204224816e-16,
+    "quadratic_error": 0.018990780930628448,
+    "linear_force_error": 0.08251875255510488,
+    "unseen_error": 3.2540675203866717e-15,
+    "rings": [
+      {
+        "ring": 30,
+        "first": [
+          168
+        ],
+        "minimum": -4.0,
+        "maximum": 1.0,
+        "lower": 0.3780504408846359,
+        "upper": 0.8232527529982653,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.2820850814132014,
+        "upper": 0.3055664805152612,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          308
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.10366032867597103,
+        "upper": 0.3916038465059805,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8091518698765229,
+        "upper": 0.825140447965706,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 150,
+        "first": [
+          168
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.5211944692657028,
+        "upper": 0.5395454900639595,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          308
+        ],
+        "minimum": -2.0,
+        "maximum": 2.0,
+        "lower": 0.0589562655642173,
+        "upper": 0.15809727220600195,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.9046250926608038,
+        "upper": 0.9299185161609907,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  },
+  "2": {
+    "pairs": {
+      "count": 91,
+      "positive": 48,
+      "negative": 43,
+      "error": 1.0824674490095276e-15
+    },
+    "isolated": [
+      {
+        "edge": 314,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.08520384860427443,
+        "excess": 0.0005334338912781043,
+        "reference_error": 4.553649124439119e-18,
+        "total": 0.021366767224611435
+      }
+    ],
+    "covered": 20,
+    "missing": 3,
+    "both": 14,
+    "predictions": 94,
+    "positive": 0,
+    "negative": 14,
+    "work_error": 8.881784197001252e-16,
+    "magnitude": 0.33853827867699204,
+    "force": 0.37661006946228903,
+    "energy_error": 9.43689570931383e-16,
+    "force_error": 3.3306690738754696e-16,
+    "quadratic_error": 0.009335693437893033,
+    "linear_force_error": 0.05610356826090496,
+    "unseen_error": 3.85122989286734e-15,
+    "rings": [
+      {
+        "ring": 30,
+        "first": [
+          170
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.348982936572223,
+        "upper": 0.6664954155565274,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          171
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.204355483029311,
+        "upper": 0.24288535233091377,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          171
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.06647582506913849,
+        "upper": 0.3479104704885616,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8116414142408525,
+        "upper": 0.8258268695322211,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 150,
+        "first": [
+          170
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.490897620471619,
+        "upper": 0.5422854301522146,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          171
+        ],
+        "minimum": -5.0,
+        "maximum": 1.0,
+        "lower": 0.04675889604563477,
+        "upper": 0.1365310851550074,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 152,
+        "first": [
+          170
+        ],
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "lower": 0.7399794992640196,
+        "upper": 0.7473382401524664,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.9015253036756857,
+        "upper": 0.9290787097003969,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  },
+  "3": {
+    "pairs": {
+      "count": 55,
+      "positive": 33,
+      "negative": 22,
+      "error": 8.326672684688674e-16
+    },
+    "isolated": [
+      {
+        "edge": 171,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.08421341710934693,
+        "excess": 0.0015512929522274795,
+        "reference_error": 6.310056643865636e-17,
+        "total": 0.022384626285560812
+      },
+      {
+        "edge": 314,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.08539300983555037,
+        "excess": 0.0005207878976887482,
+        "reference_error": 9.389190813724468e-17,
+        "total": 0.02135412123102208
+      }
+    ],
+    "covered": 17,
+    "missing": 3,
+    "both": 11,
+    "predictions": 68,
+    "positive": 0,
+    "negative": 11,
+    "work_error": 1.1657341758564144e-15,
+    "magnitude": 0.35649527089668476,
+    "force": 0.42043077799382633,
+    "energy_error": 4.440892098500626e-16,
+    "force_error": 3.608224830031759e-16,
+    "quadratic_error": 0.008228091089301337,
+    "linear_force_error": 0.048706389456726645,
+    "unseen_error": 2.7382531766599646e-15,
+    "rings": [
+      {
+        "ring": 30,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.5018272966599279,
+        "upper": 0.7703790978016154,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.24346333540419843,
+        "upper": 0.2744685540762658,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          308
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.06070093741170777,
+        "upper": 0.34404545623779637,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8091518698765229,
+        "upper": 0.825140447965706,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 1.0,
+        "lower": 0.07540906222411808,
+        "upper": 0.13669129487513124,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.9045658894148467,
+        "upper": 0.9289701057591245,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  },
+  "5": {
+    "pairs": {
+      "count": 171,
+      "positive": 111,
+      "negative": 60,
+      "error": 9.43689570931383e-16
+    },
+    "isolated": [
+      {
+        "edge": 171,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.08286373909913416,
+        "excess": 0.0015034267784473677,
+        "reference_error": 6.591949208711867e-17,
+        "total": 0.0223367601117807
+      },
+      {
+        "edge": 308,
+        "gain": -1,
+        "incoming": 1,
+        "measured_difference": -0.10097704568766233,
+        "excess": 0.0012215862011069737,
+        "reference_error": 4.7271214720367993e-17,
+        "total": 0.022054919534440307
+      }
+    ],
+    "covered": 27,
+    "missing": 1,
+    "both": 19,
+    "predictions": 117,
+    "positive": 0,
+    "negative": 19,
+    "work_error": 4.440892098500626e-16,
+    "magnitude": 0.31296326107133776,
+    "force": 0.418794655832029,
+    "energy_error": 7.216449660063518e-16,
+    "force_error": 1.8041124150158794e-16,
+    "quadratic_error": 0.009594772651428052,
+    "linear_force_error": 0.053850099009867536,
+    "unseen_error": 2.7382531766599646e-15,
+    "rings": [
+      {
+        "ring": 4,
+        "first": [
+          22
+        ],
+        "minimum": -1.0,
+        "maximum": 1.0,
+        "lower": 0.6355271947442619,
+        "upper": 0.7326798340641226,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 30,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.4957583657651725,
+        "upper": 0.7668215882236279,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          22
+        ],
+        "minimum": -4.0,
+        "maximum": 0.0,
+        "lower": 0.26450999368764144,
+        "upper": 0.2949138140440298,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          22
+        ],
+        "minimum": -2.0,
+        "maximum": 0.0,
+        "lower": 0.20603651442920135,
+        "upper": 0.3943191776138954,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8091518698765229,
+        "upper": 0.825140447965706,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 1.0,
+        "lower": 0.060048784248082264,
+        "upper": 0.12360567089367355,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.9045658894148467,
+        "upper": 0.9289701057591245,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  },
+  "6": {
+    "pairs": {
+      "count": 91,
+      "positive": 54,
+      "negative": 37,
+      "error": 1.582067810090848e-15
+    },
+    "isolated": [
+      {
+        "edge": 171,
+        "gain": 1,
+        "incoming": 3,
+        "measured_difference": -0.10501785228782241,
+        "excess": 0.0009308257170648849,
+        "reference_error": 5.345116710353537e-17,
+        "total": 0.02176415905039822
+      },
+      {
+        "edge": 309,
+        "gain": 1,
+        "incoming": 1,
+        "measured_difference": 0.028475989734529028,
+        "excess": 0.0016084324586254136,
+        "reference_error": 4.163336342344337e-17,
+        "total": 0.022441765791958744
+      }
+    ],
+    "covered": 21,
+    "missing": 1,
+    "both": 14,
+    "predictions": 86,
+    "positive": 0,
+    "negative": 14,
+    "work_error": 1.1102230246251565e-15,
+    "magnitude": 0.3515459789888957,
+    "force": 0.4096340016171467,
+    "energy_error": 1.1657341758564144e-15,
+    "force_error": 6.106226635438361e-16,
+    "quadratic_error": 0.02324816110560457,
+    "linear_force_error": 0.10354565983152565,
+    "unseen_error": 5.338314359524835e-15,
+    "rings": [
+      {
+        "ring": 30,
+        "first": [
+          168
+        ],
+        "minimum": -4.0,
+        "maximum": 0.0,
+        "lower": 0.22930508440426128,
+        "upper": 0.6694067469957621,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 64,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 1.0,
+        "lower": 0.14852662596986377,
+        "upper": 0.1979754333269365,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 66,
+        "first": [
+          310
+        ],
+        "minimum": -1.0,
+        "maximum": 1.0,
+        "lower": 0.06895237080715312,
+        "upper": 0.2591555690837598,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 69,
+        "first": [
+          173
+        ],
+        "minimum": -1.0,
+        "maximum": 0.0,
+        "lower": 0.8116414142408525,
+        "upper": 0.8258268695322211,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 150,
+        "first": [
+          170
+        ],
+        "minimum": -3.0,
+        "maximum": 0.0,
+        "lower": 0.49022825931166947,
+        "upper": 0.5393283310872471,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 151,
+        "first": [
+          168
+        ],
+        "minimum": -3.0,
+        "maximum": 2.0,
+        "lower": 0.09073553553547416,
+        "upper": 0.1264760174125996,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 152,
+        "first": [
+          170
+        ],
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "lower": 0.7399794992640196,
+        "upper": 0.7473382401524664,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      },
+      {
+        "ring": 153,
+        "first": [
+          173
+        ],
+        "minimum": -2.0,
+        "maximum": 1.0,
+        "lower": 0.8994509264577989,
+        "upper": 0.9281481743355504,
+        "positive": true,
+        "negative": false,
+        "sign_change": false
+      }
+    ]
+  }
+}
