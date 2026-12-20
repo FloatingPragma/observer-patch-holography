@@ -1,5 +1,9 @@
 # Candidate repair laws
 
+**[Requirements and smallest tests](REQUIREMENTS.md)** · Start with one encounter on a 20-home sphere. Check what the same transfer predicts for the carried phase, gauge current, energy, clock and entropy. The [ten criteria](REQUIREMENTS.md#ten-criteria-for-comparing-candidates) allow a direct 3+1D reconstruction. The 2+1D field, two channels and holographic route are optional. See also the [gravity tests](REQUIREMENTS.md#gravity) and [31 OpenWave comparisons](REQUIREMENTS.md#smallest-openwave-comparisons).
+
+[Unison Reply](unison_reply/README.md) tests whether a sharp reading can affect another repair. The first three small settlements constrain a range of coefficients that predicts all 140 local appointment lists on the last three. Those three runs and their Thread controls give identical closing loads. [Measurements](unison_reply/FORECAST.md) · [A selected offer exchange](unison_reply/README.md#a-deliberately-selected-control) changes a second home’s load and meter after a recorded sign. A classical relay explains the response.
+
 **The reference law is the [Unison Spindle law](unison_spindle/README.md). Its control is the [Unison Loom law](unison_loom/README.md).** Other laws are under investigation. The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law is work in progress. That law must produce exactly the measured particle spectrum and meet all 31 criteria of [OpenWave](https://github.com/openwave-labs/openwave). On Spindle every reading attributed to an observer comes from packets that named homes received on a sphere that the law's own repair settled. [Spindle rule](unison_spindle/law.py) · [Loom rule](unison_loom/law.py) · [Settled spheres to download](../../docs/research/LSS202_DATA.md)
 
 **[Unison Shuttle](unison_shuttle/README.md)** tests one change to Spindle. The previous electric reading orders the next fair contacts. On small settled spheres, [the route taken by a disappearing pair](unison_shuttle/relay/README.md) can change where a third charge moves. Receivers also [distinguish equal-length paths](unison_shuttle/quiet/AMBIGUOUS.md) from later meters given the other transfers. The [localized current](unison_shuttle/current/README.md) fits the flux measurements in a supplied three-dimensional chart. Independent depth, a conserved energy source and gravity remain open.
@@ -149,7 +153,7 @@ The README of the law gives every result with its test design: prospective, stat
 
 ## Record audit of the candidates
 
-An audit of 18 December covers the candidates below on ten criteria. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated 3+1D description across independent clocks, ranges and bearings.
+An audit of 18 December covers the candidates below on ten criteria. The [current requirements](REQUIREMENTS.md#ten-criteria-for-comparing-candidates) treat the 2+1D continuum and two holographic channels as optional. The original grades report the tests attempted. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated 3+1D description across independent clocks, ranges and bearings.
 
 ✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](audit_20261218/README.md)
 
