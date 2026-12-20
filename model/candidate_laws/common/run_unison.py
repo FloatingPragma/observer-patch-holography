@@ -1,6 +1,12 @@
 """Run a native Unison settlement and read one home from its verified delivery."""
 
-NAMES = ("unison_spindle", "unison_loom", "unison_thread", "unison_reply")
+NAMES = (
+    "unison_spindle",
+    "unison_loom",
+    "unison_thread",
+    "unison_reply",
+    "unison_relay",
+)
 
 
 def _deliver(name, level, seed, home):
@@ -18,6 +24,9 @@ def _deliver(name, level, seed, home):
     if name == "unison_thread":
         from ..unison_thread import law as reader
         from ..unison_thread.law import simulate
+    elif name == "unison_relay":
+        from ..unison_relay import law as reader
+        from ..unison_relay.law import simulate
     elif name == "unison_reply":
         from ..unison_reply import records as reader
         from ..unison_reply.law import simulate
@@ -46,8 +55,10 @@ def run(name, *, level, seed, observer):
     face = info["faces"][observer]
     records = []
     for t, row in enumerate(words):
-        # Reply and Thread can change the visit order at every write.
-        peers = tape["lab"][t, observer] if "lab" in tape else info["partners"][observer]
+        # Relay, Reply and Thread can change the visit order at every write.
+        peers = (
+            tape["lab"][t, observer] if "lab" in tape else info["partners"][observer]
+        )
         contacts = []
         for peer, word in zip(peers, row, strict=True):
             edge = edges[peer]

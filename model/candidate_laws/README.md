@@ -66,12 +66,14 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
+| Small experiment | [Unison Relay](unison_relay/README.md) | A hand crosses on every transfer, including when a vacancy meets a double. The phase at one home can then change another home’s later current. |
 
 ## What we have learned
 
 * **Agreement is measurable.** On [Spindle’s replayed spheres](EVIDENCE.md#what-observers-record-and-how-it-joins-the-theorems), the first and last homes recover the same active history. Two frequencies rule out some faster clocks. [Timing a shared meeting](unison_spindle/contact_phase/README.md) still leaves its precise time open.
 * **A field can predict observations without fixing the geometry.** Measured transfers predict electric readings. A classical description also fits the tested low modes. [Two depth profiles](unison_thread/radial/CONES.md) fit the same eight components and predict different focusing.
 * **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
+* **A meter can respond before a journal copy arrives.** In [Relay’s paired controls](unison_relay/OPTICAL.md), two homes separated by two imports affected each other’s next recorded comparison. The timing constrains a static interior under a proposed field and clock calibration.
 * **The missing comparison is physical.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
 
 ### From consensus to spacetime

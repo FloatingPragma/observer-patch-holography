@@ -6,6 +6,7 @@ From the repository root, install [the dependencies](../../requirements.txt) wit
 python -m model run --list
 python -m model run unison_spindle --seed 1990003 --observer 16
 python -m model run unison_loom --seed 1990003 --observer 16
+python -m model run unison_relay --seed 2025012 --observer 5
 ~~~
 
 Default settings are `--level 0 --seed 1990003 --observer 0`. Levels 0, 1 and 2 have 20, 80 and 320 homes. Homes are numbered from zero. Use `--output reading.json` for a new file or omit it for JSON on standard output. The seed and level describe the run. They are outside the observer's records.
