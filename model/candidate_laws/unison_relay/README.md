@@ -6,13 +6,29 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**Can a travelling phase redirect another excitation?** On a
+[selected encounter](latency/phase/README.md), the sign at 4
+changed which way a double left 3 in 11 of 90 eligible pairs.
+All eleven predicted ring responses appeared. The calibrated
+field cost depends on [records two contacts away](latency/phase/NEIGHBORS.md)
+even when all immediate neighbours agree through that write.
+Its compensating energy and gravitational effect remain open.
+
+**Which clock readings survive a change of detector?** A
+[return to 5](latency/gates/README.md) requires over 1.99983
+nominal periods of rotation when the calibrated timing transfers
+between settings. A [late switch at 12](latency/README.md)
+separates the arrival of a message from the electric response.
+Using that response to measure the fastest travel time fails
+even with fixed delays specific to each endpoint.
+
 **What does a travelling hand measure?** On [20 return paths from
 ordinary starts](elapsed/README.md), controlled repeats resolve
 both turns on 18 paths and only the sum on two. On 96 fresh
 settlements the signs distinguish a moving hand from a stopped one.
-Under a static proper-time interpretation with equal radar delays,
-[two returns to home 0](elapsed/GRAVITY.md) require some interior
-clock to run over 6% faster than the wall. A [periodic coordinate](elapsed/CIRCLE.md)
+The [6% clock bound](elapsed/GRAVITY.md) remains conditional
+on a radar calibration that fails across the new settings.
+A [periodic coordinate](elapsed/CIRCLE.md)
 describes the phase on another 777 first signs. An internal phase
 predicts identical readings.
 

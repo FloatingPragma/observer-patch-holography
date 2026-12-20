@@ -1,5 +1,11 @@
 # What would a static interior predict for a clock?
 
+**Calibration update.** The [late switch comparison](../latency/README.md)
+separates reception from electric response and excludes one
+fixed-delay interpretation across preparations. The inequality
+below tests a hypothesis. It gives no evidence on its own that
+an interior clock actually runs faster.
+
 **Two returns to home 0 require a clock somewhere inside running
 over 6% faster than the wall, or a change to the interpretation.**
 This is a prediction conditional on the radar bins measuring

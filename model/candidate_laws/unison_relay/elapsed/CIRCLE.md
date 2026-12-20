@@ -173,6 +173,10 @@ $|A|>0.05410611$ and **$R<0.14619$** in distance units of one
 wall light period. This is a conditional ceiling, with no
 positive lower bound. It uses no radar onset.
 
+A [single-write return at 19](../latency/loop/README.md) gives
+the tighter conditional ceiling $R<0.009352$ with the stated
+clock budget and the same fibre closure hypothesis.
+
 **Control.** A free endpoint permits $d\psi=-\mathcal A$ along
 the path, at zero vertical cost for any radius. No detector here
 checks fibre closure. Internal phase transport already fits the
