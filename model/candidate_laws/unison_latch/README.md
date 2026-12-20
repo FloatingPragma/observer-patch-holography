@@ -5,6 +5,12 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [A later launch tests curvature](light/refinement/BUDGET.md).
+  Four isolated trips at 8 exclude the inertial shell that fits
+  the opening, under the stated direct travel assumptions. The
+  [320-home test](light/refinement/README.md) breaks exact round
+  timing. A [geometric bound](light/refinement/EVERY.md) still
+  gives sufficient inputs to reconstruct the closing readings.
 * [A curved chart for observer 8](light/README.md). The predicted
   response times agree on 58 local comparisons and 348 checks on a
   second opening. A surface fits too. [The import order](crossing/ORDER.md)

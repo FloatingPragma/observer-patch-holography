@@ -1,0 +1,5413 @@
+{
+  "status": "Unshifted Latch histories. Geometric support only.",
+  "tolerance": 1e-09,
+  "rho": 0.995,
+  "ratio_padding": 1e-12,
+  "layouts": {
+    "0": {
+      "alpha": 1.1071487177940906,
+      "advance": 1.1009742585675208,
+      "cone": {
+        "total": 900,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      },
+      "vertex": {
+        "total": 360,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      },
+      "original": {
+        "total": 900,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      }
+    },
+    "1": {
+      "alpha": 0.6283185307179588,
+      "advance": 0.6250701894427907,
+      "cone": {
+        "total": 14400,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      },
+      "vertex": {
+        "total": 5040,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      },
+      "original": {
+        "total": 14400,
+        "extra": 0,
+        "missing": 0,
+        "largest_lead": 0
+      }
+    },
+    "2": {
+      "alpha": 0.32636622180660857,
+      "advance": 0.3247198615891399,
+      "cone": {
+        "total": 230400,
+        "extra": 67020,
+        "missing": 0,
+        "largest_lead": 2
+      },
+      "vertex": {
+        "total": 77760,
+        "extra": 25260,
+        "missing": 0,
+        "largest_lead": 2
+      },
+      "original": {
+        "total": 230400,
+        "extra": 44760,
+        "missing": 2400,
+        "largest_lead": 2
+      }
+    }
+  },
+  "campaigns": {
+    "fit": {
+      "receipt": "7faa98df5cb3e691f2c24c3d380b46cfc2d823c446815ad4c4887bb01a990c32",
+      "data": "3d04a0262d0b21e7dd5ad7e19e9117c487bf4633c1fb29e2cef857457ca0f93b",
+      "histories": [
+        {
+          "opening": 202612740,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 1.1102230246251565e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 1.1102230246251565e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.9962557395954581,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 1.1102230246251565e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.5777138026481954
+          ],
+          "predictions": {
+            "cone": [
+              0.5777138026481955
+            ],
+            "past": [
+              0.5777138026481955
+            ],
+            "delayed": [
+              -0.4185419369472627
+            ],
+            "original": [
+              0.5777138026481955
+            ]
+          }
+        },
+        {
+          "opening": 202612741,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 3,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 110,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 3,
+              "max_error": 1.3322676295501878e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 3,
+              "max_error": 1.3322676295501878e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.6948302877477661,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 3,
+              "max_error": 1.3322676295501878e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 3,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.0306656878499663,
+            -1.2336654629428703,
+            -1.3909243899015244
+          ],
+          "predictions": {
+            "cone": [
+              -3.0306656878499667,
+              -1.2336654629428712,
+              -1.3909243899015258
+            ],
+            "past": [
+              -3.0306656878499667,
+              -1.2336654629428712,
+              -1.3909243899015258
+            ],
+            "delayed": [
+              -3.7254959755977324,
+              -1.273739740052469,
+              -1.38839031016076
+            ],
+            "original": [
+              -3.0306656878499667,
+              -1.2336654629428712,
+              -1.3909243899015258
+            ]
+          }
+        },
+        {
+          "opening": 202612742,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 20,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 5805,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 20,
+              "max_error": 9.50350909079134e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 20,
+              "max_error": 9.50350909079134e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.1870332592759092,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 20,
+              "max_error": 9.50350909079134e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 20,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.6286832428586884,
+            -0.9693512103181239,
+            1.7222337741836204,
+            -0.4133755562314302,
+            -2.77154306483128,
+            0.8085779173867627,
+            0.7485307550571525,
+            -1.4645708018304235,
+            -0.20776452226733877,
+            0.06474345612007232,
+            -1.4866739196127337,
+            -2.5485622180267926,
+            -0.05931193113090072,
+            -3.3637594524363896,
+            -1.9265943172064908,
+            3.282562717483236,
+            2.720186817866762,
+            -1.2932832011699131,
+            -0.5533609508915848,
+            -2.6717537725992324
+          ],
+          "predictions": {
+            "cone": [
+              0.6286832428586887,
+              -0.9693512103181235,
+              1.7222337741836198,
+              -0.4133755562314301,
+              -2.77154306483128,
+              0.8085779173867604,
+              0.7485307550571506,
+              -1.4645708018304233,
+              -0.20776452226733633,
+              0.0647434561200732,
+              -1.486673919612731,
+              -2.548562218026788,
+              -0.05931193113090205,
+              -3.3637594524363887,
+              -1.9265943172065019,
+              3.2825627174832115,
+              2.720186817866721,
+              -1.2932832011698776,
+              -0.5533609508915596,
+              -2.6717537725993274
+            ],
+            "past": [
+              0.6286832428586887,
+              -0.9693512103181235,
+              1.7222337741836198,
+              -0.4133755562314301,
+              -2.77154306483128,
+              0.8085779173867604,
+              0.7485307550571506,
+              -1.4645708018304233,
+              -0.20776452226733633,
+              0.0647434561200732,
+              -1.486673919612731,
+              -2.548562218026788,
+              -0.05931193113090205,
+              -3.3637594524363887,
+              -1.9265943172065019,
+              3.2825627174832115,
+              2.720186817866721,
+              -1.2932832011698776,
+              -0.5533609508915596,
+              -2.6717537725993274
+            ],
+            "delayed": [
+              0.5402115480107781,
+              -0.880239174859009,
+              1.7355978967746986,
+              -0.4084234107661001,
+              -2.7729659823079023,
+              0.8158967596695952,
+              0.743294723837085,
+              -1.453507942835137,
+              -0.20622695068504004,
+              0.06471085858872666,
+              -1.3940862375313032,
+              -2.5419677976496518,
+              -0.04996628764198263,
+              -3.4526877710662336,
+              -1.9413058724291266,
+              3.469595976759145,
+              2.8117013024045874,
+              -1.3050215653807915,
+              -0.5091463903830296,
+              -2.6837181024739403
+            ],
+            "original": [
+              0.6286832428586887,
+              -0.9693512103181235,
+              1.7222337741836198,
+              -0.4133755562314301,
+              -2.77154306483128,
+              0.8085779173867604,
+              0.7485307550571506,
+              -1.4645708018304233,
+              -0.20776452226733633,
+              0.0647434561200732,
+              -1.486673919612731,
+              -2.548562218026788,
+              -0.05931193113090205,
+              -3.3637594524363887,
+              -1.9265943172065019,
+              3.2825627174832115,
+              2.720186817866721,
+              -1.2932832011698776,
+              -0.5533609508915596,
+              -2.6717537725993274
+            ]
+          }
+        },
+        {
+          "opening": 202612743,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 4,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 205,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 4,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 4,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.44830595583458854,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 4,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 4,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -0.19044714377511562,
+            -0.8176141456744572,
+            -2.497515294716398,
+            -3.494983219089725
+          ],
+          "predictions": {
+            "cone": [
+              -0.1904471437751155,
+              -0.8176141456744572,
+              -2.4975152947163988,
+              -3.4949832190897254
+            ],
+            "past": [
+              -0.1904471437751155,
+              -0.8176141456744572,
+              -2.4975152947163988,
+              -3.4949832190897254
+            ],
+            "delayed": [
+              -0.6387530996097042,
+              -0.8006724183834841,
+              -2.492150084081472,
+              -3.4780886740035135
+            ],
+            "original": [
+              -0.1904471437751155,
+              -0.8176141456744572,
+              -2.4975152947163988,
+              -3.4949832190897254
+            ]
+          }
+        },
+        {
+          "opening": 202612744,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.8851516514503084,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.774602044810175
+          ],
+          "predictions": {
+            "cone": [
+              1.7746020448101751
+            ],
+            "past": [
+              1.7746020448101751
+            ],
+            "delayed": [
+              2.6597536962604833
+            ],
+            "original": [
+              1.7746020448101751
+            ]
+          }
+        },
+        {
+          "opening": 202612745,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 3,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 110,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 3,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 3,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.036563925915705564,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 3,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 3,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.3365388145567767,
+            -1.4489347583474375,
+            1.8432758108266054
+          ],
+          "predictions": {
+            "cone": [
+              -1.3365388145567767,
+              -1.4489347583474375,
+              1.8432758108266063
+            ],
+            "past": [
+              -1.3365388145567767,
+              -1.4489347583474375,
+              1.8432758108266063
+            ],
+            "delayed": [
+              -1.3731027404724823,
+              -1.4675080455793563,
+              1.8356980423698825
+            ],
+            "original": [
+              -1.3365388145567767,
+              -1.4489347583474375,
+              1.8432758108266063
+            ]
+          }
+        },
+        {
+          "opening": 202612746,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 1.5543122344752192e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 1.5543122344752192e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.2505635778921702,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 1.5543122344752192e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.672269657318439,
+            -1.541081761246915
+          ],
+          "predictions": {
+            "cone": [
+              -3.672269657318439,
+              -1.5410817612469134
+            ],
+            "past": [
+              -3.672269657318439,
+              -1.5410817612469134
+            ],
+            "delayed": [
+              -3.922833235210609,
+              -1.431421399019936
+            ],
+            "original": [
+              -3.672269657318439,
+              -1.5410817612469134
+            ]
+          }
+        },
+        {
+          "opening": 202612747,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 5.551115123125783e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 5.551115123125783e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.3089342742056518,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 5.551115123125783e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -2.0022002709319144,
+            0.8210360908286096
+          ],
+          "predictions": {
+            "cone": [
+              -2.0022002709319144,
+              0.8210360908286102
+            ],
+            "past": [
+              -2.0022002709319144,
+              0.8210360908286102
+            ],
+            "delayed": [
+              -2.311134545137566,
+              0.585899878299925
+            ],
+            "original": [
+              -2.0022002709319144,
+              0.8210360908286102
+            ]
+          }
+        },
+        {
+          "opening": 202612748,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.2246927508370471,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            2.031205139778826,
+            -1.749690966128247
+          ],
+          "predictions": {
+            "cone": [
+              2.0312051397788267,
+              -1.749690966128247
+            ],
+            "past": [
+              2.0312051397788267,
+              -1.749690966128247
+            ],
+            "delayed": [
+              1.8065123889417791,
+              -1.8632514622383411
+            ],
+            "original": [
+              2.0312051397788267,
+              -1.749690966128247
+            ]
+          }
+        },
+        {
+          "opening": 202612749,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 8,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 885,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 8,
+              "max_error": 5.10702591327572e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 8,
+              "max_error": 5.10702591327572e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.8614336414996566,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 8,
+              "max_error": 5.10702591327572e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 8,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.4099917341475063,
+            -0.1893153688317769,
+            0.07904760393715907,
+            -2.6383312496013582,
+            1.9072878392361858,
+            4.131933457163727,
+            -3.7981001870889175,
+            -1.5458123681356182
+          ],
+          "predictions": {
+            "cone": [
+              1.4099917341475063,
+              -0.18931536883177724,
+              0.07904760393716048,
+              -2.6383312496013565,
+              1.907287839236191,
+              4.131933457163728,
+              -3.7981001870889157,
+              -1.5458123681356233
+            ],
+            "past": [
+              1.4099917341475063,
+              -0.18931536883177724,
+              0.07904760393716048,
+              -2.6383312496013565,
+              1.907287839236191,
+              4.131933457163728,
+              -3.7981001870889157,
+              -1.5458123681356233
+            ],
+            "delayed": [
+              2.271425375647163,
+              -0.09973343861627593,
+              -0.2055826157083644,
+              -2.7450170769248814,
+              1.836924642071962,
+              4.050083104870538,
+              -3.7696734755827297,
+              -1.4801077016712487
+            ],
+            "original": [
+              1.4099917341475063,
+              -0.18931536883177724,
+              0.07904760393716048,
+              -2.6383312496013565,
+              1.907287839236191,
+              4.131933457163728,
+              -3.7981001870889157,
+              -1.5458123681356233
+            ]
+          }
+        },
+        {
+          "opening": 202612750,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 9,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 1130,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.2920178051872102,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 9,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.971629981418129,
+            -1.5868335484254945,
+            4.345345320371282,
+            2.1645370922186036,
+            -1.5574848150633431,
+            0.1861746170789418,
+            1.657516813589214,
+            -2.7274529415585436,
+            -2.8546059113322704
+          ],
+          "predictions": {
+            "cone": [
+              -1.97162998141813,
+              -1.5868335484254943,
+              4.345345320371282,
+              2.1645370922186045,
+              -1.5574848150633416,
+              0.18617461707894234,
+              1.6575168135892175,
+              -2.72745294155854,
+              -2.8546059113322677
+            ],
+            "past": [
+              -1.97162998141813,
+              -1.5868335484254943,
+              4.345345320371282,
+              2.1645370922186045,
+              -1.5574848150633416,
+              0.18617461707894234,
+              1.6575168135892175,
+              -2.72745294155854,
+              -2.8546059113322677
+            ],
+            "delayed": [
+              -1.9989504567249197,
+              -1.6918774646760792,
+              4.46758294142373,
+              2.2375201736524266,
+              -1.8495026202505533,
+              0.18414869669832784,
+              1.5837032379381333,
+              -2.6495913189017983,
+              -2.901737011167756
+            ],
+            "original": [
+              -1.97162998141813,
+              -1.5868335484254943,
+              4.345345320371282,
+              2.1645370922186045,
+              -1.5574848150633416,
+              0.18617461707894234,
+              1.6575168135892175,
+              -2.72745294155854,
+              -2.8546059113322677
+            ]
+          }
+        },
+        {
+          "opening": 202612751,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.32605068974858264,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            2.5003948458111864
+          ],
+          "predictions": {
+            "cone": [
+              2.500394845811186
+            ],
+            "past": [
+              2.500394845811186
+            ],
+            "delayed": [
+              2.174344156062604
+            ],
+            "original": [
+              2.500394845811186
+            ]
+          }
+        },
+        {
+          "opening": 202612752,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 4,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 205,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 4,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 4,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.15661715311204905,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 4,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 4,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.103577065610841,
+            2.7371309169104725,
+            2.8515931984428518,
+            0.7601247019770365
+          ],
+          "predictions": {
+            "cone": [
+              -3.103577065610841,
+              2.737130916910473,
+              2.851593198442851,
+              0.7601247019770347
+            ],
+            "past": [
+              -3.103577065610841,
+              2.737130916910473,
+              2.851593198442851,
+              0.7601247019770347
+            ],
+            "delayed": [
+              -3.0628367069474454,
+              2.8937480700225215,
+              2.796175773634598,
+              0.7577399775023924
+            ],
+            "original": [
+              -3.103577065610841,
+              2.737130916910473,
+              2.851593198442851,
+              0.7601247019770347
+            ]
+          }
+        },
+        {
+          "opening": 202612753,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.001106783611745099,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.2167363381822651
+          ],
+          "predictions": {
+            "cone": [
+              1.2167363381822653
+            ],
+            "past": [
+              1.2167363381822653
+            ],
+            "delayed": [
+              1.21562955457052
+            ],
+            "original": [
+              1.2167363381822653
+            ]
+          }
+        },
+        {
+          "opening": 202612754,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5439760501898392,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 4.440892098500626e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -2.961652640009937
+          ],
+          "predictions": {
+            "cone": [
+              -2.9616526400099366
+            ],
+            "past": [
+              -2.9616526400099366
+            ],
+            "delayed": [
+              -3.505628690199776
+            ],
+            "original": [
+              -2.9616526400099366
+            ]
+          }
+        },
+        {
+          "opening": 202612755,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.33800207224033707,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 8.881784197001252e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.9921741176038444,
+            2.5124162873948563
+          ],
+          "predictions": {
+            "cone": [
+              0.9921741176038443,
+              2.5124162873948572
+            ],
+            "past": [
+              0.9921741176038443,
+              2.5124162873948572
+            ],
+            "delayed": [
+              1.3301761898441815,
+              2.534567864308608
+            ],
+            "original": [
+              0.9921741176038443,
+              2.5124162873948572
+            ]
+          }
+        },
+        {
+          "opening": 202612756,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.6776359917892636,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -0.07656259459285995
+          ],
+          "predictions": {
+            "cone": [
+              -0.07656259459285995
+            ],
+            "past": [
+              -0.07656259459285995
+            ],
+            "delayed": [
+              -0.7541985863821236
+            ],
+            "original": [
+              -0.07656259459285995
+            ]
+          }
+        },
+        {
+          "opening": 202612757,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 3,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 110,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 3,
+              "max_error": 6.661338147750939e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 3,
+              "max_error": 6.661338147750939e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5682947507583218,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 3,
+              "max_error": 6.661338147750939e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 3,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.354905515306819,
+            1.0951778883705057,
+            -2.693827046162542
+          ],
+          "predictions": {
+            "cone": [
+              1.354905515306819,
+              1.095177888370505,
+              -2.6938270461625415
+            ],
+            "past": [
+              1.354905515306819,
+              1.095177888370505,
+              -2.6938270461625415
+            ],
+            "delayed": [
+              0.7866107645484972,
+              1.1982121480243377,
+              -2.5651434791214056
+            ],
+            "original": [
+              1.354905515306819,
+              1.095177888370505,
+              -2.6938270461625415
+            ]
+          }
+        },
+        {
+          "opening": 202612758,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 7,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 670,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 7,
+              "max_error": 5.773159728050814e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 7,
+              "max_error": 5.773159728050814e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.37468105540192953,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 7,
+              "max_error": 5.773159728050814e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 7,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            2.4348920775355896,
+            2.952502500029481,
+            5.45316044337217,
+            1.4734144747328441,
+            3.029553187236253,
+            -2.727401901494193,
+            -1.7023411684428202
+          ],
+          "predictions": {
+            "cone": [
+              2.434892077535589,
+              2.952502500029481,
+              5.453160443372169,
+              1.4734144747328437,
+              3.0295531872362536,
+              -2.7274019014941873,
+              -1.7023411684428154
+            ],
+            "past": [
+              2.434892077535589,
+              2.952502500029481,
+              5.453160443372169,
+              1.4734144747328437,
+              3.0295531872362536,
+              -2.7274019014941873,
+              -1.7023411684428154
+            ],
+            "delayed": [
+              2.809573132937519,
+              2.774962879292664,
+              5.369532120724423,
+              1.558979387767891,
+              2.9139096173808174,
+              -2.91761319570288,
+              -1.68604251505835
+            ],
+            "original": [
+              2.434892077535589,
+              2.952502500029481,
+              5.453160443372169,
+              1.4734144747328437,
+              3.0295531872362536,
+              -2.7274019014941873,
+              -1.7023411684428154
+            ]
+          }
+        },
+        {
+          "opening": 202612759,
+          "level": 0,
+          "writes": 0
+        },
+        {
+          "opening": 202612760,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 4,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 205,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 4,
+              "max_error": 2.220446049250313e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 4,
+              "max_error": 2.220446049250313e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.8070497927522409,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 4,
+              "max_error": 2.220446049250313e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 4,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            2.484389478723638,
+            -2.666140901533029,
+            2.294609607134134,
+            -1.3109318256961542
+          ],
+          "predictions": {
+            "cone": [
+              2.484389478723638,
+              -2.666140901533027,
+              2.294609607134133,
+              -1.310931825696155
+            ],
+            "past": [
+              2.484389478723638,
+              -2.666140901533027,
+              2.294609607134133,
+              -1.310931825696155
+            ],
+            "delayed": [
+              3.2914392714758787,
+              -2.483804056228657,
+              2.1557675925237736,
+              -1.193606940946737
+            ],
+            "original": [
+              2.484389478723638,
+              -2.666140901533027,
+              2.294609607134133,
+              -1.310931825696155
+            ]
+          }
+        },
+        {
+          "opening": 202612761,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.4788960923554062,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 0.0,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.243284641285096
+          ],
+          "predictions": {
+            "cone": [
+              1.243284641285096
+            ],
+            "past": [
+              1.243284641285096
+            ],
+            "delayed": [
+              0.7643885489296898
+            ],
+            "original": [
+              1.243284641285096
+            ]
+          }
+        },
+        {
+          "opening": 202612762,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 3,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 110,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 3,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 3,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5081908453066855,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 3,
+              "max_error": 1.7763568394002505e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 3,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -0.7962379005476347,
+            3.3675994561281506,
+            3.29388475820738
+          ],
+          "predictions": {
+            "cone": [
+              -0.7962379005476344,
+              3.3675994561281524,
+              3.2938847582073802
+            ],
+            "past": [
+              -0.7962379005476344,
+              3.3675994561281524,
+              3.2938847582073802
+            ],
+            "delayed": [
+              -0.576523844575537,
+              2.859408610821465,
+              3.3914459910033057
+            ],
+            "original": [
+              -0.7962379005476344,
+              3.3675994561281524,
+              3.2938847582073802
+            ]
+          }
+        },
+        {
+          "opening": 202612763,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5598942819725348,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.648793662028571
+          ],
+          "predictions": {
+            "cone": [
+              1.6487936620285712
+            ],
+            "past": [
+              1.6487936620285712
+            ],
+            "delayed": [
+              1.0888993800560363
+            ],
+            "original": [
+              1.6487936620285712
+            ]
+          }
+        },
+        {
+          "opening": 202612764,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 1,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 10,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5478702736257115,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 1,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 1,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.8919932693545665
+          ],
+          "predictions": {
+            "cone": [
+              0.8919932693545667
+            ],
+            "past": [
+              0.8919932693545667
+            ],
+            "delayed": [
+              1.439863542980278
+            ],
+            "original": [
+              0.8919932693545667
+            ]
+          }
+        },
+        {
+          "opening": 202612765,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 6,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 485,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 6,
+              "max_error": 2.886579864025407e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 6,
+              "max_error": 2.886579864025407e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.8070215494638693,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 6,
+              "max_error": 2.886579864025407e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 6,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -2.6568697501811007,
+            -4.662750474694301,
+            -2.9774777787318336,
+            -0.9863556400738418,
+            -0.11528369274554674,
+            -1.243925409161275
+          ],
+          "predictions": {
+            "cone": [
+              -2.6568697501811007,
+              -4.662750474694302,
+              -2.9774777787318336,
+              -0.9863556400738389,
+              -0.11528369274554572,
+              -1.2439254091612721
+            ],
+            "past": [
+              -2.6568697501811007,
+              -4.662750474694302,
+              -2.9774777787318336,
+              -0.9863556400738389,
+              -0.11528369274554572,
+              -1.2439254091612721
+            ],
+            "delayed": [
+              -1.8498482007172314,
+              -4.589379709322545,
+              -2.987022221971685,
+              -0.7155234876826806,
+              -0.10409504950467723,
+              -1.2565978950251042
+            ],
+            "original": [
+              -2.6568697501811007,
+              -4.662750474694302,
+              -2.9774777787318336,
+              -0.9863556400738389,
+              -0.11528369274554572,
+              -1.2439254091612721
+            ]
+          }
+        },
+        {
+          "opening": 202612766,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 3.3306690738754696e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 3.3306690738754696e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.3815731866642025,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 3.3306690738754696e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.4887647970985556,
+            -0.8477799769035981
+          ],
+          "predictions": {
+            "cone": [
+              1.4887647970985556,
+              -0.8477799769035977
+            ],
+            "past": [
+              1.4887647970985556,
+              -0.8477799769035977
+            ],
+            "delayed": [
+              1.107191610434353,
+              -0.7845839170809801
+            ],
+            "original": [
+              1.4887647970985556,
+              -0.8477799769035977
+            ]
+          }
+        },
+        {
+          "opening": 202612767,
+          "level": 0,
+          "writes": 0
+        },
+        {
+          "opening": 202612768,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 2,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 2,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 2,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5168451809287143,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 2,
+              "max_error": 2.220446049250313e-16,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 2,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.120888179982445,
+            2.249355325308807
+          ],
+          "predictions": {
+            "cone": [
+              1.1208881799824453,
+              2.249355325308807
+            ],
+            "past": [
+              1.1208881799824453,
+              2.249355325308807
+            ],
+            "delayed": [
+              0.6040429990537307,
+              2.3799640924151078
+            ],
+            "original": [
+              1.1208881799824453,
+              2.249355325308807
+            ]
+          }
+        },
+        {
+          "opening": 202612769,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 23,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 7710,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 23,
+              "max_error": 4.6629367034256575e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 23,
+              "max_error": 4.6629367034256575e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.19180134742370347,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 23,
+              "max_error": 4.6629367034256575e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 23,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.8910971808687795,
+            -0.18658838955380092,
+            -2.4168829756171992,
+            1.4268347282687244,
+            1.3870900754670998,
+            -0.5834036435710492,
+            2.072957582527126,
+            3.4355855217330786,
+            0.3141068754283384,
+            0.4779175705554435,
+            -0.3482154771477459,
+            1.8531146983683198,
+            0.8189614775116774,
+            -1.3201158112149647,
+            -2.773847796160676,
+            1.2939178126095043,
+            -3.12431500107247,
+            -2.654223677654225,
+            2.9426177850903983,
+            -0.8729869617864925,
+            0.011856907166365616,
+            0.23545387535271306,
+            1.4048739889196686
+          ],
+          "predictions": {
+            "cone": [
+              0.8910971808687796,
+              -0.1865883895538007,
+              -2.4168829756171997,
+              1.4268347282687224,
+              1.3870900754670976,
+              -0.5834036435710463,
+              2.0729575825271254,
+              3.4355855217330786,
+              0.3141068754283374,
+              0.4779175705554408,
+              -0.3482154771477397,
+              1.8531146983683502,
+              0.8189614775116829,
+              -1.3201158112149927,
+              -2.7738477961606383,
+              1.2939178126094997,
+              -3.1243150010724996,
+              -2.654223677654272,
+              2.942617785090415,
+              -0.8729869617864722,
+              0.011856907166401087,
+              0.23545387535272316,
+              1.4048739889196642
+            ],
+            "past": [
+              0.8910971808687796,
+              -0.1865883895538007,
+              -2.4168829756171997,
+              1.4268347282687224,
+              1.3870900754670976,
+              -0.5834036435710463,
+              2.0729575825271254,
+              3.4355855217330786,
+              0.3141068754283374,
+              0.4779175705554408,
+              -0.3482154771477397,
+              1.8531146983683502,
+              0.8189614775116829,
+              -1.3201158112149927,
+              -2.7738477961606383,
+              1.2939178126094997,
+              -3.1243150010724996,
+              -2.654223677654272,
+              2.942617785090415,
+              -0.8729869617864722,
+              0.011856907166401087,
+              0.23545387535272316,
+              1.4048739889196642
+            ],
+            "delayed": [
+              0.6992958334450761,
+              -0.3333979129031534,
+              -2.546798361397011,
+              1.4291703508888123,
+              1.25979172241832,
+              -0.5858618141613117,
+              2.1126675584217374,
+              3.4398638866192517,
+              0.3252295486096999,
+              0.39073060951183436,
+              -0.3199823480534474,
+              1.955453315770932,
+              0.8145813423594779,
+              -1.3195023030727486,
+              -2.783817842245315,
+              1.2932124518782677,
+              -3.1339454306444448,
+              -2.7539402272041134,
+              2.9945295530448606,
+              -0.8424681617317802,
+              -0.02493257568091628,
+              0.23456021145798917,
+              1.410338453369607
+            ],
+            "original": [
+              0.8910971808687796,
+              -0.1865883895538007,
+              -2.4168829756171997,
+              1.4268347282687224,
+              1.3870900754670976,
+              -0.5834036435710463,
+              2.0729575825271254,
+              3.4355855217330786,
+              0.3141068754283374,
+              0.4779175705554408,
+              -0.3482154771477397,
+              1.8531146983683502,
+              0.8189614775116829,
+              -1.3201158112149927,
+              -2.7738477961606383,
+              1.2939178126094997,
+              -3.1243150010724996,
+              -2.654223677654272,
+              2.942617785090415,
+              -0.8729869617864722,
+              0.011856907166401087,
+              0.23545387535272316,
+              1.4048739889196642
+            ]
+          }
+        },
+        {
+          "opening": 202612770,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 13,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 2410,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 13,
+              "max_error": 1.5987211554602254e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 13,
+              "max_error": 1.5987211554602254e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.2549977385877913,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 13,
+              "max_error": 1.5987211554602254e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 13,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.421173118788337,
+            -3.828205157591954,
+            -1.6748037615592128,
+            -2.5270243072380008,
+            1.6165981832404888,
+            2.6943091614735257,
+            2.4576182106555917,
+            -0.6408009642865862,
+            3.647697747218531,
+            0.4645723739496781,
+            2.120889988885886,
+            -2.1618405033058172,
+            2.5138013680891165
+          ],
+          "predictions": {
+            "cone": [
+              -1.4211731187883372,
+              -3.828205157591955,
+              -1.6748037615592126,
+              -2.5270243072380003,
+              1.6165981832404928,
+              2.69430916147353,
+              2.4576182106555944,
+              -0.6408009642865955,
+              3.647697747218523,
+              0.46457237394967815,
+              2.1208899888858914,
+              -2.1618405033058012,
+              2.513801368089132
+            ],
+            "past": [
+              -1.4211731187883372,
+              -3.828205157591955,
+              -1.6748037615592126,
+              -2.5270243072380003,
+              1.6165981832404928,
+              2.69430916147353,
+              2.4576182106555944,
+              -0.6408009642865955,
+              3.647697747218523,
+              0.46457237394967815,
+              2.1208899888858914,
+              -2.1618405033058012,
+              2.513801368089132
+            ],
+            "delayed": [
+              -1.1661753802005457,
+              -3.8659520953526654,
+              -1.625516018140862,
+              -2.6107032880537027,
+              1.617136771612305,
+              2.7025197269889016,
+              2.658627283264736,
+              -0.7464689174995669,
+              3.6665252192972484,
+              0.506742251598566,
+              2.245911512224339,
+              -2.319454201035587,
+              2.484431109815705
+            ],
+            "original": [
+              -1.4211731187883372,
+              -3.828205157591955,
+              -1.6748037615592126,
+              -2.5270243072380003,
+              1.6165981832404928,
+              2.69430916147353,
+              2.4576182106555944,
+              -0.6408009642865955,
+              3.647697747218523,
+              0.46457237394967815,
+              2.1208899888858914,
+              -2.1618405033058012,
+              2.513801368089132
+            ]
+          }
+        },
+        {
+          "opening": 202612771,
+          "level": 0,
+          "contact": 23,
+          "homes": [
+            8,
+            18
+          ],
+          "writes": 9,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 1130,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 1.2271453426367085,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 9,
+              "max_error": 3.552713678800501e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 9,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.0287402024246806,
+            1.4202341578320736,
+            -0.23358473340111985,
+            -0.009566382210223212,
+            3.1598872524042374,
+            0.3536623526291346,
+            2.107337102078809,
+            -2.1944844421191325,
+            -1.170424671643539
+          ],
+          "predictions": {
+            "cone": [
+              -1.028740202424681,
+              1.4202341578320736,
+              -0.2335847334011203,
+              -0.009566382210222102,
+              3.159887252404237,
+              0.3536623526291335,
+              2.1073371020788123,
+              -2.194484442119129,
+              -1.1704246716435374
+            ],
+            "past": [
+              -1.028740202424681,
+              1.4202341578320736,
+              -0.2335847334011203,
+              -0.009566382210222102,
+              3.159887252404237,
+              0.3536623526291335,
+              2.1073371020788123,
+              -2.194484442119129,
+              -1.1704246716435374
+            ],
+            "delayed": [
+              -2.255885545061389,
+              1.2032033765792667,
+              -0.3568992764007528,
+              -0.011197210757093679,
+              3.263602383305627,
+              0.365922252480684,
+              2.0279447934244748,
+              -2.0831029206518568,
+              -1.1679297851798824
+            ],
+            "original": [
+              -1.028740202424681,
+              1.4202341578320736,
+              -0.2335847334011203,
+              -0.009566382210222102,
+              3.159887252404237,
+              0.3536623526291335,
+              2.1073371020788123,
+              -2.194484442119129,
+              -1.1704246716435374
+            ]
+          }
+        }
+      ]
+    },
+    "point": {
+      "receipt": "443a214582170291063e4b281ae8ee8763695ad1f100768da295b7de4edceab3",
+      "data": "47e14c4da72ea6cb207c18db37b16073439e485176ee1d9c25f6ec31ec405a84",
+      "histories": [
+        {
+          "opening": 202612901,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 21,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 22612,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 21,
+              "max_error": 3.297362383136715e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 21,
+              "max_error": 3.297362383136715e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.20803973287371713,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 21,
+              "max_error": 3.297362383136715e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 21,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.1043933912386277,
+            -0.6061978915797361,
+            -2.8583168624833495,
+            -2.2150783752338596,
+            -1.4689240588444774,
+            3.612257586459749,
+            0.08091463494852934,
+            -0.1509329607809055,
+            -2.7155208281230134,
+            -2.6183096610509353,
+            0.5432593904795631,
+            -0.734041319070926,
+            1.7768719461723474,
+            1.862793567427599,
+            -0.6779763669128841,
+            -1.8277863305346451,
+            -1.6417504876887334,
+            1.699730822762919,
+            -2.976764824421789,
+            2.7790891302876255,
+            1.3024392961185414
+          ],
+          "predictions": {
+            "cone": [
+              -1.104393391238628,
+              -0.6061978915797364,
+              -2.85831686248335,
+              -2.21507837523386,
+              -1.4689240588444763,
+              3.6122575864597515,
+              0.08091463494852827,
+              -0.15093296078090618,
+              -2.7155208281230117,
+              -2.6183096610509398,
+              0.5432593904795548,
+              -0.7340413190709424,
+              1.7768719461723488,
+              1.862793567427608,
+              -0.6779763669128511,
+              -1.827786330534657,
+              -1.6417504876887419,
+              1.699730822762915,
+              -2.9767648244217852,
+              2.7790891302876357,
+              1.3024392961185511
+            ],
+            "past": [
+              -1.104393391238628,
+              -0.6061978915797364,
+              -2.85831686248335,
+              -2.21507837523386,
+              -1.4689240588444763,
+              3.6122575864597515,
+              0.08091463494852827,
+              -0.15093296078090618,
+              -2.7155208281230117,
+              -2.6183096610509398,
+              0.5432593904795548,
+              -0.7340413190709424,
+              1.7768719461723488,
+              1.862793567427608,
+              -0.6779763669128511,
+              -1.827786330534657,
+              -1.6417504876887419,
+              1.699730822762915,
+              -2.9767648244217852,
+              2.7790891302876357,
+              1.3024392961185511
+            ],
+            "delayed": [
+              -1.2716218712067735,
+              -0.5912736919358584,
+              -2.8681336113343905,
+              -2.1537655242775156,
+              -1.2784680941331863,
+              3.496739104971687,
+              0.2889543678222465,
+              -0.06305155366209508,
+              -2.790909539604886,
+              -2.5493265099140037,
+              0.544002821271759,
+              -0.7197056588966967,
+              1.8084973833230469,
+              1.869150753697786,
+              -0.6947628694163307,
+              -1.898641965156833,
+              -1.6416876255629202,
+              1.699389644894954,
+              -2.9772001925563214,
+              2.7784115691637896,
+              1.2399385001989391
+            ],
+            "original": [
+              -1.104393391238628,
+              -0.6061978915797364,
+              -2.85831686248335,
+              -2.21507837523386,
+              -1.4689240588444763,
+              3.6122575864597515,
+              0.08091463494852827,
+              -0.15093296078090618,
+              -2.7155208281230117,
+              -2.6183096610509398,
+              0.5432593904795548,
+              -0.7340413190709424,
+              1.7768719461723488,
+              1.862793567427608,
+              -0.6779763669128511,
+              -1.827786330534657,
+              -1.6417504876887419,
+              1.699730822762915,
+              -2.9767648244217852,
+              2.7790891302876357,
+              1.3024392961185511
+            ]
+          }
+        },
+        {
+          "opening": 202612902,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 12,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 6538,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 12,
+              "max_error": 2.4424906541753444e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 12,
+              "max_error": 2.4424906541753444e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.4708650901476985,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 12,
+              "max_error": 2.4424906541753444e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 12,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -2.047343239413866,
+            0.48767323777092,
+            2.1063172200941542,
+            3.8588327678088703,
+            -1.907838048485707,
+            1.5720667005022584,
+            -2.3067807554300592,
+            -1.7884340938684224,
+            1.829674429700848,
+            -1.5011294673956175,
+            1.2922261487866855,
+            1.06009022186805
+          ],
+          "predictions": {
+            "cone": [
+              -2.047343239413866,
+              0.487673237770919,
+              2.1063172200941533,
+              3.8588327678088707,
+              -1.9078380484857045,
+              1.5720667005022595,
+              -2.3067807554300597,
+              -1.7884340938684242,
+              1.829674429700846,
+              -1.501129467395617,
+              1.2922261487866864,
+              1.0600902218680508
+            ],
+            "past": [
+              -2.047343239413866,
+              0.487673237770919,
+              2.1063172200941533,
+              3.8588327678088707,
+              -1.9078380484857045,
+              1.5720667005022595,
+              -2.3067807554300597,
+              -1.7884340938684242,
+              1.829674429700846,
+              -1.501129467395617,
+              1.2922261487866864,
+              1.0600902218680508
+            ],
+            "delayed": [
+              -1.5764781492661677,
+              0.4469347709929375,
+              2.0743799523124267,
+              3.8502202639791245,
+              -1.8885601997360384,
+              1.5751489035497896,
+              -2.3059357225347585,
+              -1.7837181918465286,
+              1.8306848905271242,
+              -1.5011790667763907,
+              1.292855853492793,
+              1.061672248709899
+            ],
+            "original": [
+              -2.047343239413866,
+              0.487673237770919,
+              2.1063172200941533,
+              3.8588327678088707,
+              -1.9078380484857045,
+              1.5720667005022595,
+              -2.3067807554300597,
+              -1.7884340938684242,
+              1.829674429700846,
+              -1.501129467395617,
+              1.2922261487866864,
+              1.0600902218680508
+            ]
+          }
+        }
+      ]
+    },
+    "aperture": {
+      "receipt": "201edadfff58cf61609b34add7804e75a4695a8ed0e306e2addee77825cc58f4",
+      "data": "11ba66672f78bb6b9998c706a1f4f073067d4729cafa2008e7280b1724c75265",
+      "histories": [
+        {
+          "opening": 202612903,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 125,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 913476,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 48,
+              "max_error": 0.001912456044145916,
+              "first_miss": 47
+            },
+            "past": {
+              "hits": 48,
+              "max_error": 0.001912456044145916,
+              "first_miss": 47
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.7621390735332083,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 48,
+              "max_error": 0.001912456044145916,
+              "first_miss": 47
+            }
+          },
+          "unrestricted_native_diagnostic": {
+            "hits": 125,
+            "max_error": 8.881784197001252e-16,
+            "first_miss": null
+          },
+          "vs_past": {
+            "hits": 125,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            2.4450783261121742,
+            -1.771581907648141,
+            3.1676861714191076,
+            -1.8212106793042495,
+            0.4273617996972562,
+            -0.7543851881691015,
+            -1.2161118575764265,
+            -0.028633868950398295,
+            -1.354175976918855,
+            -1.848811351240074,
+            0.9061731639537829,
+            -3.6979526770989937,
+            -4.206208279915681,
+            -2.8463881554232087,
+            -0.5772971587038231,
+            2.376072144445383,
+            3.7926432199093743,
+            -3.1382984560605207,
+            -3.255664060119826,
+            -0.051990224525502726,
+            0.44282961520469755,
+            1.5100268990446013,
+            -1.0949486408230902,
+            0.04881215197942468,
+            -1.4138531211601961,
+            -3.518964957443722,
+            0.3967349029805679,
+            -1.2687346320858333,
+            -3.9790290082768562,
+            0.41873929609758365,
+            -0.6696717859043086,
+            0.738344629633815,
+            -3.7310542789900234,
+            0.4142364473770481,
+            -3.009467850079655,
+            2.5523813756828524,
+            -0.4592312075966166,
+            -1.1710204492211396,
+            -4.510834230036116,
+            -4.099756284294306,
+            -3.0998910642975743,
+            -1.5089546716397886,
+            -3.63963960609627,
+            1.9547508039856085,
+            2.132029831890946,
+            0.5134214196592872,
+            2.360691541356048,
+            2.1300686372804076,
+            2.2447891809095335,
+            -0.820894199260251,
+            3.709061804268841,
+            -1.9492260737264226,
+            -1.7806651839335983,
+            -3.463650256943116,
+            1.2355290880895575,
+            -2.8117731861632995,
+            0.19182789724551597,
+            1.706923746162447,
+            -1.3015859324200112,
+            -3.5231652933023225,
+            0.5804996396289734,
+            -0.44514052000427884,
+            -0.23641800467141255,
+            -1.738593023481352,
+            -3.1747272456601596,
+            1.47739831446273,
+            0.6947420744849975,
+            1.1444324778867205,
+            -1.7875316528336882,
+            0.8958048002367451,
+            2.382624456375362,
+            -1.2208763405589553,
+            1.3867935603174506,
+            -1.4354541967670431,
+            1.0369769413380585,
+            -0.1354531082877934,
+            1.2842428916532438,
+            2.0341677178936957,
+            0.9526277608460092,
+            -0.3148737004979333,
+            0.7958210585219456,
+            0.5114989316904035,
+            -1.4833997561039345,
+            -3.598183018441171,
+            -2.409592230275578,
+            -0.2113900565457584,
+            2.1052060884647594,
+            1.0635035069401018,
+            1.598402611990757,
+            -1.3668567949546402,
+            -1.4259672198747855,
+            -2.0555917030367583,
+            3.0466544196397716,
+            -0.24670374496853845,
+            -1.288668357906241,
+            -2.2769154545289227,
+            3.1023270074211515,
+            -2.052779679351468,
+            0.2149440530322554,
+            -3.04086599596236,
+            1.0164208736615867,
+            -4.277422949005475,
+            1.702563971586102,
+            -0.08668115510559737,
+            -3.979359489218,
+            0.7607030564241885,
+            -0.5276986327186627,
+            -1.9892412808443027,
+            -3.9481513009568623,
+            -2.141182177271337,
+            2.2245248941384936,
+            -3.2900250904289954,
+            1.8843461745133314,
+            1.020308962560011,
+            -1.239694383921088,
+            0.6549952820102833,
+            2.1594819612529137,
+            -1.1592569917442803,
+            1.1540474057888188,
+            -2.6613410887453113,
+            -0.8817046911320708,
+            2.41864519550541,
+            1.3913681481778417,
+            0.11121653167427104,
+            0.7555668650509408
+          ],
+          "predictions": {
+            "cone": [
+              2.4450783261121742,
+              -1.7715819076481414,
+              3.167686171419107,
+              -1.8212106793042488,
+              0.4273617996972554,
+              -0.7543851881691047,
+              -1.216111857576431,
+              -0.028633868950401625,
+              -1.3541759769188542,
+              -1.8488113512400735,
+              0.9061731639538155,
+              -3.6979526770989395,
+              -4.206208279915657,
+              -2.846388155423196,
+              -0.5772971587038414,
+              2.3760721444452715,
+              3.7926432199092694,
+              -3.138298456060635,
+              -3.2556640601200706,
+              -0.05199022452547997,
+              0.442829615204654,
+              1.51002689904419,
+              -1.0949486408228686,
+              0.04881215197912747,
+              -1.4138531211605998,
+              -3.518964957444234,
+              0.39673490298234904,
+              -1.2687346320808484,
+              -3.9790290082678488,
+              0.4187392961040288,
+              -0.6696717859060952,
+              0.738344629629039,
+              -3.7310542789796406,
+              0.41423644735913734,
+              -3.009467850085378,
+              2.552381375670841,
+              -0.45923120760028413,
+              -1.1710204492038399,
+              -4.510834229973401,
+              -4.099756284153482,
+              -3.0998910640094146,
+              -1.5089546713277058,
+              -3.639639605547948,
+              1.9547508045861481,
+              2.1320298325975777,
+              0.5134214190018485,
+              2.3606915402060014,
+              2.1300686321692393,
+              2.2447891767077834,
+              -0.8208941943051222,
+              3.7090618054548044,
+              -1.9492260705041984,
+              -1.7806651786372671,
+              -3.463650252782945,
+              1.235529083309423,
+              -2.8117731904021883,
+              0.19182789474263906,
+              1.706923745393125,
+              -1.301585932186326,
+              -3.5231652908412707,
+              0.5804996421454788,
+              -0.44514051662928444,
+              -0.2364180032409558,
+              -1.738593031739116,
+              -3.1747272489416103,
+              1.477398309307691,
+              0.6947420695861939,
+              1.1444324752257893,
+              -1.7875316570362059,
+              0.8958048077892352,
+              2.3826244584445693,
+              -1.2208763433211614,
+              1.386793555130079,
+              -1.4354541926848932,
+              1.0369769455946634,
+              -0.13545311244332323,
+              1.2842429108028783,
+              2.034167700390323,
+              0.9526277456133696,
+              -0.3148736685600718,
+              0.7958210764080731,
+              0.511498904565559,
+              -1.4833997451377903,
+              -3.598182940893037,
+              -2.4095921846928636,
+              -0.2113901894659157,
+              2.105206025138031,
+              1.0635034565532804,
+              1.5984026473460387,
+              -1.3668567324053642,
+              -1.4259673216922,
+              -2.0555919077046876,
+              3.046655003433114,
+              -0.2467035906929228,
+              -1.2886693941894618,
+              -2.276915889414958,
+              3.102326469562445,
+              -2.052780384403094,
+              0.21494428905745214,
+              -3.040867577488667,
+              1.0164213570926144,
+              -4.277417960550078,
+              1.7025671743319615,
+              -0.08668725115683273,
+              -3.979351329627882,
+              0.7606900280788543,
+              -0.5277040330982217,
+              -1.9892426708345827,
+              -3.948175509610244,
+              -2.141184403346142,
+              2.2245327193024638,
+              -3.290043744248055,
+              1.884338154371122,
+              1.0202901273476408,
+              -1.2394710399043698,
+              0.6549225976334352,
+              2.1598808849393754,
+              -1.1591961135626172,
+              1.154884682646995,
+              -2.661921751290716,
+              -0.8819588582060656,
+              2.4197925768024477,
+              1.391732993618576,
+              0.1111309220869835,
+              0.7536544090067949
+            ],
+            "past": [
+              2.4450783261121742,
+              -1.7715819076481414,
+              3.167686171419107,
+              -1.8212106793042488,
+              0.4273617996972554,
+              -0.7543851881691047,
+              -1.216111857576431,
+              -0.028633868950401625,
+              -1.3541759769188542,
+              -1.8488113512400735,
+              0.9061731639538155,
+              -3.6979526770989395,
+              -4.206208279915657,
+              -2.846388155423196,
+              -0.5772971587038414,
+              2.3760721444452715,
+              3.7926432199092694,
+              -3.138298456060635,
+              -3.2556640601200706,
+              -0.05199022452547997,
+              0.442829615204654,
+              1.51002689904419,
+              -1.0949486408228686,
+              0.04881215197912747,
+              -1.4138531211605998,
+              -3.518964957444234,
+              0.39673490298234904,
+              -1.2687346320808484,
+              -3.9790290082678488,
+              0.4187392961040288,
+              -0.6696717859060952,
+              0.738344629629039,
+              -3.7310542789796406,
+              0.41423644735913734,
+              -3.009467850085378,
+              2.552381375670841,
+              -0.45923120760028413,
+              -1.1710204492038399,
+              -4.510834229973401,
+              -4.099756284153482,
+              -3.0998910640094146,
+              -1.5089546713277058,
+              -3.639639605547948,
+              1.9547508045861481,
+              2.1320298325975777,
+              0.5134214190018485,
+              2.3606915402060014,
+              2.1300686321692393,
+              2.2447891767077834,
+              -0.8208941943051222,
+              3.7090618054548044,
+              -1.9492260705041984,
+              -1.7806651786372671,
+              -3.463650252782945,
+              1.235529083309423,
+              -2.8117731904021883,
+              0.19182789474263906,
+              1.706923745393125,
+              -1.301585932186326,
+              -3.5231652908412707,
+              0.5804996421454788,
+              -0.44514051662928444,
+              -0.2364180032409558,
+              -1.738593031739116,
+              -3.1747272489416103,
+              1.477398309307691,
+              0.6947420695861939,
+              1.1444324752257893,
+              -1.7875316570362059,
+              0.8958048077892352,
+              2.3826244584445693,
+              -1.2208763433211614,
+              1.386793555130079,
+              -1.4354541926848932,
+              1.0369769455946634,
+              -0.13545311244332323,
+              1.2842429108028783,
+              2.034167700390323,
+              0.9526277456133696,
+              -0.3148736685600718,
+              0.7958210764080731,
+              0.511498904565559,
+              -1.4833997451377903,
+              -3.598182940893037,
+              -2.4095921846928636,
+              -0.2113901894659157,
+              2.105206025138031,
+              1.0635034565532804,
+              1.5984026473460387,
+              -1.3668567324053642,
+              -1.4259673216922,
+              -2.0555919077046876,
+              3.046655003433114,
+              -0.2467035906929228,
+              -1.2886693941894618,
+              -2.276915889414958,
+              3.102326469562445,
+              -2.052780384403094,
+              0.21494428905745214,
+              -3.040867577488667,
+              1.0164213570926144,
+              -4.277417960550078,
+              1.7025671743319615,
+              -0.08668725115683273,
+              -3.979351329627882,
+              0.7606900280788543,
+              -0.5277040330982217,
+              -1.9892426708345827,
+              -3.948175509610244,
+              -2.141184403346142,
+              2.2245327193024638,
+              -3.290043744248055,
+              1.884338154371122,
+              1.0202901273476408,
+              -1.2394710399043698,
+              0.6549225976334352,
+              2.1598808849393754,
+              -1.1591961135626172,
+              1.154884682646995,
+              -2.661921751290716,
+              -0.8819588582060656,
+              2.4197925768024477,
+              1.391732993618576,
+              0.1111309220869835,
+              0.7536544090067949
+            ],
+            "delayed": [
+              1.682939252578966,
+              -1.766695529717524,
+              3.059213910384547,
+              -1.6778913154415278,
+              0.43945702841874795,
+              -0.7795814998027055,
+              -1.1892174793084327,
+              -0.02485220212614761,
+              -1.126095545323315,
+              -1.8740659454962316,
+              0.9048466140396862,
+              -3.711808988876656,
+              -4.1416636874448125,
+              -2.8461565745912174,
+              -0.636617586481592,
+              2.3828084349168623,
+              3.7934668245412206,
+              -3.1468302414257066,
+              -3.358785706125359,
+              0.022176044659755978,
+              0.3929703513473519,
+              1.4619727905962692,
+              -1.0949208228771818,
+              0.04856322657492884,
+              -1.4123229001568958,
+              -3.5237040603407292,
+              0.39670454176119163,
+              -1.2673297230818776,
+              -4.051824767535689,
+              0.4187082352239384,
+              -0.5973500291457747,
+              0.7915992985862583,
+              -3.786876935137065,
+              0.414249463080425,
+              -3.013643403883733,
+              2.5510073684701924,
+              -0.4596052528918897,
+              -1.1699398268176402,
+              -4.510314255914211,
+              -4.093156063549489,
+              -3.095744492624375,
+              -1.5125174114391398,
+              -3.6368161404738464,
+              1.8941452825547884,
+              2.135649702615609,
+              0.5110929077209838,
+              2.417740146715132,
+              2.1300686321692393,
+              2.232566022850278,
+              -0.8166471757475929,
+              3.7133392287635916,
+              -1.9415138233870377,
+              -1.7775698838995917,
+              -3.463663056580467,
+              1.2395432809321005,
+              -2.809121344029138,
+              0.19187896688718897,
+              1.7027191552568601,
+              -1.3062155208850876,
+              -3.5205934393087386,
+              0.5806683503934416,
+              -0.4450078540458876,
+              -0.2368921573484563,
+              -1.7388886472551774,
+              -3.170013322084449,
+              1.5182175241465403,
+              0.5908008230254748,
+              1.07949451093217,
+              -1.7846090218475996,
+              0.8984549666770967,
+              2.3823434656253117,
+              -1.2260465144621568,
+              1.3830268756319244,
+              -1.4350175041798359,
+              1.0371967917113691,
+              -0.1355958486984404,
+              1.2843704242793272,
+              2.0342183454799097,
+              0.9522523037522844,
+              -0.3148544359614006,
+              0.7957927774344691,
+              0.5115413898710967,
+              -1.4833573413362688,
+              -3.598246333668346,
+              -2.4095931978156027,
+              -0.2113838557987841,
+              2.105016646167643,
+              1.0630980568289772,
+              1.6812785953410625,
+              -1.43739293819882,
+              -1.2899770113884512,
+              -2.0173826193890783,
+              3.008446827636209,
+              -0.2519343947483644,
+              -1.293043164397655,
+              -2.2832378902930945,
+              3.1110159435113562,
+              -2.0590454394287816,
+              0.22211066712678537,
+              -3.0309100174948584,
+              0.9431411421011031,
+              -4.29400755709213,
+              1.703951908158295,
+              -0.08681883459133244,
+              -3.9843872678805985,
+              0.7602476971434844,
+              -0.5275393925254704,
+              -1.9899363990641512,
+              -3.948756991823053,
+              -2.1455151150165754,
+              2.22745424783847,
+              -3.3482910912786483,
+              1.9528480361815592,
+              1.0632900150500877,
+              -1.2394710399043698,
+              0.6483077001654612,
+              2.1629031187174985,
+              -1.1621296959448095,
+              1.1665455942966123,
+              -2.65823372357953,
+              -0.8805874111065876,
+              2.410660715128495,
+              1.3967504787003473,
+              0.11096168848985133,
+              0.7537548557389995
+            ],
+            "original": [
+              2.4450783261121742,
+              -1.7715819076481414,
+              3.167686171419107,
+              -1.8212106793042488,
+              0.4273617996972554,
+              -0.7543851881691047,
+              -1.216111857576431,
+              -0.028633868950401625,
+              -1.3541759769188542,
+              -1.8488113512400735,
+              0.9061731639538155,
+              -3.6979526770989395,
+              -4.206208279915657,
+              -2.846388155423196,
+              -0.5772971587038414,
+              2.3760721444452715,
+              3.7926432199092694,
+              -3.138298456060635,
+              -3.2556640601200706,
+              -0.05199022452547997,
+              0.442829615204654,
+              1.51002689904419,
+              -1.0949486408228686,
+              0.04881215197912747,
+              -1.4138531211605998,
+              -3.518964957444234,
+              0.39673490298234904,
+              -1.2687346320808484,
+              -3.9790290082678488,
+              0.4187392961040288,
+              -0.6696717859060952,
+              0.738344629629039,
+              -3.7310542789796406,
+              0.41423644735913734,
+              -3.009467850085378,
+              2.552381375670841,
+              -0.45923120760028413,
+              -1.1710204492038399,
+              -4.510834229973401,
+              -4.099756284153482,
+              -3.0998910640094146,
+              -1.5089546713277058,
+              -3.639639605547948,
+              1.9547508045861481,
+              2.1320298325975777,
+              0.5134214190018485,
+              2.3606915402060014,
+              2.1300686321692393,
+              2.2447891767077834,
+              -0.8208941943051222,
+              3.7090618054548044,
+              -1.9492260705041984,
+              -1.7806651786372671,
+              -3.463650252782945,
+              1.235529083309423,
+              -2.8117731904021883,
+              0.19182789474263906,
+              1.706923745393125,
+              -1.301585932186326,
+              -3.5231652908412707,
+              0.5804996421454788,
+              -0.44514051662928444,
+              -0.2364180032409558,
+              -1.738593031739116,
+              -3.1747272489416103,
+              1.477398309307691,
+              0.6947420695861939,
+              1.1444324752257893,
+              -1.7875316570362059,
+              0.8958048077892352,
+              2.3826244584445693,
+              -1.2208763433211614,
+              1.386793555130079,
+              -1.4354541926848932,
+              1.0369769455946634,
+              -0.13545311244332323,
+              1.2842429108028783,
+              2.034167700390323,
+              0.9526277456133696,
+              -0.3148736685600718,
+              0.7958210764080731,
+              0.511498904565559,
+              -1.4833997451377903,
+              -3.598182940893037,
+              -2.4095921846928636,
+              -0.2113901894659157,
+              2.105206025138031,
+              1.0635034565532804,
+              1.5984026473460387,
+              -1.3668567324053642,
+              -1.4259673216922,
+              -2.0555919077046876,
+              3.046655003433114,
+              -0.2467035906929228,
+              -1.2886693941894618,
+              -2.276915889414958,
+              3.102326469562445,
+              -2.052780384403094,
+              0.21494428905745214,
+              -3.040867577488667,
+              1.0164213570926144,
+              -4.277417960550078,
+              1.7025671743319615,
+              -0.08668725115683273,
+              -3.979351329627882,
+              0.7606900280788543,
+              -0.5277040330982217,
+              -1.9892426708345827,
+              -3.948175509610244,
+              -2.141184403346142,
+              2.2245327193024638,
+              -3.290043744248055,
+              1.884338154371122,
+              1.0202901273476408,
+              -1.2394710399043698,
+              0.6549225976334352,
+              2.1598808849393754,
+              -1.1591961135626172,
+              1.154884682646995,
+              -2.661921751290716,
+              -0.8819588582060656,
+              2.4197925768024477,
+              1.391732993618576,
+              0.1111309220869835,
+              0.7536544090067949
+            ]
+          }
+        },
+        {
+          "opening": 202612904,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 29,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 45060,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 29,
+              "max_error": 5.240252676230739e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 29,
+              "max_error": 5.240252676230739e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.1727879641015273,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 29,
+              "max_error": 5.240252676230739e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 29,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.2628588810318613,
+            -1.3790239183046857,
+            -3.183831494759927,
+            0.6563084098937156,
+            1.5901779668759424,
+            1.272551137425482,
+            -0.8113395669205586,
+            -0.020672146715635886,
+            1.8292758657797181,
+            1.6446570579880913,
+            -2.750741304613671,
+            0.9145927110137888,
+            0.043277073836141045,
+            0.9490416956107335,
+            1.675168055313536,
+            -0.3769851141946427,
+            1.7204081603948644,
+            3.9771581309256034,
+            -0.9715328730877382,
+            -2.039046093334628,
+            0.6498610982803491,
+            0.07654534818017422,
+            -3.215716753165379,
+            0.5192244755509675,
+            0.7631797492800234,
+            -1.7679626890993496,
+            2.1089525146226724,
+            1.9539263113091052,
+            3.0130945688975697
+          ],
+          "predictions": {
+            "cone": [
+              1.262858881031861,
+              -1.3790239183046857,
+              -3.1838314947599278,
+              0.656308409893714,
+              1.5901779668759413,
+              1.2725511374254845,
+              -0.8113395669205553,
+              -0.02067214671563511,
+              1.8292758657797208,
+              1.644657057988091,
+              -2.7507413046136744,
+              0.9145927110137815,
+              0.043277073836139324,
+              0.9490416956107292,
+              1.6751680553135384,
+              -0.376985114194634,
+              1.7204081603948735,
+              3.9771581309256026,
+              -0.9715328730877514,
+              -2.039046093334628,
+              0.6498610982803505,
+              0.07654534818015857,
+              -3.215716753165383,
+              0.5192244755509465,
+              0.7631797492800145,
+              -1.7679626890993336,
+              2.108952514622725,
+              1.953926311309099,
+              3.0130945688975665
+            ],
+            "past": [
+              1.262858881031861,
+              -1.3790239183046857,
+              -3.1838314947599278,
+              0.656308409893714,
+              1.5901779668759413,
+              1.2725511374254845,
+              -0.8113395669205553,
+              -0.02067214671563511,
+              1.8292758657797208,
+              1.644657057988091,
+              -2.7507413046136744,
+              0.9145927110137815,
+              0.043277073836139324,
+              0.9490416956107292,
+              1.6751680553135384,
+              -0.376985114194634,
+              1.7204081603948735,
+              3.9771581309256026,
+              -0.9715328730877514,
+              -2.039046093334628,
+              0.6498610982803505,
+              0.07654534818015857,
+              -3.215716753165383,
+              0.5192244755509465,
+              0.7631797492800145,
+              -1.7679626890993336,
+              2.108952514622725,
+              1.953926311309099,
+              3.0130945688975665
+            ],
+            "delayed": [
+              1.1069730702398224,
+              -1.4534266781818563,
+              -3.0141236012084436,
+              0.6501927713511588,
+              1.5494918445275099,
+              1.4453391015270094,
+              -0.825575825252747,
+              -0.021938626636449854,
+              1.7743779817639043,
+              1.689321624048347,
+              -2.739694290323945,
+              0.9094519498362774,
+              0.03312430331892141,
+              0.9543007885645497,
+              1.6645087817320832,
+              -0.36715193095842324,
+              1.6883018549066726,
+              3.9772523751068363,
+              -0.9718239796672087,
+              -2.0390679748125473,
+              0.6201927645443472,
+              0.07696720492057563,
+              -3.1824096992369,
+              0.4579431057193304,
+              0.7680990285830824,
+              -1.762932721418061,
+              2.1160625790219045,
+              1.9540582452768849,
+              3.0080884207664864
+            ],
+            "original": [
+              1.262858881031861,
+              -1.3790239183046857,
+              -3.1838314947599278,
+              0.656308409893714,
+              1.5901779668759413,
+              1.2725511374254845,
+              -0.8113395669205553,
+              -0.02067214671563511,
+              1.8292758657797208,
+              1.644657057988091,
+              -2.7507413046136744,
+              0.9145927110137815,
+              0.043277073836139324,
+              0.9490416956107292,
+              1.6751680553135384,
+              -0.376985114194634,
+              1.7204081603948735,
+              3.9771581309256026,
+              -0.9715328730877514,
+              -2.039046093334628,
+              0.6498610982803505,
+              0.07654534818015857,
+              -3.215716753165383,
+              0.5192244755509465,
+              0.7631797492800145,
+              -1.7679626890993336,
+              2.108952514622725,
+              1.953926311309099,
+              3.0130945688975665
+            ]
+          }
+        },
+        {
+          "opening": 202612905,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 21,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 22612,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 21,
+              "max_error": 5.795364188543317e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 21,
+              "max_error": 5.795364188543317e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 1.2870726717980883,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 21,
+              "max_error": 5.795364188543317e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 21,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.8201152421930837,
+            3.9234470463495295,
+            0.3332004304682682,
+            3.8693687220407638,
+            -0.5407259563224509,
+            -0.18389620951037733,
+            0.19254110195404306,
+            2.4222368947312716,
+            -1.912601514130222,
+            1.661958874467837,
+            -0.027923873858742565,
+            -2.5517605131195102,
+            -2.3116301253538096,
+            0.08270307995498835,
+            0.1310743006005336,
+            -2.5349378266608245,
+            -4.174611811738206,
+            0.11879095631026204,
+            4.671007400473449,
+            -0.5692779262818339,
+            1.5801012273149542
+          ],
+          "predictions": {
+            "cone": [
+              1.8201152421930837,
+              3.9234470463495303,
+              0.33320043046826775,
+              3.8693687220407633,
+              -0.5407259563224506,
+              -0.18389620951037755,
+              0.19254110195404373,
+              2.422236894731271,
+              -1.9126015141302224,
+              1.6619588744678369,
+              -0.02792387385874312,
+              -2.551760513119508,
+              -2.3116301253538194,
+              0.0827030799549697,
+              0.13107430060053793,
+              -2.534937826660821,
+              -4.1746118117382,
+              0.1187909563102969,
+              4.67100740047348,
+              -0.5692779262818451,
+              1.5801012273148962
+            ],
+            "past": [
+              1.8201152421930837,
+              3.9234470463495303,
+              0.33320043046826775,
+              3.8693687220407633,
+              -0.5407259563224506,
+              -0.18389620951037755,
+              0.19254110195404373,
+              2.422236894731271,
+              -1.9126015141302224,
+              1.6619588744678369,
+              -0.02792387385874312,
+              -2.551760513119508,
+              -2.3116301253538194,
+              0.0827030799549697,
+              0.13107430060053793,
+              -2.534937826660821,
+              -4.1746118117382,
+              0.1187909563102969,
+              4.67100740047348,
+              -0.5692779262818451,
+              1.5801012273148962
+            ],
+            "delayed": [
+              0.5330425703949955,
+              3.8874880057357024,
+              0.32421705572986503,
+              3.90476467016875,
+              -0.40834814204082126,
+              -0.23674690601716653,
+              0.19812782427997822,
+              2.360513996914504,
+              -1.7373939050704854,
+              1.558980226288621,
+              -0.04460771095048449,
+              -2.4693696329936317,
+              -2.2499631265274007,
+              0.09566572197518289,
+              0.10334546260437638,
+              -2.4667007409180766,
+              -3.9376319719817965,
+              0.17196225893537065,
+              4.607436341640034,
+              -0.5752499293510797,
+              1.7672427356420428
+            ],
+            "original": [
+              1.8201152421930837,
+              3.9234470463495303,
+              0.33320043046826775,
+              3.8693687220407633,
+              -0.5407259563224506,
+              -0.18389620951037755,
+              0.19254110195404373,
+              2.422236894731271,
+              -1.9126015141302224,
+              1.6619588744678369,
+              -0.02792387385874312,
+              -2.551760513119508,
+              -2.3116301253538194,
+              0.0827030799549697,
+              0.13107430060053793,
+              -2.534937826660821,
+              -4.1746118117382,
+              0.1187909563102969,
+              4.67100740047348,
+              -0.5692779262818451,
+              1.5801012273148962
+            ]
+          }
+        },
+        {
+          "opening": 202612906,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 16,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 12482,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 16,
+              "max_error": 3.952393967665557e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 16,
+              "max_error": 3.952393967665557e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.46048572927115394,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 16,
+              "max_error": 3.952393967665557e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 16,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.1475035445767365,
+            1.6517958009766858,
+            -1.015158485886683,
+            -2.3278996178709734,
+            -3.2681273525718213,
+            -1.5529215272509471,
+            0.04827724156090585,
+            -3.0211598741310097,
+            1.0921995413346985,
+            -1.8328340025757455,
+            1.5263535783111053,
+            0.8580455417414296,
+            0.8306591861256797,
+            -1.2804494148428578,
+            -3.330476559404917,
+            -1.414258444243453
+          ],
+          "predictions": {
+            "cone": [
+              -3.1475035445767365,
+              1.6517958009766858,
+              -1.0151584858866824,
+              -2.3278996178709725,
+              -3.2681273525718195,
+              -1.5529215272509473,
+              0.048277241560893414,
+              -3.0211598741310155,
+              1.0921995413346988,
+              -1.832834002575745,
+              1.5263535783110962,
+              0.8580455417414156,
+              0.8306591861256797,
+              -1.2804494148428183,
+              -3.3304765594048837,
+              -1.4142584442434223
+            ],
+            "past": [
+              -3.1475035445767365,
+              1.6517958009766858,
+              -1.0151584858866824,
+              -2.3278996178709725,
+              -3.2681273525718195,
+              -1.5529215272509473,
+              0.048277241560893414,
+              -3.0211598741310155,
+              1.0921995413346988,
+              -1.832834002575745,
+              1.5263535783110962,
+              0.8580455417414156,
+              0.8306591861256797,
+              -1.2804494148428183,
+              -3.3304765594048837,
+              -1.4142584442434223
+            ],
+            "delayed": [
+              -3.6079892738478905,
+              1.6999804612267067,
+              -0.970415800796756,
+              -2.3344707681258083,
+              -3.221657047024813,
+              -1.4827650504197685,
+              0.04927029287770557,
+              -3.012907044057572,
+              1.093694454739461,
+              -1.8350674117290948,
+              1.4895874510076337,
+              0.8586870129318318,
+              0.7485429421190369,
+              -1.174957224119637,
+              -3.2379067148783602,
+              -1.3722163245690493
+            ],
+            "original": [
+              -3.1475035445767365,
+              1.6517958009766858,
+              -1.0151584858866824,
+              -2.3278996178709725,
+              -3.2681273525718195,
+              -1.5529215272509473,
+              0.048277241560893414,
+              -3.0211598741310155,
+              1.0921995413346988,
+              -1.832834002575745,
+              1.5263535783110962,
+              0.8580455417414156,
+              0.8306591861256797,
+              -1.2804494148428183,
+              -3.3304765594048837,
+              -1.4142584442434223
+            ]
+          }
+        },
+        {
+          "opening": 202612907,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 12,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 6538,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 12,
+              "max_error": 6.8833827526759706e-15,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 12,
+              "max_error": 6.8833827526759706e-15,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.24669619747327398,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 12,
+              "max_error": 6.8833827526759706e-15,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 12,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.389996155660096,
+            1.0713661970399144,
+            -0.9243941388247803,
+            -0.39057772229555265,
+            -5.908524925253113,
+            -0.6969301201436799,
+            -1.225994358255244,
+            2.591467250789701,
+            -0.6176907795838478,
+            -1.6582804346198845,
+            -3.827740180692291,
+            -4.317664480411933
+          ],
+          "predictions": {
+            "cone": [
+              1.389996155660096,
+              1.0713661970399146,
+              -0.92439413882478,
+              -0.390577722295554,
+              -5.908524925253114,
+              -0.69693012014368,
+              -1.2259943582552442,
+              2.5914672507897043,
+              -0.6176907795838494,
+              -1.6582804346198914,
+              -3.8277401806922966,
+              -4.317664480411937
+            ],
+            "past": [
+              1.389996155660096,
+              1.0713661970399146,
+              -0.92439413882478,
+              -0.390577722295554,
+              -5.908524925253114,
+              -0.69693012014368,
+              -1.2259943582552442,
+              2.5914672507897043,
+              -0.6176907795838494,
+              -1.6582804346198914,
+              -3.8277401806922966,
+              -4.317664480411937
+            ],
+            "delayed": [
+              1.2198354762974915,
+              1.3180623945131884,
+              -0.9164709225584522,
+              -0.42680644876566975,
+              -5.850379130735541,
+              -0.6997805100472926,
+              -1.283040977953756,
+              2.590039820395163,
+              -0.6940438560022016,
+              -1.595050291608142,
+              -3.826261273258679,
+              -4.316087690329275
+            ],
+            "original": [
+              1.389996155660096,
+              1.0713661970399146,
+              -0.92439413882478,
+              -0.390577722295554,
+              -5.908524925253114,
+              -0.69693012014368,
+              -1.2259943582552442,
+              2.5914672507897043,
+              -0.6176907795838494,
+              -1.6582804346198914,
+              -3.8277401806922966,
+              -4.317664480411937
+            ]
+          }
+        },
+        {
+          "opening": 202612908,
+          "level": 1,
+          "contact": 61,
+          "homes": [
+            8,
+            11
+          ],
+          "writes": 13,
+          "coverage": {
+            "earlier_sources": 0,
+            "later_sources": 0,
+            "allowed": 7844,
+            "extra": 0,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 13,
+              "max_error": 1.1046719095020308e-14,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 13,
+              "max_error": 1.1046719095020308e-14,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.23496322145331483,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 13,
+              "max_error": 1.1046719095020308e-14,
+              "first_miss": null
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 13,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -1.2063574472347707,
+            -0.6096999913227831,
+            0.16488116697405464,
+            3.364263303603358,
+            0.3300442627953579,
+            0.6803853174436544,
+            -1.8908738010664017,
+            -2.4036839116587454,
+            2.3784304806598024,
+            -1.9227556352469108,
+            0.8064209078278837,
+            -0.7529388248800497,
+            -0.2788593599330785
+          ],
+          "predictions": {
+            "cone": [
+              -1.206357447234771,
+              -0.6096999913227839,
+              0.16488116697405553,
+              3.3642633036033587,
+              0.33004426279535404,
+              0.6803853174436533,
+              -1.8908738010664015,
+              -2.403683911658745,
+              2.3784304806598024,
+              -1.9227556352469068,
+              0.806420907827887,
+              -0.7529388248800528,
+              -0.2788593599330895
+            ],
+            "past": [
+              -1.206357447234771,
+              -0.6096999913227839,
+              0.16488116697405553,
+              3.3642633036033587,
+              0.33004426279535404,
+              0.6803853174436533,
+              -1.8908738010664015,
+              -2.403683911658745,
+              2.3784304806598024,
+              -1.9227556352469068,
+              0.806420907827887,
+              -0.7529388248800528,
+              -0.2788593599330895
+            ],
+            "delayed": [
+              -0.9713942257814558,
+              -0.566347012176762,
+              0.11889448486160048,
+              3.4298581000565607,
+              0.3060239660320411,
+              0.579007501989526,
+              -1.8808300532979612,
+              -2.4182936446439274,
+              2.3783192593109375,
+              -1.9180141393810115,
+              0.8793526228215631,
+              -0.7604323852263336,
+              -0.09955212937494479
+            ],
+            "original": [
+              -1.206357447234771,
+              -0.6096999913227839,
+              0.16488116697405553,
+              3.3642633036033587,
+              0.33004426279535404,
+              0.6803853174436533,
+              -1.8908738010664015,
+              -2.403683911658745,
+              2.3784304806598024,
+              -1.9227556352469068,
+              0.806420907827887,
+              -0.7529388248800528,
+              -0.2788593599330895
+            ]
+          }
+        }
+      ]
+    },
+    "fine": {
+      "receipt": "f00b4a1713ada98f0eaade7834768267c1b5c855ecededafa583ae75854a8c60",
+      "data": "9046631a32f1c9deeedf446436342dfca1909af00a53144d1bfcecb1d1d15d37",
+      "histories": [
+        {
+          "opening": 202612909,
+          "level": 2,
+          "contact": 60,
+          "homes": [
+            18,
+            33
+          ],
+          "writes": 25,
+          "coverage": {
+            "earlier_sources": 133,
+            "later_sources": 0,
+            "allowed": 105010,
+            "extra": 2546,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 25,
+              "max_error": 1.4183099139586375e-13,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 25,
+              "max_error": 1.4183099139586375e-13,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.5190497027211851,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 15,
+              "max_error": 0.0607735598332253,
+              "first_miss": 2
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 25,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.5376442255408556,
+            2.5351923616821073,
+            -0.28966589300439616,
+            -1.3657040638735043,
+            -1.440059494514256,
+            -0.5983053863969007,
+            1.5962135431140445,
+            -0.21713678048290697,
+            -0.048794942378233286,
+            1.8757860226521788,
+            -0.4155584403625653,
+            1.8812597926605859,
+            -2.0743878995954192,
+            -0.4703380336226045,
+            -3.4236657856940136,
+            -0.8185900058464757,
+            0.3638879344180945,
+            1.4198752422388607,
+            1.3490048528263878,
+            2.7048074022635813,
+            -1.3017677320960033,
+            2.6155294759460954,
+            -2.6542334199370115,
+            -1.050057212664466,
+            -3.0251935104389283
+          ],
+          "predictions": {
+            "cone": [
+              -3.537644225540855,
+              2.5351923616821077,
+              -0.28966589300439594,
+              -1.365704063873504,
+              -1.440059494514255,
+              -0.5983053863969001,
+              1.5962135431140438,
+              -0.21713678048291019,
+              -0.048794942378232065,
+              1.8757860226521768,
+              -0.4155584403625677,
+              1.8812597926605965,
+              -2.0743878995954015,
+              -0.47033803362259086,
+              -3.4236657856939843,
+              -0.8185900058464988,
+              0.3638879344179527,
+              1.4198752422388097,
+              1.3490048528262806,
+              2.7048074022635697,
+              -1.3017677320959737,
+              2.6155294759461483,
+              -2.654233419936949,
+              -1.0500572126644319,
+              -3.0251935104389336
+            ],
+            "past": [
+              -3.537644225540855,
+              2.5351923616821077,
+              -0.28966589300439594,
+              -1.365704063873504,
+              -1.440059494514255,
+              -0.5983053863969001,
+              1.5962135431140438,
+              -0.21713678048291019,
+              -0.048794942378232065,
+              1.8757860226521768,
+              -0.4155584403625677,
+              1.8812597926605965,
+              -2.0743878995954015,
+              -0.47033803362259086,
+              -3.4236657856939843,
+              -0.8185900058464988,
+              0.3638879344179527,
+              1.4198752422388097,
+              1.3490048528262806,
+              2.7048074022635697,
+              -1.3017677320959737,
+              2.6155294759461483,
+              -2.654233419936949,
+              -1.0500572126644319,
+              -3.0251935104389336
+            ],
+            "delayed": [
+              -4.056693928262041,
+              2.7543949599383692,
+              -0.2838488939901358,
+              -1.3544691315190338,
+              -1.4549845031539352,
+              -0.5971204256143855,
+              1.6049584601464415,
+              -0.40291497203991805,
+              -0.05205517820940425,
+              1.7017205646547957,
+              -0.3210759922517804,
+              1.928473519608839,
+              -2.087494419096184,
+              -0.4637310757935055,
+              -3.3739088331965936,
+              -0.8177004406484687,
+              0.36876939821298227,
+              1.4195564938209482,
+              1.443821806662388,
+              2.711978389401872,
+              -1.431522053397749,
+              2.5493759950239747,
+              -2.6570969554404478,
+              -1.086360177423885,
+              -3.0114051967919995
+            ],
+            "original": [
+              -3.537644225540855,
+              2.474418801848882,
+              -0.2829782032275874,
+              -1.3577121278892563,
+              -1.440059494514255,
+              -0.5983053863969001,
+              1.6002698655917127,
+              -0.21713678048291019,
+              -0.05291230473162112,
+              1.8757860226521768,
+              -0.4155584403625677,
+              1.8812597926605965,
+              -2.0743878995954015,
+              -0.47033803362259086,
+              -3.428408755127902,
+              -0.8185900058464988,
+              0.3638879344179527,
+              1.4222340059959817,
+              1.3490048528262806,
+              2.7048074022635697,
+              -1.2955487805217136,
+              2.6155294759461483,
+              -2.654233419936949,
+              -1.054104869234853,
+              -3.0205517813978005
+            ]
+          }
+        },
+        {
+          "opening": 202612910,
+          "level": 2,
+          "contact": 60,
+          "homes": [
+            18,
+            33
+          ],
+          "writes": 54,
+          "coverage": {
+            "earlier_sources": 133,
+            "later_sources": 0,
+            "allowed": 596560,
+            "extra": 6432,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 54,
+              "max_error": 3.2074343181420772e-12,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 54,
+              "max_error": 3.2074343181420772e-12,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.17100747629649837,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 40,
+              "max_error": 0.03152436756822952,
+              "first_miss": 2
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 54,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            1.8750429520501066,
+            1.6533108492172588,
+            1.1481461282904846,
+            1.3622433891604957,
+            -1.0480480440017044,
+            -3.007886093167025,
+            -0.4507940525729647,
+            0.3616057833513284,
+            -2.052639435888943,
+            -3.649641578734874,
+            4.849603920490564,
+            0.5107768205460832,
+            -0.8675332645295258,
+            0.7612493966293061,
+            1.5717527065153285,
+            -1.0086806483934327,
+            -1.0057789469393505,
+            -1.4474635600869104,
+            -2.262923863404926,
+            -1.3399564081426973,
+            -2.364337894497175,
+            -1.8944703432452474,
+            3.9027574578570934,
+            0.4543941332736884,
+            3.5768368007610407,
+            4.221090043004498,
+            0.8390101772065807,
+            1.9458849925081618,
+            3.0227269619909514,
+            1.445722045851183,
+            -0.1306661405421944,
+            -0.5176939151840292,
+            2.4529693549986056,
+            1.919933339235799,
+            2.088036337591288,
+            2.3423194618637018,
+            1.3638851260772014,
+            -3.5068547586805687,
+            -1.855758237082695,
+            1.8450424356480581,
+            2.395294683738973,
+            2.6568672174496943,
+            1.8764033517196417,
+            -0.5938597432077524,
+            -0.38039110896676254,
+            0.8704508962646753,
+            1.8187958787027236,
+            -0.29963377737172464,
+            -2.931988759431631,
+            -1.9267929938938213,
+            0.5706043315095474,
+            2.45163951884656,
+            -0.8681011517952877,
+            -0.3000758369609609
+          ],
+          "predictions": {
+            "cone": [
+              1.8750429520501066,
+              1.6533108492172586,
+              1.1481461282904855,
+              1.3622433891604973,
+              -1.0480480440017024,
+              -3.0078860931670257,
+              -0.45079405257296806,
+              0.36160578335132754,
+              -2.05263943588894,
+              -3.649641578734874,
+              4.849603920490555,
+              0.5107768205460798,
+              -0.8675332645295277,
+              0.7612493966293354,
+              1.5717527065153687,
+              -1.008680648393423,
+              -1.00577894693934,
+              -1.4474635600868988,
+              -2.2629238634049145,
+              -1.3399564081427018,
+              -2.3643378944971913,
+              -1.8944703432452734,
+              3.9027574578570485,
+              0.4543941332736857,
+              3.576836800761006,
+              4.221090043004532,
+              0.8390101772067824,
+              1.9458849925081545,
+              3.0227269619908546,
+              1.445722045851253,
+              -0.13066614054247494,
+              -0.5176939151839888,
+              2.452969354998408,
+              1.9199333392355666,
+              2.0880363375910287,
+              2.342319461863379,
+              1.3638851260773235,
+              -3.5068547586802827,
+              -1.85575823708184,
+              1.8450424356485275,
+              2.3952946837388365,
+              2.656867217448597,
+              1.876403351718555,
+              -0.5938597432087731,
+              -0.3803911089666634,
+              0.8704508962650783,
+              1.818795878702988,
+              -0.2996337773699337,
+              -2.9319887594334366,
+              -1.9267929938970287,
+              0.570604331510811,
+              2.4516395188461986,
+              -0.8681011517936599,
+              -0.3000758369584021
+            ],
+            "past": [
+              1.8750429520501066,
+              1.6533108492172586,
+              1.1481461282904855,
+              1.3622433891604973,
+              -1.0480480440017024,
+              -3.0078860931670257,
+              -0.45079405257296806,
+              0.36160578335132754,
+              -2.05263943588894,
+              -3.649641578734874,
+              4.849603920490555,
+              0.5107768205460798,
+              -0.8675332645295277,
+              0.7612493966293354,
+              1.5717527065153687,
+              -1.008680648393423,
+              -1.00577894693934,
+              -1.4474635600868988,
+              -2.2629238634049145,
+              -1.3399564081427018,
+              -2.3643378944971913,
+              -1.8944703432452734,
+              3.9027574578570485,
+              0.4543941332736857,
+              3.576836800761006,
+              4.221090043004532,
+              0.8390101772067824,
+              1.9458849925081545,
+              3.0227269619908546,
+              1.445722045851253,
+              -0.13066614054247494,
+              -0.5176939151839888,
+              2.452969354998408,
+              1.9199333392355666,
+              2.0880363375910287,
+              2.342319461863379,
+              1.3638851260773235,
+              -3.5068547586802827,
+              -1.85575823708184,
+              1.8450424356485275,
+              2.3952946837388365,
+              2.656867217448597,
+              1.876403351718555,
+              -0.5938597432087731,
+              -0.3803911089666634,
+              0.8704508962650783,
+              1.818795878702988,
+              -0.2996337773699337,
+              -2.9319887594334366,
+              -1.9267929938970287,
+              0.570604331510811,
+              2.4516395188461986,
+              -0.8681011517936599,
+              -0.3000758369584021
+            ],
+            "delayed": [
+              1.7813697438426601,
+              1.6419240110171445,
+              1.222512715081451,
+              1.381367271956521,
+              -1.2190555202982027,
+              -2.9111811304416713,
+              -0.3321272826538615,
+              0.3599448883615176,
+              -2.1315697982948536,
+              -3.7484059979548876,
+              4.854504626560272,
+              0.5082216726919366,
+              -0.8486119965078441,
+              0.7059586487979349,
+              1.5755968402135176,
+              -1.149387663009528,
+              -0.9414116048062791,
+              -1.4495635782625171,
+              -2.260686833288138,
+              -1.3498324066010186,
+              -2.3620308085643615,
+              -1.887593672091217,
+              3.896694065761075,
+              0.45440932841193826,
+              3.480272202831855,
+              4.242463825805497,
+              0.7871224889526311,
+              1.880571243227144,
+              3.0313107492043496,
+              1.4440300939491741,
+              -0.13062995353147933,
+              -0.5184985689917486,
+              2.452887393760341,
+              1.9199374019884654,
+              2.0878602167111997,
+              2.342382005047372,
+              1.3636906368499995,
+              -3.501913001284995,
+              -1.870126049227049,
+              1.8456213309711678,
+              2.3941709960318036,
+              2.714043756002621,
+              1.8765800384759608,
+              -0.6554636407386127,
+              -0.45373360637694693,
+              0.8681821364362253,
+              1.819910751971589,
+              -0.30201577422963066,
+              -2.933674595196345,
+              -1.9283838023002557,
+              0.5745628937036197,
+              2.451762846890743,
+              -0.8653353474441057,
+              -0.3005014055256974
+            ],
+            "original": [
+              1.8750429520501066,
+              1.6217864816490293,
+              1.1446010463667022,
+              1.3622433891604973,
+              -1.0480480440017024,
+              -3.0078860931670257,
+              -0.45079405257296806,
+              0.36160578335132754,
+              -2.05263943588894,
+              -3.649641578734874,
+              4.846995908261158,
+              0.5064101364418941,
+              -0.8673996012988552,
+              0.762547455042797,
+              1.572340638032096,
+              -1.006702919154584,
+              -1.00577894693934,
+              -1.4474635600868988,
+              -2.263895117286167,
+              -1.3406658933522746,
+              -2.3603068525975726,
+              -1.8893041323325324,
+              3.8964620199507136,
+              0.4543941332736857,
+              3.576836800761006,
+              4.221090043004532,
+              0.8390101772067824,
+              1.9458849925081545,
+              3.0227269619908546,
+              1.445722045851253,
+              -0.13066614054247494,
+              -0.5176939151839888,
+              2.452969354998408,
+              1.9199333392355666,
+              2.0880363375910287,
+              2.342319461863379,
+              1.3638851260773235,
+              -3.5068547586802827,
+              -1.85575823708184,
+              1.8450424356485275,
+              2.3952946837388365,
+              2.656867217448597,
+              1.876403351718555,
+              -0.5938597432087731,
+              -0.3803911089666634,
+              0.8704508962650783,
+              1.818795878702988,
+              -0.2996337773699337,
+              -2.9319887594334366,
+              -1.9267929938970287,
+              0.570604331510811,
+              2.4516395188461986,
+              -0.8681011517936599,
+              -0.3001012707528698
+            ]
+          }
+        }
+      ]
+    },
+    "holdout": {
+      "receipt": "ba4ee40c8f6ca36cd067b1b8361848a665da48529915281ee654b7b76248b697",
+      "data": "57a7abb2fe36558fea0f81cdc8aecbff5553967bed471e137a38eaa7a9210427",
+      "histories": [
+        {
+          "opening": 202612911,
+          "level": 2,
+          "contact": 60,
+          "homes": [
+            18,
+            33
+          ],
+          "writes": 64,
+          "coverage": {
+            "earlier_sources": 133,
+            "later_sources": 0,
+            "allowed": 859660,
+            "extra": 7772,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 57,
+              "max_error": 1.603215743495312e-08,
+              "first_miss": 55
+            },
+            "past": {
+              "hits": 57,
+              "max_error": 1.603215743495312e-08,
+              "first_miss": 55
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.19219298995942058,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 41,
+              "max_error": 0.031180919185895384,
+              "first_miss": 2
+            }
+          },
+          "unrestricted_native_diagnostic": {
+            "hits": 64,
+            "max_error": 8.881784197001252e-16,
+            "first_miss": null
+          },
+          "vs_past": {
+            "hits": 64,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            -3.228072923693961,
+            2.176307293339923,
+            -0.2038701263485902,
+            0.5202551759090042,
+            -1.697787613773573,
+            2.4033371674416393,
+            -3.912021212136544,
+            0.49022626221085375,
+            -1.9806592706858903,
+            2.3564563205131535,
+            -3.4800066127622764,
+            -3.08814326364338,
+            0.2598108330926303,
+            2.822001002654538,
+            3.644458141062521,
+            -2.5827539263473516,
+            -0.8811451181442314,
+            0.04010386583225689,
+            -1.8183823295238266,
+            -2.2574213060273296,
+            -1.6461222695637465,
+            0.20877043768649808,
+            -2.169383850557927,
+            2.920743945417875,
+            2.003149377674956,
+            -0.6687034732660828,
+            2.6058627564097177,
+            1.4516839399126455,
+            -2.497634786678037,
+            -0.7496067083327291,
+            1.2069692766616944,
+            -1.3237384084423909,
+            -0.8942425734798736,
+            -0.4553829635802309,
+            4.532289891252898,
+            0.8263444529785747,
+            1.2804695864493636,
+            0.9344738794241285,
+            0.22294969552844168,
+            -2.7382869664663243,
+            0.9402957665943821,
+            2.3657180249348726,
+            0.5482436555190142,
+            0.1700909863184098,
+            2.019712913839926,
+            -1.5057044279179292,
+            -1.9413759677168776,
+            -3.859403159784966,
+            2.1321871341129066,
+            0.022336291289339054,
+            -2.320862311698706,
+            1.3903518169875038,
+            -1.2125621439294838,
+            -2.0015882040122115,
+            1.279133320248581,
+            2.5163733445283185,
+            -0.2976259684550853,
+            1.002881344134543,
+            3.002835590170089,
+            0.48469564059107195,
+            -0.5351015453932132,
+            -0.8434829774720363,
+            2.1875090058573536,
+            0.03843895713956613
+          ],
+          "predictions": {
+            "cone": [
+              -3.228072923693961,
+              2.1763072933399235,
+              -0.20387012634858925,
+              0.520255175909003,
+              -1.6977876137735741,
+              2.403337167441638,
+              -3.912021212136546,
+              0.4902262622108515,
+              -1.980659270685891,
+              2.3564563205131597,
+              -3.4800066127622706,
+              -3.0881432636433828,
+              0.2598108330926274,
+              2.8220010026545395,
+              3.6444581410625174,
+              -2.5827539263473542,
+              -0.8811451181442276,
+              0.040103865832259444,
+              -1.8183823295238264,
+              -2.257421306027331,
+              -1.646122269563743,
+              0.2087704376864945,
+              -2.169383850557947,
+              2.9207439454178417,
+              2.003149377674947,
+              -0.6687034732660241,
+              2.605862756409783,
+              1.4516839399128814,
+              -2.4976347866779642,
+              -0.7496067083329985,
+              1.206969276661428,
+              -1.3237384084445645,
+              -0.8942425734823176,
+              -0.45538296357851876,
+              4.532289891253315,
+              0.826344452986518,
+              1.280469586474735,
+              0.934473879449159,
+              0.22294969551746702,
+              -2.7382869664533533,
+              0.940295766536198,
+              2.365718024852715,
+              0.5482436555691201,
+              0.17009098634218062,
+              2.019712913760052,
+              -1.5057044278642309,
+              -1.9413759677082916,
+              -3.8594031597106015,
+              2.132187134402524,
+              0.022336291837417428,
+              -2.3208623111887494,
+              1.3903518164823496,
+              -1.21256214418023,
+              -2.001588204098311,
+              1.2791333219163388,
+              2.5163733449041756,
+              -0.29762597046724937,
+              1.0028813397999534,
+              3.0028355848380985,
+              0.48469563414140904,
+              -0.5351015444422937,
+              -0.8434829776701109,
+              2.1875090131746737,
+              0.03843897317172357
+            ],
+            "past": [
+              -3.228072923693961,
+              2.1763072933399235,
+              -0.20387012634858925,
+              0.520255175909003,
+              -1.6977876137735741,
+              2.403337167441638,
+              -3.912021212136546,
+              0.4902262622108515,
+              -1.980659270685891,
+              2.3564563205131597,
+              -3.4800066127622706,
+              -3.0881432636433828,
+              0.2598108330926274,
+              2.8220010026545395,
+              3.6444581410625174,
+              -2.5827539263473542,
+              -0.8811451181442276,
+              0.040103865832259444,
+              -1.8183823295238264,
+              -2.257421306027331,
+              -1.646122269563743,
+              0.2087704376864945,
+              -2.169383850557947,
+              2.9207439454178417,
+              2.003149377674947,
+              -0.6687034732660241,
+              2.605862756409783,
+              1.4516839399128814,
+              -2.4976347866779642,
+              -0.7496067083329985,
+              1.206969276661428,
+              -1.3237384084445645,
+              -0.8942425734823176,
+              -0.45538296357851876,
+              4.532289891253315,
+              0.826344452986518,
+              1.280469586474735,
+              0.934473879449159,
+              0.22294969551746702,
+              -2.7382869664533533,
+              0.940295766536198,
+              2.365718024852715,
+              0.5482436555691201,
+              0.17009098634218062,
+              2.019712913760052,
+              -1.5057044278642309,
+              -1.9413759677082916,
+              -3.8594031597106015,
+              2.132187134402524,
+              0.022336291837417428,
+              -2.3208623111887494,
+              1.3903518164823496,
+              -1.21256214418023,
+              -2.001588204098311,
+              1.2791333219163388,
+              2.5163733449041756,
+              -0.29762597046724937,
+              1.0028813397999534,
+              3.0028355848380985,
+              0.48469563414140904,
+              -0.5351015444422937,
+              -0.8434829776701109,
+              2.1875090131746737,
+              0.03843897317172357
+            ],
+            "delayed": [
+              -3.172536281417189,
+              2.1337978640571404,
+              -0.19500883215749984,
+              0.5490675172831806,
+              -1.6967011787403332,
+              2.409188263389343,
+              -3.995516187340804,
+              0.5710251866162592,
+              -2.036076452956945,
+              2.4760793315382164,
+              -3.4132779666748765,
+              -3.0879280901242283,
+              0.12977287368995774,
+              2.821309421402818,
+              3.649744453936667,
+              -2.5825009586470395,
+              -0.8718472789503923,
+              0.04819016029764461,
+              -1.818289129696867,
+              -2.2577994199953464,
+              -1.6462008696797241,
+              0.2087958848918952,
+              -2.165576056720141,
+              2.920476591020166,
+              2.003260210074531,
+              -0.6692137291814497,
+              2.6066859627422376,
+              1.4559616373466981,
+              -2.4973035944737636,
+              -0.749389436814222,
+              1.2070323387693802,
+              -1.3236983789848167,
+              -0.8942124854752905,
+              -0.45535788538881294,
+              4.532272457811638,
+              0.8263611906987438,
+              1.2804457002450205,
+              0.9345256984247555,
+              0.2229253611537656,
+              -2.738287000990356,
+              0.9402950631619984,
+              2.36571228359183,
+              0.5482329995227762,
+              0.16989887889238325,
+              2.0196652391261054,
+              -1.5056127684645406,
+              -1.9413285169240186,
+              -3.921243055639927,
+              2.324380124072327,
+              -0.01951998792606028,
+              -2.3208572006886183,
+              1.39398732333122,
+              -1.2091298023941737,
+              -2.003168786747733,
+              1.2794619081943934,
+              2.520929216952329,
+              -0.21309058528257718,
+              1.00277557036376,
+              3.0028426406540323,
+              0.48557393958764894,
+              -0.5350888413490419,
+              -0.8434758475252282,
+              2.187092172475388,
+              0.03825369537240225
+            ],
+            "original": [
+              -3.228072923693961,
+              2.2074882125258184,
+              -0.19673016367743298,
+              0.5290612069645656,
+              -1.6955255111464438,
+              2.403337167441638,
+              -3.912021212136546,
+              0.48707101642188033,
+              -1.9666104934621595,
+              2.359643235108792,
+              -3.4794547567789773,
+              -3.0881432636433828,
+              0.2598108330926274,
+              2.8220010026545395,
+              3.6444581410625174,
+              -2.579964060219479,
+              -0.8856639540228026,
+              0.04668432326368538,
+              -1.8176083976266255,
+              -2.257767652164667,
+              -1.646122269563743,
+              0.2087704376864945,
+              -2.165574488571131,
+              2.9207439454178417,
+              2.003149377674947,
+              -0.6687034732660241,
+              2.607987844677806,
+              1.4559541713963775,
+              -2.4976347866779642,
+              -0.7496067083329985,
+              1.206969276661428,
+              -1.3237384084445645,
+              -0.8942425734823176,
+              -0.45538296357851876,
+              4.532289891253315,
+              0.826344452986518,
+              1.280469586474735,
+              0.934473879449159,
+              0.22294969551746702,
+              -2.7382869664533533,
+              0.940295766536198,
+              2.365718024852715,
+              0.5482436555691201,
+              0.17009098634218062,
+              2.019712913760052,
+              -1.5057044278642309,
+              -1.9413759677082916,
+              -3.8594031597106015,
+              2.132187134402524,
+              0.022336291837417428,
+              -2.3208623111887494,
+              1.3903518164823496,
+              -1.21256214418023,
+              -2.001588204098311,
+              1.2791333219163388,
+              2.5163733449041756,
+              -0.29762597046724937,
+              0.9993748774225503,
+              3.0028355848380985,
+              0.48469563414140904,
+              -0.5351015444422937,
+              -0.8434829776701109,
+              2.1875090131746737,
+              0.03843897317172357
+            ]
+          }
+        },
+        {
+          "opening": 202612912,
+          "level": 2,
+          "contact": 60,
+          "homes": [
+            18,
+            33
+          ],
+          "writes": 47,
+          "coverage": {
+            "earlier_sources": 133,
+            "later_sources": 0,
+            "allowed": 440950,
+            "extra": 5494,
+            "missing": 0
+          },
+          "score": {
+            "cone": {
+              "hits": 47,
+              "max_error": 2.440492252731019e-12,
+              "first_miss": null
+            },
+            "past": {
+              "hits": 47,
+              "max_error": 2.440492252731019e-12,
+              "first_miss": null
+            },
+            "delayed": {
+              "hits": 0,
+              "max_error": 0.3967943528350759,
+              "first_miss": 1
+            },
+            "original": {
+              "hits": 37,
+              "max_error": 0.007475303599977723,
+              "first_miss": 2
+            }
+          },
+          "unrestricted_native_diagnostic": null,
+          "vs_past": {
+            "hits": 47,
+            "max_error": 0.0,
+            "first_miss": null
+          },
+          "recorded": [
+            0.795275147607718,
+            2.122810935866774,
+            -1.1605614814154226,
+            2.6529515825046186,
+            1.897333977458189,
+            -1.657174747946262,
+            2.656702297438321,
+            2.451368143493565,
+            3.483467711685838,
+            3.0703613260231046,
+            -0.6222732091936919,
+            1.1855637145522955,
+            1.7645994412973431,
+            1.503820881008701,
+            -0.2957001140746897,
+            0.9711453029371604,
+            -3.194484658999393,
+            -1.3761209920582975,
+            0.7083806557039982,
+            2.2533422846384847,
+            -1.2146967547392973,
+            1.0695805669018474,
+            3.1019438715870034,
+            -1.9090441014833217,
+            1.8157069260875398,
+            0.5734625126892732,
+            -0.20120421233521363,
+            -0.6251214967471247,
+            -1.6719742217416236,
+            0.09113287104967471,
+            2.842865996854006,
+            0.2064018183611563,
+            1.568074376512003,
+            -1.8210323933361183,
+            0.6971123899922942,
+            -2.189445438753777,
+            1.6253221057461955,
+            -1.6967300604838105,
+            0.33465859701957346,
+            -0.5001491786705112,
+            0.7099577109341195,
+            1.6958789067165263,
+            -1.7852262292691639,
+            -2.964528643264692,
+            -1.2687990298590122,
+            -0.2568448807518677,
+            2.081687258260498
+          ],
+          "predictions": {
+            "cone": [
+              0.795275147607718,
+              2.1228109358667746,
+              -1.1605614814154221,
+              2.652951582504619,
+              1.897333977458188,
+              -1.6571747479462633,
+              2.656702297438316,
+              2.451368143493566,
+              3.483467711685841,
+              3.0703613260231064,
+              -0.6222732091936969,
+              1.185563714552289,
+              1.7645994412973383,
+              1.503820881008701,
+              -0.2957001140746807,
+              0.9711453029371675,
+              -3.194484658999391,
+              -1.3761209920583142,
+              0.7083806557039984,
+              2.2533422846384994,
+              -1.2146967547392988,
+              1.0695805669018403,
+              3.1019438715870065,
+              -1.909044101483301,
+              1.8157069260875436,
+              0.5734625126892481,
+              -0.20120421233521502,
+              -0.6251214967471537,
+              -1.671974221741629,
+              0.0911328710496444,
+              2.8428659968539707,
+              0.20640181836120286,
+              1.5680743765120593,
+              -1.8210323933360257,
+              0.6971123899921066,
+              -2.189445438753883,
+              1.6253221057462672,
+              -1.6967300604838538,
+              0.3346585970196345,
+              -0.5001491786702126,
+              0.7099577109342144,
+              1.6958789067169457,
+              -1.785226229267811,
+              -2.9645286432632005,
+              -1.268799029859951,
+              -0.25684488075430817,
+              2.081687258259925
+            ],
+            "past": [
+              0.795275147607718,
+              2.1228109358667746,
+              -1.1605614814154221,
+              2.652951582504619,
+              1.897333977458188,
+              -1.6571747479462633,
+              2.656702297438316,
+              2.451368143493566,
+              3.483467711685841,
+              3.0703613260231064,
+              -0.6222732091936969,
+              1.185563714552289,
+              1.7645994412973383,
+              1.503820881008701,
+              -0.2957001140746807,
+              0.9711453029371675,
+              -3.194484658999391,
+              -1.3761209920583142,
+              0.7083806557039984,
+              2.2533422846384994,
+              -1.2146967547392988,
+              1.0695805669018403,
+              3.1019438715870065,
+              -1.909044101483301,
+              1.8157069260875436,
+              0.5734625126892481,
+              -0.20120421233521502,
+              -0.6251214967471537,
+              -1.671974221741629,
+              0.0911328710496444,
+              2.8428659968539707,
+              0.20640181836120286,
+              1.5680743765120593,
+              -1.8210323933360257,
+              0.6971123899921066,
+              -2.189445438753883,
+              1.6253221057462672,
+              -1.6967300604838538,
+              0.3346585970196345,
+              -0.5001491786702126,
+              0.7099577109342144,
+              1.6958789067169457,
+              -1.785226229267811,
+              -2.9645286432632005,
+              -1.268799029859951,
+              -0.25684488075430817,
+              2.081687258259925
+            ],
+            "delayed": [
+              1.192069500442794,
+              2.1224903361530516,
+              -1.166411588876573,
+              2.6098774822977355,
+              1.8329907412668098,
+              -1.660242478083081,
+              2.657265724240945,
+              2.5171685857441854,
+              3.4850513782369816,
+              3.0218787623675385,
+              -0.6238177835888112,
+              1.1967296944107304,
+              1.7624297815745684,
+              1.4981007019120758,
+              -0.29608183832094376,
+              0.9711067426490592,
+              -3.194131050320494,
+              -1.3760205390492926,
+              0.7096590888490659,
+              2.2532641527701935,
+              -1.2142006260213627,
+              1.0613998343377316,
+              3.0980792712066343,
+              -1.9078333667287728,
+              1.815005194355501,
+              0.5679714195864638,
+              -0.19708486109970735,
+              -0.627438617849937,
+              -1.672191661357988,
+              0.09810807709508373,
+              2.842869726919846,
+              0.20666954342949934,
+              1.567586594761126,
+              -1.891002372213653,
+              0.7582775130757642,
+              -2.259766769739996,
+              1.561447832721135,
+              -1.719314022900585,
+              0.42421647568084975,
+              -0.4991587520554679,
+              0.769887710683949,
+              1.6741748284896063,
+              -1.7630533695312667,
+              -2.9804519392075237,
+              -1.187947388480278,
+              -0.25794208276292785,
+              2.086933519580348
+            ],
+            "original": [
+              0.795275147607718,
+              2.119944949277387,
+              -1.1680367850154003,
+              2.65883426575894,
+              1.8925530816724963,
+              -1.6571747479462633,
+              2.656702297438316,
+              2.455515630061729,
+              3.479548481142239,
+              3.0703613260231064,
+              -0.6222732091936969,
+              1.185563714552289,
+              1.7618630955533385,
+              1.496665438239623,
+              -0.2957001140746807,
+              0.9711453029371675,
+              -3.194484658999391,
+              -1.3761209920583142,
+              0.7083806557039984,
+              2.2533422846384994,
+              -1.2146967547392988,
+              1.0695805669018403,
+              3.1019438715870065,
+              -1.9087320329184407,
+              1.8157069260875436,
+              0.5734625126892481,
+              -0.20120421233521502,
+              -0.6251214967471537,
+              -1.671974221741629,
+              0.09809299586625153,
+              2.8428659968539707,
+              0.20640181836120286,
+              1.5680743765120593,
+              -1.8210323933360257,
+              0.6971123899921066,
+              -2.189445438753883,
+              1.6253221057462672,
+              -1.6967300604838538,
+              0.3346585970196345,
+              -0.5001491786702126,
+              0.7099577109342144,
+              1.6958789067169457,
+              -1.785226229267811,
+              -2.9645286432632005,
+              -1.268799029859951,
+              -0.25684488075430817,
+              2.081687258259925
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

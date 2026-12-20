@@ -1,5 +1,13 @@
 # A curved 3+1D chart for observer 8's measured responses
 
+**Scope after subdivision.** The point timing below works on 20
+homes. [Adding a loop detector](depth/README.md) exposes an
+ambiguity between depth and detector response. [On 80 and 320
+homes](refinement/README.md) the point model fails. A geometric
+past still suffices for [conditional meter reconstruction](refinement/EVERY.md).
+The [later launch](refinement/BUDGET.md) constrains curvature on
+80 homes under explicit optical assumptions.
+
 **Observer 8 can predict which write first registers a distant
 change.** A curved three-dimensional chart centred on its detector
 predicts all 58 times on two signs of 29 different preparations.
