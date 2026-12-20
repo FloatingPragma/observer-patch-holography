@@ -370,6 +370,45 @@ two sealed arrivals to the angular impulse. Under the comoving
 placement, identifying the oscillator and bulk action fails even
 with a correlated auxiliary and the specified thermal reference.
 
+**Does a random allocation turn a neighbouring meter?**
+Across [74,260 allocations](two_readings/ALLOCATION.md)
+the real loop reports predict the sign and average strength
+of a response on other contacts. Both the imaginary loop
+reports and the separate electric readings resolve it.
+The earlier reports and the choices with even totals leave
+zero response possible.
+
+**[Can home 0 predict the readings of six other homes?](field_forecast/README.md)**
+Across 384 paired Level 2 starts the two detector types
+resolve two directions in the pooled forecast. Both also
+detect opening choices two corner steps away with transfers
+fixed. With the same sources, two or three reports of shift
+fit both sets of measured profiles. Separate hand signs
+constrain the ratio of the two groups' Spindle turn rates
+to 0.9700 through 1.0298 under the constant calibration.
+Physical transit time remains open.
+
+**[Does a later choice interact with the launch?](field_return/README.md)**
+On 376 marked Level 2 histories both meters reject
+adding two separate effects at the sender. A second
+survey detects the opening choice three corner steps
+away with later transfers hidden. Across 714,721 hand
+signs per law the rates remain compatible with a
+separate measured impulse scale. Extending the observation
+by four reports shifts every return centroid.
+
+**What could supply the two readings for depth?** The real
+loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
+as ensemble responses at every corner. The first calibration
+accounts for the contact shared by neighbouring rings. Its
+spatial covariance falls at least exponentially in corner
+steps. At Level 2 the pooled responses are still distinct
+five reports later. The local measurements reject the
+stationary, time-reversal invariant interpretation for two
+even readings with fixed linear calibrations. This test
+allows uneven intervals and a changing common gain.
+A field in a ball needs additional correlations.
+
 ## Which contact did the survey read?
 
 Keep the contact label on blank reports too. The [labelled
