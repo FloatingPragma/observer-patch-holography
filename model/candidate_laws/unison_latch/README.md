@@ -1,0 +1,105 @@
+# Unison Latch
+
+**One strict repair transfers charge and produces a measurable pair
+correlation.** The same comparison powers a port turn and a closing
+reading. Neither a clock rate nor the energy of the whole field follows
+from that impulse. Spindle remains the reference.
+
+* [One receiver's chart](CONES.md). A 3+1D chart gets every commitment
+  in a five-write window right. Changing a detector at 2 affects the
+  very next load reading at 11, five imports away. The chart misses
+  this response.
+* [Work and circulating currents](LOOPS.md). Two independent circuit
+  preparations expose a field cost beyond the measured probe loss.
+* [A moving clock](CLOCK.md). A calibrated triplet measurement excludes
+  a proposed travel time that fits the pair measurements.
+* [Plan](PLAN.md) · [Law](law.py) · [Predictions](forecast.json) ·
+  [Measurements](score.json) · [Reproduction](REPRODUCE.md)
+
+## 1 · One change to Clasp
+
+A hand carries two blocks of amplitudes, a triplet and a doublet.
+Keep the [Clasp comparison](../unison_clasp/README.md), transport
+and turns. **Only when a vacancy meets a double, reverse the sign of
+the joint doublet component.** That encounter must transfer one unit.
+The power supply, the rule for the sign, the two free frequencies and
+the joint Born sampler are specified. The clock receives one free
+turn per active write, including writes without a strict repair.
+There is a separate read at seal.
+
+The [strict repair proof](../unison_knot/Survival.lean) explains the
+saving. Both hands become singles at changed homes. Any later transfer
+of either hand in that write carries it to another changed single.
+Each therefore reaches a detector and resets by the close. No linked
+hand can enter another strict repair. In [Knot](../unison_knot/README.md)
+a graph of correlations can survive for later writes. Here the
+largest linked component is one pair, and the code checks every
+member was read before clearing it. Long-lived quantum correlations
+of that kind are lost. Classical journal length and precision remain
+separate memory questions.
+
+## 2a · A prediction from the closing reading
+
+The first of 32 random starts, 202612740, has exactly one strict
+repair. Homes 3 and 4 meet first. They later visit 2 and 8, and 7
+and 0, respectively. The recorded load words are 22, 40, 50 at 3
+and 58, 40, 40 at 4. Both hands are read after one free turn of
+$\pi/(6\ln 3)$ in modular units. The comparison at 3 increases its
+load by one. The [reader](forecast.py) sees the delivered offers,
+words, visit lists and closing reading. It has no internal amplitudes
+or private random stream.
+
+The entrance calibration gives −1.168440 radians. From the initial
+links and the recorded current the independent loop reader gives
+closing baseline 1.419139. The close is −0.150541. Under the radial
+hypothesis the residual times the raw contrast-to-mean ratio gives
+the outgoing contrast. The predicted angle is −1.081406 radians.
+In the declared kinetic units this gives a loss of 1/12.
+
+Apply the two local turns and the opposite transports to the
+calibrated incoming bases. In those bases the four joint components
+are $(1,1,1,-1)/2$. Keep the same two choices at each detector
+across all arms. The [joint comparison](score.py) uses the
+[Clauser, Horne, Shimony and Holt combination](https://doi.org/10.1103/PhysRevLett.23.880).
+For signs with fixed local answers each run would have either
+$B_0+B_1=0$ or $B_0-B_1=0$, giving the local bound two under
+independent choices.
+
+| Complete settlements on this opening | Predicted | Measured threshold bracket |
+| --- | ---: | ---: |
+| Latch | 2.828427 | 2.828369 to 2.828492 |
+| Remove the joint sign | 0 | −0.000117 to 0.000086 |
+| Leave the probe at its entrance radius | 2.810334 | 2.810269 to 2.810392 |
+
+For each setting pair, 16 fresh complete settlements bisect the
+first detector threshold. Two further scans measure the second
+threshold conditional on each first sign. All 36 intervals cover
+their forecasts. All eight conditional intervals separate the two
+high-scoring arms. These are controlled simulator thresholds.
+
+With **512 separately drawn settings and outcome pairs**, 447 match
+the requested parity. Four times the mean signed product gives
+2.9844 with sample standard error 0.1178. Sampling fluctuation can
+take this estimate above $2\sqrt2$. Under the independent local
+trial null with win probability at most 3/4, the upper binomial
+tail is $4.03\times10^{-12}$. The model explicitly samples a joint
+distribution. These tests establish neither spatial separation nor
+a laboratory Bell violation.
+
+## 2b · Shared records and limits
+
+The 32 ordinary Latch starts give 140 active writes with 66 strict
+repairs and 681 unit transfers. Two starts consent immediately.
+The [archive](fit.json.gz) includes separate product and unrecoiling
+controls. The Collider executes every pass, and a second legal service
+order gives the same complete journal in each run. All twenty
+receivers agree on the active records. Final private signs stay
+separate. The controlled settings use fresh spheres with the same
+opening. They are different experiments from the natural sample.
+
+The measured quantity is the source impulse in a specified central gauge
+channel. A common detector gain can mimic the inferred loss. An
+independent supply, physical clock calibration, a stress reading
+and a geometry predicting both transport and local observations
+remain open. A transferred load or a paired sign alone cannot
+establish a propagating particle or a gravity source.

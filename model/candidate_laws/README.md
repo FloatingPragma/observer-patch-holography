@@ -68,8 +68,12 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 | Small experiment | [Unison Relay](unison_relay/README.md) | A hand crosses on every transfer, including when a vacancy meets a double. The phase at one home can then change another home’s later current. |
 | Small experiment | [Unison Knot](unison_knot/README.md) | One joint sign lets two travelling hands retain a quantum correlation. A current measurement predicts its change on a selected route. |
+| Small experiment | [Unison Clasp](unison_clasp/README.md) | A powered comparison turns a hand and supplies a closing reading. The two readings resolve opposite changes in the probe on two routes. |
+| Small experiment | [Unison Latch](unison_latch/README.md) | One strict repair transfers a unit and correlates two hands. Both are read by the close. The measured impulse leaves a separate loop cost. |
 
 ## What we have learned
+
+* **A journal can arrive later than an effect.** [Latch’s five-write chart](unison_latch/CONES.md) reproduces the order of all 100 commitments in three spatial dimensions. A detector choice changes the opposite home’s next reading five imports away. A physical chart must account for the intervening appointments.
 
 * **Agreement is measurable.** On [Spindle’s replayed spheres](EVIDENCE.md#what-observers-record-and-how-it-joins-the-theorems), the first and last homes recover the same active history. Two frequencies rule out some faster clocks. [Timing a shared meeting](unison_spindle/contact_phase/README.md) still leaves its precise time open.
 * **A field can predict observations without fixing the geometry.** Measured transfers predict electric readings. A classical description also fits the tested low modes. [Two depth profiles](unison_thread/radial/CONES.md) fit the same eight components and predict different focusing.

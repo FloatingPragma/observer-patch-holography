@@ -1,0 +1,486 @@
+{
+  "receipt": "b34cc2d645bc7ce2836766355d6035256a4c8859f6136c2085e90acd41721c7f",
+  "forecast": "727f8ad3927edc23f21152a29529b33dbe8c29ac05692f2ee794a9685d88ada6",
+  "energy_reader": "89aa5fe9b3f8ae0eff59cc08c5976b6f9a214afc5126a234140ebe61cce53145",
+  "arms": {
+    "unison_latch": {
+      "settings": {
+        "00": {
+          "bands": {
+            "left": [
+              0.4999847412109375,
+              0.5
+            ],
+            "plus": [
+              0.853546142578125,
+              0.8535614013671875
+            ],
+            "minus": [
+              0.1464385986328125,
+              0.146453857421875
+            ]
+          },
+          "correlation": [
+            0.70709228515625,
+            0.707122802734375
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "01": {
+          "bands": {
+            "left": [
+              0.4999847412109375,
+              0.5
+            ],
+            "plus": [
+              0.853546142578125,
+              0.8535614013671875
+            ],
+            "minus": [
+              0.1464385986328125,
+              0.146453857421875
+            ]
+          },
+          "correlation": [
+            0.70709228515625,
+            0.707122802734375
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "10": {
+          "bands": {
+            "left": [
+              0.4999847412109375,
+              0.5
+            ],
+            "plus": [
+              0.853546142578125,
+              0.8535614013671875
+            ],
+            "minus": [
+              0.1464385986328125,
+              0.146453857421875
+            ]
+          },
+          "correlation": [
+            0.70709228515625,
+            0.707122802734375
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "11": {
+          "bands": {
+            "left": [
+              0.4999847412109375,
+              0.5
+            ],
+            "plus": [
+              0.1464385986328125,
+              0.146453857421875
+            ],
+            "minus": [
+              0.853546142578125,
+              0.8535614013671875
+            ]
+          },
+          "correlation": [
+            -0.707122802734375,
+            -0.70709228515625
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        }
+      },
+      "chsh": [
+        2.828369140625,
+        2.8284912109375
+      ]
+    },
+    "unison_latch_separate": {
+      "settings": {
+        "00": {
+          "bands": {
+            "left": [
+              0.6913299560546875,
+              0.69134521484375
+            ],
+            "plus": [
+              0.6913299560546875,
+              0.69134521484375
+            ],
+            "minus": [
+              0.6913299560546875,
+              0.69134521484375
+            ]
+          },
+          "correlation": [
+            0.14641918847337365,
+            0.14646138437092304
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "01": {
+          "bands": {
+            "left": [
+              0.6913299560546875,
+              0.69134521484375
+            ],
+            "plus": [
+              0.9619293212890625,
+              0.961944580078125
+            ],
+            "minus": [
+              0.9619293212890625,
+              0.961944580078125
+            ]
+          },
+          "correlation": [
+            0.35351424710825086,
+            0.3535729590803385
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "10": {
+          "bands": {
+            "left": [
+              0.9619293212890625,
+              0.961944580078125
+            ],
+            "plus": [
+              0.6913299560546875,
+              0.69134521484375
+            ],
+            "minus": [
+              0.6913299560546875,
+              0.69134521484375
+            ]
+          },
+          "correlation": [
+            0.35352250514551997,
+            0.35356470104306936
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "11": {
+          "bands": {
+            "left": [
+              0.9619293212890625,
+              0.961944580078125
+            ],
+            "plus": [
+              0.9619293212890625,
+              0.961944580078125
+            ],
+            "minus": [
+              0.9619293212890625,
+              0.961944580078125
+            ]
+          },
+          "correlation": [
+            0.8535136296413839,
+            0.8535723416134715
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        }
+      },
+      "chsh": [
+        -0.00011640088632702827,
+        8.541485294699669e-05
+      ]
+    },
+    "unison_latch_undepleted": {
+      "settings": {
+        "00": {
+          "bands": {
+            "left": [
+              0.499114990234375,
+              0.4991302490234375
+            ],
+            "plus": [
+              0.8506317138671875,
+              0.85064697265625
+            ],
+            "minus": [
+              0.148834228515625,
+              0.1488494873046875
+            ]
+          },
+          "correlation": [
+            0.7017831290140748,
+            0.7018136624246836
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "01": {
+          "bands": {
+            "left": [
+              0.499114990234375,
+              0.4991302490234375
+            ],
+            "plus": [
+              0.8500213623046875,
+              0.85003662109375
+            ],
+            "minus": [
+              0.14935302734375,
+              0.1493682861328125
+            ]
+          },
+          "correlation": [
+            0.7006541378796101,
+            0.7006846740841866
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "10": {
+          "bands": {
+            "left": [
+              0.4990692138671875,
+              0.49908447265625
+            ],
+            "plus": [
+              0.85009765625,
+              0.8501129150390625
+            ],
+            "minus": [
+              0.1494293212890625,
+              0.149444580078125
+            ]
+          },
+          "correlation": [
+            0.7006539143621922,
+            0.7006844459101558
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        },
+        "11": {
+          "bands": {
+            "left": [
+              0.4990692138671875,
+              0.49908447265625
+            ],
+            "plus": [
+              0.1448211669921875,
+              0.14483642578125
+            ],
+            "minus": [
+              0.852020263671875,
+              0.8520355224609375
+            ]
+          },
+          "correlation": [
+            -0.7072085998952389,
+            -0.7071779863908887
+          ],
+          "hits": {
+            "left": true,
+            "plus": true,
+            "minus": true
+          }
+        }
+      },
+      "chsh": [
+        2.8102691676467657,
+        2.8103913823142648
+      ]
+    }
+  },
+  "disjoint": [
+    [
+      "00",
+      "plus"
+    ],
+    [
+      "00",
+      "minus"
+    ],
+    [
+      "01",
+      "plus"
+    ],
+    [
+      "01",
+      "minus"
+    ],
+    [
+      "10",
+      "plus"
+    ],
+    [
+      "10",
+      "minus"
+    ],
+    [
+      "11",
+      "plus"
+    ],
+    [
+      "11",
+      "minus"
+    ]
+  ],
+  "fresh": {
+    "n": 512,
+    "wins": 447,
+    "counts": [
+      [
+        [
+          [
+            60,
+            10
+          ],
+          [
+            7,
+            59
+          ]
+        ],
+        [
+          [
+            46,
+            6
+          ],
+          [
+            10,
+            60
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            56,
+            4
+          ],
+          [
+            9,
+            46
+          ]
+        ],
+        [
+          [
+            9,
+            66
+          ],
+          [
+            54,
+            10
+          ]
+        ]
+      ]
+    ],
+    "chsh": 2.984375,
+    "se": 0.11782027059534564,
+    "local_tail": 4.028080356296742e-12
+  },
+  "ordinary": {
+    "unison_latch": {
+      "summed_whole_field_change": 32.59794230924331,
+      "whole_field_excluded_writes": 133,
+      "starts": 32,
+      "initial_consents": 2,
+      "writes": 140,
+      "contacts": 4200,
+      "transfers": 681,
+      "positive": 476,
+      "negative": 205,
+      "summed_raw": 2074.0753478630495,
+      "summed_reserve": 693.62118408218,
+      "peak_reserve": 0.5324246537793821,
+      "summed_probe_debit": 26.923992234303487,
+      "summed_impulse": 26.92399223430752,
+      "summed_central_change": 40.661794773579985,
+      "max_debit_error": 6.901886469753056e-12,
+      "max_angle_error_at_allowance": 1.70105995205413,
+      "rival_excluded": 676,
+      "rival_unresolved_transfers": 5,
+      "strict": 66
+    },
+    "unison_latch_separate": {
+      "summed_whole_field_change": 34.534727859136865,
+      "whole_field_excluded_writes": 132,
+      "starts": 32,
+      "initial_consents": 2,
+      "writes": 139,
+      "contacts": 4170,
+      "transfers": 675,
+      "positive": 474,
+      "negative": 201,
+      "summed_raw": 2060.4005545426753,
+      "summed_reserve": 688.3278228003201,
+      "peak_reserve": 0.5324246537793821,
+      "summed_probe_debit": 27.045002956624934,
+      "summed_impulse": 27.045002956628977,
+      "summed_central_change": 40.892897570755295,
+      "max_debit_error": 6.901886469753056e-12,
+      "max_angle_error_at_allowance": 1.70105995205413,
+      "rival_excluded": 670,
+      "rival_unresolved_transfers": 5,
+      "strict": 66
+    },
+    "unison_latch_undepleted": {
+      "summed_whole_field_change": 32.52524507971599,
+      "whole_field_excluded_writes": 122,
+      "starts": 32,
+      "initial_consents": 2,
+      "writes": 129,
+      "contacts": 3870,
+      "transfers": 629,
+      "positive": 453,
+      "negative": 176,
+      "summed_raw": 1916.618272770882,
+      "summed_reserve": 634.3198056215444,
+      "peak_reserve": 0.5324246537793821,
+      "summed_probe_debit": -2.882522153953311e-12,
+      "summed_impulse": 27.347531391355123,
+      "summed_central_change": 40.56846814888162,
+      "max_debit_error": 6.901886469753056e-12,
+      "max_angle_error_at_allowance": 1.70105995205413,
+      "rival_excluded": 624,
+      "rival_unresolved_transfers": 5,
+      "strict": 66
+    }
+  }
+}
