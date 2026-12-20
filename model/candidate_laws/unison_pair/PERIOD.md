@@ -160,7 +160,7 @@ Differences of two prefixes need not. The first moving packet
 advances and ticks between local operations 1 and 2. A unit signal
 delay and a unit clock turn in that interval would require two
 squared units when only one is available. The [full interval
-check](audit_pairs.py) gives the following exclusions.
+check](independent.py) gives the following exclusions.
 
 | Leg | Negative slack | Of which single advances |
 | --- | --- | ---: |
