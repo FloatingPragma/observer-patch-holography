@@ -62,6 +62,7 @@ def test_weighing_at_one_home(hand):
         assert counts["known"] == counts["overlap"] > 0
         assert counts["match"] == counts["common"] == counts["weighed"] > 0
         assert counts["rate"] == counts["holds"]
+        assert counts["distinct"] == counts["joint"] == counts["released"] > 0
         for key in ("launch", "brake", "voltage", "hold", "ratio"):
             lo, hi = row["bounds"][key]
             assert lo <= target <= hi

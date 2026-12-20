@@ -61,6 +61,43 @@ same sign and a single piece on the same contact.
 The other readings are used to establish the preparation
 and check the record. Only G and H enter the inverse.
 
+### Does the same weight predict two different moving energies?
+
+Keep only the first clock at rest for the weight M.
+Independently read two electric impulses. During the
+braking piece of measured duration t the incoming
+momentum after the turn must be −q t (G+H)/2, since
+it ends at zero. On the first whole launch the final
+momentum must be q (G′+H′)/2. Here each voltage pair
+belongs to that interval alone. For each momentum p
+predict √(M²+p²). As a separate accounting check add
+the measured gain of the field during braking to M
+for the incoming energy. Add the field loss on launch
+to M for the outgoing energy.
+
+Only then compare with the two recorded powers and
+the two longitudinal beam differences. Use the brake
+pilot to orient the earlier difference. Both impulse
+magnitudes and directions, both energies and the work checks agree
+on all 58 Rail launches. The two predicted energy
+intervals are disjoint on each launch. In eight cases
+the braking and launching impulses have opposite
+signs. The drive supplies these cases naturally.
+They do not constitute a controlled reversal at
+equal impulse magnitude. Of 130 whole launches on
+Aperture, 82 resolve positive work in both directions
+and both nonzero impulses. None passes all checks.
+
+For the negative charge at 261 the braking impulse
+has magnitude 0.067935 to 0.067937. The launching
+impulse in the opposite direction has magnitude
+0.228165 to 0.228168. The two energy predictions
+are 0.438301 to 0.438319 and 0.489440 to 0.489457.
+The measured energies are 0.438310 and 0.489448.
+These are tests of a finite work relation with a
+supplied voltage coupling and unit speed. They do
+not establish a continuum dispersion relation.
+
 ### How often can the experiment be done?
 
 The pilot uses Level 1 seed 63192 and receivers 0 and

@@ -79,8 +79,54 @@ def launch(volts):
     return weight
 
 
+def recoil(mass, stopping, launch_volts, duration, q):
+    """Two independent impulse readings, no moving beam or clock inputs."""
+    g, h = map(obs, stopping)
+    r, s = map(obs, launch_volts)
+    incoming = -q * (g + h) * obs(duration) / 2
+    outgoing = q * (r + s) / 2
+    cost = (h * h - g * g) / 2
+    gain = (r * r - s * s) / 2
+    if min(mass.l, cost.l, gain.l) <= 0 or incoming.admits(0) or outgoing.admits(0):
+        return
+
+    def energy(x):
+        return (mass * mass + x * x).root()
+
+    return (
+        incoming,
+        outgoing,
+        energy(incoming),
+        energy(outgoing),
+        mass + cost,
+        mass + gain,
+    )
+
+
+def compare(before, brake, after, forecast):
+    # With a reflection, reverse the observed difference before braking.
+    require(abs(brake[25]) == 1, "brake")
+    p = obs(before[16]) * int(brake[25])
+    p2 = obs(after[16])
+    u, v = obs(before[11]), obs(after[11])
+    incoming, outgoing, first, second, enter, leave = forecast
+    return dict(
+        reversal=bool(incoming.mid() * outgoing.mid() > 0),
+        distinct=bool(not agree(first, second)),
+        impulses=bool(agree(p, incoming) and agree(p2, outgoing)),
+        credit=bool(agree(enter, u) and agree(leave, v)),
+        energies=bool(agree(first, u) and agree(second, v)),
+        pin=incoming.values(),
+        pout=outgoing.values(),
+        ein=first.values(),
+        eout=second.values(),
+        observed=[float(before[11]), float(after[11])],
+    )
+
+
 def lift(edges, taps, near, marks, unit, events, book, control, c, add):
     best = None
+    example = None
     for s, i, p in np.argwhere(
         (control[:, :, :, 0] == 3) & (near > np.arange(len(near))[:, None])
     ):
@@ -125,6 +171,25 @@ def lift(edges, taps, near, marks, unit, events, book, control, c, add):
             "polarity",
         )
         volts = edges[s + 1, i, p, 14:16]
+        forecast = recoil(2 * phi, b[14:16], volts, control[s - 1, i, p, 1], q)
+        if forecast is not None:
+            result = compare(a, b, edges[s + 1, i, p], forecast)
+            c["kicks"] += 1
+            for field in ("energies", "impulses", "credit", "reversal", "distinct"):
+                c[field] += int(result[field])
+            ok = result["energies"] and result["credit"] and result["impulses"]
+            c["joint"] += int(ok)
+            if result["reversal"] and result["distinct"]:
+                c["opposite"] += 1
+                c["success"] += int(ok)
+                if q < 0 and example is None:
+                    example = dict(
+                        home=int(i),
+                        peer=int(j),
+                        mark=int(marks[s, i]),
+                        **result,
+                        rest=(2 * phi).values()
+                    )
         weight = launch(volts)
         if weight is None:
             continue
@@ -180,7 +245,7 @@ def lift(edges, taps, near, marks, unit, events, book, control, c, add):
                 second=v.values(),
                 end=list(map(int, key[1])),
             )
-    return best
+    return best, example
 
 
 def read(info, tape, name, arm):
@@ -269,7 +334,9 @@ def read(info, tape, name, arm):
                 volts=volts.tolist(),
                 weight=result[0].values(),
             )
-    out["lift"] = lift(edges, taps, near, marks, unit, events, book, control, c, add)
+    out["lift"], out["recoil"] = lift(
+        edges, taps, near, marks, unit, events, book, control, c, add
+    )
     out.update(counts=dict(c), bounds=bounds, example=example)
     return out, {}
 
