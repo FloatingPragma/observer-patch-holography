@@ -56,3 +56,17 @@ def test_control_whitening():
     assert result['repeat']['total'] == pytest.approx(6.)
     expected = 3*sum((2-n)**2/(3+n*s) for n in lengths for s in (1, 2, 3))
     assert result['surface']['total'] == pytest.approx(expected)
+
+
+def test_gain_bounds_and_unresolved_force():
+    strong = dict(impulse=250., force=50., absolute=300., pairs=44, bound=5.)
+    weak = dict(strong, force=.001)
+    assert exposure.sensitivity(weak, .1) == [[0., None]]
+    with pytest.raises(ValueError):
+        exposure.sensitivity(strong, -.001)
+    # Any allowed fixed corrections leave the ellipse inside this enclosure.
+    lo, hi = exposure.sensitivity(strong, .1)[0]
+    for x in np.linspace(220., 280., 11):
+        inner = exposure.cover(x, 50., 6*44*1.1**2, 5.)
+        assert lo <= inner[0][0] and hi >= inner[-1][1]
+    assert exposure.sensitivity(strong, .9)[0][0] == 0.

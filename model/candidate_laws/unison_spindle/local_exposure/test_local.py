@@ -1,5 +1,6 @@
 """Controls for the station reader, independent of the Collider archive."""
 
+import json
 from math import erf, fsum, log, prod, sqrt
 
 import numpy as np
@@ -88,6 +89,8 @@ def test_integrated_sign_and_enclosures():
     rng = np.random.default_rng(16)
     x, y = rng.normal(size=(2, 53, 2))
     check = ratio.Ratio(x, y, (8, 2))
+    result = check.test(4.)
+    assert json.loads(json.dumps(result, allow_nan=False)) == result
     for reciprocal in (False, True):
         for a, b in [(0., .1), (.2, .4), (.75, 1.)]:
             low, high = check.bounds(a, b, reciprocal)

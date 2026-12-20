@@ -51,15 +51,37 @@ def read(interval, single_covariance, swap):
     lengths = np.linalg.norm(selector, axis=1)
     q = selector/np.where(lengths > 0, lengths, 1.)[:, None]
     q[lengths == 0] = [1., 0., 0.]
-    x = float((q*interval[:, hold]).sum())
+    held = (q*interval[:, hold]).sum(axis=1)
+    x = float(held.sum())
     y = float((q*interval[:, 2]).sum())
     noise = np.einsum('ij,ijk,ik->i', q, single_covariance, q)
     if not (noise > 0).all():
         raise ValueError('missing loop calibration')
     w = float(noise.sum())
-    return dict(pairs=len(interval), impulse=x, force=y, bound=w,
+    return dict(pairs=len(interval), impulse=x, absolute=float(abs(held).sum()), force=y, bound=w,
                 estimate=x/y if y > 0 and x > 0 else None,
                 cover=cover(x, y, 6.*len(interval), w))
+
+
+def sensitivity(reading, epsilon):
+    """Outer limits with bounded, possibly different, electric corrections.
+
+    In the positive, well-resolved case the two limiting roots increase
+    with the impulse. Without that property keep the whole positive axis.
+    """
+    if not 0 <= epsilon < 1:
+        raise ValueError('invalid correction')
+    x, y = reading['impulse'], reading['force']
+    if not epsilon:
+        return reading['cover']
+    w = reading['bound']
+    if x <= 0 or y <= Z*np.sqrt(w):
+        return [[0., None]]
+    v = 6*reading['pairs']*(1+epsilon)**2
+    d = epsilon*reading['absolute']
+    lo = cover(x-d, y, v, w)[0][0] if x > d else 0.
+    hi = cover(x+d, y, v, w)[-1][1]
+    return [[lo, hi]]
 
 
 def calibration(raw, covariance, lengths):

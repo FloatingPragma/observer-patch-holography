@@ -503,6 +503,15 @@ and slow contraction all permit both homes to identify every
 answer that way. Their agreement leaves the distance and
 expansion rate open.
 
+## Can the receivers compare intervals without seeing their lengths?
+
+Homes 0 and 319 can [order the exposures](local_exposure/README.md)
+on fresh Level 2 records. With a common calibration the impulse
+and mean force distinguish 4 from 16 and 2 from 8 local reports
+in either order. The equal controls stay unresolved. Allowing
+each pair an arbitrary gain leaves the order open. A constant
+response per report still explains these readings.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).

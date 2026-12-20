@@ -80,7 +80,7 @@ class Ratio:
         d = self.a*second-self.b*first
         z = 2*ndtr(d[:, None]/self._sd(first, second))-1
         value = mixture(np.stack([z, -z], axis=2))
-        return dict(log_e=value, reject=value > LIMIT+PAD,
+        return dict(log_e=value, reject=bool(value > LIMIT+PAD),
                     positive=int((d > 0).sum()), ties=int((d == 0).sum()))
 
     def bounds(self, a, b, reciprocal):
