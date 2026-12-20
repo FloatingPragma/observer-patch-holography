@@ -42,7 +42,12 @@ when revising any part of the manuscript, including the epilogue and appendices.
     python3 tools/build_book_pdf.py
 
 Produces `book/reverse-engineering-reality-book.pdf` on a 6x9 trade trim through pandoc
-and tectonic.
+and tectonic. The canonical build also writes `chapter_manifest.json`, the chapter
+titles, numbers, paths, part assignments and order used for reader navigation. To
+refresh or check the navigation independently, run
+`python3 tools/build_book_pdf.py --write-navigation` or
+`python3 tools/build_book_pdf.py --check-navigation`. CI checks that this file matches
+the manuscript. The published web reader can use the JSON directly.
 
 ## Conventions
 
