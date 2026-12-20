@@ -1,0 +1,872 @@
+[
+  {
+    "receipt": "a8edf2a284519da491637f3b346f93aecc3b876d650ea972a43c4cec019adaed",
+    "opening": 202612769,
+    "writes": 1403,
+    "changed": [],
+    "summary": [
+      {
+        "tol": 1e-10,
+        "early": 24,
+        "late": 12,
+        "exact_three": 12,
+        "errors_of_348": 0
+      },
+      {
+        "tol": 1e-12,
+        "early": 24,
+        "late": 12,
+        "exact_three": 12,
+        "errors_of_348": 0
+      },
+      {
+        "tol": 1e-08,
+        "early": 24,
+        "late": 12,
+        "exact_three": 10,
+        "errors_of_348": 10
+      }
+    ],
+    "arms": [
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 4,
+        "other_errors": [
+          11,
+          19
+        ]
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 4,
+        "other_errors": [
+          11,
+          19
+        ]
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": [
+          2,
+          6
+        ]
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": [
+          2,
+          6
+        ]
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": [
+          27
+        ]
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": [
+          27
+        ]
+      },
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      }
+    ]
+  },
+  {
+    "receipt": "ccbe635e5a603775f614c92d7c91ef046e55938e66be752b05db061427b5394a",
+    "opening": 202612742,
+    "writes": 260,
+    "changed": [],
+    "summary": [
+      {
+        "tol": 1e-10,
+        "early": 24,
+        "late": 12,
+        "exact_three": 12,
+        "errors_of_348": 0
+      },
+      {
+        "tol": 1e-12,
+        "early": 24,
+        "late": 12,
+        "exact_three": 12,
+        "errors_of_348": 0
+      },
+      {
+        "tol": 1e-08,
+        "early": 24,
+        "late": 12,
+        "exact_three": 12,
+        "errors_of_348": 0
+      }
+    ],
+    "arms": [
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 23,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 2,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 1,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 18,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 10,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": -1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-10,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-12,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      },
+      {
+        "source": 11,
+        "sign": 1,
+        "tol": 1e-08,
+        "sides": [
+          1,
+          1
+        ],
+        "opposite": 3,
+        "other_errors": []
+      }
+    ]
+  }
+]

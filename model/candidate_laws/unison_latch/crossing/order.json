@@ -1,0 +1,281 @@
+{
+  "receipt": "7faa98df5cb3e691f2c24c3d380b46cfc2d823c446815ad4c4887bb01a990c32",
+  "scope": "previous-version imports only",
+  "gamma": 0.47660014456335453,
+  "scale": 0.6271054533728349,
+  "step": 0.76,
+  "ordinary": 32,
+  "histories": [
+    {
+      "opening": 202612740,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612741,
+      "writes": 3,
+      "comparisons": 1770,
+      "ordered": 360
+    },
+    {
+      "opening": 202612742,
+      "writes": 20,
+      "comparisons": 79800,
+      "ordered": 64640
+    },
+    {
+      "opening": 202612743,
+      "writes": 4,
+      "comparisons": 3160,
+      "ordered": 960
+    },
+    {
+      "opening": 202612744,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612745,
+      "writes": 3,
+      "comparisons": 1770,
+      "ordered": 360
+    },
+    {
+      "opening": 202612746,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612747,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612748,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612749,
+      "writes": 8,
+      "comparisons": 12720,
+      "ordered": 7280
+    },
+    {
+      "opening": 202612750,
+      "writes": 9,
+      "comparisons": 16110,
+      "ordered": 9860
+    },
+    {
+      "opening": 202612751,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612752,
+      "writes": 4,
+      "comparisons": 3160,
+      "ordered": 960
+    },
+    {
+      "opening": 202612753,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612754,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612755,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612756,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612757,
+      "writes": 3,
+      "comparisons": 1770,
+      "ordered": 360
+    },
+    {
+      "opening": 202612758,
+      "writes": 7,
+      "comparisons": 9730,
+      "ordered": 5100
+    },
+    {
+      "opening": 202612759,
+      "writes": 0,
+      "comparisons": 0,
+      "ordered": 0
+    },
+    {
+      "opening": 202612760,
+      "writes": 4,
+      "comparisons": 3160,
+      "ordered": 960
+    },
+    {
+      "opening": 202612761,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612762,
+      "writes": 3,
+      "comparisons": 1770,
+      "ordered": 360
+    },
+    {
+      "opening": 202612763,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612764,
+      "writes": 1,
+      "comparisons": 190,
+      "ordered": 0
+    },
+    {
+      "opening": 202612765,
+      "writes": 6,
+      "comparisons": 7140,
+      "ordered": 3320
+    },
+    {
+      "opening": 202612766,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612767,
+      "writes": 0,
+      "comparisons": 0,
+      "ordered": 0
+    },
+    {
+      "opening": 202612768,
+      "writes": 2,
+      "comparisons": 780,
+      "ordered": 80
+    },
+    {
+      "opening": 202612769,
+      "writes": 23,
+      "comparisons": 105570,
+      "ordered": 87980
+    },
+    {
+      "opening": 202612770,
+      "writes": 13,
+      "comparisons": 33670,
+      "ordered": 24180
+    },
+    {
+      "opening": 202612771,
+      "writes": 9,
+      "comparisons": 16110,
+      "ordered": 9860
+    }
+  ],
+  "clock_bound": {
+    "opening": 202612743,
+    "nonreach": [
+      [
+        8,
+        5
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "travel": [
+      [
+        8,
+        18
+      ],
+      [
+        18,
+        8
+      ]
+    ],
+    "theta": 0.7297276562269663,
+    "angular_step_upper": 0.8039549991209421,
+    "base_distance_lower": 0.9076722665135023,
+    "inverse_scale_lower": 0.9202891189980276,
+    "conditional_duration_upper": 0.4560302827630221,
+    "sharp_duration_upper": 0.419679707160403,
+    "nominal_duration_upper": 0.27942346330381684,
+    "shorter_leg_measured_lower": 0.999987077881849,
+    "required_peak_scale": 2.3827386952966267,
+    "clock": "19b135a19ec9607e5d7e760b10d411aa96248f9f0db0f3254d9322f95fd9d6ae"
+  },
+  "total": {
+    "writes": 140,
+    "comparisons": 303800,
+    "ordered": 217020
+  },
+  "conditional_examples": [
+    {
+      "alpha": -0.125,
+      "screen_period": 0.4766001445633545,
+      "einstein_a2": [
+        2.4999999999999996,
+        -0.49999999999999994,
+        -0.49999999999999994,
+        -1.0
+      ],
+      "fixed_volume_area_leading": 1.065141863968274,
+      "fixed_radius_volume_leading": 0.35504728798942464,
+      "off_screen_frequency_at_one_period": 1.0173464820188558
+    },
+    {
+      "alpha": 0,
+      "screen_period": 0.4766001445633545,
+      "einstein_a2": [
+        3.0000000000000004,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "fixed_volume_area_leading": -0.0,
+      "fixed_radius_volume_leading": -0.0,
+      "off_screen_frequency_at_one_period": 1.0
+    },
+    {
+      "alpha": 0.125,
+      "screen_period": 0.4766001445633545,
+      "einstein_a2": [
+        3.5000000000000004,
+        -1.5,
+        -1.5,
+        -1.0
+      ],
+      "fixed_volume_area_leading": -1.065141863968274,
+      "fixed_radius_volume_leading": -0.35504728798942464,
+      "off_screen_frequency_at_one_period": 0.982949287852814
+    }
+  ]
+}

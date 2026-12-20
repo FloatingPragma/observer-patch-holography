@@ -5,6 +5,18 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [A curved chart for observer 8](light/README.md). The predicted
+  response times agree on 58 local comparisons and 348 checks on a
+  second opening. A surface fits too. [The import order](crossing/ORDER.md)
+  permits different curvature even with the same screen clocks.
+* [The repair and memory rule](RULE.md). An unchanged pair of loads
+  can change a later sign probability by 0.35043 or more.
+* [What two outside homes can read](aperture/README.md). A four-answer
+  budget is full on one cut. A later reading distinguishes another case.
+* [Opposite journeys](crossing/README.md). Two static interiors fit the
+  endpoint comparisons and predict different echoes.
+  [What forces a volume deficit](crossing/CENTRE.md) gives the
+  finite implication and the independent readings it needs.
 * [One receiver's chart](CONES.md). A 3+1D chart gets every commitment
   in a five-write window right. Changing a detector at 2 affects the
   very next load reading at 11, five imports away. The chart misses
@@ -13,6 +25,7 @@ from that impulse. Spindle remains the reference.
   preparations expose a field cost beyond the measured probe loss.
 * [A moving clock](CLOCK.md). A calibrated triplet measurement excludes
   a proposed travel time that fits the pair measurements.
+  [A second test](placement/README.md) varies the placement of the free turn.
 * [Plan](PLAN.md) · [Law](law.py) · [Predictions](forecast.json) ·
   [Measurements](score.json) · [Reproduction](REPRODUCE.md)
 
