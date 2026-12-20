@@ -19,6 +19,11 @@ It compares the measured rate at rest with the clock
 readings in flight and accounts for the electrical work
 of stopping it.
 
+A [second clock](watch/README.md) weighs a moving charge
+by comparing its two phase advances in a single span.
+The quotient predicts how the charge responds to the
+next electric drive.
+
 ## 1 · Substrate
 
 [Counterflow](../unison_counterflow/README.md) starts

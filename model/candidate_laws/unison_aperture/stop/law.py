@@ -54,7 +54,7 @@ class Field(base_law.Field):
         waiting = self.ready
         self.ready = set()
         if self.rows and self.gain is not None:
-            panel = self.rows[-1][:, -WIDTH:]
+            panel = self.rows[-1][:, -self.width :][:, :WIDTH]
             bank = panel[:, 6:-6].reshape(len(self.home), 3, -1)
             for k, (i, j) in enumerate(zip(self.i, self.j)):
                 r = bank[i, self.port[k]]
@@ -85,6 +85,7 @@ class Field(base_law.Field):
         if self.control[k, 0] == 3:
             a, b = base_law.intensities(A)
             require(abs(a - b) < 1.0e-8, "latched")
+            self.monitor_piece(A, 1.0, 0.0)
             u, v = base_law.fringes(a, b, 1.0, 0.0)
             self.totals[k, :6] += 1, 1, 0, 0, u, v
             return i, j, x, q, A, z * np.exp(-1j * (u - v) * base_law.fraction(A))
@@ -111,9 +112,15 @@ class Field(base_law.Field):
         # or frequency is set by the controller.
         self.control[k] = 2, t
         self.ready.add(k)
+        if s < 0:
+            self.monitor_turn()
+        self.monitor_turn(turn)
         u, v = base_law.fringes(a, b, t, d)
         angle = (u - v) * base_law.fraction(B)
-        B = B * np.sqrt([[f / a], [h / b]])
+        gain = np.sqrt([f / a, h / b])
+        self.monitor_piece(B, t, d, gain)
+        B = B * gain[:, None]
+        self.monitor_piece(B, 1 - t, 0.0)
         p, r = base_law.fringes(f, h, 1 - t, 0.0)
         angle += (p - r) * base_law.fraction(B)
         self.totals[k, :6] += 2, 1.0, d, q * d, u + p, v + r

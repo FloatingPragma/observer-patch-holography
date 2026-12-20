@@ -115,18 +115,27 @@ class Field:
         k, s = self.ind[i, j]
         return q * s * self.voltage[k]
 
+    def monitor_turn(self, turn=None):
+        """Optional passive instrument. No argument denotes a row exchange."""
+
+    def monitor_piece(self, A, t, d, gain=None):
+        """Observe the two directed flows and amplitude gains, including waits."""
+
     def move(self, pulse):
         """One unit of service. The shared turn acts before the first transfer."""
         i, j, x, q, A, phase = pulse
         k, s = self.ind[i, j]
         if x > 0 and s < 0:
+            self.monitor_turn()
             i, j, A, x = j, i, A[::-1], 1 - x
+        self.monitor_turn(self.turns[k, 3:, 3:])
         A = self.turns[k, 3:, 3:] @ A
         a, b = intensities(A)
         if x == 0:
             if abs(a - b) < 1.0e-12:
                 a = b = (a + b) / 2
             elif a < b:
+                self.monitor_turn()
                 A = A[::-1]
                 a, b = b, a
         old = a + b
@@ -137,6 +146,7 @@ class Field:
             j = max(self.home[i], key=lambda h: self.route(i, h, q))
             if self.route(i, j, q) <= 0:
                 # A charge at a vertex cannot leave from rest against every field.
+                self.monitor_piece(A, 1.0, 0.0)
                 return (i, j, x, q, A, phase * np.exp(-1j * old * fraction(A)))
         for _ in range(80):
             if left < 1.0e-12:
@@ -151,7 +161,9 @@ class Field:
             require(0 < t <= left + 1.0e-9 and abs(d) <= t + 1.0e-10, "local")
             u, v = fringes(a, b, t, d)
             angle += (u - v) * fraction(A)
-            A = A * np.array([[math.sqrt(f / a)], [math.sqrt(h / b)]])
+            gain = np.array([math.sqrt(f / a), math.sqrt(h / b)])
+            self.monitor_piece(A, t, d, gain)
+            A = A * gain[:, None]
             self.totals[k, :6] += 1, t, s * d, q * s * d, u, v
             self.voltage[k] -= s * q * d
             self.logwork += (f + h) - (a + b)
@@ -162,6 +174,7 @@ class Field:
                 if x < 0.5:
                     i, j = j, i
                     a, b = b, a
+                    self.monitor_turn()
                     A = A[::-1]
                 require(a > b, "simultaneous halt")
                 self.hits[j, self.home[j].index(i)] += 1
@@ -188,6 +201,9 @@ class Field:
         u, v = self.order[i], self.order[j]
         return min(u, v), max(u, v), q, u, x, a, b, z.real, z.imag
 
+    def transport(self):
+        return [self.move(p) for p in sorted(self.group, key=self.key)]
+
     def run(self, flux, background):
         # Strict balance converts the two charges in place. All other stock
         # transfers keep their usual electric contribution. Birth is last.
@@ -199,7 +215,7 @@ class Field:
         self.totals = np.zeros((len(flux), N))
         self.hits = np.zeros((len(self.home), 3))
         self.logwork = 0.0
-        group = [self.move(p) for p in sorted(self.group, key=self.key)]
+        group = self.transport()
         active = (self.start - self.voltage) @ (self.start + self.voltage) / 2
         require(abs(active - self.logwork) < 1.0e-7, "work")
         for k in self.fresh:

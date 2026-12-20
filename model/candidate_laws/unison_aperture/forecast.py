@@ -42,7 +42,7 @@ def transfer(U, p, mu, amount, first, forks):
     return d, j, x, energy, length
 
 
-def cast(z, seq, previous, opening, hands, near, peer, counts):
+def cast(z, seq, previous, opening, hands, near, peer, counts, *, charge=None):
     # The opening records give voltages and three pilot responses.
     # An empty set of neighbouring contacts ensures sole use of the required edges.
     a, b = peer
@@ -63,6 +63,11 @@ def cast(z, seq, previous, opening, hands, near, peer, counts):
     U, *p = z
     p = np.array(p)
     mu2 = U * U - p @ p
+    # With a weight from two clocks the opening analyzer vector is
+    # available directly at the last mark. No preceding steps are needed.
+    q = charge
+    if not seq and (q not in (-1, 1) or mu2.l <= 0):
+        return
     for R, sign, legs, _, _ in seq:
         p = R @ p
         for (v, w, t), q, _, _, _ in legs:
