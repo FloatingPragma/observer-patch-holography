@@ -8,6 +8,15 @@ the next electric drive will do to that charge.
 The final law remains open. This test identifies
 neither an electron nor a mass in physical units.
 
+**The clocks also expose a geometric failure.** On
+[returns to one home](RETURNS.md), a fixed location
+and straight inertial travel within each piece can
+contradict both clocks even at adjustable rates.
+Combining the two readings with the fringe intensities
+recovers an interval along the contact. With fine
+timing the outer legs then recover the signed middle
+transfer on all 722 isolated Level 2 returns.
+
 ## 1 · Substrate
 
 Use the [braking experiment](../stop/README.md) with
