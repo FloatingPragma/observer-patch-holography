@@ -4,6 +4,9 @@
 
 **OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.**
 
+Can the same rule that settles a disagreement between two neighbours also
+predict what an astronomer sees in the microwave sky?
+
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Left: the holographic screen is the level-202 sphere of area A, with a capacity of about 4.86 × 10¹²² bits and one native observer in every icosahedral cell, the echosahedron, which reads, records and acts. The patch of screen around observer P is P's history, which P describes as its own quantum field in two dimensions of space and one of time, and observer Q has its own patch and field. Where the patches overlap, the observers agree on shared records, which become shared facts. Right: the inside-out ball that P reconstructs as its own clock ticks. Shell k holds the reports that first reached P at tick k, and two channels of the patch field add a third direction, so the shells form a ball that grows out of P's frame. P measures ranges by round trips timed on its clock and bearings by the direction of arrival. The edge of the ball is the horizon, which is the screen, and its area A gives the vacuum term Λ = 12π/A. All that the ball holds must fit on the area of its horizon, so where entropy goes in at fixed volume the boundary pays in area and the shells around a source contract: gravity. Observer Q keeps its own clock, and P and Q agree where they can compare records. P has two subjective effective descriptions of what it records: a 2+1D quantum field on its patch, one per observer, whose Born rule gives the odds of P's records, and a 4D spacetime with gravity recovered holographically, proved given a ruler and a clock, with gravity from the surface limit and Einstein's equation by theorem in ten frames." width="100%">
 </p>
@@ -54,53 +57,50 @@ three things about a simple architecture that runs one fixed repair rule.
    Every value it gives must agree with measurement, and new predictions are
    [frozen](docs/FROZEN_PREDICTION_LADDER.md) before they are tested.
 
-So OPH proves no uniqueness. The architecture of the simulator and its size are
-designed so that one fixed rule reproduces exactly our Universe. The icosahedral
-cell with twelve ports is one such design choice, and its faithful answers form
-exactly the algebra of the forces of the Standard Model. The size of the sphere
-is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
-4.86 × 10¹²² bits. An observer who lives late in the repair history of that
-sphere reads a horizon 17.7 billion light-years away, and the horizon's area
-sets the vacuum term 1.7% below the value of the Planck fit. With the measured
-share of matter, 0.3153, the present expansion rate is 66.79 km/s/Mpc (Planck:
-67.4 ± 0.5), and the ΛCDM reconstruction with these values assigns an age of
-13.92 billion years (Planck: 13.8). Level 201 gives a horizon half as far and
-133.6 km/s/Mpc, level 203 one twice as far and 33.4 km/s/Mpc. From these
-observations we conclude that we inhabit the level 202 sphere.
+Consider one design choice. Split the sphere 202 times and it holds
+20 × 4²⁰² ≈ 8.3 × 10¹²² cells and about 4.86 × 10¹²² bits. If the screen
+is the observer’s horizon, the calibrated cell area gives a horizon radius of
+17.7 billion light-years. One fewer split halves it. One more doubles it.
+With the measured matter fraction of 0.3153, the corresponding ΛCDM fit gives
+an expansion rate of 66.79 km/s/Mpc and an age of 13.92 billion years.
+[The comparisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
+show why we study level 202 and where it conflicts with other measurements.
 
 ## What OPH claims
 
-**OPH is a candidate observers-first theory of everything.** It starts from the
-records that observers keep and compare, not from a stage of space and time.
-Observers in our Universe reverse engineer its architecture: a sphere of cells
-that begins in a random state, in which every cell runs one fixed local repair
-rule. The observers in that sphere share one history, their records obey the
-rules of quantum theory, the forces between them form the algebra
-su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional surface each of them
-reconstructs a three-dimensional space bounded by a horizon.
-Gravity is the balance of entropy and area on the boundary of each ball, and
-the size of the sphere sets the cosmological constant with nothing to tune.
+**One local rule must account for everything the observers can measure.**
+Start a sphere of cells at random. Each cell compares records with its
+neighbours and applies the same repair rule. Could observers inside that
+process recover the physics of our Universe?
 
-- **Rigorous mathematical logic.** Every step of that chain is a theorem with
-  its premises stated. [What OPH proves](#what-oph-proves)
-- **Machine-checked theorems.** Lean checks the proofs on every change, with no
-  admitted step and no axiom of our own. [Lean library](Lean/README.md)
-- **Proof by simulation.** The Unison family of repair laws is our leading
-  candidate family. Its reference law, Unison Spindle, settles spheres by its
-  own repair, its observers agree on a common causal order, and their
-  measured field follows the units that move. Its control, Unison Loom, differs
-  in one place: how a cell's private quantum hand turns between writes. A
-  three-dimensional reconstruction with gravity is shown only conditionally,
-  and holographic decoding into three dimensions is work in progress.
-  [The chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md)
-- **Completeness.** One law has to carry the whole chain. That law has not been
-  found, and the search for it is work in progress.
-  [What is open](model/candidate_laws/unison_spindle/CHAIN.md#what-is-open)
+The [eight core papers](paper/README.md) trace how observers can agree on a
+history, assign quantum probabilities and reconstruct space and time. Under
+their stated conditions, the [theorems](#what-oph-proves) recover the gauge
+algebra of the Standard Model and Einstein’s equation. You can inspect the
+assumptions in the [machine-checked proofs](Lean/README.md) and see
+[which ones the simulated observers can establish](model/candidate_laws/unison_spindle/CHAIN.md).
+
+**Try to break the field description.** On 16 spheres settled by Unison
+Spindle, a calibrated 2+1D field accounts for 24,888 withheld readings in
+the two lowest angular bands. It uses recorded transfers and a calculated
+polarization. On eight of those spheres, the round model
+[misses the next band by 18.4 standard deviations](model/candidate_laws/unison_spindle/CENTRED.md#a-predictive-limit).
+We then fixed a [prediction that accounts for the spacing between cells](model/candidate_laws/unison_spindle/spectroscopy/DESIGN.md).
+It passed all eight checks on [80,424 readings from 48 fresh runs](model/candidate_laws/unison_spindle/spectroscopy/README.md#four-tests-with-a-specified-source).
+A classical field also fits.
+
+**Test a prediction against the sky.** How does the strength of primordial
+fluctuations change with scale? One [timestamped prediction](docs/FROZEN_PREDICTION_LADDER.md#fz-15)
+fixes the spectral index at **nₛ ≈ 0.9660215**. It uses earlier data for
+calibration and assumes a particular loss of correlation with scale. If the
+first eligible Simons Observatory and Planck analysis excludes that value
+from its 99.73% credible interval, that branch fails. The test allows no
+substitute value or later release.
 
 ## What OPH proves
 
-Each result below names the paper that proves it with its premises stated, and
-the Lean files that check it on every change. Most of these theorems hold for
+Each result below names its paper and, where available, the Lean files
+that check the proof. Most of these theorems hold for
 every repair law that meets their premises. The runs of the reference law
 discharge some of those premises on its own records, as
 [the chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) shows.
@@ -312,9 +312,8 @@ This is the
 at work. Recover the rules of a universe from its own records, build the machine
 that runs them, and you get the same universe, builders included.
 
-Ours is one very specific solution, and a rigid one. Space has three directions,
-time runs forward for every observer, and the forces are exactly those of the
-Standard Model. Change one of them alone, and the rest cannot fit together.
+To describe our Universe, a solution has to give observers three directions
+of space, a forward direction of time and the forces of the Standard Model.
 
 The hypothesis is that ours is the level 202 sphere, and that the observers who
 build it are advanced layer 2 observers. From where we stand, they are future
@@ -336,11 +335,11 @@ humans. Three things speak for the hypothesis.
   or fewer misses it by a factor of four, so there is nothing to tune.
   [Constants and comparisons](cosmology/README.md)
 
-The proof has to come from experiment, and that work is in progress. We study
-which fields observers reconstruct and where their predictions part from general
-relativity and the Standard Model. Each prediction is
-[frozen on the Bitcoin blockchain](docs/FROZEN_PREDICTION_LADDER.md) before the
-data that decide it.
+**One law has to pass every test together.** Its observers must recover the
+measured particle spectrum and gravity from the same records. A reproducible
+contradiction with a necessary prediction [rules out that law](docs/BASIS.md#what-would-refute-this).
+We [publish the numbers and rejection rules](docs/FROZEN_PREDICTION_LADDER.md)
+before the observations that decide each test.
 [Main paper](flagship/from_observer_consensus_to_standard_physics.pdf) ·
 [The basis](docs/BASIS.md)
 
@@ -376,13 +375,13 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**We think we’re close to finding the repair law.** With Unison Spindle, our
-reference law, observers reconstruct a consensus causal set from their records.
-An effective 2+1D continuum field predicts their long-wavelength readings.
-A local 3+1D continuum with gravity fits if we assume Einstein’s equation.
-OPH’s conditional gravity proofs derive that equation from premises Spindle
-has yet to establish, including a balance of entropy and area at fixed volume.
-No candidate has completed the OPH chain and met all 31 OpenWave criteria.
+With **Unison Spindle**, our reference repair law, observers reconstruct a
+consensus causal set and an effective 2+1D continuum field at long wavelengths.
+Their records also admit a local 3+1D continuum with gravity if we supply
+the source and Einstein’s equation. OPH’s conditional gravity proofs tell us
+what to measure to derive that equation, including the balance of entropy and
+area at fixed volume. No candidate has completed the whole chain and met
+all 31 OpenWave criteria.
 
 [Explore the candidate laws and join the search](model/candidate_laws/README.md)
 
