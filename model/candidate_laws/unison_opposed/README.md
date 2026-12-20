@@ -1,4 +1,12 @@
-# Can the two ends of a link time the same transfer?
+# Can two observers time a wave and recognize it again?
+
+**Two wave labels survive every exchange.** On the Spindle arm,
+the sign selected at home 0 predicts 357,696 later exit powers
+at distant homes given the incoming link phases. On the Loom arm
+the two predictions coincide. The [flight experiment](FLIGHT.md)
+shows why the sign can survive while the power spreads.
+The [calculation](CHANNELS.md) also rules out a fixed localized
+profile on the measured Spindle histories.
 
 **For one contact, the neighbours can predict how far the center
 of the measured charge shifts.** They can use interference readings
@@ -10,9 +18,11 @@ not learn its sign this way.
 
 The candidate uses two triplets moving in opposite ways on
 Unison Spindle and Loom settlements. The final law remains open.
-The proper interval here belongs to a charge allocation over
-one contact, in adjacent echo units. An identified body carrying
-a clock from contact to contact remains to be demonstrated.
+The interval here belongs to a charge allocation in adjacent
+echo units. On either pure sign the [three probes](PROBES.md)
+agree through as many as 100 transfers. A mixed signal gives
+a [range of readings](BOUNDS.md). An identified body carrying
+a physical clock remains to be demonstrated.
 
 ## 1 · Substrate
 

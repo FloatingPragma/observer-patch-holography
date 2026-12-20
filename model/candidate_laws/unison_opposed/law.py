@@ -175,17 +175,20 @@ class Pair:
         )
         return flux + kick if self.arm == "linked" else flux
 
-    def record(self, u, e):
-        lab, display = self.watches.calibrate()
+    def check_charge(self, e):
         i, j = self.left, self.right
         electric = central(e)
-        div = np.bincount(i, electric, minlength=len(lab)) - np.bincount(
-            j, electric, minlength=len(lab)
+        div = np.bincount(i, electric, minlength=len(self.home)) - np.bincount(
+            j, electric, minlength=len(self.home)
         )
         pred = self.charge.copy()
         if self.arm == "linked":
             pred += self.after - self.counter
         require(np.max(abs(div - pred)) < 1e-7, "Gauss")
+
+    def record(self, u, e):
+        lab, display = self.watches.calibrate()
+        self.check_charge(e)
         if self.watches.index >= 2:
             if self.panel in ("paired", "area"):
                 A, B = self.a_read, self.b_read
@@ -208,13 +211,23 @@ class Pair:
 
 def trial(name, level, seed, arm, service=None, reverse=False, *, panel):
     require(arm in arms(panel), "arm")
+    return simulate(
+        name,
+        level,
+        seed,
+        service,
+        partial(Pair, name=name, arm=arm, check=reverse, panel=panel),
+    )
+
+
+def simulate(name, level, seed, service, instrument):
     base, stream = {"spindle": (Spindle, 638), "loom": (loom.Loom, 637)}[name]
     store = {}
 
     class Local(Mesh):
         def __init__(self, info):
             super().__init__(info)
-            store["field"] = Pair(info, name, arm, reverse, self.ends, panel)
+            store["field"] = instrument(info, ends=self.ends)
 
         def step(self, u, e, flux, gradient=None):
             mem = store["field"]
