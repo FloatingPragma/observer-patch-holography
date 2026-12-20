@@ -275,3 +275,55 @@ by this equation alone would reproduce the target by definition.
 Run the joint check from the repository root.
 
     python -m model.candidate_laws.unison_latch.light.reciprocal.separate
+
+## Which of these readings could two homes actually recover?
+
+**One extra bit at 11 distinguishes a change at the exterior contact
+between 9 and 37.** This gives a positive check on which comparisons
+the small region can supply, independently of whether the field
+scores serve as gravity sources. Use the [two-home reader](sufficient.py)
+on the [same archive](sufficient.json), first active write, with
+the same matched inputs.
+
+Start with the six words at 8 and 11 and the two offer orientations
+at contacts 63 and 61. This gives twelve distinct records. The
+two orientations at contact 7 occur equally often in each class,
+so no function of those twelve records can recover the orientation
+at 7 in more than half the cases. The predicted corrected field
+score differs by up to 0.00047446 within a class over the tested
+radii, allocations and charts. The count and both hand scores
+already agree within classes.
+
+At 11 read one more number, the close at its third appointment,
+68 with 10. That contact has word 10 or 40, hence zero gain
+throughout. Contacts 7 and 68 share corner 18. At opening the
+loop gradient at 68 depends on the incoming turns around its two
+corners. The turn at 7 changes with orientation. Moving the single
+while holding the offers fixed leaves those opening turns unchanged.
+
+For each pair of orientations at 63 and 61, use the two closes
+from the single at 9 to set a midpoint and label its two sides
+by the orientation at 7. Compare the actual close to this midpoint
+and keep only the side. On the 32 remaining cases the bit predicts
+the recorded sign of the offer difference at 7 every time.
+The nearest close lies 0.0017654 from the threshold. The bit
+is minimal for this distinction relative to the twelve records.
+
+Build the table of predicted regional scores using only positions
+9, 5 and 21. The extra bit gives 24 distinct keys. All 16 cases
+at 33 and 69 reproduce the full calculations at both radii,
+for both charts and both score placements. Thus for any reweighting
+of these 40 histories the mean of each tested score is a fixed
+linear function of the probabilities of the 24 two-home records.
+A change invisible to those probabilities cannot alter the mean.
+In particular loss of the distinction between 21, 33 and 69
+cannot explain the failed source comparison.
+
+The exterior sign is an actual measured target. The cost functions
+are calculations on the calibrated records. The selection of 68
+used the archive. The comparisons reuse the same unordered offers
+and noise and the thresholds belong to this preparation. This test
+does not establish a signal speed, general field tomography or
+sufficiency for the physical stress of a continuum ball.
+
+    python -m model.candidate_laws.unison_latch.light.reciprocal.sufficient

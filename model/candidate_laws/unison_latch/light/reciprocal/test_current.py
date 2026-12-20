@@ -163,3 +163,25 @@ def test_clock_elimination_can_fail():
     }
     with pytest.raises(ValueError, match="unstable"):
         separate.separate(clock, {})
+
+
+def test_two_home_sufficiency():
+    from . import sufficient
+
+    report = sufficient.report()
+    saved = json.loads(sufficient.OUT.read_text())
+    assert report["receipt"] == saved["receipt"]
+    assert report["held_orientations"] == 32
+    assert report["held_regional_panels"] == 16
+    assert report["words_and_orientations"] == 12
+    assert report["with_one_bit"] == 24
+    assert report["min_margin"] > 0.00176
+    assert report["max_error"] < 1e-12
+    assert report["max_unresolved"] == pytest.approx(saved["max_unresolved"], abs=1e-12)
+    assert report["max_unresolved"]["corrected_field"] > 0.00047
+    for key, row in report["calibration"].items():
+        assert row == pytest.approx(saved["calibration"][key])
+        assert sufficient.decode(report["calibration"], key, row[0]) == 0
+        assert sufficient.decode(report["calibration"], key, row[1]) == 1
+    with pytest.raises(ValueError, match="ambiguous"):
+        sufficient.decode({"00": [-1.0, 1.0]}, "00", 0.0)
