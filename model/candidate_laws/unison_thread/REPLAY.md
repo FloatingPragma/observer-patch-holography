@@ -6,6 +6,9 @@
 
 ## New measurements
 
+* [Joint repairs and hand responses](seat_joint/REPLAY.md)
+  cover 456 contact, 1,280 fresh sign and 240 paired L2 executions.
+
 * [Boundary and timing tests](seat_rim/REPLAY.md) cover 2,120
   complete L2 executions on one opening and compare with
   [ordinary L3 readings](seat_repeat/README.md).

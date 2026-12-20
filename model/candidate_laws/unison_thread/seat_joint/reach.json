@@ -1,0 +1,377 @@
+{
+ "paths": [
+  {
+   "trace": [
+    [
+     3,
+     105
+    ],
+    [
+     4,
+     110
+    ]
+   ],
+   "detector": [
+    4,
+    110
+   ]
+  },
+  {
+   "trace": [
+    [
+     3,
+     107
+    ],
+    [
+     4,
+     104
+    ]
+   ],
+   "detector": [
+    4,
+    104
+   ]
+  }
+ ],
+ "stationary": [
+  {
+   "trace": [
+    [
+     3,
+     105
+    ]
+   ],
+   "detector": [
+    5,
+    105
+   ]
+  },
+  {
+   "trace": [
+    [
+     3,
+     107
+    ]
+   ],
+   "detector": [
+    5,
+    107
+   ]
+  }
+ ],
+ "n": 240,
+ "writes": 5040,
+ "streams_with_change": 12,
+ "stationary_failures": 12,
+ "counts": [
+  842,
+  230,
+  8
+ ],
+ "runs": [
+  {
+   "stream": 0,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    20,
+    25,
+    0
+   ]
+  },
+  {
+   "stream": 1,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    36,
+    9,
+    0
+   ]
+  },
+  {
+   "stream": 2,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 3,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    24,
+    21,
+    0
+   ]
+  },
+  {
+   "stream": 4,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 5,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    29,
+    16,
+    0
+   ]
+  },
+  {
+   "stream": 6,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 7,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 8,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 9,
+   "changed": [
+    [
+     4,
+     110
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    36,
+    9,
+    0
+   ]
+  },
+  {
+   "stream": 10,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    21,
+    24,
+    0
+   ]
+  },
+  {
+   "stream": 11,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 12,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 13,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    21,
+    24,
+    0
+   ]
+  },
+  {
+   "stream": 14,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 15,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    21,
+    24,
+    0
+   ]
+  },
+  {
+   "stream": 16,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 17,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    24,
+    21,
+    0
+   ]
+  },
+  {
+   "stream": 18,
+   "changed": [
+    [
+     4,
+     104
+    ],
+    [
+     4,
+     110
+    ]
+   ],
+   "outside_control": 2,
+   "counts": [
+    13,
+    24,
+    8
+   ]
+  },
+  {
+   "stream": 19,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 20,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  },
+  {
+   "stream": 21,
+   "changed": [
+    [
+     4,
+     110
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    36,
+    9,
+    0
+   ]
+  },
+  {
+   "stream": 22,
+   "changed": [
+    [
+     4,
+     104
+    ]
+   ],
+   "outside_control": 1,
+   "counts": [
+    21,
+    24,
+    0
+   ]
+  },
+  {
+   "stream": 23,
+   "changed": [],
+   "outside_control": 0,
+   "counts": [
+    45,
+    0,
+    0
+   ]
+  }
+ ]
+}
