@@ -130,3 +130,37 @@ def test_constant_link_rate_must_remain_eligible():
         test = invariance.rigidity(lab, near)
         assert test["all_edges"] == 0
         assert test["excluded"] == (0 if pair[0] == 0 else test["blocks"])
+
+
+@pytest.mark.parametrize(("theta", "expected"), [(versions.THETA, 1), (0.0, 17)])
+def test_stationary_matrices_by_direct_linear_solve(theta, expected):
+    # Small algebra control. Use a complete graph on four sites for the
+    # dimension check only. No spherical measurement is inferred from it.
+    n = 4
+    near = np.array([[j for j in range(n) if j != i] for i in range(n)])
+    lab = np.zeros((6, n, charge.WIDTH), dtype="<i4")
+    lab[:, :, 0] = np.arange(6)[:, None]
+    reflection = np.kron(np.eye(n), np.full((5, 5), 0.4) - np.eye(5))
+    equations = []
+    for t in range(1, 6):
+        shift = np.zeros((5 * n, 5 * n), complex)
+        for i in range(n):
+            for k, j in enumerate(near[i]):
+                rev = list(near[j]).index(i)
+                rank = n * min(i, j) + max(i, j)
+                z = np.exp(0.13j * rank * t * np.sign(i - j))
+                shift[5 * i + k, 5 * j + rev] = z
+                lab[t, i, -13 + k] = round(z.real * wave.FINE)
+                lab[t, i, -3 + k] = round(z.imag * wave.FINE)
+            shift[5 * i + 3, 5 * i + 4] = np.exp(-1j * theta)
+            shift[5 * i + 4, 5 * i + 3] = np.exp(1j * theta)
+        u = shift @ reflection
+        if t <= 2:
+            equations.append(np.kron(u, u.conj()) - np.eye((5 * n) ** 2))
+    sv = np.linalg.svd(np.vstack(equations), compute_uv=False)
+    assert np.count_nonzero(sv < 1.0e-9) == expected
+    assert np.min(sv[sv >= 1.0e-9]) > 1.0e-5
+    assert invariance.separation(lab, near)["unresolved"] == 0
+    # Frozen link comparisons must remain tied even for distinct phases.
+    lab[1:, :, -20:] = lab[1:2, :, -20:]
+    assert invariance.separation(lab, near)["unresolved"] == 78

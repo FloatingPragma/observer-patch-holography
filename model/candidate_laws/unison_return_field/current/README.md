@@ -169,6 +169,27 @@ excludes all 268. No claim follows about approximate
 stability, a distribution of measurements or a body with
 changing internal proportions.
 
+### Could a stationary distribution retain a localized signal?
+
+The [second moment test](STATIONARY.md) asks whether all the
+correlations of the five entries can stay fixed under one
+measured sequence of transports. Compare the changes of
+phase at each of the 960 directed outer slots with each
+other and the constant ratio of the inner slots. The 961
+sequences separate in every one of the 268 windows, on
+both versions of the charged run. Each comparison uses
+three transports and therefore two changes of phase.
+
+It follows that any such stationary matrix is uniform on
+the visible space. The Loom turn also allows correlations
+of invisible local differences. A separate four site
+[algebra check](../test_return.py) finds dimensions one
+and seventeen for these two spaces of stationary matrices
+by solving all the linear equations directly. That check
+is a detector control. The spherical results use the
+recorded links. Both this and the fixed profile test are
+subsequent analyses.
+
 ### Replay
 
 Use the [same environment](../README.md#replay) and the

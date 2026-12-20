@@ -4,7 +4,7 @@ from pathlib import Path
 import sys, json
 import numpy as np
 from .forecast import read, WIDTH, FINE, Z
-from .rigid import rigidity
+from .rigid import rigidity, separation
 from ..replay import load, observer, require
 
 
@@ -114,6 +114,10 @@ def runcheck(folder):
                 for key in profile:
                     require(abs(profile[key] - rotated[key]) < 1e-13, "profile")
                 score["fixed_profile"] = profile
+                score["stationary"] = separation(lab, near)
+                require(
+                    score["stationary"] == separation(alt, near), "phase differences"
+                )
                 print(name, f.name, score, flush=True)
                 data[name + f.name] = score
     (Path(folder) / "gauge.json").write_text(
