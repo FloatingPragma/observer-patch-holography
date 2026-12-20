@@ -74,6 +74,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Rest frequency | [Return field](unison_return_field/README.md) | One comparison gives a common frequency on free links. [Charged returns](unison_return_field/current/README.md) source the electric record and lose the uniform rest setting. |
 | Timing a transfer | [Opposed triplets](unison_opposed/README.md) | Two interference readings predict the motion of the charge center in one exchange. Timing both directions together needs an extra comparison. |
 | Following overlapping clocks | [Unison Duplex](unison_duplex/README.md) | The total electric current reveals individual transfers and rest cycles. The oscillation drops out of the bid for motion. |
+| Weighing a guided signal | [Unison Counterflow](unison_counterflow/README.md) | Electric work and whole clock marks measure an inertial weight. It predicts transfers and clock phases on other trips. The taps help set the weight. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
