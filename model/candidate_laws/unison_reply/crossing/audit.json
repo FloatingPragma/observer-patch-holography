@@ -1,0 +1,154 @@
+{
+ "unique": {
+  "gain": 1,
+  "loads": 1,
+  "close": 1,
+  "loops": 1,
+  "orders": 8
+ },
+ "other_local_data": {
+  "signal": 1,
+  "quiet": 1,
+  "clock": 1
+ },
+ "price_intervals": {
+  "reply": {
+   "even": {
+    "empty": false,
+    "lower": {
+     "value": 0.45130072306269176,
+     "exact": "1016238884108587/2251799813685248",
+     "strict": false,
+     "witness": [
+      "2010002",
+      2,
+      15,
+      6,
+      5
+     ]
+    },
+    "upper": {
+     "value": 0.5036146518270694,
+     "exact": "283509844788339/562949953421312",
+     "strict": false,
+     "witness": [
+      "2010006",
+      2,
+      7,
+      17,
+      4
+     ]
+    },
+    "constant_contradiction": null,
+    "zero": false,
+    "half": true
+   },
+   "odd": {
+    "empty": true,
+    "lower": {
+     "value": 0.4463343562734736,
+     "exact": "1005055620297933/2251799813685248",
+     "strict": true,
+     "witness": [
+      "2010001",
+      4,
+      11,
+      12,
+      10
+     ]
+    },
+    "upper": {
+     "value": -0.45130072306269176,
+     "exact": "-1016238884108587/2251799813685248",
+     "strict": false,
+     "witness": [
+      "2010002",
+      2,
+      15,
+      6,
+      5
+     ]
+    },
+    "constant_contradiction": null,
+    "zero": false,
+    "half": false
+   }
+  },
+  "thread": {
+   "even": {
+    "empty": false,
+    "lower": {
+     "value": 0.0,
+     "exact": "0",
+     "strict": false,
+     "witness": null
+    },
+    "upper": {
+     "value": 0.011555719208933946,
+     "exact": "52042332723353/4503599627370496",
+     "strict": true,
+     "witness": [
+      "2010002",
+      4,
+      14,
+      19,
+      10
+     ]
+    },
+    "constant_contradiction": null,
+    "zero": true,
+    "half": false
+   },
+   "odd": {
+    "empty": false,
+    "lower": {
+     "value": 0.0,
+     "exact": "0",
+     "strict": false,
+     "witness": null
+    },
+    "upper": {
+     "value": 0.03181659441680296,
+     "exact": "4477787586241/140737488355328",
+     "strict": true,
+     "witness": [
+      "2010004",
+      5,
+      3,
+      4,
+      2
+     ]
+    },
+    "constant_contradiction": null,
+    "zero": true,
+    "half": false
+   }
+  }
+ },
+ "pairs": {
+  "signal": {
+   "p": 0.4114583333333333,
+   "delta": 0.4895833333333333,
+   "slope": 0.1752414418076042,
+   "fisher": 4.769580589932715e-12,
+   "same_plus": 11,
+   "same_minus": 28,
+   "pair_tests": {
+    "equal_rates": 6.401865149108231e-11,
+    "sum_one": 0.009475304279476404
+   }
+  },
+  "quiet": {
+   "p": 0.1875,
+   "delta": -0.125,
+   "slope": -0.18329213359917837,
+   "fisher": 0.04095667098732545,
+   "same_plus": 3,
+   "same_minus": 63,
+   "pair_tests": {
+    "equal_rates": 0.042773945257067694,
+    "sum_one": 1.3002836654618655e-15
+   }
+  }
+ }
+}

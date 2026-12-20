@@ -26,6 +26,14 @@ theorem baseline {c d : ℝ} (lo : c < d) : score d 0 < score c 0 := by
   unfold score
   linarith
 
+/-- Outward-rounded necessary price bounds from four comparisons in
+1990003. No binary code of the previous sign, followed by a common
+price function, meets them. The assertion concerns that reader alone. -/
+theorem no_bit (price : Bool → ℝ) (neg blank pos : Bool)
+    (a : price neg ≤ 0.324) (b : 0.478 ≤ price blank)
+    (c : price blank ≤ 0.582) (d : 0.894 ≤ price pos) : False := by
+  cases neg <;> cases blank <;> cases pos <;> linarith
+
 /-- Even separately chosen phases for all three sectors obey the bound. -/
 theorem orbit (x y z u v w : ℂ) (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) (hw : ‖w‖ = 1) :
     ‖x*u + y*v + z*w‖^2 ≤ (‖x‖ + ‖y‖ + ‖z‖)^2 := by
@@ -47,6 +55,7 @@ theorem time_only (x y z u v w : ℂ) (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) (hw 
 
 assert_no_sorry read_iff
 assert_no_sorry baseline
+assert_no_sorry no_bit
 assert_no_sorry orbit
 assert_no_sorry time_only
 end UnisonReply.Return

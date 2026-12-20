@@ -1,5 +1,13 @@
 # Unison Reply
 
+**What is the smallest memory for the next appointment?** One ordinary
+settlement separates three cases in the tested rule. A minus sign,
+no reading and a plus sign each need a different price. Those prices
+predict all 800 next lists on six reserved starts. In a separate
+controlled test observer 12 can distinguish two incoming preparations
+and observer 11 can recover the answer from the next contact order.
+[Clock comparison, simpler control and limits](crossing/README.md)
+
 **Can the measured sign of a moving excitation change a later repair at another home?** Yes, on a selected 20-home preparation. The sign at home 11 changed which contact came first. With one controlled pair of offers the observer at 16 then received a vacancy at phase π and stayed single at phase zero. With the original offers it stayed single at both phases. The experiment shows how a classical report after a quantum measurement can change a later current. Coherent transfer to the second home remains open.
 
 [Candidate tests](../REQUIREMENTS.md#one-encounter) · [Rule and ordinary starts](PLAN.md) · [Appointment forecasts](FORECAST.md) · [Local information](LOCAL.md) · [Executed law](law.py) · [Independent delivery check](records.py)
@@ -48,11 +56,39 @@ The four ternary digits of a word give own and partner loads before and after th
 
 [Measurements and conditional table](exchange.json) · [Exchange receipts](exchange_receipts.json) · [Actual deliveries](exchange.npz)
 
+### What stayed visible when the current stayed fixed
+
+With [both offers exchanged](PREFIX_PLAN.md) on write 3, homes 10 and 16
+recorded the same change of contact word from 40 to 30 at phase π.
+All net transfers and closing meter readings stayed fixed. Count the
+shared fact once. Moving probability from zero phase to π at equal weights
+on four settings gives an [entropy slope](readout.json) of ln 3.
+Equal weights on just those two settings give zero. The
+[finite implication](Survey.lean) depends on the chosen variation.
+
+On a [separate panel](LAST_PLAN.md) of 20 conditioned openings, all
+12 available appointment forecasts held. The two reserved partner
+words also [matched Thread](last_check.json). The [ordinary starts
+and controlled clock test](crossing/README.md) distinguish the rules
+by testing whole lists and examine a separate sign at 12.
+
 ## 2b · Scope and reproduction
 
 Each of the six Reply starts, six Thread controls, three additional phase runs and two exchange runs used the [pinned Collider](receipts.json) for every forward pass. The independent native pass in a second legal order had to agree through settlement. Homes 0 and 19 received matching active histories with separate seals. Two recipients establish agreement on this record. A universal service-order proof and a shared spacetime require further tests. The original arrays, full digests and seals were verified again after enabling the exchange control.
 
-For [X1–X6](../REQUIREMENTS.md#one-encounter), the experiment establishes a conditional effect on another home and its central meter. A sign relay suffices. A second freely moving particle, the full gauge response, compensation for reset, independent proper duration and fixed-volume entropy and area remain open. There is no claim of a physical 3+1D reconstruction here.
+### Which [encounter tests](../REQUIREMENTS.md#one-encounter) does Reply meet?
+
+| Test | What the records decide |
+|---|---|
+| X1 · Phase | Observer 12 classified 143 of 192 controlled signals correctly. A measured sign at 11 suffices to relay the information. The quiet counts differed and a direct phase-erasure experiment remains open. |
+| X2 · Current | Observer 16 saw a unit transfer in the selected exchange. The reversed cut, neutral comparison and full gauge response remain open. |
+| X3 · Energy | The priority has a work identity. No independent record pays the reset cost or measures recoil. |
+| X4 · Clock | Observer 11 recovered the sign in the return order. A third reunion predicted on independently calibrated clocks remains open. |
+| X5 · Gravity | The unchanged currents and closing meters miss an entropy variation in this sample. A measured volume and independent area response to the same source remain open. |
+| X6 · Memory | The three prices passed on six reserved starts. A constant price failed on four. The [allowed intervals](crossing/audit.json) leave multiple choices within this class. |
+
+These comparisons use different preparations. They supply no single
+encounter establishing a physical 3+1D reconstruction.
 
 From the repository root with its Python requirements, run the readers on sealed deliveries. For fresh reproduction use Node and a sibling Collider checkout containing the commit in the receipt. These commands compare every regenerated array and receipt when the originals exist. Exact regeneration uses the recorded numerical environment.
 

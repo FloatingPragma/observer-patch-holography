@@ -1,0 +1,187 @@
+{
+ "sha256": "01abe05f629d39c18fc197cb9eb3164e24dbaf84cf4e7253ca7c1964c40d5568",
+ "cases": {
+  "2010001": {
+   "common": 8,
+   "order": 2,
+   "gain": 3,
+   "read_mask": 3,
+   "edges": [
+    {
+     "edge": [
+      9,
+      19
+     ],
+     "gain": -1,
+     "meter": -1.0
+    }
+   ],
+   "reply": {
+    "writes": 10,
+    "lists": 180,
+    "ternary_bad": 0,
+    "constant_bad": 14
+   },
+   "thread": {
+    "writes": 8,
+    "lists": 140,
+    "ternary_bad": 9,
+    "constant_bad": 0
+   }
+  },
+  "2010002": {
+   "common": 5,
+   "order": 2,
+   "gain": 2,
+   "read_mask": 3,
+   "edges": [
+    {
+     "edge": [
+      13,
+      14
+     ],
+     "gain": -1,
+     "meter": -1.0000000000000002
+    },
+    {
+     "edge": [
+      13,
+      18
+     ],
+     "gain": 1,
+     "meter": 0.9999999999999998
+    }
+   ],
+   "reply": {
+    "writes": 5,
+    "lists": 80,
+    "ternary_bad": 0,
+    "constant_bad": 5
+   },
+   "thread": {
+    "writes": 8,
+    "lists": 140,
+    "ternary_bad": 10,
+    "constant_bad": 0
+   }
+  },
+  "2010003": {
+   "common": 1,
+   "order": null,
+   "gain": null,
+   "read_mask": null,
+   "edges": [],
+   "reply": {
+    "writes": 1,
+    "lists": 0,
+    "ternary_bad": 0,
+    "constant_bad": 0
+   },
+   "thread": {
+    "writes": 1,
+    "lists": 0,
+    "ternary_bad": 0,
+    "constant_bad": 0
+   }
+  },
+  "2010004": {
+   "common": 25,
+   "order": 4,
+   "gain": 4,
+   "read_mask": 4,
+   "edges": [
+    {
+     "edge": [
+      1,
+      2
+     ],
+     "gain": -1,
+     "meter": -1.0
+    },
+    {
+     "edge": [
+      2,
+      9
+     ],
+     "gain": -1,
+     "meter": -0.9999999999999998
+    },
+    {
+     "edge": [
+      9,
+      18
+     ],
+     "gain": -1,
+     "meter": -1.0000000000000004
+    }
+   ],
+   "reply": {
+    "writes": 25,
+    "lists": 480,
+    "ternary_bad": 0,
+    "constant_bad": 19
+   },
+   "thread": {
+    "writes": 31,
+    "lists": 600,
+    "ternary_bad": 14,
+    "constant_bad": 0
+   }
+  },
+  "2010005": {
+   "common": 2,
+   "order": 2,
+   "gain": 2,
+   "read_mask": null,
+   "edges": [
+    {
+     "edge": [
+      5,
+      19
+     ],
+     "gain": 1,
+     "meter": 1.0000000000000002
+    },
+    {
+     "edge": [
+      5,
+      15
+     ],
+     "gain": -1,
+     "meter": -1.0
+    }
+   ],
+   "reply": {
+    "writes": 3,
+    "lists": 40,
+    "ternary_bad": 0,
+    "constant_bad": 4
+   },
+   "thread": {
+    "writes": 2,
+    "lists": 20,
+    "ternary_bad": 1,
+    "constant_bad": 0
+   }
+  },
+  "2010006": {
+   "common": 2,
+   "order": null,
+   "gain": null,
+   "read_mask": null,
+   "edges": [],
+   "reply": {
+    "writes": 2,
+    "lists": 20,
+    "ternary_bad": 0,
+    "constant_bad": 0
+   },
+   "thread": {
+    "writes": 2,
+    "lists": 20,
+    "ternary_bad": 0,
+    "constant_bad": 0
+   }
+  }
+ }
+}
