@@ -87,8 +87,8 @@ the size of the sphere sets the cosmological constant with nothing to tune.
   admitted step and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** The Unison family of repair laws is our leading
   candidate family. Its reference law, Unison Spindle, settles spheres by its
-  own repair, its observers agree on one history, and the field they read from
-  their records follows the units that move. Its control, Unison Loom, differs
+  own repair, its observers agree on a common causal order, and their
+  measured field follows the units that move. Its control, Unison Loom, differs
   in one place: how a cell's private quantum hand turns between writes. A
   three-dimensional reconstruction with gravity is shown only conditionally,
   and holographic decoding into three dimensions is work in progress.
@@ -376,22 +376,31 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-[**Unison Spindle**](model/candidate_laws/unison_spindle/README.md) is our reference
-repair law. On 16 settled spheres, observers can use an
-[effective 2+1D continuum field](model/candidate_laws/unison_spindle/CENTRED.md)
-to predict readings in the two lowest angular bands. The same records admit a
-[conditional local 3+1D description with gravity](model/candidate_laws/unison_spindle/wall_balance/README.md)
-if we supply a scalar source and Einstein’s equation.
+Our reference repair law is [**Unison Spindle**](model/candidate_laws/unison_spindle/README.md).
+Its observers agree on a **consensus causal set**. They can trace which earlier
+records each journal entry used. This order
+[embeds in curved 3+1D spacetimes](model/candidate_laws/unison_spindle/CENTRED.md#the-same-clocks-and-order-allow-different-tidal-responses)
+with different tidal forces. Constructing the spacetime whose gravity follows
+from the observers’ measurements remains open.
 
-We have tested [several laws](model/candidate_laws/README.md#laws-and-data).
-[Loom](model/candidate_laws/unison_loom/RELATIVITY.md), for example, reproduces
-similar field behaviour. Spindle’s fit fails on the next band. The origin of
-gravity and the measured particle spectrum remain open. No candidate has
-established the full OPH chain and
-met all [31 OpenWave criteria](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md).
+On 16 settled spheres, an [effective 2+1D continuum field](model/candidate_laws/unison_spindle/CENTRED.md)
+predicts readings in the two lowest angular bands. A
+[local 3+1D description with gravity](model/candidate_laws/unison_spindle/wall_balance/README.md) is
+possible given a scalar source and Einstein’s equation.
+
+This connects two questions. How much geometry can we recover from the order
+of events, as in [causal set theory](https://arxiv.org/abs/1903.11544)?
+Can a surface description encode gravity in an extra dimension, as
+[holography](https://arxiv.org/abs/hep-th/0203101) suggests and
+[AdS/CFT](https://arxiv.org/abs/hep-th/9711200) illustrates?
+
+[Other candidates](model/candidate_laws/README.md#laws-and-data), including
+[Loom](model/candidate_laws/unison_loom/RELATIVITY.md), show similar field
+behaviour. None has established the full OPH chain and met all
+[31 OpenWave criteria](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md).
 
 **Anyone can [join the search](model/candidate_laws/README.md#how-we-search).**
-We welcome pull requests with new laws and experiments that challenge our assumptions.
+We welcome pull requests with new laws and tests of our assumptions.
 
 ### The chain on the reference law
 
