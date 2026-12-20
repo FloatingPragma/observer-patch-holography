@@ -1,0 +1,224 @@
+{
+  "receipt": "766039aad34fc01645a4dd9e77aec84f35dca972353e2e2f9e1a52924ccb2f11",
+  "writes": 261,
+  "timing": {
+    "passed": 261,
+    "max_time": 0.8211527889988013,
+    "where": [
+      "(21, 0, 0, 0)",
+      3
+    ]
+  },
+  "destinations": [
+    5,
+    21,
+    33,
+    69
+  ],
+  "first_loop_equal": 32,
+  "panels": {
+    "endpoints": {
+      "distinct_joint": 5,
+      "inside_sizes": [
+        24,
+        8,
+        8
+      ],
+      "multiplicities": [
+        3,
+        1,
+        1
+      ],
+      "saturated": true,
+      "slopes": [
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.5493061443340549,
+          "residual": -1.1102230246251565e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.5493061443340549,
+          "residual": -1.1102230246251565e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.5493061443340549,
+          "residual": -1.1102230246251565e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.5493061443340549,
+          "residual": -1.1102230246251565e-16
+        }
+      ],
+      "mean_entropy_slope": 0.5493061443340548
+    },
+    "with_position": {
+      "distinct_joint": 17,
+      "inside_sizes": [
+        24,
+        8,
+        8
+      ],
+      "multiplicities": [
+        9,
+        4,
+        4
+      ],
+      "saturated": false,
+      "slopes": [
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.4054651081081645,
+          "residual": 0.14384103622589028
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.4054651081081645,
+          "residual": 0.14384103622589028
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.4054651081081645,
+          "residual": 0.14384103622589028
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.4054651081081645,
+          "residual": 0.14384103622589028
+        }
+      ],
+      "mean_entropy_slope": 0.5493061443340548
+    },
+    "with_offers": {
+      "distinct_joint": 40,
+      "inside_sizes": [
+        24,
+        8,
+        8
+      ],
+      "multiplicities": [
+        24,
+        8,
+        8
+      ],
+      "saturated": true,
+      "slopes": [
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.549306144334055,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.549306144334055,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.549306144334055,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.5493061443340548,
+          "capacity": -0.549306144334055,
+          "residual": -2.220446049250313e-16
+        }
+      ],
+      "mean_entropy_slope": 0.5493061443340548
+    },
+    "local_offer": {
+      "distinct_joint": 40,
+      "inside_sizes": [
+        12,
+        12,
+        8,
+        8
+      ],
+      "multiplicities": [
+        12,
+        12,
+        8,
+        8
+      ],
+      "saturated": true,
+      "slopes": [
+        {
+          "entropy": 0.20273255405408208,
+          "capacity": -0.2027325540540823,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.20273255405408208,
+          "capacity": -0.2027325540540823,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.20273255405408208,
+          "capacity": -0.2027325540540823,
+          "residual": -2.220446049250313e-16
+        },
+        {
+          "entropy": 0.20273255405408208,
+          "capacity": -0.2027325540540823,
+          "residual": -2.220446049250313e-16
+        }
+      ],
+      "mean_entropy_slope": 0.20273255405408208
+    },
+    "local_write": {
+      "distinct_joint": 40,
+      "inside_sizes": [
+        8,
+        8,
+        6,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "multiplicities": [
+        8,
+        8,
+        6,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "saturated": true,
+      "slopes": [
+        {
+          "entropy": 0.6931471805599453,
+          "capacity": -0.6931471805599452,
+          "residual": 1.1102230246251565e-16
+        },
+        {
+          "entropy": -0.2746530721670274,
+          "capacity": 0.2746530721670274,
+          "residual": 0.0
+        },
+        {
+          "entropy": -0.44793986730701374,
+          "capacity": 0.44793986730701374,
+          "residual": 0.0
+        },
+        {
+          "entropy": -0.44793986730701374,
+          "capacity": 0.44793986730701374,
+          "residual": 0.0
+        }
+      ],
+      "mean_entropy_slope": -0.1193464065552774
+    }
+  }
+}

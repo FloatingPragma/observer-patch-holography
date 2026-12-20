@@ -6,6 +6,10 @@ stationary surface.** The distinguishing information would have
 to come from a different measurement. In particular, even perfect
 light times leave a [specific ambiguity in gravity](CLOCKS.md).
 
+The [returning clock](../reciprocal/RETURN.md) extends the comparison
+to six more ordinary histories. The [entropy test](../reciprocal/STATIONARITY.md)
+uses the first encounter on one of those openings.
+
 ## 2a · Start with a single history
 
 [Six fresh unaltered spheres](SINGLE.md) give 75 active writes

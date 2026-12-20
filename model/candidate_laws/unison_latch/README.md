@@ -5,6 +5,13 @@ correlation.** The same comparison powers a port turn and a closing
 reading. Neither a clock rate nor the energy of the whole field follows
 from that impulse. Spindle remains the reference.
 
+* [Which entropy can source gravity?](light/reciprocal/DEDUCTIONS.md)
+  On one first contact at home 8, alternative readings carry the
+  same information about the preparation and have different entropy
+  slopes. A [curved interior](light/reciprocal/CONTRACTION.md)
+  can accommodate contraction or none with the same timings.
+  The [two clocks](light/reciprocal/README.md) constrain when
+  the free turn can occur.
 * [What observer 8 can infer](light/windows/README.md). On six
   ordinary settlements earlier transfers improve predictions of
   hidden loop readings. An expanding interior and a stationary

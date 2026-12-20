@@ -1,0 +1,141 @@
+{
+  "receipt": "7fcd76f454259351ae882fd93028b1332db5dbcd58874d2cd16caa2c7e15047b",
+  "cases": 88,
+  "writes": 440,
+  "receivers": 7040,
+  "distinct": 15,
+  "measured": [
+    [
+      [
+        0.2499997615814209,
+        0.25
+      ],
+      [
+        0.25,
+        0.2500002384185791
+      ]
+    ],
+    [
+      [
+        0.2501049041748047,
+        0.2501051425933838
+      ],
+      [
+        0.25011420249938965,
+        0.25011444091796875
+      ]
+    ],
+    [
+      [
+        0.25338268280029297,
+        0.25338292121887207
+      ],
+      [
+        0.253690242767334,
+        0.2536904811859131
+      ]
+    ],
+    [
+      [
+        0.25521349906921387,
+        0.25521373748779297
+      ],
+      [
+        0.2537233829498291,
+        0.2537236213684082
+      ]
+    ]
+  ],
+  "forecast": [
+    [
+      0.24999999858832223,
+      0.2500000003705077
+    ],
+    [
+      0.2501051305403648,
+      0.25011421184289045
+    ],
+    [
+      0.25338285158852375,
+      0.25369046336757034
+    ],
+    [
+      0.2552135660527166,
+      0.2537236020452755
+    ]
+  ],
+  "upper_on_short_arm": [
+    3.454717955359803e-06,
+    6.835237864599718e-06
+  ],
+  "geometry": {
+    "seed": 202612922,
+    "homes": [
+      24,
+      62
+    ],
+    "site": 27,
+    "theta": 0.3549587864519705,
+    "eps": 1e-05,
+    "curved": {
+      "distance": 0.3531652639947347,
+      "min_loss_at_b1": 0.0017338044791591622,
+      "necessary_peak_lapse_at_b1": 1.0017208208779262,
+      "max_static_a_over_T": 0.012662980283112982,
+      "max_static_b": 0.07597788169867789,
+      "max_static_loop_speed_at_step": 0.007977677578361179,
+      "min_rms_T_over_a": 78.97035118451332,
+      "min_peak_T_over_a_if_Q6": 1040.2826874955076,
+      "first_site_to_home": 0.1786494498334864,
+      "post_kick_min_peak_T_over_a": 17864.94498334864,
+      "first_site_max_a_over_T": 5.597526334013703e-05,
+      "first_site_max_loop_speed_at_step": 3.5264415904286325e-05,
+      "via_remaining_sites_min": 0.7486680507738726,
+      "via_remaining_sites_max_a_over_T": 1.3357050755122542e-05
+    },
+    "flat_chord": {
+      "distance": 0.35133275725153046,
+      "min_loss_at_b1": 0.0017158429796482189,
+      "necessary_peak_lapse_at_b1": 1.0017029210011148,
+      "max_static_a_over_T": 0.012729028769281477,
+      "max_static_b": 0.07637417261568887,
+      "max_static_loop_speed_at_step": 0.00801928812464733,
+      "min_rms_T_over_a": 78.56058919540392,
+      "min_peak_T_over_a_if_Q6": 1029.5057877889326,
+      "first_site_to_home": 0.17841197338454187,
+      "post_kick_min_peak_T_over_a": 17841.197338454185,
+      "first_site_max_a_over_T": 5.604976958831411e-05,
+      "first_site_max_loop_speed_at_step": 3.5311354840637885e-05,
+      "via_remaining_sites_min": 0.7465032497167802,
+      "via_remaining_sites_max_a_over_T": 1.3395785146000054e-05
+    },
+    "surface": {
+      "distance": 0.35318399251971094,
+      "min_loss_at_b1": 0.0017339885327292137,
+      "necessary_peak_lapse_at_b1": 1.0017210042967188,
+      "max_static_a_over_T": 0.012662308794745647,
+      "max_static_b": 0.07597385276847388,
+      "max_static_loop_speed_at_step": 0.007977254540689758,
+      "min_rms_T_over_a": 78.97453902047944,
+      "min_peak_T_over_a_if_Q6": 1040.3931196375177,
+      "first_site_to_home": 0.17865185123444138,
+      "post_kick_min_peak_T_over_a": 17865.18512344414,
+      "first_site_max_a_over_T": 5.597451093231191e-05,
+      "first_site_max_loop_speed_at_step": 3.5263941887356505e-05,
+      "via_remaining_sites_min": 0.7486900517011139,
+      "via_remaining_sites_max_a_over_T": 1.3356658246352901e-05
+    },
+    "curved_mean_G_times_T_squared_min": 18708.949098616093,
+    "curved_peak_if_Q_at_most": 1038.19851942021,
+    "curved_mean_G_first_site_min": 27902.68497738426,
+    "checked_bins_per_mask": 5040,
+    "serial_example": {
+      "slots": 121,
+      "max_arc": 0.3247343906975757,
+      "max_leg_speed": 0.0003929286127440666,
+      "pre_kick_proper_time_lower": 0.99999999,
+      "a_over_T": 1e-13,
+      "loop_speed": 6.3e-14
+    }
+  }
+}
