@@ -17,7 +17,7 @@
 | [Finite quantum memory](REQUIREMENTS.md#quantum-measurement-and-memory) | The stated memory suffices to predict future comparisons, with all additional storage and precision accounted for. |
 | [Shared causal set agreed by observers](REQUIREMENTS.md#repair-and-agreed-records) | Observers can match events and combine their witnessed dependencies into a consistent partial order. Elapsed time requires a clock. |
 
-These are working criteria. A direct 3+1D reconstruction is sufficient if it predicts the observations. Holography is optional. Our targets include the measured particle spectrum, gravity, laboratory and sky observations and the 31 OpenWave readings. **No candidate has met all these targets.**
+These are working criteria. A direct 3+1D reconstruction is sufficient if it predicts the observations. Holography is optional. Our targets include the measured particle spectrum, gravity, laboratory and sky observations and the [31 OpenWave readings](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md). **No candidate has met all these targets.**
 
 [Join the search](#how-we-search) · [Current laws](#current-laws) · [What we have learned](#what-we-have-learned)
 
@@ -74,11 +74,17 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 * **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
 * **The missing comparison is physical.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
 
+### From consensus to spacetime
+
+Spindle’s consensus causal set records which earlier journal entries each observer read. As in [causal set theory](https://arxiv.org/abs/1903.11544), we ask how much geometry that order determines. It [embeds in curved 3+1D spacetimes](unison_spindle/CENTRED.md#the-same-clocks-and-order-allow-different-tidal-responses) that predict opposite tidal accelerations. Finding the geometry whose gravity follows from the measured source remains open.
+
+[Holography](https://arxiv.org/abs/hep-th/0203101) and [AdS/CFT](https://arxiv.org/abs/hep-th/9711200) motivate a second question. Can measurements on a surface predict gravity in an extra dimension? On 16 settled Spindle spheres, an [effective 2+1D field](unison_spindle/CENTRED.md) predicts the two lowest angular bands and fails on the next. [Loom](unison_loom/RELATIVITY.md) shows similar behaviour. A [local 3+1D description with gravity](unison_spindle/wall_balance/README.md) assumes a scalar source and Einstein’s equation. [The full chain and its open premises](unison_spindle/CHAIN.md)
+
 ## How we search
 
 Start with a measurement. Suppose two neighbours share three units. One keeps the spare. Can a third observer predict which neighbour it will encounter carrying that unit, using only what it has recorded so far?
 
-1. **Work backwards from the prediction.** Name the observer, its clock and the reading to withhold. Find the first premise in the [theorem chain](../../README.md#the-chain-on-the-reference-law) that the law still needs to establish.
+1. **Work backwards from the prediction.** Name the observer, its clock and the reading to withhold. Find the first premise in the [theorem chain](unison_spindle/CHAIN.md) that the law still needs to establish.
 2. **Describe one repair law in two parts.** The interaction says what neighbours compare and exchange. The [memory rule](REQUIREMENTS.md#what-the-memory-rule-must-specify) says what each can read, keep, share or reset, and how that changes later encounters. One operation can do both.
 3. **Try the smallest decisive test.** Start with a finite proof or a complete 20-home sphere. Run the proposed rule through settlement. Use only reports available to the observer by the prediction time. At seal, compare with the withheld reading and with another home’s account of the event.
 4. **Try to prove yourself wrong.** Change one rule or remove one memory. Check whether a simpler account predicts the same observations. Keep the failures and state which assumptions the experiment could distinguish. A counterexample to one of our criteria is valuable too.

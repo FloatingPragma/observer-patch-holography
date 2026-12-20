@@ -127,7 +127,7 @@ Choosing the five-level hand, its detector, the axis and the ring-of-five rates 
 
 ### What observers record, and how it joins the theorems
 
-Each row pairs a theorem of OPH with what the records of Spindle show for its premise. The [README](../../README.md#the-chain-on-the-reference-law) gives the theorems and their papers. Labels: **1** substrate, **2a** observer measurements, **2b** shared order and geometry.
+Each row pairs a theorem of OPH with what the records of Spindle show for its premise. The [reference chain](unison_spindle/CHAIN.md) links each step to its evidence. Labels: **1** substrate, **2a** observer measurements, **2b** shared order and geometry.
 
 | Step | What Spindle's records show | Standing |
 | --- | --- | --- |

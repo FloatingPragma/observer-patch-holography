@@ -2,7 +2,7 @@
 
 **Start with one moving excitation and one encounter.** Can an observer infer what the encounter transferred from earlier measurements, then predict an independent reading at a second body? Use that same transfer in the clock, field, energy and entropy accounts. A law that explains those readings with fewer independent rules deserves the next test.
 
-[Candidate index](README.md) · [Three premises](../../docs/BASIS.md#the-three-premises) · [Proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) · [Reference evidence](../../README.md#the-chain-on-the-reference-law) · [Observable definitions](../../docs/INTERPRETATION_AND_TERMS.md)
+[Candidate index](README.md) · [Three premises](../../docs/BASIS.md#the-three-premises) · [Proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) · [Reference evidence](unison_spindle/CHAIN.md) · [Observable definitions](../../docs/INTERPRETATION_AND_TERMS.md)
 
 These are working hypotheses for the search. Propose corrections with an observer comparison or a proof. The [runner](../executable_model/RUN.md) exports records. No row awards a grade. Each row gives the smallest experiment or finite calculation to try first. Sizes are working choices. A proof of minimal size would need a specified class of alternatives.
 
@@ -245,7 +245,7 @@ These are separate tests for claims beyond the encounter. A finite identity can 
 
 ## Coverage and evidence
 
-The [reference chain](../../README.md#the-chain-on-the-reference-law) concerns Spindle. [Unison's premise account](unison/PREMISES.md) and the candidate [scorecards](cadence/SCORECARD.md) have different scopes. This checklist separates the tests that can be shared. In particular, a new dependence on a previous hand sign changes the inputs to the next priority. Recheck locality, conditional probabilities, confluence and the clock assumptions before carrying over earlier arguments.
+The [reference chain](unison_spindle/CHAIN.md) concerns Spindle. [Unison's premise account](unison/PREMISES.md) and the candidate [scorecards](cadence/SCORECARD.md) have different scopes. This checklist separates the tests that can be shared. In particular, a new dependence on a previous hand sign changes the inputs to the next priority. Recheck locality, conditional probabilities, confluence and the clock assumptions before carrying over earlier arguments.
 
 | Finite question | Where to start |
 |---|---|

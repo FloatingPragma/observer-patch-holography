@@ -251,7 +251,7 @@ One split more or fewer changes the cosmological constant by a factor of four.
 ## Open premises
 
 Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
-uses one says so where it is stated. The [chain on the reference law](../README.md#the-chain-on-the-reference-law)
+uses one says so where it is stated. The [chain on the reference law](../model/candidate_laws/unison_spindle/CHAIN.md)
 says which of them its records support. The final law, the
 one that discharges all premises, has not been found.
 
