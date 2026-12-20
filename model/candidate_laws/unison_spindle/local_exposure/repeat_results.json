@@ -1,0 +1,170 @@
+{
+  "plan": "07a34b49481ae06a2b8f06ae5e61510b0ed99a8da9adba77d3dd4042ded0b906",
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "receivers": [0, 319],
+  "manifests": "ede2132ddcbe8205ec2b59799e8ce4a93e8edad5ee62636444fc44d65c8a8654",
+  "homes": [0, 4, 8, 12, 18, 21, 24, 34, 37, 40, 50, 53, 56, 69, 82, 85, 88, 98, 101, 104, 114, 117, 120, 130, 133, 136, 146, 149, 152, 160, 165, 169, 178, 181, 187, 194, 197, 203, 210, 213, 219, 229, 233, 255, 271, 287, 303, 319],
+  "passes": [25, 35, 68, 53, 208, 85, 129, 282, 17, 63, 43, 94, 66, 28, 151, 232, 29, 55, 24, 75, 49, 11, 101, 119, 71, 44, 144, 62, 70, 118, 39, 25, 84, 94, 220, 59, 61, 48, 15, 127, 18, 42, 66, 26, 56, 228, 291, 166, 52, 39, 204, 64, 24, 643, 71, 60, 64, 36, 42, 353, 32, 125, 150, 31, 31, 57, 65, 30, 59, 114, 74, 66, 79, 41, 13, 45, 42, 106, 40, 31, 36, 32, 25, 55, 15, 67, 52, 55, 83, 17, 141, 26, 27, 140, 38, 164],
+  "4-16": {
+    "starts": 89,
+    "first": {
+      "own-close": {
+        "home": {"cover": [[0.0, 0.7574615478515625]], "decision": "later", "log_equal": 20.681162528547176},
+        "preparation": {"cover": [[0.0, 0.710357666015625]], "decision": "later", "log_equal": 24.227693444371454},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 3.65899456237514},
+        "all": {"cover": [[0.0, 0.710693359375]], "decision": "later", "log_equal": 24.11706419217762}
+      },
+      "own-open": {
+        "home": {"cover": [[0.0, 0.83074951171875]], "decision": "later", "log_equal": 16.503324477362565},
+        "preparation": {"cover": [[0.0, 0.799774169921875]], "decision": "later", "log_equal": 18.144301198393425},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 2.1798575011784047},
+        "all": {"cover": [[0.0, 0.754150390625]], "decision": "later", "log_equal": 20.909142075760542}
+      },
+      "bisector-close": {
+        "home": {"cover": [[0.0, 0.88494873046875]], "decision": "later", "log_equal": 13.253176581223912},
+        "preparation": {"cover": [[0.0, 0.8650970458984375]], "decision": "later", "log_equal": 14.297780963769856},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.8717565250968997},
+        "all": {"cover": [[0.0, 0.8583984375]], "decision": "later", "log_equal": 14.488000808907298}
+      },
+      "bisector-open": {
+        "home": {"cover": [[0.0, 0.8665618896484375]], "decision": "later", "log_equal": 13.929602881227154},
+        "preparation": {"cover": [[0.0, 0.8260345458984375]], "decision": "later", "log_equal": 15.529296551914406},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 2.336328036157492},
+        "all": {"cover": [[0.0, 0.78289794921875]], "decision": "later", "log_equal": 17.603961363596973}
+      }
+    },
+    "last": {
+      "own-close": {
+        "home": {"cover": [[1.2084601058435211, null]], "decision": "earlier", "log_equal": 16.84956723100075},
+        "preparation": {"cover": [[1.1628724027183845, null]], "decision": "earlier", "log_equal": 15.00773295222477},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 3.3162762670262884},
+        "all": {"cover": [[1.2545176110260337, null]], "decision": "earlier", "log_equal": 18.577935747840765}
+      },
+      "own-open": {
+        "home": {"cover": [[1.2342461109646314, null]], "decision": "earlier", "log_equal": 17.363033869574377},
+        "preparation": {"cover": [[1.1753017341869765, null]], "decision": "earlier", "log_equal": 15.443296477696485},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.4862674448777566},
+        "all": {"cover": [[1.257912819823797, null]], "decision": "earlier", "log_equal": 18.273937509392624}
+      },
+      "bisector-close": {
+        "home": {"cover": [[1.0880956334052798, null]], "decision": "earlier", "log_equal": 12.025961926382326},
+        "preparation": {"cover": [[0.9381561279296875, null]], "decision": "unresolved", "log_equal": 8.423303805549402},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 3.182259782979181},
+        "all": {"cover": [[1.093542466210579, null]], "decision": "earlier", "log_equal": 12.179271310744845}
+      },
+      "bisector-open": {
+        "home": {"cover": [[1.1214812533155365, null]], "decision": "earlier", "log_equal": 12.651619875486254},
+        "preparation": {"cover": [[1.0789950278244262, null]], "decision": "earlier", "log_equal": 11.478184063650374},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.9587254100687872},
+        "all": {"cover": [[1.1697217413033, null]], "decision": "earlier", "log_equal": 14.10210849896841}
+      }
+    },
+    "equal": {
+      "own-close": {
+        "home": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7353783788779698},
+        "preparation": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7832760090630302},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.0918561741994235},
+        "all": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.745014558398132}
+      },
+      "own-open": {
+        "home": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7699237699614896},
+        "preparation": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.713797722071285},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.10000993404014},
+        "all": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7631109140311514}
+      },
+      "bisector-close": {
+        "home": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7243785449711067},
+        "preparation": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7221983216825216},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.1211432400543202},
+        "all": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.7206810170963958}
+      },
+      "bisector-open": {
+        "home": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.70545314295989},
+        "preparation": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.6345157711468734},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.0819125124204216},
+        "all": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.6951354551070215}
+      }
+    }
+  },
+  "2-8": {
+    "starts": 95,
+    "first": {
+      "own-close": {
+        "home": {"cover": [[0.0, 0.7909393310546875]], "decision": "later", "log_equal": 17.608339952051676},
+        "preparation": {"cover": [[0.0, 0.734039306640625]], "decision": "later", "log_equal": 20.455392824223665},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.8625291329147133},
+        "all": {"cover": [[0.0, 0.730621337890625]], "decision": "later", "log_equal": 21.67442760565025}
+      },
+      "own-open": {
+        "home": {"cover": [[0.0, 0.8215179443359375]], "decision": "later", "log_equal": 16.250508606239745},
+        "preparation": {"cover": [[0.0, 0.859344482421875]], "decision": "later", "log_equal": 14.46224589856961},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 3.32252049929523},
+        "all": {"cover": [[0.0, 0.76318359375]], "decision": "later", "log_equal": 19.62289379400039}
+      },
+      "bisector-close": {
+        "home": {"cover": [[0.0, 0.891082763671875]], "decision": "later", "log_equal": 12.398254700419518},
+        "preparation": {"cover": [[0.0, 0.8360595703125]], "decision": "later", "log_equal": 14.351653814636308},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.7715964427738973},
+        "all": {"cover": [[0.0, 0.8039398193359375]], "decision": "later", "log_equal": 16.531894296021214}
+      },
+      "bisector-open": {
+        "home": {"cover": [[0.0, 0.907806396484375]], "decision": "later", "log_equal": 11.999368865927234},
+        "preparation": {"cover": [[0.0, 0.8703460693359375]], "decision": "later", "log_equal": 13.201552000502275},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 1.8763230715129806},
+        "all": {"cover": [[0.0, 0.8343505859375]], "decision": "later", "log_equal": 14.964756959032847}
+      }
+    },
+    "last": {
+      "own-close": {
+        "home": {"cover": [[1.041576605212969, null]], "decision": "earlier", "log_equal": 10.360311835634366},
+        "preparation": {"cover": [[0.7896881103515625, null]], "decision": "unresolved", "log_equal": 6.108615704731625},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 2.2245313392708432},
+        "all": {"cover": [[1.1995899838922244, null]], "decision": "earlier", "log_equal": 14.550436484845676}
+      },
+      "own-open": {
+        "home": {"cover": [[1.1558785142333063, null]], "decision": "earlier", "log_equal": 13.27661859270071},
+        "preparation": {"cover": [[1.084691901554147, null]], "decision": "earlier", "log_equal": 11.391208587894454},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -0.38342688993522867},
+        "all": {"cover": [[1.2389594676346039, null]], "decision": "earlier", "log_equal": 15.589572890590087}
+      },
+      "bisector-close": {
+        "home": {"cover": [[1.068754076973255, null]], "decision": "earlier", "log_equal": 10.768102951785409},
+        "preparation": {"cover": [[0.5298614501953125, null]], "decision": "unresolved", "log_equal": 4.499136500277012},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": 0.7627756562349575},
+        "all": {"cover": [[1.2062802554804986, null]], "decision": "earlier", "log_equal": 13.86799492190697}
+      },
+      "bisector-open": {
+        "home": {"cover": [[0.97100830078125, null]], "decision": "unresolved", "log_equal": 8.776318225138972},
+        "preparation": {"cover": [[1.004244625262416, null]], "decision": "earlier", "log_equal": 9.31191060986242},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.2027327623505082},
+        "all": {"cover": [[1.07218113997775, null]], "decision": "earlier", "log_equal": 10.988682931756482}
+      }
+    },
+    "equal": {
+      "own-close": {
+        "home": {"cover": [[0.3962860107421875, 2.2101713206529072]], "decision": "unresolved", "log_equal": -0.9335770277641604},
+        "preparation": {"cover": [[0.34478759765625, 2.1506251435697172]], "decision": "unresolved", "log_equal": -0.8696103749068116},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.296822125562965},
+        "all": {"cover": [[0.3872833251953125, 2.1103203992915796]], "decision": "unresolved", "log_equal": -0.9003396534202999}
+      },
+      "own-open": {
+        "home": {"cover": [[0.3409423828125, 2.1290364498733028]], "decision": "unresolved", "log_equal": -0.8476549131954272},
+        "preparation": {"cover": [[0.3257598876953125, 2.347950702206936]], "decision": "unresolved", "log_equal": -0.8995228536821562},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.1343662115795383},
+        "all": {"cover": [[0.3531341552734375, 2.106521809006461]], "decision": "unresolved", "log_equal": -0.8530864603681887}
+      },
+      "bisector-close": {
+        "home": {"cover": [[0.2661590576171875, 2.1927194860813706]], "decision": "unresolved", "log_equal": -0.6993812674007058},
+        "preparation": {"cover": [[0.2198028564453125, 2.28197360632334]], "decision": "unresolved", "log_equal": -0.6464738210004057},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.290070134627965},
+        "all": {"cover": [[0.253753662109375, 2.046848647635705]], "decision": "unresolved", "log_equal": -0.569976822790462}
+      },
+      "bisector-open": {
+        "home": {"cover": [[0.3141937255859375, 2.8153621445141335]], "decision": "unresolved", "log_equal": -0.8909324171430106},
+        "preparation": {"cover": [[0.3141326904296875, 3.454717975751186]], "decision": "unresolved", "log_equal": -0.8839684794464806},
+        "pair": {"cover": [[0.0, null]], "decision": "unresolved", "log_equal": -1.0692301736243395},
+        "all": {"cover": [[0.34051513671875, 2.8131868131868134]], "decision": "unresolved", "log_equal": -0.8814091622587443}
+      }
+    }
+  }
+}
