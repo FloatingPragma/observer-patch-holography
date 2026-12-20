@@ -241,3 +241,56 @@ A clock or material ruler strictly **inside** the interval, or an
 independent measured source tied to its metric response, could
 distinguish these interiors. Boundary arrival times and the
 agreed order alone leave the sign open.
+
+## The smallest additional clock comparison for this pair
+
+[Prediction](interior_clock.py) · [Numbers](interior_clock.json) ·
+[Quadrature and resolution checks](test_interior_clock.py)
+
+Use the wall period as the unit. The [clock-compass
+approach](https://arxiv.org/abs/1805.10673) suggests comparing
+proper intervals. Here a single stationary intermediate clock
+suffices to separate these examples if radial localization and
+subperiod timing are independently established.
+
+Have the wall observer exchange three immediate echoes with the same
+marker. The marker reports its own clock at each reflection.
+Use equal gaps $s=16$ between the three echo midpoints in wall time.
+At a fixed radial marker both radial legs cost the same constant
+$L=a(\chi_b-\chi)$, independent of $\eta$. In the equal-lapse
+reference the largest modulation occurs at $u=5/6$ since
+$(1-u)(u-1/2)^2$ peaks there at $1/54$. Select that marker by
+$L=0.506263$ using the assumed cap calibration. The entire exchange
+needs $32+2L=33.013$ periods, inside a 35-period window. A constant
+readout offset cancels. Changes of path, drift in the reply time
+or failure of immediate reflection require their own error bounds.
+
+Write $F=f+\lambda t$ at the marker, with zero at the middle
+reflection, $f=1+q/3$ for the centred window and $\lambda=\eta/972$.
+Let $T_-$ and $T_+$ be the proper durations before and after it.
+Integrating $dt/F$ gives
+
+$$
+ T_--T_+=-\lambda^{-1}\log(1-(\lambda s/f)^2).
+$$
+
+Its sign follows $\eta$ for any positive middle value $f$ and is
+zero in the static limit. A longer **second** duration predicts
+increasing volume in this family. If each of the three marker
+timestamps has absolute error at most $\epsilon$, the total error
+in the difference is at most $4\epsilon$. Wall timing errors and
+apparatus variation would add to this allowance.
+
+| Reference | Absolute difference for either nonzero perturbation | Sufficient timestamp error below | Possible whole counts in all three cases |
+|---|---:|---:|---|
+| Equal central and wall rates | 0.002634 | 0.000658 | 16 and 16 |
+| Zero wall pressure | 0.002104 | 0.000525 | 14 and 14 |
+
+The integer example sets the marker to half a tick at the middle
+reflection. With that phase the three histories give identical
+integer durations for each reference. The ordinary count therefore
+does not guarantee discrimination even with ideal echoes. These
+are conditional instrument targets for the chosen perturbations.
+The current radar records lack an independently localized interior
+clock and that fractional timing calibration. No expansion has
+been read from them.
