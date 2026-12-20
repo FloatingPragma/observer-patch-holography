@@ -6,6 +6,14 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**Can a single clock time a round trip?** [Home 1 reads an answer
+from the opposite patch](watch/ROUND.md) in two writes. The earlier
+radar interpretation needs over 2.7753 periods, even with an unknown
+common delay. [Controlled clock readings](watch/README.md) separate
+phase from rotation. A [curved interior](watch/CAP.md) fits those
+controlled times with forced motion but fails the reply test at the
+same calibration.
+
 **Can two observers compare their clocks?** On [48 fresh L0
 settlements](belt/MAIL.md) each receiver distinguished intervals
 of 95 and 97 writes at the other station in 43 cases, using its
