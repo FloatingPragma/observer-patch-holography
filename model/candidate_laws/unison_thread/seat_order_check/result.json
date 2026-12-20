@@ -1,0 +1,244 @@
+{
+ "1981001": {
+  "writes": 12,
+  "first": null,
+  "eligible": false
+ },
+ "1981002": {
+  "writes": 21,
+  "first": null,
+  "eligible": false
+ },
+ "1981003": {
+  "writes": 71,
+  "first": 24,
+  "eligible": true,
+  "n": 47,
+  "anchor": {
+   "close": 24,
+   "home": 38,
+   "sign": 1
+  },
+  "stages": {
+   "inversions": {
+    "unsigned": 37,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 37,
+     "4": 7,
+     "6": 2,
+     "158": 1
+    }
+   },
+   "forward": {
+    "unsigned": 39,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 39,
+     "4": 6,
+     "6": 1,
+     "78": 1
+    }
+   },
+   "orders": {
+    "unsigned": 40,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 40,
+     "4": 5,
+     "6": 1,
+     "18": 1
+    }
+   },
+   "bit_forward": {
+    "unsigned": 39,
+    "signed": 20,
+    "positive": 20,
+    "negative": 21,
+    "sizes": {
+     "1": 20,
+     "2": 20,
+     "4": 5,
+     "5": 1,
+     "42": 1
+    }
+   },
+   "bit_full": {
+    "unsigned": 40,
+    "signed": 21,
+    "positive": 21,
+    "negative": 22,
+    "sizes": {
+     "1": 21,
+     "2": 19,
+     "4": 5,
+     "5": 1,
+     "9": 1
+    }
+   }
+  },
+  "forced": 21,
+  "ambiguous": 26,
+  "verified": 47,
+  "response": {
+   "gain": 1.103311676210404,
+   "se": 0.37024118619551005,
+   "z": 2.9799809349891935,
+   "reverse_z": -2.9799809349891935,
+   "unit_log_vs_zero": 4.401211845495937
+  }
+ },
+ "1981004": {
+  "writes": 23,
+  "first": null,
+  "eligible": false
+ },
+ "1981005": {
+  "writes": 15,
+  "first": null,
+  "eligible": false
+ },
+ "1981006": {
+  "writes": 16,
+  "first": null,
+  "eligible": false
+ },
+ "1981007": {
+  "writes": 13,
+  "first": null,
+  "eligible": false
+ },
+ "1981008": {
+  "writes": 71,
+  "first": 18,
+  "eligible": true,
+  "n": 53,
+  "anchor": {
+   "close": 18,
+   "home": 19,
+   "sign": -1
+  },
+  "stages": {
+   "inversions": {
+    "unsigned": 36,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 36,
+     "4": 9,
+     "6": 6,
+     "8": 1,
+     "10": 1
+    }
+   },
+   "forward": {
+    "unsigned": 41,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 41,
+     "4": 8,
+     "6": 2,
+     "8": 2
+    }
+   },
+   "orders": {
+    "unsigned": 45,
+    "signed": 0,
+    "positive": 0,
+    "negative": 0,
+    "sizes": {
+     "2": 45,
+     "4": 6,
+     "6": 1,
+     "8": 1
+    }
+   },
+   "bit_forward": {
+    "unsigned": 41,
+    "signed": 21,
+    "positive": 24,
+    "negative": 22,
+    "sizes": {
+     "1": 21,
+     "2": 24,
+     "4": 4,
+     "6": 3,
+     "8": 1
+    }
+   },
+   "bit_full": {
+    "unsigned": 45,
+    "signed": 21,
+    "positive": 24,
+    "negative": 22,
+    "sizes": {
+     "1": 21,
+     "2": 28,
+     "3": 1,
+     "4": 1,
+     "6": 1,
+     "8": 1
+    }
+   }
+  },
+  "forced": 21,
+  "ambiguous": 32,
+  "verified": 53,
+  "response": {
+   "gain": 1.246146195190695,
+   "se": 0.33113558420635053,
+   "z": 3.7632506279184605,
+   "reverse_z": -3.7632506279184605,
+   "unit_log_vs_zero": 6.804750758230911
+  }
+ },
+ "1981009": {
+  "writes": 8,
+  "first": null,
+  "eligible": false
+ },
+ "1981010": {
+  "writes": 46,
+  "first": null,
+  "eligible": false
+ },
+ "1981011": {
+  "writes": 11,
+  "first": null,
+  "eligible": false
+ },
+ "1981012": {
+  "writes": 20,
+  "first": null,
+  "eligible": false
+ },
+ "1981013": {
+  "writes": 2,
+  "first": null,
+  "eligible": false
+ },
+ "1981014": {
+  "writes": 18,
+  "first": null,
+  "eligible": false
+ },
+ "1981015": {
+  "writes": 10,
+  "first": null,
+  "eligible": false
+ },
+ "1981016": {
+  "writes": 16,
+  "first": null,
+  "eligible": false
+ }
+}

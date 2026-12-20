@@ -1,5 +1,7 @@
 # Unison Thread
 
+**What can an observer infer about another home?** [An order comparison](seat_flux/README.md) at 794 recovers both signed locations at 916 of 1,034 closes from the shared appointment lists, ballots, one count and one sign. An [80-home replication](seat_order_check/README.md) tests the simpler inversion rule. [Local replies](seat_notice/README.md) and [returning clocks](seat_twin/README.md) distinguish a change at a neighbor from a calibrated physical journey.
+
 **Can a reading after a charge disappears tell the observer
 what happened to its hand while it moved?** Two fully settled
 L3 spheres give evidence in the same direction. Only the first

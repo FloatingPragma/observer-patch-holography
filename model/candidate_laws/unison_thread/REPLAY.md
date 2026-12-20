@@ -6,6 +6,8 @@
 
 ## New measurements
 
+* [Two sources from orders](seat_flux/AUDIT.md) gives the portable readings and independent checks. The [L1 repeat](seat_order_check/README.md), [local comparison](seat_notice/README.md) and [reunion test](seat_twin/README.md) include their own replay commands.
+
 * [Transported clocks and signal measurements](seat_clock/REPLAY.md)
   use the same two ordinary L3 launch histories and four
   matched executions on the second opening. They include the
