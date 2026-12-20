@@ -11,7 +11,8 @@ motion through a measured sign. They remain separate conditional
 on their shared preparation. A [six-axis Bell comparison](bell/README.md)
 gives a precise target they cannot reach with independent late
 settings and separate local readouts. The comparison requires
-operations the current receipts do not contain.
+operations outside the Relay receipts. [Unison Knot](../unison_knot/README.md)
+tests a joint sign with calibrated detectors on a selected Relay route.
 
 **Can a travelling phase redirect another excitation?** On a
 [selected encounter](latency/phase/README.md), the sign at 4
@@ -56,7 +57,10 @@ of 95 and 97 writes at the other station in 43 cases, using its
 own noisy records. A [single reversible transfer](belt/LATE_PROOF.md)
 also gives a two-way clock constraint. The [gravity comparison](belt/DELAY.md)
 still admits flat and curved interpretations. The [source test](belt/README.md)
-shows what a periodic field alone misses.
+shows what a periodic field alone misses. A [paired phase
+comparison](belt/invariant/README.md) at 11 removes an apparent
+clock shift caused by electrical transport. The measured turn per
+write admits zero change.
 
 **What do ordinary starts predict?** On [192 random L0 settlements](strings/HEAT.md)
 the measured transfers and opening comparisons predict a change
