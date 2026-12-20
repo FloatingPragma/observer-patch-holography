@@ -214,8 +214,50 @@ sequence suffices. This argument requires the conditional
 sign law used in the test. A hidden common error changing
 that law could invalidate the conclusion.
 
+The [independent check](audit.py) rotates normalized
+vectors directly, reassembles the likelihood from the
+two possible outcomes and checks all five scores for
+each sample and arm within $10^{-7}$ in log units.
+
+### How many hands must move within one turn?
+
+The [additional Level 2 test](WINDOW_PLAN.md) allows a
+different alternative on every sign. Cover slow motion
+through $|x|\le1/16$ in 32 pieces. With $y=\rho x$,
+the spectral width of the coefficient of $x$ is $\rho$.
+The interpolation bound above therefore has an extra
+factor $\rho^2$. With arbitrary $y$, centre $B$ by
+subtracting half the triplet identity. The speed of
+$|T(x)|$ is at most $1/4$ since the generator has norm
+$1/2$ and both triplet vectors have norm $1/\sqrt2$.
+Enlarge the two extreme lengths at the midpoint by
+one eighth of the width, truncate below at zero and
+square. Keep the outer interval over all pieces and
+the entire fast band starting at $2\pi$. This permits
+even randomized choices between slow and fast.
+
+For the realized readings, write $L$ for the sum of
+the log ratios and $L_0$ for the sum on just the signs
+whose true rotations satisfy the proposed alternatives.
+Conditional on the settings and fixed rotations the
+likelihood argument above gives $L_0\le\log(2000)$
+except with probability at most 0.0005. On this same
+event, the other signs must supply at least
+$L-\log(2000)$. Cover that excess with the largest
+positive contributions first. This gives a lower
+bound on how many signs fall outside the alternatives.
+Repeat after grouping **positive** contributions by
+starting address or by preparation. Each group can
+supply at most that total, even if some signs in it
+satisfy the alternatives. All three lower bounds use
+the same event for $L_0$. An address is local to its
+settlement. Counting its label only once across the
+panel gives a conservative count of distinct labels,
+without identifying homes on different spheres.
+
 [Finite algebra](Contact.lean) checks the mixing identities,
-the commutator rearrangement and two scalar inequalities.
+the commutator rearrangement, the likelihood identity,
+the Fibonacci residual below and two scalar inequalities.
 The continuous estimates, numerical implementation and
 coverage arguments are separate.
 

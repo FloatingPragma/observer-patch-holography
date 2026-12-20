@@ -10,7 +10,7 @@ import numpy as np
 
 from ...unison import observer
 from .. import trial_booking as booking
-from . import audit, bounds, local, panel, response
+from . import audit, bounds, local, panel, response, window
 
 
 def read(folder, entry, level):
@@ -78,7 +78,8 @@ def gather(root, level, workers):
         blocks, entries = zip(*pool.map(one, jobs), strict=True)
     data = np.concatenate(blocks)
     digest = sha256(b''.join(bytes.fromhex(r['manifest']) for r in entries))
-    return data, dict(receivers=[0, 20*4**level-1], runs=len(entries),
+    bookings = np.repeat(np.arange(len(entries)), [e['one'] for e in entries])
+    return data, bookings, dict(receivers=[0, 20*4**level-1], runs=len(entries),
                       writes=sum(e['writes'] for e in entries),
                       signs=sum(e['signs'] for e in entries),
                       discrepancy=max(e['discrepancy'] for e in entries),
@@ -97,12 +98,14 @@ def measure(root, workers):
                   arms=panel.ARMS, risk=bounds.RISK, one_sided=float(bounds.LIMIT),
                   two_sided=float(bounds.TWO), levels={})
     for level in panel.KEYS:
-        data, stats = gather(root, level, workers)
+        data, bookings, stats = gather(root, level, workers)
         stats['all'] = compare(data)
         if level == 2:
             charged = ((data['before'] == data['after']) & (data['after'] != 1)
                        & (data['start'] != data['end']))
             stats['moving'] = compare(data[charged])
+            stats['all']['window'] = window.measure(data, bookings)
+            stats['moving']['window'] = window.measure(data[charged], bookings[charged])
         result['levels'][level] = stats
         print('checked level', level, flush=True)
     return result

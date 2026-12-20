@@ -63,4 +63,36 @@ theorem interpolation (x y : Rat) : 4*x*y ≤ (x+y)*(x+y) := by
     have := Rat.mul_nonneg h' h'
     grind
 
+/-- Fibonacci counts for the two-frequency split. -/
+def fib (F : Type) [CommRing F] : Nat → F
+  | 0 => 0
+  | 1 => 1
+  | n+2 => fib F (n+1) + fib F n
+
+/-- Keeping the exact ratio φ² still permits arbitrarily close returns.
+This identity gives the residual in turns. The norm bound uses φ > 1. -/
+theorem residual {F : Type} [CommRing F] (φ : F) (gold : φ*φ = φ+1) (k : Nat) :
+    fib F (k+2) - φ*φ*fib F k = (1-φ)^k := by
+  have step (n : Nat) : fib F (n+1)-φ*fib F n = (1-φ)^n := by
+    induction n with
+    | zero =>
+      rw [fib, fib, Semiring.pow_zero]
+      grind
+    | succ n ih =>
+      rw [fib, Semiring.pow_succ, ← ih]
+      grind
+  rw [fib, ← step k, gold]
+  grind
+
+/-- With a positive denominator q(1-q) this is the signed excess
+of the expected likelihood ratio over one. For the nearest q the
+two differences have opposite signs or one vanishes. -/
+theorem nearest {F : Type} [CommRing F] (p q r : F) :
+    p*r*(1-q)+(1-p)*(1-r)*q-q*(1-q) = (p-q)*(r-q) := by grind
+
+/-- Both terms in the cross covariance use the same corner covariance
+entry K. Clear the electric variance denominator. -/
+theorem orthogonal {F : Type} [CommRing F] (v K : F) :
+    (1-v)*(v*K)*6 - v*(1-v)*K*6 = 0 := by grind
+
 end Spindle.JointContact

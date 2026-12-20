@@ -10,7 +10,7 @@ from scipy.linalg import expm
 from model.candidate_laws.chime import ports
 from model.candidate_laws.unison_spindle import clock
 from model.candidate_laws.unison_spindle.joint_contact import (
-    audit, bounds, field, local, panel, response, study,
+    audit, bounds, field, local, panel, response, study, window,
 )
 
 
@@ -226,3 +226,38 @@ def test_field_weak_signal_and_transfer(rows):
     np.testing.assert_allclose(measured['angle_per_gain'], [[.4/b, .6/a]])
     np.testing.assert_allclose(measured['predictions'], bounds.calibration()['spindle'])
     assert field.quotient(dict(hand, outside=True), trained) is None
+
+
+def test_activity_requires_motion_on_the_same_sign(rows):
+    model = response.Response(rows)
+    for tied in (True, False):
+        lower, upper = window.stopped(model, tied)
+        for x in np.linspace(-window.SLOW, window.SLOW, 73):
+            for y in ([clock.RHO*x] if tied else [-.4, .1, 1., 3., 12.]):
+                p = model.probability(x, y)
+                assert np.all((lower <= p+1.e-12) & (p <= upper+1.e-12))
+        # At x=0 allow the extreme interference phases on every sign.
+        if not tied:
+            t, c = abs(model.triplet(0.)), abs(model.high)
+            assert np.all(lower <= (t-c)**2+1.e-12)
+            assert np.all(upper >= (t+c)**2-1.e-12)
+    result = window.measure(rows, np.arange(len(rows)))
+    for law in panel.ARMS:
+        assert result['free'][law]['settlements'] == result['free'][law]['signs']
+
+
+def test_omissions_are_simultaneous():
+    # An adversary can spend its exceptions on positive gains, even within
+    # one address. Check every possible exception set against all bounds.
+    gains = np.array([3., 3., -2., 4., 1., 1., 4., 1.])
+    home = np.array([0, 0, 0, 1, 2, 1, 2, 2])
+    booking = np.array([0, 0, 0, 0, 1, 1, 1, 1])
+    counts = window.lower(gains, home, booking)
+    assert (counts['signs'], counts['sources'], counts['settlements']) == (2, 2, 1)
+    for omission in product([True, False], repeat=len(gains)):
+        bad = np.array(omission)
+        if gains[~bad].sum() <= window.LIMIT:
+            assert counts['signs'] <= bad.sum()
+            assert counts['sources'] <= len(set(home[bad]))
+            assert counts['settlements'] <= len(set(booking[bad]))
+    assert window.omit(window.LIMIT, np.array([window.LIMIT])) == 0
