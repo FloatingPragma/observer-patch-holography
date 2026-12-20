@@ -80,6 +80,8 @@ def rotations(turns):
 
 
 class Field:
+    width = WIDTH
+
     def __init__(self, info, name, arm, check, ends):
         self.home = info["neighbors"]
         self.order = info["ballots"]
@@ -247,14 +249,14 @@ class Field:
         return lab
 
 
-def trial(name, level, seed, arm, service=None, reverse=False):
+def trial(name, level, seed, arm, service=None, reverse=False, *, apparatus=Field):
     base, stream = {"spindle": (Spindle, 638), "loom": (loom.Loom, 637)}[name]
     store = {}
 
     class Local(Mesh):
         def __init__(self, info):
             super().__init__(info)
-            store["field"] = Field(info, name, arm, reverse, self.ends)
+            store["field"] = apparatus(info, name, arm, reverse, self.ends)
 
         def step(self, u, e, flux, gradient=None):
             m = store["field"]
@@ -284,7 +286,7 @@ def trial(name, level, seed, arm, service=None, reverse=False):
     sample[1]["lab"] = (
         np.stack(field.rows)
         if field.rows
-        else np.zeros((0, n, 4 + n + WIDTH), dtype="<i4")
+        else np.zeros((0, n, 4 + n + field.width), dtype="<i4")
     )
     versions.audit(*sample)
     return sample

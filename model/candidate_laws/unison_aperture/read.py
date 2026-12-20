@@ -18,7 +18,7 @@ from .forecast import cast, score
 from .witness import follow, rank, scalar
 
 
-def measure(edges, hits, near, marks, unit, c, dist):
+def tracks(edges, hits, near, marks, unit, c):
     rows, n = hits.shape[:2]
     book = {}
     events = {}
@@ -76,6 +76,12 @@ def measure(edges, hits, near, marks, unit, c, dist):
     ):
         if s >= 2:
             take(s, h, r, r)
+    return book, events
+
+
+def measure(edges, hits, near, marks, unit, c, dist):
+    rows = len(edges)
+    book, events = tracks(edges, hits, near, marks, unit, c)
     low = 0
     high = math.inf
     example = forecast = None
@@ -162,22 +168,22 @@ def measure(edges, hits, near, marks, unit, c, dist):
     )
 
 
-def read(info, tape, name, arm):
+def records(info, tape, width=WIDTH):
     lab = tape["lab"]
     rows, n, _ = lab.shape
     out = dict(rows=rows)
     if rows < 4:
-        return out, {}
-    near, rev, where, dist = align(info, lab, WIDTH)
+        return out, None
+    near, rev, where, dist = align(info, lab, width)
     if dist is None:
-        return out, {}
-    where = np.vstack([(lab[:, :, -WIDTH] == 0).argmax(0), where])
+        return out, None
+    where = np.vstack([(lab[:, :, -width] == 0).argmax(0), where])
     here = np.arange(n)
-    marks = lab[where, here, -WIDTH]
+    marks = lab[where, here, -width]
     unit = lab[:, :, OTHER].max(0) - lab[:, :, OPEN].max(0)
     require(np.all(np.diff(marks[1:], axis=0) == unit), "gain")
-    panel = lab[where, here, -WIDTH + 1 :] * 1.0e-6
-    edges = panel[:, :, 5:].reshape(rows, n, 3, N)
+    panel = lab[where, here, -width + 1 :] * 1.0e-6
+    edges = panel[:, :, 5 : WIDTH - 1].reshape(rows, n, 3, N)
     other = edges[:, near, rev].copy()
     other[:, :, :, [2, 3, 9, 14, 15]] *= -1
     require(np.array_equal(edges, other), "two sides")
@@ -231,6 +237,14 @@ def read(info, tape, name, arm):
         "debit",
     )
     c = Counter(born=int(births.sum()), arrivals=int(hits[2:].sum()))
+    return out, (edges, hits, near, marks, unit, c, dist, rev, panel[:, :, WIDTH - 1 :])
+
+
+def read(info, tape, name, arm):
+    out, data = records(info, tape)
+    if data is None:
+        return out, {}
+    edges, hits, near, marks, unit, c, dist, _, _ = data
     out.update(
         estimate=measure(edges, hits, near, marks, unit, c, dist), counts=dict(c)
     )

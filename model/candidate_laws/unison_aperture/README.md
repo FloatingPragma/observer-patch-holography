@@ -13,6 +13,12 @@ readings below belong to that change. The final law
 remains open. There is no electron identification or
 conversion to physical mass.
 
+The [braking experiment](stop/README.md) follows the
+same negative charge into a hold and back into motion.
+It compares the measured rate at rest with the clock
+readings in flight and accounts for the electrical work
+of stopping it.
+
 ## 1 · Substrate
 
 [Counterflow](../unison_counterflow/README.md) starts
