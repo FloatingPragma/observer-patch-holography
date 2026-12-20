@@ -44,7 +44,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Commutator.** What you get by doing two operations in both orders and subtracting. Zero means the two questions can be answered together, and anything else is the amount by which they cannot.
 
-**Composite observer.** A patch of many cells that acts as one observer, also called an observer of layer 2. Stars, molecules, plants, animals and humans are composites, and their repairs grow more flexible and intelligent on the way up. The pooled journal of a group of cells is the ball of contacts around the group and grows by the rule of a single journal, which is the theorem that a patch of observers is an observer.
+**Composite observer.** A group of record-keepers acting as one, as the cells of a body work together. Also called layer 2. In the simulated journal system, pooling the journals of the group gives the records from all cells within reach of any member, with the same growth rule as a single journal. Chapter thirteen explains the construction, and chapter thirty-seven connects the idea with life.
 
 **Consistency.** A description is consistent when it does not require two incompatible things at once. An inconsistent one buys nothing, because a ledger saying the account holds both nothing and a hundred pounds justifies any withdrawal you like.
 
@@ -70,7 +70,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Duality.** Wave and particle are one thing at two depths of record. Between commits there is a spreading pattern with a phase whose questions refuse to commute; at a commit there is a record, and records hold ordinary numbers.
 
-**Echosahedron.** An icosahedral cell with twelve ports at its corners and thirty seams along its edges, three of its ports leading to neighboring cells. One sits behind each triangle of the screen, and each is a native observer.
+**Echosahedron.** The name for the particular small record-keeper in the model. Its wiring follows the corners and edges of a twenty-sided die. It has twelve ports joined by thirty seams, with three ports used for connections to its neighboring homes. Chapter thirteen describes the device and chapter fourteen explains the shape.
 
 **Effective description.** An account that works over a stated range, takes its constants from measurement, and can point to where it will break. Every working piece of engineering physics is one.
 
@@ -108,7 +108,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Free parameter.** A number a theory does not fix, which somebody measures and types in. The minimal Standard Model carries nineteen, closer to twenty-six once neutrinos have masses, plus Newton's constant and the cosmological constant.
 
-**From nothing.** How the screen starts in this account. Every home rolls a seven-sided die with one empty face, five single faces and one double face, so it is empty, single or double with chances 1/7, 5/7 and 1/7; the homes get a random order of priority, the field on the seams starts at zero and every hand at one fixed setting, and a page drawn that way says nothing. Every strict repair lowers the sum of the squared loads by two, and while the sphere holds an empty home and a full one at once a strict repair has a chance above zero at every pass, so the repair comes to rest with probability one, and every journal seals once a version adds nothing. Whatever the settled screen holds, the repairs made.
+**From nothing.** A shorthand for starting the model with randomly drawn information, so the patterns of agreement have no message deliberately placed in them. Every home rolls a seven-sided die with one empty face, five single faces and one double face, so it is empty, single or double with chances 1/7, 5/7 and 1/7; the homes get a random order of priority, the field on the seams starts at zero and every hand at one fixed setting, and a page drawn that way says nothing. Every strict repair lowers the sum of the squared loads by two, and while the sphere holds an empty home and a full one at once a strict repair has a chance above zero at every pass, so the repair comes to rest with probability one, and every journal seals once a version adds nothing. Whatever the settled screen holds, the repairs made.
 
 **Frustration.** A loop of constraints that no assignment satisfies, however long you wait. Three coins in three rooms, each pair recording that it differs, is the smallest one, and a triangular magnet is the same arrangement in a material.
 
@@ -162,7 +162,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Mismatch.** The disagreement on a seam: what is left when one reading, passed through the seam's dictionary, is held against the other. It is zero when the two answer each other and positive when they do not. Every seam can read zero while a loop carries a residue, which is chapter six's leftover of one.
 
-**Modular clock.** The flow a region's own state determines on the region's questions, with a bare number for its parameter. It differs for different states, leaves records where they are, and coincides with the region's clock evolution exactly when the state is thermal, the inverse temperature being the exchange rate.
+**Modular clock.** A way of ordering possible changes using the odds the observer holds for its measurements. Chapter twenty-one shows how the odds determine a family of reversible changes called modular flow. The bare number describing that change becomes a clock when calibrated against an actual history of measurements. In the thermal case the inverse temperature supplies the conversion.
 
 **Momentum.** What a body carries in its motion, conserved because the laws do not care where you are. Its three components are the generators of sliding along the three directions of space that observers reconstruct. Newton listed it second among his definitions and called it the quantity of motion.
 
@@ -178,9 +178,9 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Normal form.** A state with no move left to make. When repair terminates and is confluent, every order of repairs from a given start reaches the same one. It is an observation-determined normal form when the record fixes it, and the normal-forms paper proves the settled state unique exactly when no two allowed states share the visible data. A patch with nothing to do knows that about itself and nothing about the rest.
 
-**Observer.** A bounded system that reads its boundary, keeps records, acts on what it reads and carries all of it forward: an algebra of questions bounded by its interface, a record algebra at its center, an interface that behaves the same way every time, and a state fixing the odds. A thermostat qualifies. Being an observer takes no mind. In the simulated world an observer reads, compares the reading with its memory, updates its memory and its next move, and commits a record that never changes afterward; a reading counts as an observation when a different content, with the same records behind it, would change what the observer does next.
+**Observer.** A system that can obtain information, retain it and use it to respond. The thermostat in chapter three is the simplest familiar example. Chapter nineteen describes the mathematical conditions on its possible questions, its memory and its comparisons with neighbors. In the model, a record counts as an observation when a different reading with the same preceding records could change the system's response. An observer can work without being conscious.
 
-**Omitted entropy.** The entropy of records that observers hold in common and that no inventory of glowing matter lists. Where the surface is full it is a source in Einstein's equation at the ordinary coupling, which is proved, and clocks, orbits and light answer to it as they answer to matter. The sign of its effect has to be read from the records. It is this account's source for the excess gravity of galaxies, with no extra particle.
+**Omitted entropy.** Information carried in comparisons between observers that a count of ordinary matter leaves out. Chapter twenty-five gives a finite implication from the specified information surplus to changes in clock, orbit and light readings, under the geometry, entropy-area balance and source conditions there. Measuring the surplus can close that premise. The sign of the change and the amount of extra gravity depend on the measured comparison.
 
 **One fair repair.** The repair four demands leave: locality, using the two readings and a fresh record and nothing else; conservation, keeping their total; fairness, ending as close together as whole units allow, with any odd unit placed by a chance that ignores names and history; and recording, a record that tells which pair came in and which went out. Exactly one action on the loads is left: split the difference on an even total and toss a fair coin on an odd one. Drop any one demand and another rule gets through.
 
@@ -200,7 +200,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Pinching.** Sorting every question into the alternatives a record distinguishes, keeping the parts that fall inside one of them and deleting every comparison that only meant something across two. This is what writing a record does to an observer's algebra, and decoherence is the usual name for the result.
 
-**Port.** An interface through which part of a patch's state is visible to a neighbor. A carrier has twelve, at the ends of six axes through opposite corners of an icosahedron, with five seams meeting at each, and three of them are gateways to neighboring cells. The cell is part of the model: four conditions on how comparisons meet, the ring of five among them, leave twelve, and the fairest way to see in three dimensions is the reason for the choice.
+**Port.** A connection through which an observer can make a reading available to a neighbor, like a socket on a device. In the model's twelve-port cell these connections are arranged as the corners of a twenty-sided die, with five internal seams meeting each port. Three are used as gateways to neighboring homes. Chapter fourteen explains which conditions fix this number.
 
 **Probability.** Numbers between zero and one on the questions an observer can ask, adding up across every complete list of exclusive alternatives. On quantum questions, blunt ones included, every such assignment is the trace against one density matrix.
 
@@ -234,7 +234,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Schedule independence.** Every order of repairs that keeps going until nothing is left to do lands, from the same start and the same boundary data, on the same settled state. On the Unison Spindle law, with the priorities and readings fixed, every order of service that respects the sealed priority gives the same journals and the same loads, for every finite set of homes, which is checked in Lean. The routes there differ.
 
-**Screen.** Every reading on every port an observer has facing outward. Nobody looks at it, it points nowhere, and its size is counted in readings, with no meters in it. Carriers joined into a sphere make a screen whose smooth limit is two-dimensional, the surface a hologram is written on.
+**Screen.** The collection of all the readings made available at an observer's outward-facing connections. Its capacity counts the information accessible there. In the model the cells are wired together as a spherical mesh, with two directions along its surface. Holography is the proposed way in which an observer can obtain information about a three-dimensional region from such readings, as chapter fifteen explains.
 
 **Seam.** Two ports routed to each other, which makes it the one place a disagreement can show up at all. Inside an echosahedron thirty seams run along the edges, one for each pair of neighboring ports, and chapter six's teaching net wires twelve observers into a twenty-sided solid the same way. The contact between two homes of the screen is a seam as well: on the Unison Spindle law the seam carries a link and an electric field, and the two homes take two noisy readings of that field and even out their loads across it.
 

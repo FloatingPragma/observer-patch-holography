@@ -15,25 +15,39 @@ duplicated one.
 
 The ten parts are a property of the chapter ranges rather than of the directory:
 
-| Part | Chapters | Title |
-|---|---|---|
-| One | 1 to 6 | The Only Place to Stand |
-| Two | 7 to 12 | The Protocol |
-| Three | 13 to 16 | The Machine |
-| Four | 17 to 22 | What an Observer Finds |
-| Five | 23 to 25 | Why Gravity Is Different |
-| Six | 26 to 28 | The Parts List |
-| Seven | 29 to 30 | The Numbers and the One Line |
-| Eight | 31 to 34 | Coming Back Down |
-| Nine | 35 to 36 | The Loop Closes |
-| Ten | 37 to 40 | Being One of These |
+| Part | Chapters | Title | Concepts the reader learns |
+|---|---|---|---|
+| One | 1 to 6 | The Only Place to Stand | The history of physics, rules and consistency, records, observers, agreement, invariants and loops |
+| Two | 7 to 12 | The Protocol | Event order, agreement without a central authority, a fair update, an executable example, shared records and changes of convention |
+| Three | 13 to 16 | The Machine | The observer's parts and wiring, the twelve-port geometry, how a surface can carry information about depth, and the direction of time |
+| Four | 17 to 22 | What an Observer Finds | Light signals, energy, quantum measurements and probabilities, entanglement and clocks |
+| Five | 23 to 25 | Why Gravity Is Different | Heat, information budgets and the conditions that connect them to measured gravity |
+| Six | 26 to 28 | The Parts List | The forces' possible transformations, the particle list, waves and localized readings |
+| Seven | 29 to 30 | The Numbers and the One Line | Physical scales, astronomy, inputs and predictions, and the formula for the effective physics |
+| Eight | 31 to 34 | Coming Back Down | Motion, classical approximations, outstanding physical questions and the resulting picture of matter and space |
+| Nine | 35 to 36 | The Loop Closes | Selection of a rule and the hypothesis of a world that computes its own history |
+| Ten | 37 to 40 | Being One of These | Persistence, life, choices, experience and ethics |
+
+The introduction has a separate job. It establishes the everyday meaning of
+computation, introduces the simulation hypothesis and asks how an inhabitant
+could learn about the rules of its own world. The prologue gives the physical
+mysteries that motivate the investigation. Detailed architecture enters as the
+reader needs it, beginning with the model in chapter ten and its parts in
+chapter thirteen. Chapters can use different narrative forms. Follow the
+[teaching guidance](../docs/policies/STYLE_GUIDE.md#teaching-oph-to-a-general-reader)
+when revising any part of the manuscript, including the epilogue and appendices.
 
 ## Building
 
     python3 tools/build_book_pdf.py
 
 Produces `book/reverse-engineering-reality-book.pdf` on a 6x9 trade trim through pandoc
-and tectonic.
+and tectonic. The canonical build also writes `chapter_manifest.json`, the chapter
+titles, numbers, paths, part assignments and order used for reader navigation. To
+refresh or check the navigation independently, run
+`python3 tools/build_book_pdf.py --write-navigation` or
+`python3 tools/build_book_pdf.py --check-navigation`. CI checks that this file matches
+the manuscript. The published web reader can use the JSON directly.
 
 ## Conventions
 

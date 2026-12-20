@@ -1,6 +1,6 @@
 # 16. Why Does Time Run, and Only One Way?
 
-A latex bead a little over six thousandths of a millimeter across sat in a dish of water in a laboratory in Canberra, held in place by a focused laser. A trap of that kind pulls the bead toward the brightest point with a force that grows the further out it strays, which is how a spring behaves. The dish was then dragged sideways past the trap at 1.25 micrometers per second while a quadrant photodiode read the bead's position a thousand times a second, for as long as ten seconds at a stretch.
+Try dragging a spoon through a cup of tea. You put energy into the tea and it eventually ends up as heat. Could the tea give a little of that energy back to the spoon all by itself? Researchers in Canberra tried something similar with a latex bead a little over six thousandths of a millimeter across in a dish of water, held in place by a focused laser. A trap of that kind pulls the bead toward the brightest point with a force that grows the further out it strays, which is how a spring behaves. The dish was then dragged sideways past the trap at 1.25 micrometers per second while a quadrant photodiode read the bead's position a thousand times a second, for as long as ten seconds at a stretch.
 
 Dragging a bead through water takes work. The work finishes up in the water as heat. Scored across a few seconds and longer, every one of the five hundred and forty recorded runs did what the second law of thermodynamics requires: the bead lagged behind the trap and the water took up the difference. Score the same recordings over a hundredth of a second instead, and the stretches that run backwards come out about as numerous as the stretches that run forwards. The water hands energy to the bead. The entropy of the arrangement goes down. Widen the window to two seconds and the backwards stretches thin out; widen it past a few seconds and they stop occurring.
 
@@ -10,7 +10,7 @@ A rule that fails on short recordings and holds on long ones is a statement abou
 
 ## Three jobs, one word
 
-Ask anybody what time is and you get a description with four separate claims folded into it: events fall in a single line, the line runs forward and cannot be run backward, the line is the same for everybody, and it goes at one rate. Chapter seven took away the third one. Two clocks in different places have no shared present in which to disagree.
+A shopping receipt, a calendar and a stopwatch all say something about time. A receipt puts one purchase after another, a calendar counts days, and a stopwatch measures duration. Ask anybody what time is and you get a description with four separate claims folded into it: events fall in a single line, the line runs forward and cannot be run backward, the line is the same for everybody, and it goes at one rate. Chapter seven took away the third one. Two clocks in different places have no shared present in which to disagree.
 
 The other three claims are three different objects with one word stretched over them.
 

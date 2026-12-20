@@ -54,7 +54,7 @@ Deleting an interior that does causal work changes boundary behavior, and nobody
 
 ## Coordinates an observer reads on itself
 
-Chapter thirty-seven got an observer down to two registers, which is the smallest arrangement in which its two budgets come apart. A neighbor reads the first one. The second holds one bit saying whether the observer matches what the seam says about it.
+Imagine that a thermostat knows two things. The first is the setting on its dial, which anyone can check. The second is whether it needs to act to match that setting. Chapter thirty-seven built a little observer that distinguishes what its neighbor reads from whether it matches that reading, using two storage locations, or registers. The first is available to its neighbor, and the second holds the yes-or-no answer about the observer itself. That is the model we will use to ask what an observer can find out about its own experience.
 
 What that private register holds is the observer's reading of its own relation to the world. The observer's next move is taken on the strength of it. Nothing outside can consult it, and no repair anywhere in the network reaches it.
 

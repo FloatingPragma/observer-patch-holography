@@ -1,6 +1,6 @@
 # 3. Why Would a Universe Need Anybody In It?
 
-In 1883 a science teacher at the state normal school in Whitewater, Wisconsin, set out to keep janitors out of his classrooms. The heating in the building ran off a coal boiler in the basement. The only way to find out whether a classroom was too cold was for somebody to walk into it and look at the thermometer on the wall, which happened during lessons, repeatedly, all winter. Warren Johnson's solution was a device that would notice the temperature itself and ring a bell in the boiler room. He patented it, then built a company to sell it, and that company outlived him by more than a century.
+Every winter, a science teacher in Whitewater, Wisconsin, kept being interrupted by a man who wanted to read the thermometer. The janitor needed the reading to know whether to put more coal in the boiler. In 1883 Warren Johnson invented a device that noticed when the classroom was too cold and rang a bell in the boiler room on its own. He patented it, built a company to sell it, and that company outlived him by more than a century.
 
 The thing he built is on your wall. It has a sensor, a number you set, and a switch. It does one thing forever: it looks at what the temperature is, looks at what you asked for, and if those two disagree it does something about it.
 
@@ -40,7 +40,7 @@ Score the thermostat.
 
 *A reading that makes a difference.* This is all it does. The whole device exists to hold two numbers next to each other, consult the pair, and throw a switch on what it finds. Nothing in it is decorative. Passes.
 
-Three for three. It is screwed to the wall, so it holds each of its numbers from the writing of it to the reading of it, which is all the lasting the third item asks for.
+A device that can gather information, retain it and act on it is what this book calls an **observer**. Three for three. The thermostat is screwed to the wall, so it holds each of its numbers from the writing of it to the reading of it, which is all the lasting the third item asks for.
 
 Then score the thermometer beside it, because a list of requirements is worth nothing until something fails one. A mercury thermometer has a bounded view: one number, one place, nothing else. It writes, in the sense that matters, since the height of the column is a physical configuration that can be one thing rather than another, and rewrites whenever the room changes. It persists, being made largely of glass and screwed to the same wall.
 
@@ -100,7 +100,7 @@ Observer-first is constraint-first. Nothing anywhere in this book turns on anybo
 
 A theory that starts with a spacetime can explain how its geometry changes and what matter does within it. Why that starting structure is there at all is a question it cannot reach from inside, because the structure is where its explanations begin. Every revolution in chapter one's log moved the line between what is assumed and what is derived, and every one moved it the same way, by deleting something from the assumed side.
 
-OPH moves the line all the way over. Consider the sentence: *these two records agree*. It relates two bounded record-keepers without giving either of them a coordinate or a distance, and sentences of that kind are the only ones the theory starts with. The patch architecture makes such comparisons precise through its states, ports and repair laws.
+OPH moves the line all the way over. Consider the sentence: *these two records agree*. It relates two bounded record-keepers without giving either of them a coordinate or a distance, and sentences of that kind are the only ones the theory starts with. The rules of the model describe what each record-keeper can read, how it can communicate with a neighbor and how it changes a reading after a comparison.
 
 Everything else is built out of that sentence. A distance turns out to be how long a disturbance takes to be answered, a duration is an observer's own count of the records it writes, and curvature is how a reconstructed ball gives way when entropy comes in, because everything inside it has to fit on its surface. The chapters that follow build each of them out of records, their relations and their dynamics.
 

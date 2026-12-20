@@ -42,6 +42,7 @@ jobs:
           python tools/check_reader_style.py
           python tools/check_links.py
           python tools/check_custody.py
+          python tools/build_book_pdf.py --check-navigation
       - name: Tests of the tools
         run: python -m pytest -q tools paper/tools
 

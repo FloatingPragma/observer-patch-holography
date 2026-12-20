@@ -2,7 +2,7 @@
 
 Put four clocks on a table and look at what each of them is.
 
-The first is the one chapter twenty-one built: a region holds a state, the state determines a flow, and the flow's parameter is the region's own time. It has no dial. It is a family of transformations of the region's questions, labeled by a bare number. The second is a tally. Something happens at the region's edge and a counter goes up by one. The third is a ripple: a wave moving through whatever fills the region, whose phase you can read off with an interference probe. The fourth is light, or whatever plays its part, arriving from somewhere else after a delay that a ruler and a stopwatch would call a distance divided by a speed.
+The first is the one chapter twenty-one built. The odds a region gives for its possible measurements determine a continuous way of changing its questions while preserving those odds. We called that change modular flow. Its parameter orders the changes and needs a calibration to become a measure of duration. It has no dial. It is a family of transformations of the region's questions, labeled by a bare number. The second is a tally. Something happens at the region's edge and a counter goes up by one. The third is a ripple: a wave moving through whatever fills the region, whose phase you can read off with an interference probe. The fourth is light, or whatever plays its part, arriving from somewhere else after a delay that a ruler and a stopwatch would call a distance divided by a speed.
 
 Physics writes one letter for all four. The *t* in the Schrödinger equation, the *t* in the wave equation, the *t* in the light cone and the *t* that thermal physics turns into an inverse temperature are typeset identically. In a theory that starts with a spacetime, the question never comes up, because the coordinate is handed out before the first equation and every mechanism is required to use it.
 
@@ -82,7 +82,7 @@ That puts four readings on one parameter: a tally that counts touches, a field r
 
 ## Quanta
 
-One mode is a single quantum system. A field has many quanta, and the field observers fit to their records is a quantum field from the start.
+A guitar string can vibrate in several patterns, each with a particular frequency. Each independent pattern is called a mode. In the quantum description of a field, each mode can gain or lose energy in discrete steps. Those steps are quanta. We can ask when the record of a wave supports that description.
 
 Its two-point function on a patch, the correlation between readings at two places and two counts, has a real part that oscillates as the cosine of the frequency times the difference in counts, and an imaginary part that oscillates as the sine. The imaginary part is the commutator. It is the piece that has no classical counterpart, it vanishes between readings too far apart for light to connect them, and it runs in the same clock as everything else on the table. Put the patches of the whole sky together and the electromagnetic field they give has a positive space of states and a commutator that vanishes outside the light cone.
 

@@ -50,7 +50,7 @@ Run the population from the early part of its own past and it cannot get to citr
 
 ## One budget with two halves
 
-Chapter thirty-seven left a living thing as a pattern that keeps its public reading extendable at its own expense, and behavior as a policy over the two ways of spending: on itself, or on the record it shares with a neighbor.
+A bacterium has several ways to spend its resources. It may use its food to maintain its own internal chemistry or release a chemical that changes what is available to other bacteria. Chapter thirty-seven described these possibilities as two budgets, one for changes made inside the observer and one for changes to a shared boundary reading. A rule for how a living thing spends its resources is its policy.
 
 A living pattern persists by writing itself into the shared record again and again, and a record costs capacity, and the capacity is finite and shared. Two patterns whose re-assertions cannot both be extended cannot both persist. Which of them does is settled by which one keeps having an extension. Nothing about food or territory is needed to get this started. The scarcity is in the bookkeeping, and would be there in a universe with unlimited everything else.
 

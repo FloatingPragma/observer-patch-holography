@@ -52,7 +52,7 @@ So a star, a bacterium or a person, taken as a patch of very many cells, keeps a
 
 ## What a living thing is
 
-Chapter eleven divided a network's state into what any neighbor can check and what only one observer holds. What an observer publishes is the entries on its seams. The fiber of a reading is the set of consistent worlds that produce exactly those entries. A reading whose fiber is empty describes nothing that could have happened.
+A rabbit has to keep the temperature of its body, the chemistry of its blood and a great deal else within limits. Everybody outside sees only part of this work. Chapter eleven made the same distinction between shared records and what a particular observer holds privately. The term fiber described the set of arrangements consistent with the readings everyone can check. One way to ask what keeps an organism viable is to ask whether what it presents to its surroundings can still be supported by some arrangement inside it.
 
 A bounded observer persists when the reading on its seams keeps having a consistent extension. At every point along its own record time there is a world that carries what it publishes. It is spending to keep that true.
 

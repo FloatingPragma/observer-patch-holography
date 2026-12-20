@@ -64,7 +64,7 @@ The other half of the third law is a prohibition. You cannot reach absolute zero
 
 ## One rule, read twice
 
-Four laws, arrived at over eighty years by people working on engines, gases, chemical affinities and cold. They come out of the repair rule of chapter nine, read twice.
+Four laws, arrived at over eighty years by people working on engines, gases, chemical affinities and cold. Chapter nine gave us a way of following what two neighbors exchange and what they write down about it. To connect that accounting with a laboratory thermometer or a heat engine, we need to know both how much crosses and what happens to the available information. The following two readings give the conditions of the connection.
 
 Read it first as a rule about descriptions. Jaynes's instruction from chapter nineteen applies unchanged: among all the descriptions consistent with what has actually been measured, take the one with the largest entropy, the one that adds nothing else. Apply that with one quantity held fixed, the average energy, and the answer is forced. The odds fall off exponentially with energy, cheap arrangements common and expensive ones rare, with a single multiplier in the exponent setting how fast the fall is. Chapter twenty-one ran into that exponential from the far side, in a two-outcome system whose flow came out as the energy divided by the temperature.
 
