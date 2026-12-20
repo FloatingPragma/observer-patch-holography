@@ -6,6 +6,16 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
+**What does a travelling hand measure?** On [20 return paths from
+ordinary starts](elapsed/README.md), controlled repeats resolve
+both turns on 18 paths and only the sum on two. On 96 fresh
+settlements the signs distinguish a moving hand from a stopped one.
+Under a static proper-time interpretation with equal radar delays,
+[two returns to home 0](elapsed/GRAVITY.md) require some interior
+clock to run over 6% faster than the wall. A [periodic coordinate](elapsed/CIRCLE.md)
+describes the phase on another 777 first signs. An internal phase
+predicts identical readings.
+
 **Can a single clock time a round trip?** [Home 12 answers from
 its own record](local_reply/README.md) within two writes of home 1
 even with ordinary offers in between. The answer is rare. The
