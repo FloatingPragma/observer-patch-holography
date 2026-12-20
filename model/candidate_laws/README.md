@@ -67,6 +67,10 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Finite work test | [Unison Reserve](unison_reserve/README.md) | A pair can pay for a field change. The split probabilities fail conditional fairness. |
 | Fair contact test | [Unison Ring](unison_ring/README.md) | Ring bounds the central electric cost while keeping the same ideal paths and hand signs. |
 | Recoil and clock test | [Unison Pair](unison_pair/README.md) | A new neutral packet gives three rest readings. Which signal sets the range remains open. |
+| Common charge | [Unison Balance](unison_balance/README.md) | Recoil and port readings agree on a restricted invariant. The phases give no independent duration. |
+| Signal delay | [Unison Fold](unison_fold/README.md) and [Unison Relay](unison_relay/README.md) | The first service misses an early field change. With local relays, echoes and recoil agree on a prepared line. |
+| Measured motion | [Unison Tally](unison_tally/README.md) | A repair starts a moving clock. A short echo can miss a winding. The field has no influence on the route. |
+| Field response | [Unison Pressure](unison_pressure/README.md) | The last electric readings can change the next flight. [Two frequencies](unison_pressure/fringes/README.md) distinguish readings that one frequency leaves tied. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
