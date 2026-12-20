@@ -1,0 +1,49 @@
+{
+  "paired": {
+    "n": 1280,
+    "alpha": 0.05,
+    "changes": [
+      68,
+      45
+    ],
+    "upper_negative": 0.0034176049564184074,
+    "lower_contrasts": [
+      0.033157726165740635,
+      0.018564463570092456
+    ],
+    "mean_K_floor": 0.010397333607318223
+  },
+  "independent": {
+    "per_sign": 640,
+    "alpha": 0.05,
+    "plus_counts": [
+      199,
+      127
+    ],
+    "observed": 0.1125,
+    "lower_contrast": 0.044083396186100327,
+    "mean_K_floor": 0.003498022474741233
+  },
+  "inferred_minima": [
+    {
+      "abs_j": 1,
+      "epsilon": 0.0,
+      "lower_K": 0.0057119132868304785
+    },
+    {
+      "abs_j": 1,
+      "epsilon": 0.001,
+      "lower_K": 0.004662879465159306
+    },
+    {
+      "abs_j": 3,
+      "epsilon": 0.0,
+      "lower_K": 0.022712209024392825
+    },
+    {
+      "abs_j": 3,
+      "epsilon": 0.001,
+      "lower_K": 0.020553655082288687
+    }
+  ]
+}

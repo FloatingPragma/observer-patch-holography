@@ -35,6 +35,11 @@ meet on 6–15, separate and reach 12 and 3 on their next active write.
 | [Change the analyser](entropy/README.md) | The shared information in the two signs changes at fixed field work. No single price for the four outcomes works across the tested settings. |
 | [Measure both clock energies](recoil/README.md) | The two readings exchange on reversing a drive. Their sum cannot supply the signed change in work. |
 | [Compare the full active sign history](recoil/MEMORY.md) | In 96 pairs, all signs, transfers and appointments agree. The field meters resolve a different total work on the second write. |
+| [Cancel the central kick](neutral/README.md) | A doublet reading at 3 predicts sixteen held-out triplet intervals at 9. [Energy bounds](neutral/BOUNDS.md) survive without specifying the exact rotation. |
+| [Weigh the first transfer](funding/README.md) | The observed charge requires more energy than the opening links can supply. |
+| [Return every load](circuit/README.md) | Five transfers restore all labelled loads while adding 5/12 in kinetic energy. A fixed price on loads alone cannot pay. |
+| [Return one clock by two routes](circuit/DETOUR.md) | Earlier motion predicts the reset hand at 6. The work difference depends on which links the next movement uses. |
+| [Separate two clock phases](circuit/CLOCK.md) | On the recorded paths, 6 reads one turn and 13 reads two. Four calibrated settings predict ordinary signs on fresh settlements. |
 
 Errors are one standard error. Most trials repeat one deliberately
 selected opening with controlled instruments. These are measurements
@@ -43,8 +48,8 @@ the detectors nor a conserved energy of matter and field.
 
 The joint sign acts at a meeting with **zero** transfer. The
 energy comparison concerns a **later** transfer. A single
-interaction producing both remains to be found. An account
-using earlier analogue records or a physical apparatus needs
+interaction producing both remains to be found. The [finite bounds](Work.lean) constrain the source of work.
+An account using earlier analogue records or a physical apparatus needs
 an independently measurable loss equal to the work, including reset.
 
 [Law](law.py) · [Memory](memory.py) · [Records](records.py) ·

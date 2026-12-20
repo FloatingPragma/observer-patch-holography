@@ -1,0 +1,1238 @@
+{
+ "prior": {
+  "prior": {
+   "prior": {
+    "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+    "kernel": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+    "numpy": "2.3.5",
+    "calibration": "0146e637928ad5c53f4a8203021b941a14d03d108e8833db42d7d584dda8ea2e",
+    "files": {
+     "law.py": "5f2c9335a418e08f6fecb04d1a27e1334c43c78e7a777f7cf6f407c1a5ac38e1",
+     "memory.py": "9c8bd62360b4daed1fc869b06adeea6d5e600ece47ca730d806e3f283e5d2c45",
+     "records.py": "c7ed6432462acf2cdd6a43623f3d0a802ef2e0cce06eeeb536efe35f92c5a92e",
+     "predict.py": "fb7ee0c838c264791b22bfc6708255ab24dc018a6408717deaa96247a4ba4274",
+     "runs.py": "d6f0000223b8df560c581be315d02c379ffea60055cabbe48810431a8911c617",
+     "PLAN.md": "f292b84d5ebf766d9263511f5848abf3cf47d138a544ef7a596b47cf93b4a47a",
+     "../unison_relay/bell/certificate.py": "571f7c856435a9a2278fa779a78af19f724f9c929735733bca0c91465103dddf",
+     "../unison_reply/law.py": "48f043a45268c7941641bf647952278ad05a6bd8218fbb6bfa56a4fc59ed1a5f",
+     "../unison_reply/records.py": "df86be488c1ad88a8d00c1ac47a1a1eb6a8952441013ec0f7b00837bffa8b865",
+     "../unison/versions.py": "069dc334dce56f8b60d7a0e23fc2d0e15002ec4640e478ec40a702969e6b4cb3",
+     "../unison_spindle/law.py": "d517607321e86b6b0e95aa419837c15fe57141499c18eb68cd96c5210ccd4009",
+     "../unison_spindle/repair.mjs": "b911eea9b98b2c116730a6c203f8595bde26a5fb10af850a2781ad4c9c3f400c",
+     "../unison_weave/law.py": "dbd264cb8a46308778807e0419d451c45d51b1f5a28cd5dc9d25f799cd4c201c",
+     "../unison_loom/connection.py": "a760bca79c0faec2e8b2ed6278e59d44d06fd5ce7f69c32e61afc1eab78c2915",
+     "../chime/sphere.py": "86934e78786a114a88bdcd3565072c297a68016464bc76df1bae969a3cd7ab0a",
+     "../chime/ports.py": "14013f2911dbedd1773f94c1dff35120a66c635eabf8038e2e8a0c637988b393"
+    }
+   },
+   "files": {
+    "DETOUR_PLAN.md": "5aeea36428268eb0cec7ea4f5ceb33cd9be6e1f11799487fd2bd6c93c5acba66",
+    "detour.py": "61a2a3d1274adee13c7e22477de929cfaf21a1fff2eac569c41bc5f284cde47b",
+    "../runs.py": "d6f0000223b8df560c581be315d02c379ffea60055cabbe48810431a8911c617",
+    "../../chime/memory.py": "6cf96d4c5b9a174d01e06760ba862dbae4e8bd0fb38bca266864cc6bf255d2f6",
+    "../../chime/delivery.py": "4da7c0d610fccef71cf242bba0264f8c813540f77fd428b1c6f51bbb85046305",
+    "../../unison/observer.py": "bacc0b818dff7a9199de81ea59cd6c386ecbe95f3efc3cf88d001e6a62510eac",
+    "../../unison/candidate.py": "9803e141a18d983da738b7ac1b52ee7013f01747fd6e24bb89b11bf3b6e451fb",
+    "../../unison_thread/law.py": "472b7d303fcdc22d370e1ee4fa27c06eb9a01b4940930d3059f09f9ea31be4bf",
+    "../../unison_reply/packet.py": "57d59becc8557e238880c920f7088dc39be748261980a812a7ef3a3bd73cf3eb"
+   }
+  },
+  "files": {
+   "SPACING_PLAN.md": "921e42519f9daa8885d903c6ea37549292e1ac6112c807361609ed6b2b3ed331",
+   "spaced.py": "b267dd80f999df2a708761173b79f1b21a86994fb2c2f26792a10362819c197d"
+  }
+ },
+ "files": {
+  "EXIT_PLAN.md": "80fb423d78b45355936070858a3930e5077b6aeca7817b5dc188d210365b49bd",
+  "exit.py": "d4ed92f8c4419a7e672c02b426c465baea70d43b1240de0cacbd6204534a7111"
+ },
+ "cases": {
+  "short": {
+   "law": "unison_knot",
+   "info": {
+    "level": 0,
+    "faces": [
+     [
+      0,
+      11,
+      5
+     ],
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      0,
+      1,
+      7
+     ],
+     [
+      0,
+      7,
+      10
+     ],
+     [
+      0,
+      10,
+      11
+     ],
+     [
+      1,
+      5,
+      9
+     ],
+     [
+      5,
+      11,
+      4
+     ],
+     [
+      11,
+      10,
+      2
+     ],
+     [
+      10,
+      7,
+      6
+     ],
+     [
+      7,
+      1,
+      8
+     ],
+     [
+      3,
+      9,
+      4
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      3,
+      2,
+      6
+     ],
+     [
+      3,
+      6,
+      8
+     ],
+     [
+      3,
+      8,
+      9
+     ],
+     [
+      4,
+      9,
+      5
+     ],
+     [
+      2,
+      4,
+      11
+     ],
+     [
+      6,
+      2,
+      10
+     ],
+     [
+      8,
+      6,
+      7
+     ],
+     [
+      9,
+      8,
+      1
+     ]
+    ],
+    "neighbors": [
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      0,
+      5,
+      2
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      2,
+      8,
+      4
+     ],
+     [
+      3,
+      7,
+      0
+     ],
+     [
+      1,
+      15,
+      19
+     ],
+     [
+      0,
+      16,
+      15
+     ],
+     [
+      4,
+      17,
+      16
+     ],
+     [
+      3,
+      18,
+      17
+     ],
+     [
+      2,
+      19,
+      18
+     ],
+     [
+      14,
+      15,
+      11
+     ],
+     [
+      10,
+      16,
+      12
+     ],
+     [
+      11,
+      17,
+      13
+     ],
+     [
+      12,
+      18,
+      14
+     ],
+     [
+      13,
+      19,
+      10
+     ],
+     [
+      10,
+      5,
+      6
+     ],
+     [
+      11,
+      6,
+      7
+     ],
+     [
+      12,
+      7,
+      8
+     ],
+     [
+      13,
+      8,
+      9
+     ],
+     [
+      14,
+      9,
+      5
+     ]
+    ],
+    "ballots": [
+     15,
+     19,
+     14,
+     18,
+     13,
+     9,
+     10,
+     11,
+     12,
+     8,
+     7,
+     6,
+     5,
+     4,
+     3,
+     2,
+     16,
+     17,
+     1,
+     0
+    ],
+    "partners": [
+     [
+      1,
+      4,
+      6
+     ],
+     [
+      0,
+      2,
+      5
+     ],
+     [
+      1,
+      3,
+      9
+     ],
+     [
+      2,
+      4,
+      8
+     ],
+     [
+      3,
+      0,
+      7
+     ],
+     [
+      1,
+      15,
+      19
+     ],
+     [
+      16,
+      0,
+      15
+     ],
+     [
+      17,
+      16,
+      4
+     ],
+     [
+      3,
+      17,
+      18
+     ],
+     [
+      2,
+      18,
+      19
+     ],
+     [
+      11,
+      14,
+      15
+     ],
+     [
+      16,
+      10,
+      12
+     ],
+     [
+      17,
+      11,
+      13
+     ],
+     [
+      12,
+      14,
+      18
+     ],
+     [
+      10,
+      13,
+      19
+     ],
+     [
+      6,
+      5,
+      10
+     ],
+     [
+      7,
+      6,
+      11
+     ],
+     [
+      8,
+      7,
+      12
+     ],
+     [
+      8,
+      9,
+      13
+     ],
+     [
+      5,
+      9,
+      14
+     ]
+    ],
+    "initial_loads": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "final_loads": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "stop_flags": [
+     3,
+     3,
+     1
+    ],
+    "passes": 2,
+    "comparisons_per_observer": 6,
+    "strict_repairs": 1,
+    "records": "eJw9S7sKADEMcpbONxXnzOWmziX//0lnSjgRQ3zMIWNMErSiFIbVjyJMsFI0qmPzJn0Uy3xzZ+axtf5YLrNXjyro1QdP1Au5",
+    "records_sha256": "836b370fe3fa5969cbc6a324f626fc91019bb4f2c710fcc4c6250795e25eb3d3"
+   },
+   "full": "6a00dbc789766c3d38a4b34e72f0c5845f172dbedc13688aa51a7596ba31ca71",
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "5b5f48aecba0c03287fb63f995b59dd7b70da0c04d296d2dd6c338371d87ebdf"
+    },
+    {
+     "receiver": 1,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "e6c51b801a54eba29ced0d7bfff157e1906d7ea6f7f42a1c772a659b21d51217"
+    },
+    {
+     "receiver": 2,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "3b93105af0a82df563943835e2812667230341649a302b611f466240d79c94d4"
+    },
+    {
+     "receiver": 3,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "9bdf5ede395e67663c66a88f4e83e5ac6083737c19b048153ac0d48b853fabe4"
+    },
+    {
+     "receiver": 4,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "91c076d7d6bf012aef5af6e91c425c25277892b3fd95f829962dd0e9e69d6071"
+    },
+    {
+     "receiver": 5,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "7f26e26151bf42f68d063a88f7454613e930d54242e3d04e4457f942bc18f31d"
+    },
+    {
+     "receiver": 6,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "a54d8df8f682b7180f200f8e5d2fad3147880de57ba0d2359b8e3984113de8c1"
+    },
+    {
+     "receiver": 7,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "0f4ad44e2bf57ce91ed7ea23366d10bab6670aca6e4af6d7d6be29a47689aa5c"
+    },
+    {
+     "receiver": 8,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "c95febbf8fcd3f977625e6d489bb03239aa9fcd75547758ca5e58e3d601dd32c"
+    },
+    {
+     "receiver": 9,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "09e00a152dab597482937b196a7923931aa432c8b289216ac20075073861e940"
+    },
+    {
+     "receiver": 10,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "1fdd95823df0982467680b32db8f35e85461acaec15c250c5cd7b5e6a6bbdda6"
+    },
+    {
+     "receiver": 11,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "9fa58f8508fa6c1aad965785e2a8e7bcf197ed760aae22197c88c105bdd7ade4"
+    },
+    {
+     "receiver": 12,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "54bda2fa57680da3786614220679c4fbcb5c41ffeb3dbe10ee9db69782ecc265"
+    },
+    {
+     "receiver": 13,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "af7aaabddbb577657fa140d2af3ea21c4bd0fc474b504eaec384d9ebf6b0f2bb"
+    },
+    {
+     "receiver": 14,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "a5a97199a014770589f507d40eb72c7f4130ca7c968a54ec976e70b946db26cb"
+    },
+    {
+     "receiver": 15,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "93d077ed4c57201eff01bed271905d4d069ba2b83f28bba67387ca1b69456cef"
+    },
+    {
+     "receiver": 16,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "d7d181407de26939e8a9fb9bcfa2038d82b878f6d0aa410460e146c9db98947a"
+    },
+    {
+     "receiver": 17,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "0de7db83c0e6b3d9f91d7d90cc746ff1485eae21cf44d3e55d8a891c2ff7fb1d"
+    },
+    {
+     "receiver": 18,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "4edad5f4d6fa3e10a7154c63e08400af72de74d4118ba0966338431640b2adec"
+    },
+    {
+     "receiver": 19,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "aad20802bd754ba49cfbfc105ae8213b29faab9ec9506a2f5054a1758e6ed4b5",
+     "local_sha256": "78fa1e312214c11d82abb113e1905410d1d181033737914fbcdbfd11861df209"
+    }
+   ],
+   "terminal": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ]
+  },
+  "long": {
+   "law": "unison_knot",
+   "info": {
+    "level": 0,
+    "faces": [
+     [
+      0,
+      11,
+      5
+     ],
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      0,
+      1,
+      7
+     ],
+     [
+      0,
+      7,
+      10
+     ],
+     [
+      0,
+      10,
+      11
+     ],
+     [
+      1,
+      5,
+      9
+     ],
+     [
+      5,
+      11,
+      4
+     ],
+     [
+      11,
+      10,
+      2
+     ],
+     [
+      10,
+      7,
+      6
+     ],
+     [
+      7,
+      1,
+      8
+     ],
+     [
+      3,
+      9,
+      4
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      3,
+      2,
+      6
+     ],
+     [
+      3,
+      6,
+      8
+     ],
+     [
+      3,
+      8,
+      9
+     ],
+     [
+      4,
+      9,
+      5
+     ],
+     [
+      2,
+      4,
+      11
+     ],
+     [
+      6,
+      2,
+      10
+     ],
+     [
+      8,
+      6,
+      7
+     ],
+     [
+      9,
+      8,
+      1
+     ]
+    ],
+    "neighbors": [
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      0,
+      5,
+      2
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      2,
+      8,
+      4
+     ],
+     [
+      3,
+      7,
+      0
+     ],
+     [
+      1,
+      15,
+      19
+     ],
+     [
+      0,
+      16,
+      15
+     ],
+     [
+      4,
+      17,
+      16
+     ],
+     [
+      3,
+      18,
+      17
+     ],
+     [
+      2,
+      19,
+      18
+     ],
+     [
+      14,
+      15,
+      11
+     ],
+     [
+      10,
+      16,
+      12
+     ],
+     [
+      11,
+      17,
+      13
+     ],
+     [
+      12,
+      18,
+      14
+     ],
+     [
+      13,
+      19,
+      10
+     ],
+     [
+      10,
+      5,
+      6
+     ],
+     [
+      11,
+      6,
+      7
+     ],
+     [
+      12,
+      7,
+      8
+     ],
+     [
+      13,
+      8,
+      9
+     ],
+     [
+      14,
+      9,
+      5
+     ]
+    ],
+    "ballots": [
+     15,
+     19,
+     14,
+     18,
+     13,
+     9,
+     10,
+     11,
+     12,
+     8,
+     7,
+     6,
+     5,
+     4,
+     3,
+     2,
+     16,
+     17,
+     1,
+     0
+    ],
+    "partners": [
+     [
+      1,
+      4,
+      6
+     ],
+     [
+      0,
+      2,
+      5
+     ],
+     [
+      1,
+      3,
+      9
+     ],
+     [
+      2,
+      4,
+      8
+     ],
+     [
+      3,
+      0,
+      7
+     ],
+     [
+      1,
+      15,
+      19
+     ],
+     [
+      16,
+      0,
+      15
+     ],
+     [
+      17,
+      16,
+      4
+     ],
+     [
+      3,
+      17,
+      18
+     ],
+     [
+      2,
+      18,
+      19
+     ],
+     [
+      11,
+      14,
+      15
+     ],
+     [
+      16,
+      10,
+      12
+     ],
+     [
+      17,
+      11,
+      13
+     ],
+     [
+      12,
+      14,
+      18
+     ],
+     [
+      10,
+      13,
+      19
+     ],
+     [
+      6,
+      5,
+      10
+     ],
+     [
+      7,
+      6,
+      11
+     ],
+     [
+      8,
+      7,
+      12
+     ],
+     [
+      8,
+      9,
+      13
+     ],
+     [
+      5,
+      9,
+      14
+     ]
+    ],
+    "initial_loads": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "final_loads": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "stop_flags": [
+     3,
+     3,
+     1
+    ],
+    "passes": 2,
+    "comparisons_per_observer": 6,
+    "strict_repairs": 1,
+    "records": "eJyTYeCRk5PjkeHiYuACkgxAUk6GAUgxgAg5DQ0ggsmChCBqgIJgGSglp2EERCZuVm5ubi5AISO4NMRkiC4xOZAEVBcAacwMWQ==",
+    "records_sha256": "c154b80ae29a98b80d61b42c0368a01a8ccf33b41ce99839681a5ace117b77c4"
+   },
+   "full": "9935a20bfd6d08af6df5920f34c4d5e0333a21aeb26fb234c2dc59a0253fefee",
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "0f52a3454e3298a8250022807e9d87bdec55122b3cc4a90b297833cc47076afb"
+    },
+    {
+     "receiver": 1,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "6f1e363386bedd4b756b8538638383f1c5edc86b0a34cd554d91860dd6cdcd87"
+    },
+    {
+     "receiver": 2,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "af6da6fbadadd3452ebe3804df93c80f776ec2b555d6660e1947f5f35bc53e46"
+    },
+    {
+     "receiver": 3,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "0add608b3ea7b76d2b3c4ffd86b425faf9d88a1929c094af2286ba0b9c34bfae"
+    },
+    {
+     "receiver": 4,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "c1daf76fbd28b06c09cef12e449a5b46665f2e4a01745a3913b5cc492502a5ad"
+    },
+    {
+     "receiver": 5,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "fb380311f49623052223479bc5924c31b40209cbfcbd2733a77908404441c5c1"
+    },
+    {
+     "receiver": 6,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "3fba3455d64c8c262d72a3ed52bc8b397a0025675e7f6c3b20f350894070b213"
+    },
+    {
+     "receiver": 7,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "88d961800b612acb1d9453a84b3a5471d8d7a398c5c743ad9782bc44be483b22"
+    },
+    {
+     "receiver": 8,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "3697cf704d5e1af33f9b2713e45a61b0f892f31f6926759b211a00033c1cfd8c"
+    },
+    {
+     "receiver": 9,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "82997c8aea0d521b732031a2d42777299295edc08ddae36b5e32fa03442c0ba6"
+    },
+    {
+     "receiver": 10,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "eca51df6da59dbf3c478a5b7c4f6a4a0287fa3bfde4db07eb58b2cbfb5de664d"
+    },
+    {
+     "receiver": 11,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "0cd8d39a8163a8b3395fb9e0ac72d5de46297021e10f12d27d5d367c23260ab3"
+    },
+    {
+     "receiver": 12,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "01a205b40c528d380b1d52b82873810a9c29f87895cdb2c3e90f0abb6684ab1d"
+    },
+    {
+     "receiver": 13,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "f686883e6fd4ac13d19e80f535757f42d115fb73ef08ca0ffebc718ca46d032e"
+    },
+    {
+     "receiver": 14,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "da3b91afb9b0035b73e8573ad4f5a3ac2cc49f2f023dadae9ffac695213b2e82"
+    },
+    {
+     "receiver": 15,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "93bb48ce8b71a15f836b1f6ecf74ed97570416802d413415cef239213530ce70"
+    },
+    {
+     "receiver": 16,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "0d1452a163d0fc8e979db0b4c3aa7df184e32a36012b17db15605ffd47d5da79"
+    },
+    {
+     "receiver": 17,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "067ccd8bb15fa927a96b3c603694b9cf21474f5d007f9c833a533e0fe531628f"
+    },
+    {
+     "receiver": 18,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "37b3cd2a557eb6103cd44ae9deae1201cfc67489f55e60788a328f926ab39268"
+    },
+    {
+     "receiver": 19,
+     "first": 0,
+     "last_repair": 2,
+     "last_receipt": 7,
+     "seal": 8,
+     "active_sha256": "c782d415f4b41627b10e4042cf97c09719c2e1c40f45ac09635cc530523682fa",
+     "local_sha256": "4680c98bd3968c00ec0b81f6d5b9aaa69ed447e3645f7d07523a1581c44e066a"
+    }
+   ],
+   "terminal": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ]
+  }
+ },
+ "file": "77a2bf7a07a3a083bf3090ef63236da3404fda97e93b863c309d9624b8811ec6"
+}
