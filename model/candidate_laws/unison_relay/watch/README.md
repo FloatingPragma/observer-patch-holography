@@ -7,6 +7,11 @@ independently of any assumption about a particle trajectory.
 That comparison follows a [released history](RELEASE.md) which
 first exposed the problem on three consecutive closes.
 
+In the [local feedback experiment](../local_reply/README.md) the
+reply depends on 12's own committed word. No intermediate offers
+are controlled. A separate [clock loop](../local_reply/LOOP.md)
+tests whether fixed offsets can explain three return times.
+
 ## What an observer can compare
 
 | Question | Evidence on complete L0 spheres | Scope |
@@ -15,6 +20,7 @@ first exposed the problem on three consecutive closes.
 | 2a · Does it keep turning? | [Ordinary gap signs](GAP.md) and [controlled rate comparison](RATE.md) | Continued rotation is favoured. The ordinary one-turn comparisons disagree. |
 | 2a · Is the change a clock shift? | [Both hands](PAIRED.md) respond to one detour. [Crossing the cut](FAR_PHASE.md) changes the phase weight by one. | Opposed preparations separate that phase from the internal clock rotation. |
 | 2b · Is that rotation proper time? | [Round trips](TRAVEL.md) and [angular bounds](PATCH.md) | A six-write return loses less than 0.0081 nominal periods under the matched calibration. The unit-lapse interpretation fails. |
+| 2a · Could a reflected phase hide a four-period change? | [Two frequencies on the same hand](DUAL.md) | On the six-write trip the calibrated electric comparison bounds the difference by 0.004993 periods in the six-period window. |
 | 2b · Can a different interior work? | [Conditional construction](CAP.md) and [released counterexample](RELEASE.md) | Forced paths fit the controlled timing. The same rule for locating each close fails on release if two writes allow two wall periods. |
 | 2a and 2b · Can one observer time both legs? | [Four complete request and reply runs](ROUND.md) | Even a common unknown detection delay cannot reconcile the two channels at the proposed locations and clock scale. |
 

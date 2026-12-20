@@ -6,13 +6,14 @@ meets a double. Relay deletes that exception. It adds no register,
 parameter or clock. This is a research candidate. Spindle remains the
 reference.
 
-**Can a single clock time a round trip?** [Home 1 reads an answer
-from the opposite patch](watch/ROUND.md) in two writes. The earlier
-radar interpretation needs over 2.7753 periods, even with an unknown
-common delay. [Controlled clock readings](watch/README.md) separate
-phase from rotation. A [curved interior](watch/CAP.md) fits those
-controlled times with forced motion but fails the reply test at the
-same calibration.
+**Can a single clock time a round trip?** [Home 12 answers from
+its own record](local_reply/README.md) within two writes of home 1
+even with ordinary offers in between. The answer is rare. The
+[earlier radar interpretation](watch/ROUND.md) needs over 2.7753
+periods. A [curved interior](local_reply/BALL.md) fits three
+controlled clock trips with separate time origins. A [fourth
+trip](local_reply/LOOP.md) breaks that fit if the hand measures
+proper time on free legs between fixed face centres.
 
 **Can two observers compare their clocks?** On [48 fresh L0
 settlements](belt/MAIL.md) each receiver distinguished intervals

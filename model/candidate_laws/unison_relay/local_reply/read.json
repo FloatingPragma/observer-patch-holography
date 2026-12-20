@@ -1,0 +1,309 @@
+{
+ "initial": {
+  "receipt": "6e94e06cd1936c2ffe23e8a11c56dc1d29bf6baf3ea9b12e8eb321ba310d6a93",
+  "runs": 512,
+  "writes": 3134,
+  "failures": 0,
+  "panels": {
+   "fixed": {
+    "arms": {
+     "0-0": {
+      "stops_before_2": 37,
+      "stops_before_3": 40,
+      "requests": 0,
+      "vacant_at_1": 24,
+      "vacant_without_receipt": 24,
+      "missed_after_receipt": 0
+     },
+     "0-1": {
+      "stops_before_2": 37,
+      "stops_before_3": 40,
+      "requests": 0,
+      "vacant_at_1": 24,
+      "vacant_without_receipt": 24,
+      "missed_after_receipt": 0
+     },
+     "1-0": {
+      "stops_before_2": 37,
+      "stops_before_3": 40,
+      "requests": 2,
+      "vacant_at_1": 14,
+      "vacant_without_receipt": 14,
+      "missed_after_receipt": 2
+     },
+     "1-1": {
+      "stops_before_2": 37,
+      "stops_before_3": 40,
+      "requests": 2,
+      "vacant_at_1": 14,
+      "vacant_without_receipt": 14,
+      "missed_after_receipt": 2
+     }
+    },
+    "paired": {
+     "request": {
+      "plus": 2,
+      "minus": 0,
+      "gap": 0.03125,
+      "positive_interval": [
+       0.003807181381872369,
+       0.10837052222451712
+      ],
+      "balanced_accuracy": 0.515625
+     },
+     "answer": {
+      "plus": 0,
+      "minus": 0,
+      "gap": 0.0,
+      "positive_interval": [
+       0.0,
+       0.05600908938663657
+      ],
+      "balanced_accuracy": 0.5
+     }
+    }
+   },
+   "random": {
+    "arms": {
+     "0-0": {
+      "stops_before_2": 8,
+      "stops_before_3": 19,
+      "requests": 0,
+      "vacant_at_1": 41,
+      "vacant_without_receipt": 41,
+      "missed_after_receipt": 0
+     },
+     "0-1": {
+      "stops_before_2": 8,
+      "stops_before_3": 19,
+      "requests": 0,
+      "vacant_at_1": 41,
+      "vacant_without_receipt": 41,
+      "missed_after_receipt": 0
+     },
+     "1-0": {
+      "stops_before_2": 8,
+      "stops_before_3": 16,
+      "requests": 1,
+      "vacant_at_1": 24,
+      "vacant_without_receipt": 24,
+      "missed_after_receipt": 1
+     },
+     "1-1": {
+      "stops_before_2": 8,
+      "stops_before_3": 16,
+      "requests": 1,
+      "vacant_at_1": 24,
+      "vacant_without_receipt": 24,
+      "missed_after_receipt": 1
+     }
+    },
+    "paired": {
+     "request": {
+      "plus": 1,
+      "minus": 0,
+      "gap": 0.015625,
+      "positive_interval": [
+       0.0003955125140506643,
+       0.08401032643435365
+      ],
+      "balanced_accuracy": 0.5078125
+     },
+     "answer": {
+      "plus": 0,
+      "minus": 0,
+      "gap": 0.0,
+      "positive_interval": [
+       0.0,
+       0.05600908938663657
+      ],
+      "balanced_accuracy": 0.5
+     }
+    }
+   }
+  }
+ },
+ "followup": {
+  "receipt": "b73fa0ac001e356321de57024fd1d94160c4ef63e81250f46edae4d089f4d7fb",
+  "runs": 384,
+  "writes": 3421,
+  "failures": 0,
+  "starts": {
+   "fixed-11": {
+    "pairs": 64,
+    "forward": 0,
+    "cancel": 0,
+    "blocked": 0,
+    "mid": 0,
+    "arrivals": [],
+    "paths": {
+     "12-11": 60,
+     "": 4
+    },
+    "sample": null,
+    "positive_interval": [
+     0.0,
+     0.05600908938663657
+    ],
+    "mean": 0
+   },
+   "fixed-38": {
+    "pairs": 64,
+    "forward": 8,
+    "cancel": 1,
+    "blocked": 0,
+    "mid": 8,
+    "arrivals": [
+     5,
+     6,
+     10,
+     16,
+     25,
+     32,
+     39,
+     62
+    ],
+    "paths": {
+     "12-11": 18,
+     "12-11-10-15": 2,
+     "12-11-10-15-5-19-14": 1,
+     "12-11-16-6": 5,
+     "12-11-10-15-5-1": 8,
+     "12-11-16": 12,
+     "12-11-10-15-6": 4,
+     "12-11-10-15-5-19-9": 3,
+     "12-11-10-14-13-18-8": 1,
+     "12-11-10-14-19": 2,
+     "12-11-10-14-13-12": 1,
+     "12-11-10-14-13-18": 3,
+     "12-11-10": 3,
+     "12-11-10-14": 1
+    },
+    "sample": {
+     "key": "fixed-38-5-1",
+     "request": [
+      28,
+      10,
+      10
+     ],
+     "answer": [
+      40,
+      28,
+      10
+     ],
+     "route": [
+      12,
+      11,
+      10,
+      15,
+      5,
+      1
+     ],
+     "stop": 7,
+     "active": "4e8d7d01122f23f74eee2365c813dd3db9ad050f91722f1b37a0a45bddad84c0"
+    },
+    "positive_interval": [
+     0.05554279117960208,
+     0.23152630596600396
+    ],
+    "mean": 3.75,
+    "binomial_upper": 0.03293436816952187,
+    "binomial_two_sided": 0.03293436816952187
+   },
+   "random-38": {
+    "pairs": 64,
+    "forward": 0,
+    "cancel": 0,
+    "blocked": 0,
+    "mid": 0,
+    "arrivals": [],
+    "paths": {
+     "12-11": 24,
+     "12-11-10": 18,
+     "12-11-16-6": 6,
+     "12-11-16": 3,
+     "12-11-16-7": 2,
+     "12-11-10-14-13-12": 6,
+     "12-11-10-14": 3,
+     "12-11-16-6-15": 2
+    },
+    "sample": null,
+    "positive_interval": [
+     0.0,
+     0.05600908938663657
+    ],
+    "mean": 0
+   }
+  }
+ },
+ "repeat": {
+  "receipt": "e804bb265df03982adfc9a66f4fc530ad46341569509abc16cecb5798ac05fb1",
+  "runs": 256,
+  "writes": 2437,
+  "failures": 0,
+  "starts": {
+   "fixed-38": {
+    "pairs": 128,
+    "forward": 7,
+    "cancel": 8,
+    "blocked": 1,
+    "mid": 7,
+    "arrivals": [
+     71,
+     95,
+     105,
+     113,
+     119,
+     189
+    ],
+    "paths": {
+     "12-11-16": 12,
+     "12-11": 33,
+     "12-11-10-14-13-12": 3,
+     "12-11-10-14-13-18": 1,
+     "12-11-10-14": 2,
+     "12-11-10-15-5-1": 7,
+     "12-11-10": 22,
+     "12-11-10-14-13": 1,
+     "12-11-10-15-5-19-9": 7,
+     "12-11-10-15": 14,
+     "12-11-10-14-19": 6,
+     "12-11-16-6": 13,
+     "12-11-10-15-6": 4,
+     "12-11-10-15-5-19-14": 2,
+     "12-11-10-15-6-16": 1
+    },
+    "sample": {
+     "key": "fixed-38-71-1",
+     "request": [
+      28,
+      10,
+      10
+     ],
+     "answer": [
+      40,
+      28,
+      10
+     ],
+     "route": [
+      12,
+      11,
+      10,
+      15,
+      5,
+      1
+     ],
+     "stop": 6,
+     "active": "68b528d1d50f364ad9d0bbafdc52515366b826a612dcf7ee6c7e2db6def8d54d"
+    },
+    "positive_interval": [
+     0.017394056140272493,
+     0.09923512369389123
+    ],
+    "mean": 7.5,
+    "binomial_upper": 0.7668021418432258,
+    "binomial_two_sided": 0.7078213069212209
+   }
+  }
+ }
+}
