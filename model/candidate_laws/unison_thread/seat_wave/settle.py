@@ -17,6 +17,8 @@ CHECKS = {str(i): i for i in range(1942001, 1942007)}
 FILTER = HERE / "sequential.json"
 MIX = {str(i): i for i in range(1952001, 1952004)}
 JOINT = HERE / "mixture.json"
+LAUNCH = {str(i): i for i in range(1962001, 1962004)}
+MOTION = HERE / "launch_receipts.json"
 
 
 def pin():
@@ -33,6 +35,10 @@ def filter_pin():
 
 def mix_pin():
     return dict(**pin(), mixture=s.digest(HERE / "MIX_PLAN.md"))
+
+
+def launch_pin():
+    return dict(**mix_pin(), launch=s.digest(HERE / "LAUNCH_PLAN.md"))
 
 
 def generate(repo, book, identity):
@@ -65,7 +71,9 @@ def verified(path, book, identity):
 
 
 if __name__ == "__main__":
-    if "--mix" in sys.argv:
+    if "--launch" in sys.argv:
+        generate(Path(sys.argv[1]), LAUNCH, launch_pin())
+    elif "--mix" in sys.argv:
         generate(Path(sys.argv[1]), MIX, mix_pin())
     elif "--filter" in sys.argv:
         generate(Path(sys.argv[1]), CHECKS, filter_pin())
