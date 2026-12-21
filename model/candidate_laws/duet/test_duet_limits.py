@@ -647,6 +647,22 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_odd_bill():
+    from .openwave.radar import bill, bill_archive
+
+    result = bill.verify()
+    assert result["width"] < 1 < result["changed"]
+    assert 0 < result["sharp"][0] < .021 and 1.979 < result["sharp"][1] < 2
+    assert len(result["cases"]) == 8
+    for panel in result["cases"]:
+        assert panel["observed"] == panel["predicted"]
+        if panel["probe"] == 1:
+            assert panel["compatible"] == [panel["observed"]]
+    archive = bill_archive.verify()
+    assert all(len(r["candidates"]) > 1 for r in archive["free_age"])
+    assert all(len(r["upper_candidates"]) > 1 for r in archive["flight"])
+
+
 def test_radar_transit():
     from .openwave.radar import transit
 

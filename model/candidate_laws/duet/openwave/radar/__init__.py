@@ -7,6 +7,7 @@ def checks():
     from . import cone, endpoint, reciprocal
     from . import memory, one_tick, spending
     from . import admission, front, offset, through, transit
+    from . import bill, bill_archive
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -32,6 +33,9 @@ def checks():
     cost = admission.verify()["4"]["repeat_minus_reverse_cost"]
     edge = front.verify()["rows"][-1]
     direction = offset.verify()["rows"][1]
+    calibrated = bill.verify()
+    pair = calibrated["cases"][0]["clock"]
+    archive = bill_archive.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -67,6 +71,18 @@ def checks():
         )
 
     return {
+        "odd_bill": checked(
+            "BILL",
+            f"With a common signed bill the move and hold clock comparison misses it by at most {calibrated['width']:.6f} units, below one. The larger turn control crosses one. All 20 conditional samples identify the bill at simultaneous 99% coverage.",
+        ),
+        "face_clock": checked(
+            "BILL",
+            f"Equal energy on every edge permits a release of three units or zero. Five probing contacts predict both. With every refusal and recipient on face 5, the next ready probability at 15 shifts from {pair['first']:.9f} to {pair['second']:.9f}.",
+        ),
+        "bill_resolution": checked(
+            "BILL_ARCHIVE",
+            f"All {len(archive['flight'])} flight groups admit more than one bill. In the native release records the two estimates round correctly and each leaves three possibilities under the exploratory test.",
+        ),
         "transit_clock": checked(
             "TRANSIT",
             f"At every stop the moving sign has the same .0625 phase magnitude. The two orders of a local question and a crossing give each debit and refund. Single questions predict {mobile['held']} joint entries. A subsequent move and hold have equal admission.",
