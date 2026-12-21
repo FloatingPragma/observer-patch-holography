@@ -647,6 +647,23 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_neutral_scale():
+    from .openwave.radar import concave, erasure, neutral
+
+    price = neutral.verify()
+    assert abs(price["exponent"] - 2) < 1e-12
+    assert price["third"][1] - price["rival"] > .029
+    test = erasure.verify()
+    assert test["control"]["intact_halves"] == "1/2"
+    for case in test["cases"]:
+        assert case["neutral"]["bias"] > .06
+        assert abs(case["weak"]) < 1e-12
+    assert all(r["upper"] < .25 for r in test["resolution"])
+    radial = concave.verify()
+    assert radial["mean"]["slopes"] == ["20"] * 4
+    assert radial["fitted"]["strength"] == ["1"] * 4
+
+
 def test_radar_relative_charge():
     from .openwave.radar import relative
 
