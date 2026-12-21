@@ -43,13 +43,12 @@ def predict(chart, delta, previous, outlet, *, direct=False, wait=0):
     current[F - 1, outlet] = -1
     current[F + wait, outlet] = 1
     mesh = reader.layout(chart)
-    z = np.sqrt(reader.S) * delta / 2
     if direct:
         engine = connection.Mesh(chart)
         np.testing.assert_array_equal(mesh.pair, engine.ends)
-        w = np.expm1(1j * z)[:, None, None]
-        links = np.eye(5) + w * ports.P[mesh.port] + w.conj() * ports.Q[mesh.port]
+        links = connection.turns(mesh.port, delta)
     else:
+        z = np.sqrt(reader.S) * delta / 2
         links = reader.pulses(ports.H[mesh.port], z)
     e = np.zeros_like(links)
     loops, meters = [], []

@@ -22,6 +22,8 @@ from model.candidate_laws.unison_thread.seat_wave import (
     test_wave as audit,
 )
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 NEW = tuple(str(k) for k in range(1942001, 1942007))
 OLD = tuple(str(k) for k in range(1932001, 1932007))
 ALPHA = 0.01 / 60

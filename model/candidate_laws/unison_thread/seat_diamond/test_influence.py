@@ -4,12 +4,15 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.chime import memory
 from model.candidate_laws.unison import versions
 from model.candidate_laws.unison_thread import law
 from model.candidate_laws.unison_thread.seat_diamond import influence as reader
 from model.candidate_laws.unison_thread.seat_joint import read as joint
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def saved():

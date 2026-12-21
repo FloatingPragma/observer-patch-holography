@@ -15,6 +15,8 @@ from model.candidate_laws.unison_thread.reading_check import check_readings
 from model.candidate_laws.unison_thread.seat_diamond import aperture, read
 from model.candidate_laws.unison_thread.seat_diamond import settle as s
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 
 @pytest.fixture(scope="module")
 def census():

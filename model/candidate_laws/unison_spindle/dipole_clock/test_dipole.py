@@ -25,6 +25,8 @@ from . import (
 )
 from .read import HERE
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 
 def data(name):
     return json.loads((HERE / (name + ".json")).read_bytes())

@@ -17,6 +17,8 @@ from model.candidate_laws.unison_thread.reading_check import check_readings
 from model.candidate_laws.unison_thread.seat_wave import read
 from model.candidate_laws.unison_thread.seat_wave import settle as s
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 KEYS = ("1892001", "1892002", "1892003", "1922001", "1922002", "1922003")
 WRITES = (173, 60, 34, 99, 95, 41)
 

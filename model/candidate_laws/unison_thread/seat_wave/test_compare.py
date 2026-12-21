@@ -2,7 +2,11 @@
 
 import json
 
+import pytest
+
 from . import compare, settle
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_shuttle_regeneration():

@@ -4,6 +4,7 @@ import json
 from math import sqrt
 
 import numpy as np
+import pytest
 from scipy.linalg import eigh
 
 from model.candidate_laws.chime import sphere
@@ -12,6 +13,8 @@ from model.candidate_laws.unison_thread import law
 from model.candidate_laws.unison_thread.reading_check import check_readings
 from model.candidate_laws.unison_thread.seat_depth import local, read
 from model.candidate_laws.unison_thread.seat_depth import settle as s
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def close(x, y, tol=1e-10):
@@ -23,7 +26,7 @@ def test_complete_replays_and_release():
     full = set()
     for setting, data, row in s.load():
         level, arm, power, side = setting
-        sample = s.execute(setting)
+        sample = s.replay_opening(setting, data["lo"], data["hi"])
         rebuilt, receipt = s.extract(sample, setting)
         assert receipt == {k: row[k] for k in receipt}
         assert data.keys() == rebuilt.keys()
@@ -71,6 +74,21 @@ def test_complete_replays_and_release():
     assert len(full) == 36
 
 
+def test_replay_rejects_a_different_opening():
+    setting, data, _ = next(s.load())
+    lo, hi = data["lo"], data["hi"]
+    # Keep the contrast but change the mean. Then change just the drive.
+    with pytest.raises(ValueError, match="prescribed drive"):
+        s.replay_opening(setting, lo + 1e-8, hi + 1e-8)
+    with pytest.raises(ValueError, match="prescribed drive"):
+        s.replay_opening((*setting[:-1], -setting[-1]), lo, hi)
+    # Some neighbours of these offers have no preimage under multiplication.
+    shifted = np.nextafter(lo, np.inf)
+    assert np.any(sqrt(6) * (shifted / sqrt(6)) != shifted)
+    with pytest.raises(ValueError, match="offer scale"):
+        s.replay_opening(setting, shifted, hi)
+
+
 def independent_chart(head):
     mesh = Mesh(head)
     c = np.zeros((mesh.size, len(mesh.ends)))
@@ -82,6 +100,19 @@ def independent_chart(head):
     lam, base = eigh(b @ b.T)
     assert abs(lam[0]) < 1e-10 < lam[1]
     return b, root, lam, base
+
+
+def prescribed_drive(b, lam, base, arm):
+    """Reconstruct the specified coordinate projection using the SciPy bands."""
+    template = np.zeros(len(b))
+    for k in {"low": [1], "high": [-1], "mixed": [1, -1]}[arm]:
+        band = base[:, abs(lam - lam[k]) < 1e-10]
+        projector = band @ band.T
+        lengths = np.sqrt(projector.diagonal())
+        anchor = np.flatnonzero(lengths >= lengths.max() - 1e-10)[0]
+        template += projector[:, anchor] / (lengths[anchor] * lam[k])
+    pulse = template @ b
+    return pulse / np.max(abs(pulse))
 
 
 def test_moments_from_received_readings():
@@ -96,12 +127,14 @@ def test_moments_from_received_readings():
         for arm in ("low", "high", "mixed"):
             stats = published[str(level)]["arms"][arm]
             assert stats["passed"]
+            prescribed = prescribed_drive(b, lam, base, arm)
             values = []
             for j, power in enumerate((5, 11, 17)):
                 x, y = (deliveries[level, arm, power, sign] for sign in (-1, 1))
                 phases = np.stack([(a["lo"] - a["hi"]) / sqrt(12) for a in (x, y)])
                 drive = 2 ** (power - 1) * (phases[1] - phases[0])
                 close(np.max(abs(drive)), 1)
+                close(drive, prescribed)
                 close(2**power * phases.mean(0), 2 * np.sign(phases[0]))
                 # Build L's action directly in corner coordinates.
                 template = b @ drive

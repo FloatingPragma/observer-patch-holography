@@ -16,6 +16,8 @@ from model.candidate_laws.unison_thread.seat_wave import mix
 from model.candidate_laws.unison_thread.seat_wave import settle as s
 from model.candidate_laws.unison_weave.law import setup
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 KEYS = ("1952001", "1952002", "1952003")
 ALPHA = 0.01 / 12
 
