@@ -44,7 +44,9 @@ def native(graph, sign, setting):
     for report in replies[:2]:
         np.testing.assert_allclose(report["probabilities"][0], P, atol=1e-12, rtol=0)
     for report in replies[2:4]:
-        np.testing.assert_allclose(report["probabilities"], [2/15, 2/15, 11/15], atol=1e-12, rtol=0)
+        np.testing.assert_allclose(
+            report["probabilities"], [2 / 15, 2 / 15, 11 / 15], atol=1e-12, rtol=0
+        )
     pair = replies[4]["probabilities"][4] * replies[5]["probabilities"][4]
     assert abs(pair - BOTH4) < 1e-12
 
@@ -72,9 +74,9 @@ def stationary_filter(graph):
         law.reserve2[0] = 6 + k
         _, (yes, no) = law.readiness_amplitudes(law.store_levels(0))
         np.testing.assert_allclose(
-            abs(yes)**2 * reference, exp(-duet.BETA * (3 + k / 2)), atol=1e-12, rtol=0
+            abs(yes) ** 2 * reference, exp(-duet.BETA * (3 + k / 2)), atol=1e-12, rtol=0
         )
-        np.testing.assert_allclose(abs(yes)**2 + abs(no)**2, 1, atol=1e-12, rtol=0)
+        np.testing.assert_allclose(abs(yes) ** 2 + abs(no) ** 2, 1, atol=1e-12, rtol=0)
 
 
 def transfer(graph, independent):
@@ -119,12 +121,14 @@ def transfer(graph, independent):
         dist = np.linalg.matrix_power(matrix, k)[-1]
         prob = np.bincount(count, weights=dist)
         assert abs(sum(prob) - 1) < 1e-12
-        rows.append(dict(
-            question=k,
-            probabilities=prob.tolist(),
-            mean_work=float(prob @ [0, 0.5, 1]),
-            ready=float(prob @ METER),
-        ))
+        rows.append(
+            dict(
+                question=k,
+                probabilities=prob.tolist(),
+                mean_work=float(prob @ [0, 0.5, 1]),
+                ready=float(prob @ METER),
+            )
+        )
     np.testing.assert_allclose(prob, limiting / sum(target), atol=1e-9, rtol=0)
     return dict(limiting_counts=expected, probes=rows)
 
@@ -137,10 +141,10 @@ def late_bound(graph):
     q = F(122, 125)
     assert 13 / (13 + gap) < q
     s = F(8, 15)
-    error = 20 * q**LATE / (1 - s/q) + s**LATE
+    error = 20 * q**LATE / (1 - s / q) + s**LATE
     assert error < F(1, 10**9)
     # Both-4 weight > 0.87. All remaining branches have nonnegative contrast.
-    assert F(1732, 1000)**2 < 3 and ((2 + F(1732, 1000)) / 4)**2 > F(87, 100)
+    assert F(1732, 1000) ** 2 < 3 and ((2 + F(1732, 1000)) / 4) ** 2 > F(87, 100)
     assert F(87, 100) * (F(1, 210) - error) > F(41, 10000)
     assert F(31, 32) * (F(1, 32) - F(1, 2048)) > F(29, 1000)
     assert F(87, 100) * (F(20, 210) - error) * F(29, 1000) > F(24, 10000)

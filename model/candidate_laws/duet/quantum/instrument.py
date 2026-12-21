@@ -12,12 +12,11 @@ from .. import candidate as duet
 from ..receipts import same
 
 RECEIPT = Path(__file__).with_suffix(".json")
-I = np.eye(5, dtype=complex)
+IDENTITY = np.eye(5, dtype=complex)
 I2 = np.eye(25, dtype=complex)
 SWAP = I2.reshape(5, 5, 5, 5).transpose(1, 0, 2, 3).reshape(25, 25)
 WORK = [
-    np.diag(np.sqrt((1 - duet.STRENGTH) / 3 + duet.STRENGTH * (duet.GROUP == k)))
-    for k in duet.LEVELS
+    np.diag(np.sqrt((1 - duet.STRENGTH) / 3 + duet.STRENGTH * (duet.GROUP == k))) for k in duet.LEVELS
 ]
 
 
@@ -55,10 +54,7 @@ def phase_projectors(home):
 
 
 def ready_vectors(law, opportunity):
-    return [
-        law.readiness_amplitudes(law.store_levels(home))[1]
-        for home in law.actors(opportunity)
-    ]
+    return [law.readiness_amplitudes(law.store_levels(home))[1] for home in law.actors(opportunity)]
 
 
 def pair_branches(law, op):
@@ -90,7 +86,7 @@ def pair_branches(law, op):
             continue
         for works in product(range(3), repeat=len(readers)):
             for phases in product(range(5), repeat=len(readers)):
-                local = [I, I]
+                local = [IDENTITY, IDENTITY]
                 for (axis, home), work, phase in zip(readers, works, phases, strict=True):
                     local[axis] = phase_projectors(home)[phase] @ WORK[work]
                 branches[0, 0, *works, *phases] = np.kron(*local) @ gate @ filt
@@ -105,12 +101,14 @@ def pair_check(law, op):
     expected_ready = ready_vectors(law, op)[0][0]
     np.testing.assert_allclose(
         sum(q for key, q in effects.items() if key[0] == 0),
-        np.kron(np.diag(abs(expected_ready) ** 2), I), rtol=0, atol=1e-12,
+        np.kron(np.diag(abs(expected_ready) ** 2), IDENTITY),
+        rtol=0,
+        atol=1e-12,
     )
     a, b = law.actors(op)
     # A coherent product preparation tests executable forward and conditional rays.
-    u = np.array([1, 2j, -1, .7j, 2], complex)
-    v = np.array([1j, -.7, 2j, 1, -2], complex)
+    u = np.array([1, 2j, -1, 0.7j, 2], complex)
+    v = np.array([1j, -0.7, 2j, 1, -2], complex)
     law.hands[a], law.hands[b] = u / np.linalg.norm(u), v / np.linalg.norm(v)
     psi = np.kron(law.hands[a], law.hands[b])
     probs = [float(np.linalg.norm(k @ psi) ** 2) for k in branches.values()]
@@ -149,24 +147,31 @@ def fair_table(graph):
         effects, row, _ = pair_check(law, probe)
         x, y = row["after"]["load"]
         options = [(u, a + b - u) for u in range(3) if 0 <= a + b - u <= 2]
-        assert x + y == a + b and abs(x-y) == min(abs(u-v) for u, v in options)
+        assert x + y == a + b and abs(x - y) == min(abs(u - v) for u, v in options)
         assert x - y == (2 * choice - 1) * ((a + b) % 2)
-        assert (a-1)**2 + (b-1)**2 - (x-1)**2 - (y-1)**2 == 2 * (abs(a-b) == 2)
+        assert (a - 1) ** 2 + (b - 1) ** 2 - (x - 1) ** 2 - (y - 1) ** 2 == 2 * (abs(a - b) == 2)
         mirror = opening(graph, loads=(b, a), reserves=(42, 38))
-        reverse = mirror.apply(event(mirror, (0, 1), 1-choice))
-        assert reverse["after"]["load"] == [y,x]
+        reverse = mirror.apply(event(mirror, (0, 1), 1 - choice))
+        assert reverse["after"]["load"] == [y, x]
         assert reverse["after"]["electric"] == [-row["after"]["electric"][0]]
         assert reverse["after"]["reserve2"] == row["after"]["reserve2"][::-1]
-        rows.append(dict(loads=[a,b], choice=choice, after=[x,y],
-                         flux=row["after"]["electric"][0], branches=len(effects)))
+        rows.append(
+            dict(
+                loads=[a, b],
+                choice=choice,
+                after=[x, y],
+                flux=row["after"]["electric"][0],
+                branches=len(effects),
+            )
+        )
     floor = opening(graph, loads=(0, 1), reserves=(6, 6))
     # The selected-setting-only alternative would accept the hold and reject
     # the transfer. The all-branches rule refuses both instead.
-    i = event(floor, (0,1), 0).index
-    eligible = [min(floor.load_branch(i, b)[3:]) >= duet.MINIMUM2 for b in (0,1)]
-    assert eligible == [True,False]
-    for choice in (0,1):
-        _, row, _ = pair_check(deepcopy(floor), event(floor, (0,1), choice))
+    i = event(floor, (0, 1), 0).index
+    eligible = [min(floor.load_branch(i, b)[3:]) >= duet.MINIMUM2 for b in (0, 1)]
+    assert eligible == [True, False]
+    for choice in (0, 1):
+        _, row, _ = pair_check(deepcopy(floor), event(floor, (0, 1), choice))
         assert row["outcome"] == "insufficient_reserve"
     return dict(blank_seam=rows, selected_setting_only_control=eligible, active_refuses_both=True)
 
@@ -180,21 +185,27 @@ def face_check(law, face):
         op = duet.Opportunity("face", face.index, payee)
         total = np.zeros(5 ** len(homes))
         for mask in product(range(2), repeat=len(homes)):
-            diagonal = np.array([1.])
+            diagonal = np.array([1.0])
             actual = deepcopy(law)
             row, reads = actual.compare(op, Branch(mask))
             outcomes.add(row["outcome"])
             for q, vectors, bit, home in zip(reads, ready, mask, homes, strict=True):
                 diagonal = np.kron(diagonal, abs(vectors[bit]) ** 2)
                 raw = vectors[bit] * law.hands[home]
-                np.testing.assert_allclose(q["probabilities"][bit], np.linalg.norm(raw) ** 2, rtol=0, atol=1e-12)
-                np.testing.assert_allclose(abs(np.vdot(actual.hands[home], raw)), np.linalg.norm(raw), rtol=0, atol=1e-12)
+                np.testing.assert_allclose(
+                    q["probabilities"][bit], np.linalg.norm(raw) ** 2, rtol=0, atol=1e-12
+                )
+                np.testing.assert_allclose(
+                    abs(np.vdot(actual.hands[home], raw)), np.linalg.norm(raw), rtol=0, atol=1e-12
+                )
                 assert q["answer"] == ("wait" if bit else "ready")
             if row["outcome"] == "released":
                 change = np.array(row["after"]["reserve2"]) - row["before"]["reserve2"]
                 assert np.flatnonzero(change).tolist() == [payee]
-                assert change[payee] == 2 * (np.dot(row["before"]["electric"], row["before"]["electric"])
-                                              - np.dot(row["after"]["electric"], row["after"]["electric"]))
+                assert change[payee] == 2 * (
+                    np.dot(row["before"]["electric"], row["before"]["electric"])
+                    - np.dot(row["after"]["electric"], row["after"]["electric"])
+                )
             total += diagonal
             actual.check()
             actual.budget_check()
@@ -203,69 +214,80 @@ def face_check(law, face):
 
 
 def released_face(graph):
-    law = opening(graph, pair=(0, 13), loads=(0,2))
-    route = [0,1,2,3,4,0]
+    law = opening(graph, pair=(0, 13), loads=(0, 2))
+    route = [0, 1, 2, 3, 4, 0]
     for src, dst in zip(route, route[1:]):
-        op = event(law, sorted((src,dst)), int(src<dst))
-        row, _ = law.compare(op, Branch((0,0)))
+        op = event(law, sorted((src, dst)), int(src < dst))
+        row, _ = law.compare(op, Branch((0, 0)))
         assert row["outcome"] == "odd" and law.load[dst] == 0
-    candidates = [i for i in range(law.cycles.shape[1]) if abs(law.cycles[:,i] @ law.electric) == 5]
+    candidates = [i for i in range(law.cycles.shape[1]) if abs(law.cycles[:, i] @ law.electric) == 5]
     assert len(candidates) == 1
     return law, duet.Opportunity("face", candidates[0], 0)
 
 
 def contexts(graph):
-    law = opening(graph, loads=(0,2), reserves=(7,8))
-    pair = (0,1)
+    law = opening(graph, loads=(0, 2), reserves=(7, 8))
+    pair = (0, 1)
     load_effects, _, selected = pair_check(deepcopy(law), event(law, pair, 0))
     reserve_effects, _, _ = pair_check(deepcopy(law), event(law, pair, 0, "reserve"))
     x = sum(q for k, q in load_effects.items() if k[0] == 0)
     y = sum(q for k, q in reserve_effects.items() if k[0] == 0)
-    either = sum(q for k, q in load_effects.items() if k[:2] == (0,0))
-    wait = load_effects[0,1]
+    either = sum(q for k, q in load_effects.items() if k[:2] == (0, 0))
+    wait = load_effects[0, 1]
     np.testing.assert_allclose(x, y, atol=1e-12, rtol=0)
     np.testing.assert_allclose(x, either + wait, atol=1e-12, rtol=0)
     # Squaring and renormalizing probabilities separately in each context
     # fails the same coarse read on an equal two-sector coherent preparation.
-    ray = np.kron((I[:,0]+I[:,3])/np.sqrt(2), (I[:,0]+I[:,3])/np.sqrt(2))
+    ray = np.kron(
+        (IDENTITY[:, 0] + IDENTITY[:, 3]) / np.sqrt(2), (IDENTITY[:, 0] + IDENTITY[:, 3]) / np.sqrt(2)
+    )
     source = float(np.vdot(ray, x @ ray).real)
-    split = [float(np.vdot(ray, z @ ray).real) for z in (either, wait, I2-x)]
-    coarse_squared = source**2 / (source**2 + (1-source)**2)
-    fine_squared = sum(s*s for s in split[:2]) / sum(s*s for s in split)
-    assert abs(coarse_squared-fine_squared) > 1e-5
-    return dict(ready_probability=source, ready_suboutcomes=split[:2],
-                conditional_remote_control_max_change=selected,
-                squared_weight_context_gap=abs(coarse_squared-fine_squared))
+    split = [float(np.vdot(ray, z @ ray).real) for z in (either, wait, I2 - x)]
+    coarse_squared = source**2 / (source**2 + (1 - source) ** 2)
+    fine_squared = sum(s * s for s in split[:2]) / sum(s * s for s in split)
+    assert abs(coarse_squared - fine_squared) > 1e-5
+    return dict(
+        ready_probability=source,
+        ready_suboutcomes=split[:2],
+        conditional_remote_control_max_change=selected,
+        squared_weight_context_gap=abs(coarse_squared - fine_squared),
+    )
 
 
 def locality(graph):
     def word(source, outside):
-        law = opening(graph, pair=(0,2), loads=(0,2), reserves=(7,6))
+        law = opening(graph, pair=(0, 2), loads=(0, 2), reserves=(7, 6))
         law.reserve2.fill(6)
         law.reserve2[:2] = 7
         law.energy2 = law.total()
-        law.hands[:] = I[:,3]
-        law.hands[0] = (I[:,3] + source*I[:,4]) / np.sqrt(2)
-        law.hands[10] = I[:,outside]
+        law.hands[:] = IDENTITY[:, 3]
+        law.hands[0] = (IDENTITY[:, 3] + source * IDENTITY[:, 4]) / np.sqrt(2)
+        law.hands[10] = IDENTITY[:, outside]
         rng = np.random.default_rng(224)
         settings = [duet.proposal(rng, law) for _ in range(64)]
-        disjoint = event(law, (10,11), 1)
-        _, distant = law.compare(disjoint, Branch((0,0)))
-        first = event(law, (0,1), 1)
-        one, _ = law.compare(first, Branch((0,0)))
+        disjoint = event(law, (10, 11), 1)
+        _, distant = law.compare(disjoint, Branch((0, 0)))
+        first = event(law, (0, 1), 1)
+        one, _ = law.compare(first, Branch((0, 0)))
         assert one["outcome"] == "odd"
-        last = event(law, (1,2), 0)
-        two, replies = law.compare(last, Branch((0,0)))
+        last = event(law, (1, 2), 0)
+        two, replies = law.compare(last, Branch((0, 0)))
         assert two["outcome"] == "strict" and replies[-1]["home"] == 2
         return settings, distant[0]["probabilities"][0], replies[-1]["probabilities"][4]
+
     left, outside_a, baseline = word(1, 0)
     right, outside_b, remote = word(1, 3)
     third, _, inside = word(-1, 0)
     assert left == right == third and outside_a != outside_b
     np.testing.assert_allclose(baseline, remote, atol=1e-12, rtol=0)
-    assert abs(baseline - inside) > .6
-    return dict(scheduler_draws=64, distant_ready=[outside_a,outside_b],
-                receiver_p4=[baseline,remote,inside], endpoint=2, preceding_contacts=[[0,1],[1,2]])
+    assert abs(baseline - inside) > 0.6
+    return dict(
+        scheduler_draws=64,
+        distant_ready=[outside_a, outside_b],
+        receiver_p4=[baseline, remote, inside],
+        endpoint=2,
+        preceding_contacts=[[0, 1], [1, 2]],
+    )
 
 
 def collect():
@@ -274,24 +296,29 @@ def collect():
     graph = duet.graph()
     fair = fair_table(graph)
     moves = []
-    for qa, qb, choice in product((6,7),(6,7),range(2)):
-        law = opening(graph, reserves=(qa,qb))
-        op = event(law,(0,1),choice,"reserve")
-        _, receipt, _ = pair_check(law,op)
+    for qa, qb, choice in product((6, 7), (6, 7), range(2)):
+        law = opening(graph, reserves=(qa, qb))
+        op = event(law, (0, 1), choice, "reserve")
+        _, receipt, _ = pair_check(law, op)
         moves.append(receipt["outcome"])
     face, op = released_face(graph)
     stable = opening(graph)
     # Return through an electric seam made by the actual first swap.
-    charged = opening(graph, loads=(0,1), reserves=(7,7))
-    charged.compare(event(charged,(0,1),1), Branch((0,0)))
-    _, reverse, _ = pair_check(charged, event(charged,(0,1),0))
+    charged = opening(graph, loads=(0, 1), reserves=(7, 7))
+    charged.compare(event(charged, (0, 1), 1), Branch((0, 0)))
+    _, reverse, _ = pair_check(charged, event(charged, (0, 1), 0))
     assert reverse["before"]["electric"] == [1] and reverse["after"]["electric"] == [0]
-    for pair in ((0,4),(0,6)):
-        port_case = opening(graph, pair=pair, loads=(0,2))
-        pair_check(port_case, event(port_case,pair,0))
-    return dict(fair=fair, reserve=moves, charged_reverse=reverse,
-                face=[face_check(stable,op), face_check(face,op)],
-                public_context=contexts(graph), locality=locality(graph))
+    for pair in ((0, 4), (0, 6)):
+        port_case = opening(graph, pair=pair, loads=(0, 2))
+        pair_check(port_case, event(port_case, pair, 0))
+    return dict(
+        fair=fair,
+        reserve=moves,
+        charged_reverse=reverse,
+        face=[face_check(stable, op), face_check(face, op)],
+        public_context=contexts(graph),
+        locality=locality(graph),
+    )
 
 
 def verify():

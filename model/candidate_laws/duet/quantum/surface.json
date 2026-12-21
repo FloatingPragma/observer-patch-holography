@@ -1,0 +1,129 @@
+{
+  "root": 0,
+  "opening_loads": [
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "ordered_panel": [
+    6,
+    1,
+    4
+  ],
+  "witness_sets": 42,
+  "active_stream": [
+    "load-1-1",
+    "face-0-1",
+    "reserve-22-1"
+  ],
+  "own_ticks": [
+    1,
+    1,
+    2
+  ],
+  "first_version_and_all_suppliers": {
+    "reserve-22-1": [
+      0,
+      []
+    ],
+    "face-0-1": [
+      0,
+      []
+    ],
+    "load-1-1": [
+      0,
+      []
+    ],
+    "reserve-0-1": [
+      1,
+      [
+        1
+      ]
+    ],
+    "reserve-6-1": [
+      2,
+      [
+        1
+      ]
+    ],
+    "reserve-7-1": [
+      3,
+      [
+        1
+      ]
+    ],
+    "load-24-1": [
+      4,
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "counts": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "recovered_sha256": "c794794986c99522e417558f4dd9fe4125be3fd5c20685247cac589c0842df94",
+  "missing_arms": [
+    {
+      "through": 1,
+      "retained": [
+        1,
+        4
+      ],
+      "changed_key": "reserve-22-1",
+      "alternatives": [
+        "transferred",
+        "waiting"
+      ]
+    },
+    {
+      "through": 3,
+      "retained": [
+        6,
+        4
+      ],
+      "changed_key": "reserve-7-1",
+      "alternatives": [
+        "transferred",
+        "waiting"
+      ]
+    },
+    {
+      "through": 4,
+      "retained": [
+        6
+      ],
+      "changed_key": "load-24-1",
+      "alternatives": [
+        "quiet",
+        "waiting"
+      ]
+    }
+  ],
+  "internal_phase_with_identical_exterior": [
+    4,
+    0
+  ]
+}

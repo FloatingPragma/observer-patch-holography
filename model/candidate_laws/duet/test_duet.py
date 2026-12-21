@@ -1,12 +1,17 @@
 """Rebuild the candidate assessment and test that the evidence checks discriminate."""
 
+import numpy as np
+
+from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
+from model.candidate_laws.duet.geometry.source import F
 from model.candidate_laws.duet.receipts import same
 
 
 def test_scorecard_and_observer_records():
     result = evaluation.evaluate()
     assert result["candidate"] == "duet"
+    assert all(r["evidence"] for group in result["requirements"] for r in group["criteria"])
     for path, content in evaluation.outputs(result).items():
         assert path.read_text(encoding="utf-8") == content
 
@@ -18,3 +23,23 @@ def test_receipt_roundoff_does_not_hide_different_readings():
     assert not same({"counts": [17, 31], "p": 0.126}, recorded)
     assert not same({"counts": [17, 31], "p": float("nan")}, recorded)
     assert not same({"counts": [17, 31]}, recorded)
+
+
+def test_face_work_can_change_without_a_ball_crossing():
+    """A face and its five diagonal pairs give different regional inventories."""
+    law = candidate.ExponentialRepair(np.ones(20, int), *candidate.graph())
+    law.reserve2[:] = 6
+    law.reserve2[[0, 10]] = 7
+    law.energy2 = law.total()
+    law.hands[:] = np.eye(5)[4]
+    on_face = []
+    for i, j in [(10, 15), (15, 6)]:
+        before = law.reserve2[list(F)].sum()
+        address = law.mesh.pair.tolist().index(sorted((i, j)))
+        op = candidate.Opportunity("reserve", address, int(i > j))
+        row, _ = law.compare(op, recorded_choices=[{"answer": "ready"}] * 2)
+        assert row["outcome"] == "transferred"
+        assert law.reserve2[list(F)].sum() - before == int(j in F) - int(i in F)
+        assert set(np.flatnonzero(law.reserve2 == 7)) == {0, j}
+        on_face.append(int(law.reserve2[list(F)].sum() - 30))
+    assert on_face == [0, 0]

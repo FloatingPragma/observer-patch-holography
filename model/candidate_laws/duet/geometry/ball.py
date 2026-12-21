@@ -14,9 +14,9 @@ from ..receipts import same
 RECEIPT = Path(__file__).with_suffix(".json")
 
 
-def bearings():
+def bearings(records=None):
     """Use reported neighbour contacts. Check their reuse on the full law."""
-    reports, delivery = pulse.delivered()
+    reports, delivery = pulse.delivered() if records is None else records
     edges = {tuple(sorted(homes)) for moved, homes, *_ in reports if not moved}
     assert delivery["recipients"] == 20 and len(edges) == 30
     graph = duet.graph()
@@ -67,10 +67,10 @@ def face_test(law, midpoints, pairs, n, curvature):
     )
 
 
-def collect():
+def collect(records=None):
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
-    graph, neighbours, n = bearings()
+    graph, neighbours, n = bearings(records)
     law = duet.ExponentialRepair(np.ones(20, int), *graph)
     rates = []
     for half_units in [6, 7]:
@@ -114,8 +114,8 @@ def collect():
     )
 
 
-def verify():
-    result = collect()
+def verify(records=None):
+    result = collect(records)
     if not same(result, json.loads(RECEIPT.read_text())):
         raise ValueError("Duet geometry receipt changed")
     return result

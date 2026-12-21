@@ -4,13 +4,14 @@ from collections import Counter, deque
 from fractions import Fraction
 from itertools import combinations_with_replacement
 import json
-from math import comb, exp, sqrt
+from math import comb, exp
 from pathlib import Path
 
 import numpy as np
 
 from .. import candidate as d
 from ..receipts import same
+from .row_04.persistence import gap_check
 
 RECEIPT = Path(__file__).with_suffix(".json")
 FACE = (0, 1, 2, 3, 4)
@@ -30,9 +31,7 @@ def native(graph):
     assert paid["outcome"] == "transferred" and law.total() == 123
     assert min(r["probabilities"][0] for r in replies) > 0
     for w in ("wait", "ready"):
-        row, replies = law.compare(
-            d.Opportunity("face", at, 0), recorded_choices=[dict(answer=w)] * 5
-        )
+        row, replies = law.compare(d.Opportunity("face", at, 0), recorded_choices=[dict(answer=w)] * 5)
         assert row["before"]["reserve2"] == [7, 6, 7, 6, 6]
         assert all(min(r["probabilities"]) > 0 for r in replies)
         assert row["before"] == row["after"]
@@ -43,6 +42,8 @@ def collect():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     graph = d.graph()
+    incidence = graph[1]
+    assert gap_check(incidence @ incidence.T) > 0
     assert d.MINIMUM2 == 6 and d.BETA == 1 / 16 and d.OFFER_WEIGHTS == (0.65, 0.25, 0.10)
     edges = graph[0].pair.tolist()
     neighbours = [{b for edge in edges if i in edge for b in edge if b != i} for i in range(20)]
@@ -63,9 +64,7 @@ def collect():
         visible = [v for v in state if v in FACE]
         inside[len(visible)] += 1
         signal = (
-            len(visible) == 2
-            and visible[0] != visible[1]
-            and visible[1] not in neighbours[visible[0]]
+            len(visible) == 2 and visible[0] != visible[1] and visible[1] not in neighbours[visible[0]]
         )
         linked = any(support <= neighbours[i] | {i} for i in support)
         assert not (signal and linked)

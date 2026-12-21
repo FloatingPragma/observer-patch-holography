@@ -1,0 +1,108 @@
+{
+  "histories": 256,
+  "groups": {
+    "01": {
+      "joint_bins": 64,
+      "paid": 0.7890013443920323
+    },
+    "(01)2": {
+      "joint_bins": 192,
+      "paid": 0.7290718401825594
+    },
+    "0(12)": {
+      "joint_bins": 192,
+      "paid": 0.7290718401825594
+    }
+  },
+  "delivery": {
+    "origins_per_version": [
+      [
+        2,
+        2,
+        3
+      ],
+      [
+        6,
+        6,
+        8
+      ],
+      [
+        12,
+        12,
+        14
+      ],
+      [
+        18,
+        18,
+        19
+      ],
+      [
+        20,
+        20,
+        20
+      ],
+      [
+        20,
+        20,
+        20
+      ]
+    ],
+    "rejected": [
+      "removed",
+      "duplicate",
+      "changed_tick"
+    ],
+    "example": [
+      {
+        "edge": [
+          6,
+          0
+        ],
+        "stock": 1,
+        "send_ready": 1,
+        "receive_ready": 1,
+        "sender_tick": 1,
+        "receiver_tick": 1,
+        "paid": 1
+      },
+      {
+        "edge": [
+          0,
+          1
+        ],
+        "stock": 1,
+        "send_ready": 1,
+        "receive_ready": 1,
+        "sender_tick": 2,
+        "receiver_tick": 1,
+        "paid": 1
+      },
+      {
+        "edge": [
+          1,
+          2
+        ],
+        "stock": 1,
+        "send_ready": 1,
+        "receive_ready": 0,
+        "sender_tick": 2,
+        "receiver_tick": 0,
+        "paid": 0
+      },
+      {
+        "edge": [
+          2,
+          3
+        ],
+        "stock": 0,
+        "send_ready": 1,
+        "receive_ready": 1,
+        "sender_tick": 1,
+        "receiver_tick": 1,
+        "paid": 0
+      }
+    ]
+  },
+  "double_count_mass": 0.8611164276225687,
+  "double_count_paid_if_renormalized": 0.7823498992172683
+}

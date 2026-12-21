@@ -149,10 +149,10 @@ def summarize(questions):
     )
 
 
-def collect():
+def collect(records=None):
     if not __debug__:
         raise RuntimeError("Run with Python assertions enabled")
-    reports, delivery = delivered()
+    reports, delivery = delivered() if records is None else records
     windows, route = itinerary(reports)
     groups = {key: [] for key in ("all", "outbound", "return", "away_from_0_and_19")}
     empty = Counter()
@@ -222,8 +222,8 @@ def edge_scores(reports, p, skip):
     )
 
 
-def verify():
-    receipt = collect()
+def verify(records=None):
+    receipt = collect(records)
     if json.loads(RECEIPT.read_text(encoding="utf-8")) != receipt:
         raise ValueError("Pulse receipt differs from the delivered records")
     return receipt

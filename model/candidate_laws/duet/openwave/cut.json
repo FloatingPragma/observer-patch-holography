@@ -1,0 +1,325 @@
+{
+  "cuts": [
+    {
+      "opening": [
+        0,
+        2
+      ],
+      "events": [
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ],
+          "gain": 1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            2,
+            1
+          ],
+          "after": [
+            1,
+            2
+          ],
+          "gain": -1
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "ticks": [
+            1,
+            2
+          ],
+          "before": [
+            1,
+            0
+          ],
+          "after": [
+            0,
+            1
+          ],
+          "gain": -1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "ticks": [
+            2,
+            2
+          ],
+          "before": [
+            2,
+            0
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": -1
+        }
+      ],
+      "final_ticks": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "flux_before_and_after": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "face": "released"
+    },
+    {
+      "opening": [
+        2,
+        0
+      ],
+      "events": [
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            2,
+            1
+          ],
+          "after": [
+            1,
+            2
+          ],
+          "gain": -1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ],
+          "gain": 1
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "ticks": [
+            1,
+            2
+          ],
+          "before": [
+            1,
+            2
+          ],
+          "after": [
+            2,
+            1
+          ],
+          "gain": 1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "ticks": [
+            2,
+            2
+          ],
+          "before": [
+            0,
+            2
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": 1
+        }
+      ],
+      "final_ticks": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "flux_before_and_after": [
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "face": "released"
+    },
+    {
+      "opening": [
+        1,
+        1
+      ],
+      "events": [
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            1,
+            1
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": 0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "ticks": [
+            1,
+            1
+          ],
+          "before": [
+            1,
+            1
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": 0
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "ticks": [
+            1,
+            2
+          ],
+          "before": [
+            1,
+            1
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": 0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "ticks": [
+            2,
+            2
+          ],
+          "before": [
+            1,
+            1
+          ],
+          "after": [
+            1,
+            1
+          ],
+          "gain": 0
+        }
+      ],
+      "final_ticks": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "flux_before_and_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": "stable"
+    }
+  ],
+  "same_sign_controls": 4,
+  "paths_at_minimum": {
+    "1": 6,
+    "2": 12,
+    "3": 12,
+    "4": 6,
+    "5": 2
+  },
+  "minimum_pivots": [
+    "765/8672",
+    "13167/7576"
+  ],
+  "funded_limits": {
+    "one_pair": {
+      "field_cost_upper": 74,
+      "spare_lower": 246,
+      "one_step_upper": 17
+    },
+    "balanced": {
+      "field_cost_upper": 170,
+      "spare_lower": 150,
+      "one_step_upper": 27
+    }
+  }
+}

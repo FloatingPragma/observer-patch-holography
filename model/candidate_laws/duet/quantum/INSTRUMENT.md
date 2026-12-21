@@ -40,6 +40,53 @@ The reader forms the Kraus matrices and checks their effect sums. It then compar
 
 At home 0 the binary ready effect agrees in the load and reserve contexts, after summing every subsequent branch. On the same two-score preparation its probability is **0.87494571**. Splitting the answer into partner ready and partner wait gives **0.74197712** and **0.13296859**. The operator equalities also hold with every accessible preparation on the declared code. Squaring probabilities and renormalizing separately in each context makes the coarse and refined versions differ by **0.00676583**. This is a control for additivity and context agreement. The law supplies the Born weights \(\operatorname{tr}(\rho K_\alpha^\dagger K_\alpha)\); the test establishes their compatibility on this native family. It gives neither an operational derivation of these weights nor closure on the whole effect domain required by the [finite representation theorem](../../../../Lean/EventAlgebra/FiniteBuschGleason.lean).
 
+## Which correlations can survive a completed comparison?
+
+For each of two disjoint regions let a choice between two local tests
+give a binary answer. Include every outcome, with a fixed convention
+for waits. For an effect $0\le E\le I$ the mean sign operator
+$A=2E-I$ is a self-adjoint contraction. The matrix
+
+$$
+\begin{pmatrix} A & \sqrt{I-A^2}\\ \sqrt{I-A^2} & -A \end{pmatrix}
+$$
+
+is a self-adjoint involution. Use the same extra two-dimensional
+space for both settings at one region and separate spaces for the
+two regions. Compression to the first component at each end
+recovers each cross correlation. Opposite ends commute, so the
+[finite CHSH bound](../../../../Lean/EventAlgebra/Tsirelson.lean#L220)
+on these involutions bounds the original four-term combination by
+$2\sqrt2$. This is a consequence of the supplied trace rule.
+
+There is a stronger restriction on the executable's product
+preparations. Condition on the complete common past before choosing
+the settings. A quiet turn and a transfer preserve product hands,
+possibly with their owners exchanged. A strict comparison can create
+a joint phase. Its two sharp rank-one answers leave a product again,
+for every recorded branch. Readiness and reserve or face actions
+also preserve this property. Induction gives a mixture of products
+after any completed comparisons when past records are hidden.
+
+Take independent later settings and keep the two laboratories
+disjoint through readout. Include all shared randomness independent
+of the settings in the common past. For one past, write $a_i,b_j$
+for the two local conditional mean signs, of magnitude at most one.
+The cross mean factors, so
+
+$$
+|a_0(b_0+b_1)+a_1(b_0-b_1)|
+\le |b_0+b_1|+|b_0-b_1|\le2 .
+$$
+
+Averaging preserves this bound. A joint detector at a single
+[strict event](../openwave/STRICT.md) can still witness coherence
+before projection. Its two participants interact and its calibrated
+work score can exceed one in magnitude. That detector does not
+constitute the two later independent laboratories in this argument.
+The bound leaves open other physical identifications of laboratories,
+and it gives no independent derivation of the Born weights.
+
 ## Locality of readouts, addresses and stopping
 
 For any input with a disjoint reference, summing the complete local comparison gives that reference's initial marginal, since the adjoint local channel fixes identity. As a numerical check use an entangled hand-pair/reference vector with coefficient matrix \(I_{25}/5\). The remote marginal is \(E^\top/25\) for a local effect \(E\). Checking all its entries checks the full basis of reference observables. If one keeps only both-ready results the conditioned marginal changes by as much as **0.00675551** on this control. Those selected results require access to the local outcome flag.
@@ -48,4 +95,4 @@ Each load comparison touches both endpoints and the shared seam price. Each face
 
 Under the supplied independent lottery there is no consultation of mutable records to choose an address or setting. Thus the same proposal inputs and the same relevant predecessor records give the same next detector distribution. A local deadline based on those records, including its own waits, belongs to that cone. Versioned delivery can bring more predecessors into a later comparison, at their stated delivery links. A whole-sphere analysis stop, or a scheduler that consults an undisclosed remote register, would need its own locality proof. [Adaptive scheduling and consultation](../../../../Lean/ObserverPatchHolography/Locality/AdaptiveScheduler.lean).
 
-The L0 control compares 64 proposals under identical proposal draws. A disjoint 10–11 contact changes its own ready probability from **0.82902912** to **0.97640983** when the preparation at 10 changes. It leaves observer 2's phase outcome 4 at **0.17472617** at the end of the matched odd 0–1 and strict 1–2 comparisons. Changing the signed upper input at 0 inside that two-comparison dependency cone changes the same probability at 2 to **0.82527383**. Both endpoints' actual phase labels and preceding comparisons determine the named read. The conditional test checks neither a common elapsed-time standard nor a space-time propagation speed.
+The L0 control checks 64 proposal draws for agreement. A separate control executes three prescribed comparisons. A disjoint 10–11 contact changes its own ready probability from **0.82902912** to **0.97640983** when the preparation at 10 changes. It leaves observer 2's phase outcome 4 at **0.17472617** at the end of the matched odd 0–1 and strict 1–2 comparisons. Changing the signed upper input at 0 inside that two-comparison dependency cone changes the same probability at 2 to **0.82527383**. Both endpoints' actual phase labels and preceding comparisons determine the named read. The conditional test checks neither a common elapsed-time standard nor a space-time propagation speed.

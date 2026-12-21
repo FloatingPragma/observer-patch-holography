@@ -60,6 +60,16 @@ def fixed(tapes, L):
     k = np.linalg.solve(hazard + (P * Q / 600) * L, hazard)
     np.testing.assert_allclose(hazard @ k, k.T @ hazard, atol=1e-12, rtol=0)
     assert np.linalg.eigvalsh(hazard @ k).min() > 0
+    # Check symmetry of the return prediction on the actual graph.
+    for h in range(1, 20):
+        rates = np.full(20, 0.065 * P)
+        rates[h] = 0.065 * Q
+        other = np.linalg.solve(np.diag(rates) + (P * Q / 600) * L, np.diag(rates))
+        for lag in (1, 16, 32):
+            assert (
+                abs(np.linalg.matrix_power(other, lag)[h, h] - np.linalg.matrix_power(k, lag)[0, 0])
+                < 1e-12
+            )
     result = {}
     for lag in [1, 16, 32]:
         totals = []
@@ -99,8 +109,7 @@ def comparison(path, F, k, lam, estimate, lag):
     # For ANY fixed real frequency the log score is concave in cos(omega*lag).
     # Thus the worse of the two endpoints bounds it from below.
     score = min(
-        sum(log(1 + (1 + y - 2 * c * x) / 4) for x, y in zip(a, b, strict=True))
-        for c in (-1, 1)
+        sum(log(1 + (1 + y - 2 * c * x) / 4) for x, y in zip(a, b, strict=True)) for c in (-1, 1)
     )
     return dict(
         blocks=len(a),
@@ -131,6 +140,14 @@ def modes(path, L, estimate):
             )
         )
     assert sum(record["rank"] for record in out) == 19
+
+    # Positive control for the three-point recurrence, including a sine part.
+    def wave(x):
+        return np.cos(x) + 0.3 * np.sin(x)
+
+    for lag in LAGS:
+        t = lag * 0.31
+        assert abs(1 + wave(2 * t) - 2 * np.cos(t) * wave(t)) < 1e-12
     return out
 
 
@@ -150,13 +167,14 @@ def loops(legs, mesh, D, C):
     )
 
 
-def collect():
+def collect(records=None):
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     assert d.OFFER_WEIGHTS == (0.65, 0.25, 0.1) and d.BETA == 1 / 16
-    reports, delivery = pulse.delivered()
+    reports, delivery = pulse.delivered() if records is None else records
     tapes, path, legs, calibration = readings(reports)
     mesh, D, C = d.graph()
+    assert {tuple(h) for paid, h, *_ in reports if not paid} == set(map(tuple, mesh.pair))
     L = D @ D.T
     assert np.all(np.diag(L) == 3)
     return dict(
@@ -171,8 +189,8 @@ def collect():
     )
 
 
-def verify():
-    result = collect()
+def verify(records=None):
+    result = collect(records)
     if not same(result, json.loads(RECEIPT.read_text())):
         raise ValueError("Duet signal comparison changed")
     return result

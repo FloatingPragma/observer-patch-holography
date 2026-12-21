@@ -11,20 +11,26 @@ from pathlib import Path
 from model.evaluation import evaluate as ev
 
 from . import candidate as cand
-from .geometry import ball, clock as spatial_clock
+from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave import (
+    binding,
     clock_control,
     current,
+    cut,
+    dispersion,
     field,
     histories,
+    outgoing,
     phase,
     release,
     return_clock,
     rotation,
     sectors,
+    strict,
     ticks,
 )
 from .openwave.row_04 import pair, persistence, pulse
+from .quantum import instrument, patch, surface
 
 ROOT = Path(__file__).resolve().parents[3]
 LAW = Path(__file__).resolve().parent
@@ -49,8 +55,9 @@ def evaluate():
     openwave = next(g for g in data["groups"] if g["id"] == "openwave")["criteria"]
     if [r["upstream_number"] for r in openwave] != list(range(1, 32)):
         ev.fail("the OpenWave group lists the 31 criteria in order")
+    records = pulse.delivered()
     single, bound, two, phase_result = (
-        pulse.verify(),
+        pulse.verify(records),
         persistence.verify(),
         pair.verify(),
         phase.verify(),
@@ -63,12 +70,93 @@ def evaluate():
     winding = rotation.verify()["phase"]
     outward = field.verify()["tests"][0]["same_contact"]
     shared = histories.verify()["shared_order"]
-    shape = ball.verify()
+    shape = ball.verify(records)
     timing = spatial_clock.verify()["comparison"]
     controls = clock_control.verify()["cases"]
     floor = sectors.verify()["floor"]
+    locality = instrument.verify()["locality"]
+    release_bounds = outgoing.verify()["late"]
+    separation = binding.verify()
+    wave = dispersion.verify(records)
+    region = regional_source.verify()["home13"]
+    phase_cases = strict.verify()["comparisons"]
+    signed = cut.verify()
+    composite = patch.verify()
+    boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "cut": dict(
+            status="pass",
+            detail=(
+                f"All {sum(signed['paths_at_minimum'].values())} signed paths attain the minimum spare "
+                "work. At the standard budget every balanced load opening settles almost surely."
+            ),
+            source="model/candidate_laws/duet/openwave/CUT.md",
+        ),
+        "patch": dict(
+            status="pass",
+            detail=(
+                f"Both groupings agree on all {composite['groups']['(01)2']['joint_bins']} "
+                "boundary and clock probabilities."
+            ),
+            source="model/candidate_laws/duet/quantum/PATCH.md",
+        ),
+        "surface": dict(
+            status="pass",
+            detail=(
+                f"Three panels recover {boundary['counts'][-1]} hidden packets. "
+                "The thinner exterior misses a change of phase."
+            ),
+            source="model/candidate_laws/duet/quantum/SURFACE.md",
+        ),
+        "instrument": dict(
+            status="pass",
+            detail=(
+                "An outside change leaves outcome 4 at home 2 unchanged. Changing the sender "
+                f"moves its probability from {locality['receiver_p4'][0]:.6f} to {locality['receiver_p4'][2]:.6f}."
+            ),
+            source="model/candidate_laws/duet/quantum/INSTRUMENT.md",
+        ),
+        "strict": dict(
+            status="pass",
+            detail=(
+                f"All {len(phase_cases)} settings resolve the joint sign on a prepared pair. "
+                "The ordinary conditional phase contrast reverses with the partner's block."
+            ),
+            source="model/candidate_laws/duet/openwave/STRICT.md",
+        ),
+        "regional_source": dict(
+            status="pass",
+            detail=(
+                f"The ready probability slope at 13 is {region['ready_probability']:.6f}. "
+                "The opposite face reverses sign. The two fixed charts give zero area response."
+            ),
+            source="model/candidate_laws/duet/geometry/SOURCE.md",
+        ),
+        "outgoing": dict(
+            status="pass",
+            detail=(
+                "At question 1,024 with 14, the probability of a tick at 13 falls by more than "
+                f"{release_bounds['all_phase_ready_deficit_lower']} against the quiet control."
+            ),
+            source="model/candidate_laws/duet/openwave/OUTGOING.md",
+        ),
+        "binding": dict(
+            status="pass",
+            detail=(
+                f"On {separation['placements']:,} placements, the late signal of disconnection "
+                f"has probability {separation['loose']} within 1e−12. A connected cluster gives zero."
+            ),
+            source="model/candidate_laws/duet/openwave/BINDING.md",
+        ),
+        "dispersion": dict(
+            status="pass",
+            detail=(
+                f"The archive gives {wave['holder_marks']:,} holder marks. Both local clocks give "
+                "decaying modes for this conditional position response."
+            ),
+            source="model/candidate_laws/duet/openwave/DISPERSION.md",
+        ),
         "histories": dict(
             status="pass",
             detail=(

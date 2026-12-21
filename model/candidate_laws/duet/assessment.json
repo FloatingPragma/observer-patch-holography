@@ -1,6 +1,6 @@
 {
  "title": "Duet",
- "summary": "A mobile clock response persists on the settled 20-home sphere. Diffusion fits the [single pulse](openwave/row_04/README.md). In a separate [free exchange](openwave/RETURN_CLOCK.md), two instruments agree on a phase increment. The excitation’s rest energy remains open. [Shared particle tests](openwave/README.md).",
+ "summary": "On the standard 20-home opening, balanced loads settle almost surely. A single mobile reserve half persists. A different, freely initiated phase clock measures a detector transition. [Law and geometry](README.md) · [Signed cut and settlement](openwave/CUT.md) · [Particle tests](openwave/README.md).",
  "checks": {
   "parameters": {
    "title": "Declared inputs",
@@ -65,6 +65,42 @@
   "sectors": {
    "title": "Memory at one home",
    "why": "Distinguish a stable local label from counting error."
+  },
+  "instrument": {
+   "title": "Local quantum comparisons",
+   "why": "Test fairness, conservation, normalization and influence on a distant detector."
+  },
+  "regional_source": {
+   "title": "Two regional readings",
+   "why": "Ask whether the same measured work predicts a clock and an area response."
+  },
+  "strict": {
+   "title": "Joint phase at cancellation",
+   "why": "Check which sign the two receiving detectors can read."
+  },
+  "outgoing": {
+   "title": "Distant reception",
+   "why": "Separate transferred energy from simple loss."
+  },
+  "binding": {
+   "title": "Breakup at one face",
+   "why": "Distinguish a connected cluster from three freely moving deposits."
+  },
+  "dispersion": {
+   "title": "Two clocks on one pulse",
+   "why": "Test the wave interpretation of a conditional position reading."
+  },
+  "cut": {
+   "title": "Signed loads and settlement",
+   "why": "Follow opposite deviations and test whether the reserve can trap them."
+  },
+  "patch": {
+   "title": "Composition of observers",
+   "why": "Join neighbours without counting their common event twice."
+  },
+  "surface": {
+   "title": "Recovery from a boundary",
+   "why": "Predict a hidden journal and distinguish an incomplete cut."
   }
  },
  "groups": [
@@ -89,9 +125,11 @@
      "title": "Journals are recovered from the surface",
      "requires": "Every journal entry of a named observer follows from the contacts recorded on the surface of its cut.",
      "why": "A patch of the surface holds the whole history of its observer.",
-     "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/quantum/SURFACE.md"
+     ],
+     "note": "Three neighbouring panels recover every version at 0 on the one-home cut. A larger cut can hide a phase from its exterior."
     },
     {
      "id": "H-FIELD",
@@ -99,8 +137,10 @@
      "requires": "On finer screens the readings of a patch converge to a quantum field in two space dimensions and one time.",
      "why": "The fields of physics are how observers read their histories.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/openwave/DISPERSION.md"
+     ],
+     "note": "The measured reserve current gives zero mean circulation on each face. A field limit under refinement remains open."
     }
    ]
   },
@@ -127,8 +167,10 @@
      "requires": "Surface channels generate the 3+1D field inside the observer's causal diamond.",
      "why": "Observers see three dimensions of space while their records lie on a two-dimensional sphere.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/openwave/DISPERSION.md"
+     ],
+     "note": "The conditional pulse response decays on both clocks. Identifying a propagating field in the same geometry remains open."
     },
     {
      "id": "W-ORDER",
@@ -159,8 +201,10 @@
      "requires": "The entropy change of a ball is the flux of the stress of the matter that moves through it.",
      "why": "Gravity follows from entropy when entropy measures matter.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md"
+     ],
+     "note": "Face work predicts the local clock shift. A price on the face can come from outside the proposed ball. Localized stress is open."
     },
     {
      "id": "G3",
@@ -168,8 +212,10 @@
      "requires": "A stress tensor measured on the same balls is conserved independently of the entropy readings.",
      "why": "Energy and momentum are conserved in our world.",
      "status": "open",
-     "evidence": [],
-     "note": "Conserved total price leaves regional stress open."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region"
+     ],
+     "note": "Boundary payments account for the change of work on the five homes. Those payments can leave the proposed ball empty. Stress on proper balls remains open."
     },
     {
      "id": "G4",
@@ -177,8 +223,10 @@
      "requires": "At the bound, the first variation of entropy plus area vanishes at fixed proper volume.",
      "why": "Stationary entropy at fixed volume gives Einstein's equation.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md"
+     ],
+     "note": "Opposite entropy shifts would require opposite area shifts at saturation. The fixed charts give zero. The ceiling and proper-volume premise remain open."
     },
     {
      "id": "G5",
@@ -186,8 +234,10 @@
      "requires": "Observers in ten states of motion read the same small balls with bounded errors.",
      "why": "Ten frames fix all ten components of Einstein's equation.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region"
+     ],
+     "note": "Rotating a face changes the region. Two radii give the same five answers. These tests supply neither ten velocities nor a shrinking sequence."
     },
     {
      "id": "G6",
@@ -195,8 +245,10 @@
      "requires": "One positive coupling converts entropy into area for every source.",
      "why": "One Newton constant holds for all matter.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md"
+     ],
+     "note": "No common positive gain reconciles the fixed charts with the two nonzero entropy slopes. Other area calibrations remain open."
     }
    ]
   },
@@ -209,10 +261,13 @@
      "id": "FT-SEAM",
      "title": "One fair repair rule",
      "requires": "Locality, conservation, fairness and recording define one complete quantum seam operation.",
-     "why": "Every settled record and coherent tie comes from this single local rule.",
-     "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "why": "Every settled record and fair recorded tie must come from the same comparison.",
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/quantum/INSTRUMENT.md",
+      "model/candidate_laws/duet/openwave/CUT.md"
+     ],
+     "note": "The native comparison conserves work and load with complete detector effects. The same guard on both choices keeps each admitted odd tie fair."
     },
     {
      "id": "FT-CONFLUENCE",
@@ -230,11 +285,12 @@
      "title": "No signal without contact",
      "requires": "A local write leaves the statistics of every separate register unchanged.",
      "why": "An observer learns of a distant change only through contacts.",
-     "status": "partial",
+     "status": "demonstrated",
      "evidence": [
+      "model/candidate_laws/duet/quantum/INSTRUMENT.md",
       "model/candidate_laws/duet/openwave/HISTORIES.md"
      ],
-     "note": "A complete quiet comparison preserves a remote marginal. Conditioning on both ready alters it. The archive stop consults distant records."
+     "note": "Native comparisons with the independent lottery and local deadlines preserve separate marginals. The whole-archive stop lies outside this claim."
     },
     {
      "id": "FT-BORN",
@@ -243,9 +299,10 @@
      "why": "Measured frequencies follow the Born rule.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/quantum/INSTRUMENT.md",
       "model/candidate_laws/duet/openwave/HISTORIES.md"
      ],
-     "note": "All 625 entries of the completeness relation agree on the quiet comparison. The instrument declares the quantum probability rule."
+     "note": "Complete native effects obey the trace rule and the correlation bound. The weights are supplied. Their independent derivation remains open."
     },
     {
      "id": "FT-CURRENT",
@@ -274,9 +331,11 @@
      "title": "Paired unlike charges stay distinguishable",
      "requires": "Unlike charges remain distinguishable and propagate without artificial tree trapping.",
      "why": "Particles are differences that comparisons keep finding.",
-     "status": "open",
-     "evidence": [],
-     "note": "The two released halves have no measured opposite charges."
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/CUT.md"
+     ],
+     "note": "In the signed-load dictionary both signs move, cross the cut and cancel. With standard reserves every balanced L0 opening settles almost surely. Electric identity remains open."
     },
     {
      "id": "FT-MATTER",
@@ -301,9 +360,11 @@
      "title": "A patch of observers is an observer",
      "requires": "Pooled journals of a patch match the contact ball around the patch and agree on overlaps.",
      "why": "A composite observer has one history, like a cell.",
-     "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/quantum/PATCH.md"
+     ],
+     "note": "Both groupings of three homes give the same boundary and clock records across 256 histories on a specified four-offer preparation. Pooled journals match the contact balls."
     }
    ]
   },
@@ -318,8 +379,10 @@
      "requires": "From one cell area and the whole screen as horizon, the level 202 sphere gives Lambda and expansion rates.",
      "why": "The size of the sphere sets the cosmological constant that observers measure.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/SOURCE.md"
+     ],
+     "note": "The price and entropy comparison is confined to the 20-home sphere. Horizon calibration, refinement and an acceleration prediction remain open."
     }
    ]
   },
@@ -338,7 +401,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/CURRENT.md",
-      "model/candidate_laws/duet/openwave/RELEASE.md"
+      "model/candidate_laws/duet/openwave/RELEASE.md",
+      "model/candidate_laws/duet/openwave/CUT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -491,7 +555,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/ROTATION.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/STRICT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -514,16 +579,19 @@
      "upstream_number": 8,
      "status": "open",
      "evidence": [
-      "model/candidate_laws/duet/openwave/RELEASE.md"
+      "model/candidate_laws/duet/openwave/OUTGOING.md",
+      "model/candidate_laws/duet/openwave/RELEASE.md",
+      "model/candidate_laws/duet/openwave/STRICT.md",
+      "model/candidate_laws/duet/openwave/CUT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite load deviations cancel almost surely with two spare halves. A missing half prevents cancellation. Conjugate electric charges and outgoing radiation are unestablished.",
+     "note": "After a cancellation the distant receiver distinguishes released work from loss. A static seam and ordinary payments explain the readings. Conjugate particles and outgoing radiation remain unidentified.",
      "row_review": {
-      "reading": "Opposite load deviations cancel almost surely with two spare halves. A missing half prevents cancellation.",
-      "limit": "Conjugate electric charges and outgoing radiation are unestablished.",
-      "source": "model/candidate_laws/duet/openwave/RELEASE.md",
+      "reading": "After a cancellation the distant receiver distinguishes released work from loss.",
+      "limit": "A static seam and ordinary payments explain the readings. Conjugate particles and outgoing radiation remain unidentified.",
+      "source": "model/candidate_laws/duet/openwave/OUTGOING.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -537,18 +605,19 @@
      "upstream_number": 9,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/OUTGOING.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L112"
      ],
-     "note": "No Duet assessment yet. Identify electrically neutral, light excitations among the products of a decay.",
+     "note": "At its own question 1,024 with 14, observer 13 detects the release through payments or clock answers. A neutral particle, its charge and a lightness bound remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Identify electrically neutral, light excitations among the products of a decay.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "At its own question 1,024 with 14, observer 13 detects the release through payments or clock answers.",
+      "limit": "A neutral particle, its charge and a lightness bound remain open.",
+      "source": "model/candidate_laws/duet/openwave/OUTGOING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -632,18 +701,20 @@
      "upstream_number": 13,
      "status": "open",
      "evidence": [
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/BINDING.md",
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/OUTGOING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L116"
      ],
-     "note": "No Duet assessment yet. Recover a persistent bound composite whose three constituents are identified as quarks.",
+     "note": "One face can witness the separation of three deposits with no change in total work. This excludes permanent contact binding on that preparation. Quark tags and a baryon breakup threshold remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Recover a persistent bound composite whose three constituents are identified as quarks.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "One face can witness the separation of three deposits with no change in total work.",
+      "limit": "This excludes permanent contact binding on that preparation. Quark tags and a baryon breakup threshold remain open.",
+      "source": "model/candidate_laws/duet/openwave/BINDING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -655,18 +726,19 @@
      "upstream_number": 14,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/BINDING.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L117"
      ],
-     "note": "No Duet assessment yet. Distinguish neutron and proton, obtain a heavier neutron and resolve the charge distribution.",
+     "note": "The reserve cost is identical for each of 1,540 placements. These deposits identify neither neutron nor proton. Their mass ordering and charge profiles remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Distinguish neutron and proton, obtain a heavier neutron and resolve the charge distribution.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The reserve cost is identical for each of 1,540 placements.",
+      "limit": "These deposits identify neither neutron nor proton. Their mass ordering and charge profiles remain open.",
+      "source": "model/candidate_laws/duet/openwave/BINDING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -678,18 +750,19 @@
      "upstream_number": 15,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/BINDING.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L118"
      ],
-     "note": "No Duet assessment yet. Predict the proton and neutron rest energies of 938.3 and 939.6 MeV.",
+     "note": "The measured total surplus is 1.5 for the cluster and the separated control. An independently calibrated rest energy of either baryon remains open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Predict the proton and neutron rest energies of 938.3 and 939.6 MeV.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The measured total surplus is 1.5 for the cluster and the separated control.",
+      "limit": "An independently calibrated rest energy of either baryon remains open.",
+      "source": "model/candidate_laws/duet/openwave/BINDING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -701,18 +774,19 @@
      "upstream_number": 16,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/BINDING.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L119"
      ],
-     "note": "No Duet assessment yet. Demonstrate deuteron binding and measure its electric quadrupole.",
+     "note": "The reserve ledger gives zero difference between joined and separated deposits. A deuteron, binding energy and electric quadrupole remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Demonstrate deuteron binding and measure its electric quadrupole.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The reserve ledger gives zero difference between joined and separated deposits.",
+      "limit": "A deuteron, binding energy and electric quadrupole remain open.",
+      "source": "model/candidate_laws/duet/openwave/BINDING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -724,18 +798,19 @@
      "upstream_number": 17,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/BINDING.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L120"
      ],
-     "note": "No Duet assessment yet. Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei.",
+     "note": "Every distribution of a fixed surplus is reachable at equal ledger cost on settled singles. Nuclear energies, excitations and halo lifetimes require distinct preparations.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Every distribution of a fixed surplus is reachable at equal ledger cost on settled singles.",
+      "limit": "Nuclear energies, excitations and halo lifetimes require distinct preparations.",
+      "source": "model/candidate_laws/duet/openwave/BINDING.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -747,18 +822,19 @@
      "upstream_number": 18,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/STRICT.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L121"
      ],
-     "note": "No Duet assessment yet. Identify pion and kaon states and a strange decay such as Lambda^0 -> p + pi-.",
+     "note": "Only strict comparisons change the numbers of vacancies and doubles. They remove one of each. That count cannot label pions, kaons or the products of a strange decay.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Identify pion and kaon states and a strange decay such as Lambda^0 -> p + pi-.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Only strict comparisons change the numbers of vacancies and doubles. They remove one of each.",
+      "limit": "That count cannot label pions, kaons or the products of a strange decay.",
+      "source": "model/candidate_laws/duet/openwave/STRICT.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -770,18 +846,19 @@
      "upstream_number": 19,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L122"
      ],
-     "note": "No Duet assessment yet. Demonstrate a stable neutral massive state or predict the excess gravity of galaxies from the law with amount and profile never fitted.",
+     "note": "Moving work between launch regions changes the local tick rate. An independent excess in motion and light with a predicted amplitude and profile remains open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Demonstrate a stable neutral massive state or predict the excess gravity of galaxies from the law with amount and profile never fitted.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Moving work between launch regions changes the local tick rate.",
+      "limit": "An independent excess in motion and light with a predicted amplitude and profile remains open.",
+      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -817,18 +894,19 @@
      "upstream_number": 21,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
      ],
-     "note": "No Duet assessment yet. Establish Lorentz covariance including contraction of boosted states and an operational signal-speed bound.",
+     "note": "Two observer clocks give decaying modes of the conditional position response. Boosted frame comparisons, contraction and a limiting signal speed remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Establish Lorentz covariance including contraction of boosted states and an operational signal-speed bound.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Two observer clocks give decaying modes of the conditional position response.",
+      "limit": "Boosted frame comparisons, contraction and a limiting signal speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -888,17 +966,19 @@
      "upstream_number": 24,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/OUTGOING.md",
       "model/candidate_laws/duet/openwave/SECTORS.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/STRICT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L129"
      ],
-     "note": "Two windows on one home can disagree from counting error alone. An identified muon, electron and coincident neutral products remain open.",
+     "note": "A distant receiver sees redistributed work through ordinary payments. A muon, electron and coincident neutral products have no independent tags.",
      "row_review": {
-      "reading": "Two windows on one home can disagree from counting error alone.",
-      "limit": "An identified muon, electron and coincident neutral products remain open.",
-      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
+      "reading": "A distant receiver sees redistributed work through ordinary payments.",
+      "limit": "A muon, electron and coincident neutral products have no independent tags.",
+      "source": "model/candidate_laws/duet/openwave/OUTGOING.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -912,17 +992,19 @@
      "upstream_number": 25,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/STRICT.md",
       "model/candidate_laws/duet/openwave/SECTORS.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/OUTGOING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L130"
      ],
-     "note": "A strict repair can prepare either persistent label at a home. There is no identified parent neutron, daughter coincidence or parity test yet.",
+     "note": "A pair loses both load deviations at once. A phase detector resolves the joint sign. Parent neutron, coincident decay products and a parity comparison remain open.",
      "row_review": {
-      "reading": "A strict repair can prepare either persistent label at a home.",
-      "limit": "There is no identified parent neutron, daughter coincidence or parity test yet.",
-      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
+      "reading": "A pair loses both load deviations at once. A phase detector resolves the joint sign.",
+      "limit": "Parent neutron, coincident decay products and a parity comparison remain open.",
+      "source": "model/candidate_laws/duet/openwave/STRICT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -936,18 +1018,19 @@
      "upstream_number": 26,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L131"
      ],
-     "note": "No Duet assessment yet. Derive attractive inverse-square gravity between masses and obtain its strength without fitting.",
+     "note": "A shift of the launch weights changes the two face entropies in opposite directions at fixed total work. There is no calibrated area response, inverse-square attraction or independently predicted coupling yet.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Derive attractive inverse-square gravity between masses and obtain its strength without fitting.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "A shift of the launch weights changes the two face entropies in opposite directions at fixed total work.",
+      "limit": "There is no calibrated area response, inverse-square attraction or independently predicted coupling yet.",
+      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -959,18 +1042,19 @@
      "upstream_number": 27,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "No Duet assessment yet. Predict light bending and gravitational time dilation or Shapiro delay.",
+     "note": "The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change. A universal lapse and a matched light deflection or delay remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Predict light bending and gravitational time dilation or Shapiro delay.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change.",
+      "limit": "A universal lapse and a matched light deflection or delay remain open.",
+      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -982,18 +1066,19 @@
      "upstream_number": 28,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L133"
      ],
-     "note": "No Duet assessment yet. Obtain an unfitted cosmological constant and identify the remaining gaps and a falsification.",
+     "note": "The comparison uses separate releases with different openings. One late observer still needs a calibrated signal history and an unfitted prediction of acceleration.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Obtain an unfitted cosmological constant and identify the remaining gaps and a falsification.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The comparison uses separate releases with different openings.",
+      "limit": "One late observer still needs a calibrated signal history and an unfitted prediction of acceleration.",
+      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -1005,17 +1090,18 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "Once every load is single, signed edges eventually stop changing almost surely. Other channels remain open. No paired transverse propagation or calibrated speed has been established.",
+     "note": "The pulse has zero conditional mean loop increment and the settled edge reports freeze. A freely propagating transverse signal and speed calibration remain open.",
      "row_review": {
-      "reading": "Once every load is single, signed edges eventually stop changing almost surely.",
-      "limit": "Other channels remain open. No paired transverse propagation or calibrated speed has been established.",
-      "source": "model/candidate_laws/duet/openwave/FIELD.md",
+      "reading": "The pulse has zero conditional mean loop increment and the settled edge reports freeze.",
+      "limit": "A freely propagating transverse signal and speed calibration remain open.",
+      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1029,6 +1115,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
@@ -1037,11 +1124,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "On all returns the work reading predicts the temporal phase signal through the calibrated instrument. There is no corresponding spatial phase, invariant mass or test of dispersion yet.",
+     "note": "The conditional position reading fails an undamped wave test on a held scale. An independent phase of the same moving excitation and its mass shell remain open.",
      "row_review": {
-      "reading": "On all returns the work reading predicts the temporal phase signal through the calibrated instrument.",
-      "limit": "There is no corresponding spatial phase, invariant mass or test of dispersion yet.",
-      "source": "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
+      "reading": "The conditional position reading fails an undamped wave test on a held scale.",
+      "limit": "An independent phase of the same moving excitation and its mass shell remain open.",
+      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1056,7 +1143,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/SECTORS.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/BINDING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L138"

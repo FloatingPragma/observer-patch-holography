@@ -183,5 +183,5 @@ in four versions. The [pair reader](pair.py) checks the
 [transfer projection](pair_inputs.json.gz) and also supports re-extraction
 from the two original archives. The clocks count ready answers. Neither
 delivery versions nor contact distances calibrate spacetime. The [candidate
-check](../../README.md#reproduce-the-result) verifies both receipts and
+check](../README.md#reproduce-the-result) verifies both receipts and
 the finite bounds. The [replay](replay.py) also regenerates the single run.

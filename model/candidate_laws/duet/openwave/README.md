@@ -9,6 +9,8 @@ quantization and annihilation. On the opposite hand in that preparation
 a [return to the first pair](RETURN_CLOCK.md) gives partial evidence for
 OW-03. The detector can start the clock on its own.
 
+## Reproduce the result
+
 [The shared history](HISTORIES.md) checks which events all 20 observers
 can match. The [scorecard](../SCORECARD.md) tracks all 31 rows. From
 the repository root run
@@ -19,10 +21,23 @@ python -m model.candidate_laws.duet.evaluate_law --criterion OW-04
 python -m model.candidate_laws.duet.openwave.row_04.replay
 ```
 
+The first command checks the stored calculations and regenerates the
+scorecard in memory. The third replays the recorded single release
+from its seed. A passing check can also reproduce a failed physical
+prediction. A local grade applies to the observable and preparation
+named in its evidence. The expected mark is a separate estimate.
+Only the OpenWave maintainers can award credit.
+
 ## What can the same instruments resolve?
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Moving signs](CUT.md) · 01, 08 | Both signs cross a cut and cancel. The late flux remembers the opening. | Interpreting the load unit as electric charge needs an independent measurement. |
+| [Two phase detectors](STRICT.md) · 07, 08, 18, 24, 25 | The partner's block reverses the phase contrast at cancellation. | A joint sign in this operation does not identify a particular parent or its daughters. |
+| [Distant reception](OUTGOING.md) · 08, 09, 24, 25, 29 | Removing two load deviations changes both the payment count and the clock at a distant home. | Reserve transfer explains these readings without identifying radiation or a neutral daughter. |
+| [Three deposits](BINDING.md) · 13–17, 31 | One face can rule out uninterrupted contact. Every separation has the same total cost. | Binding of identified constituents on other length scales remains open. |
+| [Pulse dispersion](DISPERSION.md) · 21, 29, 30 | A held scale distinguishes diffusion from one undamped wave on the holder clock. | Occupancy need not be a wave amplitude. |
+| [Work and clocks](../geometry/SOURCE.md) · 19, 26–28 | A shift of launch weights changes the clock and entropy readings at opposite faces. | Fixed-volume area response and calibrated gravitational motion remain open. |
 | [Energy controls](CLOCK_CONTROL.md) · 02, 03 | The frequency persists when the endpoint payment reverses and when the carrier takes an extra unit. | The transition cannot weigh the entire carrier. |
 | [Home memory](SECTORS.md) · 10, 11, 24, 25, 31 | A local clock distinguishes two persistent classes even with uncontrolled turns. | A change in an inferred label can arise from counting error. |
 | [Work and phase](RETURN_CLOCK.md) · 02, 03, 30 | Work alone predicts the returning single's phase advance. Two early phase readings select the same value from the calibrated response. | A clock of the detector itself fits. The pulse, vacancy and returning single have different records. |
@@ -126,4 +141,4 @@ physical wavelength.
    response before interpreting it as gravitating matter. OW-19, 26,
    27 and 28 need separate predictions after that shared premise.
 
-[Specification](../SPEC.md) · [Scorecard](../SCORECARD.md) · [How to reproduce](../README.md#reproduce-the-result)
+[Specification](../SPEC.md) · [Scorecard](../SCORECARD.md) · [How to reproduce](#reproduce-the-result)
