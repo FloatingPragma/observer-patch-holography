@@ -3,6 +3,7 @@
 
 def checks():
     from . import bridge, forced, paired, phase, response, visits, volume, width
+    from . import echo_phase, power, race
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -14,6 +15,11 @@ def checks():
     w = width.verify()["cases"]
     rates = volume.verify()["cases"]
     signs = phase.verify()
+    charge = power.verify()
+    moves = race.verify()
+    echo = echo_phase.verify()
+    assert echo["held"] == 16 and charge["split"]["residual"] > 7e-8
+    assert moves["matched_controls"] == 8 and moves["blocked_arms"] == 4
     a = signs["cases"]["perpendicular+"]
     b_phase = signs["cases"]["perpendicular-"]
     assert abs(a["observed"][0] - b_phase["observed"][0]) > 0.006
@@ -68,5 +74,17 @@ def checks():
         "motion_phase": checked(
             "PHASE",
             f"With all 60 first-payment probabilities matched, the chance of two successful transfers can differ by {signs['return_test']['excess']:.6f}. In a separate phase test, two settings at 5–15 predict the contrast at 5–1, {a['observed'][0]:.6f} versus {b_phase['observed'][0]:.6f}.",
+        ),
+        "second_transfer": checked(
+            "RACE",
+            f"Two movement probabilities recover the local rates on 32 funded contacts. Four onward comparisons are blocked. All {moves['matched_controls']} blank controls with shifted launch prices reproduce the movement readings.",
+        ),
+        "return_work": checked(
+            "POWER",
+            f"Across {len(charge['cases'])} preparations, six return probabilities give the prior edge work of 0, 1 or 4 units. Fifteen probabilities distinguish a fixed half signal from a mixture of blank and whole signals with the same apparent work.",
+        ),
+        "echo_phase": checked(
+            "ECHO_PHASE",
+            f"Three return probabilities and the probe sign predict the signed deposit. With an angle calibrated at 9–18 this predicts all {echo['held']} withheld phase contrasts at 0–1. A different preparation reverses the contrast at unchanged timing.",
         ),
     }
