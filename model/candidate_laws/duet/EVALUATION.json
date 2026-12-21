@@ -2,7 +2,7 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "duet",
  "title": "Duet",
- "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [A blank and a return](openwave/RETURN_CALIBRATION.md) separate a relative phase from the clock advance. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
+ "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [A blank and a return](openwave/RETURN_CALIBRATION.md) separate a relative phase from the clock advance. [At cancellation](openwave/LOOP.md) the traveller reveals a phase from its circuit. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
  "parameters": {
   "beta": {
    "value": 0.0625,
@@ -46,6 +46,41 @@
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
+  },
+  "loop": {
+   "title": "Carried phase after a circuit",
+   "why": "Does the same travelling sign reveal an interior crossing with matched endpoint records?",
+   "status": "pass",
+   "detail": "The travelling sign gives a relative phase of 0.277778 radians at cancellation. All 8 sign and direction combinations obey the payment prediction. A face repair removes the shift.",
+   "source": "model/candidate_laws/duet/openwave/LOOP.md"
+  },
+  "central": {
+   "title": "Four ticks and a relative phase",
+   "why": "Compare equal clock filters on the complete five-level response.",
+   "status": "pass",
+   "detail": "Four ticks isolate the central angle on 12 of 25 real coordinates. Both histories retain the same unequal attenuation.",
+   "source": "model/candidate_laws/duet/openwave/CENTRAL.md"
+  },
+  "listeners": {
+   "title": "Two witnesses after cancellation",
+   "why": "Test whether an earlier phase alone can change later detector records.",
+   "status": "pass",
+   "detail": "The two witnesses see both marks with probability 0.785709 or 0.880536. Holding the common receiver's coarse tag fixed removes the contrast.",
+   "source": "model/candidate_laws/duet/openwave/LISTENERS.md"
+  },
+  "turn_words": {
+   "title": "Rotation and exchange signs",
+   "why": "Separate an actual phase reversal from a small polarization change or a sign on a whole record.",
+   "status": "pass",
+   "detail": "Receiver 1 distinguishes a near minus sign from the reference at tag 4 (0.081959 versus 0.066987). Whole-history exchange signs cancel.",
+   "source": "model/candidate_laws/duet/openwave/TURN_WORDS.md"
+  },
+  "separation_work": {
+   "title": "Separating work and a neutral echo",
+   "why": "Use an independent clock to test a linear work relation at held separations.",
+   "status": "pass",
+   "detail": "The farthest cost is 4. Linear calibration on the live and blank return clocks predicts 3.755 and 2.600.",
+   "source": "model/candidate_laws/duet/openwave/SEPARATION_WORK.md"
   },
   "return_link": {
    "title": "Phase on repeated returns",
@@ -616,15 +651,18 @@
      "why": "The gauge algebra comes out of the twelve-port cell.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CENTRAL.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
-      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md",
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
      ],
-     "note": "The persistent sign exposes ten linear components and eight ideal generator directions. Cancellation gives a separate rank-25 reading with twelve inferred generators. Realizing twelve faithful reversible ports and the proper turns remains open."
+     "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
     {
      "id": "FT-GLOBAL",
@@ -633,10 +671,12 @@
      "why": "The global group decides which charges can occur.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
-      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/CENTRAL.md"
      ],
-     "note": "A uniform shift of the link generator leaves every comparison unchanged. The absolute charge reference and realized global group are open."
+     "note": "A closed trip and a later cancellation expose the phase from signed crossing work. Common phase shifts still cancel. The observed relative transformations do not select an absolute charge or a unique global gauge group."
     },
     {
      "id": "FT-PAIRS",
@@ -658,7 +698,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
-      "model/candidate_laws/duet/openwave/CURRENT.md"
+      "model/candidate_laws/duet/openwave/CURRENT.md",
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
      ],
      "note": "A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics."
     }
@@ -721,7 +762,9 @@
       "model/candidate_laws/duet/openwave/CUT.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
-      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md"
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/CENTRAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -841,18 +884,20 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "model/candidate_laws/duet/openwave/ROTATION.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "The receiver can detect a link phase. Pooling two phase replies hides it from all subsequent work and motion comparisons on this protocol. A static dipole, Larmor response and common normalization giving g near 2 remain open.",
+     "note": "A remote face repair removes a shift of 0.277778 radians on a travelling sign read at cancellation. This phase treats both doublet polarizations alike. A static dipole, Larmor precession and a common moment giving g near 2 remain open.",
      "row_review": {
-      "reading": "The receiver can detect a link phase. Pooling two phase replies hides it from all subsequent work and motion comparisons on this protocol.",
-      "limit": "A static dipole, Larmor response and common normalization giving g near 2 remain open.",
-      "source": "model/candidate_laws/duet/openwave/BACKREACTION.md",
+      "reading": "A remote face repair removes a shift of 0.277778 radians on a travelling sign read at cancellation.",
+      "limit": "This phase treats both doublet polarizations alike. A static dipole, Larmor precession and a common moment giving g near 2 remain open.",
+      "source": "model/candidate_laws/duet/openwave/LOOP.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -867,7 +912,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/ROTATION.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -890,6 +936,7 @@
      "upstream_number": 7,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/STRICT.md"
@@ -897,11 +944,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
      ],
-     "note": "The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns. The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange.",
+     "note": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. A physical rotation reference or coherent exchange of alternatives remains open.",
      "row_review": {
-      "reading": "The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns.",
-      "limit": "The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange.",
-      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
+      "reading": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible.",
+      "limit": "A physical rotation reference or coherent exchange of alternatives remains open.",
+      "source": "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -924,7 +971,9 @@
       "model/candidate_laws/duet/openwave/STRICT.md",
       "model/candidate_laws/duet/openwave/CUT.md",
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
-      "model/candidate_laws/duet/openwave/FIRST_RETURN.md"
+      "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/LISTENERS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1022,7 +1071,9 @@
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/CENTRAL.md",
+      "model/candidate_laws/duet/openwave/LOOP.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
@@ -1225,7 +1276,9 @@
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
-      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md",
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/SEPARATION_WORK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1272,6 +1325,7 @@
      "upstream_number": 22,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
@@ -1279,11 +1333,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
      ],
-     "note": "The least work increases by one unit per extra contact at separations one through five. This bound uses integer payments. Colour, physical range and the Cornell slope remain open.",
+     "note": "Minimum separating work grows by one per additional contact. Two independent return clocks miss the held work under linear calibration. Colour charges, physical range and the Cornell slope remain open.",
      "row_review": {
-      "reading": "The least work increases by one unit per extra contact at separations one through five.",
-      "limit": "This bound uses integer payments. Colour, physical range and the Cornell slope remain open.",
-      "source": "model/candidate_laws/duet/openwave/FIELD.md",
+      "reading": "Minimum separating work grows by one per additional contact. Two independent return clocks miss the held work under linear calibration.",
+      "limit": "Colour charges, physical range and the Cornell slope remain open.",
+      "source": "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1450,7 +1504,9 @@
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/GREEN.md"
+      "model/candidate_laws/duet/openwave/GREEN.md",
+      "model/candidate_laws/duet/openwave/LISTENERS.md",
+      "model/candidate_laws/duet/openwave/LOOP.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
@@ -1484,7 +1540,8 @@
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/SELF_START.md",
-      "model/candidate_laws/duet/openwave/RECOIL.md"
+      "model/candidate_laws/duet/openwave/RECOIL.md",
+      "model/candidate_laws/duet/openwave/LOOP.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

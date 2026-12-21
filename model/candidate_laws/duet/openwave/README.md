@@ -23,6 +23,14 @@ releases](FREE_PHASE.md) give weak support for the predicted angle.
 After cancellation, [a payment loop](CIRCULATION.md) changes sign
 when read on different clocks.
 
+**The traveller's own phase becomes visible at cancellation.** A
+[closed circuit](LOOP.md) detects a remote repair with matched endpoint
+prices. [Four questions](CENTRAL.md) isolate the phase on the full
+code. [A tick bound](PHASE_LIMIT.md) links the reliability of the
+travelling label to a loss of sensitivity to phase between blocks.
+After the last cancellation [two witnesses](LISTENERS.md) can agree
+on a common record without detecting an outgoing wave.
+
 **A source leaves work that a second sign can measure.** A
 [face comparison](DEFLECTION.md) can change the direction of the
 second sign. Averaging six matched source routes gives a
@@ -90,6 +98,8 @@ Only the OpenWave maintainers can award credit.
 | [Work and phase](RETURN_CLOCK.md) · 02, 03, 30 | Work alone predicts the returning single's phase advance. Two early phase readings select the same value from the calibrated response. | A clock of the detector itself fits. The pulse, vacancy and returning single have different records. |
 | [Port and charge tests](CURRENT.md) · 01, 12 | Combining phase and work raises the response rank from 10 to 25. Two orders of turns give different answers. | A common shift of the charges leaves the link readings unchanged. |
 | [Axial rotations](ROTATION.md) · 05, 06, 07 | A relative minus appears at half a turn on one ray. A full turn gives plus. | A physical rotation and an independently measured magnetic dipole remain open. |
+| [Finite turns](TURN_WORDS.md) · 06, 07 | The three doublet turns cannot give a scalar minus on every polarization. | Exchange of recorded positions supplies no coherent sum over paths. |
+| [Timed separation](SEPARATION_WORK.md) · 20, 22 | A neutral return clock distinguishes different amounts of refundable work. | Both linear fits miss the held costs. |
 | [Separation and work](FIELD.md) · 20, 22, 23, 29 | At fixed prices the same step can release or consume work. The earlier edge reading predicts the sign. | Contact counts have no physical length calibration. A changing payment alone cannot identify an interaction. |
 
 ## Source phase or receiver memory?

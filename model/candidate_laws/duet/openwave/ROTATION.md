@@ -1,5 +1,9 @@
 # Axial polarization, winding and the independent phase reading
 
+The [finite-word test](TURN_WORDS.md) extends the doublet result
+to arbitrary sequences of the three material turns and tests a
+two-particle exchange with full restoration of prices.
+
 **2a · Finite native detector comparison.** Observer 0's carried hand receives a series of actual Duet load turns. Observer 1 reads the hand after an odd transfer. The transverse polarization returns at both \(2\pi\) and \(4\pi\), and the measured relative phase returns with sign \(+1\) at both windings. A selected axial eigenray does acquire a sign \(-1\) after the half-turn. The transverse reading resolves that half-turn. A separately prepared electric link changes the interference phase, independently of the winding.
 
 [Reader](rotation.py) · [Receipt](rotation.json). From `reverse-engineering-reality`, run

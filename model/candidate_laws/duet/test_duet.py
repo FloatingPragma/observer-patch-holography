@@ -6,6 +6,7 @@ from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
 from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
+from model.candidate_laws.duet.openwave import phase_limit
 from model.candidate_laws.duet.receipts import same
 
 
@@ -24,6 +25,11 @@ def test_receipt_roundoff_does_not_hide_different_readings():
     assert not same({"counts": [17, 31], "p": 0.126}, recorded)
     assert not same({"counts": [17, 31], "p": float("nan")}, recorded)
     assert not same({"counts": [17, 31]}, recorded)
+
+
+def test_uniform_holder_clock_limit():
+    limits = phase_limit.verify()
+    assert limits["ticks_for_one_in_a_thousand"] == 5407
 
 
 def test_joint_clock_readings_at_fixed_individual_rates():

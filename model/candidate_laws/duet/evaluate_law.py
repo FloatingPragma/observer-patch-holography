@@ -16,6 +16,7 @@ from .openwave import (
     backreaction,
     binding,
     carried_current,
+    central,
     circulation,
     clock_control,
     current,
@@ -32,6 +33,8 @@ from .openwave import (
     free_phase,
     green,
     histories,
+    listeners,
+    loop,
     meeting,
     outgoing,
     pair_energy,
@@ -45,10 +48,12 @@ from .openwave import (
     rotation,
     sectors,
     self_start,
+    separation_work,
     split,
     strict,
     ticks,
     transport_clock,
+    turn_words,
     work_phase,
 )
 from .openwave.row_04 import confined, mobile, pair, persistence, pulse, survivor
@@ -95,6 +100,11 @@ def evaluate():
     potential = dipole.verify()
     ranged = range_test.verify(potential["work_potential"])
     phase_work = work_phase.verify()
+    circuit = loop.verify()
+    response = central.verify()
+    witnesses = listeners.verify()["both_ready"]
+    lengths = separation_work.verify()["affine_clock_work"]
+    winding_words = turn_words.verify()
     recurrent = return_link.verify()
     calibrated = return_calibration.verify()
     forecasts = free_phase.verify()["runs"]
@@ -133,6 +143,48 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "loop": dict(
+            status="pass",
+            detail=(
+                f"The travelling sign gives a relative phase of {circuit['calibrated_angle']:.6f} radians "
+                f"at cancellation. All {len(circuit['panels'])} sign and direction combinations obey the "
+                "payment prediction. A face repair removes the shift."
+            ),
+            source="model/candidate_laws/duet/openwave/LOOP.md",
+        ),
+        "central": dict(
+            status="pass",
+            detail=(
+                f"Four ticks isolate the central angle on {response['nonzero_modes']} of "
+                f"{response['span']} real coordinates. Both histories retain the same unequal attenuation."
+            ),
+            source="model/candidate_laws/duet/openwave/CENTRAL.md",
+        ),
+        "listeners": dict(
+            status="pass",
+            detail=(
+                f"The two witnesses see both marks with probability {witnesses[0]:.6f} or "
+                f"{witnesses[1]:.6f}. Holding the common receiver's coarse tag fixed removes the contrast."
+            ),
+            source="model/candidate_laws/duet/openwave/LISTENERS.md",
+        ),
+        "turn_words": dict(
+            status="pass",
+            detail=(
+                f"Receiver 1 distinguishes a near minus sign from the reference at tag 4 "
+                f"({winding_words['driven']['phase'][4]:.6f} versus "
+                f"{winding_words['reference']['phase'][4]:.6f}). Whole-history exchange signs cancel."
+            ),
+            source="model/candidate_laws/duet/openwave/TURN_WORDS.md",
+        ),
+        "separation_work": dict(
+            status="pass",
+            detail=(
+                f"The farthest cost is 4. Linear calibration on the live and blank return clocks predicts "
+                f"{lengths['live']['predicted_work'][1]:.3f} and {lengths['blank']['predicted_work'][1]:.3f}."
+            ),
+            source="model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
+        ),
         "return_link": dict(
             status="pass",
             detail=(

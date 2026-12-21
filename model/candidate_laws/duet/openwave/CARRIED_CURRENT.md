@@ -12,6 +12,12 @@ ends by cancelling the signed pair. The sharp analyser at the end has
 access to components hidden during persistent motion. The two results
 concern different tests.
 
+An [interior crossing](LOOP.md) is detectable when observers follow
+the travelling sign itself into a later cancellation. The [four-tick
+comparison](CENTRAL.md) isolates a central phase across the whole
+code. A [clock bound](PHASE_LIMIT.md) limits the sensitivity of late
+detectors per opening, including all waits and failed matches.
+
 [Calculation](carried_current.py) · [Record](carried_current.json).
 Run `python -m model.candidate_laws.duet.openwave.carried_current`
 from the repository root. Entries are calculated probabilities of

@@ -173,7 +173,10 @@ and implement the sixty proper turns on that same response.
 [Lean's dimension result](../../../../Lean/Screen/SMStructureAdequacySurface.lean#L195)
 assumes the classification and centre bounds. A word of calibrated
 comparisons that undoes the filtering while varying the central
-phase would test the first gap.
+phase would test the first gap. The [four-tick comparison](CENTRAL.md)
+now supplies that phase relative to an equally filtered reference.
+It also proves that no finite native trajectory of one full hand
+undoes its filtering exactly, even when waits are included.
 
 ## A return distinguishes a relative phase
 
