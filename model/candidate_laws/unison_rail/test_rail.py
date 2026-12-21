@@ -67,8 +67,43 @@ def test_weighing_at_one_home(hand):
             lo, hi = row["bounds"][key]
             assert lo <= target <= hi
         if hand == "loom":
-            assert counts["complete"] == counts["issue"] > 0
-            assert row["example"]["to"] is not None
+            # A stop can leave a residual turn below voltage resolution.
+            # Check the delivered interval before testing eligibility.
+            bank = tape["lab"][:, 44, -law.WIDTH :]
+            port = list(info["neighbors"][44]).index(47)
+            (release,) = bank[bank[:, 0] == 1086, 6:-18].reshape(-1, 3, 26)[:, port]
+            np.testing.assert_array_equal(
+                release[[1, 2, 8, 9, 10, 14, 15]],
+                [local.U, -338679, 169254, 0, local.U, -551899, -213220],
+            )
+            if release[0] == local.U:
+                assert counts["complete"] == counts["issue"] == 1
+                assert row["example"]["edge"] == [44, 47]
+                assert row["example"]["to"] == 45
+            else:
+                assert release[0] == 2 * local.U
+                assert counts.get("issue", 0) == counts.get("complete", 0) == 0
+                assert row["example"] is None
+    assert readings[0] == readings[1]
+
+
+def test_loom_crossing_and_clock_at_level_two():
+    # Keep an unconditional positive forecast on the published crossing.
+    source = law.trial("loom", 2, 100193, "axial")
+    readings = []
+    for h in (0, 319):
+        info, tape = observer.delivered(*source, who=h, corner_bundle=True)[:2]
+        row = read.read(info, tape, "loom", "axial")[0]
+        readings.append(row)
+        assert row["counts"]["complete"] == row["counts"]["issue"] == 3
+        hit = row["example"]
+        assert (hit["origin"], hit["mark"], hit["q"]) == ([217, 219], 1161, -1)
+        assert hit["edge"] == [219, 217] and hit["to"] == 230
+        assert hit["valid"] and hit["clock"]
+        assert hit["fraction"][0] <= hit["actual"] <= hit["fraction"][1]
+        assert hit["predicted"][0] <= hit["observed"] <= hit["predicted"][1]
+        assert hit["actual"] == pytest.approx(0.244616, abs=5e-7)
+        assert hit["observed"] == pytest.approx(0.846490, abs=5e-7)
     assert readings[0] == readings[1]
 
 
@@ -100,8 +135,16 @@ def test_only_the_opening_drive_enters_the_forecast():
     before = local.single(own, higher)
     (key,) = [k for k, item in before.items() if k[1] == port and item["mark"] == 1062]
     row = before[key]
-    assert row["match"] and row["agrees"] and row["q"] == -1
+    assert row["match"] and row["q"] == -1
     s = int(np.flatnonzero(own[:, -law.WIDTH] == row["mark"])[0])
+    release = own[s + 1, -law.WIDTH + 6 : -18].reshape(3, 26)[port]
+    volts = release[14:16] / local.U
+    assert read.agree(read.launch(volts), read.Band(*row["rate"]))
+    if release[0] == local.U:
+        assert row["agrees"] and row["weighed"] is not None
+    else:
+        assert release[0] == 2 * local.U
+        assert not row["agrees"] and row["weighed"] is None
     # Hide the controller, fine timer, analyzers, fringes and second meter.
     masked = own[: s + 2].copy()
     bank = masked[:, -law.WIDTH :]
