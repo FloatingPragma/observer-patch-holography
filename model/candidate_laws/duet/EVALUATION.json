@@ -229,6 +229,20 @@
    "detail": "Two extra face answers select one of 7,838 simple paths. With additional pairs a probe can move or fail even at identical labelled face contrasts and identical total work.",
    "source": "model/candidate_laws/duet/openwave/calorimeter/origin/README.md"
   },
+  "order_at_cancellation": {
+   "title": "Which trip came first?",
+   "why": "Can the last receiver distinguish two orders even when every admission and earlier free answer has the same distribution?",
+   "status": "pass",
+   "detail": "Using free turns and the final answer at 5, observers recover the hidden order in 146 of 192 releases. The gain over equal odds is 35.46 nats. The two orders give identical distributions for all earlier free answers.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md"
+  },
+  "delayed_question": {
+   "title": "How much memory can the final answer reveal?",
+   "why": "Does a single binary memory suffice for two questions selected after the trips, with no access to earlier journals?",
+   "status": "pass",
+   "detail": "Receiver 5 gets 1,609 of 2,048 questions right. A single bit fixed before the question with no other input falls short. Three symbols and shared randomness reproduce all eight tag probabilities.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md"
+  },
   "first_light": {
    "title": "Locating a cancellation by its first payments",
    "why": "How many listeners can locate a hidden source and forecast the other listeners’ records?",
@@ -1460,6 +1474,7 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
+      "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
@@ -1513,6 +1528,8 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/settled/BLIND.md",
+      "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
+      "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
       "model/candidate_laws/duet/openwave/row_04/README.md",
       "model/candidate_laws/duet/openwave/REMAINING_PAIR.md",
       "model/candidate_laws/duet/openwave/REMAINING_LISTENER.md",
@@ -1650,6 +1667,8 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/calorimeter/README.md",
+      "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
+      "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
       "model/candidate_laws/duet/openwave/settled/PRICE.md",
       "model/candidate_laws/duet/openwave/settled/FREE.md",
       "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
@@ -2322,6 +2341,7 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
+      "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/ROUTE_PHASE.md",
       "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",

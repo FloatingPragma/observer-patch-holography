@@ -218,3 +218,10 @@ python -B -c 'from model.candidate_laws.duet.openwave import calorimeter as c; c
 python -B -m model.candidate_laws.duet.openwave.calorimeter.audit
 python -B -m model.candidate_laws.duet.openwave.calorimeter.release --generate
 ~~~
+
+## What survives a closed trip?
+
+The [admission comparison](ORDER.md) and [receiver 5](ARRIVAL.md)
+separate two consequences of changing the order of visits. The second
+test keeps every admission probability matched. The receiving answer
+still carries information when the signs cancel.

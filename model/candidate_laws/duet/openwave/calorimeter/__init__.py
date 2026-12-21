@@ -8,7 +8,7 @@ from ...receipts import same
 
 
 def verify():
-    from . import chart, meter, origin, phase_credit, phase_static
+    from . import arrival, chart, memory, meter, origin, phase_credit, phase_static
 
     if not __debug__:
         raise RuntimeError("Use assertions")
@@ -34,4 +34,7 @@ def verify():
         assert same(
             data, json.loads(Path(__file__).with_name(name + ".json").read_text())
         ), name
-    return dict(clock=forecasts, energy=empirical, source=origin.verify(), phase=phase)
+    return dict(
+        clock=forecasts, energy=empirical, source=origin.verify(), phase=phase,
+        flight=arrival.verify(), memory=memory.verify(),
+    )

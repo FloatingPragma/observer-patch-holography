@@ -94,3 +94,10 @@ difference is +.00025486. At $k=6$ it is −.00004019. A separate
 native comparison checks both participants. The static work
 reading survives these controls. Predicting subsequent motion
 also requires information about the preceding comparisons.
+
+## Removing the admission difference
+
+[The hidden-order experiment](ARRIVAL.md) uses two different visit
+counts and an upper hand whose readiness is independent of direction.
+There the order changes the final tag while leaving the entire earlier
+free record equal in distribution.

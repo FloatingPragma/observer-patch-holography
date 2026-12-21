@@ -27,7 +27,11 @@ predict all eight values. A literal inverse distance law on the tested
 homogeneous 3D charts fails a held ratio under common clock calibration.
 [Which source is present](calorimeter/origin/README.md) and [which
 trip occurred first](calorimeter/ORDER.md) can still affect the next
-move at equal total work.
+move at equal total work. [Receiver 5](calorimeter/ARRIVAL.md)
+recovers the order on 146 of 192 releases even with equal probabilities
+for every earlier free answer. Under [two delayed questions](calorimeter/MEMORY.md),
+one bit retained before the question falls short on its own. Three
+classical symbols with shared randomness suffice.
 
 [One free pulse](writer/README.md) selects paths for a guided work
 test between any two homes. In [154 histories](writer/SURVEY.md) probe

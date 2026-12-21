@@ -202,6 +202,8 @@ def evaluate():
     after = settled.verify()
     comparison = calorimeter.verify()
     free_work = comparison["energy"]
+    arrival_order = comparison["flight"]
+    delayed = comparison["memory"]["totals"]
     clock_work = comparison["clock"]
     moving = free_work["counts"]
     arms = after["audit"]["pooled"]
@@ -553,6 +555,26 @@ def evaluate():
                 "identical labelled face contrasts and identical total work."
             ),
             source="model/candidate_laws/duet/openwave/calorimeter/origin/README.md",
+        ),
+        "order_at_cancellation": dict(
+            status="pass",
+            detail=(
+                f"Using free turns and the final answer at 5, observers recover the hidden "
+                f"order in {arrival_order['totals']['correct']} of {len(arrival_order['trials'])} "
+                f"releases. The gain over equal odds is "
+                f"{arrival_order['log_ratios']['over_hidden_coin']:.2f} nats. "
+                "The two orders give identical distributions for all earlier free answers."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
+        ),
+        "delayed_question": dict(
+            status="pass",
+            detail=(
+                f"Receiver 5 gets {delayed['correct']:,} of {delayed['trials']:,} questions right. "
+                "A single bit fixed before the question with no other input falls short. "
+                "Three symbols and shared randomness reproduce all eight tag probabilities."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
         ),
         "first_light": dict(
             status="pass",
