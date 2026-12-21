@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from .law import settle, receive
 from ..unison_induction.law import collider, KERNEL
-from ..unison_induction.records import require
+from ..unison_induction.records import require, require_pair
 from ..unison_induction.release import pack, restore
 from ..unison_loom.connection import Mesh, central, Y
 from ..unison_weave.law import setup
@@ -65,6 +65,7 @@ def prefix(graph, lo, hi):
 
 def read(sample, arm):
     d = receive(sample, arm)
+    require_pair(d, vacancy=16)
     require(len(d["lab"]) == 1, "did not settle in one report")
     h = d["hands"][0]
     graph = {k: d["log"][k] for k in ("neighbors", "faces", "level", "partners", "ballots")}

@@ -169,6 +169,16 @@ must reproduce each complete sample byte for byte in the same environment.
 The [independent calculation](paths.py) instead enumerates paths and
 multiplies oriented link matrices from the received prefixes.
 
+For Induction, Crossing, Work, Carry and Twin the experimenter supplies
+the law and the choice of carrier and detector. The seals verify the
+delivered records. Two rules that produce identical packets can give
+the same seals. The [archive audit](audit.py) replays each Induction
+booking and its ordinary controls from the specified seed and settings.
+It checks the contact words and detector outcomes exactly, allows an
+absolute difference of $10^{-8}$ on meter readings across builds and
+verifies each seal against the original readings. The replay uses the
+seed only to check the archive. The observer forecast uses the packets.
+
 The local full release has 14,902 settlements including the 54 ordinary
 controls. With NumPy 2.3.5 its manifest SHA-256 was
 `2612d1fbe6f6d4f2914a2fa7ddef50854334fbbd6a7cbe5ac54017ddc766fead`.

@@ -5,6 +5,7 @@ import numpy as np
 from ..chime import delivery, sphere, memory
 from ..unison import candidate, observer, versions
 from .forecast import predict
+from .slot import Induction
 
 
 def require(test, description):
@@ -163,13 +164,20 @@ def inspect(inbox, carry=False, protocol=None):
 
 
 def receive(sample, arm, homes=(0, 6)):
-    return verify_delivery(sample, "unison_induction_" + arm, homes)
+    return verify_delivery(sample, Induction, arm, homes)
 
 
-def verify_delivery(sample, label, homes, *, carry=False, protocol=None):
+def verify_delivery(sample, carrier, arm, homes, *, protocol=None):
+    """Verify delivered packets given the declared law and experimental arm.
+
+    The label is archive metadata. The seals cover the measurements, so
+    identical packets alone cannot distinguish laws with identical readings.
+    """
     require(bool(homes), "no receivers")
     log, tape, book = sample
+    label = carrier.law + "_" + arm
     require(log["law"] == label and log["schedules_checked"] == 2, "archive parameters")
+    require(arm in carrier.charges, "unknown arm")
     packets = list(observer.packets(log, tape, book))
     # All deliveries contain exactly the same addressed packets. Replay
     # their common contents once, then verify each private seal.
@@ -180,7 +188,7 @@ def verify_delivery(sample, label, homes, *, carry=False, protocol=None):
             "different packets",
         )
     with versions.active_reads(mask):
-        active, result = inspect(inboxes[0][0], carry, protocol)
+        active, result = inspect(inboxes[0][0], bool(carrier.carry_columns), protocol)
     T = result["log"]["passes"]
     for h, (inbox, routes) in zip(homes, inboxes, strict=True):
         require(inbox[0]["home"] == h, "recipient address")
@@ -189,6 +197,22 @@ def verify_delivery(sample, label, homes, *, carry=False, protocol=None):
         require(np.all(book["hand"][T:end, h] == 0), "delivery sign")
         versions.check_seal(routes, T, h, inbox[0]["root"], active, -1, book["local_root"][h])
     return result
+
+
+def require_pair(record, *, source=0, vacancy=11, levels=(0,)):
+    """Check the one-pair preparation before using the named source's cut or target."""
+    opening = record["loads"][0]
+    expected = np.ones_like(opening)
+    expected[source], expected[vacancy] = 2, 0
+    lab = record["lab"]
+    require(
+        record["log"]["level"] in levels
+        and np.array_equal(opening, expected)
+        and len(lab)
+        and lab[0, source, 4] == 1
+        and not lab[:, :, 5].any(),
+        "wrong one-pair launch",
+    )
 
 
 def forecast(record, k, q):

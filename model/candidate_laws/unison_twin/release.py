@@ -10,7 +10,7 @@ import zipfile
 import numpy as np
 from ..unison_carry.release import predict
 from ..unison_induction.law import collider, KERNEL
-from ..unison_induction.records import require
+from ..unison_induction.records import require, require_pair
 from ..unison_induction.release import pack, restore
 from .law import settle, receive
 from .routes import Trip
@@ -47,12 +47,7 @@ def read(sample, arm, case):
     a = trip.origin
     d = receive(sample, arm, (0, 1, trip.vacancy))
     lab, codes = d["lab"], d["codes"]
-    initial = np.ones(20, int)
-    initial[a], initial[trip.vacancy] = 2, 0
-    require(
-        np.array_equal(initial, d["loads"][0]) and lab[0, a, 4] == 1 and not lab[:, :, 5].any(),
-        "launch",
-    )
+    require_pair(d, source=a, vacancy=trip.vacancy)
     (t, h), carry = predict(codes, lab[:, :, :3], -1)
     require(np.array_equal(lab[:, :, 6:9], carry), "carry")
     require(np.argwhere(d["hands"] > 0).tolist() == [[t, h]], "capture")

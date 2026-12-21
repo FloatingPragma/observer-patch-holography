@@ -13,7 +13,7 @@ from ..unison_induction import law as induction, records as ind
 from ..unison_induction.release import pack, restore
 from ..unison_induction.isolated import Pair
 from ..unison_induction.capacity import first_limit
-from ..unison_induction.records import require
+from ..unison_induction.records import require, require_pair
 from ..unison_loom.connection import Mesh, central
 from ..unison_weave.law import setup
 from ..chime import ports
@@ -30,6 +30,7 @@ class Free(Pair):
 def score(sample, group, arm):
     receive = dict(work=law.receive, crossing=crossing.receive, induction=ind.receive)[group]
     d = receive(sample, arm, (0, 6, 11))
+    require_pair(d, levels=Free.levels)
     codes = d["codes"]
     predicted = {}
     if group == "induction":
@@ -59,6 +60,7 @@ def score(sample, group, arm):
 
 def route(sample, arm):
     d = law.receive(sample, arm, (0, 6, 16))
+    require_pair(d)
     m = Mesh(d["log"])
     e = m.ends.tolist().index([0, 6])
     g = d["gains"]

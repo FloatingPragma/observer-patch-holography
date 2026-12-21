@@ -51,4 +51,4 @@ def settle(level, seed, arm="minus", forward=None, fixture=None):
 
 
 def receive(sample, arm, homes=(0, 6)):
-    return verify_delivery(sample, Carry.law + "_" + arm, homes, carry=True)
+    return verify_delivery(sample, Carry, arm, homes)

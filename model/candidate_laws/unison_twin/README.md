@@ -130,7 +130,8 @@ For a flat inertial home frame the [return requirement](../REQUIREMENTS.md#clock
 would imply $H\le D$ if these calibrated readings measured proper
 time. Ballot fails even at zero assigned range. A constant change of
 relative units cannot rescue both its moving and stationary comparisons.
-The stationary comparison requires a multiplier of at least
+At rest the two clocks share a path and must show equal proper times.
+The stationary comparison therefore requires a multiplier of at least
 $1.860/2.072$ on the carried reading. The trip needs at most
 $2.110/3.905$. This exclusion concerns the stated instrument and
 geometry. It does not exclude other lapses or clock laws.

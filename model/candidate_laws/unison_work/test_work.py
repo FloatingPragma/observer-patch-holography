@@ -4,6 +4,7 @@ import pytest
 import numpy as np
 from ..unison_induction import law as induction
 from ..unison_induction.slot import phase
+from ..unison_crossing.release import Coil
 from ..unison_crossing.shuttle import Shuttle
 from ..unison_loom.connection import H, Y
 from .law import settle, Work
@@ -42,6 +43,12 @@ def test_seven_transfers():
     for arm in ("minus", "plus"):
         row = route(settle(0, 2000571, arm, fixture=Shuttle(0)), arm)
         assert row["crossings"] == 7
+
+
+def test_free_score_rejects_the_coil_opening():
+    sample = settle(0, 2000571, fixture=Coil(0))
+    with pytest.raises(ValueError, match="one-pair launch"):
+        score(sample, "work", "minus")
 
 
 def test_single_pair_and_bound():

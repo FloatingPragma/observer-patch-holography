@@ -30,4 +30,4 @@ def settle(level, seed, arm="minus", forward=None, fixture=None):
 
 
 def receive(sample, arm, homes=(0, 6)):
-    return verify_delivery(sample, Crossing.law + "_" + arm, homes)
+    return verify_delivery(sample, Crossing, arm, homes)

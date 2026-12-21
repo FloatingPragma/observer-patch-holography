@@ -121,8 +121,6 @@ def settle(seed, arm, fixture, forward=None):
 
 
 def receive(sample, arm, homes=(0, 1, 4, 6)):
-    result = verify_delivery(
-        sample, Twin.law + "_" + arm, homes, carry=True, protocol=protocol(arm)
-    )
+    result = verify_delivery(sample, Twin, arm, homes, protocol=protocol(arm))
     require(np.all(result["lab"][:, :, 9] == (2 if arm.endswith("_y") else 1)), "basis")
     return result

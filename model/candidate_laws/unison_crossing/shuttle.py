@@ -8,7 +8,7 @@ import json
 import zipfile
 from hashlib import sha256
 from concurrent.futures import ProcessPoolExecutor
-from ..unison_induction.records import require
+from ..unison_induction.records import require, require_pair
 from .law import settle, receive
 from .release import Coil
 from ..unison_induction.forecast import natural
@@ -62,6 +62,7 @@ class Shuttle(Coil):
 
 def read(sample):
     d = receive(sample, "minus", (0, 6, 16))
+    require_pair(d)
     m = Mesh(d["log"])
     e = m.ends.tolist().index([0, 6])
     g = d["gains"]

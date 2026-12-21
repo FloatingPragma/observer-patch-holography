@@ -12,7 +12,7 @@ from ..unison_induction.isolated import Pair
 from ..unison import observer
 from .law import settle, receive
 from ..unison_induction.law import collider, KERNEL
-from ..unison_induction.records import require
+from ..unison_induction.records import require, require_pair
 from ..unison_induction.slot import CHARGE
 
 
@@ -45,6 +45,7 @@ def predict(codes, visits, q):
 
 def read(sample, arm):
     d = receive(sample, arm, (0, 6, 11))
+    require_pair(d, levels=Opening.levels)
     (t, h), carry = predict(d["codes"], d["lab"][:, :, :3], CHARGE[arm])
     require(np.array_equal(d["lab"][:, :, 6:], carry), "bad excess")
     require(np.argwhere(d["hands"] > 0).tolist() == [[t, h]], "bad destination")

@@ -7,6 +7,7 @@ import pytest
 from ..unison_loom.connection import Y
 from ..unison_spindle.law import STEP
 from .apparatus import Relay, Setting
+from .audit import check_booking
 from .forecast import natural, prob
 from .isolated import compare
 from .paths import check
@@ -134,6 +135,28 @@ def test_uncontrolled_and_inactive_bookings():
         assert (d["hands"] > 0).sum() <= 1
     with pytest.raises(ValueError, match="Level 0"):
         settle(1, 37, fixture=Setting("deep"))
+
+
+def test_declared_arm_and_independent_booking_replay():
+    cfg = Relay("left", True, True)
+    sample = settle(0, 2000545, fixture=cfg)
+    job = (0, 2000545, "minus", cfg)
+    check_booking(sample, job)
+    # The unshifted pulse has the same booking number and launch.
+    with pytest.raises(ValueError, match="booking readings"):
+        check_booking(sample, (0, 2000545, "minus", Relay("left", True, False)))
+    changed = deepcopy(sample)
+    changed[0]["law"] = "unison_induction_frozen"
+    with pytest.raises(ValueError, match="unknown arm"):
+        receive(changed, "frozen")
+    # A supported declaration can also be wrong for these records.
+    changed[0]["law"] = "unison_induction_plus"
+    with pytest.raises(ValueError, match="booking readings"):
+        check_booking(changed, (0, 2000545, "plus", cfg))
+    changed = deepcopy(sample)
+    changed[2]["local_root"][14, 0] ^= 1
+    with pytest.raises(ValueError, match="bad commit"):
+        check_booking(changed, job)
 
 
 def test_isolated_route():

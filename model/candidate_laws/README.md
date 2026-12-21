@@ -70,6 +70,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Crossing](unison_crossing/README.md) | Splitting a transfer across the field update changes which home captures the carrier. Survival over seven transfers depends on the apparatus. |
 | Small experiment | [Unison Work](unison_work/README.md) | The electric energy change predicts a crossing. With the routing apparatus removed, the charged carrier often stops early. |
 | Small experiment | [Unison Carry](unison_carry/README.md) | Recording excess flux removes a transport failure for one double and one vacancy. A tag on the load predicts the same endpoint. |
+| Small experiment | [Unison Twin](unison_twin/README.md) | A returning clock can record more turns than the clock at home. Matching the visit order at both ends removes that reversal. Neither order measures time in flight. |
 
 ## What we have learned
 

@@ -55,6 +55,17 @@ def test_complete_reverse_and_mirrored_carry():
         receive(c, "minus")
 
 
+def test_charge_cut_requires_the_declared_source():
+    from ..unison_twin.routes import Trip
+
+    # A valid Carry return to the launch at 1 cannot measure transport from 0.
+    sample = settle(0, 2000571, fixture=Trip("back1"))
+    record = receive(sample, "minus")
+    assert record["lab"][0, 1, 4] == 1 and record["hands"][-1, 1] == 1
+    with pytest.raises(ValueError, match="one-pair launch"):
+        read(sample, "minus")
+
+
 def test_no_overflow_preserves_the_two_paths():
     cfg = Setting("left", True)
     base = induction.settle(0, 2000544, fixture=cfg)

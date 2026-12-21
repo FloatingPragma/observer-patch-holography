@@ -8,7 +8,7 @@ import zipfile
 
 import numpy as np
 from .law import KERNEL, collider, settle
-from .records import receive, require
+from .records import receive, require, require_pair
 from .release import pack, restore
 
 
@@ -36,6 +36,7 @@ def compare(seed, service=None, archive=None):
             archive.writestr(f"{seed}-{arm}.npz", raw)
         sample = restore(raw)
         rows[arm] = receive(sample, arm)
+        require_pair(rows[arm])
         if arm == "minus":
             base = sample
         if arm == "idle":
