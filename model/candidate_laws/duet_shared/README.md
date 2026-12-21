@@ -16,7 +16,8 @@ give a different prediction. The final law remains open.
 [Echo clocks](ECHO.md) · [Distances from return times](RANGES.md) ·
 [Predicting a missing face](OUTSIDE.md) ·
 [Testing the prediction after a strict repair](FACE.md) ·
-[Work measured by a signed probe](JUNCTION.md)
+[Work measured by a signed probe](JUNCTION.md) ·
+[Which way the halves meet](RIM.md)
 
 ## 1 · What changes at a contact
 

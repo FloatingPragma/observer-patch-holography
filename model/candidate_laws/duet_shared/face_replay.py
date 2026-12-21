@@ -71,10 +71,11 @@ def launch(r, prob):
     return set(edge)
 
 
-def verify(folder, caps, r):
+def check_free(r, holders, rows):
+    """Rebuild the ordinary post-launch reports given the two holders."""
     pairs, faces = addresses()
-    holders = launch(r, caps[r["law"]])
-    rows = echo.packet(folder, r)
+    holders = set(holders)
+    assert len(holders) == 2
     stream = np.random.default_rng([r["seed"], 2])
     shared = r["law"] == candidate.NAME
     p = exp((sqrt(5) - 3) / 32)
@@ -111,6 +112,13 @@ def verify(folder, caps, r):
         assert done == (k + 1 == len(rows))
         assert after == [6 + (1 + int(done)) * int(h in holders) for h in homes]
     assert len(holders) == 1
+    return holders.pop()
+
+
+def verify(folder, caps, r):
+    holders = launch(r, caps[r["law"]])
+    rows = echo.packet(folder, r)
+    check_free(r, holders, rows)
     # Check delivered summaries against the raw local views in the archive.
     if folder.name == "ring":
         ring = face_read.ring_read(face_read.deliver(rows, trial.RING))
