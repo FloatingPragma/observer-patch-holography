@@ -10,6 +10,8 @@
 
 The numerical controls evaluate finite detector probabilities on named settings and positive conditional branches. The algebra below gives normalization on the whole declared input space. The [settled pulse history](../openwave/HISTORIES.md) distinguishes comparison records from the order used to replay them.
 
+A [work measurement from two local counts](WORK_CLOCK.md) uses the receiving phase answer to distinguish portable balances. It also bounds the phase coherence that survives the questions.
+
 ## Conservative writes and fair ties
 
 For incoming loads \(a,b\), let \(s=a+b\) and \(o=s\bmod 2\). The first endpoint's output is \(x=\lfloor s/2\rfloor+o c\), with bit \(c\) from the signed setting. The other output is \(y=s-x\). This minimizes \(|x-y|\) over allowed output pairs of sum \(s\). The load score \((a-1)^2+(b-1)^2\) drops by two on a vacancy–double repair and is unchanged on quiet and odd comparisons. The signed seam gain is \(f=x-a\). Sending \((a,b,e,c)\) to \((b,a,-e,1-c)\) exchanges the outputs and reverses \(f\). The opposite turns and link phases use the same endpoint conventions. Each home retains its own analyser when the order of describing the two endpoints is reversed.
