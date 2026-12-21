@@ -103,6 +103,13 @@
    "detail": "On a relay's first ready tick, 15 versus 7 reproduces the payment contrast at 6 versus 4 with gain 0.01183527. A first question at the terminal alone can reverse the sign.",
    "source": "model/candidate_laws/duet/openwave/PAID_RELAY.md"
   },
+  "paid_strict": {
+   "title": "Phase at cancellation and a later payment",
+   "why": "Hold two contacts and their clocks fixed. Compare a third observer's payment with one, both or neither phase answer retained.",
+   "status": "pass",
+   "detail": "With one phase answer retained, the next specified reserve offer to 2 pays with probabilities 0.869533 and 0.915714. The split vanishes at fixed second tag or on erasing the first.",
+   "source": "model/candidate_laws/duet/openwave/PAID_STRICT.md"
+  },
   "paid_decay": {
    "title": "Late payments after release",
    "why": "Separate lasting differences in payment activity from net current after cancellation. Compare one and two moving halves.",
@@ -1352,6 +1359,7 @@
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+      "model/candidate_laws/duet/openwave/PAID_STRICT.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md"
      ],
      "sources": [

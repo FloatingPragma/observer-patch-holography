@@ -1,6 +1,7 @@
 """Rebuild the candidate assessment and test that the evidence checks discriminate."""
 
 import json
+from math import comb
 
 import numpy as np
 
@@ -15,6 +16,7 @@ from model.candidate_laws.duet.openwave import (
     face_moments,
     four_phases,
     free_probe,
+    histories,
     joint_phase,
     joint_phase_sample,
     late_pair,
@@ -27,6 +29,8 @@ from model.candidate_laws.duet.openwave import (
     paid_incoming,
     paid_launch,
     paid_relay,
+    paid_stream,
+    paid_strict,
     paired_exits,
     phase_lapse,
     phase_limit,
@@ -305,6 +309,58 @@ def test_both_witnesses_switch_on_the_separate_positive_control():
             decoded = shared_class.read(entries, table)
             assert same(decoded, {k: witness[k] for k in decoded})
             assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
+
+
+def test_paid_strict_information_left_in_two_records():
+    rows = paid_strict.verify()["rows"]
+    v = 2 * np.sqrt(22) / 13
+    for sign, cases in rows.items():
+        weights = np.array([a["tag_mass"] for a in cases])
+        error = weights.min(axis=0).sum() / weights.sum()
+        assert abs(error - (1 - v) / 2) < 1e-14
+        a = cases[0]
+        assert (a["lower_weight"] > 0.3) == (sign == "plus")
+        assert abs(a["per_opening"] - a["payment"] * a["matched"] / 125) < 1e-18
+    for key in ("questions", "ticks"):
+        assert rows["minus"][0]["late"][key] - rows["plus"][0]["late"][key] > 4e-5
+
+
+def test_paid_donor_from_one_receivers_record():
+    # Inspect only incoming offers at Q=3.5 where the receiver itself ticks.
+    events, streams, _ = histories.read_archive()
+    attempts, hits, links = 0, 0, set()
+    for h, stream in enumerate(streams):
+        for key in stream:
+            row = events[key]
+            if row["kind"] != "reserve":
+                continue
+            a = row["choice"]
+            if row["homes"][1 - a] != h or row["before"]["reserve2"][a] != 7:
+                continue
+            if row["quantum"][1 - a]["answer"] != "ready":
+                continue
+            links.add((row["homes"][a], h))
+            attempts += 1
+            hits += row["after"]["reserve2"][1 - a] > row["before"]["reserve2"][1 - a]
+    assert (attempts, hits, len(links)) == (117, 103, 50)
+    p = np.exp((candidate.GAMMA - 3.5) / 16)
+    tail = sum(comb(116, i) * p**i * (1 - p) ** (116 - i) for i in range(103))
+    assert 0.00378 < tail < 0.00379
+    q = p * np.exp((candidate.GAMMA - 3) / 16) / 200
+    assert 2.0**102 * (1 - q / 2) ** 100000 < 1e-60
+    u = q * (1 - p) / (p * (1 - q))
+    missed = sum(comb(27046, i) * u**i * (1 - u) ** (27046 - i) for i in range(14))
+    assert abs((1 - missed) - 0.01450246) < 1e-8
+    # Exact comparison with two Bernoulli envelopes for 1024 attempts per link.
+    assert np.exp(-2.5 / 16) < 0.856 < 0.946 < p
+    for q, errors in ((856, range(930, 1025)), (946, range(930))):
+        numerator = sum(comb(1024, k) * q**k * (1000 - q) ** (1024 - k) for k in errors)
+        assert 60 * numerator * 10**6 < 21 * 1000**1024
+    assert (paid_stream.LENGTH, paid_stream.THRESHOLD) == (1024, 930)
+    assert paid_stream.verify() == {
+        "D": {"hits": 965, "call": "D"},
+        "T": {"hits": 862, "call": "T"},
+    }
 
 
 def test_paid_incoming_same_clock_word_and_crossed_payees():

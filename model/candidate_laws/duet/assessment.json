@@ -397,6 +397,10 @@
   "paid_decay": {
    "title": "Late payments after release",
    "why": "Separate lasting differences in payment activity from net current after cancellation. Compare one and two moving halves."
+  },
+  "paid_strict": {
+   "title": "Phase at cancellation and a later payment",
+   "why": "Hold two contacts and their clocks fixed. Compare a third observer's payment with one, both or neither phase answer retained."
   }
  },
  "groups": [
@@ -1003,6 +1007,7 @@
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+      "model/candidate_laws/duet/openwave/PAID_STRICT.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md"
      ],
      "sources": [

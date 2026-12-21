@@ -48,6 +48,17 @@ direction depends on phase. Keep the earlier contacts and replies
 as well, and the conditional direction at first exit no longer
 depends on the launch. Local readiness explains this comparison.
 
+**Which part of a cancellation can the neighbours learn?**
+On [two matched contacts](PAID_STRICT.md), keeping one phase
+answer changes the predicted chance of a later payment by
+4.62 percentage points between preparations. With that answer
+omitted, the two preparations give identical fresh records.
+[Counting payments](PAID_STREAM.md) lets each of three listeners
+infer the clock type left at a home on one continuing history.
+The earlier phase answer remains ambiguous. Two simulations
+with one common type gave 965 and 862 receipts in 1,024
+qualifying offers, on opposite sides of the 930 cutoff.
+
 **What makes a whole unit?** Keeping the endpoint prices while
 allowing [real transfers](REAL_TRANSFER.md) still forbids two
 exact halves. The same gates resolve a split on a finer price grid.
