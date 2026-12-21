@@ -586,3 +586,43 @@ def test_energy_clock_fixed_landmarks_and_work():
     assert measured["direct_01_contrast"] == "1"
     assert measured["direct_01_irrotational"] == "19/30"
     assert measured["profile"][:3] == ["7/12", "1/4", "1/12"]
+
+
+def test_frame_survey_and_transport():
+    from .openwave.frames import chart, survey
+
+    for side in survey.verify().values():
+        calibration = side["inference"]
+        assert len(calibration["local_axis_cosines"]) == 15
+        assert calibration["smallest_singular"] > 0.20
+        assert calibration["loop_traces"]["compensated"] == pytest.approx(3)
+    predictions = chart.verify()
+    assert predictions["charts"][1]["curvature"] == pytest.approx(0.75)
+    assert predictions["transverse"]["step"] == pytest.approx(1)
+    assert predictions["transverse"]["chart"] == pytest.approx(-(1 + np.sqrt(5)) / 4)
+    assert predictions["max_entry_lower_bound"] > 0.0324
+    assert predictions["split"] < predictions["impact"]
+    assert predictions["lapse_max"] ** 2 == pytest.approx((5 + np.sqrt(5)) / 8)
+    assert predictions["second"]["origins"]["0"]["excess"] > 0
+
+
+def test_frame_free_prediction():
+    from .openwave.frames import forecast
+
+    scores = forecast.verify()
+    assert scores["prior"]["free_partner"]["travelled"] == 2
+    assert scores["opening_0"]["visited"] == list(range(20))
+    assert scores["opening_0"]["travelled"] == 95
+    assert scores["opening_13"]["travelled"] == 96
+    assert scores["max_native_error"] < 1e-10
+    check = scores["opening_0"]["scores"]["reverse_on_descent"]
+    assert check["excess"] > 3 * check["conditional_sd"]
+
+
+def test_frame_star_clock():
+    from .openwave.frames import star
+
+    results = star.verify()
+    assert len(results["routes"]) == 16
+    assert results["measured_proportions"] == [1, 1, 1, 2, 2, 2]
+    assert results["euclidean_min_relative_error"] > 0.07179
