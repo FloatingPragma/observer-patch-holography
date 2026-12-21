@@ -15,6 +15,37 @@ the same curve. Identifying the beat with rest mass remains open.
 Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
 At equal price it depends on the sign and whether cancellation competes.
 
+**Which ticks does the next receiver hear?** On 0→1→2, moving
+the same extra ticks at 1 from after arrival to before it removes
+the [phase advance at 2](MOVING_DIAL.md). Keeping separate counts
+of ready answers and waits on 0→6→0 gives [refund probabilities](RETURN_MEMORY.md)
+that no fixed finite classical memory with constant transition rules
+can reproduce exactly for every length. A continuous memory still
+works. In the [archived unsteered flight](FLIGHT_LIKELIHOOD.md)
+the 3,071 answers weakly favour disabling this phase.
+
+**Do clocks scale together?** During [shared face questions](PHASE_LAPSE.md)
+adding half a unit changes two mean ready rates by the same factor.
+The phase inferred from later motion changes by a different factor.
+The local filters predict the difference. [Three ready-count
+moments](FACE_MOMENTS.md) calibrate the two rates and their weights
+and let the sender predict a later refund with a separate phase reading.
+
+**How long was the traveller away?** [Two frequencies](DUAL_CLOCK.md)
+resolve an ambiguity of a whole period in a returning vacancy's
+clock. [Moving one ready answer](TRIP_TICKS.md) changes its reading
+from six ticks to seven at identical ready and wait totals by home
+and price. A common additive clock would put the traveller ahead of
+an inertial home in a flat return.
+
+**What energy can a moving sign deliver?** [Stopping it](STOP_ENERGY.md)
+returns two units after the edge bill even when its hand reading
+changes. A [reverse move](REVERSE_RATE.md) can look faster or slower
+at the same price. The new single's detector accounts for the change.
+Any [additive work](ADDITIVE_WORK.md) conserved in mean at each
+contact in the tested class reduces to the existing bill and
+opening offsets. A separate inertial energy remains unidentified.
+
 **Two signs can return far apart after using the same edges.**
 Their [combined work](COPY_WORK.md) can vanish or double relative
 to two separate circuits. The second clock reads the difference.
@@ -46,6 +77,14 @@ code. [A tick bound](PHASE_LIMIT.md) links the reliability of the
 travelling label to a loss of sensitivity to phase between blocks.
 After the last cancellation [two witnesses](LISTENERS.md) can agree
 on a common record without detecting an outgoing wave.
+
+**How much can a hand remember at one score?** On 0–1 two
+orientations give [opposite final answers](TURN_MEMORY.md) after
+the same return, ticks and work readings. A classical model with
+the same update on every hold needs 24 memory states for the two
+series of exact tag probabilities. On 5–19 [reversing two
+holds](UPPER_ORDER.md) changes the final answer even when all
+hands stay in the upper doublet until detection.
 
 **A source leaves work that a second sign can measure.** A
 [face comparison](DEFLECTION.md) can change the direction of the

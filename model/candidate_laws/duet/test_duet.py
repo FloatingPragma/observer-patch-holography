@@ -6,7 +6,18 @@ from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
 from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
-from model.candidate_laws.duet.openwave import phase_limit, reunion, ring_gate
+from model.candidate_laws.duet.openwave import (
+    additive_work,
+    face_moments,
+    phase_lapse,
+    phase_limit,
+    return_memory,
+    reunion,
+    ring_gate,
+    trip_ticks,
+    turn_memory,
+    upper_order,
+)
 from model.candidate_laws.duet.receipts import same
 
 
@@ -32,10 +43,74 @@ def test_uniform_holder_clock_limit():
     assert limits["ticks_for_one_in_a_thousand"] == 5407
 
 
+def test_erasing_the_launch_gives_a_two_score_timer():
+    p, q, a = 0.82, 0.88, 0.93
+    start = np.array([a, 1 - a])
+    ready, wait = np.array([p, q]), np.array([1 - p, 1 - q])
+    refund = np.array([[a, 1 - a], [1 - a, a]]) @ ready
+    for n, m in ((0, 0), (6, 1), (48, 8)):
+        timer = (start * ready ** (n + 1) * wait**m) @ refund
+        assert abs(return_memory.bill(p, q, a, n, m, False) / timer - 1) < 1e-12
+        assert abs(return_memory.bill(p, q, a, n, m) / timer - 1) > 1e-4
+
+
 def test_reciprocal_clock_controls():
     report = reunion.verify()
     assert report["runs"]["T"]["violations"]["both"]["worst"] == "14/11"
     assert report["doublet_low_reserve"]["ticks"]["longer_carried"] > 0.4
+
+
+def test_two_clocks_on_shared_faces():
+    report = phase_lapse.verify()
+    for start in (0, 2):
+        low, high = report["panels"][start : start + 2]
+        ratio = high["per_question_from_motion"] / low["per_question_from_motion"]
+        assert abs(ratio - report["phase_ratio"]) < 1e-5
+        assert report["ready_ratio"] - ratio > 5e-4
+
+
+def test_face_calibration_without_supplied_populations():
+    result = face_moments.verify()
+    assert abs(result["phase_ratio"] - 0.9687223907) < 1e-9
+    for arm in result["panels"]:
+        assert arm["max_refund_error"] < 1e-11
+
+
+def test_trip_ticks_at_matched_prices():
+    report = trip_ticks.verify()
+    assert [panel["lender"] for panel in report["panels"]] == [1, 4]
+    for panel in report["panels"]:
+        assert [a["material_ticks"] for a in panel["arms"]] == [6, 7]
+        assert [a["trip_ticks"] for a in panel["arms"]] == [2, 3]
+        for arm in panel["arms"]:
+            held = next(row for row in arm["withheld"] if row["index"] == 13)
+            assert abs(held["observed"] - held["same_population_other_time"]) > 0.008
+
+
+def test_turn_memory_at_fixed_score():
+    witness = turn_memory.verify()
+    for panel in witness["panels"]:
+        contrast = [arm["minus"] - arm["plus"] for arm in panel["controls"]]
+        np.testing.assert_allclose(contrast, [-0.5, 0, 1, -1, 1, -0.5], atol=2e-12)
+    assert witness["witness"]["exact_homogeneous"] == 24
+
+
+def test_upper_turn_order_before_cancellation():
+    result = upper_order.verify()
+    a, b = result["panels"][0]["distinct_port"]
+    assert abs(a["before_tags"] - b["before_tags"]) < 1e-14
+    assert b["phase4"] - a["phase4"] > 0.028
+    for row in (a, b):
+        fixed = row["protected_placement"]
+        assert abs(fixed["phase4_per_opening"] / fixed["before_tags"] - row["phase4"]) < 1e-12
+
+
+def test_additive_energy_controls():
+    report = additive_work.verify()
+    assert report["linear_system"]["altered_bills"] == [60, 24, 30]
+    changed = report["comparisons"][0]
+    assert changed["bright"]["work_ground"] - changed["dark"]["work_ground"] > 0.038
+    assert abs(changed["bright"]["launch"] - changed["dark"]["launch"]) < 1e-13
 
 
 def test_motion_after_a_closed_circuit():

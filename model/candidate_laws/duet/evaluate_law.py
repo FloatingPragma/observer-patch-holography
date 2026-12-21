@@ -13,6 +13,7 @@ from model.evaluation import evaluate as ev
 from . import candidate as cand
 from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave import (
+    additive_work,
     backreaction,
     binding,
     carried_current,
@@ -28,16 +29,19 @@ from .openwave import (
     deflection,
     dipole,
     dispersion,
+    dual_clock,
     encounter,
     equal_range,
     field,
     first_return,
+    flight_likelihood,
     free_phase,
     green,
     histories,
     listeners,
     loop,
     meeting,
+    moving_dial,
     outgoing,
     pair_energy,
     phase,
@@ -49,12 +53,15 @@ from .openwave import (
     return_calibration,
     return_clock,
     return_link,
+    return_memory,
     return_time,
+    reverse_rate,
     rotation,
     sectors,
     self_start,
     separation_work,
     split,
+    stop_energy,
     strict,
     ticks,
     time_reader,
@@ -112,6 +119,13 @@ def evaluate():
     neutral = quiet_probe.verify()["cases"]
     times = return_time.verify()["panels"]
     inferred = time_reader.verify()["panels"]
+    flight = flight_likelihood.verify()["runs"]["T"]
+    dial = moving_dial.verify()["panels"][0]
+    memory = return_memory.verify()["panels"]
+    accounts = additive_work.verify()
+    stops = stop_energy.verify()["rows"]
+    rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
+    two_gaps = dual_clock.verify()
     response = central.verify()
     witnesses = listeners.verify()["both_ready"]
     lengths = separation_work.verify()["affine_clock_work"]
@@ -155,6 +169,64 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "additive_work": dict(
+            status="pass",
+            detail=(
+                f"The {accounts['linear_system']['contacts']} bills have rank "
+                f"{accounts['linear_system']['rank']}. In the tested additive class no separate "
+                "conserved energy of the hand survives."
+            ),
+            source="model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
+        ),
+        "stop_energy": dict(
+            status="pass",
+            detail=(
+                f"All {len(stops)} matched stops release {stops[0]['corrected_work']:g} work units "
+                "after the edge correction. The hand meter still distinguishes arrival histories."
+            ),
+            source="model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+        ),
+        "reverse_rate": dict(
+            status="pass",
+            detail=(
+                "At equal refund probability, home 0 supplies the only wait with conditional probability "
+                f"{rates[0]['reverse']['home_0_waited_given_one']:.6f} or "
+                f"{rates[1]['reverse']['home_0_waited_given_one']:.6f}."
+            ),
+            source="model/candidate_laws/duet/openwave/REVERSE_RATE.md",
+        ),
+        "dual_clock": dict(
+            status="pass",
+            detail=(
+                f"Nine calibrated readings recover phase advances of {two_gaps['low']:.6f} and "
+                f"{two_gaps['high']:.6f} radians per tick in a returning vacancy after link correction."
+            ),
+            source="model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
+        ),
+        "moving_dial": dict(
+            status="pass",
+            detail=(
+                f"Observer 2 infers {dial['inferred']['angle']:.4f} radians per extra tick at 1. "
+                "Moving the same ticks before arrival removes the advance."
+            ),
+            source="model/candidate_laws/duet/openwave/MOVING_DIAL.md",
+        ),
+        "flight_likelihood": dict(
+            status="pass",
+            detail=(
+                f"Over {flight['questions']:,} travelling clock answers the native log likelihood "
+                f"relative to disabling phase is {flight['scores']['disabled']['native_minus']:.3f} nats."
+            ),
+            source="model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
+        ),
+        "return_memory": dict(
+            status="pass",
+            detail=(
+                f"Eight refund probabilities exclude four classical memory states in {len(memory)} "
+                "tests with fixed transitions. The full family excludes every fixed finite count."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
+        ),
         "time_reader": dict(
             status="pass",
             detail=(
