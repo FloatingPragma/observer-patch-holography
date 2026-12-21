@@ -90,6 +90,8 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Clasp](unison_clasp/README.md) | A powered comparison turns a hand and supplies a closing reading. The two readings resolve opposite changes in the probe on two routes. |
 | Small experiment | [Unison Latch](unison_latch/README.md) | One strict repair transfers a unit and correlates two hands. Both are read by the close. The measured impulse leaves a separate loop cost. |
 | Candidate | [Duet](duet/README.md) · [Scorecard](duet/SCORECARD.md) | A local work measurement sets the chance of a clock tick. Neighbours exchange a payment when both are ready. Can observers follow the resulting clock change after release? |
+| Small experiment | [Duet Paid](duet_paid/README.md) | A receiver can spend the half carried by a signal. Receipts reveal two gaps, but the original local clocks and the signal slow by different factors. |
+| Small experiment | [Duet Rate](duet_rate/README.md) | Earlier clock answers predict later arrivals. One exchange measures the rest term of each setting. A common conversion of the phase clocks still fails. |
 
 ## What we have learned
 
