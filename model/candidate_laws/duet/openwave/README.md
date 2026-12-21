@@ -1,5 +1,14 @@
 # Duet particle and field tests
 
+**Does a signed bill steer the first move?** In a [free departure](impulse/README.md)
+with ample reserve, the probability of any direction changes by less
+than 0.000000147 under source reversal. After arrival, 1 sees a different
+clock rate. A [round trip](impulse/WORD.md) then has a different probability
+even with all the bills refunded. Near the reserve floor a direction
+can be lost entirely. On another opening [one extra half](impulse/AXIAL.md)
+allows a receiver to distinguish a relative phase on a crossing from
+[three local clock rates](impulse/GRADIENT.md).
+
 **What does a moving sign carry?** In 8,192 [late-choice trials](DELAYED_CHOICE.md)
 the recipient answers a question chosen after departure more accurately
 than any early measurement on the same trusted input followed by
