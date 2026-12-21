@@ -147,6 +147,17 @@ $\log 100$ threshold over the whole range of constant question
 rates modulo $2\pi$. A [separate finite test](WITNESS.md) isolates
 the same difference using a reading taken before the phase detector.
 
+## Paying and refunding a crossing
+
+[Two different first turns](CROSSING.md) let each sign's next holder
+distinguish the phase on a paid move from the phase on its refund.
+On the specified finite branches the inferred steps on a hold, each
+direction of travel and a quiet face at each home agree at 0.0625.
+The [sampled records](CROSSING.md#how-much-can-the-samples-distinguish)
+have less resolving power. In the guided panel omitting the tick on
+every move loses 33.06 nats. Adding one on departure and removing it
+on return survives both panels.
+
 ## Which conclusions travel
 
 **02 and 03.** On its first subsequent question after a 1 or 2 tag,
