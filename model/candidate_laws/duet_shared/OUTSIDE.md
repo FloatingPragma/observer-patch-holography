@@ -13,6 +13,10 @@ contact graph from the [Duet pulse](ECHO.md) as a supplied calibration
 for both. The new predictions concern two halves. The single pulse
 archive supplies no sample estimates of them.
 
+A [separate two-half experiment](FACE.md) tests a prediction
+with ten ring observers. They count payments and read prices.
+Observer 13 can also test the ordered answers with prices hidden.
+
 [Exact inverse and forward calculation](outside.py) ·
 [Tests](test_outside.py) · [Duet source comparison](../duet/geometry/SOURCE.md)
 
