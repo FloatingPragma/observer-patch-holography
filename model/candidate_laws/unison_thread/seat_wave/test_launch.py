@@ -13,6 +13,8 @@ from . import launch as l
 from . import launch_check as independent
 from . import settle as s
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 SMALL = (s.MOTION, s.LAUNCH, s.launch_pin())
 LARGE = (s.THREE, s.LARGER, s.larger_pin())
 

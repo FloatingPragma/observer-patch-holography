@@ -14,6 +14,10 @@ closed flux differences in a conditional 3+1D chart. The
 records leave inertial mass, three-dimensional motion and the
 source of gravity open.
 
+**Can the loads pay for the field?** A [closed route](circuit_work/README.md)
+can restore every load while the quadratic electric cost grows
+without a fixed bound.
+
 **Does the field remember a trip?** In [four public L3
 histories](three_station/after_return/early/README.md), a receiver
 using the full delivery can recover one hidden early departure
@@ -812,6 +816,28 @@ part. On 50 separate comparisons a steady chart, slow expansion
 and slow contraction all permit both homes to identify every
 answer that way. Their agreement leaves the distance and
 expansion rate open.
+
+## Can the receivers compare intervals without seeing their lengths?
+
+Homes 0 and 319 can [order the exposures](local_exposure/README.md)
+on fresh Level 2 records. With a common calibration the impulse
+and mean force distinguish 4 from 16 and 2 from 8 local reports
+in either order. In [96 new paired settings](local_exposure/GROUPS.md)
+each station can have a different stable gain. The main reader
+orders all eight unequal comparisons and leaves the equal controls
+open. Letting each gain vary freely between preparations leaves
+all eight unresolved. A constant response per report still fits.
+
+## Can two patches recognize the same mark?
+
+Homes 0 and 160 use [disjoint groups of readings](patch_signals/README.md)
+to distinguish the third and fourth marks. Both are right in 341
+of 448 comparisons. In a separate experiment they share the first
+20 reports of transfers. One later panel at an unknown mark then
+identifies an opening sign on the opposite patch in 814 and 800
+of 1,268 queries. The field response beats the early instrument
+in both directions. No reply or physical duration follows from
+these comparisons.
 
 ## Replay
 

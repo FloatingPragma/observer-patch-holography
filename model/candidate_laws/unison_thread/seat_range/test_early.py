@@ -8,6 +8,7 @@ import json
 import numpy as np
 from scipy.stats import hypergeom
 
+from model.candidate_laws.unison_thread.reading_check import check_readings
 from model.candidate_laws.unison_thread.seat_range import early
 from model.candidate_laws.unison_thread.seat_range.test_range import reverse
 
@@ -15,8 +16,8 @@ ORDERS = np.argsort(list(permutations(range(3))), axis=1)
 
 
 def test_observations():
-    table = json.loads((Path(__file__).parent / "early.json").read_bytes())
-    assert json.loads(json.dumps(early.report())) == table
+    table = json.loads(json.dumps(early.report()))
+    check_readings(table, json.loads((Path(__file__).parent / "early.json").read_bytes()))
     records = {i: (h, y) for i, h, y in table["hits"]}
     ballot = early.timing.e.r.prior.read(early.timing.e.r.KEY)[0]["partners"]
     rule = Counter()

@@ -1,6 +1,6 @@
 # Continuous integration
 
-Two workflows. Each finishes in well under 30 minutes.
+The model job allows 65 minutes for the full suite, including the complete archive replays.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
@@ -10,10 +10,12 @@ Two workflows. Each finishes in well under 30 minutes.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
   the whole library and checks the proofs kept beside the experiments, one Lean process per core.
 
-Run the same checks before a push:
+Prepare the [archive arithmetic](#replaying-the-original-numerical-operations)
+before running the model tests. Run the same checks before a push.
 
 ```sh
 python -m pip install -r requirements.txt
+export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
 python tools/check_reader_style.py && python tools/check_links.py && python tools/check_custody.py
 python -B -m pytest -q -W error -o consider_namespace_packages=true model tools paper/tools
 python tools/refresh_paper_release.py --preview && python tools/build_book_pdf.py
@@ -28,6 +30,34 @@ floating-point arrays in `pass.npz` and `versions.npz` depend on the linear alge
 OpenBLAS on Linux round differently. They are compared only with `--arrays` or where a stored run names the running
 platform, and the stored runs name none. CI therefore checks `home.json` and the integer receipts of all eight runs and
 no array bytes. `python -m model --full` adds the eight fresh Level 2 runs of the confirmation cohort.
+
+## Replaying the original numerical operations
+
+Before the model tests, prepare a separate checkout with Node 22.14 or later available.
+
+```sh
+git clone --filter=blob:none --no-checkout https://github.com/muellerberndt/large-defect-collider.git temp/replay-collider
+git -C temp/replay-collider sparse-checkout set docs/kernel
+git -C temp/replay-collider checkout --detach 5e1371f8276a9b01989c3dbc855c178da660f31d
+export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
+```
+
+The [archive arithmetic fixture](../model/candidate_laws/conftest.py) runs only where
+the test module requests it. It verifies the [kernel digest](../model/candidate_laws/unison_loom/archive_math.py)
+before starting Node. The Collider supplies the operation order of the original NumPy and
+Accelerate build for port rotations, loop products and seam updates. In ordinary
+[Shuttle and Thread replays](../model/candidate_laws/unison_shuttle/archive_draws.py),
+NumPy and the Collider also draw the same normal errors from the same PCG64 state.
+The final state must agree exactly. Only the logarithm in the normal tail can change
+the accepted value. The replay rejects differences outside the tail or larger than
+two units in the last place. It uses the original arithmetic for the entire draw,
+without consulting any receipt. The controlled openings keep their own samplers.
+Python runs the repair, records the outcomes and verifies the deliveries. With the variable unset
+the same tests run with native NumPy. Different rounding can change later appointments,
+the number of repairs and the seals. A native run with a different seal is a separate
+history. Keep the original digests for comparison.
+
+## Adding tests
 
 A test belongs in the folder of what it tests, named `test_*.py`. Keep it under a minute. A test that needs the Large
 Defect Collider beside this repository carries `@pytest.mark.collider` and is skipped where the Collider is absent. A

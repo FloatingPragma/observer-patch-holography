@@ -8,6 +8,9 @@ source, removing the loop force, or exchanging hands without their
 link turns. Hand outcomes have no effect on subsequent transfers or
 field evolution.
 
+The [closed route](circuit_work/README.md) returns every load
+while the recorded field can draw unbounded work.
+
 [Gauge forcing](GAUGE.md) · [Observable group](PERIOD.md) · [Whole-sphere test](SWEEP.md) · [Electric balance](BALANCE.md) · [Forecasts](RESULTS.md)
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)

@@ -5,10 +5,14 @@ from unittest.mock import patch
 import json
 
 import numpy as np
+import pytest
 
 from ...unison_weave.law import Weave, TEST
+from ..reading_check import check_readings
 from . import larger, radii, settle
 from ..seat_joint import run
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_support_and_bound():
@@ -26,7 +30,7 @@ def test_support_and_bound():
 
 def test_sign_probabilities_and_full_readouts():
     result = larger.report()
-    assert result == json.loads((settle.HERE / "larger.json").read_bytes())
+    check_readings(result, json.loads((settle.HERE / "larger.json").read_bytes()))
     assert len(result["prefixes"]) == 19 and result["checked"] == 7432
     assert all(not row["necessary_sign_and_size"] for row in result["prefixes"])
     prob = []

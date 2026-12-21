@@ -7,6 +7,8 @@ import pytest
 
 from . import read, single
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 
 def test_response():
     actual = read.report()

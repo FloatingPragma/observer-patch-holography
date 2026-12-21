@@ -48,8 +48,15 @@ def setting(m, g):
         return 0.95, k
     if not g:
         return 0.75, k
+    # These are the instrument inputs in view/manifest.json. Root finders
+    # can choose neighbouring floats. Check the volume equation afresh,
+    # then use the actual opening width for both generation and replay.
+    width = (0.3541652410164218, 0.5288697397138437)[m]
     v = stock(0.75, k)
-    return 0.95, brentq(lambda h: stock(0.95, h) - v, 0, k, xtol=1e-15)
+    root = brentq(lambda h: stock(0.95, h) - v, 0, k, xtol=1e-15)
+    if not abs(root - width) <= 2e-15:
+        raise ArithmeticError("inconsistent equal-volume preparation")
+    return 0.95, width
 
 
 def pin():

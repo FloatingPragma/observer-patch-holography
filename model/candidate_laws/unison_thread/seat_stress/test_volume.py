@@ -4,10 +4,13 @@ from fractions import Fraction
 import json
 
 import numpy as np
+import pytest
 from scipy.optimize import brentq
 
 from . import volume, volume_run
 from .settle import HERE
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_weighted_surface_and_all_seals():

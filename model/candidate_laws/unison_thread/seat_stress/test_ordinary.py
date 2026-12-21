@@ -4,6 +4,7 @@ import json
 from math import log, sqrt
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.chime import ports, sphere
 from model.candidate_laws.unison import versions
@@ -11,6 +12,8 @@ from model.candidate_laws.unison_loom import connection
 from model.candidate_laws.unison_weave.law import setup
 from model.candidate_laws.unison_thread import law, window
 from model.candidate_laws.unison_thread.seat_stress import forecast, settle
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def from_prefix(geometry, opening, writes):
@@ -130,6 +133,17 @@ def test_reversing_later_offers_cannot_change_earlier_predictions():
     # with its existing exchange switch. No outputs enter the three scores.
     key, head, lab, opening, rate = next(r for r in settle.read() if r[0] == "1892003")
     label = 12
+    # Run both sides on this numerical build. Check the baseline against
+    # the archived prefix separately. The full archive test above still
+    # requires the original digest and both receiver seals.
+    control_run = law.simulate(2, int(key), late=True)
+    baseline, meters, _, original_seal = law.deliver(*control_run, 0)
+    assert original_seal["last_repair"] == baseline["passes"] >= 24
+    prior, inputs = window.through(baseline, meters, 24)
+    assert prior == head
+    np.testing.assert_array_equal(inputs["lab"], lab, strict=True)
+    np.testing.assert_array_equal(inputs["lo"][0] - inputs["hi"][0], opening)
+    np.testing.assert_allclose(meters["rate"][:24], rate, rtol=0, atol=1e-10)
     with versions.active_reads(law.trigger):
         sample = law._tag(
             *law.shuttle.simulate(
@@ -146,8 +160,8 @@ def test_reversing_later_offers_cannot_change_earlier_predictions():
     changed = sphere._codes(info).reshape(320, 24, 3)
     assert np.array_equal(original[:, : label - 1], changed[:, : label - 1])
     assert not np.array_equal(original[:, label - 1], changed[:, label - 1])
-    assert np.array_equal(rate[:label], tape["rate"][:label])
-    assert np.max(abs(rate[label] - tape["rate"][label])) > 1
+    assert np.array_equal(meters["rate"][:label], tape["rate"][:label])
+    assert np.max(abs(meters["rate"][label] - tape["rate"][label])) > 1
     actual = forecast.predictions(head, lab, opening)[0]
     control = forecast.predictions(info, prefix["lab"], axis)[0]
     for name in actual:

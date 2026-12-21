@@ -4,6 +4,7 @@ from math import prod, log
 import json
 import numpy as np
 from ...chime import delivery, sphere
+from ..reading_check import check_readings
 from . import front, pair, deadline, read, repeat_run, partition_run
 from .front import SEATS, OBSERVERS
 
@@ -11,7 +12,10 @@ from .front import SEATS, OBSERVERS
 def test_fronts():
     r = front.report()
     assert r["joint_observed"] == [125, 126, 128]
-    assert json.dumps(r, indent=1) + "\n" == (read.r.HERE / "front.json").read_text()
+    check_readings(
+        json.loads(json.dumps(r, allow_nan=False)),
+        json.loads((read.r.HERE / "front.json").read_bytes()),
+    )
     results = {}
     for e in (read.r, repeat_run, partition_run):
         for key, settings, a in read.packets(e.VIEW, e):

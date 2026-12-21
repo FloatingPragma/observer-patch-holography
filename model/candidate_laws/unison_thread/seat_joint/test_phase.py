@@ -7,6 +7,7 @@ from math import comb, log, pi, sqrt
 from zipfile import ZipFile
 
 import numpy as np
+import pytest
 from scipy.linalg import expm
 from scipy.special import xlogy
 
@@ -16,6 +17,8 @@ from model.candidate_laws.unison_loom import connection
 from model.candidate_laws.unison_weave.law import setup
 from model.candidate_laws.unison_thread import law
 from model.candidate_laws.unison_thread.seat_joint.test_joint import HERE, ref
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 VIEW = HERE / "phase_view"
 HOMES = [0, 319, 105, 107, 110]
