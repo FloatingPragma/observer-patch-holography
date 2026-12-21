@@ -32,12 +32,14 @@ from .openwave import (
     equal_range,
     field,
     first_return,
+    flight_likelihood,
     free_phase,
     green,
     histories,
     listeners,
     loop,
     meeting,
+    moving_dial,
     outgoing,
     pair_energy,
     phase,
@@ -49,6 +51,7 @@ from .openwave import (
     return_calibration,
     return_clock,
     return_link,
+    return_memory,
     return_time,
     rotation,
     sectors,
@@ -112,6 +115,9 @@ def evaluate():
     neutral = quiet_probe.verify()["cases"]
     times = return_time.verify()["panels"]
     inferred = time_reader.verify()["panels"]
+    flight = flight_likelihood.verify()["runs"]["T"]
+    dial = moving_dial.verify()["panels"][0]
+    memory = return_memory.verify()["panels"]
     response = central.verify()
     witnesses = listeners.verify()["both_ready"]
     lengths = separation_work.verify()["affine_clock_work"]
@@ -155,6 +161,30 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "moving_dial": dict(
+            status="pass",
+            detail=(
+                f"Observer 2 infers {dial['inferred']['angle']:.4f} radians per extra tick at 1. "
+                "Moving the same ticks before arrival removes the advance."
+            ),
+            source="model/candidate_laws/duet/openwave/MOVING_DIAL.md",
+        ),
+        "flight_likelihood": dict(
+            status="pass",
+            detail=(
+                f"Over {flight['questions']:,} travelling clock answers the native log likelihood "
+                f"relative to disabling phase is {flight['scores']['disabled']['native_minus']:.3f} nats."
+            ),
+            source="model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
+        ),
+        "return_memory": dict(
+            status="pass",
+            detail=(
+                f"Eight refund probabilities exclude four classical memory states in {len(memory)} "
+                "tests with fixed transitions. The full family excludes every fixed finite count."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
+        ),
         "time_reader": dict(
             status="pass",
             detail=(

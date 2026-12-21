@@ -245,6 +245,18 @@
   "time_reader": {
    "title": "Which inputs can return times distinguish?",
    "why": "Can one clock predict a separate detector without using the traveller’s later phase tags?"
+  },
+  "return_memory": {
+   "title": "How much memory predicts a refund?",
+   "why": "Count ready answers and waits separately and test a finite classical clock against the joint probabilities."
+  },
+  "moving_dial": {
+   "title": "Which ticks change the phase at the next receiver?",
+   "why": "Move ticks before arrival at the same price and compare the phase inferred after two transfers."
+  },
+  "flight_likelihood": {
+   "title": "Does the archived flight select the native phase?",
+   "why": "Score every question at the incoming holder against disabling, reversing and erasing the phase."
   }
  },
  "groups": [
@@ -447,7 +459,8 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/quantum/INSTRUMENT.md",
-      "model/candidate_laws/duet/openwave/HISTORIES.md"
+      "model/candidate_laws/duet/openwave/HISTORIES.md",
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
      ],
      "note": "Complete native effects obey the trace rule and the correlation bound. The weights are supplied. Their independent derivation remains open."
     },
@@ -509,7 +522,9 @@
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
-      "model/candidate_laws/duet/openwave/POLARIZATION.md"
+      "model/candidate_laws/duet/openwave/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
+      "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md"
      ],
      "note": "A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics."
     }
@@ -645,7 +660,10 @@
       "model/candidate_laws/duet/openwave/SELF_START.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
-      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md",
+      "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
+      "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1356,6 +1374,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
@@ -1370,16 +1389,18 @@
       "model/candidate_laws/duet/openwave/SELF_START.md",
       "model/candidate_laws/duet/openwave/RECOIL.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md",
+      "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The sender’s return times reveal triplet phase and predict a separate work measurement. Holds and readiness account for the delay. An independent wavelength, inertial mass and massive dispersion remain open.",
+     "note": "Receiver 2 reads a phase step only for extra ticks at 1 after arrival. Return timing predicts work. The archived free flight weakly favours disabling the phase. A portable local clock remains possible. Independent wavelength, inertia and massive dispersion remain open.",
      "row_review": {
-      "reading": "The sender’s return times reveal triplet phase and predict a separate work measurement. Holds and readiness account for the delay.",
-      "limit": "An independent wavelength, inertial mass and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/TIME_READER.md",
+      "reading": "Receiver 2 reads a phase step only for extra ticks at 1 after arrival. Return timing predicts work. The archived free flight weakly favours disabling the phase.",
+      "limit": "A portable local clock remains possible. Independent wavelength, inertia and massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "expected_mark": "🚧",
       "assessed": true
      }

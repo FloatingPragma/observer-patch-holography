@@ -6,7 +6,7 @@ from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
 from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
-from model.candidate_laws.duet.openwave import phase_limit, reunion, ring_gate
+from model.candidate_laws.duet.openwave import phase_lapse, phase_limit, return_memory, reunion, ring_gate
 from model.candidate_laws.duet.receipts import same
 
 
@@ -32,10 +32,30 @@ def test_uniform_holder_clock_limit():
     assert limits["ticks_for_one_in_a_thousand"] == 5407
 
 
+def test_erasing_the_launch_gives_a_two_score_timer():
+    p, q, a = 0.82, 0.88, 0.93
+    start = np.array([a, 1 - a])
+    ready, wait = np.array([p, q]), np.array([1 - p, 1 - q])
+    refund = np.array([[a, 1 - a], [1 - a, a]]) @ ready
+    for n, m in ((0, 0), (6, 1), (48, 8)):
+        timer = (start * ready ** (n + 1) * wait**m) @ refund
+        assert abs(return_memory.bill(p, q, a, n, m, False) / timer - 1) < 1e-12
+        assert abs(return_memory.bill(p, q, a, n, m) / timer - 1) > 1e-4
+
+
 def test_reciprocal_clock_controls():
     report = reunion.verify()
     assert report["runs"]["T"]["violations"]["both"]["worst"] == "14/11"
     assert report["doublet_low_reserve"]["ticks"]["longer_carried"] > 0.4
+
+
+def test_two_clocks_on_shared_faces():
+    report = phase_lapse.verify()
+    for start in (0, 2):
+        low, high = report["panels"][start : start + 2]
+        ratio = high["per_question_from_motion"] / low["per_question_from_motion"]
+        assert abs(ratio - report["phase_ratio"]) < 1e-5
+        assert report["ready_ratio"] - ratio > 5e-4
 
 
 def test_motion_after_a_closed_circuit():
