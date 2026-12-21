@@ -82,7 +82,7 @@ def restart(graph):
     )
 
 
-def prepare(graph, direction, halves, sign):
+def prepare(graph, direction, halves, sign, *, single_tag=4):
     loads = np.ones(20, int)
     loads[[0, 13]] += sign
     sim = d.ExponentialRepair(loads, *graph)
@@ -97,7 +97,8 @@ def prepare(graph, direction, halves, sign):
 
     path = circuit(0, direction)
     for a, b in zip(path, path[1:]):
-        take(move(sim, a, b, sign), (0, 0, 2, 4), "odd")
+        tag = single_tag if a in (8, 9) else 4
+        take(move(sim, a, b, sign), (0, 0, 2, tag), "odd")
     assert max(abs(sim.cycles.T @ sim.electric)) == 2
     assert np.array_equal(sim.load, loads)
     # The last ring neighbour has paid twice. Keep this difference
