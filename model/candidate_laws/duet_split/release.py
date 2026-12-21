@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import sys
+from typing import NamedTuple
 
 import numpy as np
 
@@ -21,6 +22,25 @@ REPEATS = (1024, 1024, 64, 64)
 PROBES = 12
 EXTRA = Path(__file__).with_name("offset.gz")
 OFFSET = 11
+OTHER = Path(__file__).with_name("other.gz")
+TIMES = (7, 36, 68)
+PER_DELAY = 640
+
+
+class Route(NamedTuple):
+    holder: int
+    collector: int
+    clock_peer: int
+    target: int
+    meter: int
+
+
+OUT = Route(6, 4, 3, 15, 16)
+OTHER_ROUTE = Route(4, 6, 16, 7, 3)
+
+
+def other_keys():
+    return ((4, i) for i in range(len(TIMES) * PER_DELAY))
 
 
 def extra_keys():
@@ -44,10 +64,11 @@ def opening(key):
     else:
         sim = Split(loads, *graph, pay=arm != 2)
     sim.reserve2[:] = 6
-    sim.reserve2[[0, 6, 15]] = (10, 8, 8 if arm == 0 else 7)
+    route = OTHER_ROUTE if arm == 4 else OUT
+    sim.reserve2[[0, route.holder, route.target]] = (10, 8, 8 if arm == 0 else 7)
     sim.hands[:] = np.eye(5)[4]
     sim.hands[0] = np.eye(5)[0]
-    sim.hands[4] = np.eye(5)[4 * ((i // 2) % 2)]
+    sim.hands[route.collector] = np.eye(5)[4 * ((i // 2) % 2)]
     sim.energy2 = sim.total()
     sim.check()
     return sim, sign, adj, bound
@@ -77,25 +98,29 @@ def one(key, delay=None):
                 assert result == expected
                 return
 
+    def request(sender, receiver):
+        return event(sim, sorted((sender, receiver)), int(sender > receiver), "reserve")
+
     def collect(sender, receiver):
-        pay = event(sim, [sender, receiver], 0, "reserve")
+        pay = request(sender, receiver)
         while ask(pay)[0] != "empty_reserve":
             pass
 
-    booked(loop.move(sim, 0, 6, sign), "odd")
-    collect(0, 4)
-    probe = event(sim, [3, 4], 0, "reserve")
+    h, first, helper, target, second = OTHER_ROUTE if arm == 4 else OUT
+    booked(loop.move(sim, 0, h, sign), "odd")
+    collect(0, first)
+    probe = request(helper, first)
     for _ in range(PROBES):
         ask(probe)
-    empty = event(sim, [6, 16], 1, "reserve")
+    empty = request(second, h)
     ticks = DELAYS[i // REPEATS[arm]] if delay is None else delay
     while ticks:
-        ticks -= ask(empty)[1] & 1
-    result, _ = ask(loop.move(sim, 6, 15, sign))
+        ticks -= (ask(empty)[1] >> (1 - empty.choice)) & 1
+    result, _ = ask(loop.move(sim, h, target, sign))
     if result == "odd":
-        collect(6, 16)
-        booked(loop.move(sim, 15, 6, sign), "odd")
-    booked(loop.move(sim, 6, 0, sign), "odd")
+        collect(h, second)
+        booked(loop.move(sim, target, h, sign), "odd")
+    booked(loop.move(sim, h, 0, sign), "odd")
     booked(event(sim, [0, 1], 0), "strict")
     sim.budget_check()
     assert np.all(sim.load == 1) and max(abs(sim.cycles.T @ sim.electric)) == 1
@@ -111,10 +136,18 @@ def offset(key):
     return one(key, delay=OFFSET)
 
 
-def generate(workers, followup=False):
+def other(key):
+    return one(key, delay=TIMES[key[1] // PER_DELAY])
+
+
+def generate(workers, panel="main"):
     if not __debug__:
         raise RuntimeError("Enable the custody checks")
-    path, run, sample = (EXTRA, offset, extra_keys) if followup else (ARCHIVE, one, keys)
+    path, run, sample = {
+        "main": (ARCHIVE, one, keys),
+        "--offset": (EXTRA, offset, extra_keys),
+        "--other": (OTHER, other, other_keys),
+    }[panel]
     with ProcessPoolExecutor(max_workers=workers) as pool:
         rows = list(pool.map(run, sample(), chunksize=8))
     raw = json.dumps(rows, separators=(",", ":"), allow_nan=False).encode()
@@ -126,4 +159,6 @@ def generate(workers, followup=False):
 
 
 if __name__ == "__main__":
-    generate(int(sys.argv[1]) if len(sys.argv) > 1 else 3, "--offset" in sys.argv)
+    generate(
+        int(sys.argv[1]) if len(sys.argv) > 1 else 3, sys.argv[2] if len(sys.argv) > 2 else "main"
+    )

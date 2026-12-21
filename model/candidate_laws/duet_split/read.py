@@ -6,27 +6,40 @@ import json
 
 import numpy as np
 
-from .release import ARCHIVE, DELAYS, EXTRA, OFFSET, PROBES, REPEATS, apparatus, extra_keys, keys
+from .release import (
+    ARCHIVE,
+    DELAYS,
+    EXTRA,
+    OFFSET,
+    OUT,
+    PROBES,
+    REPEATS,
+    apparatus,
+    extra_keys,
+    keys,
+)
 
 
-def observe(rows, contacts):
+def observe(rows, contacts, route=OUT):
     """Only participants, proposals and answers. Ignore prices and impulse tags."""
     first = ticks = questions = delay = later = 0
+    h, collector, peer, target, meter = route
     offer = []
     for kind, edge, choice, mask, result, *_ in rows:
         a, b = contacts[edge]
         if kind == "reserve":
-            if (a, b) == (0, 4):
+            payment = (b, a) if choice else (a, b)
+            receive_tick = (mask >> (1 - choice)) & 1
+            if payment == (0, collector):
                 first += result == "transferred"
-            elif (a, b) == (3, 4):
+            elif payment == (peer, collector):
                 questions += 1
-                ticks += mask >> 1
-            elif (a, b) == (6, 16):
-                if choice:
-                    delay += mask & 1
-                else:
-                    later += result == "transferred"
-        elif (a, b) == (6, 15) and not offer:
+                ticks += receive_tick
+            elif payment == (meter, h):
+                delay += receive_tick
+            elif payment == (h, meter):
+                later += result == "transferred"
+        elif (a, b) == (h, target) and not offer:
             offer.append(result)
     assert questions == PROBES and len(offer) == 1
     assert 0 <= first <= 2 and 0 <= later <= 2

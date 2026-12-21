@@ -11,6 +11,12 @@ The extra work at one receiver comes out of the carrier's reserve.
 A [limit on every change confined to transfer](LIMIT.md) explains
 why the new rule still supplies no additional conserved hand energy.
 
+On a [different route](TRANSFER.md) the two ports occur in reverse
+order. A reader given neither the phase step nor the damping rate
+recovers .06213 radians per local tick from the first route.
+The resulting probabilities beat both comparison rules on 1,920
+new starts. One predicted rate of .296 is observed at .225.
+
 [Candidate](candidate.py) · [Launches](release.py) · [Tapes](releases.gz)
 · [Extra delay](offset.gz) · [Accounts](audit.py) · [Reader](read.py)
 · [Prediction](prediction.py) · [Analysis](analysis.py) · [Results](work.json)

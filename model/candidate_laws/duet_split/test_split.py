@@ -9,7 +9,7 @@ import pytest
 
 from ..duet.quantum.instrument import Branch, pair_branches
 from ..duet.receipts import same
-from . import analysis, audit, prediction, read, release
+from . import analysis, audit, prediction, read, release, transfer
 from .candidate import Split, duet, projectors
 
 
@@ -71,6 +71,12 @@ def test_archive_and_blind_score():
             release.offset,
             release.extra_keys(),
         ),
+        (
+            release.OTHER,
+            "1a0fbcd45b59646f56902e87a6e2cdb3633732ca309d2529b0c7edd2b17dcdb6",
+            release.other,
+            release.other_keys(),
+        ),
     ):
         pin, rows = read.archive(path)
         assert pin == digest
@@ -79,7 +85,10 @@ def test_archive_and_blind_score():
             if i % 512 == 0 or i == len(rows) - 1:
                 assert run(key) == rows[i]
                 stripped = [entry[:5] for entry in rows[i]]
-                assert read.observe(stripped, contacts) == read.observe(rows[i], contacts)
+                route = release.OTHER_ROUTE if key[0] == 4 else release.OUT
+                assert read.observe(stripped, contacts, route) == read.observe(
+                    rows[i], contacts, route
+                )
 
 
 def test_withheld_prediction():
@@ -93,6 +102,39 @@ def test_withheld_prediction():
         assert abs(p - seen) < radius
     delta = np.array(report["clock_expected"]) - report["clock_ready"]
     assert (abs(delta) < report["clock_errors"]).all()
+    validation = transfer.evaluate(report)
+    assert same(validation, json.loads(transfer.REPORT.read_text(encoding="utf-8")))
+    assert validation["gain_over_constant"] > 70 and validation["gain_over_unchanged"] > 280
+
+
+def test_waiting_series_against_five_level_instrument():
+    """Direct sum of the native filter channel, with no phase-step formula."""
+    for arm, route, ports, delays in (
+        (0, release.OUT, (0, 5), release.DELAYS),
+        (4, release.OTHER_ROUTE, (5, 0), release.TIMES),
+    ):
+        for n in range(3):
+            sim, sign, _, _ = release.opening((arm, 0))
+            op = release.loop.move(sim, 0, route.holder, sign)
+            sim.compare(op, Branch([0, 0, n]))
+            v = sim.hands[route.holder]
+            state = np.outer(v, v.conj())
+            _, (ready, wait) = sim.readiness_amplitudes(sim.store_levels(route.holder))
+            hit = np.outer(ready, ready.conj())
+            miss = np.outer(wait, wait.conj())
+            kernel = sum(hit * miss**j for j in range(60))
+            np.testing.assert_allclose(kernel.diagonal(), 1, atol=1e-12, rtol=0)
+            for delay in delays:
+                body = state * kernel**delay * hit
+                measured = np.trace(projectors(ports[1]) @ body, axis1=1, axis2=2).real
+                base, cross = prediction.components(n, delay, ports=ports)
+                predicted = base + (cross * np.exp(1j * duet.BETA * (delay + 1))).real
+                np.testing.assert_allclose(measured, predicted, atol=1e-12, rtol=0)
+                if arm == 4 and n == 0 and delay == 68:
+                    peer, _ = sim.readiness_amplitudes(sim.store_levels(route.target))
+                    np.testing.assert_allclose(
+                        peer[4] * measured[1:].sum(), 0.29026484, rtol=0, atol=1e-8
+                    )
 
 
 def test_strict_constraints_without_odd_moves():

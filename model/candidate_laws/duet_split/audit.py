@@ -1,13 +1,16 @@
 """Independent integer accounts, using only the two endpoints' reports."""
 
 from .read import archive
-from .release import EXTRA, apparatus, extra_keys, keys
+from .release import EXTRA, OTHER, apparatus, extra_keys, keys, other_keys
 
 
 def check(rows, arm, i, contacts):
     """Check all allocations including blocked payments and the strict stop."""
     q = [6] * 20
-    q[0], q[6], q[15] = 10, 8, 8 if arm == 0 else 7
+    if arm == 4:
+        q[0], q[4], q[7] = 10, 8, 7
+    else:
+        q[0], q[6], q[15] = 10, 8, 8 if arm == 0 else 7
     sign = 1 - 2 * (i % 2)
     s = [sign, -sign] + [0] * 18
     e = [0] * len(contacts)
@@ -45,7 +48,7 @@ def check(rows, arm, i, contacts):
             assert bit == int((old < new) == (s[old] < 0))
             written = e[edge] + s[b] - s[a]
             price = written**2 - e[edge] ** 2
-            k = answers[-1] if arm < 2 else 0
+            k = answers[-1] if arm not in (2, 3) else 0
             assert k in (-1, 0, 1)
             vacant = q[new] - price + k
             carried = q[old] - price - k
@@ -63,8 +66,9 @@ def check(rows, arm, i, contacts):
 
 def verify():
     contacts = apparatus()[0][0].pair.tolist()
-    for source, sample in ((archive(), keys()), (archive(EXTRA), extra_keys())):
-        for (arm, i), rows in zip(sample, source[1], strict=True):
+    for path, sample in ((None, keys()), (EXTRA, extra_keys()), (OTHER, other_keys())):
+        _, trials = archive() if path is None else archive(path)
+        for (arm, i), rows in zip(sample, trials, strict=True):
             check(rows, arm, i, contacts)
 
 
