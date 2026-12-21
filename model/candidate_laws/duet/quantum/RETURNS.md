@@ -118,6 +118,52 @@ constant and the numerator to a finite constant. This proves the
 claim even if the terminal detector misses the leading modes of the
 unrestricted map.
 
+### A test on two clocks after a free launch
+
+Use the [free refund experiment](../openwave/RETURN_TIME.md) separately
+for either sign. Select the transfer from 0 to 6 with phase tag 4
+at 0. After launch keep all offers until the reverse crossing.
+Each home counts its own ready answers through the refund. The
+indicator of a return on the next tick, conditional on survival, is
+one of the ratios above. The nine words survive at either home.
+
+On a tick at 0 the returning setting has probability
+$(0.65/60)/(11/80)=13/165$. Readiness at 0 precedes the action
+and is independent of which setting touches it. At all such offers
+the return is funded. The remaining factor is the ready probability
+at 6. The triplet traveller T stays in scores 0 and 1, the doublet D
+at score $\gamma$. These facts hold after arbitrary intervening waits.
+Thus the conditional return probability on **every** tick at 0 lies in
+
+$$
+ \frac{13}{165}[e^{-3/16},e^{-2/16}]\quad\text{for T},
+ \qquad h_D=\frac{13}{165}e^{(\gamma-3)/16}\quad\text{for D}.
+$$
+
+At 6 the peer at 0 stays in D. The return probability there is
+$h_D$ on every tick for **both** preparations. On the sender's clock
+the probability of waiting beyond tick 20 is at least 0.236617 for
+T and less than 0.201698 for D by multiplying the conditional
+survival bounds. No fixed return rate for T enters the argument.
+
+Here is a finite decision using a single bit per accepted launch.
+Use 8,192 independent accepted launches of the same kind. Call T
+if at least 1,796 refunds take more than twenty ticks at 0. Either
+error probability is below 0.001. For a count threshold $k$, put
+$q=k/8192$. The exponential binomial tail bound is
+
+$$
+ \exp\{-8192[q\log(q/p)+(1-q)\log((1-q)/(1-p))]\}.
+$$
+
+It follows by applying Markov's inequality to the exponential of the
+count and optimizing the exponent. Use $k=1796,p=0.201698$ for the
+upper tail and $k=1795,p=0.236617$ for the lower. The same test at
+6 has identical output laws for T and D. These are bounds on repeated
+preparations. No such sample is claimed. Selecting by a later hand
+reading or using repeated trips without independent preparation
+would require a different bound.
+
 ### A selection that keeps the beat
 
 The [calculation](return_filter.py) uses the Duet comparison itself

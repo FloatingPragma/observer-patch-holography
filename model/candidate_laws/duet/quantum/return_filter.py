@@ -1,7 +1,7 @@
 """How specifying the turns can preserve a conditional clock reading. See RETURNS.md."""
 
 from copy import deepcopy
-from math import cos, exp, log10, pi, sin
+from math import cos, exp, log, log10, pi, sin
 
 import numpy as np
 
@@ -46,6 +46,30 @@ def endpoint(law):
     return (
         r[2]["probabilities"][0],
         r[0]["probabilities"][0] * r[1]["probabilities"][0],
+    )
+
+
+def late_calls():
+    """A fixed test on the sender's clock for the free refund in RETURN_TIME.md."""
+    share = 13 / 165
+    high = share * exp(-2 / 16)
+    doublet = share * exp((d.GAMMA - 3) / 16)
+    floor = (1 - high) ** 20
+    fixed = (1 - doublet) ** 20
+    # Outward rounding leaves both error bounds below 1/1000.
+    assert fixed < 0.201698 < 1796 / 8192 < 0.236617 < floor
+
+    def tail(count, p):
+        fraction = count / 8192
+        divergence = fraction * log(fraction / p)
+        divergence += (1 - fraction) * log((1 - fraction) / (1 - p))
+        return exp(-8192 * divergence)
+
+    return dict(
+        triplet_min=floor,
+        doublet=fixed,
+        false_triplet=tail(1796, 0.201698),
+        false_doublet=tail(1795, 0.236617),
     )
 
 
@@ -142,6 +166,7 @@ def collect():
         marginal=marginal.tolist(),
         mixed=mixed.tolist(),
         ground=g,
+        late=late_calls(),
     )
 
 

@@ -6,6 +6,7 @@ import numpy as np
 import pytest
 
 from model.candidate_laws.duet import candidate as d
+from model.candidate_laws.duet.openwave import return_time
 from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
@@ -43,6 +44,17 @@ def test_wait_sweeps_and_floor_offer():
         )
     row, _ = sim.compare(event(sim, (0, 1), 0, "reserve"), Branch((0, 0)))
     assert row["outcome"] == "empty_reserve" and row["before"] == row["after"]
+
+
+def test_sender_clock_against_free_refund():
+    limits = return_filter.late_calls()
+    assert 0 < limits["false_triplet"] < 0.001
+    assert 0 < limits["false_doublet"] < 0.001
+    for arm in return_time.collect()["panels"]:
+        assert 1 - arm["T"]["0"]["by_tick"]["20"] >= limits["triplet_min"]
+        for block, receiver in (("T", "6"), ("D", "6"), ("D", "0")):
+            late = 1 - arm[block][receiver]["by_tick"]["20"]
+            assert late == pytest.approx(limits["doublet"], abs=2e-12)
 
 
 def test_conditional_work_against_chime_projectors():
