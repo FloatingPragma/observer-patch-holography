@@ -761,6 +761,14 @@
   "pair_width": {
    "title": "Width of a released pair",
    "why": "Does the angular fit predict the same radial spread when the holders count shared ready answers?"
+  },
+  "motion_clocks": {
+   "title": "Clocks from the directions of payments",
+   "why": "Do first payments predict local tick probabilities on other questions?"
+  },
+  "motion_phase": {
+   "title": "A relative phase from payments",
+   "why": "Can two settings at one contact predict a later payment at another, even with identical first rates?"
   }
  },
  "groups": [
@@ -823,7 +831,8 @@
       "model/candidate_laws/duet/geometry/CLOCK.md",
       "model/candidate_laws/duet/README.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
-      "model/candidate_laws/duet/openwave/radar/WIDTH.md"
+      "model/candidate_laws/duet/openwave/radar/WIDTH.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open."
     },
@@ -839,7 +848,8 @@
       "model/candidate_laws/duet/openwave/DIPOLE.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
-      "model/candidate_laws/duet/openwave/radar/VISITS.md"
+      "model/candidate_laws/duet/openwave/radar/VISITS.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
@@ -868,7 +878,8 @@
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
-      "model/candidate_laws/duet/openwave/radar/WIDTH.md"
+      "model/candidate_laws/duet/openwave/radar/WIDTH.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "note": "The measured turn angles fit a round rim at K=3/4. The transverse comparison on 0–1 and the closed return both disagree with the corresponding parallel transport. A calibration of physical ranges, clocks and frames remains open."
     },
@@ -1275,7 +1286,8 @@
       "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
-      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1402,7 +1414,8 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/frames/CHART.md",
-      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1433,7 +1446,8 @@
       "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
-      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -1871,7 +1885,8 @@
       "model/candidate_laws/duet/openwave/five_receivers/README.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
-      "model/candidate_laws/duet/openwave/radar/VISITS.md"
+      "model/candidate_laws/duet/openwave/radar/VISITS.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1908,7 +1923,8 @@
       "model/candidate_laws/duet/openwave/impulse/README.md",
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
-      "model/candidate_laws/duet/openwave/radar/PAIRED.md"
+      "model/candidate_laws/duet/openwave/radar/PAIRED.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2089,7 +2105,8 @@
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/PAIRED.md",
-      "model/candidate_laws/duet/openwave/radar/README.md"
+      "model/candidate_laws/duet/openwave/radar/README.md",
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -2264,16 +2281,17 @@
       "model/candidate_laws/duet/openwave/second_visit/README.md",
       "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
-      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
+      "model/candidate_laws/duet/openwave/radar/PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
+     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat.",
+      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1.",
       "limit": "A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "source": "model/candidate_laws/duet/openwave/radar/PHASE.md",
       "expected_mark": "🚧",
       "assessed": true
      }

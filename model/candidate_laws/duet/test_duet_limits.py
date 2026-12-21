@@ -708,3 +708,34 @@ def test_radar_pair_width():
     assert rows[0]["K"] < 0.75 < rows[1]["K"]
     assert [r["K"] for r in rows[2:]] == [1, 1, None]
     assert result["controls"][-1]["K"] == 1
+
+
+def test_radar_motion_clocks():
+    from .openwave.radar import volume
+
+    result = volume.verify()
+    assert result["max_changed_probability"] > 0.014
+    cases = result["cases"]
+    for row in cases.values():
+        assert row["predicted"] == pytest.approx(row["load_clock"], abs=2e-12, rel=0)
+    a = cases["AA"]
+    assert a["volume"] == pytest.approx(cases["AA+"]["volume"])
+    assert a["load_clock"] == pytest.approx(cases["BA"]["load_clock"])
+    assert a["load_clock"][5] == pytest.approx(a["load_clock"][13])
+    assert a["paid"][5] < a["paid"][13]
+    assert a["volume"][5] > a["volume"][13]
+
+
+def test_radar_motion_phase():
+    from .openwave.radar import phase
+
+    result = phase.verify()
+    assert result["return_test"]["excess"] > 0.0042
+    cases = result["cases"]
+    a, b = cases["perpendicular+"], cases["perpendicular-"]
+    assert a["direct"] == pytest.approx(b["direct"])
+    assert a["first_edge"][0] == pytest.approx(b["first_edge"][0])
+    assert a["hold"] == pytest.approx(b["hold"])
+    assert b["observed"][0] - a["observed"][0] > 0.006
+    for row in cases.values():
+        assert row["forecast"] == pytest.approx(row["observed"], abs=2e-12, rel=0)
