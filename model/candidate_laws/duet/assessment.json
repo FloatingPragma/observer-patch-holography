@@ -514,6 +514,18 @@
    "title": "A question chosen at the free encounter",
    "why": "Does information survive free motion with no filtering of routes and no control of the last detector setting?"
   },
+  "free_age": {
+   "title": "A clock carried through free motion",
+   "why": "With neither a prepared beat nor a selected route, does observer 1 detect phase advance on the moving sign?"
+  },
+  "free_age_price": {
+   "title": "Weighing the same pair at cancellation",
+   "why": "Can the observers separate a pair payment from the cost of changing the same edge at matched prices?"
+  },
+  "free_age_delay": {
+   "title": "Which replies count as time?",
+   "why": "Can a constant rate per question, retuned after the free sample, also reproduce a variable guided delay?"
+  },
   "first_light": {
    "title": "Locating a cancellation by its first payments",
    "why": "How many listeners can locate a hidden source and forecast the other listeners’ records?"
@@ -958,6 +970,10 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/free_age/PRICE_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/free_age/WITNESS.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/COPY_WORK.md",
       "model/candidate_laws/duet/openwave/RECOIL.md",
@@ -984,11 +1000,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "After subtracting the edge work every strict stop releases two units. Changing the transit changes the hand meter while leaving spendable recovery fixed. These readings supply no separate kinetic calibration. An independently selected rest energy and a second prediction using the 511 keV anchor remain open.",
+     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
      "row_review": {
-      "reading": "After subtracting the edge work every strict stop releases two units. Changing the transit changes the hand meter while leaving spendable recovery fixed.",
-      "limit": "These readings supply no separate kinetic calibration. An independently selected rest energy and a second prediction using the 511 keV anchor remain open.",
-      "source": "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum.",
+      "limit": "The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
+      "source": "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1002,6 +1018,10 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
+      "model/candidate_laws/duet/openwave/free_age/PRICE_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/free_age/WITNESS.md",
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
@@ -1038,11 +1058,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A transfer starts a damped beat. Matched intervals give 0.0625 radians per tick. Including earlier holds gives 0.06781 for one sign and 0.08190 for the other at the same price. A stationary hand also beats. A rigid frequency tied to independent rest mass remains open.",
+     "note": "One sharp level suffices to start a beat. In 6,144 releases the phase follows the moving holder. A separate guided delay distinguishes ready marks from all questions at any constant rate. A portable oscillator still fits. Raw returns depend on intervening turns. The proper clock and a rigid frequency tied to independently measured rest mass remain open.",
      "row_review": {
-      "reading": "A transfer starts a damped beat. Matched intervals give 0.0625 radians per tick. Including earlier holds gives 0.06781 for one sign and 0.08190 for the other at the same price.",
-      "limit": "A stationary hand also beats. A rigid frequency tied to independent rest mass remains open.",
-      "source": "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
+      "reading": "One sharp level suffices to start a beat. In 6,144 releases the phase follows the moving holder. A separate guided delay distinguishes ready marks from all questions at any constant rate.",
+      "limit": "A portable oscillator still fits. Raw returns depend on intervening turns. The proper clock and a rigid frequency tied to independently measured rest mass remain open.",
+      "source": "model/candidate_laws/duet/openwave/free_age/README.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1084,7 +1104,8 @@
       "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
-      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+      "model/candidate_laws/duet/openwave/free_age/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1235,7 +1256,8 @@
       "model/candidate_laws/duet/openwave/SPLIT_RELEASE.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
-      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/free_age/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1604,7 +1626,8 @@
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
       "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
       "model/candidate_laws/duet/openwave/TRIP_TICKS.md",
-      "model/candidate_laws/duet/openwave/PAIRED_EXITS.md"
+      "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
+      "model/candidate_laws/duet/openwave/free_age/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -1871,6 +1894,10 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
+      "model/candidate_laws/duet/openwave/free_age/PRICE_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/free_age/WITNESS.md",
       "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
       "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/ROUTE_PHASE.md",
@@ -1914,11 +1941,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "Receiver 2 reads a phase step only for extra ticks at 1 after arrival. Return timing predicts work. The archived free flight weakly favours disabling the phase. A portable local clock remains possible. Independent wavelength, inertia and massive dispersion remain open.",
+     "note": "The earlier short flight weakly favours disabling phase. In 6,144 fresh cancellations both signs favour a phase that advances away from the launch home. The elapsed phase can belong to a carried hand. Independent wavelength, inertial momentum and a massive dispersion remain open.",
      "row_review": {
-      "reading": "Receiver 2 reads a phase step only for extra ticks at 1 after arrival. Return timing predicts work. The archived free flight weakly favours disabling the phase.",
-      "limit": "A portable local clock remains possible. Independent wavelength, inertia and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
+      "reading": "The earlier short flight weakly favours disabling phase. In 6,144 fresh cancellations both signs favour a phase that advances away from the launch home.",
+      "limit": "The elapsed phase can belong to a carried hand. Independent wavelength, inertial momentum and a massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/free_age/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }

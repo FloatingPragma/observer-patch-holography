@@ -1,0 +1,295 @@
+{
+  "arms": 6144,
+  "stop_half_units_each": 1,
+  "stops": {
+    "6,6": 670,
+    "8,6": 409,
+    "7,6": 4743,
+    "6,7": 241,
+    "7,7": 55,
+    "9,6": 18,
+    "8,7": 4,
+    "6,8": 3,
+    "6,9": 1
+  },
+  "counts": {
+    "from_zero": 2538,
+    "travelled": 2538,
+    "zero_exact": 38,
+    "price_eligible": 39,
+    "exact_price": 38,
+    "full_match": 19,
+    "full_1": 7,
+    "full_-1": 12
+  },
+  "calibrating_excursions": {
+    "-1": {
+      "7,7": 832,
+      "8,7": 53,
+      "7,8": 22
+    },
+    "1": {
+      "7,7": 927,
+      "8,7": 40,
+      "7,8": 26
+    }
+  },
+  "exact_examples": {
+    "1": {
+      "index": 592,
+      "sign": 1,
+      "hops": [
+        {
+          "source": 0,
+          "destination": 4,
+          "polarity": 1,
+          "write": 1,
+          "prices": [
+            8,
+            7
+          ],
+          "received": [
+            6,
+            7
+          ],
+          "tick": 2
+        },
+        {
+          "source": 4,
+          "destination": 0,
+          "polarity": 1,
+          "write": -1,
+          "prices": [
+            6,
+            7
+          ],
+          "received": [
+            8,
+            7
+          ],
+          "tick": 6
+        },
+        {
+          "source": 0,
+          "destination": 4,
+          "polarity": 1,
+          "write": 1,
+          "prices": [
+            8,
+            7
+          ],
+          "received": [
+            6,
+            7
+          ],
+          "tick": 9
+        },
+        {
+          "source": 4,
+          "destination": 0,
+          "polarity": 1,
+          "write": -1,
+          "prices": [
+            6,
+            7
+          ],
+          "received": [
+            8,
+            7
+          ],
+          "tick": 10
+        },
+        {
+          "source": 0,
+          "destination": 4,
+          "polarity": 1,
+          "write": 1,
+          "prices": [
+            8,
+            7
+          ],
+          "received": [
+            6,
+            7
+          ],
+          "tick": 13
+        },
+        {
+          "source": 4,
+          "destination": 0,
+          "polarity": 1,
+          "write": -1,
+          "prices": [
+            6,
+            7
+          ],
+          "received": [
+            8,
+            7
+          ],
+          "tick": 15
+        },
+        {
+          "source": 0,
+          "destination": 4,
+          "polarity": 1,
+          "write": 1,
+          "prices": [
+            7,
+            8
+          ],
+          "received": [
+            7,
+            6
+          ],
+          "tick": 21
+        },
+        {
+          "source": 4,
+          "destination": 0,
+          "polarity": 1,
+          "write": -1,
+          "prices": [
+            6,
+            6
+          ],
+          "received": [
+            7,
+            7
+          ],
+          "tick": 46
+        }
+      ],
+      "stop": {
+        "prices": [
+          7,
+          7
+        ],
+        "received": [
+          8,
+          8
+        ],
+        "choice": 0,
+        "phase": 0,
+        "ticks": [
+          48,
+          74
+        ],
+        "questions": [
+          66,
+          74
+        ],
+        "trips": [
+          4,
+          0
+        ]
+      }
+    },
+    "-1": {
+      "index": 715,
+      "sign": -1,
+      "hops": [
+        {
+          "source": 0,
+          "destination": 6,
+          "polarity": -1,
+          "write": 1,
+          "prices": [
+            7,
+            7
+          ],
+          "received": [
+            6,
+            6
+          ],
+          "tick": 1
+        },
+        {
+          "source": 6,
+          "destination": 0,
+          "polarity": -1,
+          "write": -1,
+          "prices": [
+            6,
+            6
+          ],
+          "received": [
+            7,
+            7
+          ],
+          "tick": 32
+        }
+      ],
+      "stop": {
+        "prices": [
+          7,
+          7
+        ],
+        "received": [
+          8,
+          8
+        ],
+        "choice": 1,
+        "phase": 0,
+        "ticks": [
+          47,
+          55
+        ],
+        "questions": [
+          54,
+          55
+        ],
+        "trips": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "sha256": "51a5341fe71fb5692364d3fcdd23fd356099f3ae38a589101501cf1bb7c910cc",
+  "questions": 867186,
+  "age": {
+    "trials": 6144,
+    "max_age": 196,
+    "trip_counts_included": false,
+    "vertices": 265,
+    "free_parameters": 14,
+    "largest": [
+      6129,
+      237
+    ]
+  },
+  "travelled_age": {
+    "trials": 2538,
+    "max_age": 196,
+    "trip_counts_included": false,
+    "vertices": 265,
+    "free_parameters": 14,
+    "largest": [
+      2523,
+      237
+    ]
+  },
+  "age_trips": {
+    "trials": 6144,
+    "max_age": 196,
+    "trip_counts_included": true,
+    "vertices": 737,
+    "free_parameters": 59,
+    "largest": [
+      6047,
+      582
+    ]
+  },
+  "travelled_age_trips": {
+    "trials": 2538,
+    "max_age": 196,
+    "trip_counts_included": true,
+    "vertices": 737,
+    "free_parameters": 59,
+    "largest": [
+      2441,
+      582
+    ]
+  }
+}

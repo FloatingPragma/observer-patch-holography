@@ -52,6 +52,7 @@ from .openwave import (
     split_exit,
     settled,
     calorimeter,
+    free_age,
     writer,
     first_return,
     flight_likelihood,
@@ -201,6 +202,9 @@ def evaluate():
     split_reading = split_exit.verify()
     after = settled.verify()
     comparison = calorimeter.verify()
+    age = free_age.verify()
+    phase_record = age["free"]
+    alternatives = phase_record["comparisons"]["pooled"]["joint"]
     free_work = comparison["energy"]
     arrival_order = comparison["flight"]
     delayed = comparison["memory"]["totals"]
@@ -586,6 +590,33 @@ def evaluate():
                 "classical explanation for this tag with shared randomness."
             ),
             source="model/candidate_laws/duet/openwave/calorimeter/LATE.md",
+        ),
+        "free_age": dict(
+            status="pass",
+            detail=(
+                f"Across {phase_record['totals']['trials']:,} releases the best sampled "
+                f"step is {phase_record['constant']['best_sampled_step']:.5f} radians per ready mark. "
+                f"The independent {age['calibration']['predicted_step']:.5f} forecast gains "
+                f"{alternatives['home']:.2f} nats over a clock that freezes away from home."
+            ),
+            source="model/candidate_laws/duet/openwave/free_age/README.md",
+        ),
+        "free_age_price": dict(
+            status="pass",
+            detail=(
+                f"All {age['payment']['counts']['full_match']} price and setting matches "
+                "give two work units for the pair. A charge offset preserves that sum."
+            ),
+            source="model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
+        ),
+        "free_age_delay": dict(
+            status="pass",
+            detail=(
+                "A rescaled question clock fits the free sample. On a separate guided "
+                f"sample of {age['guided']['totals']['trials']:,}, even its best constant "
+                f"rate loses over {-age['guided']['questions']['upper_log_gain']:.1f} nats."
+            ),
+            source="model/candidate_laws/duet/openwave/free_age/README.md",
         ),
         "first_light": dict(
             status="pass",
