@@ -7,6 +7,34 @@ from their own clock records. In a separate [phase comparison](TRANSPORT_CLOCK.m
 an extra ready tick at either of two earlier holders changes the phase
 read at the third.
 
+After an arbitrary free interval, [27 payment tests](LOCATOR.md)
+distinguish every signed position and an empty control. The same
+sign can read all thirty edges after the faces stop paying.
+A return home can leave all thirty blank while the sign survives.
+With [many signs](MANY_SIGNS.md) the payment counts can leave two
+possible charge assignments. Observing which home receives a work
+answer distinguishes them.
+
+**What makes a whole unit?** Keeping the endpoint prices while
+allowing [real transfers](REAL_TRANSFER.md) still forbids two
+exact halves. The same gates resolve a split on a finer price grid.
+An [exterior phase detector](RIM_PHASE.md) reads a signed transfer
+without visiting either endpoint. A [second sign in free motion](FREE_PROBE.md)
+can make two successive moves that require an opposite source.
+
+With [one round trip as a reference](RETURN_REFERENCE.md), receiver 6
+can predict the work on both circuits without either sign or any
+payments. The traveller's own return reverses its phase with the
+probe sign. The other writer's signal keeps its orientation on the
+same clock.
+
+**What survives free motion?** At the usual reserve a lone sign's
+[upper or lower label](FREE_INVARIANTS.md) exhausts the distinctions
+that a linear hand observable with the full current ledger can
+conserve in conditional mean. [Fixed detector averages](CLOCK_LIMIT.md)
+settle to constants on both home and traveller ready clocks. This
+still lets a receiver distinguish two preparations long after release.
+
 A [balanced pair at lower reserve](CYCLE.md) gives a stronger test.
 One transfer starts an oscillation from a single sharp level. The
 receiver reads a damped beat. A [separate energy comparison](PAIR_ENERGY.md)
@@ -14,6 +42,14 @@ predicts its rate in the declared units, yet a stationary hand gives
 the same curve. Identifying the beat with rest mass remains open.
 Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
 At equal price it depends on the sign and whether cancellation competes.
+
+With all prices fixed at the floor, a phase at 0 changes
+[the second ready probability at 6](SECOND_QUESTION.md).
+The effect survives counting every wait. A common contact must
+be ready at both ends. This alone explains the clock response.
+With the opposite sign at 6, [the same release rate](RELEASE_CLOCK.md)
+can give different work answers. The work distribution predicts
+the next tick probability on those same preparations.
 
 **Which ticks does the next receiver hear?** On 0→1→2, moving
 the same extra ticks at 1 from after arrival to before it removes
@@ -36,7 +72,10 @@ resolve an ambiguity of a whole period in a returning vacancy's
 clock. [Moving one ready answer](TRIP_TICKS.md) changes its reading
 from six ticks to seven at identical ready and wait totals by home
 and price. A common additive clock would put the traveller ahead of
-an inertial home in a flat return.
+an inertial home in a flat return. A [clock left at home](HOME_PHASE.md)
+admits a late solution. In a separate test [two frequencies on each
+clock](FOUR_PHASES.md) give four ticks away and three at home under
+the ideal calibration.
 
 **What energy can a moving sign deliver?** [Stopping it](STOP_ENERGY.md)
 returns two units after the edge bill even when its hand reading
@@ -45,6 +84,10 @@ at the same price. The new single's detector accounts for the change.
 Any [additive work](ADDITIVE_WORK.md) conserved in mean at each
 contact in the tested class reduces to the existing bill and
 opening offsets. A separate inertial energy remains unidentified.
+On a [paid transit](CUT_CURRENT.md), three collectors confirm that
+net work can move against the sign. [Two like signs](PAIRED_EXITS.md)
+can change their departure rates in opposite directions. Matching
+their ready answers removes that apparent recoil.
 
 **Two signs can return far apart after using the same edges.**
 Their [combined work](COPY_WORK.md) can vanish or double relative
@@ -54,6 +97,12 @@ With every price and squared edge reading matched, reversing a
 [stable circuit](RING_GATE.md) changes the next permitted exit.
 A [stationary single](QUIET_PROBE.md) can detect the difference
 before the sign moves.
+
+**Can a third observer tell where work was left?** Even when every
+home balance and pentagon total agrees, [two opposite probes](REFUND_PROBE.md)
+recover which contacts paid a refund and in which direction. Observers
+15 and 8 see opposite changes. Reversing each trial restores the prices,
+loads and edge readings, while the clocks continue.
 
 **The sender can read the travelling phase by timing the return.**
 [Two clocks](RETURN_TIME.md) give different distributions for the
@@ -77,6 +126,16 @@ code. [A tick bound](PHASE_LIMIT.md) links the reliability of the
 travelling label to a loss of sensitivity to phase between blocks.
 After the last cancellation [two witnesses](LISTENERS.md) can agree
 on a common record without detecting an outgoing wave.
+
+**What can an unpaid observer hear?** On its [second question](OUTSIDE_TICK.md)
+observer 15 can distinguish two launch phases. Changing the port
+removes the direct response while a payment still affects the clock.
+In a separate preparation [observers 2 and 5](TWO_CLOCKS.md) each
+detect an early change of polarization. The first question after a
+late tick loses the difference. [The second question](LATE_PAIR.md)
+retains it. The two listeners can identify the same local memory
+from long tick sequences alone. With [1,024 shared answers](LATE_PAIR.md#2b--a-finite-comparison)
+and prices each, the chance they disagree is below .000185.
 
 **How much can a hand remember at one score?** On 0–1 two
 orientations give [opposite final answers](TURN_MEMORY.md) after

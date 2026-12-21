@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import sys
 from pathlib import Path
@@ -21,9 +22,11 @@ from .openwave import (
     charge_unit,
     circulation,
     clock_control,
+    clock_limit,
     copy_work,
     current,
     cut,
+    cut_current,
     cycle,
     cycle_sample,
     deflection,
@@ -35,28 +38,44 @@ from .openwave import (
     field,
     first_return,
     flight_likelihood,
+    four_phases,
+    free_invariants,
     free_phase,
+    free_probe,
     green,
     histories,
+    home_phase,
+    late_pair,
     listeners,
+    locator,
     loop,
+    many_signs,
     meeting,
     moving_dial,
     outgoing,
+    outside_tick,
     pair_energy,
+    paired_exits,
     phase,
     polarization,
     quiet_probe,
     range_test,
+    real_transfer,
     recoil,
+    refund_probe,
     release,
+    release_clock,
+    release_sample,
     return_calibration,
     return_clock,
     return_link,
     return_memory,
+    return_reference,
     return_time,
     reverse_rate,
+    rim_phase,
     rotation,
+    second_question,
     sectors,
     self_start,
     separation_work,
@@ -67,6 +86,7 @@ from .openwave import (
     time_reader,
     transport_clock,
     turn_words,
+    two_clocks,
     work_phase,
 )
 from .openwave.row_04 import confined, mobile, pair, persistence, pulse, survivor
@@ -123,6 +143,25 @@ def evaluate():
     dial = moving_dial.verify()["panels"][0]
     memory = return_memory.verify()["panels"]
     accounts = additive_work.verify()
+    fixed = free_invariants.verify()["observations"]["forecast_ready_wait"]
+    flow = cut_current.verify()["rows"]
+    exits = paired_exits.verify()["panels"][0]["fair_setting"]
+    home = home_phase.verify()["arms"]["home_waits"]
+    late = clock_limit.verify()["prediction"]["late_ready_minus_wait"]
+    reunion = four_phases.verify()["panels"]["home_waits"]
+    paid_edges = refund_probe.verify()["arms"]
+    located = locator.verify()
+    splits = real_transfer.verify()["trials"]
+    outside = rim_phase.verify()["rows"]
+    payments = return_reference.verify()["rows"]
+    quiet_ticks = second_question.verify()["panels"]
+    encounter_clock = release_clock.verify()["rows"]
+    active, axial, *_ = outside_tick.verify()["rows"]
+    clocks = two_clocks.verify()["listeners"]
+    later = late_pair.verify()["listeners"]
+    draws = release_sample.verify()["arms"]
+    many = many_signs.verify()["ten_each"]
+    spontaneous = free_probe.verify()["preparations"]
     stops = stop_energy.verify()["rows"]
     rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
     two_gaps = dual_clock.verify()
@@ -169,6 +208,168 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "real_transfer": dict(
+            status="pass",
+            detail=(
+                "The proof excludes exact halves on the original price grid. "
+                f"Both gates resolve a half in {sum(x['share'] == '1/2' for x in splits)} "
+                "controls with eighth-unit prices."
+            ),
+            source="model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
+        ),
+        "rim_phase": dict(
+            status="pass",
+            detail=(
+                f"Receiver 6 reads the signed change in {len(outside)} phase comparisons. "
+                "The same response survives cancellation. A sign at 13 from the start gives zero."
+            ),
+            source="model/candidate_laws/duet/openwave/RIM_PHASE.md",
+        ),
+        "return_reference": dict(
+            status="pass",
+            detail=(
+                f"Receiver 6 predicts {sum(len(r['paid']) for r in payments if r['writer'] != 'blank')} nonblank work totals "
+                "from phase probabilities without either sign. The probe's return changes "
+                "orientation with its sign. The other writer's phase keeps its orientation."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
+        ),
+        "second_question": dict(
+            status="pass",
+            detail=(
+                f"Changing the phase at 0 shifts the second ready probability at 6 by "
+                f"{quiet_ticks[0]['contrast']:.5g} on singles. The same effect occurs with "
+                "three like signs. The axial and distant controls give zero."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+        ),
+        "release_clock": dict(
+            status="pass",
+            detail=(
+                "With the third sign at 13, release rates agree. The predicted difference "
+                f"in work-1 probability per release is {encounter_clock[-1]['contrast']['work_one_given_release']:.5f}. "
+                f"Fresh draws give {draws[0]['work_one']} and {draws[1]['work_one']} such "
+                f"answers in {draws[0]['trials']} openings per arm."
+            ),
+            source="model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
+        ),
+        "outside_tick": dict(
+            status="pass",
+            detail=(
+                f"At 15 the second ready probability changes by {active['delta_total']:.3g}. "
+                f"Load questions with 6 contribute {active['delta_direct']:.3g}. "
+                f"On the axial port this contribution vanishes and the total at 16 is {axial['delta_total']:+.3g}."
+            ),
+            source="model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
+        ),
+        "two_clocks": dict(
+            status="pass",
+            detail=(
+                "With equal launch payments and work distributions, each of 2 and 5 gains "
+                f"at least {math.floor(min(row['per_opening'][0] for row in clocks) * 1e9) / 1e9:g} "
+                "per opening in its early score. The first answer after many ticks loses the contrast."
+            ),
+            source="model/candidate_laws/duet/openwave/TWO_CLOCKS.md",
+        ),
+        "late_pair": dict(
+            status="pass",
+            detail=(
+                "Two questions after a late tick, the launch contrast tends to "
+                f"{later[0]['contrast']:.4g} at both 2 and 5. Long tick records distinguish the same "
+                "two classes. The class alone leaves the launch uncertain."
+            ),
+            source="model/candidate_laws/duet/openwave/LATE_PAIR.md",
+        ),
+        "free_probe": dict(
+            status="pass",
+            detail=(
+                "The two movements are impossible for a like or absent source. "
+                f"An opposite sign gives probability at least {math.floor(spontaneous[1]['hit_lower_bound'] * 1e9) / 1e9:g} "
+                "in the specified opening."
+            ),
+            source="model/candidate_laws/duet/openwave/FREE_PROBE.md",
+        ),
+        "many_signs": dict(
+            status="pass",
+            detail=(
+                "Equal completed payments allow regional totals "
+                f"{many['positive']['cut_charge']} and {many['shifted']['cut_charge']}. "
+                "Which home records a work answer separates them."
+            ),
+            source="model/candidate_laws/duet/openwave/MANY_SIGNS.md",
+        ),
+        "locator": dict(
+            status="pass",
+            detail=(
+                f"{located['codes']['fixed_with_empty']} fixed binary tests distinguish "
+                "40 signed positions and a blank. After home 0's 256th ready answer "
+                f"the two releases give positive signs at {located['trials']['D']['decoded'][0]} "
+                f"and {located['trials']['T']['decoded'][0]}. All 60 stabilized readings agree."
+            ),
+            source="model/candidate_laws/duet/openwave/LOCATOR.md",
+        ),
+        "refund_probe": dict(
+            status="pass",
+            detail=(
+                "Observers 15 and 8 distinguish the two repairs with opposite payment contrasts. "
+                f"Two probes predict {2 * sum(len(a['edges']) for a in paid_edges.values())} "
+                "fully funded costs from payments to third homes."
+            ),
+            source="model/candidate_laws/duet/openwave/REFUND_PROBE.md",
+        ),
+        "clock_limit": dict(
+            status="pass",
+            detail=(
+                "Fixed detector means converge on home and holder ready clocks for the free sign. "
+                f"The predicted late response difference lies between {math.floor(late[0] * 1e6) / 1e6:.6f} "
+                f"and {math.ceil(late[1] * 1e6) / 1e6:.6f}."
+            ),
+            source="model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
+        ),
+        "four_phases": dict(
+            status="pass",
+            detail=(
+                "Two frequencies on each clock fix the extra interval on the ideal calibration. "
+                f"With three waits at home the traveller reads {reunion['traveller_trip']} ticks "
+                f"and home reads {reunion['home_trip']}. A flat inertial interpretation fails."
+            ),
+            source="model/candidate_laws/duet/openwave/FOUR_PHASES.md",
+        ),
+        "free_invariants": dict(
+            status="pass",
+            detail=(
+                "At the fixed mobile opening the two travelling blocks exhaust conserved means "
+                "in the tested class. A mixed input predicts upper verdicts near "
+                f"{fixed[0]['upper']:.6f} after ready and {fixed[1]['upper']:.6f} after wait."
+            ),
+            source="model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
+        ),
+        "cut_current": dict(
+            status="pass",
+            detail=(
+                f"Across {len(flow)} transits the middle transfer carries net work "
+                f"{flow[0]['from_collectors'][1]:g}, {flow[1]['from_collectors'][1]:g} or "
+                f"{flow[2]['from_collectors'][1]:g} on the same route. Three payees check the balance."
+            ),
+            source="model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+        ),
+        "paired_exits": dict(
+            status="pass",
+            detail=(
+                f"Hiding a shared setting gives motion covariance {exits['covariance']:.8f}. "
+                "Independent local turns reproduce it. It vanishes at matched ready answers."
+            ),
+            source="model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
+        ),
+        "home_phase": dict(
+            status="pass",
+            detail=(
+                f"Two phase clocks give {home['material_trip']} ticks away and "
+                f"{home['home']['principal']:.0f} at home on the first branch. "
+                f"A later home solution at {home['home']['reflected']:.4f} remains possible."
+            ),
+            source="model/candidate_laws/duet/openwave/HOME_PHASE.md",
+        ),
         "additive_work": dict(
             status="pass",
             detail=(

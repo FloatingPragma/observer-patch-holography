@@ -1,0 +1,98 @@
+{
+  "algebra": {
+    "local_commutators": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "pivots": 23,
+    "remaining": 2
+  },
+  "routes": {
+    "gap_pivots": [
+      "765/8672",
+      "13167/7576"
+    ],
+    "stabilized": {
+      "field_cost_upper": 66,
+      "spare_lower": 254,
+      "one_step_upper": 17
+    },
+    "single_visits": 38,
+    "erasures": {
+      "10": 12,
+      "12": 12
+    }
+  },
+  "detector": {
+    "mixing_given_setting": [
+      0.008643065036751111,
+      0.0023888844227628356,
+      0.0062541806139882776
+    ],
+    "mean_upper_singles_lost": 9.363320456480372e-05
+  },
+  "observations": {
+    "archive_sha256": "b89d25b04b099ca2d73c9f49f7ac8c7be696e582f51973947265503b6bf3f119",
+    "panels": {
+      "D": {
+        "even": [
+          "D",
+          16,
+          476,
+          59
+        ],
+        "odd": [
+          "D",
+          7,
+          438,
+          54
+        ]
+      },
+      "T": {
+        "even": [
+          "T",
+          2,
+          1151,
+          89
+        ],
+        "odd": [
+          "T",
+          3,
+          320,
+          25
+        ]
+      },
+      "D_loss": {
+        "even": [
+          "T",
+          18,
+          452,
+          49
+        ],
+        "odd": [
+          "T",
+          1,
+          399,
+          40
+        ]
+      }
+    },
+    "forecast_ready_wait": [
+      {
+        "probability": 0.3320919351628068,
+        "upper": 0.5408157554902041
+      },
+      {
+        "probability": 0.6679080648371932,
+        "upper": 0.47970591472169477
+      }
+    ],
+    "per_panel_error": 0.001
+  }
+}

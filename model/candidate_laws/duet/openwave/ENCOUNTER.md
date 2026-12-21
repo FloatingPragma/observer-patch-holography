@@ -6,6 +6,10 @@ path of edge records remains between their starting homes. The two
 participants can send the released reserve to separate receivers.
 Those receivers alone can be fooled by a release with no encounter.
 
+On an independent preparation, [observer 6](RELEASE_CLOCK.md)
+distinguishes two incoming phases by its work answers even when
+both the payment and the probability of release are identical.
+
 [Ledger check](encounter.py) · [Counts](encounter.json) ·
 [Same-history detector test](MEETING.md) · [Source calibration](PAIR_ENERGY.md).
 Run `python -m model.candidate_laws.duet.openwave.encounter`
