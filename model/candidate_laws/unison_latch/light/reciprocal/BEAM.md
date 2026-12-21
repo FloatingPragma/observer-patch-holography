@@ -67,7 +67,7 @@ $$
 $$
 
 Invisible waves can change the excess above this floor. The
-[weighted finite version](Flux.lean) uses one shared energy
+[weighted finite version](LatchFlux.lean) uses one shared energy
 budget for all components. With a regular weak perturbation of
 the flat reference, fixed vacuum term and $G'_{00}=g\rho$ on
 this slice, the [fixed-volume area identity](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2602)

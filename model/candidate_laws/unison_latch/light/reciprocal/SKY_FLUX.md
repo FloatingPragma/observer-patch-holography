@@ -9,7 +9,7 @@ that the six measurements miss. The physical response remains to
 be established.
 
 [Forecast and measurements](sky_flux.json) · [Reader](sky_flux.py) ·
-[Finite bounds](Flux.lean) · [Quantum interpretation](VACUUM.md) ·
+[Finite bounds](LatchFlux.lean) · [Quantum interpretation](VACUUM.md) ·
 [Other interpretations](REGIONS.md)
 
 ## 1 · The experiments behind the test
@@ -110,7 +110,7 @@ by stopping at the first crossing and then increasing the horizon.
 At consent freeze the process. A tied offer has probability zero
 under the ideal law. On a failure to decode a past reading take
 subsequent templates zero for this argument. No such failure
-occurred. By [Cauchy–Schwarz](Flux.lean), simultaneously in time,
+occurred. By [Cauchy–Schwarz](LatchFlux.lean), simultaneously in time,
 
 $$
  \sum|\mu_j|^2\ \ge\
@@ -178,5 +178,5 @@ Run from the repository root with the model environment.
 
 In the Lean directory compile the finite implications separately.
 
-    lake env lean ../model/candidate_laws/unison_latch/light/reciprocal/Flux.lean
+    lake env lean ../model/candidate_laws/unison_latch/light/reciprocal/LatchFlux.lean
     lake env lean ../model/candidate_laws/unison_latch/light/reciprocal/Beam.lean
