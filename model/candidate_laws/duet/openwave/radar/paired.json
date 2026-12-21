@@ -1,0 +1,161 @@
+{
+  "uncompressed_sha256": "d6d3fb730e7c8d556a09268a633e49fd5b560f7a0927aa807229afd62873a9e5",
+  "archives": {
+    "holder_rate.json.gz": [
+      22,
+      291,
+      6110,
+      6337,
+      1607
+    ],
+    "holder_direction.json.gz": [
+      38,
+      677,
+      14886,
+      15364,
+      2704
+    ]
+  },
+  "prior": {
+    "home": 20996,
+    "relay": 21701,
+    "fraction": 0.49174415064290233,
+    "probability": 0.5,
+    "reference_99": [
+      21082,
+      21615
+    ],
+    "two_sided": 0.0006566067137966712
+  },
+  "fixed_prior_forecast": {
+    "home": 242613,
+    "relay": 243231,
+    "fraction": 0.4993639933805913,
+    "probability": 0.49174415064290233,
+    "reference_99": [
+      238013,
+      239809
+    ],
+    "two_sided": 2.3602338850211657e-26
+  },
+  "pooled": {
+    "returns": 512,
+    "payments": 10628,
+    "shared": 34978,
+    "questions": {
+      "home": 242613,
+      "relay": 243231,
+      "fraction": 0.4993639933805913,
+      "probability": 0.5,
+      "reference_99": [
+        242024,
+        243820
+      ],
+      "two_sided": 0.3760539153412091
+    },
+    "ticks": {
+      "home": 236763,
+      "relay": 230176,
+      "fraction": 0.5070533838467123,
+      "probability": 0.5078118642792043,
+      "reference_99": [
+        236237,
+        237997
+      ],
+      "two_sided": 0.3005539083720426
+    },
+    "excess_per_payment": -0.06770517167044073,
+    "additional": {
+      "maximum": 894,
+      "at": 0.010023707656634491,
+      "next": 0.00998519198596406
+    },
+    "transform": 1.0104506639173962,
+    "conditional_sd": 0.014601424216285366,
+    "control": {
+      "removed": 9656,
+      "excess_per_payment": 0.8696785640099636,
+      "transform": 0.8549686042351468
+    }
+  },
+  "direct": {
+    "returns": 161,
+    "payments": 322,
+    "shared": 2309,
+    "questions": {
+      "home": 2345,
+      "relay": 2403,
+      "fraction": 0.4938921651221567,
+      "probability": 0.5,
+      "reference_99": [
+        2285,
+        2463
+      ],
+      "two_sided": 0.4081166243069874
+    },
+    "ticks": {
+      "home": 2291,
+      "relay": 2286,
+      "fraction": 0.5005462093074066,
+      "probability": 0.5078118642792043,
+      "reference_99": [
+        2237,
+        2411
+      ],
+      "two_sided": 0.3328271142841097
+    },
+    "excess_per_payment": -0.2098305265308947,
+    "additional": {
+      "maximum": 91,
+      "at": 0.010288641101091286,
+      "next": 0.009886982300717422
+    },
+    "transform": 1.0040275027620373,
+    "conditional_sd": 0.004274358129478078,
+    "control": {
+      "removed": 146,
+      "excess_per_payment": 0.25797859612397567,
+      "transform": 0.9947150923930289
+    }
+  },
+  "longer": {
+    "returns": 351,
+    "payments": 10306,
+    "shared": 32669,
+    "questions": {
+      "home": 240268,
+      "relay": 240828,
+      "fraction": 0.49941799557676636,
+      "probability": 0.5,
+      "reference_99": [
+        239655,
+        241441
+      ],
+      "two_sided": 0.42028472496609803
+    },
+    "ticks": {
+      "home": 234472,
+      "relay": 227890,
+      "fraction": 0.5071177994731401,
+      "probability": 0.5078118642792043,
+      "reference_99": [
+        233917,
+        235669
+      ],
+      "two_sided": 0.3459190152006928
+    },
+    "excess_per_payment": -0.0632646162401003,
+    "additional": {
+      "maximum": 954,
+      "at": 0.010005269972287206,
+      "next": 0.009966623399671224
+    },
+    "transform": 1.013396900230823,
+    "conditional_sd": 0.021208513236363764,
+    "control": {
+      "removed": 9510,
+      "excess_per_payment": 0.8887904783956896,
+      "transform": 0.7908683632282549
+    }
+  }
+}
