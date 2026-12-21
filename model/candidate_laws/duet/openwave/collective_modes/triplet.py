@@ -24,11 +24,13 @@ FIT = np.array([0, 4, 8])
 HELD = (12, 16, 20, 32, 50)
 
 
-def start(sign):
+def start(sign, *, both=False):
     graph, adj, bound = flight.apparatus()
     loads = np.ones(20, int)
     loads[0] += sign
     loads[[15, 16]] -= sign
+    if both:
+        loads[[1, 4]] -= sign
     initial = law.ExponentialRepair(loads, *graph)
     initial.reserve2[:] = 6
     initial.reserve2[[0, 6]] = 7

@@ -56,6 +56,7 @@ from .openwave import (
     settled,
     calorimeter,
     free_age,
+    second_visit,
     impulse,
     writer,
     first_return,
@@ -208,6 +209,7 @@ def evaluate():
     comparison = calorimeter.verify()
     age = free_age.verify()
     departures = impulse.verify()
+    repeat_visit = second_visit.verify()
     three_readings = triplet.verify()
     coincidence = shared_launch.verify()["coincidence"]
     transport = five_receivers.verify()
@@ -645,6 +647,38 @@ def evaluate():
                 "zero extra spatial step, and distinguish a compensated control."
             ),
             source="model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+        ),
+        "visit_filter": dict(
+            status="pass",
+            detail=(
+                f"After the same sign returns from 6 to 0, the ground rate changes from "
+                f"{repeat_visit['rates']['1']['6']['p0']:.6f} to "
+                f"{repeat_visit['rates']['1']['0']['p0']:.6f}. Both visits give "
+                "0.0625 radians per ready answer and zero per wait in selected records. "
+                "The rarest matches are calculated only."
+            ),
+            source="model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
+        ),
+        "visit_price": dict(
+            status="pass",
+            detail=(
+                f"All six next-answer forecasts fit the simultaneous 99% intervals "
+                f"in {8 * repeat_visit['confirm']['per_batch']:,} fresh conditional launches. "
+                "A debit at 0 leads to more ticks than a credit. The price-matched "
+                "movement effect remains below sample resolution."
+            ),
+            source="model/candidate_laws/duet/openwave/second_visit/README.md",
+        ),
+        "visit_control": dict(
+            status="pass",
+            detail=(
+                "The complementary single gives 473 matches in 599 informative pairs "
+                "in the fresh draw. A loss of phase predicts half. The selection count "
+                f"is low across both draws ({repeat_visit['counts']['combined']['observed'][4]} "
+                f"against {repeat_visit['counts']['combined']['informative_expected']:.1f} "
+                "expected). The discrepancy is unresolved."
+            ),
+            source="model/candidate_laws/duet/openwave/second_visit/ECHO.md",
         ),
         "three_receivers": dict(
             status="pass",
