@@ -6,7 +6,7 @@ from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
 from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
-from model.candidate_laws.duet.openwave import phase_limit
+from model.candidate_laws.duet.openwave import phase_limit, ring_gate
 from model.candidate_laws.duet.receipts import same
 
 
@@ -30,6 +30,14 @@ def test_receipt_roundoff_does_not_hide_different_readings():
 def test_uniform_holder_clock_limit():
     limits = phase_limit.verify()
     assert limits["ticks_for_one_in_a_thousand"] == 5407
+
+
+def test_motion_after_a_closed_circuit():
+    result = ring_gate.verify()
+    low, high = (panel["responses"] for panel in result["comparisons"])
+    assert "moved" not in low["1_to_8"] and "moved" not in low["-1_to_9"]
+    assert low["-1_to_8"]["moved"] > 0.16 and low["1_to_9"]["moved"] > 0.16
+    assert all(row["moved"] > 0.16 for row in high.values())
 
 
 def test_joint_clock_readings_at_fixed_individual_rates():

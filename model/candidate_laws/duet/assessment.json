@@ -221,6 +221,10 @@
   "separation_work": {
    "title": "Separating work and a neutral echo",
    "why": "Use an independent clock to test a linear work relation at held separations."
+  },
+  "copy_work": {
+   "title": "Two signs back at their starting homes",
+   "why": "Can two separate work measurements predict the joint bill and a later clock answer?"
   }
  },
  "groups": [
@@ -570,6 +574,7 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/COPY_WORK.md",
       "model/candidate_laws/duet/openwave/RECOIL.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
@@ -584,11 +589,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "Cancellation pays two work units. The incoming phase changes readiness at 6 while each matched heading has the same probability per ready tick. Inertial recoil and an independent 511 keV calibration remain open.",
+     "note": "Two signs return five contacts apart. Their separate circuits cost ten each. On the same edges they cost zero or forty together, as a later clock confirms. Shared trail work accounts for the difference. An independent rest-energy measurement with one 511 keV anchor remains open.",
      "row_review": {
-      "reading": "Cancellation pays two work units. The incoming phase changes readiness at 6 while each matched heading has the same probability per ready tick.",
-      "limit": "Inertial recoil and an independent 511 keV calibration remain open.",
-      "source": "model/candidate_laws/duet/openwave/RECOIL.md",
+      "reading": "Two signs return five contacts apart. Their separate circuits cost ten each. On the same edges they cost zero or forty together, as a later clock confirms.",
+      "limit": "Shared trail work accounts for the difference. An independent rest-energy measurement with one 511 keV anchor remains open.",
+      "source": "model/candidate_laws/duet/openwave/COPY_WORK.md",
       "expected_mark": "🚧",
       "assessed": true
      }

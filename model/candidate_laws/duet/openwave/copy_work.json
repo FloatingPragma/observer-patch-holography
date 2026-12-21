@@ -1,0 +1,329 @@
+{
+  "inverse_price": 0.0625,
+  "separation": 5,
+  "stable": {
+    "proper_sets": 4094,
+    "possible_sizes": [
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "signed_circuits": 12,
+    "ordered_sums": {
+      "0": 12,
+      "16": 60,
+      "24": 60,
+      "40": 12
+    }
+  },
+  "double": {
+    "one_0": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -40.44726796279386
+    },
+    "one_13": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -40.70057056816913,
+      "price_13": 14.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.4909696941981969
+    },
+    "one_13_reverse": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -40.66844533758668,
+      "price_13": 14.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.49096969419819714
+    },
+    "opposite": {
+      "bills": [
+        10,
+        -10
+      ],
+      "total": 0,
+      "largest_face_contrast": 0,
+      "log10_ordered_witness": -81.39191711708884,
+      "price_13": 24.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.26279713987605896,
+      "solo_sum": 20,
+      "excess": -20,
+      "ready_ratio": 0.5352614285189906
+    },
+    "same": {
+      "bills": [
+        10,
+        30
+      ],
+      "total": 40,
+      "largest_face_contrast": 4,
+      "log10_ordered_witness": -78.33851772876494,
+      "price_13": 4.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.9172521464075156,
+      "alternative_continuations": [
+        {
+          "faces": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            3,
+            7,
+            0,
+            8,
+            9,
+            10,
+            11
+          ],
+          "payments": [
+            3,
+            3,
+            5,
+            3,
+            5,
+            1,
+            3,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "returned": 40,
+          "remaining": 0
+        },
+        {
+          "faces": [
+            1,
+            2,
+            4,
+            6,
+            3,
+            8,
+            9,
+            1
+          ],
+          "payments": [
+            3,
+            3,
+            5,
+            5,
+            1,
+            5,
+            7,
+            1
+          ],
+          "returned": 30,
+          "remaining": 10
+        }
+      ],
+      "solo_sum": 20,
+      "excess": 20,
+      "ready_ratio": 1.8682459574322219
+    },
+    "cap_0": {
+      "bills": [
+        5
+      ],
+      "total": 5,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -17.15208189969518
+    },
+    "cap_13": {
+      "bills": [
+        5
+      ],
+      "total": 5,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -17.142026598210386,
+      "price_13": 16.5,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.41994863378198205
+    },
+    "disjoint": {
+      "bills": [
+        5,
+        5
+      ],
+      "total": 10,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -34.29410849790556,
+      "price_13": 16.5,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.41994863378198205,
+      "solo_sum": 10,
+      "excess": 0,
+      "ready_ratio": 1.0
+    }
+  },
+  "vacancy": {
+    "one_0": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -41.08340674498104
+    },
+    "one_13": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -41.344312578667605,
+      "price_13": 14.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.490969694198197
+    },
+    "one_13_reverse": {
+      "bills": [
+        10
+      ],
+      "total": 10,
+      "largest_face_contrast": 2,
+      "log10_ordered_witness": -41.35088225706936,
+      "price_13": 14.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.49096969419819725
+    },
+    "opposite": {
+      "bills": [
+        10,
+        -10
+      ],
+      "total": 0,
+      "largest_face_contrast": 0,
+      "log10_ordered_witness": -82.40156997095336,
+      "price_13": 24.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.2627971398760588,
+      "solo_sum": 20,
+      "excess": -20,
+      "ready_ratio": 0.5352614285189902
+    },
+    "same": {
+      "bills": [
+        10,
+        30
+      ],
+      "total": 40,
+      "largest_face_contrast": 4,
+      "log10_ordered_witness": -79.01647250114526,
+      "price_13": 4.0,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.9172521464075162,
+      "alternative_continuations": [
+        {
+          "faces": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            3,
+            7,
+            0,
+            8,
+            9,
+            10,
+            11
+          ],
+          "payments": [
+            3,
+            3,
+            5,
+            3,
+            5,
+            1,
+            3,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "returned": 40,
+          "remaining": 0
+        },
+        {
+          "faces": [
+            1,
+            2,
+            4,
+            6,
+            3,
+            8,
+            9,
+            1
+          ],
+          "payments": [
+            3,
+            3,
+            5,
+            5,
+            1,
+            5,
+            7,
+            1
+          ],
+          "returned": 30,
+          "remaining": 10
+        }
+      ],
+      "solo_sum": 20,
+      "excess": 20,
+      "ready_ratio": 1.8682459574322225
+    },
+    "cap_0": {
+      "bills": [
+        5
+      ],
+      "total": 5,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -17.292498710373522
+    },
+    "cap_13": {
+      "bills": [
+        5
+      ],
+      "total": 5,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -17.419326328249163,
+      "price_13": 16.5,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.4199486337819822
+    },
+    "disjoint": {
+      "bills": [
+        5,
+        5
+      ],
+      "total": 10,
+      "largest_face_contrast": 5,
+      "log10_ordered_witness": -34.711825038622685,
+      "price_13": 16.5,
+      "opening_ready": 0.3592011016145544,
+      "return_ready": 0.4199486337819822,
+      "solo_sum": 10,
+      "excess": 0,
+      "ready_ratio": 1.0
+    }
+  }
+}

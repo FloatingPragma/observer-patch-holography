@@ -15,6 +15,13 @@ the same curve. Identifying the beat with rest mass remains open.
 Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
 At equal price it depends on the sign and whether cancellation competes.
 
+**Two signs can return far apart after using the same edges.**
+Their [combined work](COPY_WORK.md) can vanish or double relative
+to two separate circuits. The second clock reads the difference.
+The work remaining in a closed, stable trail is either zero or ten.
+With every price and squared edge reading matched, reversing a
+[stable circuit](RING_GATE.md) changes the next permitted exit.
+
 **One payment predicts a phase on the single going the other way.**
 On the [recurring pair](RETURN_LINK.md), observers can repeat this
 measurement indefinitely. A [blank on the same contact](RETURN_CALIBRATION.md)
@@ -73,6 +80,7 @@ Only the OpenWave maintainers can award credit.
 | [Work potential](DIPOLE.md) · 20 | The mean of six source routes has zero circulation. Every individual route has nonzero circulation. | Shortest routes to a closer endpoint can fail even after averaging. |
 | [Two range models](RANGE_TEST.md) · 20 | The second interior shell gives one third of the first. Both proposed point-source laws miss it. | Physical ranges, the far-field limit and strength need independent calibration. |
 | [Motion after arrival](RECOIL.md) · 02, 30 | The incoming phase changes how often 6 is ready. The neighbours' records determine which steps are favoured per ready tick. | The test leaves inertial recoil open. |
+| [Two copies](COPY_WORK.md) · 02 | Independent pentagons add. Two stable closed trails always overlap and never add in work. | No independent rest-energy reading survives the trail correction. |
 | [Phase and motion](BACKREACTION.md) · 05, 20 | Pooling two phase replies hides both the link phase and the joint sign from subsequent work and motion records. | Separate phase replies resolve them. A common electric and mechanical normalization is missing. |
 | [Source and probe](DEFLECTION.md) · 20 | A source moving past a face changes which way a second sign can move. Reversing one sign reverses the effect. | At high reserve only the work and later clocks distinguish the two directions. |
 | [Two equal ranges](EQUAL_RANGE.md) · 20, 22, 23 | Changing the source route reverses the bias between two approaches at equal contact distance. | The last source position alone cannot predict the work. |
