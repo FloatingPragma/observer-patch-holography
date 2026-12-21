@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import sys
 from pathlib import Path
@@ -21,9 +22,11 @@ from .openwave import (
     charge_unit,
     circulation,
     clock_control,
+    clock_limit,
     copy_work,
     current,
     cut,
+    cut_current,
     cycle,
     cycle_sample,
     deflection,
@@ -35,15 +38,19 @@ from .openwave import (
     field,
     first_return,
     flight_likelihood,
+    four_phases,
+    free_invariants,
     free_phase,
     green,
     histories,
+    home_phase,
     listeners,
     loop,
     meeting,
     moving_dial,
     outgoing,
     pair_energy,
+    paired_exits,
     phase,
     polarization,
     quiet_probe,
@@ -123,6 +130,12 @@ def evaluate():
     dial = moving_dial.verify()["panels"][0]
     memory = return_memory.verify()["panels"]
     accounts = additive_work.verify()
+    fixed = free_invariants.verify()["observations"]["forecast_ready_wait"]
+    flow = cut_current.verify()["rows"]
+    exits = paired_exits.verify()["panels"][0]["fair_setting"]
+    home = home_phase.verify()["arms"]["home_waits"]
+    late = clock_limit.verify()["prediction"]["late_ready_minus_wait"]
+    reunion = four_phases.verify()["panels"]["home_waits"]
     stops = stop_energy.verify()["rows"]
     rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
     two_gaps = dual_clock.verify()
@@ -169,6 +182,59 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "clock_limit": dict(
+            status="pass",
+            detail=(
+                "Fixed detector means converge on home and holder ready clocks for the free sign. "
+                f"The predicted late response difference lies between {math.floor(late[0] * 1e6) / 1e6:.6f} "
+                f"and {math.ceil(late[1] * 1e6) / 1e6:.6f}."
+            ),
+            source="model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
+        ),
+        "four_phases": dict(
+            status="pass",
+            detail=(
+                "Two frequencies on each clock fix the extra interval on the ideal calibration. "
+                f"With three waits at home the traveller reads {reunion['traveller_trip']} ticks "
+                f"and home reads {reunion['home_trip']}. A flat inertial interpretation fails."
+            ),
+            source="model/candidate_laws/duet/openwave/FOUR_PHASES.md",
+        ),
+        "free_invariants": dict(
+            status="pass",
+            detail=(
+                "At the fixed mobile opening the two travelling blocks exhaust conserved means "
+                "in the tested class. A mixed input predicts upper verdicts near "
+                f"{fixed[0]['upper']:.6f} after ready and {fixed[1]['upper']:.6f} after wait."
+            ),
+            source="model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
+        ),
+        "cut_current": dict(
+            status="pass",
+            detail=(
+                f"Across {len(flow)} transits the middle transfer carries net work "
+                f"{flow[0]['from_collectors'][1]:g}, {flow[1]['from_collectors'][1]:g} or "
+                f"{flow[2]['from_collectors'][1]:g} on the same route. Three payees check the balance."
+            ),
+            source="model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+        ),
+        "paired_exits": dict(
+            status="pass",
+            detail=(
+                f"Hiding a shared setting gives motion covariance {exits['covariance']:.8f}. "
+                "Independent local turns reproduce it. It vanishes at matched ready answers."
+            ),
+            source="model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
+        ),
+        "home_phase": dict(
+            status="pass",
+            detail=(
+                f"Two phase clocks give {home['material_trip']} ticks away and "
+                f"{home['home']['principal']:.0f} at home on the first branch. "
+                f"A later home solution at {home['home']['reflected']:.4f} remains possible."
+            ),
+            source="model/candidate_laws/duet/openwave/HOME_PHASE.md",
+        ),
         "additive_work": dict(
             status="pass",
             detail=(
