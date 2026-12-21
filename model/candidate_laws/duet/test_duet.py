@@ -4,6 +4,7 @@ import numpy as np
 
 from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
+from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
 from model.candidate_laws.duet.receipts import same
 
@@ -23,6 +24,11 @@ def test_receipt_roundoff_does_not_hide_different_readings():
     assert not same({"counts": [17, 31], "p": 0.126}, recorded)
     assert not same({"counts": [17, 31], "p": float("nan")}, recorded)
     assert not same({"counts": [17, 31]}, recorded)
+
+
+def test_joint_clock_readings_at_fixed_individual_rates():
+    result = face_means.verify()
+    assert result["fixed_means"]["all"]["individual_diagonals_rank"] == 5
 
 
 def test_face_work_can_change_without_a_ball_crossing():

@@ -126,3 +126,88 @@ It supplies no change of the observer's velocity at fixed region.
 The two assigned radii also select the very same five diagonals.
 Hence neither a set of independent timelike readings nor a shrinking
 sequence with controlled errors follows from this comparison.
+
+## Holding every individual clock rate fixed
+
+**Five joint tick rates on one face can change independently while
+all 20 individual rates stay fixed.** Compare the two answers on
+each diagonal of the face through 13, on the very same face question.
+The launch weights vary. Use the pooled questions through first
+reunion as above. This test holds mean rates fixed, leaving temporal
+correlations and the number of questions in an individual run free.
+
+[Exact calculation](face_means.py) · [Receipt](face_means.json).
+From the repository root run
+
+~~~sh
+python -m model.candidate_laws.duet.geometry.face_means
+~~~
+
+Let $v_{ij}$ be the change in the pooled probability that the two
+halves occupy $i,j$. The probability of a half at $i$ changes by
+$m_i=\sum_{j\ne i}v_{ij}$. The tick probability changes by
+$-p(1-z)m_i$. At fixed $m_i=m_j=0$ the probability that **both**
+answer ready changes by
+
+$$p^2(1-z)^2 v_{ij}=.0009024600\ldots\,v_{ij}.$$
+
+This follows by multiplying the two conditional readiness probabilities.
+It also gives the change of covariance. Erasing the holder dependence
+by setting $z=1$ sets the gain to zero.
+
+### Which changes are possible?
+
+The source of the occupation equation is supported on adjacent
+openings. On each of the 160 nonadjacent placements the change
+therefore equals the mean of its six neighbours. Add zero sum on
+all 190 pairs and on the 30 adjacent pairs. The latter condition
+says the launch probabilities still sum to one, since the column
+sums of $H$ are $2z$ on adjacent pairs and zero elsewhere.
+
+Conversely, any vector satisfying those equations is realized by
+perturbing the launch probabilities by $190Hv/(60z)$ times a small
+parameter. This follows by applying the occupation inverse above,
+whose baseline normalization before division is $190/(60z)$.
+Both signs are allowed locally because every launch probability
+starts at $1/30$. Exposure stays fixed. Thus integer linear equations
+suffice to test the entire family. The program computes exact
+nullspaces and checks their images on the observer questions.
+
+Write $D'$ for the sum of $v$ on the five diagonals and $I'$ for
+its sum over all ten pairs in the face.
+
+| Means fixed | Dimension of allowed changes | Rank of $(D',I')$ | Rank of the five separate diagonal changes |
+|---|---:|---:|---:|
+| Five face homes | 24 | 2 | 5 |
+| All twenty homes | 10 | 1 | 5 |
+
+With all twenty means fixed, $4095D'=1448I'$ exactly. Thus two
+readings that can vary independently under the first test become
+proportional under the second. At equal launch, multiplicities for
+the price words are 105 for empty, 15 per lone holder and one per
+pair. With the face means held, the price entropy derivative is
+$\log(15/7)I'$. The diagonal-or-outside derivative is $\log(185)D'$.
+
+### Three questions on the same reports
+
+Consider successively resolving just diagonal 10–13, both diagonals
+through 13, then all five diagonals. In each reading label the
+resolved pairs individually and group the rest into one outcome.
+For $n$ resolved pairs the entropy derivative is $\log(190-n)$
+times the sum of their changes. These three derivatives are
+independent even with all twenty means fixed.
+
+If all three entropies were separately saturated on every common
+fixed-volume variation, and the same area with constant gains
+served each, their derivatives on the volume kernel would all be
+proportional to the area derivative. On the full tangent space they
+could then span at most two directions, those of area and volume.
+Rank three excludes that joint identification. This argument assumes
+that the tested volume kernel consists of admitted tangents. A volume
+constraint with fewer admitted paths would require a separate check.
+
+A coarse record can lose information about a region. This calculation
+does not select which entropy is physical, impose saturation on a
+coarse record or calibrate volume by marginal tick rates. Joint
+clock records distinguish preparations even when the individual
+rates agree exactly.
