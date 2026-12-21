@@ -1,0 +1,162 @@
+{
+  "seed": 202612212343,
+  "archive": "b965de2eaa3cbce13917fe17e2e90d3e7fd31efa3a92608feada33476d4da26d",
+  "model": 0.0118352706337129,
+  "panel": [
+    {
+      "start": 0,
+      "end": 19,
+      "ticks": 3294,
+      "comparisons": 25897,
+      "out": 96,
+      "inward": 138,
+      "moves": 96,
+      "waits": 1765
+    },
+    {
+      "start": 13,
+      "end": 5,
+      "ticks": 2887,
+      "comparisons": 21716,
+      "out": 97,
+      "inward": 99,
+      "moves": 96,
+      "waits": 1395
+    },
+    {
+      "start": 5,
+      "end": 3,
+      "ticks": 2881,
+      "comparisons": 22327,
+      "out": 99,
+      "inward": 110,
+      "moves": 96,
+      "waits": 1504
+    },
+    {
+      "start": 19,
+      "end": 9,
+      "ticks": 2997,
+      "comparisons": 23020,
+      "out": 96,
+      "inward": 121,
+      "moves": 96,
+      "waits": 1575
+    }
+  ],
+  "empty": [
+    32837,
+    33671
+  ],
+  "old": {
+    "ticks": 3507,
+    "moves": 103,
+    "mean_prediction": 2900.9335228494438,
+    "estimated_rate": 0.009789943921680448,
+    "lower": 0.980124817521456,
+    "upper": 0.020026646927205623,
+    "interval": [
+      0.008011486223203006,
+      0.011735478905585245
+    ]
+  },
+  "new": {
+    "ticks": 12059,
+    "moves": 384,
+    "mean_prediction": 10815.130803632877,
+    "estimated_rate": 0.010614478812505183,
+    "lower": 0.9870814047393017,
+    "upper": 0.012975772953401545,
+    "interval": [
+      0.0095938596577881,
+      0.011683320396219228
+    ]
+  },
+  "old_lag": {
+    "out": 104,
+    "inward": 133,
+    "spacing_direction_receiver": [
+      248.25,
+      398.75,
+      -40.93352284944391
+    ],
+    "inward_upper": 0.029415476048131214,
+    "spacing_upper": 0.1138395730985501
+  },
+  "new_lag": {
+    "out": 388,
+    "inward": 468,
+    "spacing_direction_receiver": [
+      289.0,
+      1100.0,
+      -145.13080363287827
+    ],
+    "inward_upper": 0.0030937410139949433,
+    "spacing_upper": 0.22666271049498923
+  },
+  "fixed": {
+    "seed": 202612212351,
+    "archive": "c537be5648de408a1e83b56f3f8b9ac091d2d3d46fe91c362739478dd764c66f",
+    "panel": [
+      {
+        "start": 0,
+        "end": 0,
+        "ticks": 5636,
+        "comparisons": 42841,
+        "out": 190,
+        "inward": 210,
+        "moves": 182,
+        "waits": 2970
+      },
+      {
+        "start": 13,
+        "end": 3,
+        "ticks": 5489,
+        "comparisons": 41241,
+        "out": 206,
+        "inward": 194,
+        "moves": 204,
+        "waits": 2809
+      },
+      {
+        "start": 5,
+        "end": 3,
+        "ticks": 5165,
+        "comparisons": 39434,
+        "out": 206,
+        "inward": 194,
+        "moves": 202,
+        "waits": 2591
+      },
+      {
+        "start": 19,
+        "end": 1,
+        "ticks": 5679,
+        "comparisons": 42746,
+        "out": 186,
+        "inward": 214,
+        "moves": 181,
+        "waits": 2883
+      }
+    ],
+    "out": 788,
+    "inward": 812,
+    "ticks": 21969,
+    "moves": 769,
+    "fair_left": 0.28265243658058087,
+    "prior_fit": 0.4501372369624886,
+    "fit_right": 0.0003703733954134288
+  },
+  "slow_forecast": {
+    "ticks": 12059,
+    "moves": 384,
+    "mean_prediction": 13074.64077669903,
+    "estimated_rate": 0.010614478812505183,
+    "lower": 0.05823878859609515,
+    "upper": 0.9419479954694917,
+    "interval": [
+      0.0095938596577881,
+      0.011683320396219228
+    ]
+  }
+}

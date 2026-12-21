@@ -1,0 +1,181 @@
+{
+  "journal": "88d6150851dd5ac7c03c6b93323383335aac41c14c2a4d8ec6af88680297d163",
+  "ordered_pairs": 380,
+  "routes": 250740,
+  "denominator": 5184000,
+  "by_distance": {
+    "1": {
+      "paths": 561,
+      "shortest": 1,
+      "shortest_mean_max_loop": "1"
+    },
+    "2": {
+      "paths": 589,
+      "shortest": 1,
+      "shortest_mean_max_loop": "2"
+    },
+    "3": {
+      "paths": 716,
+      "shortest": 1,
+      "shortest_mean_max_loop": "2"
+    },
+    "4": {
+      "paths": 748,
+      "shortest": 2,
+      "shortest_mean_max_loop": "1"
+    },
+    "5": {
+      "paths": 780,
+      "shortest": 6,
+      "shortest_mean_max_loop": "0"
+    }
+  },
+  "two_to_zero": {
+    "immediate": {
+      "(8, 18)": {
+        "minus_zero_plus": [
+          175680,
+          4659840,
+          348480
+        ],
+        "gain": "1/30"
+      },
+      "(5, 19)": {
+        "minus_zero_plus": [
+          116640,
+          4518720,
+          548640
+        ],
+        "gain": "1/12"
+      },
+      "(7, 17)": {
+        "minus_zero_plus": [
+          52464,
+          4647072,
+          484464
+        ],
+        "gain": "1/12"
+      },
+      "(1, 5)": {
+        "minus_zero_plus": [
+          427680,
+          4328640,
+          427680
+        ],
+        "gain": "0"
+      }
+    },
+    "after_face_1": {
+      "(8, 18)": "1/30",
+      "(5, 19)": "11119/864000",
+      "(7, 17)": "1/12",
+      "(1, 5)": "-60881/864000"
+    },
+    "radial_ratio": "5/2"
+  },
+  "stable_to_zero": {
+    "1": {
+      "range_bound": "11/5",
+      "stable_fields": 5,
+      "reachable_states": 1905,
+      "routes_by_number_of_finals": {
+        "1": 89,
+        "2": 164,
+        "3": 152,
+        "4": 94,
+        "5": 62
+      },
+      "edge": [
+        8,
+        18
+      ],
+      "immediate": "1/30",
+      "stable_values": [
+        -1,
+        0
+      ]
+    },
+    "2": {
+      "range_bound": "12/5",
+      "stable_fields": 3,
+      "reachable_states": 1438,
+      "routes_by_number_of_finals": {
+        "1": 177,
+        "2": 368,
+        "3": 44
+      },
+      "edge": [
+        8,
+        18
+      ],
+      "immediate": "1/30",
+      "stable_values": [
+        -1,
+        0
+      ],
+      "fixed_route_law_stable_ranges": {
+        "(8, 18)": [
+          "-403/2592000",
+          "0"
+        ],
+        "(5, 19)": [
+          "0",
+          "403/2592000"
+        ],
+        "(7, 17)": [
+          "-403/2592000",
+          "0"
+        ]
+      }
+    },
+    "9": {
+      "range_bound": "12/5",
+      "stable_fields": 2,
+      "reachable_states": 2186,
+      "routes_by_number_of_finals": {
+        "1": 210,
+        "2": 506
+      },
+      "edge": [
+        8,
+        18
+      ],
+      "immediate": "1/6",
+      "stable_values": [
+        0
+      ]
+    },
+    "18": {
+      "range_bound": "5/2",
+      "stable_fields": 4,
+      "reachable_states": 2008,
+      "routes_by_number_of_finals": {
+        "1": 38,
+        "2": 66,
+        "3": 102,
+        "4": 542
+      },
+      "edge": [
+        5,
+        19
+      ],
+      "immediate": "1/6",
+      "stable_values": [
+        0
+      ]
+    },
+    "13": {
+      "range_bound": "5/2",
+      "stable_fields": 6,
+      "reachable_states": 2154,
+      "routes_by_number_of_finals": {
+        "1": 6,
+        "2": 12,
+        "3": 42,
+        "4": 72,
+        "5": 198,
+        "6": 450
+      }
+    }
+  }
+}
