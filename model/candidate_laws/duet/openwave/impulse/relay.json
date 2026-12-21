@@ -1,0 +1,63 @@
+{
+ "seed": 202612220131,
+ "per_orientation": 512,
+ "sha256": "1dc7e49d51b638fc94408995d580f15830293293f55747224bef65430c679106",
+ "groups": [
+  {
+   "spare": 0,
+   "sign_product": 1,
+   "hits": [
+    360,
+    349
+   ],
+   "total": 709,
+   "expected": 718.2815877624503,
+   "prediction_interval": [
+    673,
+    762
+   ]
+  },
+  {
+   "spare": 0,
+   "sign_product": -1,
+   "hits": [
+    0,
+    0
+   ],
+   "total": 0,
+   "expected": 0.0,
+   "prediction_interval": [
+    0,
+    0
+   ]
+  },
+  {
+   "spare": 1,
+   "sign_product": 1,
+   "hits": [
+    440,
+    441
+   ],
+   "total": 881,
+   "expected": 888.8922763330648,
+   "prediction_interval": [
+    855,
+    921
+   ]
+  },
+  {
+   "spare": 1,
+   "sign_product": -1,
+   "hits": [
+    447,
+    450
+   ],
+   "total": 897,
+   "expected": 888.8922763330644,
+   "prediction_interval": [
+    855,
+    921
+   ]
+  }
+ ]
+}

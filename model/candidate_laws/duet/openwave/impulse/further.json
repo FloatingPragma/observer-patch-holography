@@ -1,0 +1,242 @@
+{
+ "1/0/0": {
+  "like": {
+   "preparation": 0.10047935319822138,
+   "ready_at_1": 0.9172521464075165,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 3,
+   "face": "released",
+   "offer": "odd",
+   "cost": -1,
+   "face_response": 0.783202200207831,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.00040528040976179925,
+   "after_at_5": 0.8890312646929261
+  },
+  "opposite": {
+   "preparation": 0.16566244688409865,
+   "ready_at_1": 0.9172521464075161,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 1,
+   "face": "stable",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.7832022002078306,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  }
+ },
+ "1/0/1": {
+  "like": {
+   "preparation": 0.10047935319822138,
+   "ready_at_1": 0.9172521464075165,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 3,
+   "face": "waiting",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.018922254426710392,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  },
+  "opposite": {
+   "preparation": 0.16566244688409865,
+   "ready_at_1": 0.9172521464075161,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 1,
+   "face": "waiting",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.018922254426710382,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  }
+ },
+ "1/1/0": {
+  "like": {
+   "preparation": 0.10047935319822138,
+   "ready_at_1": 0.9172521464075165,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 3,
+   "face": "released",
+   "offer": "odd",
+   "cost": -1,
+   "face_response": 0.7591056017564252,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0003807257110326323,
+   "after_at_5": 0.8890312646929261
+  },
+  "opposite": {
+   "preparation": 0.16566244688409865,
+   "ready_at_1": 0.9172521464075161,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 1,
+   "face": "stable",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.7591056017564247,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.00038072571103263186,
+   "after_at_5": 0.9463688550703567
+  }
+ },
+ "1/1/1": {
+  "like": {
+   "preparation": 0.10047935319822138,
+   "ready_at_1": 0.9172521464075165,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 3,
+   "face": "waiting",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.018340077861584834,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 9.198376573811947e-06,
+   "after_at_5": 0.9463688550703567
+  },
+  "opposite": {
+   "preparation": 0.16566244688409865,
+   "ready_at_1": 0.9172521464075161,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 1,
+   "face": "waiting",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.018340077861584824,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 9.19837657381194e-06,
+   "after_at_5": 0.9463688550703567
+  }
+ },
+ "-1/0/0": {
+  "like": {
+   "preparation": 0.10047935319822143,
+   "ready_at_1": 0.9172521464075162,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 3,
+   "face": "released",
+   "offer": "odd",
+   "cost": -1,
+   "face_response": 0.7832022002078304,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0004052804097617987,
+   "after_at_5": 0.8890312646929263
+  },
+  "opposite": {
+   "preparation": 0.16566244688409862,
+   "ready_at_1": 0.9172521464075164,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 1,
+   "face": "stable",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.78320220020783,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  }
+ },
+ "-1/0/1": {
+  "like": {
+   "preparation": 0.10047935319822143,
+   "ready_at_1": 0.9172521464075162,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 3,
+   "face": "waiting",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.01892225442671038,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  },
+  "opposite": {
+   "preparation": 0.16566244688409862,
+   "ready_at_1": 0.9172521464075164,
+   "ready_at_5": 0.9764098272813143,
+   "contrast": 1,
+   "face": "waiting",
+   "offer": "insufficient_reserve",
+   "cost": null,
+   "face_response": 0.01892225442671037,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0,
+   "after_at_5": null
+  }
+ },
+ "-1/1/0": {
+  "like": {
+   "preparation": 0.10047935319822143,
+   "ready_at_1": 0.9172521464075162,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 3,
+   "face": "released",
+   "offer": "odd",
+   "cost": -1,
+   "face_response": 0.7591056017564245,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.0003807257110326317,
+   "after_at_5": 0.8890312646929263
+  },
+  "opposite": {
+   "preparation": 0.16566244688409862,
+   "ready_at_1": 0.9172521464075164,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 1,
+   "face": "stable",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.7591056017564243,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 0.00038072571103263175,
+   "after_at_5": 0.9463688550703568
+  }
+ },
+ "-1/1/1": {
+  "like": {
+   "preparation": 0.10047935319822143,
+   "ready_at_1": 0.9172521464075162,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 3,
+   "face": "waiting",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.018340077861584817,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 9.198376573811937e-06,
+   "after_at_5": 0.9463688550703567
+  },
+  "opposite": {
+   "preparation": 0.16566244688409862,
+   "ready_at_1": 0.9172521464075164,
+   "ready_at_5": 0.9463688550703567,
+   "contrast": 1,
+   "face": "waiting",
+   "offer": "odd",
+   "cost": 1,
+   "face_response": 0.01834007786158481,
+   "trigger": 0.011111111111111112,
+   "move_setting": 0.052,
+   "free_hit": 9.198376573811936e-06,
+   "after_at_5": 0.9463688550703568
+  }
+ }
+}

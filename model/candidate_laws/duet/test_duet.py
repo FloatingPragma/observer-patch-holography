@@ -1384,3 +1384,49 @@ def test_a_returned_payment_changes_the_next_approval_by_its_local_tag():
     free = report["free"]
     assert free["refunds"] - free["lost"] == 3780
     assert free["log_gain"] > free["log_gain_vs_fitted"] > np.log(100)
+
+def test_first_direction_bound_allows_an_early_clock_contrast():
+    from .openwave import impulse
+
+    receipt = impulse.verify()
+    assert receipt["limit"] < 1.47e-7
+    result = receipt["high"]
+    costly, cheap = [result["to_one"][s] for s in ("1", "-1")]
+    assert (costly["n"], cheap["n"]) == (2033, 2033)
+    assert (costly["yes"], cheap["yes"]) == (1495, 1312)
+    assert result["matched"] == 4064 and result["tail"] < 2e-10
+    for depth, path in [(1, "0-1"), (2, "0-1-2"), (2, "0-1-5")]:
+        row = receipt["returns"][f"1 ordinary {path}"]
+        assert row["ratio"] == pytest.approx(np.exp(depth / 4))
+    assert receipt["choices"]["interval"][1] < 1 / 16
+
+
+def test_one_more_neighbour_sees_the_trail_at_equal_prices():
+    from .openwave.impulse import further
+    from .receipts import same
+
+    seen = further.collect()
+    assert same(seen, json.loads(further.RECEIPT.read_text()))
+    for sign in (-1, 1):
+        at_floor = seen[f"{sign}/0/0"]
+        assert at_floor["like"]["free_hit"] > 0.0004
+        assert at_floor["opposite"]["free_hit"] == 0
+        assert seen[f"{sign}/0/1"]["like"]["free_hit"] == 0
+        above = seen[f"{sign}/1/0"]
+        assert above["like"]["after_at_5"] < above["opposite"]["after_at_5"]
+
+
+def test_repeat_impulse_archive_from_native_offer_rates():
+    from .openwave.impulse import flights
+
+    table = flights.settings()
+    assert len(set((op.kind, op.index, op.choice) for op, _ in table)) == 180
+    assert tuple(flights.law.OFFER_WEIGHTS) == (0.65, 0.25, 0.10)
+    flights.generate()
+
+
+def test_two_questions_after_matching_the_arrival_prices():
+    from .openwave.impulse import relay
+
+    result = relay.run()
+    assert [row["total"] for row in result["groups"]] == [709, 0, 881, 897]

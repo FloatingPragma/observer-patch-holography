@@ -53,6 +53,7 @@ from .openwave import (
     settled,
     calorimeter,
     free_age,
+    impulse,
     writer,
     first_return,
     flight_likelihood,
@@ -203,6 +204,8 @@ def evaluate():
     after = settled.verify()
     comparison = calorimeter.verify()
     age = free_age.verify()
+    departures = impulse.verify()
+    at_one = departures["high"]["to_one"]
     phase_record = age["free"]
     alternatives = phase_record["comparisons"]["pooled"]["joint"]
     free_work = comparison["energy"]
@@ -590,6 +593,52 @@ def evaluate():
                 "classical explanation for this tag with shared randomness."
             ),
             source="model/candidate_laws/duet/openwave/calorimeter/LATE.md",
+        ),
+        "first_exit": dict(
+            status="pass",
+            detail=(
+                f"With reserve 9 on all four homes, reversing the source changes any "
+                f"first-direction probability by less than {departures['limit']:.3g} "
+                "on the tested opening. Near the floor one direction can be forbidden."
+            ),
+            source="model/candidate_laws/duet/openwave/impulse/BOUND.md",
+        ),
+        "first_exit_clock": dict(
+            status="pass",
+            detail=(
+                f"Observer 1 answered ready {at_one['1']['yes']:,}/{at_one['1']['n']:,} "
+                f"after a three-unit bill and {at_one['-1']['yes']:,}/{at_one['-1']['n']:,} "
+                "after a refund. The arrival price predicts the shift."
+            ),
+            source="model/candidate_laws/duet/openwave/impulse/README.md",
+        ),
+        "first_exit_bias": dict(
+            status="pass",
+            detail=(
+                f"On {departures['choices']['approved_odd']:,} approved contacts, "
+                f"fair odds gain {departures['choices']['log_gain']['1']:.2f} nats over "
+                "a price-scaled preference for a refund. The opposite slope still fits."
+            ),
+            source="model/candidate_laws/duet/openwave/impulse/BIAS.md",
+        ),
+        "first_exit_return": dict(
+            status="pass",
+            detail=(
+                "The probabilities of completing the return on two selected paths change by factors "
+                f"{departures['returns']['1 upper 0-1']['ratio']:.4f} and "
+                f"{departures['returns']['1 upper 0-1-2']['ratio']:.4f}. "
+                "The first crossing probability stays fixed."
+            ),
+            source="model/candidate_laws/duet/openwave/impulse/WORD.md",
+        ),
+        "axial_step": dict(
+            status="pass",
+            detail=(
+                "With three spare halves the crossing rotation is invisible. A fourth "
+                "permits a new turn. Separate delays recover three clock steps and a "
+                "zero extra spatial step, and distinguish a compensated control."
+            ),
+            source="model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
         ),
         "free_age": dict(
             status="pass",
