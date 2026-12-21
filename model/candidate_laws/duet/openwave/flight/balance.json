@@ -1,0 +1,173 @@
+{
+  "sha256": "0316cf204dd4d02c3e4532aa89dfa0bdb57cc6c62a64c81e6c6eee739ac4ac7b",
+  "launch": "d647cd05b4be3474f8e7333e66a289bad68acc258499605d3cd54e3a94293b2e",
+  "edges": "bc1ceb46e16416e99d83dfde518de103d5ab4c27c19c2b72122f98cc9a51e7b8",
+  "reported": 128,
+  "pair_cost": 2.0,
+  "label_hits": 128,
+  "sample_hits": {
+    "sample_max_error_hit": 2,
+    "sample_likelihood_hit": 6
+  },
+  "half_index": 63,
+  "paths": {
+    "0-1-5-19-14-13": 21,
+    "0-4-3-8-18-13": 13,
+    "0-6-16-11-12-13": 17,
+    "0-6-15-10-14-13": 28,
+    "0-4-7-17-12-13": 27,
+    "0-1-2-9-18-13": 22
+  },
+  "totals": {
+    "past": 699,
+    "unordered": 0,
+    "future": 265
+  },
+  "positive": {
+    "past": 95,
+    "unordered": 0,
+    "future": 79,
+    "predicted": 79
+  },
+  "resolved": {
+    "0.01": 29,
+    "0.001": 82,
+    "0.0001": 108
+  },
+  "zero_missed": 114,
+  "largest": 10,
+  "weakest": 6.508878538860536e-11,
+  "free": {
+    "draws": 128,
+    "informative": 86,
+    "log_likelihood": -53.51260118647184,
+    "dephased": 6.098056341683453,
+    "controls": {
+      "omit_outside": {
+        "gain": 0.28356334396465854,
+        "gain_lower": 0.1966
+      }
+    }
+  },
+  "conditional": {
+    "draws": 8192,
+    "informative": 4977,
+    "log_likelihood": -3214.902897165191,
+    "dephased": 234.8906204816567,
+    "controls": {
+      "omit_outside": {
+        "gain": 25.798699195086556,
+        "gain_lower": 20.8333
+      }
+    }
+  },
+  "examples": {
+    "0": {
+      "site": 5,
+      "start": 17,
+      "end": 16,
+      "B": -1,
+      "from_labels": 0,
+      "moves": 31,
+      "other_work": 3,
+      "predicted": 0,
+      "index": 15,
+      "zero_phase": 30,
+      "sample_max_error_hit": false,
+      "sample_likelihood_hit": false,
+      "tolerance": 0.002717894713530438,
+      "past": 0,
+      "unordered": 0,
+      "future": 0,
+      "receipts": []
+    },
+    "34": {
+      "site": 12,
+      "start": 17,
+      "end": 8,
+      "B": 1,
+      "from_labels": 10,
+      "moves": 9,
+      "other_work": 10,
+      "predicted": 10,
+      "index": -1,
+      "zero_phase": 8,
+      "sample_max_error_hit": false,
+      "sample_likelihood_hit": false,
+      "tolerance": 0.00831709095901885,
+      "past": 7,
+      "unordered": 0,
+      "future": 10,
+      "receipts": [
+        [
+          "past",
+          9,
+          43,
+          8,
+          1
+        ],
+        [
+          "past",
+          4,
+          37,
+          0,
+          5
+        ],
+        [
+          "past",
+          11,
+          49,
+          4,
+          1
+        ],
+        [
+          "future",
+          16,
+          74,
+          2,
+          3
+        ],
+        [
+          "future",
+          12,
+          82,
+          3,
+          5
+        ],
+        [
+          "future",
+          17,
+          78,
+          6,
+          1
+        ],
+        [
+          "future",
+          11,
+          86,
+          2,
+          1
+        ]
+      ]
+    },
+    "74": {
+      "site": 11,
+      "start": 17,
+      "end": 15,
+      "B": -1,
+      "from_labels": 0,
+      "moves": 2,
+      "other_work": 2,
+      "predicted": 0,
+      "index": 0,
+      "zero_phase": 0,
+      "sample_max_error_hit": false,
+      "sample_likelihood_hit": false,
+      "tolerance": 0.022380221505830654,
+      "past": 0,
+      "unordered": 0,
+      "future": 0,
+      "receipts": []
+    }
+  }
+}

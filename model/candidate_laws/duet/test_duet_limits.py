@@ -787,3 +787,49 @@ def test_radar_echo_phase():
     assert result["data"]["48_2_-1_1"]["contrast"] < 0
     assert result["data"]["48_1_-1_1"]["contrast"] > 0
     assert result["controls"]["4"]["contrast"] == pytest.approx(0)
+
+
+def test_flight_free():
+    from .openwave.flight import read
+
+    result = read.verify()
+    assert result["releases"] == 128
+    assert result["travelled"] == 127
+    assert result["detectors"] == list(range(20))
+    assert result["max_probability_error"] < 2e-12
+    assert result["matched"]["ticks"]["minimum_error"] > 0.08
+    assert result["free"]["controls"]["final_only"]["gain_lower"] > 2.9
+    assert result["omit_29"]["gain_lower"] < 0.01
+
+
+def test_flight_receipts():
+    from .openwave.flight import balance, order, residue
+
+    final = residue.verify()
+    assert final["stable_count"] == 6 and final["settled_work"] == balance.FLOOR
+    result = balance.verify()
+    assert result["label_hits"] == 128
+    assert result["totals"] == {"past": 699, "unordered": 0, "future": 265}
+    assert result["sample_hits"] == {
+        "sample_max_error_hit": 2,
+        "sample_likelihood_hit": 6,
+    }
+    assert result["examples"]["34"]["from_labels"] == 10
+    assert sum(result["paths"].values()) == 128
+    control = order.verify()
+    assert control["groups"] == {"past": 0, "unordered": 5, "future": 0}
+    assert control["early"]["E"] + 5 == control["late"]["E"]
+
+
+def test_flight_matched():
+    from .openwave.flight import bills, matched, outgoing
+
+    phases = matched.verify()
+    assert phases["matched_pairs"] == 24
+    assert phases["max_pooled_difference"] < 3e-12
+    assert bills.verify()["indices"] == 1004
+    release = outgoing.verify()
+    for mode in ("forward", "reverse"):
+        assert release["closures"][mode]["orders"] == 19
+    for row in release["panels"]:
+        assert row["release"] == (20 if sum(row["turns"]) else 0)

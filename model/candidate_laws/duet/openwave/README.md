@@ -1,5 +1,13 @@
 # Duet particle and field tests
 
+**How much work will other observers receive?** A [two-unit calibration
+and the prices recorded on 128 free releases](flight/BALANCE.md)
+predict the payments outside the cancellation's causal past.
+The [travelling phase](flight/FREE.md) gives a second check with a
+large loss of precision. On [two matched circuits](flight/OUTGOING.md),
+observers 7 and 16 see two payments or none. A [change of description](flight/BILLS.md)
+expresses both link phases entirely through signed bills.
+
 **Can waiting times reveal what a charge crossed?** From the
 [return to 0](radar/POWER.md), two observers recover zero, one
 or four units of stored work without seeing the bills.
