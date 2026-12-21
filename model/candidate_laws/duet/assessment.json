@@ -581,6 +581,26 @@
   "clock_phase": {
    "title": "A phase forecast from the travelling clock",
    "why": "Can one set of readings predict the signed movement cost, a retry after a wait and interference at the last receiver?"
+  },
+  "first_exit": {
+   "title": "Free flight in a signed field",
+   "why": "Compare directions, including every earlier wait, after reversing a source with matched launch prices."
+  },
+  "first_exit_clock": {
+   "title": "The next question after arrival",
+   "why": "Predict the clock shift from the same field bill without selecting the answer."
+  },
+  "first_exit_bias": {
+   "title": "Motion versus a hold",
+   "why": "Test whether a favourable bill biases the choice after both participants approve."
+  },
+  "first_exit_return": {
+   "title": "Two lengths of a refunded trip",
+   "why": "Use the first crossing to predict the probability of completing a longer route."
+  },
+  "axial_step": {
+   "title": "One crossing and three local rates",
+   "why": "Test whether delays can hide a spatial phase and which exposure resolves it."
   }
  },
  "groups": [
@@ -995,7 +1015,10 @@
       "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
       "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
       "model/candidate_laws/duet/openwave/PAID_INCOMING.md",
-      "model/candidate_laws/duet/openwave/PAID_LAUNCH.md"
+      "model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
+      "model/candidate_laws/duet/openwave/impulse/README.md",
+      "model/candidate_laws/duet/openwave/impulse/WORD.md",
+      "model/candidate_laws/duet/openwave/impulse/BIAS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -1053,7 +1076,10 @@
       "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
-      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
+      "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
+      "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+      "model/candidate_laws/duet/openwave/impulse/AXIAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1105,7 +1131,9 @@
       "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
-      "model/candidate_laws/duet/openwave/free_age/README.md"
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md",
+      "model/candidate_laws/duet/openwave/impulse/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1594,15 +1622,20 @@
       "model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
       "model/candidate_laws/duet/openwave/RELEASE_LINK.md",
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/impulse/README.md",
+      "model/candidate_laws/duet/openwave/impulse/BOUND.md",
+      "model/candidate_laws/duet/openwave/impulse/WORD.md",
+      "model/candidate_laws/duet/openwave/impulse/BIAS.md",
+      "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "After two free cancellations, neutral arrival clocks predict all eight values of the work left after subtracting circulation. The signed differences are 8, 5, 2 and 1 in sixtieths, up to orientation. This measures displacement from the opening. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+     "note": "Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "After two free cancellations, neutral arrival clocks predict all eight values of the work left after subtracting circulation. The signed differences are 8, 5, 2 and 1 in sixtieths, up to orientation.",
-      "limit": "This measures displacement from the opening. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+      "reading": "Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147.",
+      "limit": "Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
       "source": "model/candidate_laws/duet/openwave/calorimeter/README.md",
       "expected_mark": "🚧",
       "assessed": true
@@ -1627,7 +1660,9 @@
       "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
       "model/candidate_laws/duet/openwave/TRIP_TICKS.md",
       "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
-      "model/candidate_laws/duet/openwave/free_age/README.md"
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/impulse/README.md",
+      "model/candidate_laws/duet/openwave/free_age/CROSSING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -1936,16 +1971,20 @@
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+      "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
+      "model/candidate_laws/duet/openwave/impulse/README.md",
+      "model/candidate_laws/duet/openwave/free_age/CROSSING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The earlier short flight weakly favours disabling phase. In 6,144 fresh cancellations both signs favour a phase that advances away from the launch home. The elapsed phase can belong to a carried hand. Independent wavelength, inertial momentum and a massive dispersion remain open.",
+     "note": "On 6,144 free releases phase advances away from home. On a separate 0→1 transfer, delays distinguish three local rates from an extra relative crossing phase. The inferred extra step is zero. A carried hand fits. A spatial wavelength, inertial momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "The earlier short flight weakly favours disabling phase. In 6,144 fresh cancellations both signs favour a phase that advances away from the launch home.",
-      "limit": "The elapsed phase can belong to a carried hand. Independent wavelength, inertial momentum and a massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/free_age/README.md",
+      "reading": "On 6,144 free releases phase advances away from home. On a separate 0→1 transfer, delays distinguish three local rates from an extra relative crossing phase. The inferred extra step is zero.",
+      "limit": "A carried hand fits. A spatial wavelength, inertial momentum and massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
