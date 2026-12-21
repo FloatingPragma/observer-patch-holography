@@ -25,6 +25,18 @@ test between any two homes. In [154 histories](writer/SURVEY.md) probe
 bills reveal the endpoints or a blank. After face repair only opposite
 poles allow the whole predicted mean at the original divergence.
 
+[After settlement](settled/README.md), moving the **probe** along the
+selected paths recovers the potential difference in the average of two
+endpoint bills. [Face repairs during travel](settled/INTERLEAVED.md)
+reverse both tested signs. On a separate [free release at 7](settled/FREE.md)
+a move fails in 26 of 192 opposite trials and none of 384 controls.
+[Two routes with identical prices and tick distributions](settled/PRICE.md)
+also predict different phase readings at 18. On the ordinary opening,
+[four offers](settled/BLIND.md) isolate a phase that changes the
+probability of an actual transfer. [Observers 4 and 7](settled/FREE.md#2b--what-can-4-and-7-date-together)
+agree on the order of a payment. Their tick spans exclude one fixed
+clock conversion to half a tick on these histories.
+
 [Where two halves meet](SPLIT_EXIT.md) and how long observers 0 and 13
 hold them predict an independent work profile in the population limit.
 The 240 recorded reunions also test a proposed curved diffusion geometry.

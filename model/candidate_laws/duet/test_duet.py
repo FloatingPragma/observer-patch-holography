@@ -1035,3 +1035,77 @@ def test_face_work_can_change_without_a_ball_crossing():
         assert set(np.flatnonzero(law.reserve2 == 7)) == {0, j}
         on_face.append(int(law.reserve2[list(F)].sum() - 30))
     assert on_face == [0, 0]
+
+def test_settled_endpoint_reader_and_perturbed_bill():
+    import gzip
+    from .openwave.settled import receivers, terminal
+
+    archive = json.loads(gzip.decompress(terminal.ARCHIVE.read_bytes()))
+    # Shortest nonzero path for the nearby detour writer.
+    i = next(i for i, (_, path) in enumerate(terminal.selected()) if len(path) == 8)
+    rows = json.loads(terminal.experiment((i, 1)))
+    assert rows == archive[2 * i]
+    probe = [r for r in rows if r[0] == "probe"]
+    debit = receivers.endpoints([probe[-1], probe[0]])
+    assert debit == receivers.endpoints(probe) != len(probe) - 2
+    probe[-1][8][probe[-1][1].index(terminal.Y)] += 1
+    assert receivers.endpoints(probe) == debit - 1
+
+
+def test_after_cancellation_only_sevens_own_tape_is_needed():
+    import gzip
+    from .openwave.settled import free, receivers
+
+    trials = json.loads(gzip.decompress(free.ARCHIVE.read_bytes()))
+    for key, rows in zip(free.keys(), trials, strict=True):
+        s, t, _ = key
+        if s * t != -1:
+            continue
+        local = [r for r in reversed(rows) if r[0] == "free" and 7 in r[4]]
+        if not receivers.seven(local, t)["refused"]:
+            continue
+        assert json.loads(free.one(key)) == rows
+        assert all(r[1:3] != ["face", 0] for r in local)
+        assert receivers.seven(local[::-1], t) == {"stable": 1, "refused": 1}
+        # Remove the decisive approval or invalidate a counted tick.
+        with pytest.raises(AssertionError):
+            receivers.seven(local[1:], t)
+        local[0][6][local[0][4].index(7)] += 1
+        with pytest.raises(AssertionError):
+            receivers.stamps(rows, False)
+        break
+    else:
+        pytest.fail("Missing refusal witness")
+
+
+def test_settling_during_travel_reverses_the_signed_price():
+    from fractions import Fraction
+    from .openwave.settled import interleaved
+
+    panel = interleaved.collect()
+    for label in ("near", "remote"):
+        row = panel[label]
+        assert all(Fraction(row["held"]) * Fraction(b) < 0 for b in row["bounds"])
+    assert panel["blank"]["bounds"] == ["0", "0"]
+
+def test_a_hidden_payment_is_bracketed_without_a_common_tick():
+    from fractions import Fraction as F
+    from .openwave.settled import bracket
+
+    result = bracket.verify()
+    assert F(result["error"]) == F(213, 134)
+    assert F(result["rate"]) == F(37, 30)
+    assert [r["index"] for r in result["tight"]] == [121, 155]
+
+
+def test_turn_order_changes_free_transfer_without_a_phase_label():
+    from .openwave.settled import first
+
+    result = first.verify()
+    joint, split = (result["ordinary"][name] for name in ("joint", "split"))
+    assert abs(joint["prefix"] - split["prefix"]) < 1e-17
+    assert joint["ready"] < split["ready"]
+    assert joint["move_given_prefix"] < split["move_given_prefix"]
+    delta = result["difference"]
+    assert delta["native"] == pytest.approx(delta["central_blind"], abs=2e-13)
+    assert delta["native"] > 80 * delta["score_blind"] > 0

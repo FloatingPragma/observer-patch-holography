@@ -1,0 +1,234 @@
+{
+  "raw": "2c9bb4161a3adf656a8cdbd812ba59b3c3c44179ab13a5af95ab875ea0e2f2bb",
+  "geometry": {
+    "-1": {
+      "initial": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "after": {
+        "0": {
+          "edges": [
+            -1,
+            0,
+            0
+          ],
+          "contrasts": [
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        "10": {
+          "edges": [
+            0,
+            0,
+            1
+          ],
+          "contrasts": [
+            2,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    },
+    "0": {
+      "initial": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "after": {
+        "10": {
+          "edges": [
+            0,
+            0,
+            1
+          ],
+          "contrasts": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    },
+    "1": {
+      "initial": [
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "after": {
+        "10": {
+          "edges": [
+            0,
+            0,
+            1
+          ],
+          "contrasts": [
+            -2,
+            -1,
+            1,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "bounds": {
+    "race_floors": [
+      "185804296673/1000000000000",
+      "99544465537/250000000000",
+      "376486172559/1000000000000"
+    ],
+    "score_floors": [
+      "73983157627/1000000000000",
+      "3481704481/125000000000"
+    ],
+    "no_success_192_upper": [
+      "194893/500000000000",
+      "68912503/15625000000"
+    ]
+  },
+  "pooled": {
+    "1": {
+      "trials": 192,
+      "departure": 192,
+      "departed_before_face": 63,
+      "released": 129
+    },
+    "-1": {
+      "trials": 192,
+      "departure": 166,
+      "departed_before_face": 78,
+      "stable": 41,
+      "stable_no_incoming": 40,
+      "stable_at_tick_sum": 246,
+      "refusal": 26,
+      "refusal_no_incoming": 26,
+      "refusal_at_tick_sum": 350,
+      "released": 73
+    },
+    "0": {
+      "trials": 192,
+      "released": 114,
+      "departure": 192,
+      "departed_before_face": 78
+    }
+  },
+  "counts": {
+    "1,1": {
+      "trials": 96,
+      "departure": 96,
+      "departed_before_face": 32,
+      "released": 64
+    },
+    "1,-1": {
+      "trials": 96,
+      "departure": 88,
+      "departed_before_face": 41,
+      "stable": 18,
+      "stable_no_incoming": 18,
+      "stable_at_tick_sum": 97,
+      "refusal": 8,
+      "refusal_no_incoming": 8,
+      "refusal_at_tick_sum": 90,
+      "released": 37
+    },
+    "-1,1": {
+      "trials": 96,
+      "released": 36,
+      "departure": 78,
+      "departed_before_face": 37,
+      "stable": 23,
+      "stable_no_incoming": 22,
+      "stable_at_tick_sum": 149,
+      "refusal": 18,
+      "refusal_no_incoming": 18,
+      "refusal_at_tick_sum": 260
+    },
+    "-1,-1": {
+      "trials": 96,
+      "departure": 96,
+      "departed_before_face": 31,
+      "released": 65
+    },
+    "0,1": {
+      "trials": 96,
+      "released": 58,
+      "departure": 96,
+      "departed_before_face": 38
+    },
+    "0,-1": {
+      "trials": 96,
+      "released": 56,
+      "departure": 96,
+      "departed_before_face": 40
+    }
+  }
+}

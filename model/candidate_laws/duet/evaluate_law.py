@@ -50,6 +50,7 @@ from .openwave import (
     first_light,
     holder_rate,
     split_exit,
+    settled,
     writer,
     first_return,
     flight_likelihood,
@@ -197,6 +198,8 @@ def evaluate():
     first = first_light.verify()
     rate = holder_rate.verify()
     split_reading = split_exit.verify()
+    after = settled.verify()
+    arms = after["audit"]["pooled"]
     writer_paths, work_survey = writer.verify()
     follow_up = polarized_release.verify()
     for row in circuits[:2]:
@@ -460,6 +463,46 @@ def evaluate():
                 "after full relaxation at fixed divergence."
             ),
             source="model/candidate_laws/duet/openwave/writer/README.md",
+        ),
+        "settled_work": dict(
+            status="pass",
+            detail=(
+                f"Across {after['response']['settings']:,} ordered placements the mean signed "
+                f"debit matches the graph prediction with faces held. In {after['records']['endpoint']['histories']} "
+                "guided runs the two endpoint prices give the predicted bills. Repairing "
+                "between moves reverses the means for both tested sources."
+            ),
+            source="model/candidate_laws/duet/openwave/settled/README.md",
+        ),
+        "settled_phase": dict(
+            status="pass",
+            detail=(
+                f"On {after['interleaved']['paths']} guided routes from 8 to 18 the predicted "
+                "terminal phase ratios decode the signed work by rounding. Two ten-step "
+                "routes with the same bills and waiting laws predict different contrasts."
+            ),
+            source="model/candidate_laws/duet/openwave/settled/PRICE.md",
+        ),
+        "free_after_cancel": dict(
+            status="pass",
+            detail=(
+                f"After a prepared arrival at 7, {arms['-1']['stable']} of {arms['-1']['trials']} "
+                f"opposite trials give a stable first approval and {arms['-1']['refusal']} "
+                f"give a later refusal. Neither occurs in {arms['1']['trials'] + arms['0']['trials']} "
+                "like or blank controls. The offers after release are free."
+            ),
+            source="model/candidate_laws/duet/openwave/settled/FREE.md",
+        ),
+        "phase_transfer": dict(
+            status="pass",
+            detail=(
+                "The first free comparison after an ordinary matched arrival gives move "
+                f"probabilities {after['turn']['native']['held']['free']:.8f} and "
+                f"{after['turn']['native']['split']['free']:.8f}. In a separate guided preparation "
+                f"the first free cancellation scores differ by {after['first']['difference']['native']:.8f}. "
+                "A phase between the two blocks alone cannot account for these changes."
+            ),
+            source="model/candidate_laws/duet/openwave/settled/BLIND.md",
         ),
         "first_light": dict(
             status="pass",

@@ -1,0 +1,271 @@
+{
+  "endpoint": {
+    "sha256": "5fe759cfe35002ed9f7d6dab049ba1ee3dad92019ecb003e204c4959514a52b3",
+    "histories": 20,
+    "totals": {
+      "questions": 144663,
+      "waits": 143659,
+      "ready": 257704
+    },
+    "trials": [
+      {
+        "writer": [
+          2,
+          3,
+          4,
+          0
+        ],
+        "path": [
+          8,
+          18
+        ],
+        "debits": [
+          -1,
+          -1
+        ],
+        "contrast": 0
+      },
+      {
+        "writer": [
+          2,
+          3,
+          4,
+          0
+        ],
+        "path": [
+          8,
+          3,
+          2,
+          1,
+          5,
+          19,
+          9,
+          18
+        ],
+        "debits": [
+          7,
+          3
+        ],
+        "contrast": 1
+      },
+      {
+        "writer": [
+          2,
+          3,
+          4,
+          0
+        ],
+        "path": [
+          8,
+          3,
+          4,
+          0,
+          1,
+          2,
+          9,
+          18
+        ],
+        "debits": [
+          1,
+          9
+        ],
+        "contrast": -2
+      },
+      {
+        "writer": [
+          2,
+          3,
+          4,
+          0
+        ],
+        "path": [
+          8,
+          3,
+          4,
+          0,
+          1,
+          5,
+          19,
+          9,
+          18
+        ],
+        "debits": [
+          4,
+          8
+        ],
+        "contrast": -1
+      },
+      {
+        "writer": [
+          2,
+          3,
+          4,
+          0
+        ],
+        "path": [
+          8,
+          3,
+          2,
+          1,
+          0,
+          4,
+          7,
+          17,
+          12,
+          13,
+          18
+        ],
+        "debits": [
+          12,
+          4
+        ],
+        "contrast": 2
+      },
+      {
+        "writer": [
+          6,
+          15
+        ],
+        "path": [
+          8,
+          18
+        ],
+        "debits": [
+          -1,
+          -1
+        ],
+        "contrast": 0
+      },
+      {
+        "writer": [
+          6,
+          15
+        ],
+        "path": [
+          8,
+          3,
+          4,
+          0,
+          6,
+          15,
+          5,
+          19,
+          9,
+          18
+        ],
+        "debits": [
+          9,
+          5
+        ],
+        "contrast": 1
+      },
+      {
+        "writer": [
+          6,
+          15
+        ],
+        "path": [
+          8,
+          3,
+          2,
+          1,
+          5,
+          15,
+          6,
+          16,
+          11,
+          12,
+          13,
+          18
+        ],
+        "debits": [
+          7,
+          11
+        ],
+        "contrast": -1
+      },
+      {
+        "writer": [],
+        "path": [
+          8,
+          18
+        ],
+        "debits": [
+          -1,
+          -1
+        ],
+        "contrast": 0
+      },
+      {
+        "writer": [],
+        "path": [
+          8,
+          3,
+          4,
+          0,
+          6,
+          15,
+          5,
+          19,
+          9,
+          18
+        ],
+        "debits": [
+          7,
+          7
+        ],
+        "contrast": 0
+      }
+    ]
+  },
+  "free": {
+    "sha256": "2c9bb4161a3adf656a8cdbd812ba59b3c3c44179ab13a5af95ab875ea0e2f2bb",
+    "histories": 576,
+    "totals": {
+      "questions": 63397,
+      "waits": 5992,
+      "ready": 187797
+    },
+    "groups": {
+      "1,1": {
+        "left_before": 32,
+        "released": 64,
+        "moved_to_17": 63,
+        "other_exit": 1
+      },
+      "1,-1": {
+        "left_before": 41,
+        "stable": 18,
+        "refused": 8,
+        "released": 37,
+        "moved_to_17": 36,
+        "other_exit": 11
+      },
+      "-1,1": {
+        "released": 36,
+        "moved_to_17": 34,
+        "stable": 23,
+        "refused": 18,
+        "left_before": 37,
+        "other_exit": 7
+      },
+      "-1,-1": {
+        "left_before": 31,
+        "released": 65,
+        "moved_to_17": 60,
+        "other_exit": 5
+      },
+      "0,1": {
+        "released": 58,
+        "moved_to_17": 56,
+        "left_before": 38,
+        "other_exit": 2
+      },
+      "0,-1": {
+        "released": 56,
+        "moved_to_17": 56,
+        "left_before": 40
+      }
+    }
+  }
+}
