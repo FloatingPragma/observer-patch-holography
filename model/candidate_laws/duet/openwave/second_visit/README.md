@@ -10,6 +10,7 @@ A tick advances the phase even when a partner refuses.
 
 [Phase comparison](FILTERS.md) · [Free continuations](SAMPLE.md) ·
 [Two clocks on the same returns](BRACKET.md) ·
+[Forecast before hearing back](SILENCE.md) ·
 [The other traveller](ECHO.md) · [First visit](../collective_modes/README.md).
 
 At 0, after refund, a random choice lets us compare the next tick

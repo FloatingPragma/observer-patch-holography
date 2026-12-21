@@ -33,6 +33,9 @@ def test_second_visit_phase_and_price():
     assert audit["confirmation"]["observed"][-2:] == [599, 473]
     assert audit["combined"]["lower_tail"] < 0.001
     assert audit["combined"]["observed"][-2] == 728
+    assert audit["combined"]["observed"][:2] == [129941, 5356]
+    assert audit["combined"]["refund_tail"] == pytest.approx(0.0002373535881)
+    assert audit["combined"]["first_tag_tail"] == pytest.approx(0.01001945585)
 
 
 def test_second_visit_bracket_bias():
@@ -45,6 +48,82 @@ def test_second_visit_bracket_bias():
     for arm in readings["arms"].values():
         for key in ("questions", "second_moment", "ready", "marks_6"):
             assert abs(arm[key]["residual"]) < 2 * arm[key]["se"]
+
+
+def test_second_visit_silent_return():
+    from .openwave.second_visit import silence
+
+    receipt = silence.verify()
+    assert all(receipt["pooled"]["covered"])
+    fit = receipt["transfer"]["vacancy"]
+    assert fit["raw"] < 0.55
+    lo, hi = fit["interval95"]
+    assert 0.9 < lo < 1 < hi < 1.2
+    assert receipt["transfer"]["eligible"] == 28198
+    assert receipt["transfer"]["survived"] == 11279
+
+
+def test_second_visit_silent_control():
+    # Sum every local answer on an exclusive proposal using the native
+    # comparator. Test a separate lottery doubling contacts at 6 alone.
+    from copy import deepcopy
+    from itertools import product
+    from math import prod
+
+    from .openwave.second_visit import sample, silence, visit
+
+    model = silence.forecast(visit.calibrate()[1])
+    sim = sample.launch(-1)
+    refund = event(sim, (0, 6), 0)
+
+    def chance(state):
+        rec, reads = deepcopy(state).compare(refund, Branch((0, 0)))
+        assert rec["outcome"] == "odd" and rec["before"] != rec["after"]
+        return prod(x["probabilities"][0] for x in reads[:2])
+
+    mass = np.zeros(3)
+    one = np.zeros(4)
+    retained = asked = 0.
+    kinds = (("load", 30, 2), ("face", 12, 5), ("reserve", 30, 2))
+    for (kind, size, bits), weight in zip(kinds, d.OFFER_WEIGHTS, strict=True):
+        p = weight / (size * bits)
+        for i, bit in product(range(size), range(bits)):
+            op = d.Opportunity(kind, i, bit)
+            actors = sim.actors(op)
+            watched = set(actors) & {0, 6}
+            if not watched:
+                continue
+            if len(watched) == 2:
+                mass[2] += p
+                continue
+            home = watched.pop()
+            j = int(home == 0)
+            mass[j] += p
+            for choices in product(range(2), repeat=len(actors)):
+                state = deepcopy(sim)
+                rec, reads = state.compare(op, Branch(choices))
+                prob = p * prod(x["probabilities"][k]
+                                for x, k in zip(reads[:len(actors)], choices, strict=True))
+                ready = choices[actors.index(home)] == 0
+                if home == 6 and ready:
+                    asked += prob
+                    if rec["outcome"] != "strict":
+                        retained += prob
+                if rec["outcome"] != "strict":
+                    one[2 * j + int(ready)] += prob * chance(state)
+    shared = d.OFFER_WEIGHTS[0] / 60 * chance(sim)
+    assert shared / sum(mass) == pytest.approx(model["probabilities"][0])
+    one *= d.OFFER_WEIGHTS[0] / 60
+    assert one / sum(mass)**2 == pytest.approx(model["one"], abs=1e-12)
+    for gain in (1, 2):
+        weights = mass * [gain, 1, 1]
+        result = silence.reconstruct(dict(
+            counts=[shared / sum(weights)],
+            one=one * [gain, gain, 1, 1] / sum(weights)**2,
+        ), retained / asked)
+        observed = [result[k] for k in ("only_6", "only_0", "shared")]
+        assert observed == pytest.approx(weights / sum(weights), abs=1e-12)
+        assert result["only_6"] / result["only_0"] == pytest.approx(gain)
 
 
 def test_second_visit_full_instrument_and_settlement():
