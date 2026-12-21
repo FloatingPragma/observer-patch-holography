@@ -41,11 +41,45 @@ def test_common_appointments_and_detectors(key):
 
 
 @pytest.mark.parametrize("key", clock.FILES)
-def test_reports_and_direct_clocks_at_witness(key):
+def test_reports_and_direct_clocks_at_witness(key, monkeypatch):
+    # Count the actual centres scored, independently of the search's visit counter.
+    # The point-score calibration has zero radii and visits no boxes.
+    visits = {}
+    loss = clock.Test.loss
+
+    def counted(test, points, radii):
+        if radii[0]:
+            kind = "joint" if radii[1] else "fixed"
+            item = len(test.y), kind
+            previous, count = visits.get(item, (test, 0))
+            assert previous is test
+            visits[item] = test, count + len(points)
+        return loss(test, points, radii)
+
     expected = load("results")[key]
-    actual = clock.calculate(key)
+    with monkeypatch.context() as patch:
+        patch.setattr(clock.Test, "loss", counted)
+        actual = clock.calculate(key)
     for x in (actual, expected):
         assert x.pop("max_error") <= clock.PAD
+    for name in ("clean", "routed"):
+        for kind in ("fixed", "joint"):
+            test, count = visits.pop((actual[name]["n"], kind))
+            live, saved = actual[name][kind], expected[name][kind]
+            assert live.pop("boxes") == count
+            if count != saved["boxes"]:
+                # Fused dot products can break an exact tie between the lower
+                # corner and a witness. Replay with separate products and sums
+                # and require the complete archived enclosure, count included.
+                def separate(points):
+                    terms = points[:, None, :] * test.cuts
+                    return np.max(terms.sum(axis=2), axis=1) ** 2
+
+                with monkeypatch.context() as patch:
+                    patch.setattr(test, "cost", separate)
+                    check_readings(test.enclose(fixed=kind == "fixed"), saved)
+            saved.pop("boxes")
+    assert not visits
     check_readings(actual, expected)
     h, tape, y = clock.read(key)
     rows = clock.routes(h, tape["lab"])

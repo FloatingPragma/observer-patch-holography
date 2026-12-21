@@ -4,12 +4,16 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.chime import memory
 from model.candidate_laws.unison import versions
 from model.candidate_laws.unison_thread import law
+from model.candidate_laws.unison_thread.reading_check import check_readings
 from model.candidate_laws.unison_thread.seat_diamond import influence as reader
 from model.candidate_laws.unison_thread.seat_joint import read as joint
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def saved():
@@ -17,8 +21,8 @@ def saved():
 
 
 def test_report():
-    panel = saved()
-    assert json.loads(json.dumps(reader.report())) == panel
+    panel = json.loads(json.dumps(reader.report()))
+    check_readings(panel, saved())
     for edge, n, masks in [("408", 40, set(range(8))), ("436", 48, {3, 5, 7})]:
         cases = panel["panels"][edge]["rows"]
         assert len(cases) == 48

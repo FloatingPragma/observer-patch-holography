@@ -3,11 +3,23 @@ from collections import defaultdict
 
 import numpy as np
 
+from ..chime import ports
 from ..unison import candidate
 from ..unison_weave.transport import face
+from . import archive_math
 
 H = S = 1/3
 Y = 1j*np.diag([1/3]*3 + [-1/2]*2)
+
+
+def turns(port, delta):
+    """Port rotations from the opening contrast, shared by law and readers."""
+    worker = archive_math.current.get()
+    if worker is not None:
+        return worker.turns(port, delta)
+    z = np.sqrt(S)*delta/2
+    c = np.expm1(1j*z)[:, None, None]
+    return np.eye(5) + c*ports.P[port] + c.conj()*ports.Q[port]
 
 
 def adj(x):
@@ -35,6 +47,7 @@ def central(e):
 
 class Mesh:
     def __init__(self, info):
+        self.chart = {key: info[key] for key in ("faces", "neighbors", "ballots")}
         _, pairs, idx, _, area = candidate.appointments(info)
         self.ends = np.asarray(pairs)[np.argsort(idx)]
         lookup = {tuple(pair): k for k, pair in enumerate(self.ends)}
@@ -47,6 +60,10 @@ class Mesh:
         self.rings = [tuple(map(np.array, zip(*rows))) for rows in grouped.values()]
 
     def evaluate(self, u, derivative=True):
+        worker = archive_math.current.get()
+        if worker is not None:
+            loops, gradient = worker.evaluate(self, u)
+            return loops, gradient if derivative else np.zeros_like(gradient)
         loops = np.empty((self.size, 5, 5), complex)
         total = np.zeros_like(u)
         for corners, ids, reverse in self.rings:
@@ -79,5 +96,8 @@ class Mesh:
     def step(self, u, e, flux, gradient=None):
         if gradient is None:
             gradient = self.force(u)
+        worker = archive_math.current.get()
+        if worker is not None:
+            return worker.step(self, u, e, flux, gradient)
         new = e + flux[:, None, None]*Y - H*gradient
         return u @ drift(new), new

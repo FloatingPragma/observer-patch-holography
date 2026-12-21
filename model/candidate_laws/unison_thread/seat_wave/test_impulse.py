@@ -18,6 +18,8 @@ from model.candidate_laws.unison_thread.seat_diamond import settle as diamond
 from model.candidate_laws.unison_thread.seat_wave import impulse, pulse_data
 from model.candidate_laws.unison_thread.seat_wave.test_wave import chart
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 HERE = pulse_data.HERE
 MASKS = (0, 1, 2, 3, 5, 6)
 TOL = 1e-9

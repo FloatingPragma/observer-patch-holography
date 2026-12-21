@@ -1,6 +1,8 @@
 """Logarithmic depth implications of the existing radial ratio intervals."""
 
+from fractions import Fraction
 import json
+from math import ulp
 
 import numpy as np
 
@@ -10,6 +12,7 @@ from . import project
 
 HERE = project.HERE
 MARGIN = 1e-6
+POWER_FLOOR = 1e-12
 # Gamma bounds, then the selected high/low bands forcing some depth
 # above a test value, and the test value below which some depth must lie
 # (always using bands 5 and 6). Values in thousandths, chosen after inspection.
@@ -34,6 +37,41 @@ def envelope(nu, gamma, depth):
     return (lam / k) * np.exp(-k * depth)
 
 
+def recheck_weights(c, power, group, first, last):
+    """Reproject a cancellation in both cuts exactly on the same binary inputs."""
+    if not np.isfinite(c).all() or not np.isfinite(power).all() or (power < 0).any():
+        raise ArithmeticError("invalid modal coefficient")
+    # Bound all corrections together by one spacing at the smallest allowed
+    # denominator. This also bounds the change for any subset of the modes.
+    remaining = Fraction(ulp(POWER_FLOOR))
+    for i, k in np.argwhere((c < 0).any(axis=0)):
+        mask = group == k
+        if mask.sum() < 2:
+            raise ArithmeticError("unexpected singleton weight")
+        a = list(map(Fraction, first[i, mask]))
+        b = list(map(Fraction, last[i, mask]))
+        s = [x + y for x, y in zip(a, b, strict=True)]
+        d = [x - y for x, y in zip(a, b, strict=True)]
+
+        def dot(x, y):
+            return sum(u * v for u, v in zip(x, y, strict=True))
+
+        norm = dot(s, s)
+        scale = dot(d, s) / norm if norm else 0
+        r = [x - scale * y for x, y in zip(d, s, strict=True)]
+        exact = dot(r, r)
+        if not 2 * dot(r, a) == -2 * dot(r, b) == exact:
+            raise ArithmeticError("inconsistent signed weights")
+        value = float(exact)
+        for old in (*c[:, i, k], power[i, k]):
+            remaining -= abs(Fraction(old) - exact)
+        remaining -= 2 * abs(Fraction(value) - exact)
+        if remaining < 0 or (exact and not value):
+            raise ArithmeticError("unresolved modal coefficient")
+        c[:, i, k] = value
+    return c
+
+
 def coefficients(info, check):
     v, val, _, r, power, group, nu, meta = project.predictors(info, check)
     words = sphere._codes(info)
@@ -46,9 +84,7 @@ def coefficients(info, check):
     c = np.stack(
         [np.add.reduceat(r * y, starts, axis=1) for y in (2 * x[:m], -2 * x[-m:])]
     )
-    if c.min() < 0 or not np.isfinite(c).all():
-        raise ArithmeticError("negative modal coefficient")
-    return nu, power, c
+    return nu, power, recheck_weights(c, power, group, x[:m], x[-m:])
 
 
 def implication(inputs, row, a, b, depth, deeper):
@@ -57,7 +93,7 @@ def implication(inputs, row, a, b, depth, deeper):
     bands = np.searchsorted(project.CUTS, nu) + 1
     mask = [bands == k for k in (low, high)]
     norm = [power[:, k].sum(1) for k in mask]
-    keep = (norm[0] > 1e-12) & (norm[1] > 1e-12)
+    keep = (norm[0] > POWER_FLOOR) & (norm[1] > POWER_FLOOR)
     if keep.sum() != row["pairs"] or not nu[mask[0]].max() < nu[mask[1]].min():
         raise ValueError("mismatched bands")
 
