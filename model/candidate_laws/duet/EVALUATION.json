@@ -1341,6 +1341,13 @@
    "status": "pass",
    "detail": "A ready reply without travel calibrates 1.463525 radians. The six retraced paths give relative counts 1, 1, 1, 2, 2, 2. No smooth metric realizes all six exactly as shortest distances.",
    "source": "model/candidate_laws/duet/openwave/frames/STAR.md"
+  },
+  "relative_sign": {
+   "title": "Relative sign on a closed route",
+   "why": "Can a detector resolve a change of relative sign while every launch intensity in the native basis stays fixed?",
+   "status": "pass",
+   "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
+   "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   }
  },
  "requirements": [
@@ -1848,7 +1855,8 @@
       "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
       "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1974,7 +1982,8 @@
       "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
-      "model/candidate_laws/duet/openwave/frames/CHART.md"
+      "model/candidate_laws/duet/openwave/frames/CHART.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -2004,7 +2013,8 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
-      "model/candidate_laws/duet/openwave/frames/AXES.md"
+      "model/candidate_laws/duet/openwave/frames/AXES.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"

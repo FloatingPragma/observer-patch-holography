@@ -737,6 +737,10 @@
   "star_clock": {
    "title": "Six ranges from the phase clock",
    "why": "Test whether counts on outward and return paths give a single set of shortest distances."
+  },
+  "relative_sign": {
+   "title": "Relative sign on a closed route",
+   "why": "Can a detector resolve a change of relative sign while every launch intensity in the native basis stays fixed?"
   }
  },
  "groups": [
@@ -1244,7 +1248,8 @@
       "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
       "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1370,7 +1375,8 @@
       "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
-      "model/candidate_laws/duet/openwave/frames/CHART.md"
+      "model/candidate_laws/duet/openwave/frames/CHART.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1400,7 +1406,8 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
-      "model/candidate_laws/duet/openwave/frames/AXES.md"
+      "model/candidate_laws/duet/openwave/frames/AXES.md",
+      "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"

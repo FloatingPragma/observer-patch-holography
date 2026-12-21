@@ -626,3 +626,22 @@ def test_frame_star_clock():
     assert len(results["routes"]) == 16
     assert results["measured_proportions"] == [1, 1, 1, 2, 2, 2]
     assert results["euclidean_min_relative_error"] > 0.07179
+
+
+def test_frame_relative_sign():
+    from .openwave.frames import relative
+
+    results = relative.verify()
+    count, resolved = relative.width_check()
+    assert count == 552 and resolved > 0.2
+    for side in results.values():
+        for table in side["upper"].values():
+            r = table["routes"]
+            assert abs(r["forward"]["contrast"]) > 0.3
+            assert abs(r["forward"]["contrast"] - r["wait"]["contrast"]) > 0.008
+        for table in side["mixed"].values():
+            r = table["routes"]
+            assert abs(r["forward"]["contrast"] - r["reverse"]["contrast"]) > 0.0007
+    assert results["1"]["upper"]["1"]["routes"]["forward"]["plus"][4] == pytest.approx(
+        0.095336, abs=1e-6
+    )

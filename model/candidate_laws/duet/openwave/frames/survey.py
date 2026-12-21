@@ -40,35 +40,42 @@ def opening(start, sign):
     return sim
 
 
-def asks(path, sign, column, row, extra=None, compensate=False, skip=None):
+def asks(path, sign, column, row, extra=None, compensate=False, skip=None, rest=0):
     """The ready holder always counts a tick, including at the skipped turn."""
     i, j = path[0], path[-1]
-    for _ in range(2):
-        yield i, column, sign, "hold"
+    if column is not None:
+        for _ in range(2):
+            yield i, column, sign, "hold"
+    for _ in range(rest):
+        yield i, CONTACTS[i][0], sign, "skip"
     if extra is not None:
         yield i, extra, sign, "hold"
     for k, (a, b) in enumerate(pairwise(path)):
         if compensate:
             yield a, b, sign, "skip" if k == skip else "hold"
         yield a, b, sign, "move"
-    for _ in range(3):
-        yield j, row, sign, "hold"
+    if row is not None:
+        for _ in range(3):
+            yield j, row, sign, "hold"
     for a, b in pairwise(SUPPORT[j]):
         yield a, b, -sign, "move"
     yield j, SUPPORT[j][-1], sign, "cancel"
 
 
-def read(path, sign, column, row, **settings):
-    sim = opening(path[0], sign)
+def traverse(sim, questions):
+    """Execute a selected list up to the terminal question."""
     ticks = [0] * 20
     word = 0.0
     cost = []
-    for a, b, s, action in asks(path, sign, column, row, **settings):
+    for a, b, s, action in questions:
         assert sim.load[a] == 1 + s
         assert sim.load[b] == (1 - s if action == "cancel" else 1)
         move = int((a > b) == (s > 0))
         bit = move if action in ("move", "cancel") else 1 - move
         op = event(sim, sorted((a, b)), bit)
+        if action == "cancel":
+            assert a < b
+            return op, word, ticks, cost
         key = [0, 0]
         if action == "skip":
             key[int(b > a)] = 1
@@ -88,19 +95,15 @@ def read(path, sign, column, row, **settings):
             )
         )
         cost.append((before - int(sim.reserve2.sum())) / 2)
-        if action == "cancel":
-            assert receipt["outcome"] == "strict" and np.all(sim.load == 1)
-            # In D both work filters are scalar, and the strict sign is common.
-            # The marginal of the second phase meter is branch independent.
-            assert len(answers) == 6
-            assert answers[-1]["home"] == b and answers[-1]["analyser"] == "native"
-            p = answers[-1]["probabilities"][4]
-            break
         if action == "skip":
             assert receipt["outcome"] == "waiting"
         else:
             assert receipt["outcome"] == "odd"
             assert sim.load[a] == (1 if action == "move" else 1 + s)
+    raise ValueError("Missing cancellation")
+
+
+def settle(sim):
     # One compatible continuation to stable faces. Any branch after the
     # terminal read has the same classical ledger in this experiment.
     releases = []
@@ -114,6 +117,26 @@ def read(path, sign, column, row, **settings):
         assert record["outcome"] == "released"
         releases.append(face)
     sim.check()
+    return releases
+
+
+def read(path, sign, column, row, **settings):
+    sim = opening(path[0], sign)
+    op, word, ticks, cost = traverse(sim, asks(path, sign, column, row, **settings))
+    a, b = sim.actors(op)
+    before = int(sim.reserve2.sum())
+    receipt, answers = sim.compare(op, Branch([0, 0]))
+    assert receipt["outcome"] == "strict" and np.all(sim.load == 1)
+    ticks[a] += 1
+    ticks[b] += 1
+    word += log10(law.OFFER_WEIGHTS[0] / 60 * prod(x["probabilities"][0] for x in answers[:2]))
+    cost.append((before - int(sim.reserve2.sum())) / 2)
+    # In D both work filters are scalar, and the strict sign is common.
+    # The marginal of the second phase meter is branch independent.
+    assert len(answers) == 6
+    assert answers[-1]["home"] == b and answers[-1]["analyser"] == "native"
+    p = answers[-1]["probabilities"][4]
+    releases = settle(sim)
     return float(p), float(word), ticks, cost, releases
 
 

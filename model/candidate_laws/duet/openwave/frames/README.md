@@ -14,6 +14,7 @@ geometry argument have different scopes.
 | Comparison | What the observers learn |
 |---|---|
 | [Three axes](AXES.md) | A signed excitation can turn without moving. Inserting one such hold before each move around a closed loop restores all polarizations. |
+| [Relative sign](RELATIVE.md) | The detector distinguishes superpositions with identical launch intensities. A lower reference also reveals the order of the clock operations on the loop. |
 | [Free pairs](FREE.md) | Use four tables from one home to predict the detector tag on both signs. The movement settings and their order matter. |
 | [A shared frame](CHART.md) | The three local axes fit the rim of a round ball with $K=3/4$ in unit rim coordinates. It predicts a different transverse response on a single step and a rotation on the loop. |
 | [Six ranges](STAR.md) | A separate clock uses the phases of two signs. Its readings are consistent with counts along selected routes. Assigning them to shortest distances fails even without choosing curvature. |
@@ -37,7 +38,8 @@ geometry argument have different scopes.
   separates a spin factor, the remaining rotation phases and the
   occupation assumptions. The [exterior algebra result](../../../../../Lean/Screen/ExteriorComponentBridge.lean#L13)
   states what is conditional on that module. The new data cannot
-  distinguish a scalar sign. The [relative-phase test](../ROTATION.md)
+  distinguish a sign common to the whole history. The
+  [reference on the loop](RELATIVE.md), [axial test](../ROTATION.md)
   and [word obstruction](../TURN_WORDS.md) still apply to their
   specified internal turns.
 * **OW-03, 20, 21, 27 and 30.** The extra clock mark is measurable
