@@ -125,8 +125,10 @@ offer differences that drive the preparation.
 
 These are paired controls with shared noise. The largest absolute
 prediction error on either projection, counting the controls, is
-1.402 standard errors. The number of releases is too small to
-infer a distribution of rare openings.
+1.402 standard errors. A [separate replay](../../unison_loom/circuit_work/README.md#replay-both-laws)
+gives the same maximum with four different entries at 128 turns.
+The number of releases is too small to infer a distribution of
+rare openings.
 
 ## 2b · Emergent consensus universe
 

@@ -15,8 +15,8 @@ have no input from the hand signs. The same lower bound of
 
 ## 2a · Observer measurements and effective quantum fields
 
-At 128 turns the four signed readings sum to 508.39 and 501.99
-in the two directions with standard error 2.45 each. The controls
+In the original release at 128 turns the four signed readings sum
+to 508.39 and 501.99 with standard error 2.45 each. The controls
 give 3.03 and 2.03. The complete non-hand records agree with
 Spindle byte for byte within the same environment. They share
 the same meter noise and count only once.
@@ -44,7 +44,23 @@ of disjoint contacts. It saves the complete triples, hashes and
 measurements separately. [Audit](audit.py) checks a third
 receiver, reconstructs the route from the triangle sides and
 replays each booking. Compare file hashes within one build.
-Use the stated precision for readings across platforms.
+Keep a different manifest as a separate run. Across builds,
+check the current and energy bounds and the prediction errors
+in units of their standard errors. The last digits can differ.
 
 The Loom manifest SHA-256 is
 `d55f9323020f11bf481cd1e993ca95d5826ba2f0d3103bcc8b828e420be29048`.
+
+On macOS arm64 with Python 3.13.7 and NumPy 2.3.5, both laws
+give the same readings. Four entries in the Spindle table differ
+at the printed precision, all at 128 turns. For seed 31100128
+the walk prediction is 515.68, the reading is 508.29 and the
+60-edge sum is 7415.55. For seed 31101128 the 60-edge sum is
+7413.00. The largest absolute prediction error remains 1.402
+standard errors. Both bounds pass on every circuit.
+
+The macOS manifest hashes are
+`7c7bcfe42c644ea41e4f7490a11f5ce886ba30dc416bfdef7b43674419e8944e`
+for Spindle and
+`6dbb7a5f98554f1d82d36d5db03bb05991318a7395f63659826866010491a6a6`
+for Loom.
