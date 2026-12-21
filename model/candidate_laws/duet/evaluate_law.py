@@ -12,6 +12,7 @@ from pathlib import Path
 from model.evaluation import evaluate as ev
 
 from . import candidate as cand
+from .openwave import flight as travelling
 from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave.collective_modes import triplet
 from .openwave.phase_control import measure as shared_launch
@@ -1822,7 +1823,7 @@ def evaluate():
             source="model/candidate_laws/duet/openwave/FIELD.md",
         ),
     }
-    for suite in (free_signal, energy_clock, frames, radar):
+    for suite in (free_signal, energy_clock, frames, radar, travelling):
         added = suite.checks()
         if checks.keys() & added.keys():
             ev.fail("duplicate Duet evidence key")
