@@ -38,18 +38,12 @@ def tables():
     return response
 
 
-def infer(record):
-    def table(key):
-        return acb_mat([[arb(x, "1e-84") for x in row] for row in record[key]])
+def trace(mat):
+    return memory.value(sum(mat[j, j] for j in range(SIZE)))
 
-    initial = table("")
-    inverse = initial.inv()
-    relative = {k: table(k) * inverse * (arb(TOTAL) / WEIGHT) for k in ("R", "W")}
 
-    def trace(mat):
-        return memory.value(sum(mat[j, j] for j in range(SIZE)))
-
-    S, V = relative["R"], relative["W"]
+def spectrum(S, V):
+    """Read the two wait amplitudes and the cosine of the ready phase."""
     s = trace(V).sqrt()
     m = trace(V * V).sqrt()
     cube = trace(V * V * V).sqrt()
@@ -60,6 +54,18 @@ def infer(record):
     assert not (cube - alt_a**3 - 2 * alt_b**3).contains(0)
     p, q = 1 - a * a, 1 - b * b
     cosine = (trace(S) - p - 4 * q) / (4 * (p * q).sqrt())
+    return a, b, p, q, cosine
+
+
+def infer(record):
+    def table(key):
+        return acb_mat([[arb(x, "1e-84") for x in row] for row in record[key]])
+
+    initial = table("")
+    inverse = initial.inv()
+    relative = {k: table(k) * inverse * (arb(TOTAL) / WEIGHT) for k in ("R", "W")}
+    S, V = relative["R"], relative["W"]
+    _, _, p, q, cosine = spectrum(S, V)
     angle = cosine.acos()
     # Same two score blocks for a wait and for a ready answer.
     base = p**2 * (1 - p) + 4 * q**2 * (1 - q)

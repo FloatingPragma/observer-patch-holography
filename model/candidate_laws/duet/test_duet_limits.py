@@ -647,6 +647,39 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_transit():
+    from .openwave.radar import transit
+
+    result = transit.verify()
+    assert result["held"] == 1296
+    legs = [step for r in result["cases"] for step in r["crossings"]]
+    assert len(legs) == 26
+    assert sum(c["cost"] < 0 for c in legs) == 6
+    assert max(c["max_departure"] for c in legs) > .004
+
+
+def test_radar_through():
+    from .openwave.radar import admission, through
+
+    for row in through.verify().values():
+        assert len(row["held"]) == 4 and abs(row["mixed"]) > 7e-8
+        assert len(row["readings"]) == 48
+    turns = admission.verify()
+    assert turns["4"]["repeat_minus_reverse_cost"] > .00057
+    assert abs(turns["1"]["repeat_minus_reverse_cost"]) < 1e-13
+
+
+def test_radar_first_separation():
+    from .openwave.radar import front, offset
+
+    rows = front.verify()["rows"]
+    assert [r["ticks"] for r in rows] == [2, 4, 6, 8, 10]
+    assert all(r["ticks"] == 2 * (1 + r["work"]) for r in rows)
+    near, other, far = offset.verify()["rows"]
+    assert near["ticks"] == other["ticks"] < far["ticks"]
+    assert near["minimum_work"] < other["minimum_work"] == far["minimum_work"]
+
+
 def test_radar_visit_price():
     from .openwave.radar import spending
 

@@ -1,5 +1,14 @@
 # What can a sender learn from a return?
 
+**An observer can [weigh each leg of a round trip](TRANSIT.md).**
+The moving sign carries a clock. [Two transfers](THROUGH.md) preserve
+the effect of an unreported question. [Accepted holds](ADMISSION.md)
+track the apparent change in recoil.
+
+The [first possible neutral return](FRONT.md) gives the minimum work
+to reach a separation in contacts. [Changing direction](OFFSET.md)
+can double the minimum work to a specified home at that separation.
+
 **The last arrival and all the crossing counts leave out information.**
 Two [routes with the same counts](MEMORY.md) give different odds
 for the next payment. The repeated returns require nine coordinates
@@ -97,7 +106,13 @@ python -B -m model.candidate_laws.duet.openwave.radar.reciprocal
 python -B -m model.candidate_laws.duet.openwave.radar.memory
 python -B -m model.candidate_laws.duet.openwave.radar.one_tick
 python -B -m model.candidate_laws.duet.openwave.radar.spending
+python -B -m model.candidate_laws.duet.openwave.radar.transit
+python -B -m model.candidate_laws.duet.openwave.radar.through
+python -B -m model.candidate_laws.duet.openwave.radar.admission
+python -B -m model.candidate_laws.duet.openwave.radar.front
+python -B -m model.candidate_laws.duet.openwave.radar.offset
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Transit.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Memory.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Occupation.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Reversal.lean
