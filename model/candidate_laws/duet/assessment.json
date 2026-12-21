@@ -434,6 +434,30 @@
    "title": "Two listeners predict a later arrival",
    "why": "Can blocked contacts with the survivor distinguish how often it reaches a third listener at a new price?"
   },
+  "coherent_transfer": {
+   "title": "How much information survives a change of carrier?",
+   "why": "Test three-level transport against every reduced-rank channel with the same trusted inputs and analyser."
+  },
+  "delayed_choice": {
+   "title": "Choosing a detector after departure",
+   "why": "Can a single unknown input be read early and only a classical message kept until the query?"
+  },
+  "distant_clock": {
+   "title": "Two answers at a distant clock",
+   "why": "Do the correlations of a listener’s own marks resolve a change outside its direct contacts?"
+  },
+  "electric_identity": {
+   "title": "Predicting a move from phase readings",
+   "why": "When can terminal readings predict which edge will pay for a move after cancellation?"
+  },
+  "first_light": {
+   "title": "Locating a cancellation by its first payments",
+   "why": "How many listeners can locate a hidden source and forecast the other listeners’ records?"
+  },
+  "polarized_release": {
+   "title": "A payment after the late choice",
+   "why": "Does an incoming half-unit alone reveal a change in the input to the cancellation?"
+  },
   "circuit_return": {
    "title": "Renewing the outside comparison",
    "why": "Check whether the observers can repeat a directional test under free proposals with no new input hands."
@@ -477,6 +501,10 @@
   "route_phase": {
    "title": "Two travellers on different routes",
    "why": "Predict the phase at cancellation from local prices and clock records with detours, waits and a changed receiver."
+  },
+  "clock_phase": {
+   "title": "A phase forecast from the travelling clock",
+   "why": "Can one set of readings predict the signed movement cost, a retry after a wait and interference at the last receiver?"
   }
  },
  "groups": [
@@ -671,7 +699,8 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/quantum/INSTRUMENT.md",
-      "model/candidate_laws/duet/openwave/HISTORIES.md"
+      "model/candidate_laws/duet/openwave/HISTORIES.md",
+      "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md"
      ],
      "note": "Native comparisons with the independent lottery and local deadlines preserve separate marginals. The whole-archive stop lies outside this claim."
     },
@@ -684,7 +713,9 @@
      "evidence": [
       "model/candidate_laws/duet/quantum/INSTRUMENT.md",
       "model/candidate_laws/duet/openwave/HISTORIES.md",
-      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md"
      ],
      "note": "Complete native effects obey the trace rule and the correlation bound. The weights are supplied. Their independent derivation remains open."
     },
@@ -707,7 +738,10 @@
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
-      "model/candidate_laws/duet/openwave/RING_LOCALITY.md"
+      "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
+      "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -721,7 +755,8 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
-      "model/candidate_laws/duet/openwave/CENTRAL.md"
+      "model/candidate_laws/duet/openwave/CENTRAL.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "note": "A closed trip and a later cancellation expose the phase from signed crossing work. Common phase shifts still cancel. The observed relative transformations do not select an absolute charge or a unique global gauge group."
     },
@@ -734,7 +769,10 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "model/candidate_laws/duet/openwave/SECOND_MEETING.md",
-      "model/candidate_laws/duet/openwave/CUT.md"
+      "model/candidate_laws/duet/openwave/CUT.md",
+      "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/FIRST_LIGHT.md"
      ],
      "note": "All 380 ordered openings at minimum reserve cancel with probability one. Reversing the signs reverses the crossing record. Like signs survive. This establishes the signed-load comparison. Electric identity remains open."
     },
@@ -753,7 +791,11 @@
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
       "model/candidate_laws/duet/openwave/PAID_INCOMING.md",
-      "model/candidate_laws/duet/openwave/PAID_LAUNCH.md"
+      "model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
+      "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "note": "A mobile sign carries two distinguishable hand classes. An arriving relative phase changes subsequent directional payments. Particle species and exchange statistics remain open."
     }
@@ -826,7 +868,9 @@
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/CENTRAL.md"
+      "model/candidate_laws/duet/openwave/CENTRAL.md",
+      "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -968,7 +1012,9 @@
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
       "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
-      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
+      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1029,7 +1075,8 @@
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
-      "model/candidate_laws/duet/openwave/POLARIZATION.md"
+      "model/candidate_laws/duet/openwave/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1055,7 +1102,8 @@
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/STRICT.md"
+      "model/candidate_laws/duet/openwave/STRICT.md",
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -1109,16 +1157,18 @@
       "model/candidate_laws/duet/openwave/REMAINING_LISTENER.md",
       "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
       "model/candidate_laws/duet/openwave/SPLIT_RELEASE.md",
-      "model/candidate_laws/duet/openwave/PAID_DECAY.md"
+      "model/candidate_laws/duet/openwave/PAID_DECAY.md",
+      "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel at sharp reserve thresholds. Like signs survive. At equal opening cost, observer 11 can recover six versus four spendable halves from its limiting ready fraction alone. Stable edge costs explain the difference. Electric identity and radiative channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. In 8,192 trials, the input bit changes listener 9’s receipt rate by 4.63 percentage points on aligned settings. Reversing the first payment gives zero receipts. The preparation and contacts are supplied. Ordinary payments explain reception. Electric identity and the radiative channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel at sharp reserve thresholds. Like signs survive. At equal opening cost, observer 11 can recover six versus four spendable halves from its limiting ready fraction alone.",
-      "limit": "Stable edge costs explain the difference. Electric identity and radiative channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
+      "reading": "Opposite signs cancel and like signs survive. In 8,192 trials, the input bit changes listener 9’s receipt rate by 4.63 percentage points on aligned settings. Reversing the first payment gives zero receipts.",
+      "limit": "The preparation and contacts are supplied. Ordinary payments explain reception. Electric identity and the radiative channels remain open.",
+      "source": "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1133,7 +1183,9 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/OUTGOING.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L112"
@@ -1430,16 +1482,18 @@
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
       "model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
-      "model/candidate_laws/duet/openwave/RELEASE_LINK.md"
+      "model/candidate_laws/duet/openwave/RELEASE_LINK.md",
+      "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Averaging six matched source routes gives a signed work potential predicted by an independent pulse. Cancellation leaves the same exterior reading. The held ratio 1/3 misses both range models. Electric identity, physical 1/r and independent strength remain open.",
+     "note": "On twelve selected paths the same clock ratios recover signed edge costs and predict the final interference phase. The earlier far-field ratio 1/3 misses both tested range models. Prices and phase couplings are supplied. Electric identity, calibrated 1/r and independent strength remain open.",
      "row_review": {
-      "reading": "Averaging six matched source routes gives a signed work potential predicted by an independent pulse. Cancellation leaves the same exterior reading.",
-      "limit": "The held ratio 1/3 misses both range models. Electric identity, physical 1/r and independent strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/DIPOLE.md",
+      "reading": "On twelve selected paths the same clock ratios recover signed edge costs and predict the final interference phase. The earlier far-field ratio 1/3 misses both tested range models.",
+      "limit": "Prices and phase couplings are supplied. Electric identity, calibrated 1/r and independent strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1617,7 +1671,10 @@
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
-      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md"
+      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
+      "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -1692,7 +1749,10 @@
       "model/candidate_laws/duet/openwave/PLATEAU_WAVE.md",
       "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
-      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
+      "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
@@ -1751,7 +1811,8 @@
       "model/candidate_laws/duet/openwave/PAID_CLOCKS.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
-      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md"
+      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

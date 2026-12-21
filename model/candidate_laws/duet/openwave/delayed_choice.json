@@ -1,0 +1,52 @@
+{
+  "seed": 20261221567,
+  "trials": 8192,
+  "address_probability": "169/41875",
+  "departure": 0.8956140098471779,
+  "classical": 0.8660254037844386,
+  "one_sided_bound": 1.153641753008715e-06,
+  "live": {
+    "no_departure": 818,
+    "other_setting": 3758,
+    "miss": 170,
+    "right": 3446,
+    "wrong": 0,
+    "tested": 3616,
+    "score": 0.9529867256637168,
+    "predicted": 0.9533761508115259,
+    "radius99": 0.05413395671026114
+  },
+  "control": {
+    "no_departure": 818,
+    "other_setting": 3758,
+    "miss": 164,
+    "right": 3050,
+    "wrong": 402,
+    "tested": 3616,
+    "score": 0.7323008849557522,
+    "predicted": 0.7150321131086445,
+    "radius99": 0.05413395671026114
+  },
+  "cross": {
+    "no_departure": 818,
+    "other_setting": 3616,
+    "miss": 185,
+    "right": 2653,
+    "wrong": 920,
+    "tested": 3758,
+    "score": 0.461149547631719,
+    "predicted": 0.47668807540576297,
+    "radius99": 0.05310135391317695
+  },
+  "control_cross": {
+    "no_departure": 818,
+    "other_setting": 3616,
+    "miss": 188,
+    "right": 3117,
+    "wrong": 453,
+    "tested": 3758,
+    "score": 0.7088877062267164,
+    "predicted": 0.7150321131086445,
+    "radius99": 0.05310135391317695
+  }
+}
