@@ -282,6 +282,14 @@ one history do not supply independent trials.
 
 ## Replay
 
+The tables count the archived readings. A fresh replay of the
+Level 1 Loom pilot at seed 63192 can give one or two pieces at
+mark 1086 of home 44 on its contact with 47. A residual turn
+after a stop can change the count below the resolution of the
+voltage readings. With two pieces the reader issues no forecast
+there. The [tests](test_rail.py) check the delivered count and
+require the Level 2 crossing from 219 through 217 in either case.
+
 Use the [Aperture environment](../unison_aperture/README.md#replay).
 Give Rail a fresh output directory and use a separate
 path for the two-clock Aperture control. The Collider

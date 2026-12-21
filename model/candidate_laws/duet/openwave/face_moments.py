@@ -226,9 +226,30 @@ def collect():
     )
 
 
+def comparison(report):
+    """Compare the two fitted populations in the coordinates of the readings."""
+    data = deepcopy(report)
+    for panel in data["panels"]:
+        # The inverse divides by a small variance, then by the rate gap.
+        # A last-bit change in a moment can move a weight by 2e-11.
+        # At distinct rates the sum and first moment determine both weights.
+        for name in ("native", "unrestricted"):
+            arm = panel["third_rate"][name]
+            p, q = panel["rates"] if name == "native" else arm["rates"][:2]
+            d = panel["peer_ready"]
+            low, high, epsilon = arm["weights"]
+            if not (0 < p < q < 1 and epsilon == 0.001 and min(low, high) > 0):
+                raise ValueError("Invalid third-rate mixture")
+            expected = (panel["moments"][1] - epsilon * d - (1 - epsilon) * p) / (q - p)
+            if not same(arm["weights"], [1 - epsilon - expected, expected, epsilon]):
+                raise ValueError("Third-rate weights disagree with the first moment")
+            arm["weights"] = [low + high, low * p + high * q, epsilon]
+    return data
+
+
 def verify():
     result = collect()
-    if not same(result, json.loads(RECEIPT.read_text())):
+    if not same(comparison(result), comparison(json.loads(RECEIPT.read_text()))):
         raise ValueError("Face moment calibration changed")
     return result
 
