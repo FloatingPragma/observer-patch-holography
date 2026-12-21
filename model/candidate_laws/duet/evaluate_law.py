@@ -48,6 +48,9 @@ from .openwave import (
     field,
     final_work,
     first_light,
+    holder_rate,
+    split_exit,
+    writer,
     first_return,
     flight_likelihood,
     four_phases,
@@ -192,6 +195,9 @@ def evaluate():
     identity = electric_identity.verify()
     phase_from_clock = clock_phase.verify()
     first = first_light.verify()
+    rate = holder_rate.verify()
+    split_reading = split_exit.verify()
+    writer_paths, work_survey = writer.verify()
     follow_up = polarized_release.verify()
     for row in circuits[:2]:
         assert abs(row["quiet"] - renewed["ideal"][row["word"]][0]) < 1e-13
@@ -424,6 +430,36 @@ def evaluate():
                 "Two pairs can hide a change in the movement price."
             ),
             source="model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+        ),
+        "holder_rate": dict(
+            status="pass",
+            detail=(
+                f"At {rate['new']['moves']} payments the holders count {rate['new']['ticks']:,} "
+                f"ticks against a mean of {rate['new']['mean_prediction']:,.1f}. "
+                f"A fresh {rate['fixed']['out']} of 1,600 ready offers point outward. "
+                "The initial direction imbalance fails to repeat."
+            ),
+            source="model/candidate_laws/duet/openwave/HOLDER_RATE.md",
+        ),
+        "split_exit": dict(
+            status="pass",
+            detail=(
+                "The launch and reunion distributions with two residence clocks "
+                "predict the six-route work profile. Mean exit alignment is "
+                f"{split_reading['trials']['mean'][0]:.4f} against {split_reading['population'][0]:.4f} "
+                f"predicted. One isotropic midpoint model requires at least {split_reading['charts'][-1]:.4f}."
+            ),
+            source="model/candidate_laws/duet/openwave/SPLIT_EXIT.md",
+        ),
+        "writer": dict(
+            status="pass",
+            detail=(
+                f"Across {writer_paths['ordered_pairs']} ordered pairs the pulse selects the Green "
+                f"mean before face repair. In {work_survey['runs']} guided histories the bills "
+                "identify both endpoints or a blank. Only opposite poles admit this mean "
+                "after full relaxation at fixed divergence."
+            ),
+            source="model/candidate_laws/duet/openwave/writer/README.md",
         ),
         "first_light": dict(
             status="pass",
