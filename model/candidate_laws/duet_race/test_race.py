@@ -37,17 +37,29 @@ def test_reverse_and_audit_funded_transfers():
     assert data[0] == list(star.one(0))
     # Independent direction check, using actual credits instead of donor bits.
     tally = np.zeros((8, 2), int)
+    to_zero = 0
+    ready = np.zeros((2, 2), int)
     net = 0
     for i, (_, tape) in enumerate(data):
         centre = i % 2
         start = tape[0][2 + centre]
         net += tape[-1][4 + centre] - start
         for row in tape:
+            ready[centre, 0] += row[1] in (1, 3)
+            ready[centre, 1] += row[1] in (2, 3)
             change = row[4 + centre] - row[2 + centre]
             if change and min(row[2:4]) > 6:
                 tally[i % 8, int(change > 0)] += 1
+                to_zero += row[4] > row[2]
     np.testing.assert_array_equal(tally, measured["both"])
     assert net == -240
+    assert measured["to_zero"] == to_zero == 236854
+    assert measured["versus_address"] > 12
+    for h, result in enumerate(measured["roles"]):
+        np.testing.assert_array_equal(ready[:, h], np.add(result["donor"], result["reference"]))
+        assert result["predicted"][h] < result["predicted"][1 - h] < 0.5
+        assert result["versus_fair"] > 70
+        assert result["versus_fixed"] < np.log(100)
 
 
 def test_direction_after_every_readiness_pair():

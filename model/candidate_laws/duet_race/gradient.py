@@ -19,7 +19,7 @@ def forecast(p, factor=2):
     return p**factor / (p**factor + (1 - p) ** factor)
 
 
-def contrast():
+def profiles():
     """Calculate the posted differences without the forward exchange."""
     mesh = launch.apparatus()[0][0]
     a = np.zeros((20, 20))
@@ -27,12 +27,38 @@ def contrast():
         a[i, j] = a[j, i] = 1
     weights = sum(np.linalg.matrix_power(a, n) / 4 ** (n + 1) for n in range(5))
     delta = reader.profile()[0] - reader.profile()[6]
+    out = []
     for h, k, u, v in map(star.addresses, (0, 1)):
         across = weights[h] - weights[k]
         np.testing.assert_allclose(
             [across[h] + across[j] for j in (k, u, v)], [0, delta, delta], rtol=0, atol=1e-14
         )
-    return delta
+        out.append((3 * weights[:, h] + weights[:, [k, u, v]].sum(1))[PAIR])
+    return np.array(out), delta
+
+
+def role_scores(counts, memory):
+    """Local ready marks only. Compare the specified rule with one fixed bias per home."""
+    out = []
+    for home in range(2):
+        receive, donate = counts[:, home].T
+        p = 1 / (1 + np.exp(memory[:, home] / 32))
+        total = int(receive.sum() + donate.sum())
+        common = float(donate.sum() / total)
+        expected = donate @ np.log(2 * p) + receive @ np.log(2 * (1 - p))
+        fitted = donate.sum() * log(2 * common) + receive.sum() * log(2 * (1 - common))
+        out.append(
+            dict(
+                home=PAIR[home],
+                reference=receive.tolist(),
+                donor=donate.tolist(),
+                predicted=p.tolist(),
+                fixed=common,
+                versus_fair=float(expected),
+                versus_fixed=float(expected - fitted),
+            )
+        )
+    return out
 
 
 def bill(first, i, contacts):
@@ -80,6 +106,7 @@ def evaluate():
     assert len(rows) == star.COUNT
     contacts = launch.apparatus()[0][0].pair.tolist()
     directions = np.zeros((8, 2), int)
+    marks = np.zeros((2, 2, 2), int)
     both = np.zeros_like(directions)
     empty = np.zeros_like(directions)
     for i, (first, tape) in enumerate(rows):
@@ -87,6 +114,8 @@ def evaluate():
         served = 0
         for bit, mask, a, b, x, y in tape:
             assert bit in (0, 1) and mask in range(4) and charges == [a, b]
+            for h in range(2):
+                marks[i % 2, h, int(h == bit)] += (mask >> h) & 1
             if mask == 3:
                 served += 1
                 toward = int(bit != i % 2)
@@ -101,8 +130,13 @@ def evaluate():
             assert charges == [x, y]
         assert served == star.SERVICES and mask == 3
     measured = json.loads(reader.REPORT.read_text(encoding="utf-8"))["predicted"]
-    model = 1 / (1 + exp(-2 * contrast() / 32))
+    memory, delta = profiles()
+    model = 1 / (1 + exp((memory[0, 1] - memory[0, 0]) / 32))
     away, near = map(int, both.sum(0))
+    # Keep the home address fixed when the source changes sides.
+    to_zero = int(both[::2, 1].sum() + both[1::2, 0].sum())
+    fixed = to_zero / (near + away)
+    best_address = to_zero * log(2 * fixed) + (near + away - to_zero) * log(2 - 2 * fixed)
 
     def gain(p):
         return near * log(2 * p) + away * log(2 * (1 - p))
@@ -115,6 +149,7 @@ def evaluate():
         sha256=sha256(raw).hexdigest(),
         questions=sum(len(t) for _, t in rows),
         directions=directions.tolist(),
+        roles=role_scores(marks, memory),
         both=both.tolist(),
         empty=empty.tolist(),
         toward=near,
@@ -124,7 +159,9 @@ def evaluate():
         predicted=forecast(measured),
         clock_gain=gain(forecast(measured)),
         model_gain=gain(model),
-        triple_gain=gain(1 / (1 + exp(-3 * contrast() / 32))),
+        to_zero=to_zero,
+        versus_address=gain(model) - best_address,
+        triple_gain=gain(1 / (1 + exp(-3 * delta / 32))),
         interval=[float(brentq(margin, 1e-8, centre)), float(brentq(margin, centre, 1 - 1e-8))],
     )
 

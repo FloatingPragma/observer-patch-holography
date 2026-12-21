@@ -126,8 +126,8 @@ the other edge value.
 For larger writings use the pentagon walk of
 [step 5](../duet/quantum/CONSERVATION.md). For any finite prefix
 choose enough reserve to fund every split. On each passage keep a
-positive split answer and positive detector outcomes. Their
-conditional probabilities are independent of price, since the
+joint outcome of the split and detectors with nonzero probability. Its
+conditional probability given both approvals is independent of price, since the
 question used both ready filters. The new reserve vector is still a
 permutation of the opening vector plus fixed shifts. Arbitrarily
 large independent increases preserve the prefix. After subtracting

@@ -120,6 +120,71 @@ calculation gives .5703125. Distinct source layouts can have the
 same difference. The inverse gives neither the total mass nor
 an absolute potential.
 
+### Does this measure proper time?
+
+No. The [second visit on ordinary Duet](../duet/openwave/second_visit/README.md)
+separates the chance of a tick from the phase advance on a tick.
+Here there is a further distinction. At the same home the coin
+changes the response of the clock. This is a retrospective check
+on the same records.
+
+Suppose the two roles at home $i$ have ready probabilities
+$d_i r_i$ and $b_i r_i$. The factor $r_i$ may change with
+price, hand, past answers or the source. Assume a fresh fair
+coin and conditional product answers. At joint readiness
+
+$$
+\frac{P(j\text{ pays }i)}{P(i\text{ pays }j)}
+=\frac{d_j/b_j}{d_i/b_i}
+$$
+
+when both can pay. Every common change in either clock cancels.
+For fixed role ratios the result survives retries. Even knowing
+every such ratio of payment probabilities on a connected graph
+would give only the relative values of $d_i/b_i$. Multiplying
+both roles at any home by a common factor within probability
+bounds preserves every conditional direction. It can change the
+waits. Thus a common local clock rate cannot explain the bias
+on its own, and the directions cannot identify that rate.
+
+There are two ways to see the distinction in these records.
+
+* **One home.** Ignore the partner, payments, prices and waits.
+  At a local ready mark, Race predicts donor probability
+  $p_i=1/(1+\exp(m_i/32))$. The centre gives .49073 and the
+  other home .49519. The table counts only this home's marks.
+
+| Home | Centre | Donor marks | Reference marks |
+| ---: | ---: | ---: | ---: |
+| 0 | 0 | 200,899 | 207,625 |
+| 0 | 6 | 203,221 | 207,597 |
+| 6 | 0 | 198,801 | 203,390 |
+| 6 | 6 | 198,292 | 205,095 |
+
+Score each donor mark by $\log(2p_i)$ and each reference mark
+by $\log(2-2p_i)$. Race gains 77.58 nats at 0 and 82.35 at 6
+over equal roles. Against the best fixed donor fraction at
+each home it gains only 2.37 and 1.79 respectively. These
+two records share the coin. Do not add the scores.
+
+* **Both homes.** Allow a different fixed role bias at each
+  address. This predicts one constant probability of paying
+  toward 0 whichever end holds the source. The best fraction
+  is 236,854/473,700, practically half. The specified rule gains
+  12.54 nats even against that fitted alternative. Matching
+  the two marks resolves a change that the separate counts
+  leave uncertain.
+
+For either comparison, under each fixed null probability the
+likelihood ratio has mean one per eligible observation. For the
+local test condition on a ready mark at that home alone and use
+multiplier one on all other attempts. Stopping at the required
+approvals gives expectation at most one. Replacing the denominator
+by its best fixed fit only decreases the ratio. These checks allow
+a source-sensitive instrument, precisely the mechanism in Race.
+An independent clock that responds to the same elapsed time in
+both roles still needs a separate calibration.
+
 ## 2b · Payment balance on a shared clock
 
 The 1,214,666 questions include all retries. Of the 524,288
