@@ -1,5 +1,13 @@
 # Duet particle and field tests
 
+**How much can home 5 infer from lists of visits?**
+[Thirty lists](radar/FORCED.md) force the complete contact map
+given the three-neighbour limit. The map [predicts the mean work](radar/VISITS.md)
+on all 30 contacts in a separate six-route experiment. On 512 new
+returns, [one sender's clock](radar/RESPONSE.md) distinguishes two
+timing laws with equal mean duration. The [relay clocks](radar/PAIRED.md)
+leave the physical range unresolved. See [how the preparations differ](radar/README.md).
+
 **Does a travelling hand measure a spatial direction?**
 Four [local measurements](frames/README.md) of polarization response
 predict the terminal probabilities of both signs on freely moving

@@ -1,0 +1,71 @@
+# What can a sender learn from a return?
+
+**Home 5 can reconstruct the entire contact map from 30 unordered
+lists of visits.** A list says which other homes appeared between a
+departure and the first return. Each participant must be able to
+compare its receipts. The proof requires complete lists, stable names
+and a fixed simple undirected graph with at most three neighbours per
+home. It does not use the contact table, the order of the visits or a
+clock shared by all participants.
+
+The map makes a quantitative prediction for a different detector.
+Assign unit conductance to every link. Solve for the potential of a
+unit transfer from 0 to 13. The differences predict the mean signed
+work at **all 30 contacts** in the [six-route experiment](../DIPOLE.md).
+A single writing on 0–1 gives 1 where this rule predicts 19/30.
+The extra circulation matters.
+
+## Which records go together?
+
+All experiments use [Duet L0](../../SPEC.md). The rows separate the
+preparations. Each comparison uses only the clocks in its own row.
+
+| Spare halves | Preparation and reading | What the comparison establishes |
+| --- | --- | --- |
+| Three | At A with an extra half at 5. Follow the next payment out at each visit until 5 receives a payment on this chain. | [Thirty reports from the first 841](FORCED.md) force the links. [Joint visit frequencies](VISITS.md) recover three angular modes before thresholding and give a separate statistical estimate of work. |
+| One | Start separately at 0, 13, 5 and 19. Collect 128 first returns at each. Count ready load and face answers. | [Sender and relays](PAIRED.md) bound extra registered delay when each relay stay is local service. [The sender alone](RESPONSE.md) distinguishes two waiting laws. |
+| Two | Write on 0–1 and place the second spare at one of five separations. Count a shared ready answer or a payment. | The [spread of the pair](WIDTH.md) disagrees with a constant coefficient of 3/4 inferred from a separate angular fit. No such shared question reaches three links. |
+
+**1 · Persistence.** When halves meet, following the next payment
+preserves an event chain. The flags do not establish that any particular
+half survives. The one-spare preparation avoids that ambiguity.
+
+**2a · Fields and particles.** For OW-20 the six routes and the
+normalization are supplied. The test of mean work leaves the physical
+distance law and its absolute strength open. For OW-21, 22, 29 and 30
+the timing comparison distinguishes local waiting laws. It does not
+supply a common limiting speed, inertial dispersion or a transverse wave.
+The [Maxwell and clock join](../../../../../Lean/Geometry/CommonWorldMaxwellClockJoin.lean#L8)
+puts two readings on a common index. It supplies no dynamical relation
+between them.
+
+**2b · Geometry and gravity.** The three modes reproduce bearings in
+the [pulse chart](../../geometry/ball.py). The same directions permit
+different radial scales. The paper's [Clocks and echoes proposition](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1873)
+requires areal radii, relative clock rates and light returns with
+turnaround delay removed in a static round region. The
+[source clock comparison](../../../../../Lean/Geometry/SourceClockRateAlongWorldlines.lean#L10)
+distinguishes an index from a calibrated proper duration. Neither
+result turns a paid return into a light echo. For OW-27 the first
+missing comparison is an independent range or a calibrated propagation
+time at the same endpoints. The [earlier change of repayment time](../energy_clock/ECHO.md)
+also follows from competition for payments. A common coupling to the
+stored energy remains open.
+
+## Reproduce
+
+Run from the repository root in the model environment.
+
+~~~sh
+python -B -m pytest -q model/candidate_laws/duet -k test_radar_
+python -B -m model.candidate_laws.duet.openwave.radar.visits --replay
+python -B -m model.candidate_laws.duet.openwave.radar.paired --replay
+cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Visits.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Delay.lean
+~~~
+
+[Visits.lean](Visits.lean) checks the resistance identities and
+[Delay.lean](Delay.lean) checks the conditional count identities.
+The finite map certificate, record generation, likelihood calculations
+and detector comparisons use the linked Python readers.

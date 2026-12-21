@@ -1348,6 +1348,41 @@
    "status": "pass",
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
+  },
+  "forced_contacts": {
+   "title": "Contact map from unordered visits",
+   "why": "Can one sender predict directions and electric work without the contact table or the order of visits?",
+   "status": "pass",
+   "detail": "With at most three neighbours, 30 reports from the first 841 returns to 5 force the map. It predicts 190 angular cosines in the pulse chart and 30 mean signed bills on six prescribed routes. A single writing gives 1 against 19/30.",
+   "source": "model/candidate_laws/duet/openwave/radar/FORCED.md"
+  },
+  "paired_visits": {
+   "title": "Response from joint visits",
+   "why": "Do the coincidences carry information beyond the individual visit rates?",
+   "status": "pass",
+   "detail": "Both halves of the 8192 reports recover every link. The weighted response selects three modes and predicts mean work with RMS error 0.01087 before thresholding. Independent visits at the same marginal rates recover no links.",
+   "source": "model/candidate_laws/duet/openwave/radar/VISITS.md"
+  },
+  "paired_delay": {
+   "title": "Time after local service",
+   "why": "How much extra delay can the sender resolve after the intermediate stays are accounted for?",
+   "status": "pass",
+   "detail": "With the whole stay assigned to local service, the one-sided 99% upper bound is 894 extra sender ticks in 10628 payments. Travel within stays remains possible.",
+   "source": "model/candidate_laws/duet/openwave/radar/PAIRED.md"
+  },
+  "return_response": {
+   "title": "Two clocks with identical mean return",
+   "why": "Can the sender discriminate between timing laws that have the same mean and the same spatial statistics?",
+   "status": "pass",
+   "detail": "Of 512 circuits, 9 return before the first ready answer. Duet predicts 6.11 in expectation and two equal stages with the same mean predict 0.81. Sender counts alone give log likelihood ratio 26.29.",
+   "source": "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
+  },
+  "pair_width": {
+   "title": "Width of a released pair",
+   "why": "Does the angular fit predict the same radial spread when the holders count shared ready answers?",
+   "status": "pass",
+   "detail": "With shared ready marks and payments, the radial coefficient of centred spread changes from 0.749080 to 0.804850 between one and two links. No shared ready mark exists at three links.",
+   "source": "model/candidate_laws/duet/openwave/radar/WIDTH.md"
   }
  },
  "requirements": [
@@ -1405,11 +1440,14 @@
      "why": "Space is how observers read their records.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/VISITS.md",
       "model/candidate_laws/duet/openwave/frames/CHART.md",
       "model/candidate_laws/duet/geometry/CLOCK.md",
-      "model/candidate_laws/duet/README.md"
+      "model/candidate_laws/duet/README.md",
+      "model/candidate_laws/duet/openwave/radar/FORCED.md",
+      "model/candidate_laws/duet/openwave/radar/WIDTH.md"
      ],
-     "note": "Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open."
+     "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open."
     },
     {
      "id": "W-FIELD",
@@ -1421,7 +1459,9 @@
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/DIPOLE.md",
-      "model/candidate_laws/duet/openwave/frames/README.md"
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/radar/FORCED.md",
+      "model/candidate_laws/duet/openwave/radar/VISITS.md"
      ],
      "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
@@ -1449,7 +1489,8 @@
       "model/candidate_laws/duet/README.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
-      "model/candidate_laws/duet/openwave/frames/AXES.md"
+      "model/candidate_laws/duet/openwave/frames/AXES.md",
+      "model/candidate_laws/duet/openwave/radar/WIDTH.md"
      ],
      "note": "The measured turn angles fit a round rim at K=3/4. The transverse comparison on 0–1 and the closed return both disagree with the corresponding parallel transport. A calibration of physical ranges, clocks and frames remains open."
     },
@@ -2450,16 +2491,18 @@
       "model/candidate_laws/duet/openwave/impulse/BIAS.md",
       "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md",
       "model/candidate_laws/duet/openwave/five_receivers/README.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/radar/FORCED.md",
+      "model/candidate_laws/duet/openwave/radar/VISITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "On a single neutral history, visits predict the profile measured on all 30 contacts after averaging six antipodal routes. The direct 0–1 bill retains an extra 11/30 in contrast. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "On a single neutral history, visits predict the profile measured on all 30 contacts after averaging six antipodal routes. The direct 0–1 bill retains an extra 11/30 in contrast. Neutral arrival clocks also predict eight work values after subtracting circulation.",
+      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation.",
       "limit": "Physical range and independent strength remain open. A common inverse distance law fails on the tested homogeneous 3D charts.",
-      "source": "model/candidate_laws/duet/openwave/energy_clock/PROFILE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/VISITS.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2486,7 +2529,8 @@
       "model/candidate_laws/duet/openwave/free_age/README.md",
       "model/candidate_laws/duet/openwave/impulse/README.md",
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/radar/PAIRED.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2514,7 +2558,8 @@
       "model/candidate_laws/duet/openwave/REMAINING_PAIR.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
+      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
@@ -2664,16 +2709,18 @@
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/radar/PAIRED.md",
+      "model/candidate_laws/duet/openwave/radar/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged.",
+      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence.",
       "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
-      "source": "model/candidate_laws/duet/openwave/energy_clock/ECHO.md",
+      "source": "model/candidate_laws/duet/openwave/radar/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2761,7 +2808,8 @@
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
       "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
-      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md"
+      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
@@ -2837,7 +2885,8 @@
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/second_visit/README.md",
       "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
-      "model/candidate_laws/duet/openwave/frames/STAR.md"
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

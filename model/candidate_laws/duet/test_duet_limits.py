@@ -645,3 +645,66 @@ def test_frame_relative_sign():
     assert results["1"]["upper"]["1"]["routes"]["forward"]["plus"][4] == pytest.approx(
         0.095336, abs=1e-6
     )
+
+
+def test_radar_forced_contacts():
+    from .openwave.radar import bridge, forced
+
+    result = forced.verify()
+    assert result["first_full_closure"] == 841
+    assert result["edges_one_report_earlier"] == 27
+    assert result["forced_per_1024"].count(30) == 7
+    assert result["rival_first_failure"] == 137
+    with pytest.raises(ValueError):
+        forced.force([(i, {5, i}) for i in range(4)])
+    predictions = bridge.verify()
+    assert predictions["witness_count"] == predictions["matched_bills"] == 30
+    assert predictions["single_write"] == ["19/30", "1"]
+
+
+def test_radar_joint_visits():
+    from .openwave.radar import visits
+
+    result = visits.verify()
+    assert result["weighted"]["directions"]["antipodes"] == 20
+    assert result["weighted"]["work_rms"] < 0.011
+    for key in ("weighted", "raw", "first", "last"):
+        panel = result[key]
+        assert panel["strongest_other"] < 0.5 < panel["weakest_edge"]
+        assert panel["directions"]["modes"] == 3
+    assert result["independent"]["work_rms"] > 0.24
+    assert result["independent"]["correct"] == 0
+
+
+def test_radar_paired_delay():
+    from .openwave.radar import paired
+
+    result = paired.verify()
+    pooled = result["pooled"]
+    assert result["prior"]["two_sided"] < 0.001
+    assert pooled["questions"]["two_sided"] > 0.3
+    assert pooled["additional"]["maximum"] == 894
+    assert pooled["additional"]["at"] >= 0.01 > pooled["additional"]["next"]
+    assert pooled["control"]["excess_per_payment"] > 0.86
+
+
+def test_radar_return_response():
+    from .openwave.radar import response
+
+    result = response.verify()
+    assert result["count"] == 512 and result["stays"] == 10116
+    assert result["given_stays"] > 86 and result["emitter_only"] > 26
+    assert result["zeros"][0] == 9
+    assert result["spatial"]["raw_transition"][-1] < -0.02
+    assert result["recovered"]["hit"][-1] == "1/43"
+
+
+def test_radar_pair_width():
+    from .openwave.radar import width
+
+    result = width.verify()
+    rows = result["cases"]
+    assert [r["marks"] for r in rows] == [76, 25, 0, 0, 0]
+    assert rows[0]["K"] < 0.75 < rows[1]["K"]
+    assert [r["K"] for r in rows[2:]] == [1, 1, None]
+    assert result["controls"][-1]["K"] == 1
