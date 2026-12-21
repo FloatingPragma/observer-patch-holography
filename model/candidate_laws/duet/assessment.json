@@ -454,6 +454,18 @@
    "title": "Predicting a move from phase readings",
    "why": "When can terminal readings predict which edge will pay for a move after cancellation?"
   },
+  "holder_rate": {
+   "title": "The clock carried between payments",
+   "why": "Can a persistent bias in offer directions explain the extra ticks seen in two series?"
+  },
+  "split_exit": {
+   "title": "Reading electric work from reunions",
+   "why": "Can the meeting place and two residence clocks predict a separate signed work comparison?"
+  },
+  "writer": {
+   "title": "Reading a displacement before and after face repair",
+   "why": "Which sources keep the predicted mean work after every face has stopped paying?"
+  },
   "first_light": {
    "title": "Locating a cancellation by its first payments",
    "why": "How many listeners can locate a hidden source and forecast the other listeners’ records?"
@@ -1460,6 +1472,9 @@
      "upstream_number": 20,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SPLIT_EXIT.md",
+      "model/candidate_laws/duet/openwave/HOLDER_RATE.md",
+      "model/candidate_laws/duet/openwave/writer/README.md",
       "model/candidate_laws/duet/openwave/DIPOLE.md",
       "model/candidate_laws/duet/openwave/FREE_PROBE.md",
       "model/candidate_laws/duet/openwave/RIM_PHASE.md",
@@ -1493,11 +1508,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "On twelve selected paths the same clock ratios recover signed edge costs and predict the final interference phase. The earlier far-field ratio 1/3 misses both tested range models. Prices and phase couplings are supplied. Electric identity, calibrated 1/r and independent strength remain open.",
+     "note": "A free pulse selects guided routes with the predicted mean work for all 380 ordered pairs. Only opposite poles admit the same mean at fixed divergence after full face repair. Prices, probe timing and source routing are supplied. Calibrated 1/r and independent strength remain open.",
      "row_review": {
-      "reading": "On twelve selected paths the same clock ratios recover signed edge costs and predict the final interference phase. The earlier far-field ratio 1/3 misses both tested range models.",
-      "limit": "Prices and phase couplings are supplied. Electric identity, calibrated 1/r and independent strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "reading": "A free pulse selects guided routes with the predicted mean work for all 380 ordered pairs. Only opposite poles admit the same mean at fixed divergence after full face repair.",
+      "limit": "Prices, probe timing and source routing are supplied. Calibrated 1/r and independent strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/writer/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1672,6 +1687,7 @@
      "upstream_number": 27,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SPLIT_EXIT.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",

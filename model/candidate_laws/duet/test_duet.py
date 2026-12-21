@@ -32,6 +32,8 @@ from model.candidate_laws.duet.openwave import (
     four_phases,
     free_probe,
     histories,
+    holder_rate,
+    split_exit,
     joint_phase,
     joint_phase_sample,
     late_pair,
@@ -105,6 +107,50 @@ def test_receipt_roundoff_does_not_hide_different_readings():
     assert not same({"counts": [17, 31], "p": 0.126}, recorded)
     assert not same({"counts": [17, 31], "p": float("nan")}, recorded)
     assert not same({"counts": [17, 31]}, recorded)
+
+
+def test_moving_clock_and_fixed_opportunity_control():
+    result = json.loads(holder_rate.RECEIPT.read_text())
+    assert result["old"]["upper"] < .021 and result["new"]["upper"] < .013
+    assert result["new_lag"]["spacing_direction_receiver"][1] == 1100
+    assert result["fixed"]["fair_left"] > .25 and result["fixed"]["fit_right"] < .001
+    with pytest.raises(AssertionError):
+        holder_rate.read(0, [["reserve", 0, 0, [0, 1], [1, 1], [2, 1], 3, [7, 6], "transferred"]])
+
+
+def test_two_clock_forecast_and_geometry_limits():
+    r = json.loads(split_exit.RECEIPT.read_text())
+    assert np.allclose(r["two_clocks"], np.array([7, 3, 1, -1, -3, -7]) / 12)
+    assert .45 < r["trials"]["mean"][0] < r["population"][0] < .48
+    assert min(r["charts"]) > .63 and r["transverse"]["prediction"] > .038
+    assert abs(split_exit.chart(r["folded_fit"], True) - r["population"][0]) < 1e-9
+    assert r["changed_reunion"] > .06 and r["joint_gap"] > .005
+    assert r["mean_ties"] == 75 and r["second_ties"] == 90
+    with pytest.raises(AssertionError):
+        split_exit.invert(np.eye(20), .5 * np.eye(20), np.zeros(20), np.ones(20))
+
+
+def test_reunion_detector_and_nearest_home_control():
+    from .openwave import caps, nearest
+
+    assert nearest.audit()["reported_floor_millionths"] > 576580
+    observed = caps.read()
+    assert observed["nearest_e_floor"] >= 334
+    assert observed["bins"] == [11, 13, 9, 37, 21, 46, 103]
+
+
+def test_work_reader_reversal_and_blank():
+    from .openwave.writer import paths, reader
+
+    edge, *others = paths.edges()
+    i, j = edge
+    quiet = [(e, 1, 2) for e in others]
+    assert reader.decode(quiet + [(edge, 1, 2)])[1] == ()
+    assert reader.decode(quiet + [(edge, 0, 6)])[1] == (i, j)
+    assert reader.decode(quiet + [(edge, 1, -2)])[1] == (i, j)
+    assert reader.decode(quiet + [(edge, 1, 6)])[1] == (j, i)
+    with pytest.raises(AssertionError):
+        reader.decode(quiet + [quiet[0]])
 
 
 def test_uniform_holder_clock_limit():
