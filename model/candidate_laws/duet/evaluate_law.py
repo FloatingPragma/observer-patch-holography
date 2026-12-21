@@ -36,6 +36,7 @@ from .openwave import (
     encounter,
     equal_range,
     field,
+    final_work,
     first_return,
     flight_likelihood,
     four_phases,
@@ -55,6 +56,7 @@ from .openwave import (
     moving_dial,
     outgoing,
     outside_tick,
+    outside_work,
     paid_clocks,
     paid_decay,
     paid_incoming,
@@ -87,7 +89,12 @@ from .openwave import (
     reverse_rate,
     rim_phase,
     rotation,
+    route_phase,
+    second_meeting,
+    second_phase,
     second_question,
+    second_sample,
+    second_witness,
     sectors,
     self_start,
     separation_work,
@@ -146,6 +153,16 @@ def evaluate():
     potential = dipole.verify()
     ranged = range_test.verify(potential["work_potential"])
     phase_work = work_phase.verify()
+    thresholds = second_meeting.verify()["counts"]
+    receipts = final_work.verify()["trials"]
+    rates_11 = outside_work.verify()
+    paired = second_phase.verify(phase_work["unit_angle"])["rows"]
+    _, forward, reverse = [
+        r for r in paired if r["price"] == 4 and r["probe"] == 1 and r["bit"] == 0
+    ]
+    samples = second_sample.verify()
+    witness = second_witness.verify()
+    routes = route_phase.verify(phase_work["unit_angle"])["cases"]
     circuit = loop.verify()
     signals = charge_unit.verify()
     angles = polarization.verify()["signs"]
@@ -268,6 +285,67 @@ def evaluate():
                 "three like signs. The axial and distant controls give zero."
             ),
             source="model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+        ),
+        "second_meeting": dict(
+            status="pass",
+            detail=(
+                f"Both pairs cancel almost surely in {', '.join(str(r['both']) for r in thresholds)} "
+                "of 306 placements at zero through three spare units respectively."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_MEETING.md",
+        ),
+        "final_work": dict(
+            status="pass",
+            detail=(
+                f"After both cancellations, observer 11 can collect "
+                f"{receipts[0]['halves_to_11']} or {receipts[3]['halves_to_11']} halves "
+                "according to the orientation at 5–6. Extra reserve admits competing totals."
+            ),
+            source="model/candidate_laws/duet/openwave/FINAL_WORK.md",
+        ),
+        "outside_work": dict(
+            status="pass",
+            detail=(
+                f"At one spare unit, {306 - rates_11['unfinished']} openings finish both "
+                "cancellations. The limiting ready fraction at 11 identifies two, four or "
+                f"six remaining halves. The closest predictions differ by {rates_11['closest_gap']:.6f}."
+            ),
+            source="model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
+        ),
+        "second_phase": dict(
+            status="pass",
+            detail=(
+                f"Reversing the first pair changes the conditional product of two new phase "
+                f"readings from {forward['same'][1]:.5f} to {reverse['same'][1]:.5f}. "
+                "Each local distribution stays fixed. Opposite rotations erase the change."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_PHASE.md",
+        ),
+        "second_sample": dict(
+            status="pass",
+            detail=(
+                f"{sum(r['trials'] for r in samples):,} simulated attempts with fixed contacts "
+                f"give products {samples[0]['product']:.4f} and {samples[1]['product']:.4f} "
+                "on completed matches. All six arms fit simultaneous 99% bounds."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_PHASE.md",
+        ),
+        "second_witness": dict(
+            status="pass",
+            detail=(
+                f"A joint detector contrast of {witness['rows'][1]['witness']:.5f} exceeds "
+                f"the separable bound {witness['visibility']:.5f} under the calibrated "
+                "two-level measurement. Both readings come from one contact."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_WITNESS.md",
+        ),
+        "route_phase": dict(
+            status="pass",
+            detail=(
+                f"Signed work, turns and ready or wait records predict both paired phase "
+                f"comparisons on {len(routes)} routes, including a crossing before the last repair."
+            ),
+            source="model/candidate_laws/duet/openwave/ROUTE_PHASE.md",
         ),
         "paid_launch": dict(
             status="pass",

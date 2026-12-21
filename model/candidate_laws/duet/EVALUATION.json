@@ -75,6 +75,55 @@
    "detail": "Changing the phase at 0 shifts the second ready probability at 6 by 1.5359e-07 on singles. The same effect occurs with three like signs. The axial and distant controls give zero.",
    "source": "model/candidate_laws/duet/openwave/SECOND_QUESTION.md"
   },
+  "second_meeting": {
+   "title": "The reserve needed to cancel two pairs",
+   "why": "Distinguish a refused encounter from an obstruction on every possible route.",
+   "status": "pass",
+   "detail": "Both pairs cancel almost surely in 160, 258, 300, 306 of 306 placements at zero through three spare units respectively.",
+   "source": "model/candidate_laws/duet/openwave/SECOND_MEETING.md"
+  },
+  "final_work": {
+   "title": "An outside receiver counts the remaining work",
+   "why": "Hold opening energy fixed, reverse the second pair and test whether the final payment depends on the path.",
+   "status": "pass",
+   "detail": "After both cancellations, observer 11 can collect 6 or 4 halves according to the orientation at 5–6. Extra reserve admits competing totals.",
+   "source": "model/candidate_laws/duet/openwave/FINAL_WORK.md"
+  },
+  "outside_work": {
+   "title": "A clock reads the remaining work",
+   "why": "Hide all prices and payments. Test whether one listener's own fraction of ready answers identifies the freely transferable amount.",
+   "status": "pass",
+   "detail": "At one spare unit, 258 openings finish both cancellations. The limiting ready fraction at 11 identifies two, four or six remaining halves. The closest predictions differ by 0.002623.",
+   "source": "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md"
+  },
+  "second_phase": {
+   "title": "New probes read an earlier cancellation",
+   "why": "Use two phase preparations to isolate the effect of the signed edge at fixed detector marginals.",
+   "status": "pass",
+   "detail": "Reversing the first pair changes the conditional product of two new phase readings from -0.15187 to 0.11226. Each local distribution stays fixed. Opposite rotations erase the change.",
+   "source": "model/candidate_laws/duet/openwave/SECOND_PHASE.md"
+  },
+  "second_sample": {
+   "title": "Six direct detector comparisons",
+   "why": "Check the predicted joint readings against simulated records including every wait on fixed contacts.",
+   "status": "pass",
+   "detail": "24,576 simulated attempts with fixed contacts give products -0.1656 and 0.1000 on completed matches. All six arms fit simultaneous 99% bounds.",
+   "source": "model/candidate_laws/duet/openwave/SECOND_PHASE.md"
+  },
+  "second_witness": {
+   "title": "A bound for independent probe mixtures",
+   "why": "Test the calibrated two-level description with crossed phase and work readings at one meeting.",
+   "status": "pass",
+   "detail": "A joint detector contrast of 0.93769 exceeds the separable bound 0.75872 under the calibrated two-level measurement. Both readings come from one contact.",
+   "source": "model/candidate_laws/duet/openwave/SECOND_WITNESS.md"
+  },
+  "route_phase": {
+   "title": "Two travellers on different routes",
+   "why": "Predict the phase at cancellation from local prices and clock records with detours, waits and a changed receiver.",
+   "status": "pass",
+   "detail": "Signed work, turns and ready or wait records predict both paired phase comparisons on 12 routes, including a crossing before the last repair.",
+   "source": "model/candidate_laws/duet/openwave/ROUTE_PHASE.md"
+  },
   "paid_launch": {
    "title": "Which way does a half-unit go?",
    "why": "Match mean questions and ticks and compare the first payment with the next answer at its destination.",
@@ -1007,6 +1056,7 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "model/candidate_laws/duet/openwave/SECOND_MEETING.md",
       "model/candidate_laws/duet/openwave/CUT.md"
      ],
      "note": "All 380 ordered openings at minimum reserve cancel with probability one. Reversing the signs reverses the crossing record. Like signs survive. This establishes the signed-load comparison. Electric identity remains open."
@@ -1360,16 +1410,21 @@
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/CUT_CURRENT.md",
       "model/candidate_laws/duet/openwave/PAID_STRICT.md",
+      "model/candidate_laws/duet/openwave/SECOND_MEETING.md",
+      "model/candidate_laws/duet/openwave/SECOND_PHASE.md",
+      "model/candidate_laws/duet/openwave/SECOND_WITNESS.md",
+      "model/candidate_laws/duet/openwave/FINAL_WORK.md",
+      "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs disappear together at minimum reserve. Like signs survive. After cancellation two listeners detect a lasting change in paid traffic. The late reverse payments increase equally. Local clock types explain the contrast. Electric identity and radiative channels remain open.",
+     "note": "Opposite signs cancel at sharp reserve thresholds. Like signs survive. At equal opening cost, observer 11 can recover six versus four spendable halves from its limiting ready fraction alone. Stable edge costs explain the difference. Electric identity and radiative channels remain open.",
      "row_review": {
-      "reading": "Opposite signs disappear together at minimum reserve. Like signs survive. After cancellation two listeners detect a lasting change in paid traffic.",
-      "limit": "The late reverse payments increase equally. Local clock types explain the contrast. Electric identity and radiative channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/PAID_DECAY.md",
+      "reading": "Opposite signs cancel at sharp reserve thresholds. Like signs survive. At equal opening cost, observer 11 can recover six versus four spendable halves from its limiting ready fraction alone.",
+      "limit": "Stable edge costs explain the difference. Electric identity and radiative channels remain open.",
+      "source": "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1667,6 +1722,8 @@
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/RANGE_TEST.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/SECOND_PHASE.md",
+      "model/candidate_laws/duet/openwave/ROUTE_PHASE.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
       "model/candidate_laws/duet/openwave/FREE_PHASE.md",
@@ -1733,6 +1790,7 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
+      "model/candidate_laws/duet/openwave/SECOND_MEETING.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
@@ -1910,6 +1968,7 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/QUIET_WAVE.md",
+      "model/candidate_laws/duet/openwave/SECOND_PHASE.md",
       "model/candidate_laws/duet/openwave/QUIET_ARMS.md",
       "model/candidate_laws/duet/openwave/QUIET_RANK.md",
       "model/candidate_laws/duet/openwave/QUIET_ECHO.md",
@@ -1954,6 +2013,7 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
+      "model/candidate_laws/duet/openwave/ROUTE_PHASE.md",
       "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",

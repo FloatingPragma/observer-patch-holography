@@ -15,6 +15,20 @@ With [many signs](MANY_SIGNS.md) the payment counts can leave two
 possible charge assignments. Observing which home receives a work
 answer distinguishes them.
 
+**How much work survives two cancellations?** At one spare unit,
+[both pairs cancel freely](SECOND_MEETING.md) on 258 of 306
+placements. Reversing one pair can change the [amount available
+to 11](FINAL_WORK.md) from six halves to four. Even with prices
+and payments hidden, the [fraction of ready answers](OUTSIDE_WORK.md)
+identifies the remaining amount in the long run.
+
+**What can a second pair detect?** On [two fresh probes](SECOND_PHASE.md),
+reversing the first pair changes a joint phase reading while each
+detector alone gives the same distribution. A [different preparation](SECOND_WITNESS.md)
+tests a bound for independent mixtures. On [free routes](ROUTE_PHASE.md),
+the prices and turns on the two travellers' own records predict the
+phase at their meeting.
+
 **What can travel when the loads stay put?** With every price
 fixed, a launch at 0 changes the third answers of
 [two listeners](QUIET_ARMS.md) two links away. In a separate

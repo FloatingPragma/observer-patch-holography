@@ -14,6 +14,7 @@ from model.candidate_laws.duet.openwave import (
     clock_limit,
     cut_current,
     face_moments,
+    final_work,
     four_phases,
     free_probe,
     histories,
@@ -24,6 +25,7 @@ from model.candidate_laws.duet.openwave import (
     many_signs,
     meeting_phase,
     outside_tick,
+    outside_work,
     paid_clocks,
     paid_decay,
     paid_incoming,
@@ -48,7 +50,12 @@ from model.candidate_laws.duet.openwave import (
     reunion,
     rim_phase,
     ring_gate,
+    route_phase,
+    second_meeting,
+    second_phase,
     second_question,
+    second_sample,
+    second_witness,
     sectors,
     shared_class,
     trip_ticks,
@@ -309,6 +316,63 @@ def test_both_witnesses_switch_on_the_separate_positive_control():
             decoded = shared_class.read(entries, table)
             assert same(decoded, {k: witness[k] for k in decoded})
             assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
+
+
+def test_second_cancellation_budget_and_outside_receiver():
+    # The full evaluator rebuilds both exhaustive checks.
+    census = json.loads(second_meeting.RECEIPT.read_text())
+    assert [r["both"] for r in census["counts"]] == [160, 258, 300, 306]
+    assert "6,2" in census["minimum"]["2"] and "2,6" in census["minimum"]["0"]
+    cases = json.loads(final_work.RECEIPT.read_text())["trials"]
+    assert [r["halves_to_11"] for r in cases] == [6, 16, 2, 4, 14, 2, 4, 2]
+
+
+def test_prices_hidden_from_one_listener_on_unrestricted_histories():
+    result = outside_work.verify()
+    rows = result["rows"]
+    assert sum(r["openings"] for r in rows) == 258
+    assert [r["halves"] for r in rows] == [2, 4, 6]
+    for r in rows:
+        assert 0 < r["ticks_above"] < r["questions_above"]
+        assert abs(r["questions_above"] - r["halves"] / (19 + r["halves"])) < 1e-14
+    assert rows[0]["triplet"] < rows[-1]["doublet"]
+    for key in ("triplet", "doublet"):
+        assert rows[0][key] > rows[1][key] > rows[2][key]
+
+
+def test_second_phase_controls_and_free_score():
+    data = json.loads(second_phase.RECEIPT.read_text())
+    assert data["blocked"] == 4 and len(data["rows"]) == 20
+    blank, plus, minus = [
+        r for r in data["rows"] if r["probe"] == 1 and r["bit"] == 0 and r["price"] == 4
+    ]
+    assert plus["same"][1] < 0 < minus["same"][1]
+    assert np.allclose(plus["opposite"], minus["opposite"], atol=1e-13, rtol=0)
+    assert plus["match"] * abs(plus["same"][1] - blank["same"][1]) / 2 > 1.17e-7
+    sample = second_sample.verify()
+    assert sample[0]["product"] + sample[0]["conditional_radius"] < 0
+    assert sample[1]["product"] - sample[1]["conditional_radius"] > 0
+    bound = second_witness.verify()
+    control, a, b = bound["rows"]
+    assert abs(control["witness"] - bound["visibility"]) < 1e-13
+    assert min(a["witness"], b["witness"]) > bound["visibility"] + 0.17
+
+
+def test_two_routes_with_shared_clocks_and_different_rotations():
+    rows = json.loads(route_phase.RECEIPT.read_text())["cases"]
+    assert len(rows) == 12
+    for r in rows:
+        if r["case"] == "left":
+            assert r["minus"]["end"] == 15 and r["indices"] == [0, 0]
+            assert r["same"][1] < -0.07
+            continue
+        assert r["plus"]["ticks"] == r["minus"]["ticks"]
+        if r["case"] == "cross":
+            assert r["credit"] == 1 and r["minus"]["waits"] == 1
+            assert r["indices"] == [r["field"], -r["field"]]
+        else:
+            p, n = r["case"]
+            assert r["indices"] == [2 * r["field"] + p + n, n - p]
 
 
 def test_paid_strict_information_left_in_two_records():
