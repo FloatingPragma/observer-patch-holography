@@ -273,6 +273,30 @@
   "dual_clock": {
    "title": "Can two frequencies identify the same elapsed count?",
    "why": "Check the phase advance of one returning vacancy against two independently calibrated gaps and a separate link signal."
+  },
+  "free_invariants": {
+   "title": "What survives unrestricted motion?",
+   "why": "Classify the joint hand and ledger readings conserved in conditional mean. Check the mobile receiver panels."
+  },
+  "cut_current": {
+   "title": "Which way does the work move?",
+   "why": "Reverse net work while a sign takes the same route and predict what three other observers collect."
+  },
+  "paired_exits": {
+   "title": "Do two departing signs exchange momentum?",
+   "why": "Measure opposite changes of exit probability and control for the two turns and the common setting."
+  },
+  "home_phase": {
+   "title": "Two clocks at reunion",
+   "why": "Read the hand left at home and the returning sign between the same two contacts. Keep the late solutions."
+  },
+  "clock_limit": {
+   "title": "Can a fixed detector keep an undamped beat?",
+   "why": "Sum all intervening histories up to each home or holder ready mark. Test a control with a phase gap and equal readiness."
+  },
+  "four_phases": {
+   "title": "Two frequencies at each end of a trip",
+   "why": "Can a late solution reconcile both calibrated clocks with a flat inertial return?"
   }
  },
  "groups": [
@@ -390,9 +414,10 @@
      "evidence": [
       "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region",
       "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
-      "model/candidate_laws/duet/openwave/STOP_ENERGY.md"
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+      "model/candidate_laws/duet/openwave/CUT_CURRENT.md"
      ],
-     "note": "Boundary payments account for the change of work on the five homes. Those payments can leave the proposed ball empty. Stress on proper balls remains open."
+     "note": "Three collectors recover the work crossing three nested sets of homes, even when it runs against the sign. A home set can differ from the proposed ball. Proper regions and conserved momentum remain open."
     },
     {
      "id": "G4",
@@ -647,7 +672,10 @@
       "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
-      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
+      "model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+      "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
+      "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -689,7 +717,11 @@
       "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
-      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md"
+      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
+      "model/candidate_laws/duet/openwave/HOME_PHASE.md",
+      "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
+      "model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
+      "model/candidate_laws/duet/openwave/FOUR_PHASES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -721,7 +753,9 @@
       "model/candidate_laws/duet/openwave/row_04/persistence.py",
       "model/candidate_laws/duet/openwave/row_04/DESIGN.md",
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
-      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md",
+      "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
+      "model/candidate_laws/duet/openwave/CLOCK_LIMIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -839,7 +873,8 @@
       "model/candidate_laws/duet/openwave/LISTENERS.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
-      "model/candidate_laws/duet/openwave/STOP_ENERGY.md"
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+      "model/candidate_laws/duet/openwave/CUT_CURRENT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1172,21 +1207,25 @@
      "upstream_number": 21,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
+      "model/candidate_laws/duet/openwave/HOME_PHASE.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RETURN_TIME.md",
       "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
-      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
+      "model/candidate_laws/duet/openwave/TRIP_TICKS.md",
+      "model/candidate_laws/duet/openwave/PAIRED_EXITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
      ],
-     "note": "Two observer clocks give decaying modes of the conditional position response. Boosted frame comparisons, contraction and a limiting signal speed remain open.",
+     "note": "With two frequencies on each clock, three waits at home give four ticks away and three at home on the ideal calibration. This conflicts with a flat inertial return. Proper time, boosted frame comparisons, contraction and a limiting signal speed remain open.",
      "row_review": {
-      "reading": "Two observer clocks give decaying modes of the conditional position response.",
-      "limit": "Boosted frame comparisons, contraction and a limiting signal speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
+      "reading": "With two frequencies on each clock, three waits at home give four ticks away and three at home on the ideal calibration. This conflicts with a flat inertial return.",
+      "limit": "Proper time, boosted frame comparisons, contraction and a limiting signal speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1427,7 +1466,13 @@
       "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
-      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
+      "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
+      "model/candidate_laws/duet/openwave/HOME_PHASE.md",
+      "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
+      "model/candidate_laws/duet/openwave/CUT_CURRENT.md",
+      "model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
+      "model/candidate_laws/duet/openwave/FOUR_PHASES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

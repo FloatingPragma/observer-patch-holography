@@ -7,6 +7,13 @@ from their own clock records. In a separate [phase comparison](TRANSPORT_CLOCK.m
 an extra ready tick at either of two earlier holders changes the phase
 read at the third.
 
+**What survives free motion?** At the usual reserve a lone sign's
+[upper or lower label](FREE_INVARIANTS.md) exhausts the distinctions
+that a linear hand observable with the full current ledger can
+conserve in conditional mean. [Fixed detector averages](CLOCK_LIMIT.md)
+settle to constants on both home and traveller ready clocks. This
+still lets a receiver distinguish two preparations long after release.
+
 A [balanced pair at lower reserve](CYCLE.md) gives a stronger test.
 One transfer starts an oscillation from a single sharp level. The
 receiver reads a damped beat. A [separate energy comparison](PAIR_ENERGY.md)
@@ -36,7 +43,10 @@ resolve an ambiguity of a whole period in a returning vacancy's
 clock. [Moving one ready answer](TRIP_TICKS.md) changes its reading
 from six ticks to seven at identical ready and wait totals by home
 and price. A common additive clock would put the traveller ahead of
-an inertial home in a flat return.
+an inertial home in a flat return. A [clock left at home](HOME_PHASE.md)
+admits a late solution. In a separate test [two frequencies on each
+clock](FOUR_PHASES.md) give four ticks away and three at home under
+the ideal calibration.
 
 **What energy can a moving sign deliver?** [Stopping it](STOP_ENERGY.md)
 returns two units after the edge bill even when its hand reading
@@ -45,6 +55,10 @@ at the same price. The new single's detector accounts for the change.
 Any [additive work](ADDITIVE_WORK.md) conserved in mean at each
 contact in the tested class reduces to the existing bill and
 opening offsets. A separate inertial energy remains unidentified.
+On a [paid transit](CUT_CURRENT.md), three collectors confirm that
+net work can move against the sign. [Two like signs](PAIRED_EXITS.md)
+can change their departure rates in opposite directions. Matching
+their ready answers removes that apparent recoil.
 
 **Two signs can return far apart after using the same edges.**
 Their [combined work](COPY_WORK.md) can vanish or double relative

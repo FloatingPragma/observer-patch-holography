@@ -8,7 +8,11 @@ from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
 from model.candidate_laws.duet.openwave import (
     additive_work,
+    clock_limit,
+    cut_current,
     face_moments,
+    four_phases,
+    paired_exits,
     phase_lapse,
     phase_limit,
     return_memory,
@@ -111,6 +115,32 @@ def test_additive_energy_controls():
     changed = report["comparisons"][0]
     assert changed["bright"]["work_ground"] - changed["dark"]["work_ground"] > 0.038
     assert abs(changed["bright"]["launch"] - changed["dark"]["launch"]) < 1e-13
+
+
+def test_work_reverses_on_the_same_transit():
+    report = cut_current.verify()
+    a, b, c = report["rows"][:3]
+    assert [case["from_collectors"][1] for case in (a, b, c)] == [-1, 0, 1]
+    np.testing.assert_allclose(a["complete"], c["complete"], rtol=1e-11, atol=0)
+    assert report["moments"][0]["parallel"] < 0 < report["moments"][2]["parallel"]
+
+
+def test_first_turn_and_free_clock_have_different_limits():
+    data = clock_limit.verify()
+    low, high = data["prediction"]["late_ready_minus_wait"]
+    assert 0.0069 < low < high < 0.011
+    for panel in paired_exits.verify()["panels"]:
+        assert panel["fair_setting"]["covariance"] < -1e-4
+
+
+def test_two_gaps_at_both_ends_of_a_return():
+    panels = four_phases.verify()["panels"]
+    late, reverse = panels["home_waits"], panels["traveller_waits"]
+    assert (late["home_trip"], late["traveller_trip"]) == (3, 4)
+    assert (reverse["home_trip"], reverse["traveller_trip"]) == (6, 1)
+    assert sum(arm["held_traveller_answers"] for arm in panels.values()) == 660
+    for arm in panels.values():
+        assert abs(arm["measured"] - arm["one_more"]) > 0.005
 
 
 def test_motion_after_a_closed_circuit():
