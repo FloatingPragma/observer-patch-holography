@@ -20,10 +20,14 @@ from model.candidate_laws.duet.openwave import (
     phase_limit,
     real_transfer,
     refund_probe,
+    release_clock,
+    release_sample,
     return_memory,
+    return_reference,
     reunion,
     rim_phase,
     ring_gate,
+    second_question,
     trip_ticks,
     turn_memory,
     upper_order,
@@ -169,9 +173,10 @@ def test_free_movement_requires_an_opposite_source():
 
 
 def test_complementary_payments_need_the_work_detector():
-    d = many_signs.verify()["ten_each"]
-    a, b = d["positive"], d["shifted"]
+    graph = candidate.graph()
+    a, b = many_signs.survey_pair(graph, many_signs.neighbors(graph[0]), *many_signs.TEN_EACH)
     assert a["payments"] == b["payments"]
+    assert a["attendance_edge"] == b["attendance_edge"] == [1, 2]
     assert (a["cut_charge"], b["cut_charge"]) == (4, -1)
     assert (a["work_at_high"], b["work_at_high"]) == (1, 0)
 
@@ -182,6 +187,51 @@ def test_exterior_phase_reads_displacement_and_retains_the_opening_ambiguity():
     rows = {a["writer"]: a for a in r["rows"] if a["probe"] == -1 and a["orientation"] == 1}
     assert [rows[k]["decoded_walk"] for k in ["live", "detour", "rewrite"]] == [-2, 4, 10]
     assert [rows[k]["decoded_cut"] for k in ["live", "short", "placed", "return"]] == [1, 1, 0, 0]
+
+
+def test_own_return_predicts_work_without_either_sign():
+    r = return_reference.verify()
+    refs = [a["contrasts"] for a in r["rows"] if a["writer"] == "blank"]
+    probes = [a for a in r["rows"] if a["writer"] == "rewrite" and a["source"] == 1]
+    results = [return_reference.recover(p["contrasts"], refs, r["theta"]) for p in probes]
+    assert [p["work"] for p in results] == [[4, 44], [44, 4]]
+    assert [p["external"] for p in results] == [10, 10]
+    # Reversing the row order on every table reverses the time convention.
+    # The probe-relative work response is unchanged.
+    def flip(data):
+        return [d[::-1] for d in data]
+
+    for p in probes:
+        value = return_reference.recover(flip(p["contrasts"]), list(map(flip, refs)), r["theta"])
+        assert value["work"] == p["paid"] and value["external"] == -10
+    with np.testing.assert_raises(ValueError):
+        return_reference.sign([[0.1, 0.1], [0.2, 0.2]])
+
+
+def test_later_tick_at_fixed_prices_needs_a_prior_turn():
+    panels = second_question.verify()["panels"]
+    for row in panels:
+        assert abs(row["positive"]["replay"] - row["positive"]["second"]) < 1e-12
+        if row["receiver"] in (1, 13) or row["third"] in (1, 13):
+            assert abs(row["contrast"]) < 1e-13
+        else:
+            assert 1.53e-7 < row["contrast"] < 1.54e-7
+
+
+def test_same_release_probability_allows_different_work_and_tick_readings():
+    result = release_clock.verify()
+    for item in result["rows"]:
+        delta = item["contrast"]
+        if item["third"] == 4:
+            assert 4.46e-5 < delta["released"] < 4.48e-5
+        else:
+            assert abs(delta["released"]) < 1e-13
+        assert delta["work_one_given_release"] > 0.028
+        assert delta["second"] < -1e-4
+    sample = release_sample.verify()
+    arms = result["rows"][-2]["arms"]
+    expected = arms[0]["joint_work"][1] - arms[1]["joint_work"][1]
+    assert abs(sample["difference"] - expected) < 3 * sample["standard_error"]
 
 
 def test_homecoming_and_empty_are_distinct_at_identical_zero_flux():

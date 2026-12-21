@@ -22,6 +22,12 @@ An [exterior phase detector](RIM_PHASE.md) reads a signed transfer
 without visiting either endpoint. A [second sign in free motion](FREE_PROBE.md)
 can make two successive moves that require an opposite source.
 
+With [one round trip as a reference](RETURN_REFERENCE.md), receiver 6
+can predict the work on both circuits without either sign or any
+payments. The traveller's own return reverses its phase with the
+probe sign. The other writer's signal keeps its orientation on the
+same clock.
+
 **What survives free motion?** At the usual reserve a lone sign's
 [upper or lower label](FREE_INVARIANTS.md) exhausts the distinctions
 that a linear hand observable with the full current ledger can
@@ -36,6 +42,14 @@ predicts its rate in the declared units, yet a stationary hand gives
 the same curve. Identifying the beat with rest mass remains open.
 Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
 At equal price it depends on the sign and whether cancellation competes.
+
+With all prices fixed at the floor, a phase at 0 changes
+[the second ready probability at 6](SECOND_QUESTION.md).
+The effect survives counting every wait. A common contact must
+be ready at both ends. This alone explains the clock response.
+With the opposite sign at 6, [the same release rate](RELEASE_CLOCK.md)
+can give different work answers. The work distribution predicts
+the next tick probability on those same preparations.
 
 **Which ticks does the next receiver hear?** On 0→1→2, moving
 the same extra ticks at 1 from after arrival to before it removes

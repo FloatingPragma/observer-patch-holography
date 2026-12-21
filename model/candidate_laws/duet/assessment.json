@@ -318,6 +318,18 @@
    "title": "A phase detector outside both endpoints",
    "why": "Read a signed transfer on reversed circuits. Compare a surviving sign, cancellation and a sign present from the opening."
   },
+  "return_reference": {
+   "title": "Can a receiver predict work from phase alone?",
+   "why": "Use a round trip and an extra ready answer to compare two signs on the same clock. Withhold every bill."
+  },
+  "second_question": {
+   "title": "A second answer without scheduled contacts",
+   "why": "Reverse just the opening phase at 0. Sum all preceding questions and compare readiness at 6 with axial and distant controls."
+  },
+  "release_clock": {
+   "title": "Can the same cancellation rate hide different work readings?",
+   "why": "Separate payment rate, work label and next tick on one release. Include waits and check fresh detector draws."
+  },
   "many_signs": {
    "title": "Many moving signs",
    "why": "Recover regional totals after free evolution and challenge the result with complementary occupations."
@@ -651,6 +663,7 @@
       "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
       "model/candidate_laws/duet/openwave/FREE_PROBE.md",
       "model/candidate_laws/duet/openwave/RIM_PHASE.md",
+      "model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
       "model/candidate_laws/duet/openwave/MANY_SIGNS.md",
       "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
@@ -736,6 +749,8 @@
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/TICKS.md",
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
+      "model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+      "model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/SELF_START.md",
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
@@ -892,6 +907,8 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
+      "model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/MEETING.md",
@@ -1202,6 +1219,7 @@
       "model/candidate_laws/duet/openwave/DIPOLE.md",
       "model/candidate_laws/duet/openwave/FREE_PROBE.md",
       "model/candidate_laws/duet/openwave/RIM_PHASE.md",
+      "model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
       "model/candidate_laws/duet/openwave/DEFLECTION.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/FIELD.md",

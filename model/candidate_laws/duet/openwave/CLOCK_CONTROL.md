@@ -1,5 +1,10 @@
 # Which energy does the return clock measure?
 
+For an independent control at fixed initial scores, see
+[the second question at 6](SECOND_QUESTION.md). A phase at 0
+changes the probability of a later tick at 6 through a shared
+contact, with no change in the price or position of any sign.
+
 **2a · A discriminating control on the frozen law.** The native clock's gap is \(0.1636271243\) radians per own ready tick on every tested preparation. In particular it survives an incoming ground-score hand, complementary load defects, a change in the work exchanged with the receiver, and an extra unit of transported reserve. These independent differences in the work records leave the same phase frequency. The result identifies the measured gap as a transition between the hand levels selected by the native receiving analyser. An identification with the rest energy of a particular excitation requires another comparison.
 
 [Executable](clock_control.py) · [Receipt](clock_control.json). From the reverse-engineering-reality directory, reproduce and check the receipt with
