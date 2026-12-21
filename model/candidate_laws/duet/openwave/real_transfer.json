@@ -1,0 +1,229 @@
+{
+  "rejected": "prices 149/8, 157/8 cannot both be paid",
+  "residual": [
+    "2/3",
+    "-2/3"
+  ],
+  "mixed_bill": {
+    "total": "1",
+    "edge": "5/3"
+  },
+  "trials": [
+    {
+      "source": 1,
+      "probe": 1,
+      "share": "1",
+      "price_grid": 2,
+      "incoming_prices": [
+        "37/2",
+        "19"
+      ],
+      "costs": [
+        3,
+        1
+      ],
+      "recovered": [
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": 1,
+      "probe": 1,
+      "share": "0",
+      "price_grid": 2,
+      "incoming_prices": [
+        "19",
+        "37/2"
+      ],
+      "costs": [
+        1,
+        3
+      ],
+      "recovered": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "source": 1,
+      "probe": 1,
+      "share": "1/2",
+      "price_grid": 8,
+      "incoming_prices": [
+        "151/8",
+        "151/8"
+      ],
+      "costs": [
+        2,
+        2
+      ],
+      "recovered": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "source": 1,
+      "probe": -1,
+      "share": "1",
+      "price_grid": 2,
+      "incoming_prices": [
+        "37/2",
+        "19"
+      ],
+      "costs": [
+        -1,
+        1
+      ],
+      "recovered": [
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": 1,
+      "probe": -1,
+      "share": "0",
+      "price_grid": 2,
+      "incoming_prices": [
+        "19",
+        "37/2"
+      ],
+      "costs": [
+        1,
+        -1
+      ],
+      "recovered": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "source": 1,
+      "probe": -1,
+      "share": "1/2",
+      "price_grid": 8,
+      "incoming_prices": [
+        "151/8",
+        "151/8"
+      ],
+      "costs": [
+        0,
+        0
+      ],
+      "recovered": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": 1,
+      "share": "1",
+      "price_grid": 2,
+      "incoming_prices": [
+        "37/2",
+        "19"
+      ],
+      "costs": [
+        -1,
+        1
+      ],
+      "recovered": [
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": 1,
+      "share": "0",
+      "price_grid": 2,
+      "incoming_prices": [
+        "19",
+        "37/2"
+      ],
+      "costs": [
+        1,
+        -1
+      ],
+      "recovered": [
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": 1,
+      "share": "1/2",
+      "price_grid": 8,
+      "incoming_prices": [
+        "151/8",
+        "151/8"
+      ],
+      "costs": [
+        0,
+        0
+      ],
+      "recovered": [
+        "-1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": -1,
+      "share": "1",
+      "price_grid": 2,
+      "incoming_prices": [
+        "37/2",
+        "19"
+      ],
+      "costs": [
+        3,
+        1
+      ],
+      "recovered": [
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": -1,
+      "share": "0",
+      "price_grid": 2,
+      "incoming_prices": [
+        "19",
+        "37/2"
+      ],
+      "costs": [
+        1,
+        3
+      ],
+      "recovered": [
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "source": -1,
+      "probe": -1,
+      "share": "1/2",
+      "price_grid": 8,
+      "incoming_prices": [
+        "151/8",
+        "151/8"
+      ],
+      "costs": [
+        2,
+        2
+      ],
+      "recovered": [
+        "-1/2",
+        "-1/2"
+      ]
+    }
+  ]
+}

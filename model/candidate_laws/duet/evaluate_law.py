@@ -41,12 +41,14 @@ from .openwave import (
     four_phases,
     free_invariants,
     free_phase,
+    free_probe,
     green,
     histories,
     home_phase,
     listeners,
     locator,
     loop,
+    many_signs,
     meeting,
     moving_dial,
     outgoing,
@@ -56,6 +58,7 @@ from .openwave import (
     polarization,
     quiet_probe,
     range_test,
+    real_transfer,
     recoil,
     refund_probe,
     release,
@@ -65,6 +68,7 @@ from .openwave import (
     return_memory,
     return_time,
     reverse_rate,
+    rim_phase,
     rotation,
     sectors,
     self_start,
@@ -140,6 +144,10 @@ def evaluate():
     reunion = four_phases.verify()["panels"]["home_waits"]
     paid_edges = refund_probe.verify()["arms"]
     located = locator.verify()
+    splits = real_transfer.verify()["trials"]
+    outside = rim_phase.verify()["rows"]
+    many = many_signs.verify()["ten_each"]
+    spontaneous = free_probe.verify()["preparations"]
     stops = stop_energy.verify()["rows"]
     rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
     two_gaps = dual_clock.verify()
@@ -186,6 +194,41 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "real_transfer": dict(
+            status="pass",
+            detail=(
+                "The proof excludes exact halves on the original price grid. "
+                f"Both gates resolve a half in {sum(x['share'] == '1/2' for x in splits)} "
+                "controls with eighth-unit prices."
+            ),
+            source="model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
+        ),
+        "rim_phase": dict(
+            status="pass",
+            detail=(
+                f"Receiver 6 reads the signed change in {len(outside)} phase comparisons. "
+                "The same response survives cancellation. A sign at 13 from the start gives zero."
+            ),
+            source="model/candidate_laws/duet/openwave/RIM_PHASE.md",
+        ),
+        "free_probe": dict(
+            status="pass",
+            detail=(
+                "The two movements are impossible for a like or absent source. "
+                f"An opposite sign gives probability at least {math.floor(spontaneous[1]['hit_lower_bound'] * 1e9) / 1e9:g} "
+                "in the specified opening."
+            ),
+            source="model/candidate_laws/duet/openwave/FREE_PROBE.md",
+        ),
+        "many_signs": dict(
+            status="pass",
+            detail=(
+                "Equal completed payments allow regional totals "
+                f"{many['positive']['cut_charge']} and {many['shifted']['cut_charge']}. "
+                "Which home records a work answer separates them."
+            ),
+            source="model/candidate_laws/duet/openwave/MANY_SIGNS.md",
+        ),
         "locator": dict(
             status="pass",
             detail=(

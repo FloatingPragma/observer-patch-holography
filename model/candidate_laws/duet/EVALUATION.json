@@ -47,6 +47,34 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "real_transfer": {
+   "title": "Can real transfers create two halves?",
+   "why": "Relax the integer load rule, keep the price rule and test the same gates with finer payments.",
+   "status": "pass",
+   "detail": "The proof excludes exact halves on the original price grid. Both gates resolve a half in 4 controls with eighth-unit prices.",
+   "source": "model/candidate_laws/duet/openwave/REAL_TRANSFER.md"
+  },
+  "rim_phase": {
+   "title": "A phase detector outside both endpoints",
+   "why": "Read a signed transfer on reversed circuits. Compare a surviving sign, cancellation and a sign present from the opening.",
+   "status": "pass",
+   "detail": "Receiver 6 reads the signed change in 26 phase comparisons. The same response survives cancellation. A sign at 13 from the start gives zero.",
+   "source": "model/candidate_laws/duet/openwave/RIM_PHASE.md"
+  },
+  "free_probe": {
+   "title": "A second sign in free motion",
+   "why": "Predict a movement that distinguishes an opposite source from a like or absent one, without selecting its route.",
+   "status": "pass",
+   "detail": "The two movements are impossible for a like or absent source. An opposite sign gives probability at least 2.466e-06 in the specified opening.",
+   "source": "model/candidate_laws/duet/openwave/FREE_PROBE.md"
+  },
+  "many_signs": {
+   "title": "Many moving signs",
+   "why": "Recover regional totals after free evolution and challenge the result with complementary occupations.",
+   "status": "pass",
+   "detail": "Equal completed payments allow regional totals 4 and -1. Which home records a work answer separates them.",
+   "source": "model/candidate_laws/duet/openwave/MANY_SIGNS.md"
+  },
   "locator": {
    "title": "Locating a sign after free motion",
    "why": "Recover position, sign and stabilized edge readings with third-party payments. Test a blank and opposing erased trails.",
@@ -912,6 +940,10 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
+      "model/candidate_laws/duet/openwave/FREE_PROBE.md",
+      "model/candidate_laws/duet/openwave/RIM_PHASE.md",
+      "model/candidate_laws/duet/openwave/MANY_SIGNS.md",
       "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/SPLIT.md",
@@ -928,11 +960,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "After any free delay a payment test locates one sign. With its opening contribution restored, every region reads zero or a whole sign. This excludes two separated halves for that reading. Electric identity and a general exclusion for electric charge remain open.",
+     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. The price rule is supplied and electric identity remains open.",
      "row_review": {
-      "reading": "After any free delay a payment test locates one sign. With its opening contribution restored, every region reads zero or a whole sign. This excludes two separated halves for that reading.",
-      "limit": "Electric identity and a general exclusion for electric charge remain open.",
-      "source": "model/candidate_laws/duet/openwave/LOCATOR.md",
+      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split.",
+      "limit": "The price rule is supplied and electric identity remains open.",
+      "source": "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1035,6 +1067,7 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/MANY_SIGNS.md",
       "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/row_04/SURVIVOR.md",
       "model/candidate_laws/duet/openwave/row_04/CONFINED.md",
@@ -1459,6 +1492,8 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/DIPOLE.md",
+      "model/candidate_laws/duet/openwave/FREE_PROBE.md",
+      "model/candidate_laws/duet/openwave/RIM_PHASE.md",
       "model/candidate_laws/duet/openwave/DEFLECTION.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/FIELD.md",

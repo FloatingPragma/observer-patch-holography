@@ -11,6 +11,16 @@ After an arbitrary free interval, [27 payment tests](LOCATOR.md)
 distinguish every signed position and an empty control. The same
 sign can read all thirty edges after the faces stop paying.
 A return home can leave all thirty blank while the sign survives.
+With [many signs](MANY_SIGNS.md) the payment counts can leave two
+possible charge assignments. Observing which home receives a work
+answer distinguishes them.
+
+**What makes a whole unit?** Keeping the endpoint prices while
+allowing [real transfers](REAL_TRANSFER.md) still forbids two
+exact halves. The same gates resolve a split on a finer price grid.
+An [exterior phase detector](RIM_PHASE.md) reads a signed transfer
+without visiting either endpoint. A [second sign in free motion](FREE_PROBE.md)
+can make two successive moves that require an opposite source.
 
 **What survives free motion?** At the usual reserve a lone sign's
 [upper or lower label](FREE_INVARIANTS.md) exhausts the distinctions
