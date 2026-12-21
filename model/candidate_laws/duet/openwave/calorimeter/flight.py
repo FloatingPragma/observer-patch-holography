@@ -38,16 +38,21 @@ def apparatus():
     return graph, adj, int(law.sphere._flood(adj)["latest_seal_version"])
 
 
-def one(i):
-    streams = [np.random.default_rng([SEED, i, k]) for k in range(3)]
-    coin = int(streams[0].integers(2))
+def one(i, *, seed=SEED, itineraries=WORDS, source=1, receiver=5):
+    """Both releases use a common three-half apparatus and the native offer law."""
+    partners = sorted(set(itineraries[0]))
+    assert source < receiver and len(partners) == 2
+    assert all(sorted(w) == sorted(itineraries[0]) for w in itineraries)
+    stocks = [source, *partners]
+    streams = [np.random.default_rng([seed, i, k]) for k in range(3)]
+    coin = int(streams[0].integers(len(itineraries)))
     graph, adj, bound = apparatus()
     load = np.ones(20, int)
-    load[1], load[5] = 2, 0
+    load[source], load[receiver] = 2, 0
     sim = law.ExponentialRepair(load, *graph)
     sim.hands[:] = np.eye(5)[4]
     sim.reserve2[:] = 6
-    sim.reserve2[:3] = 7
+    sim.reserve2[stocks] = 7
     sim.energy2 = sim.total()
     bank = [1 << k for k in range(20)]
 
@@ -69,23 +74,23 @@ def one(i):
         return rec, reply
 
     guided = []
-    for n in WORDS[coin]:
-        for a, b in ((1, n), (n, 1)):
+    for n in itineraries[coin]:
+        for a, b in ((source, n), (n, source)):
             while True:
                 r, _ = ask(loop.move(sim, a, b, 1), streams[1], guided)
                 if r["outcome"] != "waiting":
                     break
             assert r["outcome"] == "odd" and sim.load[b] == 2
     assert np.array_equal(sim.load, load) and not sim.electric.any()
-    assert sim.reserve2.tolist() == [7] * 3 + [6] * 17
+    assert sim.reserve2.tolist() == [6 + int(k in stocks) for k in range(20)]
     rows = []
     while True:
         op = law.proposal(streams[2], sim)
         r, ans = ask(op, streams[2], rows)
         if r["outcome"] == "strict":
             assert (
-                sim.actors(op) == (1, 5)
-                and ans[5]["home"] == 5
+                sim.actors(op) == (source, receiver)
+                and ans[5]["home"] == receiver
                 and ans[5]["kind"] == "phase"
             )
             audit = round(float(ans[5]["probabilities"][4]), 12)
@@ -103,18 +108,22 @@ def one(i):
     return [coin, guided, rows, audit]
 
 
-def generate():
+def generate(trial=one, count=N):
     with ProcessPoolExecutor(max_workers=2) as pool:
-        rows = list(pool.map(one, range(N), chunksize=4))
+        rows = list(pool.map(trial, range(count), chunksize=4))
     return json.dumps(rows, separators=(",", ":")).encode()
 
 
-if __name__ == "__main__":
+def regenerate(archive=ARCHIVE, trial=one, count=N):
     if not __debug__:
         raise RuntimeError("Use assertions")
     if "--generate" in sys.argv:
-        raw = generate()
-        if not ARCHIVE.exists():
-            ARCHIVE.write_bytes(gzip.compress(raw, mtime=0))
-        assert gzip.decompress(ARCHIVE.read_bytes()) == raw
+        raw = generate(trial, count)
+        if not archive.exists():
+            archive.write_bytes(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(archive.read_bytes()) == raw
         print(sha256(raw).hexdigest())
+
+
+if __name__ == "__main__":
+    regenerate()

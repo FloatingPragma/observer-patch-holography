@@ -204,6 +204,7 @@ def evaluate():
     free_work = comparison["energy"]
     arrival_order = comparison["flight"]
     delayed = comparison["memory"]["totals"]
+    free_choice = comparison["late"]
     clock_work = comparison["clock"]
     moving = free_work["counts"]
     arms = after["audit"]["pooled"]
@@ -575,6 +576,16 @@ def evaluate():
                 "Three symbols and shared randomness reproduce all eight tag probabilities."
             ),
             source="model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
+        ),
+        "free_question": dict(
+            status="pass" if free_choice["checks"]["passes"] else "fail",
+            detail=(
+                f"Receiver 1 answers {free_choice['totals']['correct']:,} of "
+                f"{free_choice['totals']['trials']:,} questions using the final setting and tag. "
+                "All paths count. Every upper-plane route admits a three-symbol "
+                "classical explanation for this tag with shared randomness."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/LATE.md",
         ),
         "first_light": dict(
             status="pass",

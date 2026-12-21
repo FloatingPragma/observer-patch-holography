@@ -31,7 +31,9 @@ move at equal total work. [Receiver 5](calorimeter/ARRIVAL.md)
 recovers the order on 146 of 192 releases even with equal probabilities
 for every earlier free answer. Under [two delayed questions](calorimeter/MEMORY.md),
 one bit retained before the question falls short on its own. Three
-classical symbols with shared randomness suffice.
+classical symbols with shared randomness suffice. When Duet also
+[chooses the final setting](calorimeter/LATE.md), receiver 1 gets
+2,433 of 3,072 right using that setting and its own answer alone.
 
 [One free pulse](writer/README.md) selects paths for a guided work
 test between any two homes. In [154 histories](writer/SURVEY.md) probe

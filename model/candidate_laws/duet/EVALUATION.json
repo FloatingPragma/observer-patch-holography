@@ -243,6 +243,13 @@
    "detail": "Receiver 5 gets 1,609 of 2,048 questions right. A single bit fixed before the question with no other input falls short. Three symbols and shared randomness reproduce all eight tag probabilities.",
    "source": "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md"
   },
+  "free_question": {
+   "title": "A question chosen at the free encounter",
+   "why": "Does information survive free motion with no filtering of routes and no control of the last detector setting?",
+   "status": "pass",
+   "detail": "Receiver 1 answers 2,433 of 3,072 questions using the final setting and tag. All paths count. Every upper-plane route admits a three-symbol classical explanation for this tag with shared randomness.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/LATE.md"
+  },
   "first_light": {
    "title": "Locating a cancellation by its first payments",
    "why": "How many listeners can locate a hidden source and forecast the other listeners’ records?",
@@ -1528,6 +1535,7 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/settled/BLIND.md",
+      "model/candidate_laws/duet/openwave/calorimeter/LATE.md",
       "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
       "model/candidate_laws/duet/openwave/row_04/README.md",
@@ -1667,6 +1675,7 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/calorimeter/README.md",
+      "model/candidate_laws/duet/openwave/calorimeter/LATE.md",
       "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
       "model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
       "model/candidate_laws/duet/openwave/settled/PRICE.md",

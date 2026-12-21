@@ -55,15 +55,15 @@ def locations():
     return sites, faces, mesh.port.tolist()
 
 
-def observe(rows):
+def observe(rows, *, start=1, receiver=5, predictor=predict):
     # Start immediately after release. Take the terminal tag only after
     # forecasting both probabilities.
     sites, faces, ports = locations()
-    current = 1
+    current = start
     word = []
     ticks = Counter()
     transfers = waits = 0
-    for l, row in enumerate(rows):
+    for index, row in enumerate(rows):
         kind, k, bit, mask, outcome = row[:5]
         homes = (faces if kind == 1 else sites)[k]
         answer = flight.OUT[outcome]
@@ -82,13 +82,14 @@ def observe(rows):
         s = (2 * bit - 1) * (1 if current == a else -1)
         word.append((ports[k], s))
         if answer == "strict":
-            assert homes == (1, 5) and current == 1 and l == len(rows) - 1
-            p, q = predict(word)
+            assert homes == (start, receiver) and current == start
+            assert index == len(rows) - 1
+            p, q = predictor(word)
             y = int(row[8] == 4)
             return (
                 p,
                 q,
-                predict(word[-1:])[0],
+                predictor(word[-1:])[0],
                 y,
                 word,
                 dict(
@@ -96,8 +97,7 @@ def observe(rows):
                     waits=waits,
                     departures=transfers,
                     turns=len(word),
-                    tick_1=ticks[1],
-                    tick_5=ticks[5],
+                    **{f"tick_{start}": ticks[start], f"tick_{receiver}": ticks[receiver]},
                 ),
             )
         if len(row) > 5:
