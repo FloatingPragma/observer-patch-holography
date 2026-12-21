@@ -38,6 +38,20 @@ Use the blank calibration on the upper hand sector. Invert all 160 counts with s
 
 Every menu inversion gave one compatible value, and all 160 match the independent ledger audit. Removing the menu leaves 159 unique integer answers. Home 13 in the strong setting permits 15, 16 or 17. The chosen value of 16 uses the menu. The two sets of four addresses drawn for the extra preparations were 1, 3, 15, 16 and 3, 6, 9, 13 respectively.
 
+### How much work do the clocks see?
+
+On a settled single-load sphere, let $Q$ count the reserve above the floor plus the squared edge work in halves. Each edge contributes once at each end. The [ready probability](FIELD.md#1--substrate) on the upper hand gives an exact sum rule for the twenty homes,
+
+$$
+Q=\sum_i(a_i+w_i)=-64\sum_i\log(p_i/p_{\rm blank}).
+$$
+
+This is a secondary analysis. The [reader](weigh.py) takes only the answer masks, the address book and the supplied upper blank calibration. At each home it keeps **every** nonnegative integer for which both binomial tails reach $0.01/320$. It adds the endpoints of those ranges. The same simultaneous 99% coverage as in the clock survey applies. No menu or opening prices enter this inversion.
+
+The [results](weight.json) give exactly four halves in the first seven preparations. The strong preparation allows 18 through 20. The independent ledger gives four and nineteen respectively. The integer assumption matters. Direct substitution of the observed proportions, before imposing it, gives totals from 3.40 to 4.99 in the first seven.
+
+Each release also holds one half in the occupied memory at the moment of this survey. The first seven intervals exclude the total of five that would include it. The strong interval permits both nineteen and twenty. The price rule omits the occupied memory algebraically. Debiting a half lowers the sum by one and depositing it restores the sum at any receiver. The [gate check](test_weight.py) covers every possible receiver. This is a measurement of stored work. It also exposes a missing contribution if that reading is used as the source for gravity.
+
 ### Predicting the capture
 
 The [36,864 flights](results.json) involved 117,063 ordinary return payments and 8,675 waits on those payments. Compare the log probability assigned to each observed home. The table gives the sum of log probabilities relative to the forecast with the true combined local prices. A higher number is better. The first column holds out all destinations but uses the complete clock survey. It includes all splits.
@@ -80,6 +94,7 @@ The survey compares marks per supplied question. The field relation uses a finit
 ~~~sh
 python -B -m model.candidate_laws.duet_rate.execute
 python -B -m model.candidate_laws.duet_rate.forecast
+python -B -m model.candidate_laws.duet_rate.weigh
 python -B -m model.candidate_laws.duet_rate.local
 python -B -m model.candidate_laws.duet_rate.measure
 python -B -W error -m pytest -q -o consider_namespace_packages=true model/candidate_laws/duet_paid model/candidate_laws/duet_rate
