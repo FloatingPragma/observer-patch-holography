@@ -2,7 +2,19 @@
 
 
 def checks():
-    from . import bounds, calibrate, draw, echo, fixed, prepare, rim, stationary, weigh
+    from . import (
+        bounds,
+        calibrate,
+        draw,
+        echo,
+        fixed,
+        landmarks,
+        prepare,
+        profile,
+        rim,
+        stationary,
+        weigh,
+    )
 
     if not __debug__:
         raise RuntimeError("Enable assertions")
@@ -18,6 +30,8 @@ def checks():
         > b["readings"]["internal"]["entropy_slope"]
     )
     walls = rim.verify()
+    visits = landmarks.verify()
+    work = profile.verify()
     predicted = echo.verify()
     certified = bounds.verify()
     fresh = draw.verify()
@@ -62,5 +76,13 @@ def checks():
         "energy_boundary": checked(
             "RIM",
             f"On {len(walls['regions'])} separating regions the complete later crossing measurements agree despite a unit of extra work inside. Local receipt histories and signed readings away from the boundary can still distinguish the preparations.",
+        ),
+        "energy_landmarks": checked(
+            "LANDMARKS",
+            f"Across {2 * visits['reports_per_block']:,} returns to home 5, switching the detector from 19 to 17 lowers the observed visit fraction by {visits['switched_drop']:.3f}. Counting waits or using prices predicts the same two corrected frequencies.",
+        ),
+        "energy_profile": checked(
+            "PROFILE",
+            f"Neutral visits predict all {len(work['equal_route_contrasts'])} electric work contrasts averaged over six antipodal routes. The direct 0–1 probe gives {work['direct_01_contrast']} where the circulation-free prediction gives {work['direct_01_irrotational']}.",
         ),
     }

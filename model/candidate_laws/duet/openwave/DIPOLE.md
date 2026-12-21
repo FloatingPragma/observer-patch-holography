@@ -1,5 +1,9 @@
 # Does a moving source leave a potential?
 
+A second detector now reads the [same profile from visits](energy_clock/PROFILE.md)
+on one free history with three spare halves. It uses no timed durations.
+The direct 0–1 cancellation tests the need to account for circulation.
+
 ## Prediction fixed before reading the probe
 
 Use the six shortest sequences of transfers from 0 to its opposite
