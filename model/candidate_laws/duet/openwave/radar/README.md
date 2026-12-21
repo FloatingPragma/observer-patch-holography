@@ -1,5 +1,12 @@
 # What can a sender learn from a return?
 
+**[Two neutral repairs calibrate a moving sign](RELATIVE.md).**
+Release it from 5 with the same launch prices and hands. Reversing
+a distant writer leaves the first transfer probability unchanged.
+Two subsequent paths give a relative response of +1 or −1 without
+inputting the price slope. A single circuit predicts half the log
+contrast of two circuits.
+
 **Two [next-answer probabilities](BILL.md) identify the signed
 work of an approved move.** Five such comparisons predict whether
 observer 15 receives three units or zero from two circuits with
@@ -119,7 +126,9 @@ python -B -m model.candidate_laws.duet.openwave.radar.front
 python -B -m model.candidate_laws.duet.openwave.radar.offset
 python -B -m model.candidate_laws.duet.openwave.radar.bill
 python -B -m model.candidate_laws.duet.openwave.radar.bill_archive
+python -B -m model.candidate_laws.duet.openwave.radar.relative
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Relative.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Bill.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Transit.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Memory.lean
