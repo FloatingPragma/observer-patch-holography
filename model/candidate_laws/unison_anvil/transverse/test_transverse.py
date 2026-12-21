@@ -13,7 +13,20 @@ from ...unison_counterflow.node import obs, Band
 from ...unison_loom.circuit_work.release import compare
 from ...unison_return_field.replay import two
 from ..corner import fit
-from . import audit, law, metric, rank, read, scale
+from . import ambiguity, audit, law, metric, rank, read, scale
+
+
+def test_equal_recoil_does_not_identify_a_source():
+    cases = []
+    for i in [0, 3]:
+        readings = [([i + 1, 21], 1030087, 501124), ([i + 2, 19], -438513, 501124)]
+        cases.append(dict(source=[i, 20], readings=readings))
+    lo, hi = ambiguity.squared(cases[0]["readings"])
+    assert lo < Fraction(3, 16) < hi
+    c = ambiguity.crossed(cases, Fraction(3, 16))
+    assert c["crossed"] == c["witness"] == c["different_source_homes"] == 2
+    # Pairwise overlap along a chain cannot justify one common value.
+    assert ambiguity.cover([(4, 5), (1, 2), (2, 4)]) == [[2, 2, [1, 2]], [4, 5, [0]]]
 
 
 def test_missing_or_duplicated_turn_invalidates_a_booking():

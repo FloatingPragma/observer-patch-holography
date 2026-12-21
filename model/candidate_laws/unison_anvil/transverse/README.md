@@ -102,6 +102,25 @@ guide interval. There is no such clock check on the other
 agree on signed impulse and work, including 2,270 nonzero
 impulses. These are overlapping comparisons.
 
+### Do matching weights identify the same turn?
+
+No. In a separate [check](ambiguity.py), take only the
+580 resolved turns. Without the hand labels, two weights
+suffice to meet every individual interval and one cannot.
+The common intervals for the two groups are 0.4330119
+to 0.4330138 and 0.4999988 to 0.5000008, rounded out.
+Restoring the labels gives all 277 Spindle readings in
+the first group and all 303 Loom readings in the second.
+These are two preparations of an instrument.
+
+Now deliberately pair a report from one turn with a
+report from a different turn in the same release. Keep
+distinct receiving homes and unequal impulse magnitudes
+in recorded counts. Of 84,677 crossed pairs, 82 admit
+common work. All 82 also admit the correct hand's weight
+and unit reserve, despite coming from different source
+homes. The route evidence matters for attribution.
+
 ## 2b · Emergent consensus universe
 
 ### How many response directions are needed?
@@ -155,6 +174,7 @@ python -B -W error -m "$module.law" "$output" "$ldc"
 python -B -W error -m "$module.release" "$output" "$ldc"
 python -B -W error -m "$module.report" "$corner_old" "$output" "$output/events.json"
 python -B -W error -m "$module.audit" "$output/events.json" "$output/results.json"
+python -B -W error -m "$module.ambiguity" "$output/events.json"
 python -B -W error -m "$module.rank" "$output" "$output/routes.json"
 python -B -W error -m "$module.metric" "$output/routes.json" "$output/metric.json"
 ```

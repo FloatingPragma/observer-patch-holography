@@ -165,6 +165,19 @@ intervals witnesses one simultaneous solution at half
 a count. That check uses the known preparation only
 after the inverse measurement.
 
+As an additional check, bound m² directly with rational
+endpoints. Where V > y₀ > 0, m² increases with p and
+decreases with y₀ and W. Evaluate the two extreme corners
+of each pair's measurement box with common work. To find
+the fewest weights meeting these intervals, take the
+smallest right endpoint and remove all intervals that
+contain it. Repeat. Any solution must meet the interval
+with that endpoint. Moving its chosen point right to the
+endpoint loses no interval still under consideration.
+This proves the count by induction. It concerns individual
+weight intervals. It does not impose a common reserve
+or identify the route of any charge.
+
 ## 2b · Emergent consensus universe
 
 ### Which sense of three dimensions survives?
