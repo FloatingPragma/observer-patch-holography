@@ -647,6 +647,19 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_relative_charge():
+    from .openwave.radar import relative
+
+    double, vacancy = relative.verify()
+    assert 1.648 < double["D"] < 1.649
+    assert abs(double["D"] * vacancy["D"] - 1) < 1e-12
+    for row in (double, vacancy):
+        assert abs(row["estimated"] - row["sign"]) < 1e-12
+        assert abs(row["one_lap"]["D"] ** 2 - row["D"]) < 1e-12
+        assert row["mixture"]["alternative"] > 1.0029
+        assert row["sample"]["lower"] > 0.5 or row["sample"]["upper"] < -0.5
+
+
 def test_radar_odd_bill():
     from .openwave.radar import bill, bill_archive
 

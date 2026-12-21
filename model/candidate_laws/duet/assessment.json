@@ -909,6 +909,18 @@
   "bill_resolution": {
    "title": "Test the next reply on existing samples",
    "why": "Can finite records decide the same odd integer as the exact probabilities?"
+  },
+  "relative_charge": {
+   "title": "Compare a moving probe to a neutral correction",
+   "why": "Do two neutral clock increments calibrate both probe signs without supplying the price slope?"
+  },
+  "sealed_release": {
+   "title": "Test movement at matched initial rates",
+   "why": "Which directional change after reversing the writer survives an accepted hold control?"
+  },
+  "relative_mixture": {
+   "title": "A unit response or unresolved fractions",
+   "why": "Can half and three-half responses mimic both signed ratios and absolute receiver readings?"
   }
  },
  "groups": [
@@ -1318,16 +1330,17 @@
       "model/candidate_laws/duet/openwave/flight/RESIDUE.md",
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
       "model/candidate_laws/duet/openwave/radar/BILL.md",
-      "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md"
+      "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md",
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. The price rule is supplied and electric identity remains open.",
+     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights. The price rule is supplied and electric identity remains open.",
      "row_review": {
-      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work.",
+      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights.",
       "limit": "The price rule is supplied and electric identity remains open.",
-      "source": "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
+      "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1734,16 +1747,17 @@
       "model/candidate_laws/duet/openwave/flight/RETRY.md",
       "model/candidate_laws/duet/openwave/flight/LOCAL.md",
       "model/candidate_laws/duet/openwave/flight/DECODE.md",
-      "model/candidate_laws/duet/openwave/flight/RACE.md"
+      "model/candidate_laws/duet/openwave/flight/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers.",
+      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases.",
       "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/flight/README.md",
+      "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2108,16 +2122,17 @@
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "model/candidate_laws/duet/openwave/radar/ADMISSION.md",
       "model/candidate_laws/duet/openwave/radar/BILL.md",
-      "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md"
+      "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md",
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs.",
+     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift. A test sign distinguishes 180 pairs of histories with matched passive readings. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy.",
+      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift.",
       "limit": "Physical range and independent strength remain open. A common inverse distance law fails on the tested homogeneous 3D charts.",
-      "source": "model/candidate_laws/duet/openwave/radar/BILL.md",
+      "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
       "expected_mark": "🚧",
       "assessed": true
      }

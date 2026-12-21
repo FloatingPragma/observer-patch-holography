@@ -7,7 +7,7 @@ def checks():
     from . import cone, endpoint, reciprocal
     from . import memory, one_tick, spending
     from . import admission, front, offset, through, transit
-    from . import bill, bill_archive
+    from . import bill, bill_archive, relative
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -36,6 +36,7 @@ def checks():
     calibrated = bill.verify()
     pair = calibrated["cases"][0]["clock"]
     archive = bill_archive.verify()
+    double, vacancy = relative.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -71,6 +72,18 @@ def checks():
         )
 
     return {
+        "relative_mixture": checked(
+            "RELATIVE",
+            f"The two absolute receiver products agree across one and two laps. Equal effective half and three-half responses match both directional ratios but give a product ratio of {double['mixture']['alternative']:.7f} instead of one.",
+        ),
+        "relative_charge": checked(
+            "RELATIVE",
+            f"Two neutral payments calibrate the signed response without supplying a price slope. The two path ratios {double['D']:.6f} and {vacancy['D']:.6f} give +1 and −1. The conditional samples exclude half responses on both releases.",
+        ),
+        "sealed_release": checked(
+            "RELATIVE",
+            f"Reversing the writer at 14 preserves all three first movement probabilities at 5. A single circuit gives the predicted ratio {double['one_lap']['D']:.6f}. Accepted holds on the second question match the onward contrast.",
+        ),
         "odd_bill": checked(
             "BILL",
             f"With a common signed bill the move and hold clock comparison misses it by at most {calibrated['width']:.6f} units, below one. The larger turn control crosses one. All 20 conditional samples identify the bill at simultaneous 99% coverage.",

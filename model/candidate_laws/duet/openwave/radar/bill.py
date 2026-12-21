@@ -114,7 +114,7 @@ def sharp(graph, beta, eta):
     ) / beta
 
 
-def sources(graph, orientation, sign):
+def sources(graph, orientation, sign, laps=(2, 2)):
     loads = np.ones(20, int)
     loads[[4, 14]] += orientation
     loads[[7, 13]] -= orientation
@@ -125,8 +125,8 @@ def sources(graph, orientation, sign):
     sim.check()
     sim.hands[:] = np.eye(5)[4]
     sim.hands[11] = law.OPENING
-    for path, other in zip(CIRCUITS, (7, 13), strict=True):
-        for _ in range(2):
+    for path, other, n in zip(CIRCUITS, (7, 13), laps, strict=True):
+        for _ in range(n):
             for h, j in pairwise(path):
                 bit = int((h > j) != (sim.load[h] == 0))
                 op = event(sim, sorted((h, j)), bit)
