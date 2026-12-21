@@ -59,6 +59,7 @@ from model.candidate_laws.duet.openwave import (
     quiet_wave,
     real_transfer,
     refund_probe,
+    relay_depth,
     release_clock,
     release_link,
     release_sample,
@@ -395,6 +396,37 @@ def test_late_choice_keeps_every_miss_and_tracks_payment():
             assert abs(gap["observed"] - gap["predicted"]) < gap["radius99"]
             assert (gap["one_sided_exact"] < 0.001) == (name == "aligned")
     assert release["clock_gap"]["one_sided_exact"] < 3e-8
+
+
+def test_count_returns_through_payment():
+    data = relay_depth.verify()
+    arms = data["arms"]
+    assert arms["two"]["shape"] > 0 > arms["one"]["shape"]
+    assert arms["two"]["score"] > 9 / 16 > arms["one"]["score"]
+    assert arms["two"]["e_value"] > 20 > arms["one"]["e_value"]
+    two, one = (data["prediction"][m] for m in ("two", "one"))
+    assert abs(two["stable"] - one["stable"]) < 0.0005
+    assert abs(two["ticks"] - one["ticks"]) < 0.005
+    assert two["zero"] + 0.08 < one["zero"]
+    for m, probabilities in data["prediction"].items():
+        score = 1.5 * probabilities["one"] + 0.5 * probabilities["many"]
+        assert (score > 9 / 16) == (m == "two")
+    # Failed contacts and out-of-order records must not create stable returns.
+    def mark(n, tick, answer, outcome, amount=0):
+        return ["face", 8, 0, [18], [n], [tick], [answer], outcome, [amount]]
+
+    records = [
+        mark(1, 1, "ready", "stable"),
+        mark(2, 1, "wait", "waiting"),
+        mark(3, 2, "ready", "waiting"),
+        mark(4, 3, "ready", "stable"),
+        mark(5, 4, "ready", "released", 2),
+    ]
+    assert relay_depth.listen(records[::-1]) == (1, 3)
+    with pytest.raises(AssertionError):
+        relay_depth.listen(records[:-1])
+    with pytest.raises(AssertionError):
+        relay_depth.listen(records[1:])
 
 
 def test_coherent_triplet_beats_both_lower_rank_bounds():

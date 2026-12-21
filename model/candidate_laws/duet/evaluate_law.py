@@ -90,6 +90,7 @@ from .openwave import (
     real_transfer,
     recoil,
     refund_probe,
+    relay_depth,
     release,
     release_clock,
     release_link,
@@ -186,6 +187,7 @@ def evaluate():
     forecast = arrival_forecast.verify()
     transfer = coherent_transfer.verify()
     choice = delayed_choice.verify()
+    depth = relay_depth.verify()["arms"]
     remote = distant_clock.verify()
     identity = electric_identity.verify()
     phase_from_clock = clock_phase.verify()
@@ -384,6 +386,17 @@ def evaluate():
                 f"{choice['control']['score']:.4f}."
             ),
             source="model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+        ),
+        "relay_depth": dict(
+            status="pass",
+            detail=(
+                "At 18 a count of stable returns before payment distinguishes two "
+                "pending releases from a single persistent rate. The two-stage "
+                f"score is {depth['two']['score']:.4f} against a bound of 0.5625. "
+                f"The slower single stage gives {depth['one']['score']:.4f}. "
+                "The addresses and their relative frequencies are supplied."
+            ),
+            source="model/candidate_laws/duet/openwave/RELAY_DEPTH.md",
         ),
         "distant_clock": dict(
             status="pass",

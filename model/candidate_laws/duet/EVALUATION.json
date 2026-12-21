@@ -117,6 +117,13 @@
    "detail": "Over 8,192 launches with prescribed contacts, the aligned score is 0.9530 against a classical limit of 0.8660 for trusted inputs. Dephasing gives 0.7323.",
    "source": "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
   },
+  "relay_depth": {
+   "title": "Counting releases using one receiver",
+   "why": "Can a slower local wait reproduce the distribution of returns before payment?",
+   "status": "pass",
+   "detail": "At 18 a count of stable returns before payment distinguishes two pending releases from a single persistent rate. The two-stage score is 0.6299 against a bound of 0.5625. The slower single stage gives 0.5049. The addresses and their relative frequencies are supplied.",
+   "source": "model/candidate_laws/duet/openwave/RELAY_DEPTH.md"
+  },
   "distant_clock": {
    "title": "Two answers at a distant clock",
    "why": "Do the correlations of a listener’s own marks resolve a change outside its direct contacts?",
@@ -2103,6 +2110,7 @@
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
       "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
       "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/RELAY_DEPTH.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
      ],
