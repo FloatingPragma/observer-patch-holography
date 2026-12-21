@@ -1,11 +1,17 @@
 # Duet particle and field tests
 
-**A surviving load can carry a readable phase.** At the usual reserve,
+**A surviving load can start a clock.** At the usual reserve,
 opposite signs cancel until only the opening excess remains. With one
 excess, [two groups of receivers](row_04/MOBILE.md) identify its hand
 from their own clock records. In a separate [phase comparison](TRANSPORT_CLOCK.md)
 an extra ready tick at either of two earlier holders changes the phase
-read at the third. Its relation to rest energy and momentum remains open.
+read at the third.
+
+A [balanced pair at lower reserve](CYCLE.md) gives a stronger test.
+One transfer starts an oscillation from a single sharp level. The
+receiver reads a damped beat. A [separate energy comparison](PAIR_ENERGY.md)
+predicts its rate in the declared units, yet a stationary hand gives
+the same curve. Identifying the beat with rest mass remains open.
 
 [OW-04](row_04/README.md) also covers a balanced pair at low reserve
 and a distinct pulse of reserve. A [free vacancy test](RELEASE.md)
@@ -36,7 +42,10 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
-| [Carried phase](TRANSPORT_CLOCK.md) · 02, 03, 30 | Opposite phases of the same sign alter a later answer at 6. A hold erases that contrast. | The matched histories use a prepared superposition. Independent rest energy and wavelength are missing. |
+| [Full cycles](CYCLE.md) · 03, 30 | The next detector probability oscillates with age. Erasing coherence removes the oscillation. | A fixed hand gives the same conditional curve. Long intervals are rare. |
+| [Energy of a pair](PAIR_ENERGY.md) · 02, 03, 08 | Two receivers can spend the release. The price slope comes from a separate neutral hand. | The measured work needs an independent inertia comparison. |
+| [Sharp input](SELF_START.md) · 03 | An accepted comparison starts the beat without an initial superposition. | An intervening turn changes the reading at fixed age and price. |
+| [Carried phase](TRANSPORT_CLOCK.md) · 02, 03, 30 | Opposite phases of the same sign alter a later answer at 6. A hold removes that contrast. | The quadrature test uses a prepared superposition. Independent rest energy and wavelength are missing. |
 | [Free motion](row_04/MOBILE.md) · 04 | Two panels distinguish the travelling labels, and both detect erasure. | A classical two-valued mark fits this reading alone. |
 | [Fixed reserve](row_04/CONFINED.md) · 04, 08 | At the same total price and zero net sign, close signs cancel and far ones persist. | The surviving pair stays confined within one step of each origin. |
 | [After cancellation](row_04/SURVIVOR.md) · 04, 08 | The excess moves 40 more times in the shared record. | Quiet encounters leave identical labels ambiguous. |

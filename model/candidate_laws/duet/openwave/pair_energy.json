@@ -1,0 +1,238 @@
+{
+  "pair_release": 2.0,
+  "release_per_sign": 1.0,
+  "inverse_price": 0.0625,
+  "predicted_angle": 0.0625,
+  "rival_strict_reserve2": {
+    "unequal_costs_half_and_three_halves": [
+      7,
+      9
+    ],
+    "doubled_costs": [
+      10,
+      10
+    ]
+  },
+  "equal_price_sender_levels": [
+    4,
+    0
+  ],
+  "ledger": [
+    {
+      "sign_at_0": 1,
+      "before": [
+        7,
+        7
+      ],
+      "quiet": {
+        "after": [
+          7,
+          7
+        ],
+        "seam": 0,
+        "received_halves": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "after": [
+          6,
+          6
+        ],
+        "seam": -1,
+        "received_halves": [
+          0,
+          0
+        ],
+        "return_refund": 1.0
+      },
+      "strict": {
+        "after": [
+          8,
+          8
+        ],
+        "seam": -1,
+        "received_halves": [
+          2,
+          2
+        ]
+      },
+      "seam_cost": 1.0,
+      "reserve_gain": 1.0,
+      "release_by_origin_0_6": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "sign_at_0": -1,
+      "before": [
+        7,
+        7
+      ],
+      "quiet": {
+        "after": [
+          7,
+          7
+        ],
+        "seam": 0,
+        "received_halves": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "after": [
+          6,
+          6
+        ],
+        "seam": 1,
+        "received_halves": [
+          0,
+          0
+        ],
+        "return_refund": 1.0
+      },
+      "strict": {
+        "after": [
+          8,
+          8
+        ],
+        "seam": 1,
+        "received_halves": [
+          2,
+          2
+        ]
+      },
+      "seam_cost": 1.0,
+      "reserve_gain": 1.0,
+      "release_by_origin_0_6": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "sign_at_0": 1,
+      "before": [
+        7,
+        9
+      ],
+      "quiet": {
+        "after": [
+          7,
+          9
+        ],
+        "seam": 0,
+        "received_halves": []
+      },
+      "odd": {
+        "after": [
+          8,
+          6
+        ],
+        "seam": -1,
+        "received_halves": [],
+        "return_refund": 1.0
+      },
+      "strict": {
+        "after": [
+          10,
+          8
+        ],
+        "seam": -1,
+        "received_halves": []
+      },
+      "seam_cost": 1.0,
+      "reserve_gain": 1.0,
+      "release_by_origin_0_6": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "sign_at_0": -1,
+      "before": [
+        7,
+        9
+      ],
+      "quiet": {
+        "after": [
+          7,
+          9
+        ],
+        "seam": 0,
+        "received_halves": []
+      },
+      "odd": {
+        "after": [
+          8,
+          6
+        ],
+        "seam": 1,
+        "received_halves": [],
+        "return_refund": 1.0
+      },
+      "strict": {
+        "after": [
+          10,
+          8
+        ],
+        "seam": 1,
+        "received_halves": []
+      },
+      "seam_cost": 1.0,
+      "reserve_gain": 1.0,
+      "release_by_origin_0_6": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "neutral": [
+    {
+      "level": 0,
+      "ready_0_6_both": [
+        [
+          0.8290291181804004,
+          0.7788007830714049,
+          0.645648526427892
+        ],
+        [
+          0.8035225736890608,
+          0.8035225736890611,
+          0.6456485264278924
+        ],
+        [
+          0.7788007830714049,
+          0.8290291181804004,
+          0.645648526427892
+        ]
+      ],
+      "log_ready_ratio": 0.06250000000000011,
+      "log_odds_ratio": 0.3200704692897568
+    },
+    {
+      "level": 4,
+      "ready_0_6_both": [
+        [
+          0.9764098272813143,
+          0.9172521464075163,
+          0.8956140098471778
+        ],
+        [
+          0.9463688550703572,
+          0.9463688550703565,
+          0.8956140098471781
+        ],
+        [
+          0.9172521464075163,
+          0.9764098272813143,
+          0.8956140098471778
+        ]
+      ],
+      "log_ready_ratio": 0.06250000000000011,
+      "log_odds_ratio": 1.3174678603777854
+    }
+  ]
+}

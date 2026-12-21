@@ -1,0 +1,3256 @@
+{
+  "cases": [
+    {
+      "sign": 1,
+      "direct": [
+        {
+          "word": "",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 1,
+          "native": {
+            "weight": 0.11000450541637063,
+            "ready": 0.31467008599348956,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31717458874542276,
+          "erased_detector_weight": 0.11000450541637062,
+          "probability_per_release": 3.258593018395429e-05,
+          "ready_score_per_release": 1.0253817453162743e-05,
+          "erased_probability_per_release": 3.258593018395428e-05,
+          "erased_ready_score_per_release": 1.0335429004982758e-05,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146700859934895,
+          "inferred_phase_magnitude": 0.06250000000048402
+        },
+        {
+          "word": "R",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.021592992390498042,
+            "ready": 0.31468910955168655,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31724672297082457,
+          "erased_detector_weight": 0.021592992390498035,
+          "probability_per_release": 1.8523635584776118e-07,
+          "ready_score_per_release": 5.8291863878331314e-08,
+          "erased_probability_per_release": 1.8523635584776113e-07,
+          "erased_ready_score_per_release": 5.8765626867759756e-08,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.31468910955168666,
+          "inferred_phase_magnitude": 0.12499999999970741
+        },
+        {
+          "word": "RR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 3,
+          "native": {
+            "weight": 0.004239639492197349,
+            "ready": 0.31472199973893566,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3173228187275057,
+          "erased_detector_weight": 0.004239639492197348,
+          "probability_per_release": 1.4113699648653557e-09,
+          "ready_score_per_release": 4.441891777138961e-10,
+          "erased_probability_per_release": 1.4113699648653555e-09,
+          "erased_ready_score_per_release": 4.478598955184152e-10,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.31472199973893566,
+          "inferred_phase_magnitude": 0.1875000000000516
+        },
+        {
+          "word": "RRRR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 5,
+          "native": {
+            "weight": 0.000163578968150107,
+            "ready": 0.31483318384974457,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3174875947865513,
+          "erased_detector_weight": 0.0001635789681501069,
+          "probability_per_release": 8.200427568376166e-14,
+          "ready_score_per_release": 2.5817667202810873e-14,
+          "erased_probability_per_release": 8.200427568376161e-14,
+          "erased_ready_score_per_release": 2.6035340249050748e-14,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.31483318384974457,
+          "inferred_phase_magnitude": 0.3124999999999988
+        },
+        {
+          "word": "W",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 1,
+          "native": {
+            "weight": 0.048897773497748036,
+            "ready": 0.31466915385295585,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.317142734661509,
+          "erased_detector_weight": 0.048897773497748036,
+          "probability_per_release": 4.194715215005532e-07,
+          "ready_score_per_release": 1.3199474873599105e-07,
+          "erased_probability_per_release": 4.194715215005532e-07,
+          "erased_ready_score_per_release": 1.330323454413094e-07,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146691538529558,
+          "inferred_phase_magnitude": 0.06250000000022628
+        },
+        {
+          "word": "RW",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.009597126244479105,
+            "ready": 0.3146867788550274,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31721310680625653,
+          "erased_detector_weight": 0.009597126244479103,
+          "probability_per_release": 3.1948696947953503e-09,
+          "ready_score_per_release": 1.0053832531166932e-09,
+          "erased_probability_per_release": 3.19486969479535e-09,
+          "erased_ready_score_per_release": 1.0134545417271895e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146867788550274,
+          "inferred_phase_magnitude": 0.1250000000000262
+        },
+        {
+          "word": "WR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.009597126244479106,
+            "ready": 0.3146867788550274,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31721310680625653,
+          "erased_detector_weight": 0.009597126244479103,
+          "probability_per_release": 3.1948696947953507e-09,
+          "ready_score_per_release": 1.0053832531166934e-09,
+          "erased_probability_per_release": 3.19486969479535e-09,
+          "erased_ready_score_per_release": 1.0134545417271895e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146867788550274,
+          "inferred_phase_magnitude": 0.1250000000000262
+        },
+        {
+          "word": "T",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.012103994987138933,
+            "ready": 0.3148507151061432,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "odd",
+                "port": 1,
+                "angle": 0.5235987755982988
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3172495302832029,
+          "erased_detector_weight": 0.012103994987138938,
+          "probability_per_release": 1.0383460902824274e-07,
+          "ready_score_per_release": 3.269240090530902e-08,
+          "erased_probability_per_release": 1.0383460902824279e-07,
+          "erased_ready_score_per_release": 3.2941480941350044e-08,
+          "mixing_probability_given_first_setting": 0.10955014649446934
+        }
+      ],
+      "same_price": [
+        {
+          "word": "F",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165287,
+          "mixed_ready": 0.3062476838793565,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.011731594211470128,
+            "ready": 0.3050071435052618,
+            "calibration": [
+              0.3049827687110593,
+              0.32465246735834974
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                39,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 38,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "reserve",
+                "index": 1,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    39,
+                    37
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "transferred"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    39,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.307486067432033,
+          "erased_detector_weight": 0.011731594211470128,
+          "probability_per_release": 1.5483069839850825e-08,
+          "ready_score_per_release": 4.722446904545372e-09,
+          "erased_probability_per_release": 1.5483069839850825e-08,
+          "erased_ready_score_per_release": 4.760828256831247e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.30500714350526187,
+          "inferred_phase_magnitude": 0.12499999999989085
+        },
+        {
+          "word": "R",
+          "holder": 6,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                2
+              ],
+              "reserve2": [
+                37,
+                37
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165305,
+          "mixed_ready": 0.31596902890439527,
+          "sharp_calibration": [
+            0.314663961018459,
+            0.33495804292529496
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.02371526267726396,
+            "ready": 0.3099175040910498,
+            "calibration": [
+              0.3049827687110593,
+              0.32465246735834974
+            ],
+            "marks": [
+              [
+                37,
+                true
+              ],
+              [
+                37,
+                true
+              ]
+            ],
+            "receiver": 0,
+            "receiver_price2": 38,
+            "signed_load": 1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 20,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    1,
+                    2
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    -1
+                  ]
+                },
+                "after": {
+                  "load": [
+                    2,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.30748606743203294,
+          "erased_detector_weight": 0.02371526267726397,
+          "probability_per_release": 1.9358098565687145e-07,
+          "ready_score_per_release": 5.99941359142629e-08,
+          "erased_probability_per_release": 1.9358098565687153e-07,
+          "erased_ready_score_per_release": 5.95234560092482e-08,
+          "mixing_probability_given_first_setting": 0.10423998093233819,
+          "predicted_ready": 0.30991750409104984
+        }
+      ]
+    },
+    {
+      "sign": -1,
+      "direct": [
+        {
+          "word": "",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 1,
+          "native": {
+            "weight": 0.11000450541637065,
+            "ready": 0.31467008599348956,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3171745887454227,
+          "erased_detector_weight": 0.11000450541637068,
+          "probability_per_release": 3.25859301839543e-05,
+          "ready_score_per_release": 1.0253817453162745e-05,
+          "erased_probability_per_release": 3.2585930183954304e-05,
+          "erased_ready_score_per_release": 1.0335429004982763e-05,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146700859934895,
+          "inferred_phase_magnitude": 0.06250000000018895
+        },
+        {
+          "word": "R",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.021592992390498052,
+            "ready": 0.31468910955168655,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31724672297082435,
+          "erased_detector_weight": 0.02159299239049805,
+          "probability_per_release": 1.8523635584776126e-07,
+          "ready_score_per_release": 5.8291863878331334e-08,
+          "erased_probability_per_release": 1.8523635584776123e-07,
+          "erased_ready_score_per_release": 5.876562686775975e-08,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.31468910955168655,
+          "inferred_phase_magnitude": 0.12500000000007253
+        },
+        {
+          "word": "RR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 3,
+          "native": {
+            "weight": 0.004239639492197352,
+            "ready": 0.31472199973893566,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31732281872750556,
+          "erased_detector_weight": 0.004239639492197349,
+          "probability_per_release": 1.411369964865357e-09,
+          "ready_score_per_release": 4.441891777138965e-10,
+          "erased_probability_per_release": 1.4113699648653557e-09,
+          "erased_ready_score_per_release": 4.4785989551841517e-10,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3147219997389356,
+          "inferred_phase_magnitude": 0.18750000000006234
+        },
+        {
+          "word": "RRRR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 5,
+          "native": {
+            "weight": 0.00016357896815010715,
+            "ready": 0.31483318384974457,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31748759478655114,
+          "erased_detector_weight": 0.0001635789681501068,
+          "probability_per_release": 8.200427568376173e-14,
+          "ready_score_per_release": 2.5817667202810895e-14,
+          "erased_probability_per_release": 8.200427568376156e-14,
+          "erased_ready_score_per_release": 2.603534024905072e-14,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3148331838497445,
+          "inferred_phase_magnitude": 0.3125000000000714
+        },
+        {
+          "word": "W",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 1,
+          "native": {
+            "weight": 0.04889777349774807,
+            "ready": 0.31466915385295585,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3171427346615089,
+          "erased_detector_weight": 0.04889777349774805,
+          "probability_per_release": 4.194715215005535e-07,
+          "ready_score_per_release": 1.3199474873599113e-07,
+          "erased_probability_per_release": 4.194715215005533e-07,
+          "erased_ready_score_per_release": 1.330323454413094e-07,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146691538529558,
+          "inferred_phase_magnitude": 0.06250000000029204
+        },
+        {
+          "word": "RW",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.009597126244479105,
+            "ready": 0.31468677885502744,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31721310680625636,
+          "erased_detector_weight": 0.009597126244479106,
+          "probability_per_release": 3.1948696947953503e-09,
+          "ready_score_per_release": 1.0053832531166934e-09,
+          "erased_probability_per_release": 3.1948696947953507e-09,
+          "erased_ready_score_per_release": 1.0134545417271893e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146867788550273,
+          "inferred_phase_magnitude": 0.12500000000040198
+        },
+        {
+          "word": "WR",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.00959712624447911,
+            "ready": 0.3146867788550274,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                false
+              ],
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.3172131068062564,
+          "erased_detector_weight": 0.009597126244479101,
+          "probability_per_release": 3.194869694795352e-09,
+          "ready_score_per_release": 1.0053832531166938e-09,
+          "erased_probability_per_release": 3.194869694795349e-09,
+          "erased_ready_score_per_release": 1.013454541727189e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.3146867788550274,
+          "inferred_phase_magnitude": 0.12500000000005293
+        },
+        {
+          "word": "T",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.01210399498713894,
+            "ready": 0.31513117397248436,
+            "calibration": [
+              0.314663961018459,
+              0.33495804292529496
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                38,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 37,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 1,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "odd",
+                "port": 1,
+                "angle": -0.5235987755982988
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.31724953028320285,
+          "erased_detector_weight": 0.012103994987138938,
+          "probability_per_release": 1.038346090282428e-07,
+          "ready_score_per_release": 3.272152224204408e-08,
+          "erased_probability_per_release": 1.0383460902824279e-07,
+          "erased_ready_score_per_release": 3.294148094135004e-08,
+          "mixing_probability_given_first_setting": 0.10955014649446934
+        }
+      ],
+      "same_price": [
+        {
+          "word": "F",
+          "holder": 0,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": -0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165343,
+          "mixed_ready": 0.3062476838793564,
+          "sharp_calibration": [
+            0.3049827687110593,
+            0.32465246735834974
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.011731594211470131,
+            "ready": 0.3050071435052618,
+            "calibration": [
+              0.3049827687110593,
+              0.32465246735834974
+            ],
+            "marks": [
+              [
+                38,
+                true
+              ],
+              [
+                39,
+                true
+              ]
+            ],
+            "receiver": 6,
+            "receiver_price2": 38,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "reserve",
+                "index": 1,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    39,
+                    37
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "transferred"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 1,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    39,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": 0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.30748606743203294,
+          "erased_detector_weight": 0.011731594211470133,
+          "probability_per_release": 1.548306983985083e-08,
+          "ready_score_per_release": 4.7224469045453726e-09,
+          "erased_probability_per_release": 1.5483069839850832e-08,
+          "erased_ready_score_per_release": 4.760828256831248e-09,
+          "mixing_probability_given_first_setting": 0.10955014649446934,
+          "predicted_ready": 0.30500714350526187,
+          "inferred_phase_magnitude": 0.12499999999974393
+        },
+        {
+          "word": "R",
+          "holder": 6,
+          "mixing_receipt": {
+            "kind": "load",
+            "index": 22,
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                1
+              ],
+              "reserve2": [
+                38,
+                38
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                0
+              ],
+              "reserve2": [
+                37,
+                37
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "outcome": "odd",
+            "port": 0,
+            "angle": 0.5235987755982988
+          },
+          "calibrated_ground": 0.9356921938165305,
+          "mixed_ready": 0.31596902890439527,
+          "sharp_calibration": [
+            0.314663961018459,
+            0.33495804292529496
+          ],
+          "gap": 0.06250000000000011,
+          "postmix_ready_ticks": 2,
+          "native": {
+            "weight": 0.023715262677263968,
+            "ready": 0.3099840835766192,
+            "calibration": [
+              0.3049827687110593,
+              0.32465246735834974
+            ],
+            "marks": [
+              [
+                37,
+                true
+              ],
+              [
+                37,
+                true
+              ]
+            ],
+            "receiver": 0,
+            "receiver_price2": 38,
+            "signed_load": -1,
+            "receipts": [
+              {
+                "kind": "load",
+                "index": 20,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    37,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "waiting"
+              },
+              {
+                "kind": "load",
+                "index": 22,
+                "choice": 0,
+                "before": {
+                  "load": [
+                    1,
+                    0
+                  ],
+                  "reserve2": [
+                    37,
+                    37
+                  ],
+                  "electric": [
+                    1
+                  ]
+                },
+                "after": {
+                  "load": [
+                    0,
+                    1
+                  ],
+                  "reserve2": [
+                    38,
+                    38
+                  ],
+                  "electric": [
+                    0
+                  ]
+                },
+                "outcome": "odd",
+                "port": 0,
+                "angle": -0.5235987755982988
+              }
+            ]
+          },
+          "erased_ready": 0.307486067432033,
+          "erased_detector_weight": 0.023715262677263968,
+          "probability_per_release": 1.935809856568715e-07,
+          "ready_score_per_release": 6.000702443670398e-08,
+          "erased_probability_per_release": 1.935809856568715e-07,
+          "erased_ready_score_per_release": 5.95234560092482e-08,
+          "mixing_probability_given_first_setting": 0.10423998093233819,
+          "predicted_ready": 0.3099840835766192
+        }
+      ]
+    }
+  ]
+}

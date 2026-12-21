@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)
 
-At the standard reserve, opposite signs cancel until only the opening excess remains. A lone sign reaches every home and carries a readable label. A receiver can also resolve its prepared phase. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Particle and field tests](openwave/README.md).
+A signed load can move indefinitely and carry a readable label. A free transfer starts a damped beat from a single sharp level. A stationary hand reproduces the conditional beat. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock comparison](openwave/CYCLE.md) · [Particle and field tests](openwave/README.md).
 
 ## Checks on the executable and records
 
@@ -11,6 +11,10 @@ A passing check reproduces the result, including any null finding.
 | What is checked | Why OPH needs it | Result |
 | --- | --- | --- |
 | Declared inputs | Separate choices from predictions. | Pass. All declared inputs pass the provenance and forbidden-input checks. |
+| A full cycle on the receiver clock | Does the transfer start a beat, and can a stationary hand imitate it? | Pass. All 201 ages agree with the predicted phase step. A stationary hand gives the same conditional response. [Evidence](openwave/CYCLE.md) |
+| Conditional detector draws | Check the predicted contrast at five specified ages against phase erasure. | Pass. With 524,288 draws per age and arm, all ten counts agree within 1.52 standard errors. These are conditional draws. [Evidence](openwave/CYCLE.md) |
+| Energy released by a pair | Can two receivers spend the release and predict a frequency without a phase fit? | Pass. Cancellation releases 2 work units including the seam. The neutral log ready ratio is 0.0625. [Evidence](openwave/PAIR_ENERGY.md) |
+| A clock from a sharp input | Can the comparison itself generate detectable phase on the moving sign? | Pass. On both signs the fifth tick gives phase magnitude 0.3125. Another port turn changes the equal-age reading. [Evidence](openwave/SELF_START.md) |
 | Repeated identification | Can disjoint receivers read the same travelling hand after release? | Pass. Two panels recover D and T in releases with 59 and 89 moves. Both detect loss of D under the reset control. [Evidence](openwave/row_04/MOBILE.md) |
 | A balanced mobile pair | Can the same reserve support both persistence and disappearance? | Pass. At fixed reserve all 216 far configurations retain both signs. All close ones admit cancellation. [Evidence](openwave/row_04/CONFINED.md) |
 | One surviving sign | Follow a deviation after the observers see a pair cancel. | Pass. All 20 observers match 40 displacements after a recorded cancellation. A price-only predictor remains competitive. [Evidence](openwave/row_04/SURVIVOR.md) |
@@ -107,8 +111,8 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | Row | Criterion | Assessment | Expected |
 | --- | --- | --- | --- |
 | OW-01 | Charge quantization | **Open** A return resolves a relative link phase. Any common charge shift gives identical records. An electric unit and the exclusion of isolated fractional charges remain open. [Evidence](openwave/CURRENT.md) | 🚧 |
-| OW-02 | Electron rest energy (mass) | **Open** Reversing endpoint work and adding carried reserve leave the same transition frequency. The rest component, 511 keV calibration and a second quantitative prediction remain open. [Evidence](openwave/CLOCK_CONTROL.md) | 🚧 |
-| OW-03 | de Broglie clock (Zitterbewegung) | **Partial** A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal. The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open. [Evidence](openwave/TRANSPORT_CLOCK.md) | 🚧 |
+| OW-02 | Electron rest energy (mass) | **Open** A cancellation releases two model work units. Each endpoint can spend one more unit than after the matched transfer. The stationary clock control and the missing recoil and external energy calibrations leave the 511 keV prediction open. [Evidence](openwave/PAIR_ENERGY.md) | 🚧 |
+| OW-03 | de Broglie clock (Zitterbewegung) | **Partial** A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals. A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open. [Evidence](openwave/CYCLE.md) | ⚠️ |
 | OW-04 | Particle stability (Derrick escape) | **Demonstrated** One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph. [Evidence](openwave/row_04/README.md) | ⚠️ |
 | OW-05 | Magnetic moment μ (g ≈ 2, magnetostatics) | **Open** A charged contact adds a relative phase of −5/18 radians. A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open. [Evidence](openwave/ROTATION.md) | 🚧 |
 | OW-06 | Angular momentum J (spin ℏ/2) | **Open** Three calibrated polarization settings resolve a half-angle response for internal rotations. The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified. [Evidence](openwave/ROTATION.md) | 🚧 |
@@ -135,7 +139,7 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | OW-27 | Gravity: local metric phenomena | **Open** The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change. A universal lapse and a matched light deflection or delay remain open. [Evidence](openwave/GRAVITY.md) | 🚧 |
 | OW-28 | Cosmology: Λ / cosmic acceleration | **Open** The comparison uses separate releases with different openings. One late observer still needs a calibrated signal history and an unfitted prediction of acceleration. [Evidence](openwave/GRAVITY.md) | 🚧 |
 | OW-29 | EM waves (Maxwell) | **Open** The pulse has zero conditional mean loop increment and the settled edge reports freeze. A freely propagating transverse signal and speed calibration remain open. [Evidence](openwave/DISPERSION.md) | 🚧 |
-| OW-30 | Quantum wave equation (Klein-Gordon) | **Open** The same signed carrier transmits a phase through two exchanges. A ranged wavelength, independently calibrated momentum and massive dispersion remain open. [Evidence](openwave/TRANSPORT_CLOCK.md) | 🚧 |
+| OW-30 | Quantum wave equation (Klein-Gordon) | **Open** A moving sign carries phase. The measured beat also occurs at a fixed home. No independent wavelength, inertial mass or massive dispersion has been established. [Evidence](openwave/CYCLE.md) | 🚧 |
 | OW-31 | Orbital quantization (atomic structure) | **Open** A turn can change the lower block’s ready rate. A bound atomic preparation, calibrated energy levels and held transition predictions remain open. [Evidence](openwave/SECTORS.md) | 🚧 |
 
 `python -m model.candidate_laws.duet.evaluate_law --criterion ID` prints the requirement and the evidence of one row.

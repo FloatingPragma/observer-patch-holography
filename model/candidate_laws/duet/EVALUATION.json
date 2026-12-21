@@ -2,7 +2,7 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "duet",
  "title": "Duet",
- "summary": "At the standard reserve, opposite signs cancel until only the opening excess remains. A lone sign reaches every home and carries a readable label. A receiver can also resolve its prepared phase. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Particle and field tests](openwave/README.md).",
+ "summary": "A signed load can move indefinitely and carry a readable label. A free transfer starts a damped beat from a single sharp level. A stationary hand reproduces the conditional beat. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock comparison](openwave/CYCLE.md) · [Particle and field tests](openwave/README.md).",
  "parameters": {
   "beta": {
    "value": 0.0625,
@@ -46,6 +46,34 @@
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
+  },
+  "cycle": {
+   "title": "A full cycle on the receiver clock",
+   "why": "Does the transfer start a beat, and can a stationary hand imitate it?",
+   "status": "pass",
+   "detail": "All 201 ages agree with the predicted phase step. A stationary hand gives the same conditional response.",
+   "source": "model/candidate_laws/duet/openwave/CYCLE.md"
+  },
+  "cycle_sample": {
+   "title": "Conditional detector draws",
+   "why": "Check the predicted contrast at five specified ages against phase erasure.",
+   "status": "pass",
+   "detail": "With 524,288 draws per age and arm, all ten counts agree within 1.52 standard errors. These are conditional draws.",
+   "source": "model/candidate_laws/duet/openwave/CYCLE.md"
+  },
+  "pair_energy": {
+   "title": "Energy released by a pair",
+   "why": "Can two receivers spend the release and predict a frequency without a phase fit?",
+   "status": "pass",
+   "detail": "Cancellation releases 2 work units including the seam. The neutral log ready ratio is 0.0625.",
+   "source": "model/candidate_laws/duet/openwave/PAIR_ENERGY.md"
+  },
+  "self_start": {
+   "title": "A clock from a sharp input",
+   "why": "Can the comparison itself generate detectable phase on the moving sign?",
+   "status": "pass",
+   "detail": "On both signs the fifth tick gives phase magnitude 0.3125. Another port turn changes the equal-age reading.",
+   "source": "model/candidate_laws/duet/openwave/SELF_START.md"
   },
   "mobile": {
    "title": "Repeated identification",
@@ -590,20 +618,24 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
-      "model/candidate_laws/duet/openwave/TICKS.md"
+      "model/candidate_laws/duet/openwave/TICKS.md",
+      "model/candidate_laws/duet/openwave/CYCLE.md",
+      "model/candidate_laws/duet/openwave/SELF_START.md",
+      "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "Reversing endpoint work and adding carried reserve leave the same transition frequency. The rest component, 511 keV calibration and a second quantitative prediction remain open.",
+     "note": "A cancellation releases two model work units. Each endpoint can spend one more unit than after the matched transfer. The stationary clock control and the missing recoil and external energy calibrations leave the 511 keV prediction open.",
      "row_review": {
-      "reading": "Reversing endpoint work and adding carried reserve leave the same transition frequency.",
-      "limit": "The rest component, 511 keV calibration and a second quantitative prediction remain open.",
-      "source": "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
+      "reading": "A cancellation releases two model work units. Each endpoint can spend one more unit than after the matched transfer.",
+      "limit": "The stationary clock control and the missing recoil and external energy calibrations leave the 511 keV prediction open.",
+      "source": "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -617,22 +649,25 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/TICKS.md",
-      "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md"
+      "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
+      "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+      "model/candidate_laws/duet/openwave/SELF_START.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal. The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open.",
+     "note": "A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals. A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open.",
      "row_review": {
-      "reading": "A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal.",
-      "limit": "The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open.",
-      "source": "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
-      "expected_mark": "🚧",
+      "reading": "A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals.",
+      "limit": "A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open.",
+      "source": "model/candidate_laws/duet/openwave/CYCLE.md",
+      "expected_mark": "⚠️",
       "assessed": true
      }
     },
@@ -1286,22 +1321,25 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/TICKS.md",
-      "model/candidate_laws/duet/openwave/GREEN.md"
+      "model/candidate_laws/duet/openwave/GREEN.md",
+      "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+      "model/candidate_laws/duet/openwave/SELF_START.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The same signed carrier transmits a phase through two exchanges. A ranged wavelength, independently calibrated momentum and massive dispersion remain open.",
+     "note": "A moving sign carries phase. The measured beat also occurs at a fixed home. No independent wavelength, inertial mass or massive dispersion has been established.",
      "row_review": {
-      "reading": "The same signed carrier transmits a phase through two exchanges.",
-      "limit": "A ranged wavelength, independently calibrated momentum and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
+      "reading": "A moving sign carries phase. The measured beat also occurs at a fixed home.",
+      "limit": "No independent wavelength, inertial mass or massive dispersion has been established.",
+      "source": "model/candidate_laws/duet/openwave/CYCLE.md",
       "expected_mark": "🚧",
       "assessed": true
      }

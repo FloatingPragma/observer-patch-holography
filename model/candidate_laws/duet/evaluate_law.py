@@ -17,16 +17,20 @@ from .openwave import (
     clock_control,
     current,
     cut,
+    cycle,
+    cycle_sample,
     dispersion,
     field,
     green,
     histories,
     outgoing,
+    pair_energy,
     phase,
     release,
     return_clock,
     rotation,
     sectors,
+    self_start,
     strict,
     ticks,
     transport_clock,
@@ -88,10 +92,48 @@ def evaluate():
     pair_cases = confined.verify()
     excess = survivor.verify()
     transported = transport_clock.verify()["direct"][0]["tests"][0]
+    started = self_start.verify()["cases"]
+    release_work = pair_energy.verify()
+    native_cycle = cycle.verify()["panels"][0]
+    sampling = cycle_sample.verify()
+    worst = max(abs(x) for b in sampling["bins"] for x in b["standard_errors"])
     composite = patch.verify()
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "cycle": dict(
+            status="pass",
+            detail=(
+                f"All {native_cycle['checked_ages']} ages agree with the predicted phase step. "
+                "A stationary hand gives the same conditional response."
+            ),
+            source="model/candidate_laws/duet/openwave/CYCLE.md",
+        ),
+        "cycle_sample": dict(
+            status="pass",
+            detail=(
+                f"With {sampling['per_age']:,} draws per age and arm, all ten counts agree "
+                f"within {worst:.2f} standard errors. These are conditional draws."
+            ),
+            source="model/candidate_laws/duet/openwave/CYCLE.md",
+        ),
+        "pair_energy": dict(
+            status="pass",
+            detail=(
+                f"Cancellation releases {release_work['pair_release']:g} work units including the seam. "
+                f"The neutral log ready ratio is {release_work['inverse_price']:.4f}."
+            ),
+            source="model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+        ),
+        "self_start": dict(
+            status="pass",
+            detail=(
+                f"On both signs the fifth tick gives phase magnitude "
+                f"{started[0]['direct'][3]['inferred_phase_magnitude']:.4f}. "
+                "Another port turn changes the equal-age reading."
+            ),
+            source="model/candidate_laws/duet/openwave/SELF_START.md",
+        ),
         "mobile": dict(
             status="pass",
             detail=(
