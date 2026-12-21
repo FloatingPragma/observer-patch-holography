@@ -1,5 +1,11 @@
 # Duet particle and field tests
 
+**Which listener hears a cancellation first?** At identical prices and
+the same meeting, the incoming path [reverses the order at 6 and 15](face_signal/README.md).
+The difference survives on ready counts when every preparation outcome
+is kept. [One question at 6](face_signal/DEPTH.md) resolves four intervening
+releases. A [separate probe](face_signal/PROBE.md) reads a signed phase.
+
 **What does a cancellation reveal when the loss rate stays fixed?**
 [Observer 6](quiet_partner/README.md) distinguishes two preparations
 even after every question naming the changed home is excluded. The

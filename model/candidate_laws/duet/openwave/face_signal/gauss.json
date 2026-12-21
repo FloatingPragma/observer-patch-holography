@@ -1,0 +1,1188 @@
+{
+  "orientation": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "reread_lower": 0.5298057140723389,
+  "magnetic_example": [
+    -524256,
+    -15360,
+    -31744,
+    -32736,
+    -507904
+  ],
+  "panels": [
+    {
+      "arm": "L",
+      "sign": 1,
+      "receipts": [
+        {
+          "face": 8,
+          "charge": -3,
+          "change": [
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            5,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 1,
+          "charge": -3,
+          "change": [
+            -1,
+            5,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 9,
+          "charge": -3,
+          "change": [
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": -3,
+          "change": [
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "L",
+      "sign": -1,
+      "receipts": [
+        {
+          "face": 8,
+          "charge": 3,
+          "change": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            -5,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 1,
+          "charge": 3,
+          "change": [
+            1,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 9,
+          "charge": 3,
+          "change": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": 3,
+          "change": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "R",
+      "sign": 1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            1,
+            -5,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 2,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            -5,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 11,
+          "charge": 3,
+          "change": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            -5
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 4,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            1,
+            1,
+            -5,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "R",
+      "sign": -1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            -1,
+            5,
+            -1,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 2,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            5,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 11,
+          "charge": -3,
+          "change": [
+            -1,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            5
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 4,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            -1,
+            -1,
+            5,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "A",
+      "sign": 1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            -1,
+            5,
+            -1,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 832,
+          "credit": 1
+        },
+        {
+          "face": 8,
+          "charge": -3,
+          "change": [
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            5,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 1,
+          "charge": -3,
+          "change": [
+            -1,
+            5,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 9,
+          "charge": -3,
+          "change": [
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": -3,
+          "change": [
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": [
+        {
+          "payee": 5,
+          "readings": [
+            -3,
+            -3,
+            2
+          ],
+          "probability": 8.662807278670209e-10,
+          "before": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "payee": 10,
+          "readings": [
+            -3,
+            -3,
+            2
+          ],
+          "probability": 8.66280727867021e-10,
+          "before": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "payee": 14,
+          "readings": [
+            -3,
+            -3,
+            2
+          ],
+          "probability": 8.662807278670209e-10,
+          "before": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "payee": 15,
+          "readings": [
+            -3,
+            -3,
+            2
+          ],
+          "probability": 8.662807278670209e-10,
+          "before": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "payee": 19,
+          "readings": [
+            -3,
+            -3,
+            2
+          ],
+          "probability": 8.662807278670209e-10,
+          "before": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "after": [
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "A",
+      "sign": -1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            1,
+            -5,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 832,
+          "credit": 1
+        },
+        {
+          "face": 8,
+          "charge": 3,
+          "change": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            -5,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 1,
+          "charge": 3,
+          "change": [
+            1,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 9,
+          "charge": 3,
+          "change": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": 3,
+          "change": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": [
+        {
+          "payee": 5,
+          "readings": [
+            3,
+            3,
+            -2
+          ],
+          "probability": 8.662807278670212e-10,
+          "before": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "after": [
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "payee": 10,
+          "readings": [
+            3,
+            3,
+            -2
+          ],
+          "probability": 8.662807278670213e-10,
+          "before": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "after": [
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "payee": 14,
+          "readings": [
+            3,
+            3,
+            -2
+          ],
+          "probability": 8.662807278670212e-10,
+          "before": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "after": [
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "payee": 15,
+          "readings": [
+            3,
+            3,
+            -2
+          ],
+          "probability": 8.662807278670212e-10,
+          "before": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "after": [
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "payee": 19,
+          "readings": [
+            3,
+            3,
+            -2
+          ],
+          "probability": 8.662807278670212e-10,
+          "before": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "after": [
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "B",
+      "sign": 1,
+      "receipts": [
+        {
+          "face": 0,
+          "charge": 3,
+          "change": [
+            -5,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "longitudinal_times120": 832,
+          "credit": 1
+        },
+        {
+          "face": 10,
+          "charge": 3,
+          "change": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            -5,
+            1
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 2,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            -5,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 11,
+          "charge": 3,
+          "change": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            -5
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 4,
+          "charge": 3,
+          "change": [
+            0,
+            0,
+            1,
+            1,
+            -5,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "B",
+      "sign": -1,
+      "receipts": [
+        {
+          "face": 0,
+          "charge": -3,
+          "change": [
+            5,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "longitudinal_times120": 832,
+          "credit": 1
+        },
+        {
+          "face": 10,
+          "charge": -3,
+          "change": [
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            5,
+            -1
+          ],
+          "longitudinal_times120": 712,
+          "credit": 1
+        },
+        {
+          "face": 2,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            5,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "longitudinal_times120": 592,
+          "credit": 1
+        },
+        {
+          "face": 11,
+          "charge": -3,
+          "change": [
+            -1,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            5
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 4,
+          "charge": -3,
+          "change": [
+            0,
+            0,
+            -1,
+            -1,
+            5,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "C",
+      "sign": 1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": -4,
+          "change": [
+            0,
+            0,
+            -1,
+            5,
+            -1,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 832,
+          "credit": 3
+        },
+        {
+          "face": 9,
+          "charge": -3,
+          "change": [
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": -3,
+          "change": [
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            5,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    },
+    {
+      "arm": "C",
+      "sign": -1,
+      "receipts": [
+        {
+          "face": 3,
+          "charge": 4,
+          "change": [
+            0,
+            0,
+            1,
+            -5,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "longitudinal_times120": 832,
+          "credit": 3
+        },
+        {
+          "face": 9,
+          "charge": 3,
+          "change": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0
+          ],
+          "longitudinal_times120": 472,
+          "credit": 1
+        },
+        {
+          "face": 5,
+          "charge": 3,
+          "change": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "longitudinal_times120": 352,
+          "credit": 1
+        }
+      ],
+      "terminal_times120": 232,
+      "transverse_times120": 128,
+      "observer15": []
+    }
+  ]
+}
