@@ -1,0 +1,136 @@
+{
+  "archive_sha256": "b89d25b04b099ca2d73c9f49f7ac8c7be696e582f51973947265503b6bf3f119",
+  "basis_moves": 600,
+  "funding": {
+    "field_cost_upper": 170,
+    "spare_lower": 150,
+    "one_step_upper": 27
+  },
+  "worst_affinity": 0.9999999999992991,
+  "per_panel_wrong_bound": 0.001,
+  "runs": {
+    "D": {
+      "offers": 9485,
+      "first": [
+        0,
+        47,
+        6,
+        45
+      ],
+      "moves": 59,
+      "distinct_homes": 18,
+      "even": {
+        "questions": 396,
+        "ready": 258,
+        "price2_range": [
+          6,
+          38
+        ],
+        "log_ratio": 6.965563592321277,
+        "verdict": "D",
+        "last_local_record": [
+          16,
+          476,
+          59
+        ]
+      },
+      "odd": {
+        "questions": 709,
+        "ready": 383,
+        "price2_range": [
+          7,
+          34
+        ],
+        "log_ratio": 6.97869238452099,
+        "verdict": "D",
+        "last_local_record": [
+          7,
+          438,
+          54
+        ]
+      }
+    },
+    "T": {
+      "offers": 22083,
+      "first": [
+        0,
+        16,
+        4,
+        19
+      ],
+      "moves": 89,
+      "distinct_homes": 20,
+      "even": {
+        "questions": 1334,
+        "ready": 581,
+        "price2_range": [
+          22,
+          37
+        ],
+        "log_ratio": -7.009815760366952,
+        "verdict": "T",
+        "last_local_record": [
+          2,
+          1151,
+          89
+        ]
+      },
+      "odd": {
+        "questions": 477,
+        "ready": 157,
+        "price2_range": [
+          27,
+          37
+        ],
+        "log_ratio": -6.9749054091716545,
+        "verdict": "T",
+        "last_local_record": [
+          3,
+          320,
+          25
+        ]
+      }
+    },
+    "D_loss": {
+      "offers": 9713,
+      "first": [
+        0,
+        36,
+        6,
+        29
+      ],
+      "moves": 49,
+      "distinct_homes": 16,
+      "even": {
+        "questions": 416,
+        "ready": 185,
+        "price2_range": [
+          9,
+          34
+        ],
+        "log_ratio": -6.9695172164512735,
+        "verdict": "T",
+        "last_local_record": [
+          18,
+          452,
+          49
+        ]
+      },
+      "odd": {
+        "questions": 704,
+        "ready": 318,
+        "price2_range": [
+          21,
+          33
+        ],
+        "log_ratio": -7.023543463325753,
+        "verdict": "T",
+        "last_local_record": [
+          1,
+          399,
+          40
+        ]
+      }
+    }
+  }
+}

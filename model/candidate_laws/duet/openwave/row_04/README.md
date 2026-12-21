@@ -1,4 +1,28 @@
-# OW-04 · Does the released pulse persist?
+# OW-04 · Can observers identify a freely moving excitation again?
+
+**Locally demonstrated on Duet's 20-home sphere.** A signed load
+deviation can move indefinitely under the ordinary lottery. Its hand
+has a label that two groups can recover from their own clock readings
+after release. The same detector distinguishes a change of label while
+the load keeps travelling.
+
+| Opening | What the observers can establish |
+| --- | --- |
+| [One double, all others single](MOBILE.md) | The sign reaches every home infinitely often almost surely. Even and odd receivers excluding the source both recover D and T. In the two runs the sign moved 59 and 89 times. The model bounds a wrong panel decision by 0.001. |
+| [One vacancy and one double](CONFINED.md) | At fixed reserve two steps of separation permit cancellation almost surely. At five steps both signs survive and each revisits all three neighbours. |
+| [Two doubles, one vacancy](SURVIVOR.md) | All homes match 40 transfers after a cancellation enters the route's history. The excess survives. Assignment of names through earlier equal encounters depends on the rule. |
+
+The [phase comparison](../TRANSPORT_CLOCK.md) reads a prepared phase
+within T on short routes. The survival theorem concerns membership in
+D or T. It makes no promise that every phase survives. The earlier
+reserve experiment below addresses a distinct excitation.
+
+**Expected OpenWave credit ⚠️.** This is a forecast for the signed
+excitation. The choice of preparation and the rule that carries the
+hand require scrutiny. See the [criterion and choice record](DESIGN.md).
+Interval Echo remains the official OPH entry.
+
+## Earlier test with a single half of reserve
 
 **Demonstrated for one mobile clock disturbance on the settled 20-home sphere.**
 Observer 0 releases a pulse. The observers follow it through 103 payments,
@@ -8,7 +32,7 @@ clock alone has reduced readiness. Two neighbours can distinguish the response
 from empty and from a fixed clock bias in repeated tests at arbitrarily late
 visits, even with the payment records hidden.
 
-**Expected OpenWave credit 🚧.** The smallest permitted surplus cannot
+**Reserve pulse alone 🚧.** The smallest permitted surplus cannot
 split. Diffusion of a conserved reserve explains all these readings.
 The [criterion and choice ledger](DESIGN.md) explain the local scope.
 There is no identification with an electron, a coherent bound state or an

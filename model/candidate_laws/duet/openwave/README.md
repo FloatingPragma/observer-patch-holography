@@ -1,13 +1,17 @@
-# What travels with the pulse?
+# Duet particle and field tests
 
-[OW-04](row_04/README.md) establishes a lasting mobile clock response.
-The next shared question is whether the same excitation carries an
-independently readable phase. It matters for [rest energy, a de Broglie
-clock and matter waves](../SCORECARD.md#openwave-empirical-criteria).
-A [free vacancy test](RELEASE.md) checks a premise shared with charge
-quantization and annihilation. On the opposite hand in that preparation
-a [return to the first pair](RETURN_CLOCK.md) gives partial evidence for
-OW-03. The detector can start the clock on its own.
+**A surviving load can carry a readable phase.** At the usual reserve,
+opposite signs cancel until only the opening excess remains. With one
+excess, [two groups of receivers](row_04/MOBILE.md) identify its hand
+from their own clock records. In a separate [phase comparison](TRANSPORT_CLOCK.md)
+an extra ready tick at either of two earlier holders changes the phase
+read at the third. Its relation to rest energy and momentum remains open.
+
+[OW-04](row_04/README.md) also covers a balanced pair at low reserve
+and a distinct pulse of reserve. A [free vacancy test](RELEASE.md)
+checks a premise shared with charge quantization and annihilation.
+The [return to the first pair](RETURN_CLOCK.md) measures a transition
+on the other hand. Its detector can start a clock on its own.
 
 ## Reproduce the result
 
@@ -32,6 +36,10 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Carried phase](TRANSPORT_CLOCK.md) · 02, 03, 30 | Opposite phases of the same sign alter a later answer at 6. A hold erases that contrast. | The matched histories use a prepared superposition. Independent rest energy and wavelength are missing. |
+| [Free motion](row_04/MOBILE.md) · 04 | Two panels distinguish the travelling labels, and both detect erasure. | A classical two-valued mark fits this reading alone. |
+| [Fixed reserve](row_04/CONFINED.md) · 04, 08 | At the same total price and zero net sign, close signs cancel and far ones persist. | The surviving pair stays confined within one step of each origin. |
+| [After cancellation](row_04/SURVIVOR.md) · 04, 08 | The excess moves 40 more times in the shared record. | Quiet encounters leave identical labels ambiguous. |
 | [Integrated response](GREEN.md) · 20, 29, 30 | Summing visits recovers the real-flow profile on two clocks after a calculable correction. | Diffusion predicts the full profile. The binary price cannot provide two independent local fields. |
 | [Moving signs](CUT.md) · 01, 08 | Both signs cross a cut and cancel. The late flux remembers the opening. | Interpreting the load unit as electric charge needs an independent measurement. |
 | [Two phase detectors](STRICT.md) · 07, 08, 18, 24, 25 | The partner's block reverses the phase contrast at cancellation. | A joint sign in this operation does not identify a particular parent or its daughters. |

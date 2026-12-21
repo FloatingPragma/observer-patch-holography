@@ -90,3 +90,40 @@ mobile signal observers can follow. The separate weak coherent exchange
 experiment restricted to a pentagon changes the gate and the schedule.
 Its earlier null and later adjacent pair each concern one terminal reading.
 Neither enters this assessment.
+
+## Review after the signed releases
+
+The [Duet instrument](../../candidate.py) was already in the candidate
+at revision `092a9b8a8`. This evaluation keeps it unchanged. OW-04 was
+known when the signed tests were chosen. The [earlier settlement
+proof](../CUT.md) led to a deliberate choice of one excess at standard
+reserve and a balanced pair at low reserve. These preparations probe
+both sides of the predicted cancellation threshold. Neither a favourable
+path nor detector answers were required. The threshold, panels and seeds
+for [travelling labels](MOBILE.md) were fixed before those draws.
+
+The earlier reserve pulse by itself leaves a dissenting reading of
+Partial on particle identity. The new tests supply further evidence.
+
+* A lone sign has nowhere to cancel by construction. This alone would
+  repeat the indivisibility issue. Two disjoint sets of later receivers
+  can also read a transported label after the preparation ends. Loss of
+  that label at handoff changes their verdict and leaves motion possible.
+  The no-loss rule and the split of the hand are choices of the candidate.
+* [At fixed total load, reserve and opening flux](CONFINED.md), the
+  free process retains both signs or removes both depending on initial
+  separation. This controls for a conserved net surplus. At ordinary
+  reserve even the distant balanced pair disappears almost surely.
+* [After a cancellation](SURVIVOR.md), all participants agree on the
+  surviving motion. The assignment of names before the cancellation
+  and the survival of a coherent phase require separate tests.
+
+An independent local review of these results against the
+[selection test](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#the-forced-or-chosen-test)
+supports Demonstrated for the specified free excitation and a forecast
+of ⚠️ for OW-04. What comes from the process is recurrent transport
+with repeatable downstream identification, including a same-budget
+preparation in which persistence fails. Independent selection of the
+hand-preserving rule and of these favourable preparations is unestablished.
+The forecast applies to this evidence alone. No review by the maintainers
+of Duet is implied.

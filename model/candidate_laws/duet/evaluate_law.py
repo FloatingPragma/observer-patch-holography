@@ -29,8 +29,9 @@ from .openwave import (
     sectors,
     strict,
     ticks,
+    transport_clock,
 )
-from .openwave.row_04 import pair, persistence, pulse
+from .openwave.row_04 import confined, mobile, pair, persistence, pulse, survivor
 from .quantum import instrument, patch, surface
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -83,10 +84,48 @@ def evaluate():
     region = regional_source.verify()["home13"]
     phase_cases = strict.verify()["comparisons"]
     signed = cut.verify()
+    carried = mobile.verify()["runs"]
+    pair_cases = confined.verify()
+    excess = survivor.verify()
+    transported = transport_clock.verify()["direct"][0]["tests"][0]
     composite = patch.verify()
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "mobile": dict(
+            status="pass",
+            detail=(
+                f"Two panels recover D and T in releases with {carried['D']['moves']} and "
+                f"{carried['T']['moves']} moves. Both detect loss of D under the reset control."
+            ),
+            source="model/candidate_laws/duet/openwave/row_04/MOBILE.md",
+        ),
+        "confined": dict(
+            status="pass",
+            detail=(
+                f"At fixed reserve all {pair_cases['antipodes']['reachable']} far configurations "
+                "retain both signs. All close ones admit cancellation."
+            ),
+            source="model/candidate_laws/duet/openwave/row_04/CONFINED.md",
+        ),
+        "survivor": dict(
+            status="pass",
+            detail=(
+                f"All {excess['delivery']['recipients']} observers match "
+                f"{len(excess['counted_route'])} displacements after a recorded cancellation. "
+                "A price-only predictor remains competitive."
+            ),
+            source="model/candidate_laws/duet/openwave/row_04/SURVIVOR.md",
+        ),
+        "transport_clock": dict(
+            status="pass",
+            detail=(
+                f"After a transfer, opposite input phases give ready probabilities "
+                f"{transported['ready_quadratures'][0]:.6f} and "
+                f"{transported['ready_quadratures'][1]:.6f} at 6. Holding removes the contrast."
+            ),
+            source="model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
+        ),
         "cut": dict(
             status="pass",
             detail=(

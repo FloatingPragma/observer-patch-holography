@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)
 
-On the standard 20-home opening, balanced loads settle almost surely. A single mobile reserve half persists. A different, freely initiated phase clock measures a detector transition. [Law and geometry](README.md) · [Signed cut and settlement](openwave/CUT.md) · [Particle tests](openwave/README.md).
+At the standard reserve, opposite signs cancel until only the opening excess remains. A lone sign reaches every home and carries a readable label. A receiver can also resolve its prepared phase. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Particle and field tests](openwave/README.md).
 
 ## Checks on the executable and records
 
@@ -11,6 +11,10 @@ A passing check reproduces the result, including any null finding.
 | What is checked | Why OPH needs it | Result |
 | --- | --- | --- |
 | Declared inputs | Separate choices from predictions. | Pass. All declared inputs pass the provenance and forbidden-input checks. |
+| Repeated identification | Can disjoint receivers read the same travelling hand after release? | Pass. Two panels recover D and T in releases with 59 and 89 moves. Both detect loss of D under the reset control. [Evidence](openwave/row_04/MOBILE.md) |
+| A balanced mobile pair | Can the same reserve support both persistence and disappearance? | Pass. At fixed reserve all 216 far configurations retain both signs. All close ones admit cancellation. [Evidence](openwave/row_04/CONFINED.md) |
+| One surviving sign | Follow a deviation after the observers see a pair cancel. | Pass. All 20 observers match 40 displacements after a recorded cancellation. A price-only predictor remains competitive. [Evidence](openwave/row_04/SURVIVOR.md) |
+| A phase on the moving sign | Can a receiver read a phase accumulated by the carrier? | Pass. After a transfer, opposite input phases give ready probabilities 0.329606 and 0.320879 at 6. Holding removes the contrast. [Evidence](openwave/TRANSPORT_CLOCK.md) |
 | Signed loads and settlement | Follow opposite deviations and test whether the reserve can trap them. | Pass. All 38 signed paths attain the minimum spare work. At the standard budget every balanced load opening settles almost surely. [Evidence](openwave/CUT.md) |
 | Composition of observers | Join neighbours without counting their common event twice. | Pass. Both groupings agree on all 192 boundary and clock probabilities. [Evidence](quantum/PATCH.md) |
 | Recovery from a boundary | Predict a hidden journal and distinguish an incomplete cut. | Pass. Three panels recover 7 hidden packets. The thinner exterior misses a change of phase. [Evidence](quantum/SURFACE.md) |
@@ -76,7 +80,7 @@ The active rule is the exponential comparison on L0. Its five-level hands requir
 | FT-CURRENT | Twelve faithful port answers force su(3) + su(2) + u(1) | The gauge algebra comes out of the twelve-port cell. | **Partial** The three active settings resolve all 25 coordinates. Their inferred generators span 12 dimensions. The twelve reversible port responses and proper turns remain open. [Evidence](openwave/CURRENT.md) |
 | FT-GLOBAL | Global gauge group | The global group decides which charges can occur. | **Open** A uniform shift of the link generator leaves every comparison unchanged. The absolute charge reference and realized global group are open. [Evidence](openwave/CURRENT.md) |
 | FT-PAIRS | Paired unlike charges stay distinguishable | Particles are differences that comparisons keep finding. | **Demonstrated** In the signed-load dictionary both signs move, cross the cut and cancel. With standard reserves every balanced L0 opening settles almost surely. Electric identity remains open. [Evidence](openwave/CUT.md) |
-| FT-MATTER | Which excitation is which particle | Quarks, leptons, gauge bosons and Higgs make up the matter of our world. | **Open** A sharp phase answer leaves one ray. The full comparison sees five levels even on a vacancy. The particle content and exchange statistics remain open. [Evidence](openwave/CURRENT.md) |
+| FT-MATTER | Which excitation is which particle | Quarks, leptons, gauge bosons and Higgs make up the matter of our world. | **Open** A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics. [Evidence](openwave/row_04/MOBILE.md) |
 
 ## 4 · Layer 2 lives in that world
 
@@ -104,8 +108,8 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | --- | --- | --- | --- |
 | OW-01 | Charge quantization | **Open** A return resolves a relative link phase. Any common charge shift gives identical records. An electric unit and the exclusion of isolated fractional charges remain open. [Evidence](openwave/CURRENT.md) | 🚧 |
 | OW-02 | Electron rest energy (mass) | **Open** Reversing endpoint work and adding carried reserve leave the same transition frequency. The rest component, 511 keV calibration and a second quantitative prediction remain open. [Evidence](openwave/CLOCK_CONTROL.md) | 🚧 |
-| OW-03 | de Broglie clock (Zitterbewegung) | **Partial** A free exchange starts a clock. Work and phase agree at 0.163627 radians per tick after calibration. Six controls identify a detector transition. A rigid frequency set by independent rest energy remains open. [Evidence](openwave/RETURN_CLOCK.md) | 🚧 |
-| OW-04 | Particle stability (Derrick escape) | **Demonstrated** The same mobile clock disturbance survives 103 handoffs and stays detectable at arbitrarily late local visits. Only one reserve half on the settled doublet sphere. The floor forces indivisibility. One review recommends Partial pending particle identification. [Evidence](openwave/row_04/README.md) | 🚧 |
+| OW-03 | de Broglie clock (Zitterbewegung) | **Partial** A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal. The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open. [Evidence](openwave/TRANSPORT_CLOCK.md) | 🚧 |
+| OW-04 | Particle stability (Derrick escape) | **Demonstrated** One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph. [Evidence](openwave/row_04/README.md) | ⚠️ |
 | OW-05 | Magnetic moment μ (g ≈ 2, magnetostatics) | **Open** A charged contact adds a relative phase of −5/18 radians. A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open. [Evidence](openwave/ROTATION.md) | 🚧 |
 | OW-06 | Angular momentum J (spin ℏ/2) | **Open** Three calibrated polarization settings resolve a half-angle response for internal rotations. The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified. [Evidence](openwave/ROTATION.md) | 🚧 |
 | OW-07 | Spin-½ statistics (720° double cover) | **Open** The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns. The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange. [Evidence](openwave/ROTATION.md) | 🚧 |
@@ -131,7 +135,7 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | OW-27 | Gravity: local metric phenomena | **Open** The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change. A universal lapse and a matched light deflection or delay remain open. [Evidence](openwave/GRAVITY.md) | 🚧 |
 | OW-28 | Cosmology: Λ / cosmic acceleration | **Open** The comparison uses separate releases with different openings. One late observer still needs a calibrated signal history and an unfitted prediction of acceleration. [Evidence](openwave/GRAVITY.md) | 🚧 |
 | OW-29 | EM waves (Maxwell) | **Open** The pulse has zero conditional mean loop increment and the settled edge reports freeze. A freely propagating transverse signal and speed calibration remain open. [Evidence](openwave/DISPERSION.md) | 🚧 |
-| OW-30 | Quantum wave equation (Klein-Gordon) | **Open** The conditional position reading fails an undamped wave test on a held scale. An independent phase of the same moving excitation and its mass shell remain open. [Evidence](openwave/DISPERSION.md) | 🚧 |
+| OW-30 | Quantum wave equation (Klein-Gordon) | **Open** The same signed carrier transmits a phase through two exchanges. A ranged wavelength, independently calibrated momentum and massive dispersion remain open. [Evidence](openwave/TRANSPORT_CLOCK.md) | 🚧 |
 | OW-31 | Orbital quantization (atomic structure) | **Open** A turn can change the lower block’s ready rate. A bound atomic preparation, calibrated energy levels and held transition predictions remain open. [Evidence](openwave/SECTORS.md) | 🚧 |
 
 `python -m model.candidate_laws.duet.evaluate_law --criterion ID` prints the requirement and the evidence of one row.

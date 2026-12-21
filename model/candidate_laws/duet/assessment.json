@@ -1,6 +1,6 @@
 {
  "title": "Duet",
- "summary": "On the standard 20-home opening, balanced loads settle almost surely. A single mobile reserve half persists. A different, freely initiated phase clock measures a detector transition. [Law and geometry](README.md) · [Signed cut and settlement](openwave/CUT.md) · [Particle tests](openwave/README.md).",
+ "summary": "At the standard reserve, opposite signs cancel until only the opening excess remains. A lone sign reaches every home and carries a readable label. A receiver can also resolve its prepared phase. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Particle and field tests](openwave/README.md).",
  "checks": {
   "parameters": {
    "title": "Declared inputs",
@@ -105,6 +105,22 @@
   "green": {
    "title": "Integrated response",
    "why": "Test whether a static field profile distinguishes a wave from diffusion."
+  },
+  "mobile": {
+   "title": "Repeated identification",
+   "why": "Can disjoint receivers read the same travelling hand after release?"
+  },
+  "confined": {
+   "title": "A balanced mobile pair",
+   "why": "Can the same reserve support both persistence and disappearance?"
+  },
+  "survivor": {
+   "title": "One surviving sign",
+   "why": "Follow a deviation after the observers see a pair cancel."
+  },
+  "transport_clock": {
+   "title": "A phase on the moving sign",
+   "why": "Can a receiver read a phase accumulated by the carrier?"
   }
  },
  "groups": [
@@ -350,9 +366,10 @@
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/CURRENT.md"
      ],
-     "note": "A sharp phase answer leaves one ray. The full comparison sees five levels even on a vacancy. The particle content and exchange statistics remain open."
+     "note": "A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics."
     }
    ]
   },
@@ -458,6 +475,7 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
@@ -467,11 +485,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A free exchange starts a clock. Work and phase agree at 0.163627 radians per tick after calibration. Six controls identify a detector transition. A rigid frequency set by independent rest energy remains open.",
+     "note": "A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal. The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open.",
      "row_review": {
-      "reading": "A free exchange starts a clock. Work and phase agree at 0.163627 radians per tick after calibration.",
-      "limit": "Six controls identify a detector transition. A rigid frequency set by independent rest energy remains open.",
-      "source": "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
+      "reading": "A carried phase changes by −0.0625 radians per extra ready tick on matched routes. Holding removes the source signal.",
+      "limit": "The input coherence is supplied. A free rigid frequency fixed by independent rest energy remains open.",
+      "source": "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -486,6 +504,9 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/row_04/SURVIVOR.md",
+      "model/candidate_laws/duet/openwave/row_04/CONFINED.md",
+      "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/row_04/pulse.json",
       "model/candidate_laws/duet/openwave/row_04/pair.json",
       "model/candidate_laws/duet/openwave/row_04/persistence.py",
@@ -494,12 +515,12 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
      ],
-     "note": "The same mobile clock disturbance survives 103 handoffs and stays detectable at arbitrarily late local visits. Only one reserve half on the settled doublet sphere. The floor forces indivisibility. One review recommends Partial pending particle identification.",
+     "note": "One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
      "row_review": {
-      "reading": "The same mobile clock disturbance survives 103 handoffs and stays detectable at arbitrarily late local visits.",
-      "limit": "Only one reserve half on the settled doublet sphere. The floor forces indivisibility. One review recommends Partial pending particle identification.",
+      "reading": "One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely.",
+      "limit": "The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
       "source": "model/candidate_laws/duet/openwave/row_04/README.md",
-      "expected_mark": "🚧",
+      "expected_mark": "⚠️",
       "assessed": true
      }
     },
@@ -1123,6 +1144,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
@@ -1133,11 +1155,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The conditional position reading fails an undamped wave test on a held scale. An independent phase of the same moving excitation and its mass shell remain open.",
+     "note": "The same signed carrier transmits a phase through two exchanges. A ranged wavelength, independently calibrated momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "The conditional position reading fails an undamped wave test on a held scale.",
-      "limit": "An independent phase of the same moving excitation and its mass shell remain open.",
-      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
+      "reading": "The same signed carrier transmits a phase through two exchanges.",
+      "limit": "A ranged wavelength, independently calibrated momentum and massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "expected_mark": "🚧",
       "assessed": true
      }

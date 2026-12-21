@@ -1,0 +1,272 @@
+{
+  "antipodes": {
+    "blank": 210,
+    "away": 6,
+    "reachable": 216,
+    "directed_changes": 1212,
+    "maximum_steps_to_an_individual_excursion": 10,
+    "strict_exits": [],
+    "maximum_steps_to_strict": null
+  },
+  "close": {
+    "blank": 210,
+    "away": 6,
+    "reachable": 216,
+    "directed_changes": 1212,
+    "maximum_steps_to_an_individual_excursion": 10,
+    "strict_exits": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "maximum_steps_to_strict": 11
+  },
+  "distances": [
+    5,
+    2
+  ],
+  "return_setting": "13/165",
+  "return_probability_lower": 0.054150064389591746,
+  "return_probability_upper": 0.07511448460939295,
+  "clock_test": {
+    "questions": 384,
+    "doublet_threshold": 362,
+    "triplet_as_doublet_bound": 5.355179771509695e-05,
+    "doublet_as_triplet_bound": 7.350950572795687e-05
+  },
+  "probes": [
+    {
+      "origin": 0,
+      "receiver": 1,
+      "block": "D",
+      "ticks": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "ready": [
+        0.9764098272813142,
+        0.9764098272813144
+      ]
+    },
+    {
+      "origin": 0,
+      "receiver": 1,
+      "block": "T",
+      "ticks": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "ready": [
+        0.8290291181804004,
+        0.8290291181804004
+      ]
+    },
+    {
+      "origin": 0,
+      "receiver": 4,
+      "block": "D",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.976409827281314,
+        0.9764098272813144
+      ]
+    },
+    {
+      "origin": 0,
+      "receiver": 4,
+      "block": "T",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.832467514096925,
+        0.8536385738149597
+      ]
+    },
+    {
+      "origin": 0,
+      "receiver": 6,
+      "block": "D",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.9764098272813145,
+        0.9764098272813146
+      ]
+    },
+    {
+      "origin": 0,
+      "receiver": 6,
+      "block": "T",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.8324675140969251,
+        0.8536385738149599
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 12,
+      "block": "D",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.9764098272813146,
+        0.9764098272813138
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 12,
+      "block": "T",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.8324675140969247,
+        0.853210261972183
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 14,
+      "block": "D",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.9764098272813144,
+        0.9764098272813149
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 14,
+      "block": "T",
+      "ticks": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "ready": [
+        0.8290291181804004,
+        0.8290291181804004
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 18,
+      "block": "D",
+      "ticks": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "ready": [
+        0.9764098272813143,
+        0.9764098272813146
+      ]
+    },
+    {
+      "origin": 13,
+      "receiver": 18,
+      "block": "T",
+      "ticks": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "ready": [
+        0.832467514096925,
+        0.8532102619721826
+      ]
+    }
+  ]
+}
