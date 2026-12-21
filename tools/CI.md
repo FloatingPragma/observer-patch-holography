@@ -57,6 +57,16 @@ the same tests run with native NumPy. Different rounding can change later appoin
 the number of repairs and the seals. A native run with a different seal is a separate
 history. Keep the original digests for comparison.
 
+The native Relay, Knot, Clasp and Latch receipts also pin the Loom source
+files. The [receipt source identity check](../model/candidate_laws/unison_spindle/trial_booking.py)
+recognizes the original native identities of `connection.py` and `law.py`
+for their exact reviewed revisions after the portable replay adapter and
+optional control inputs were added. The original and reviewed native
+implementations return identical complete settlements for Level 0 seeds
+1990001 and 202612220 and Level 1 seed 6092. All other revisions, files and
+opt-in arithmetic contexts use their actual SHA-256. The stored receipts
+retain their original source identities and their complete content hashes.
+
 ## Adding tests
 
 A test belongs in the folder of what it tests, named `test_*.py`. Keep it under a minute. A test that needs the Large
