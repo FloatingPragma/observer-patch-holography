@@ -34,14 +34,22 @@ def test_face_signal_from_charges_and_clocks():
     for result in probe.verify().values():
         angles = {k: v["relative_angle"] for k, v in result["panels"].items()}
         assert angles["+1 all"] - angles["-1 all"] == pytest.approx(5 / 9)
-        assert max(abs(v) for k,v in angles.items() if "wait" in k) < 1e-11
+        assert max(abs(v) for k, v in angles.items() if "wait" in k) < 1e-11
 
 
 def test_face_signal_gauss_on_observer_pairs():
-    from .openwave.face_signal import archive, gauss
+    from .openwave.face_signal import archive, gauss, source
 
     saved = archive.verify()
-    assert (saved["count"], saved["both_known"], len(saved["without_reference"])) == (76,64,2)
+    recovered = source.verify()
+    assert recovered["amplitude"] == recovered["conversion"] == "1"
+    assert recovered["separate_fits"] == [i for i in range(12) if i != 9]
+    assert recovered["rival_second_credit"] == "9/5"
+    assert (saved["count"], saved["both_known"], len(saved["without_reference"])) == (
+        76,
+        64,
+        2,
+    )
     assert saved["unchanged"]["waiting_above_threshold"] == 15385
     assert all(abs(x["before"] - x["after"]) == 5 for x in saved["paid"])
     panels = gauss.verify()["panels"]
@@ -50,11 +58,43 @@ def test_face_signal_gauss_on_observer_pairs():
         assert p["terminal_times120"] == 232
         for receipt in p["receipts"]:
             assert sum(receipt["change"]) == 0
-            assert sorted(map(abs, receipt["change"])) == [0]*6 + [1]*5 + [5]
+            assert sorted(map(abs, receipt["change"])) == [0] * 6 + [1] * 5 + [5]
     plus, minus = (p for p in panels if p["arm"] == "A")
-    for a,b in zip(plus["observer15"], minus["observer15"], strict=True):
-        assert a["readings"] == [-3,-3,2]
-        assert b["readings"] == [3,3,-2]
+    for a, b in zip(plus["observer15"], minus["observer15"], strict=True):
+        assert a["readings"] == [-3, -3, 2]
+        assert b["readings"] == [3, 3, -2]
+
+
+def test_face_signal_silent_port_control():
+    from .openwave.face_signal import outside, silent, silent_sample
+
+    remote = outside.verify()
+    for a, b in (remote[:2], remote[2:]):
+        assert a["prior"] == b["prior"]
+        assert a["approval"] == pytest.approx(b["approval"])
+        assert a["tags"][0][0] - b["tags"][0][0] > 0.05
+    data = silent.verify()
+    for a, b in (data["panels"][:2], data["panels"][2:]):
+        assert a["charges"] == b["charges"]
+        assert a["longitudinal_times120"] == b["longitudinal_times120"]
+        assert a["transverse_times120"] - b["transverse_times120"] == 240
+        assert abs(a["net_credit"] - b["net_credit"]) == 4
+        assert abs(a["tags"][0][0] - b["tags"][0][0]) > 0.05
+    samples = silent_sample.verify()
+    first = samples["first"]["panels"][0]
+    p, _, _, q, _, _ = first["target"]["probabilities"]
+    dist = np.array([1.0])
+    n = samples["first"]["each"]
+    for _ in range(n):
+        dist = np.convolve(dist, [q, 1 - p - q, p])
+    gap = abs(first["mean"] - (p - q))
+    assert dist[abs(np.arange(-n, n + 1) / n - (p - q)) >= gap].sum() == pytest.approx(
+        0.01253013
+    )
+    for sample in samples.values():
+        a, b = sample["panels"]
+        assert a["target"]["clean"] == pytest.approx(b["target"]["clean"])
+        assert a["mean"] > b["mean"]
 
 
 def test_quiet_partner_cancellation():

@@ -2,12 +2,29 @@
 
 
 def verify():
-    from . import draw, fork, mirror, native, probe, rates, trail, trigger
+    from . import (
+        archive,
+        draw,
+        fork,
+        gauss,
+        mirror,
+        native,
+        probe,
+        rates,
+        source,
+        trail,
+        trigger,
+    )
 
     if not __debug__:
         raise RuntimeError("Enable assertions")
     short = trail.verify()["structural"]["short_flow_words_after_each_release"]
     assert short[-2:] == [720, 0]
+    archived = archive.verify()
+    current = source.verify()
+    field = gauss.verify()
+    assert current["held_out_sums"] == archived["count"]
+    assert all(p["transverse_times120"] == 128 for p in field["panels"])
     clocks = trigger.verify()
     control = mirror.verify()
     timing = fork.verify()["timing"]
@@ -33,6 +50,8 @@ def verify():
                 assert lo < s * batch[quantity]["mean"] < hi
     return dict(
         short=short,
+        current=current,
+        recorded=archived["both_known"],
         launch=clocks["any_tags"],
         control=control["questions"],
         arrivals=counts["arrival"],

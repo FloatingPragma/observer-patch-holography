@@ -5,6 +5,9 @@ the same meeting, the incoming path [reverses the order at 6 and 15](face_signal
 The difference survives on ready counts when every preparation outcome
 is kept. [One question at 6](face_signal/DEPTH.md) resolves four intervening
 releases. A [separate probe](face_signal/PROBE.md) reads a signed phase.
+[The changing part](face_signal/GAUSS.md) pays for the releases.
+[The part that stayed fixed](face_signal/SILENT.md) changes a new
+probe's reading even when all twelve port sums agree.
 
 **What does a cancellation reveal when the loss rate stays fixed?**
 [Observer 6](quiet_partner/README.md) distinguishes two preparations
