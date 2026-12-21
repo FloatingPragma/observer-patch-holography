@@ -93,6 +93,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Duet Paid](duet_paid/README.md) | A receiver can spend the half carried by a signal. Receipts reveal two gaps, but the original local clocks and the signal slow by different factors. |
 | Small experiment | [Duet Rate](duet_rate/README.md) | Earlier clock answers predict later arrivals. One exchange measures the rest term of each setting. A common conversion of the phase clocks still fails. |
 | Small experiment | [Duet Transit](duet_transit/README.md) | Local clocks see a travelling payment. Its spatial pattern distinguishes two rest terms. The total price fails to scale with either measured frequency. |
+| Small experiment | [Duet Alternating](duet_alternating/README.md) | A change of sign gives a price that clocks can read. The price predicts a second signal. Only the passing payment affects distant clocks. |
 
 ## What we have learned
 
