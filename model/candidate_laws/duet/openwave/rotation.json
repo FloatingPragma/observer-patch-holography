@@ -1,0 +1,722 @@
+{
+  "material_ports": [
+    0,
+    1,
+    5
+  ],
+  "factorisation": [
+    {
+      "turns": 6,
+      "centre": [
+        0.0,
+        -1.0
+      ],
+      "spin_trace": [
+        0.0,
+        -0.0
+      ],
+      "full_trace": [
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "turns": 12,
+      "centre": [
+        -1.0,
+        -0.0
+      ],
+      "spin_trace": [
+        -1.0,
+        -0.0
+      ],
+      "full_trace": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "turns": 24,
+      "centre": [
+        1.0,
+        0.0
+      ],
+      "spin_trace": [
+        1.0,
+        0.0
+      ],
+      "full_trace": [
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "polar": {
+    "calibrated_axes": [
+      [
+        0.26286555606,
+        0.425325404176,
+        -0.866025403784
+      ],
+      [
+        -0.028890956689,
+        0.392365583242,
+        -0.919355514319
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "singular_values": [
+      1.68158439788,
+      0.371717451966,
+      0.18466198502
+    ],
+    "trials": [
+      {
+        "turns": 0,
+        "port_angle": 0.0,
+        "p4_by_setting": [
+          0.066987298108,
+          0.04032224284,
+          0.0
+        ],
+        "source_ticks_by_setting": [
+          1,
+          2,
+          2
+        ],
+        "receiver_ticks_by_setting": [
+          2,
+          2,
+          3
+        ],
+        "reconstructed_bloch": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "transverse_return": 1.0
+      },
+      {
+        "turns": 1,
+        "port_angle": 0.523598775598,
+        "p4_by_setting": [
+          0.0,
+          0.022263078304,
+          0.066987298108
+        ],
+        "source_ticks_by_setting": [
+          2,
+          3,
+          3
+        ],
+        "receiver_ticks_by_setting": [
+          3,
+          3,
+          4
+        ],
+        "reconstructed_bloch": [
+          -0.26286555606,
+          -0.425325404176,
+          0.866025403784
+        ],
+        "transverse_return": 0.933012701892
+      },
+      {
+        "turns": 3,
+        "port_angle": 1.570796326795,
+        "p4_by_setting": [
+          0.25,
+          0.340711387118,
+          0.5
+        ],
+        "source_ticks_by_setting": [
+          4,
+          5,
+          5
+        ],
+        "receiver_ticks_by_setting": [
+          5,
+          5,
+          6
+        ],
+        "reconstructed_bloch": [
+          -0.525731112119,
+          -0.850650808352,
+          0.0
+        ],
+        "transverse_return": 0.5
+      },
+      {
+        "turns": 6,
+        "port_angle": 3.14159265359,
+        "p4_by_setting": [
+          0.933012701892,
+          0.95967775716,
+          1.0
+        ],
+        "source_ticks_by_setting": [
+          7,
+          8,
+          8
+        ],
+        "receiver_ticks_by_setting": [
+          8,
+          8,
+          9
+        ],
+        "reconstructed_bloch": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "transverse_return": 0.0
+      },
+      {
+        "turns": 12,
+        "port_angle": 6.28318530718,
+        "p4_by_setting": [
+          0.066987298108,
+          0.04032224284,
+          0.0
+        ],
+        "source_ticks_by_setting": [
+          13,
+          14,
+          14
+        ],
+        "receiver_ticks_by_setting": [
+          14,
+          14,
+          15
+        ],
+        "reconstructed_bloch": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "transverse_return": 1.0
+      },
+      {
+        "turns": 24,
+        "port_angle": 12.566370614359,
+        "p4_by_setting": [
+          0.066987298108,
+          0.04032224284,
+          0.0
+        ],
+        "source_ticks_by_setting": [
+          25,
+          26,
+          26
+        ],
+        "receiver_ticks_by_setting": [
+          26,
+          26,
+          27
+        ],
+        "reconstructed_bloch": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "transverse_return": 1.0
+      }
+    ]
+  },
+  "phase": [
+    {
+      "axial_projector_value": 0,
+      "turns": 6,
+      "source_ticks": 7,
+      "receiver_ticks": 8,
+      "control": [
+        0.418203892771,
+        0.189476873246
+      ],
+      "driven": [
+        0.418203892771,
+        0.189476873246
+      ],
+      "phase_ratio": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "axial_projector_value": 0,
+      "turns": 12,
+      "source_ticks": 13,
+      "receiver_ticks": 14,
+      "control": [
+        0.281058201999,
+        -0.174785922962
+      ],
+      "driven": [
+        0.281058201999,
+        -0.174785922962
+      ],
+      "phase_ratio": [
+        1.0,
+        -0.0
+      ]
+    },
+    {
+      "axial_projector_value": 0,
+      "turns": 24,
+      "source_ticks": 25,
+      "receiver_ticks": 26,
+      "control": [
+        -0.110953670751,
+        -0.079497751946
+      ],
+      "driven": [
+        -0.110953670751,
+        -0.079497751946
+      ],
+      "phase_ratio": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "axial_projector_value": 1,
+      "turns": 6,
+      "source_ticks": 7,
+      "receiver_ticks": 8,
+      "control": [
+        0.267436758478,
+        0.373193732046
+      ],
+      "driven": [
+        -0.267436758478,
+        -0.373193732046
+      ],
+      "phase_ratio": [
+        -1.0,
+        -0.0
+      ]
+    },
+    {
+      "axial_projector_value": 1,
+      "turns": 12,
+      "source_ticks": 13,
+      "receiver_ticks": 14,
+      "control": [
+        0.330796504354,
+        -0.010839948509
+      ],
+      "driven": [
+        0.330796504354,
+        -0.010839948509
+      ],
+      "phase_ratio": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "axial_projector_value": 1,
+      "turns": 24,
+      "source_ticks": 25,
+      "receiver_ticks": 26,
+      "control": [
+        -0.05633982154,
+        -0.124323908105
+      ],
+      "driven": [
+        -0.05633982154,
+        -0.124323908105
+      ],
+      "phase_ratio": [
+        1.0,
+        -0.0
+      ]
+    }
+  ],
+  "charge": [
+    {
+      "turns": 0,
+      "word": "balanced",
+      "charged": 0,
+      "source_ticks": [
+        1,
+        2
+      ],
+      "receiver_ticks": [
+        2,
+        2
+      ],
+      "terminal_probabilities": [
+        [
+          0.517682201171,
+          0.0,
+          0.0,
+          0.446090012595,
+          0.036227786234
+        ],
+        [
+          0.456886646192,
+          0.0,
+          0.0,
+          0.504187628142,
+          0.038925725667
+        ]
+      ],
+      "normalized_amplitude": [
+        0.961274866767,
+        0.094674877422
+      ],
+      "charge_ratio": [
+        1.0,
+        0.0
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 0,
+      "word": "balanced",
+      "charged": 1,
+      "source_ticks": [
+        1,
+        2
+      ],
+      "receiver_ticks": [
+        2,
+        2
+      ],
+      "terminal_probabilities": [
+        [
+          0.4166441621,
+          0.0,
+          0.0,
+          0.547128051665,
+          0.036227786234
+        ],
+        [
+          0.358852436404,
+          0.0,
+          0.0,
+          0.60222183793,
+          0.038925725667
+        ]
+      ],
+      "normalized_amplitude": [
+        0.950388176086,
+        -0.172554387509
+      ],
+      "charge_ratio": [
+        0.961667188493,
+        -0.274219289211
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 12,
+      "word": "balanced",
+      "charged": 0,
+      "source_ticks": [
+        13,
+        14
+      ],
+      "receiver_ticks": [
+        14,
+        14
+      ],
+      "terminal_probabilities": [
+        [
+          0.253749636504,
+          0.0,
+          0.0,
+          0.686396248467,
+          0.059854115029
+        ],
+        [
+          0.279715950777,
+          0.0,
+          0.0,
+          0.659452177979,
+          0.060831871244
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.280423590604,
+        -0.92432424599
+      ],
+      "charge_ratio": [
+        1.0,
+        0.0
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 12,
+      "word": "balanced",
+      "charged": 1,
+      "source_ticks": [
+        13,
+        14
+      ],
+      "receiver_ticks": [
+        14,
+        14
+      ],
+      "terminal_probabilities": [
+        [
+          0.280038560483,
+          0.0,
+          0.0,
+          0.660107324489,
+          0.059854115029
+        ],
+        [
+          0.312672263922,
+          0.0,
+          0.0,
+          0.626495864834,
+          0.060831871244
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.523141703699,
+        -0.811994741204
+      ],
+      "charge_ratio": [
+        0.961667188493,
+        -0.274219289211
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 12,
+      "word": "driven",
+      "charged": 0,
+      "source_ticks": [
+        13,
+        14
+      ],
+      "receiver_ticks": [
+        14,
+        14
+      ],
+      "terminal_probabilities": [
+        [
+          0.253749636504,
+          0.0,
+          0.0,
+          0.686396248467,
+          0.059854115029
+        ],
+        [
+          0.279715950777,
+          0.0,
+          0.0,
+          0.659452177979,
+          0.060831871244
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.280423590604,
+        -0.92432424599
+      ],
+      "charge_ratio": [
+        1.0,
+        0.0
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 12,
+      "word": "driven",
+      "charged": 1,
+      "source_ticks": [
+        13,
+        14
+      ],
+      "receiver_ticks": [
+        14,
+        14
+      ],
+      "terminal_probabilities": [
+        [
+          0.280038560483,
+          0.0,
+          0.0,
+          0.660107324489,
+          0.059854115029
+        ],
+        [
+          0.312672263922,
+          0.0,
+          0.0,
+          0.626495864834,
+          0.060831871244
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.523141703699,
+        -0.811994741204
+      ],
+      "charge_ratio": [
+        0.961667188493,
+        -0.274219289211
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 24,
+      "word": "balanced",
+      "charged": 0,
+      "source_ticks": [
+        25,
+        26
+      ],
+      "receiver_ticks": [
+        26,
+        26
+      ],
+      "terminal_probabilities": [
+        [
+          0.526204592259,
+          0.0,
+          0.0,
+          0.407910229412,
+          0.065885178329
+        ],
+        [
+          0.531725601439,
+          0.0,
+          0.0,
+          0.402225194334,
+          0.066049204227
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.746632354827,
+        0.612823652136
+      ],
+      "charge_ratio": [
+        1.0,
+        0.0
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 24,
+      "word": "balanced",
+      "charged": 1,
+      "source_ticks": [
+        25,
+        26
+      ],
+      "receiver_ticks": [
+        26,
+        26
+      ],
+      "terminal_probabilities": [
+        [
+          0.543698060769,
+          0.0,
+          0.0,
+          0.390416760902,
+          0.065885178329
+        ],
+        [
+          0.544812875845,
+          0.0,
+          0.0,
+          0.389137919928,
+          0.066049204227
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.549963771205,
+        0.794073392234
+      ],
+      "charge_ratio": [
+        0.961667188493,
+        -0.274219289211
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 24,
+      "word": "driven",
+      "charged": 0,
+      "source_ticks": [
+        25,
+        26
+      ],
+      "receiver_ticks": [
+        26,
+        26
+      ],
+      "terminal_probabilities": [
+        [
+          0.526204592259,
+          0.0,
+          0.0,
+          0.407910229412,
+          0.065885178329
+        ],
+        [
+          0.531725601439,
+          0.0,
+          0.0,
+          0.402225194334,
+          0.066049204227
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.746632354827,
+        0.612823652136
+      ],
+      "charge_ratio": [
+        1.0,
+        0.0
+      ],
+      "complete_delivery_versions": 4
+    },
+    {
+      "turns": 24,
+      "word": "driven",
+      "charged": 1,
+      "source_ticks": [
+        25,
+        26
+      ],
+      "receiver_ticks": [
+        26,
+        26
+      ],
+      "terminal_probabilities": [
+        [
+          0.543698060769,
+          0.0,
+          0.0,
+          0.390416760902,
+          0.065885178329
+        ],
+        [
+          0.544812875845,
+          0.0,
+          0.0,
+          0.389137919928,
+          0.066049204227
+        ]
+      ],
+      "normalized_amplitude": [
+        -0.549963771205,
+        0.794073392234
+      ],
+      "charge_ratio": [
+        0.961667188493,
+        -0.274219289211
+      ],
+      "complete_delivery_versions": 4
+    }
+  ]
+}

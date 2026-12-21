@@ -2,7 +2,7 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "duet",
  "title": "Duet",
- "summary": "The observers repeatedly recognise a mobile clock disturbance on one settled 20-home sphere. The minimum reserve makes one half-unit indivisible. Diffusion explains the pulse readings. [What the proof establishes](openwave/row_04/README.md) · [Shared particle tests](openwave/README.md).",
+ "summary": "A mobile clock response persists on the settled 20-home sphere. Diffusion fits the [single pulse](openwave/row_04/README.md). In a separate [free exchange](openwave/RETURN_CLOCK.md), two instruments agree on a phase increment. The excitation’s rest energy remains open. [Shared particle tests](openwave/README.md).",
  "parameters": {
   "beta": {
    "value": 0.0625,
@@ -46,6 +46,27 @@
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
+  },
+  "histories": {
+   "title": "Agreement and order",
+   "why": "Separate the common history from a chosen replay order.",
+   "status": "pass",
+   "detail": "The 20 recipients agree on 27,149 events. Their records leave 345,526 pairs unordered.",
+   "source": "model/candidate_laws/duet/openwave/HISTORIES.md"
+  },
+  "ball": {
+   "title": "Bearings and depth",
+   "why": "Test how much of a spatial metric the same payments determine.",
+   "status": "pass",
+   "detail": "All 1,140 moves give the two moment formulas. The corresponding curvatures are 0.708204 and 1.",
+   "source": "model/candidate_laws/duet/README.md#where-curvature-enters"
+  },
+  "spatial_clock": {
+   "title": "Timing the motion",
+   "why": "Compare squared movement with an observer’s own clock.",
+   "status": "pass",
+   "detail": "Observer 13 measures 2.280 ± 0.037 against 2.292 for total movement. Both complete descriptions fit.",
+   "source": "model/candidate_laws/duet/geometry/CLOCK.md"
   },
   "pulse": {
    "title": "Single release",
@@ -102,22 +123,66 @@
    "status": "pass",
    "detail": "The two-score preparation shifts by -0.163627 radians per extra ready answer. The upper doublet alone has zero shift.",
    "source": "model/candidate_laws/duet/openwave/TICKS.md"
+  },
+  "return_clock": {
+   "title": "Independent clock readings",
+   "why": "Predict a freely initiated phase from work outcomes.",
+   "status": "pass",
+   "detail": "Work gives 0.163627. The calibrated phase comparison gives 0.163627 radians per ready tick. A single damped sine misses age five.",
+   "source": "model/candidate_laws/duet/openwave/RETURN_CLOCK.md"
+  },
+  "clock_control": {
+   "title": "Energy controls",
+   "why": "Check which energy the transition can measure.",
+   "status": "pass",
+   "detail": "All 6 preparations give 0.163627 radians per tick, including opposite work signs and an extra carried unit.",
+   "source": "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md"
+  },
+  "sectors": {
+   "title": "Memory at one home",
+   "why": "Distinguish a stable local label from counting error.",
+   "status": "pass",
+   "detail": "At the floor, 362 ticks in 384 questions separate the two blocks with either error below 0.000074.",
+   "source": "model/candidate_laws/duet/openwave/SECTORS.md"
+  },
+  "current": {
+   "title": "Response of the hand",
+   "why": "Check how much of a five-level preparation the observers can distinguish.",
+   "status": "pass",
+   "detail": "Response rank 25 with phase and 10 with work alone. The inferred algebra has dimension 12.",
+   "source": "model/candidate_laws/duet/openwave/CURRENT.md"
+  },
+  "rotation": {
+   "title": "Axial sign",
+   "why": "Separate a spin sign from an ordinary polar return and a link phase.",
+   "status": "pass",
+   "detail": "On the active axial ray, half, one and two turns give signs -1, +1, +1 against the matched reference.",
+   "source": "model/candidate_laws/duet/openwave/ROTATION.md"
+  },
+  "field": {
+   "title": "Outward work",
+   "why": "Test whether separation alone determines work and the next clock reading.",
+   "status": "pass",
+   "detail": "The same outward step can cost or return one unit. The next ready probabilities at 13 are 0.419949 and 0.394505.",
+   "source": "model/candidate_laws/duet/openwave/FIELD.md"
   }
  },
  "requirements": [
   {
    "id": "history",
    "title": "1 · A patch is a history",
-   "intro": "The delivery check uses all 20 homes after the pulse returns.",
+   "intro": "All 20 observers compare the same pulse archive. Delivery starts with the stopped local lists at version zero.",
    "criteria": [
     {
      "id": "H-BALL",
      "title": "A journal is a ball of contacts",
      "requires": "Version r of every journal holds exactly the repair records within its causal cone r_origin + d <= r.",
      "why": "An observer's history is what reached it, one contact per round.",
-     "status": "open",
-     "evidence": [],
-     "note": "Delivery after four versions is checked. Earlier versions need a separate comparison."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/HISTORIES.md"
+     ],
+     "note": "Every first arrival agrees with the distance to the nearest participant. All 80 publications agree in both schedules. The stop uses global completion. A local seal remains open."
     },
     {
      "id": "H-SURFACE",
@@ -149,9 +214,12 @@
      "title": "Each observer reconstructs a ball around itself",
      "requires": "Each observer keeps one count and three coordinates forming nested balls related by an exact frame shift.",
      "why": "Space is how observers read their records.",
-     "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/geometry/CLOCK.md",
+      "model/candidate_laws/duet/README.md"
+     ],
+     "note": "Two bearings give five interior radii and a retained direction. The observer centre and independent frame shifts remain open."
     },
     {
      "id": "W-FIELD",
@@ -167,9 +235,11 @@
      "title": "Who read whose record is one causal order",
      "requires": "The reads between journal versions form one partial order shared by every observer.",
      "why": "Observers agree on which event came before which.",
-     "status": "open",
-     "evidence": [],
-     "note": "Shared payments have matched keys. A whole-history order theorem remains open."
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/HISTORIES.md"
+     ],
+     "note": "All 20 observers reconstruct the least causal order on the fixed 27,149 events. The controls reject a cycle and a reversed dependency. This order supplies no duration."
     },
     {
      "id": "G1",
@@ -177,8 +247,11 @@
      "requires": "Observers place their records in one geometry with calibrated distances and clocks and relate their frames.",
      "why": "Einstein's equation compares regions of one shared geometry.",
      "status": "open",
-     "evidence": [],
-     "note": "Home ticks lack a common range calibration."
+     "evidence": [
+      "model/candidate_laws/duet/geometry/CLOCK.md",
+      "model/candidate_laws/duet/README.md"
+     ],
+     "note": "Observer 13’s clock agrees with the predicted motion. Two curvature assignments survive. Common rulers and frames remain open."
     },
     {
      "id": "G2",
@@ -246,36 +319,44 @@
      "title": "Every order of service gives one history",
      "requires": "Compatible schedules leave identical observer record distributions.",
      "why": "Shared facts cannot depend on who repairs first.",
-     "status": "open",
-     "evidence": [],
-     "note": "Reordering payment records preserves the pair verdict. Changing the repair schedule is a separate test."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/HISTORIES.md"
+     ],
+     "note": "Compatible schedules agree on a fixed dependency graph. Thirteen events can straddle the return. Cutting there changes the stopped record."
     },
     {
      "id": "FT-LOCAL",
      "title": "No signal without contact",
      "requires": "A local write leaves the statistics of every separate register unchanged.",
      "why": "An observer learns of a distant change only through contacts.",
-     "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/HISTORIES.md"
+     ],
+     "note": "A complete quiet comparison preserves a remote marginal. Conditioning on both ready alters it. The archive stop consults distant records."
     },
     {
      "id": "FT-BORN",
      "title": "Records obey the quantum rules",
      "requires": "Outcome weights follow traces against one state with Lueders update and Tsirelson bound.",
      "why": "Measured frequencies follow the Born rule.",
-     "status": "open",
-     "evidence": [],
-     "note": "The tested doublet has normalized outcomes. A complete operational derivation remains open."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/HISTORIES.md"
+     ],
+     "note": "All 625 entries of the completeness relation agree on the quiet comparison. The instrument declares the quantum probability rule."
     },
     {
      "id": "FT-CURRENT",
      "title": "Twelve faithful port answers force su(3) + su(2) + u(1)",
      "requires": "The twelve port answers are faithful, reversible and closed, and every turn of the cell acts through them.",
      "why": "The gauge algebra comes out of the twelve-port cell.",
-     "status": "open",
-     "evidence": [],
-     "note": "The turn checks preserve a doublet. They do not measure the full current."
+     "status": "partial",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/CURRENT.md"
+     ],
+     "note": "The three active settings resolve all 25 coordinates. Their inferred generators span 12 dimensions. The twelve reversible port responses and proper turns remain open."
     },
     {
      "id": "FT-GLOBAL",
@@ -283,8 +364,10 @@
      "requires": "Loops, fluxes and charged lines select one global form of the gauge group.",
      "why": "The global group decides which charges can occur.",
      "status": "open",
-     "evidence": [],
-     "note": "Unassessed on Duet."
+     "evidence": [
+      "model/candidate_laws/duet/openwave/CURRENT.md"
+     ],
+     "note": "A uniform shift of the link generator leaves every comparison unchanged. The absolute charge reference and realized global group are open."
     },
     {
      "id": "FT-PAIRS",
@@ -301,8 +384,10 @@
      "requires": "Each lasting pattern of the law is identified with one particle type by its records.",
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "status": "open",
-     "evidence": [],
-     "note": "A lasting response has no species identification."
+     "evidence": [
+      "model/candidate_laws/duet/openwave/CURRENT.md"
+     ],
+     "note": "A sharp phase answer leaves one ray. The full comparison sees five levels even on a vacancy. The particle content and exchange statistics remain open."
     }
    ]
   },
@@ -352,16 +437,17 @@
      "upstream_number": 1,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/RELEASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "The signed seam record tracks changes of load. Integer labels are supplied. No calibrated charge or independent exclusion of fractional signals.",
+     "note": "A return resolves a relative link phase. Any common charge shift gives identical records. An electric unit and the exclusion of isolated fractional charges remain open.",
      "row_review": {
-      "reading": "The signed seam record tracks changes of load.",
-      "limit": "Integer labels are supplied. No calibrated charge or independent exclusion of fractional signals.",
-      "source": "model/candidate_laws/duet/openwave/RELEASE.md",
+      "reading": "A return resolves a relative link phase. Any common charge shift gives identical records.",
+      "limit": "An electric unit and the exclusion of isolated fractional charges remain open.",
+      "source": "model/candidate_laws/duet/openwave/CURRENT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -375,6 +461,8 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
+      "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/TICKS.md"
@@ -382,11 +470,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "The logged half-unit is a supplied preparation. No dynamical mass selection or anchored prediction.",
+     "note": "Reversing endpoint work and adding carried reserve leave the same transition frequency. The rest component, 511 keV calibration and a second quantitative prediction remain open.",
      "row_review": {
-      "reading": "The logged half-unit is a supplied preparation.",
-      "limit": "No dynamical mass selection or anchored prediction.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Reversing endpoint work and adding carried reserve leave the same transition frequency.",
+      "limit": "The rest component, 511 keV calibration and a second quantitative prediction remain open.",
+      "source": "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -398,20 +486,22 @@
      "domain": "PARTICLE - ELECTRON",
      "regime": "dynamic",
      "upstream_number": 3,
-     "status": "open",
+     "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
-      "model/candidate_laws/duet/openwave/TICKS.md"
+      "model/candidate_laws/duet/openwave/TICKS.md",
+      "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A transported two-score clock shifts by −0.163627 radians per extra sender tick. The score gap and reference are supplied. The stable pulse has no such measured beat.",
+     "note": "A free exchange starts a clock. Work and phase agree at 0.163627 radians per tick after calibration. Six controls identify a detector transition. A rigid frequency set by independent rest energy remains open.",
      "row_review": {
-      "reading": "A transported two-score clock shifts by −0.163627 radians per extra sender tick.",
-      "limit": "The score gap and reference are supplied. The stable pulse has no such measured beat.",
-      "source": "model/candidate_laws/duet/openwave/TICKS.md",
+      "reading": "A free exchange starts a clock. Work and phase agree at 0.163627 radians per tick after calibration.",
+      "limit": "Six controls identify a detector transition. A rigid frequency set by independent rest energy remains open.",
+      "source": "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -452,18 +542,19 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "No Duet assessment yet. Measure the stationary electron's intrinsic static dipole, gyromagnetic factor near two and Larmor response.",
+     "note": "A charged contact adds a relative phase of −5/18 radians. A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Measure the stationary electron's intrinsic static dipole, gyromagnetic factor near two and Larmor response.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "A charged contact adds a relative phase of −5/18 radians.",
+      "limit": "A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open.",
+      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -475,18 +566,19 @@
      "upstream_number": 6,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "No Duet assessment yet. Measure angular momentum hbar/2 on the same identified electron.",
+     "note": "Three calibrated polarization settings resolve a half-angle response for internal rotations. The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Measure angular momentum hbar/2 on the same identified electron.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Three calibrated polarization settings resolve a half-angle response for internal rotations.",
+      "limit": "The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified.",
+      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -498,18 +590,19 @@
      "upstream_number": 7,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
      ],
-     "note": "No Duet assessment yet. Measure a minus sign under a full turn or exchange of two cores. Test a dynamically selected half turn against a polar control for partial credit.",
+     "note": "The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns. The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Measure a minus sign under a full turn or exchange of two cores. Test a dynamically selected half turn against a polar control for partial credit.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns.",
+      "limit": "The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange.",
+      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -567,18 +660,19 @@
      "upstream_number": 10,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L113"
      ],
-     "note": "No Duet assessment yet. Distinguish three neutrino flavours, observe oscillations and extract PMNS angles.",
+     "note": "A home distinguishes two persistent labels from its own ticks. Three flavour readings, conversion during propagation and mixing angles remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Distinguish three neutrino flavours, observe oscillations and extract PMNS angles.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "A home distinguishes two persistent labels from its own ticks.",
+      "limit": "Three flavour readings, conversion during propagation and mixing angles remain open.",
+      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -590,18 +684,19 @@
      "upstream_number": 11,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L114"
      ],
-     "note": "No Duet assessment yet. Resolve three charged-lepton minima and compare their relative masses with 1, 207 and 3477.",
+     "note": "Two blocks remain distinguishable while turns mix the lower scores. Three charged mass minima and both mass ratios remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Resolve three charged-lepton minima and compare their relative masses with 1, 207 and 3477.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Two blocks remain distinguishable while turns mix the lower scores.",
+      "limit": "Three charged mass minima and both mass ratios remain open.",
+      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -613,18 +708,19 @@
      "upstream_number": 12,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
      ],
-     "note": "No Duet assessment yet. Recover fractional electric charge on the identified constituent.",
+     "note": "The link distinguishes a relative block response. A common charge offset cancels. An identified constituent with fractional electric charge and its distant whole-charge comparison remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Recover fractional electric charge on the identified constituent.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The link distinguishes a relative block response. A common charge offset cancels.",
+      "limit": "An identified constituent with fractional electric charge and its distant whole-charge comparison remain open.",
+      "source": "model/candidate_laws/duet/openwave/CURRENT.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -797,18 +893,19 @@
      "upstream_number": 20,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "No Duet assessment yet. Recover the far-field inverse-distance potential at elementary charge and derive its strength without fitting.",
+     "note": "The same outward step can cost or return one unit, depending on the previous edge reading. Far-field potential, range and an independent electric unit remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Recover the far-field inverse-distance potential at elementary charge and derive its strength without fitting.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The same outward step can cost or return one unit, depending on the previous edge reading.",
+      "limit": "Far-field potential, range and an independent electric unit remain open.",
+      "source": "model/candidate_laws/duet/openwave/FIELD.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -843,18 +940,19 @@
      "upstream_number": 22,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
      ],
-     "note": "No Duet assessment yet. Measure a linear confining potential between identified colour charges near 1 GeV/fm.",
+     "note": "The least work increases by one unit per extra contact at separations one through five. This bound uses integer payments. Colour, physical range and the Cornell slope remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Measure a linear confining potential between identified colour charges near 1 GeV/fm.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "The least work increases by one unit per extra contact at separations one through five.",
+      "limit": "This bound uses integer payments. Colour, physical range and the Cornell slope remain open.",
+      "source": "model/candidate_laws/duet/openwave/FIELD.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -866,18 +964,19 @@
      "upstream_number": 23,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L128"
      ],
-     "note": "No Duet assessment yet. Resolve a coupling that changes with measurement scale.",
+     "note": "Opposite payments occur at fixed contact separation and prices. A running coupling requires independent scales, strength and onset.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Resolve a coupling that changes with measurement scale.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Opposite payments occur at fixed contact separation and prices.",
+      "limit": "A running coupling requires independent scales, strength and onset.",
+      "source": "model/candidate_laws/duet/openwave/FIELD.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -889,18 +988,19 @@
      "upstream_number": 24,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L129"
      ],
-     "note": "No Duet assessment yet. Observe an identified muon decay into an electron with neutral products.",
+     "note": "Two windows on one home can disagree from counting error alone. An identified muon, electron and coincident neutral products remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Observe an identified muon decay into an electron with neutral products.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Two windows on one home can disagree from counting error alone.",
+      "limit": "An identified muon, electron and coincident neutral products remain open.",
+      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -912,18 +1012,19 @@
      "upstream_number": 25,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L130"
      ],
-     "note": "No Duet assessment yet. Resolve neutron decay into a proton, an electron and an antineutrino, and measure parity violation.",
+     "note": "A strict repair can prepare either persistent label at a home. There is no identified parent neutron, daughter coincidence or parity test yet.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Resolve neutron decay into a proton, an electron and an antineutrino, and measure parity violation.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "A strict repair can prepare either persistent label at a home.",
+      "limit": "There is no identified parent neutron, daughter coincidence or parity test yet.",
+      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -1004,18 +1105,19 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "No Duet assessment yet. Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed.",
+     "note": "Once every load is single, signed edges eventually stop changing almost surely. Other channels remain open. No paired transverse propagation or calibrated speed has been established.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "Once every load is single, signed edges eventually stop changing almost surely.",
+      "limit": "Other channels remain open. No paired transverse propagation or calibrated speed has been established.",
+      "source": "model/candidate_laws/duet/openwave/FIELD.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     },
     {
@@ -1027,6 +1129,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/TICKS.md"
@@ -1034,11 +1137,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The measured load channel has relaxation modes on the finite graph. No calibrated matter-wave dispersion.",
+     "note": "On all returns the work reading predicts the temporal phase signal through the calibrated instrument. There is no corresponding spatial phase, invariant mass or test of dispersion yet.",
      "row_review": {
-      "reading": "The measured load channel has relaxation modes on the finite graph.",
-      "limit": "No calibrated matter-wave dispersion.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "On all returns the work reading predicts the temporal phase signal through the calibrated instrument.",
+      "limit": "There is no corresponding spatial phase, invariant mass or test of dispersion yet.",
+      "source": "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1052,18 +1155,19 @@
      "upstream_number": 31,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L138"
      ],
-     "note": "No Duet assessment yet. Observe standing-wave bound levels with a hydrogen-like spectrum.",
+     "note": "A turn can change the lower block’s ready rate. A bound atomic preparation, calibrated energy levels and held transition predictions remain open.",
      "row_review": {
-      "reading": "No Duet assessment yet.",
-      "limit": "Observe standing-wave bound levels with a hydrogen-like spectrum.",
-      "source": "model/candidate_laws/duet/openwave/README.md",
+      "reading": "A turn can change the lower block’s ready rate.",
+      "limit": "A bound atomic preparation, calibrated energy levels and held transition predictions remain open.",
+      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
       "expected_mark": "🚧",
-      "assessed": false
+      "assessed": true
      }
     }
    ]

@@ -1,0 +1,270 @@
+{
+  "archive_sha256": "d701b25e7b42d9d9d0717b35c176479659b748cb989ecef9a085510759f2e5db",
+  "journal_sha256": "88d6150851dd5ac7c03c6b93323383335aac41c14c2a4d8ec6af88680297d163",
+  "delivery": {
+    "versions": 4,
+    "origin_diameter": 5,
+    "home0_antipode": 13,
+    "first_home0_packet_arrival_at_19": 3,
+    "first_home19_packet_arrival_at_0": 1,
+    "events_by_home_version": [
+      [
+        3728,
+        9444,
+        17266,
+        25072,
+        27149
+      ],
+      [
+        3779,
+        9641,
+        17281,
+        25121,
+        27149
+      ],
+      [
+        3845,
+        9541,
+        17438,
+        25053,
+        27149
+      ],
+      [
+        3732,
+        9578,
+        17317,
+        25101,
+        27149
+      ],
+      [
+        3702,
+        9411,
+        17238,
+        25104,
+        27149
+      ],
+      [
+        3812,
+        9531,
+        17339,
+        25174,
+        27149
+      ],
+      [
+        3668,
+        9439,
+        17263,
+        25073,
+        27149
+      ],
+      [
+        3659,
+        9316,
+        17170,
+        25098,
+        27149
+      ],
+      [
+        3745,
+        9433,
+        17320,
+        25085,
+        27149
+      ],
+      [
+        3749,
+        9645,
+        17434,
+        25124,
+        27149
+      ],
+      [
+        3688,
+        9524,
+        17346,
+        25131,
+        27149
+      ],
+      [
+        3713,
+        9389,
+        17269,
+        25023,
+        27149
+      ],
+      [
+        3681,
+        9462,
+        17167,
+        25114,
+        27149
+      ],
+      [
+        3745,
+        9479,
+        17296,
+        25126,
+        27149
+      ],
+      [
+        3721,
+        9518,
+        17391,
+        25155,
+        27149
+      ],
+      [
+        3730,
+        9502,
+        17341,
+        25105,
+        27149
+      ],
+      [
+        3637,
+        9428,
+        17168,
+        25106,
+        27149
+      ],
+      [
+        3657,
+        9403,
+        17178,
+        25076,
+        27149
+      ],
+      [
+        3745,
+        9570,
+        17343,
+        25137,
+        27149
+      ],
+      [
+        3761,
+        9572,
+        17422,
+        25170,
+        27149
+      ]
+    ],
+    "redundant_imports_by_version": [
+      108162,
+      413317,
+      881800,
+      1465612
+    ],
+    "receipt_versions_sha256": "257cfe6233cc87c539ef319d99f15e4df2f03a0b15a109de2bf40567315230b5",
+    "ordered_packet_dictionary_sha256": "64df04dffe4e8b3abf71f9eba9f893dd7899e7090f8299fdb4f92f113ac43a5f",
+    "async_publications": 80,
+    "async_protocol_sha256": "95ad651054c928370dc53ebbd538624433b570063be91764f74f2aa23d49161c",
+    "terminal_rejoins": 20,
+    "unchanged_extra_version": true,
+    "rejected_missing_import": true,
+    "rejected_conflicting_copy": true
+  },
+  "shared_order": {
+    "events": 27149,
+    "direct_links": 57573,
+    "strict_pairs": 368175000,
+    "incomparable_pairs": 345526,
+    "marks": [
+      {
+        "key": [
+          "reserve",
+          22,
+          2
+        ],
+        "sender": 0,
+        "receiver": 6,
+        "sender_tick": 18,
+        "receiver_tick": 26
+      },
+      {
+        "key": [
+          "reserve",
+          28,
+          83
+        ],
+        "sender": 14,
+        "receiver": 19,
+        "sender_tick": 3463,
+        "receiver_tick": 3510
+      },
+      {
+        "key": [
+          "reserve",
+          8,
+          91
+        ],
+        "sender": 19,
+        "receiver": 5,
+        "sender_tick": 3538,
+        "receiver_tick": 3595
+      },
+      {
+        "key": [
+          "reserve",
+          22,
+          94
+        ],
+        "sender": 6,
+        "receiver": 0,
+        "sender_tick": 3566,
+        "receiver_tick": 3633
+      }
+    ],
+    "echo_ticks_at_0": 3615,
+    "turnaround_ticks_at_19": 28,
+    "first_question_at_0": {
+      "0": true,
+      "6": true,
+      "19": false
+    },
+    "all_payments_ordered": 103,
+    "first_face_order": [
+      1,
+      5,
+      0
+    ],
+    "three_way_cycle_rejected": true,
+    "reversed_dependency_rejected": true,
+    "return_cut": {
+      "earliest": 27136,
+      "latest": 27149,
+      "concurrent_events": 13,
+      "example_key": [
+        "face",
+        7,
+        559
+      ],
+      "other_home": 2,
+      "terminal_ticks_early_late": [
+        3750,
+        3752
+      ],
+      "all_fixed_events_agree": true
+    }
+  },
+  "controls": {
+    "competing_orders_recipients": [
+      1,
+      6
+    ],
+    "first_ready_probabilities": [
+      0.946368855,
+      0.946368855,
+      0.803522574
+    ],
+    "first_outcomes": [
+      "quiet",
+      "quiet",
+      "waiting"
+    ],
+    "complete_kraus_branches": 4,
+    "local_matrix_units": 625,
+    "reference_all_outcomes": 0.5,
+    "reference_both_ready": 0.418908856
+  }
+}

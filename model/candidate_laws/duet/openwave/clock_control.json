@@ -1,0 +1,1252 @@
+{
+  "active_homes": [
+    0,
+    1,
+    4,
+    6
+  ],
+  "cases": [
+    {
+      "charge": 1,
+      "endpoint": 1,
+      "incoming": "upper",
+      "extra_half_units": 0,
+      "initial_work3": 0.7333333333333333,
+      "work_floor": 0.1333333333333333,
+      "birth_probability": 0.04513906090753844,
+      "phase_weights": [
+        0.24999999999999997,
+        0.0,
+        0.0,
+        0.24999999999999997,
+        0.49999999999999994
+      ],
+      "work_gap": 0.16362712429686882,
+      "phase_frequency": 0.1636271242968722,
+      "recurrence": [
+        1.6801629497017911,
+        -0.7249746232822354
+      ],
+      "max_held_residual": 1.249000902703301e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 0.002704,
+          "scaled_probability": 0.7718559988058077,
+          "joint_probability": 0.0020870986207709038,
+          "signed": -0.04838261353021184,
+          "unconditional_signed": -0.0001308265869856928,
+          "returned_work3": 0.6009801549477326,
+          "work_log_odds_shift": 0.16362712429686882
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.2047226553798172e-05,
+          "scaled_probability": 0.6894811472354068,
+          "joint_probability": 8.30633558531762e-06,
+          "signed": -0.07760613670465474,
+          "unconditional_signed": -9.349387108460076e-07,
+          "returned_work3": 0.6170872076953139,
+          "work_log_odds_shift": 0.3272542485937369
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 7.192374061969059e-08,
+          "scaled_probability": 0.6184791899233315,
+          "joint_probability": 4.448333683472205e-08,
+          "signed": -0.09531478854317783,
+          "unconditional_signed": -6.855396128400178e-09,
+          "returned_work3": 0.631660245055029,
+          "work_log_odds_shift": 0.4908813728906045
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 4.2939546638621243e-10,
+          "scaled_probability": 0.5568841282953645,
+          "joint_probability": 2.391235199924674e-10,
+          "signed": -0.10388189654706141,
+          "unconditional_signed": -4.4606415416909705e-11,
+          "returned_work3": 0.6447409285832358,
+          "work_log_odds_shift": 0.6545084971874741
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 2.5635550232012683e-12,
+          "scaled_probability": 0.5031167341443845,
+          "joint_probability": 1.289767431072454e-12,
+          "signed": -0.10543771080581081,
+          "unconditional_signed": -2.7029537317107895e-13,
+          "returned_work3": 0.6563985399313,
+          "work_log_odds_shift": 0.8181356214843413
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.5304806108664288e-14,
+          "scaled_probability": 0.4559040195634633,
+          "joint_probability": 6.977522623579496e-15,
+          "signed": -0.10184079638224552,
+          "unconditional_signed": -1.5586536425822272e-15,
+          "returned_work3": 0.6667219646781359,
+          "work_log_odds_shift": 0.9817627457812113
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 9.1371976768145e-17,
+          "scaled_probability": 0.4142158435475316,
+          "joint_probability": 3.7847720433622645e-17,
+          "signed": -0.09466946817838928,
+          "unconditional_signed": -8.650136447048428e-18,
+          "returned_work3": 0.6758124832304742,
+          "work_log_odds_shift": 1.1453898700780787
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 5.455043389142986e-19,
+          "scaled_probability": 0.3772149795786701,
+          "joint_probability": 2.057724080636331e-19,
+          "signed": -0.0852281399093211,
+          "unconditional_signed": -4.6492320118129555e-20,
+          "returned_work3": 0.6837776698045437,
+          "work_log_odds_shift": 1.3090169943749457
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 1,
+          "before": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": 0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 0,
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": -0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            8,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 128
+      }
+    },
+    {
+      "charge": 1,
+      "endpoint": 4,
+      "incoming": "upper",
+      "extra_half_units": 0,
+      "initial_work3": 0.7333333333333333,
+      "work_floor": 0.1333333333333333,
+      "birth_probability": 0.04513906090753844,
+      "phase_weights": [
+        0.24999999999999997,
+        0.0,
+        0.0,
+        0.24999999999999997,
+        0.49999999999999994
+      ],
+      "work_gap": 0.16362712429686882,
+      "phase_frequency": 0.1636271242968647,
+      "recurrence": [
+        1.6801629497017936,
+        -0.7249746232822356
+      ],
+      "max_held_residual": 1.249000902703301e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 0.002017910447761194,
+          "scaled_probability": 0.748108486272522,
+          "joint_probability": 0.0015096159305081338,
+          "signed": 0.17035358932484237,
+          "unconditional_signed": 0.0003437582877122192,
+          "returned_work3": 0.6009801549477326,
+          "work_log_odds_shift": 0.16362712429686882
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 9.609097370291401e-06,
+          "scaled_probability": 0.6682680424454336,
+          "joint_probability": 6.421452689312198e-06,
+          "signed": 0.11578793018609997,
+          "unconditional_signed": 1.1126174954627375e-06,
+          "returned_work3": 0.6170872076953139,
+          "work_log_odds_shift": 0.3272542485937369
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 5.736774549427702e-08,
+          "scaled_probability": 0.5994505857056995,
+          "joint_probability": 3.438912863715987e-08,
+          "signed": 0.0710405610757888,
+          "unconditional_signed": 4.075436827566494e-09,
+          "returned_work3": 0.6316602450550292,
+          "work_log_odds_shift": 0.490881372890606
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 3.424940029509076e-10,
+          "scaled_probability": 0.5397506048962555,
+          "joint_probability": 1.8486134526609228e-10,
+          "signed": 0.035416407578270095,
+          "unconditional_signed": 1.2129907201622583e-11,
+          "returned_work3": 0.6447409285832357,
+          "work_log_odds_shift": 0.6545084971874726
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 2.0447403161248216e-12,
+          "scaled_probability": 0.48763745955393656,
+          "joint_probability": 9.970919732026212e-13,
+          "signed": 0.008002731820868664,
+          "unconditional_signed": 1.6363508393265162e-14,
+          "returned_work3": 0.6563985399313,
+          "work_log_odds_shift": 0.8181356214843413
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 1.2207404872386995e-14,
+          "scaled_probability": 0.441877327492262,
+          "joint_probability": 5.394175440626383e-15,
+          "signed": -0.012230103240243276,
+          "unconditional_signed": -1.4929782188474174e-16,
+          "returned_work3": 0.6667219646781359,
+          "work_log_odds_shift": 0.9817627457812113
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 7.288002908887758e-17,
+          "scaled_probability": 0.40147176181292127,
+          "joint_probability": 2.9259273679288636e-17,
+          "signed": -0.026350343822347584,
+          "unconditional_signed": -1.9204138242746177e-18,
+          "returned_work3": 0.675812483230474,
+          "work_log_odds_shift": 1.1453898700780765
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 4.351046512768811e-19,
+          "scaled_probability": 0.3656092947499624,
+          "joint_probability": 1.5907830469576883e-19,
+          "signed": -0.035406356912913606,
+          "unconditional_signed": -1.5405470577578064e-20,
+          "returned_work3": 0.6837776698045437,
+          "work_log_odds_shift": 1.3090169943749457
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 1,
+          "before": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": 0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 4,
+          "choice": 1,
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "outcome": "odd",
+          "port": 5,
+          "angle": 0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 128
+      }
+    },
+    {
+      "charge": -1,
+      "endpoint": 1,
+      "incoming": "upper",
+      "extra_half_units": 0,
+      "initial_work3": 0.7333333333333333,
+      "work_floor": 0.1333333333333333,
+      "birth_probability": 0.04513906090753844,
+      "phase_weights": [
+        0.24999999999999997,
+        0.0,
+        0.0,
+        0.24999999999999997,
+        0.49999999999999994
+      ],
+      "work_gap": 0.16362712429686882,
+      "phase_frequency": 0.16362712429687903,
+      "recurrence": [
+        1.6801629497017916,
+        -0.7249746232822375
+      ],
+      "max_held_residual": 3.0531133177191805e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 0.002704,
+          "scaled_probability": 0.7718559988058078,
+          "joint_probability": 0.002087098620770904,
+          "signed": -0.03984352269046029,
+          "unconditional_signed": -0.00010773688535500463,
+          "returned_work3": 0.6009801549477326,
+          "work_log_odds_shift": 0.16362712429686882
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.2047226553798172e-05,
+          "scaled_probability": 0.6894811472354068,
+          "joint_probability": 8.30633558531762e-06,
+          "signed": -0.07062814856866163,
+          "unconditional_signed": -8.508733068819828e-07,
+          "returned_work3": 0.6170872076953139,
+          "work_log_odds_shift": 0.3272542485937369
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 7.192374061969059e-08,
+          "scaled_probability": 0.6184791899233315,
+          "joint_probability": 4.448333683472205e-08,
+          "signed": -0.08978125557834517,
+          "unconditional_signed": -6.457403738727046e-09,
+          "returned_work3": 0.631660245055029,
+          "work_log_odds_shift": 0.4908813728906045
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 4.2939546638621243e-10,
+          "scaled_probability": 0.5568841282953645,
+          "joint_probability": 2.391235199924674e-10,
+          "signed": -0.09964352379875549,
+          "unconditional_signed": -4.278647737393227e-11,
+          "returned_work3": 0.6447409285832358,
+          "work_log_odds_shift": 0.6545084971874741
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 2.5635550232012683e-12,
+          "scaled_probability": 0.5031167341443844,
+          "joint_probability": 1.2897674310724536e-12,
+          "signed": -0.10232822492368092,
+          "unconditional_signed": -2.623240350183714e-13,
+          "returned_work3": 0.6563985399313,
+          "work_log_odds_shift": 0.8181356214843413
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.5304806108664288e-14,
+          "scaled_probability": 0.4559040195634634,
+          "joint_probability": 6.9775226235794975e-15,
+          "signed": -0.09968906609700284,
+          "unconditional_signed": -1.525721827768447e-15,
+          "returned_work3": 0.6667219646781358,
+          "work_log_odds_shift": 0.9817627457812094
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 9.1371976768145e-17,
+          "scaled_probability": 0.4142158435475316,
+          "joint_probability": 3.7847720433622645e-17,
+          "signed": -0.09330850903137176,
+          "unconditional_signed": -8.525782919484749e-18,
+          "returned_work3": 0.675812483230474,
+          "work_log_odds_shift": 1.1453898700780765
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 5.455043389142986e-19,
+          "scaled_probability": 0.37721497957867,
+          "joint_probability": 2.0577240806363302e-19,
+          "signed": -0.08450145662739338,
+          "unconditional_signed": -4.60959112348215e-20,
+          "returned_work3": 0.6837776698045438,
+          "work_log_odds_shift": 1.3090169943749481
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 0,
+          "before": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": -0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 1,
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "after": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": 0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            8,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 128
+      }
+    },
+    {
+      "charge": -1,
+      "endpoint": 4,
+      "incoming": "upper",
+      "extra_half_units": 0,
+      "initial_work3": 0.7333333333333333,
+      "work_floor": 0.1333333333333333,
+      "birth_probability": 0.04513906090753844,
+      "phase_weights": [
+        0.24999999999999997,
+        0.0,
+        0.0,
+        0.24999999999999997,
+        0.49999999999999994
+      ],
+      "work_gap": 0.16362712429686882,
+      "phase_frequency": 0.16362712429687834,
+      "recurrence": [
+        1.680162949701848,
+        -0.7249746232822859
+      ],
+      "max_held_residual": 6.800116025829084e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 0.002017910447761194,
+          "scaled_probability": 0.748108486272522,
+          "joint_probability": 0.0015096159305081338,
+          "signed": 0.22463493300396134,
+          "unconditional_signed": 0.00045329317824082944,
+          "returned_work3": 0.6009801549477326,
+          "work_log_odds_shift": 0.16362712429686882
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 9.609097370291401e-06,
+          "scaled_probability": 0.6682680424454335,
+          "joint_probability": 6.421452689312197e-06,
+          "signed": 0.2069894326957849,
+          "unconditional_signed": 1.9889816133951756e-06,
+          "returned_work3": 0.617087207695314,
+          "work_log_odds_shift": 0.3272542485937382
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 5.736774549427702e-08,
+          "scaled_probability": 0.5994505857056995,
+          "joint_probability": 3.438912863715987e-08,
+          "signed": 0.18492134986467365,
+          "unconditional_signed": 1.0608520935494756e-08,
+          "returned_work3": 0.6316602450550292,
+          "work_log_odds_shift": 0.490881372890606
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 3.424940029509076e-10,
+          "scaled_probability": 0.5397506048962554,
+          "joint_probability": 1.8486134526609226e-10,
+          "signed": 0.16063591465943675,
+          "unconditional_signed": 5.501683742939087e-11,
+          "returned_work3": 0.644740928583236,
+          "work_log_odds_shift": 0.6545084971874755
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 2.0447403161248216e-12,
+          "scaled_probability": 0.48763745955393656,
+          "joint_probability": 9.970919732026212e-13,
+          "signed": 0.1358312262472605,
+          "unconditional_signed": 2.7773958449644555e-13,
+          "returned_work3": 0.6563985399313,
+          "work_log_odds_shift": 0.8181356214843413
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 1.2207404872386995e-14,
+          "scaled_probability": 0.44187732749226194,
+          "joint_probability": 5.394175440626382e-15,
+          "signed": 0.11176163203738618,
+          "unconditional_signed": 1.3643194914791104e-15,
+          "returned_work3": 0.6667219646781358,
+          "work_log_odds_shift": 0.9817627457812094
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 7.288002908887758e-17,
+          "scaled_probability": 0.40147176181292127,
+          "joint_probability": 2.9259273679288636e-17,
+          "signed": 0.08930356126884932,
+          "unconditional_signed": 6.5084461430141e-18,
+          "returned_work3": 0.675812483230474,
+          "work_log_odds_shift": 1.1453898700780765
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 1,
+          "setting_probability": 4.351046512768811e-19,
+          "scaled_probability": 0.3656092947499624,
+          "joint_probability": 1.5907830469576883e-19,
+          "signed": 0.06902018783663276,
+          "unconditional_signed": 3.003100475972293e-20,
+          "returned_work3": 0.6837776698045437,
+          "work_log_odds_shift": 1.3090169943749457
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 0,
+          "before": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": -0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 4,
+          "choice": 0,
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "outcome": "odd",
+          "port": 5,
+          "angle": -0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 128
+      }
+    },
+    {
+      "charge": 1,
+      "endpoint": 1,
+      "incoming": "ground",
+      "extra_half_units": 0,
+      "initial_work3": 0.1333333333333334,
+      "work_floor": 0.1333333333333334,
+      "birth_probability": 0.0383257058809655,
+      "phase_weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "work_gap": 0.16362712429686863,
+      "phase_frequency": 0.1636271242968811,
+      "recurrence": [
+        1.6801629497017947,
+        -0.7249746232822406
+      ],
+      "max_held_residual": 5.273559366969494e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 0.002704,
+          "scaled_probability": 0.6296512485128068,
+          "joint_probability": 0.0017025769759786296,
+          "signed": -0.0821593439752597,
+          "unconditional_signed": -0.0002221588661091022,
+          "returned_work3": 0.4578227866274557,
+          "work_log_odds_shift": 0.16362712429686863
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.2047226553798172e-05,
+          "scaled_probability": 0.5414990871245322,
+          "joint_probability": 6.523562181264134e-06,
+          "signed": -0.13178430876056957,
+          "unconditional_signed": -1.5876354238742709e-06,
+          "returned_work3": 0.481988019514846,
+          "work_log_odds_shift": 0.3272542485937377
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 7.192374061969059e-08,
+          "scaled_probability": 0.4687302217092367,
+          "joint_probability": 3.37128308868252e-08,
+          "signed": -0.16185567348399071,
+          "unconditional_signed": -1.164126547748788e-08,
+          "returned_work3": 0.5055217569026195,
+          "work_log_odds_shift": 0.49088137289060657
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 4.2939546638621243e-10,
+          "scaled_probability": 0.40830460413723896,
+          "joint_probability": 1.7532414592114756e-10,
+          "signed": -0.176403626188628,
+          "unconditional_signed": -7.5746917339485e-11,
+          "returned_work3": 0.5281487664183833,
+          "work_log_odds_shift": 0.6545084971874752
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 2.5635550232012683e-12,
+          "scaled_probability": 0.35781629872020265,
+          "joint_probability": 9.172817699674611e-13,
+          "signed": -0.17904558100502888,
+          "unconditional_signed": -4.589931985674314e-13,
+          "returned_work3": 0.5496375979598728,
+          "work_log_odds_shift": 0.818135621484343
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.5304806108664288e-14,
+          "scaled_probability": 0.3153584545716853,
+          "joint_probability": 4.826500001947659e-15,
+          "signed": -0.17293759907075953,
+          "unconditional_signed": -2.646776422675896e-15,
+          "returned_work3": 0.5698080394790075,
+          "work_log_odds_shift": 0.9817627457812109
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 9.1371976768145e-17,
+          "scaled_probability": 0.279417247253099,
+          "joint_probability": 2.553090622462919e-17,
+          "signed": -0.16075984392960335,
+          "unconditional_signed": -1.4688944724786334e-17,
+          "returned_work3": 0.5885340437879003,
+          "work_log_odds_shift": 1.1453898700780802
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 5.455043389142986e-19,
+          "scaled_probability": 0.2487885578954881,
+          "joint_probability": 1.3571523780421994e-19,
+          "signed": -0.144727362832704,
+          "unconditional_signed": -7.894940438486402e-20,
+          "returned_work3": 0.6057425035190787,
+          "work_log_odds_shift": 1.3090169943749481
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 1,
+          "before": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": 0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 0,
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              8
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": -0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            8,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 128
+      }
+    },
+    {
+      "charge": 1,
+      "endpoint": 1,
+      "incoming": "upper",
+      "extra_half_units": 2,
+      "initial_work3": 0.7333333333333333,
+      "work_floor": 0.13333333333333333,
+      "birth_probability": 0.04240422345967471,
+      "phase_weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "work_gap": 0.16362712429686882,
+      "phase_frequency": 0.1636271242968729,
+      "recurrence": [
+        1.578367022605083,
+        -0.6397878594990063
+      ],
+      "max_held_residual": 1.1102230246251565e-16,
+      "rows": [
+        {
+          "age": 1,
+          "source_ticks_since_birth": 1,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 0.002704,
+          "scaled_probability": 0.6811605281874644,
+          "joint_probability": 0.0018418580682189037,
+          "signed": -0.04269750657935953,
+          "unconditional_signed": -0.00011545405779058816,
+          "returned_work3": 0.6009801549477326,
+          "work_log_odds_shift": 0.16362712429686882
+        },
+        {
+          "age": 2,
+          "source_ticks_since_birth": 2,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.2047226553798172e-05,
+          "scaled_probability": 0.5715999474945799,
+          "joint_probability": 6.886194065606344e-06,
+          "signed": -0.06433774707764756,
+          "unconditional_signed": -7.750914150053864e-07,
+          "returned_work3": 0.617087207695314,
+          "work_log_odds_shift": 0.32725424859373803
+        },
+        {
+          "age": 3,
+          "source_ticks_since_birth": 3,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 7.192374061969059e-08,
+          "scaled_probability": 0.4816720774256586,
+          "joint_probability": 3.464365756051059e-08,
+          "signed": -0.0742312319557123,
+          "unconditional_signed": -5.338987873062739e-09,
+          "returned_work3": 0.6316602450550292,
+          "work_log_odds_shift": 0.49088137289060585
+        },
+        {
+          "age": 4,
+          "source_ticks_since_birth": 4,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 4.2939546638621243e-10,
+          "scaled_probability": 0.40742513177321527,
+          "joint_probability": 1.7494650447522382e-10,
+          "signed": -0.07600161907844834,
+          "unconditional_signed": -3.2634750670297586e-11,
+          "returned_work3": 0.6447409285832358,
+          "work_log_odds_shift": 0.654508497187474
+        },
+        {
+          "age": 5,
+          "source_ticks_since_birth": 5,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 2.5635550232012683e-12,
+          "scaled_probability": 0.3457867373577631,
+          "joint_probability": 8.864433275098713e-13,
+          "signed": -0.07246620821709676,
+          "unconditional_signed": -1.8577111208728742e-13,
+          "returned_work3": 0.6563985399313,
+          "work_log_odds_shift": 0.8181356214843413
+        },
+        {
+          "age": 6,
+          "source_ticks_since_birth": 6,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 1.5304806108664288e-14,
+          "scaled_probability": 0.29435375842370287,
+          "joint_probability": 4.5050272000313796e-15,
+          "signed": -0.06575336011443983,
+          "unconditional_signed": -1.0063424275446813e-15,
+          "returned_work3": 0.6667219646781358,
+          "work_log_odds_shift": 0.9817627457812093
+        },
+        {
+          "age": 7,
+          "source_ticks_since_birth": 7,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 9.1371976768145e-17,
+          "scaled_probability": 0.2512346088503091,
+          "joint_probability": 2.2955802843224442e-17,
+          "signed": -0.057419934988882614,
+          "unconditional_signed": -5.246572965832579e-18,
+          "returned_work3": 0.6758124832304739,
+          "work_log_odds_shift": 1.1453898700780742
+        },
+        {
+          "age": 8,
+          "source_ticks_since_birth": 8,
+          "receiver_ticks_since_opening": 2,
+          "setting_probability": 5.455043389142986e-19,
+          "scaled_probability": 0.21493061659515192,
+          "joint_probability": 1.172455839181809e-19,
+          "signed": -0.0485615303040953,
+          "unconditional_signed": -2.6490525485202185e-20,
+          "returned_work3": 0.6837776698045438,
+          "work_log_odds_shift": 1.3090169943749481
+        }
+      ],
+      "evidence": {
+        "initial_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 1,
+          "before": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              10
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              9,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": 0.5235987755982988
+        },
+        "terminal_receipt": {
+          "kind": "load",
+          "index": 1,
+          "choice": 0,
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              9,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              10
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "outcome": "odd",
+          "port": 1,
+          "angle": -0.5235987755982988
+        },
+        "receiver_work_labels": [
+          [
+            10,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "delivery_versions": 4,
+        "final_price2": 130
+      }
+    }
+  ]
+}

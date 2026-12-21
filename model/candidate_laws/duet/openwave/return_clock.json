@@ -1,0 +1,237 @@
+{
+  "birth_probability": 0.046571928512,
+  "work_floor": 0.133333333333,
+  "immediate_work3": 0.600980154948,
+  "work_log_odds_shift": 0.163627124297,
+  "matched": {
+    "return_probability": 0.112861137393,
+    "work_log_odds_increment": 0.163627124297,
+    "initial_recurrence": [
+      0.831058187061,
+      -0.177371101187
+    ],
+    "held_failure": false,
+    "max_held_error": 0,
+    "muted_age_2_signed": -0.000148374988,
+    "ages": [
+      {
+        "age": 1,
+        "returned": 0.062839673103,
+        "signed": -0.0039390088602,
+        "work3_given_return": 0.60098015495
+      },
+      {
+        "age": 2,
+        "returned": 0.027765152142,
+        "signed": -0.0031251705741,
+        "work3_given_return": 0.6170872077
+      },
+      {
+        "age": 3,
+        "returned": 0.012319207832,
+        "signed": -0.0018985322525,
+        "work3_given_return": 0.63166024506
+      },
+      {
+        "age": 4,
+        "returned": 0.0054865906569,
+        "signed": -0.0010234758257,
+        "work3_given_return": 0.64474092858
+      },
+      {
+        "age": 5,
+        "returned": 0.0024518082983,
+        "signed": -0.00051382320794,
+        "work3_given_return": 0.65639853993
+      },
+      {
+        "age": 8,
+        "returned": 0.00022245735267,
+        "signed": -5.0262124793e-05,
+        "work3_given_return": 0.6837776698
+      },
+      {
+        "age": 16,
+        "returned": 3.9812870632e-07,
+        "signed": -2.4929850213e-08,
+        "work3_given_return": 0.71909042799
+      },
+      {
+        "age": 24,
+        "returned": 7.4509811485e-10,
+        "signed": 3.6466792351e-11,
+        "work3_given_return": 0.72941870409
+      },
+      {
+        "age": 32,
+        "returned": 1.4122812291e-12,
+        "signed": 4.3104048051e-14,
+        "work3_given_return": 0.73227098991
+      },
+      {
+        "age": 40,
+        "returned": 2.6862129228e-15,
+        "signed": -1.3641786285e-17,
+        "work3_given_return": 0.73304603857
+      }
+    ],
+    "phase_frequency_magnitude": 0.163627124297
+  },
+  "with_waits": {
+    "return_probability": 0.123670232162,
+    "work_log_odds_increment": 0.023428392909,
+    "initial_recurrence": [
+      0.879625034772,
+      -0.198707912158
+    ],
+    "held_failure": false,
+    "max_held_error": 0,
+    "muted_age_2_signed": -0.000166223719,
+    "ages": [
+      {
+        "age": 1,
+        "returned": 0.066285348604,
+        "signed": -0.0041692036245,
+        "work3_given_return": 0.58595356076
+      },
+      {
+        "age": 2,
+        "returned": 0.030754769723,
+        "signed": -0.0035011121641,
+        "work3_given_return": 0.58854274458
+      },
+      {
+        "age": 3,
+        "returned": 0.01427088997,
+        "signed": -0.0022512121615,
+        "work3_given_return": 0.59110073531
+      },
+      {
+        "age": 4,
+        "returned": 0.0066226644145,
+        "signed": -0.0012845238875,
+        "work3_given_return": 0.59362740397
+      },
+      {
+        "age": 5,
+        "returned": 0.0030736684629,
+        "signed": -0.00068256570076,
+        "work3_given_return": 0.59612264168
+      },
+      {
+        "age": 8,
+        "returned": 0.00030745388076,
+        "signed": -7.9171711922e-05,
+        "work3_given_return": 0.60341897386
+      },
+      {
+        "age": 16,
+        "returned": 6.6555068712e-07,
+        "signed": -6.1855461626e-08,
+        "work3_given_return": 0.62148356333
+      },
+      {
+        "age": 24,
+        "returned": 1.4484274522e-09,
+        "signed": 1.4252306027e-10,
+        "work3_given_return": 0.63754809592
+      },
+      {
+        "age": 32,
+        "returned": 3.1670888927e-12,
+        "signed": 2.6535961273e-13,
+        "work3_given_return": 0.65169123275
+      },
+      {
+        "age": 40,
+        "returned": 6.9537449313e-15,
+        "signed": -1.3228700975e-16,
+        "work3_given_return": 0.66403308946
+      }
+    ],
+    "phase_frequency_magnitude": 0.163627124297
+  },
+  "all": {
+    "return_probability": 0.324725270192,
+    "work_log_odds_increment": 0.023227285711,
+    "initial_recurrence": [
+      1.416717425529,
+      -0.517516364782
+    ],
+    "held_failure": true,
+    "max_held_error": 3.4094e-06,
+    "muted_age_2_signed": -0.000585458817,
+    "ages": [
+      {
+        "age": 1,
+        "returned": 0.066285348604,
+        "signed": -0.0041692036245,
+        "work3_given_return": 0.58595356076
+      },
+      {
+        "age": 2,
+        "returned": 0.05272830049,
+        "signed": -0.0059438578733,
+        "work3_given_return": 0.58852065179
+      },
+      {
+        "age": 3,
+        "returned": 0.041950097269,
+        "signed": -0.0062631359201,
+        "work3_given_return": 0.591035934
+      },
+      {
+        "age": 4,
+        "returned": 0.033379740302,
+        "signed": -0.0057970500772,
+        "work3_given_return": 0.5935007068
+      },
+      {
+        "age": 5,
+        "returned": 0.026563886765,
+        "signed": -0.0049705645414,
+        "work3_given_return": 0.5959162404
+      },
+      {
+        "age": 8,
+        "returned": 0.013398310302,
+        "signed": -0.002365980595,
+        "work3_given_return": 0.60287965565
+      },
+      {
+        "age": 16,
+        "returned": 0.0021704019774,
+        "signed": -3.6643182946e-05,
+        "work3_given_return": 0.61956998833
+      },
+      {
+        "age": 24,
+        "returned": 0.00035364369005,
+        "signed": 1.4202278669e-05,
+        "work3_given_return": 0.63392239361
+      },
+      {
+        "age": 32,
+        "returned": 5.7887130817e-05,
+        "signed": 4.7946719985e-07,
+        "work3_given_return": 0.64634192689
+      },
+      {
+        "age": 40,
+        "returned": 9.5102718228e-06,
+        "signed": -7.9706332199e-08,
+        "work3_given_return": 0.65714254392
+      }
+    ],
+    "cancellation_probability": 0.675274729808,
+    "phase_fit": {
+      "selected": 0.163627124297,
+      "other": 2.946008749336,
+      "alternative_age_two_error": 0.011795127827,
+      "held_ages": [
+        3,
+        40
+      ]
+    }
+  }
+}

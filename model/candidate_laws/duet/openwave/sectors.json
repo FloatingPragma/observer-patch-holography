@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "lower_determinant": 0.042229123600033565,
+    "next_ready_after_01_or_06": [
+      0.8290291181804004,
+      0.8324675140969244
+    ],
+    "hypothetical_odd_exchange_33_or_34": [
+      0.0,
+      0.5
+    ]
+  },
+  "floor": {
+    "questions": 384,
+    "doublet_threshold": 362,
+    "triplet_as_doublet_bound": 5.355179771509695e-05,
+    "doublet_as_triplet_bound": 7.350950572795687e-05,
+    "equal_prior_disagreement_bound": 0.00012706130344305381,
+    "normalized_mean_coherence_bound": 0.0007394087738829775
+  },
+  "upper_neighbours": {
+    "triplet_as_doublet": 7.951418190026332e-06,
+    "doublet_as_triplet": 5.7013056885546476e-05,
+    "two_labels_triplet_first": [
+      [
+        0.49999217214793484,
+        3.235867135663498e-05
+      ],
+      [
+        3.2480566219480164e-05,
+        0.49994298861443276
+      ]
+    ],
+    "disagreements": 6.483923757611515e-05
+  },
+  "strict_labels": {
+    "plus": 0.00030646611699658015,
+    "triplet": 5.309137165609299e-05,
+    "minus": 0.00012915674650423853,
+    "doublet": 2.9908553578355887e-05,
+    "next_ready_for_either_sign": [
+      0.8749457143797088,
+      0.882306374174278,
+      0.8406066294940314,
+      0.8486567756182999
+    ]
+  },
+  "after_strict": {
+    "questions": 4608,
+    "doublet_threshold": 4152,
+    "triplet_as_doublet_bound": 5.4102268167221805e-05,
+    "doublet_as_triplet_bound": 5.829398698272906e-05,
+    "equal_prior_disagreement_bound": 0.00011239625514995086,
+    "normalized_mean_coherence_bound": 0.0006244092601127137
+  }
+}

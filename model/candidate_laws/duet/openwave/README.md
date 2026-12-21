@@ -4,8 +4,31 @@
 The next shared question is whether the same excitation carries an
 independently readable phase. It matters for [rest energy, a de Broglie
 clock and matter waves](../SCORECARD.md#openwave-empirical-criteria).
-All three rows remain open. A [free vacancy test](RELEASE.md) also checks
-a premise shared with charge quantization and annihilation.
+A [free vacancy test](RELEASE.md) checks a premise shared with charge
+quantization and annihilation. On the opposite hand in that preparation
+a [return to the first pair](RETURN_CLOCK.md) gives partial evidence for
+OW-03. The detector can start the clock on its own.
+
+[The shared history](HISTORIES.md) checks which events all 20 observers
+can match. The [scorecard](../SCORECARD.md) tracks all 31 rows. From
+the repository root run
+
+```sh
+python -m model.candidate_laws.duet.evaluate_law --check
+python -m model.candidate_laws.duet.evaluate_law --criterion OW-04
+python -m model.candidate_laws.duet.openwave.row_04.replay
+```
+
+## What can the same instruments resolve?
+
+| Test | What changes the reading | What stays open |
+| --- | --- | --- |
+| [Energy controls](CLOCK_CONTROL.md) · 02, 03 | The frequency persists when the endpoint payment reverses and when the carrier takes an extra unit. | The transition cannot weigh the entire carrier. |
+| [Home memory](SECTORS.md) · 10, 11, 24, 25, 31 | A local clock distinguishes two persistent classes even with uncontrolled turns. | A change in an inferred label can arise from counting error. |
+| [Work and phase](RETURN_CLOCK.md) · 02, 03, 30 | Work alone predicts the returning single's phase advance. Two early phase readings select the same value from the calibrated response. | A clock of the detector itself fits. The pulse, vacancy and returning single have different records. |
+| [Port and charge tests](CURRENT.md) · 01, 12 | Combining phase and work raises the response rank from 10 to 25. Two orders of turns give different answers. | A common shift of the charges leaves the link readings unchanged. |
+| [Axial rotations](ROTATION.md) · 05, 06, 07 | A relative minus appears at half a turn on one ray. A full turn gives plus. | A physical rotation and an independently measured magnetic dipole remain open. |
+| [Separation and work](FIELD.md) · 20, 22, 23, 29 | At fixed prices the same step can release or consume work. The earlier edge reading predicts the sign. | Contact counts have no physical length calibration. A changing payment alone cannot identify an interaction. |
 
 ## Source phase or receiver memory?
 
@@ -92,8 +115,9 @@ physical wavelength.
 1. The [first free test](RELEASE.md) gives one receiver a phase response
    at cancellation. Earlier reports cannot read that sign. [Varying the
    sender's ticks](TICKS.md) at fixed turns distinguishes it from a
-   clock using two different hand scores. Test whether one freely selected
-   excitation supplies a phase reference and an independent energy reading.
+   clock using two different hand scores. The [return clock](RETURN_CLOCK.md)
+   creates that reference. Change the excitation and test whether the
+   detector gives the same frequency for different energy budgets.
 2. For a mode that survives that comparison, calibrate ranges and signal
    speed independently of the clock test. Use the same emitter and
    receivers for OW-20, 21, 26, 27, 29 and 30. A slower material clock

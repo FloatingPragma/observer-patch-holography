@@ -75,3 +75,7 @@ comparison thus demonstrates transport of a prepared clock reading.
 a selected excitation, independent rest-energy calibration or spatial
 phase information appropriate to each row. No Compton frequency, speed
 or mass follows from the number above.
+
+The [return experiment](RETURN_CLOCK.md) lets Duet's own measurement
+start the clock. It compares work and phase while summing over the
+ordinary offers, including waits and intervening turns.

@@ -11,7 +11,19 @@ from pathlib import Path
 from model.evaluation import evaluate as ev
 
 from . import candidate as cand
-from .openwave import phase, release, ticks
+from .geometry import ball, clock as spatial_clock
+from .openwave import (
+    clock_control,
+    current,
+    field,
+    histories,
+    phase,
+    release,
+    return_clock,
+    rotation,
+    sectors,
+    ticks,
+)
 from .openwave.row_04 import pair, persistence, pulse
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -46,8 +58,42 @@ def evaluate():
     count = sum(leg["moves"] for leg in single["route"].values())
     free = release.verify()
     clock = ticks.verify()
+    returning = return_clock.verify()
+    panel = current.verify()["tomography"]
+    winding = rotation.verify()["phase"]
+    outward = field.verify()["tests"][0]["same_contact"]
+    shared = histories.verify()["shared_order"]
+    shape = ball.verify()
+    timing = spatial_clock.verify()["comparison"]
+    controls = clock_control.verify()["cases"]
+    floor = sectors.verify()["floor"]
     checks = {
         "parameters": ev.parameter_check(cand),
+        "histories": dict(
+            status="pass",
+            detail=(
+                f"The 20 recipients agree on {shared['events']:,} events. "
+                f"Their records leave {shared['incomparable_pairs']:,} pairs unordered."
+            ),
+            source="model/candidate_laws/duet/openwave/HISTORIES.md",
+        ),
+        "ball": dict(
+            status="pass",
+            detail=(
+                f"All {shape['directed_moves']:,} moves give the two moment formulas. "
+                f"The corresponding curvatures are {shape['charts'][0]['curvature']:.6f} and 1."
+            ),
+            source="model/candidate_laws/duet/README.md#where-curvature-enters",
+        ),
+        "spatial_clock": dict(
+            status="pass",
+            detail=(
+                f"Observer 13 measures {timing['observer13']['observed']:.3f} ± "
+                f"{timing['observer13']['SE']:.3f} against {timing['raw']:.3f} for total movement. "
+                "Both complete descriptions fit."
+            ),
+            source="model/candidate_laws/duet/geometry/CLOCK.md",
+        ),
         "pulse": dict(
             status="pass",
             detail=f"{count} handoffs across {single['visited_homes']} homes.",
@@ -78,6 +124,57 @@ def evaluate():
             status="pass",
             detail=f"The two-score preparation shifts by {clock['increment_per_ready']:.6f} radians per extra ready answer. The upper doublet alone has zero shift.",
             source="model/candidate_laws/duet/openwave/TICKS.md",
+        ),
+        "return_clock": dict(
+            status="pass",
+            detail=(
+                f"Work gives {returning['work_log_odds_shift']:.6f}. The calibrated phase comparison "
+                f"gives {returning['all']['phase_fit']['selected']:.6f} radians per ready tick. "
+                "A single damped sine misses age five."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
+        ),
+        "clock_control": dict(
+            status="pass",
+            detail=(
+                f"All {len(controls)} preparations give {controls[0]['phase_frequency']:.6f} "
+                "radians per tick, including opposite work signs and an extra carried unit."
+            ),
+            source="model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
+        ),
+        "sectors": dict(
+            status="pass",
+            detail=(
+                f"At the floor, {floor['doublet_threshold']} ticks in {floor['questions']} questions "
+                "separate the two blocks with either error below 0.000074."
+            ),
+            source="model/candidate_laws/duet/openwave/SECTORS.md",
+        ),
+        "current": dict(
+            status="pass",
+            detail=(
+                f"Response rank {panel['certified_rank']} with phase and {panel['work_only_rank']} "
+                f"with work alone. The inferred algebra has dimension {panel['reconstructed_lie_dimensions'][-1]}."
+            ),
+            source="model/candidate_laws/duet/openwave/CURRENT.md",
+        ),
+        "rotation": dict(
+            status="pass",
+            detail=(
+                "On the active axial ray, half, one and two turns give signs "
+                + ", ".join(f"{r['phase_ratio'][0]:+.0f}" for r in winding if r["axial_projector_value"])
+                + " against the matched reference."
+            ),
+            source="model/candidate_laws/duet/openwave/ROTATION.md",
+        ),
+        "field": dict(
+            status="pass",
+            detail=(
+                "The same outward step can cost or return one unit. The next ready probabilities "
+                f"at 13 are {outward[0]['next_ready_13_given_hit']:.6f} and "
+                f"{outward[1]['next_ready_13_given_hit']:.6f}."
+            ),
+            source="model/candidate_laws/duet/openwave/FIELD.md",
         ),
     }
     if checks["parameters"]["status"] != "pass":

@@ -1,0 +1,315 @@
+{
+  "opening_reserve2": 38,
+  "path": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    9,
+    2,
+    1,
+    0
+  ],
+  "separation": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "real_minimum_by_displacement": [
+    "0",
+    "19/30",
+    "9/10",
+    "16/15",
+    "17/15",
+    "7/6"
+  ],
+  "tests": [
+    {
+      "opening_load_0": 0,
+      "radial_debits": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "same_contact": [
+        {
+          "path": [
+            0,
+            4,
+            7,
+            17,
+            12
+          ],
+          "hold": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              34,
+              38
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "joint_hit": 0.007602658336,
+          "outward_debit": 1,
+          "next_ready_13_given_hit": 0.419948633782
+        },
+        {
+          "path": [
+            0,
+            1,
+            2,
+            9,
+            18,
+            13,
+            12
+          ],
+          "hold": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              34,
+              38
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "joint_hit": 0.007602658336,
+          "outward_debit": -1,
+          "next_ready_13_given_hit": 0.394505232285
+        }
+      ],
+      "after_cancellation": [
+        {
+          "path": [
+            0,
+            4,
+            7,
+            17,
+            12
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "peak_after_strict": 2,
+          "final_peak": 2,
+          "residual_cost": 4
+        },
+        {
+          "path": [
+            0,
+            1,
+            2,
+            9,
+            18,
+            13,
+            12
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "peak_after_strict": 2,
+          "final_peak": 2,
+          "residual_cost": 6
+        },
+        {
+          "path": [
+            0,
+            6
+          ],
+          "debits": [
+            -1
+          ],
+          "peak_after_strict": 1,
+          "final_peak": 1,
+          "residual_cost": 1
+        },
+        {
+          "path": [
+            0,
+            1,
+            5,
+            15,
+            6
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            -1,
+            -3
+          ],
+          "peak_after_strict": 4,
+          "final_peak": 1,
+          "residual_cost": 1
+        }
+      ]
+    },
+    {
+      "opening_load_0": 2,
+      "radial_debits": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "same_contact": [
+        {
+          "path": [
+            0,
+            4,
+            7,
+            17,
+            12
+          ],
+          "hold": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              34,
+              38
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "joint_hit": 0.007602658336,
+          "outward_debit": 1,
+          "next_ready_13_given_hit": 0.419948633782
+        },
+        {
+          "path": [
+            0,
+            1,
+            2,
+            9,
+            18,
+            13,
+            12
+          ],
+          "hold": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              34,
+              38
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "joint_hit": 0.007602658336,
+          "outward_debit": -1,
+          "next_ready_13_given_hit": 0.394505232285
+        }
+      ],
+      "after_cancellation": [
+        {
+          "path": [
+            0,
+            4,
+            7,
+            17,
+            12
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "peak_after_strict": 2,
+          "final_peak": 2,
+          "residual_cost": 4
+        },
+        {
+          "path": [
+            0,
+            1,
+            2,
+            9,
+            18,
+            13,
+            12
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "peak_after_strict": 2,
+          "final_peak": 2,
+          "residual_cost": 6
+        },
+        {
+          "path": [
+            0,
+            6
+          ],
+          "debits": [
+            -1
+          ],
+          "peak_after_strict": 1,
+          "final_peak": 1,
+          "residual_cost": 1
+        },
+        {
+          "path": [
+            0,
+            1,
+            5,
+            15,
+            6
+          ],
+          "debits": [
+            1,
+            1,
+            1,
+            -1,
+            -3
+          ],
+          "peak_after_strict": 4,
+          "final_peak": 1,
+          "residual_cost": 1
+        }
+      ]
+    }
+  ]
+}
