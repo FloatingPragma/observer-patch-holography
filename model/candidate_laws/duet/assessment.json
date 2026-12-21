@@ -665,6 +665,10 @@
   "face_probe": {
    "title": "A new detector reads the trail",
    "why": "Change the earlier orientation and interrupt each successive release before a fresh phase comparison."
+  },
+  "face_gauss": {
+   "title": "Which field paid for the release?",
+   "why": "Predict the next signed sum and the reserve credit. Test whether source-free field steps could connect the measurements."
   }
  },
  "groups": [
@@ -1965,6 +1969,7 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_signal/GAUSS.md",
       "model/candidate_laws/duet/openwave/face_signal/README.md",
       "model/candidate_laws/duet/openwave/face_signal/TRIGGER.md",
       "model/candidate_laws/duet/openwave/face_signal/DEPTH.md",
@@ -2014,11 +2019,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "A divergence-free change of the incoming trail reverses the delay between two listeners. A separate probe reads a phase. Three equal readings still exclude one free Maxwell step per interval on the tested meshes. A classical discharge with a signed probe response fits. Spatial transversality, Maxwell evolution and a calibrated limiting speed remain open.",
+     "note": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "A divergence-free change of the incoming trail reverses the delay between two listeners. A separate probe reads a phase. Three equal readings still exclude one free Maxwell step per interval on the tested meshes.",
-      "limit": "A classical discharge with a signed probe response fits. Spatial transversality, Maxwell evolution and a calibrated limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/face_signal/README.md",
+      "reading": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings.",
+      "limit": "A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/face_signal/GAUSS.md",
       "expected_mark": "🚧",
       "assessed": true
      }

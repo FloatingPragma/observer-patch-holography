@@ -10,6 +10,7 @@ ready counts even if neither reads a route label.
 [Reversal on two clocks](TRIGGER.md) · [Five successive releases](TRAIL.md)
 · [Depth from one question](DEPTH.md) · [A change of duration](MIRROR.md)
 · [Two disjoint receivers](FORK.md) · [Phase at a new detector](PROBE.md)
+· [What all twelve sums miss](SILENT.md)
 
 ## What the clocks and the field tell us
 
@@ -29,7 +30,12 @@ sum would be constant through any number of source-free Maxwell
 steps if the signed edges were the electric field. With every load
 single, the changing component of this reading is longitudinal.
 The work recovered at each event equals its loss in squared norm.
-A different way of inferring the electromagnetic field remains possible.
+[Two independent payments](GAUSS.md#what-two-payments-alone-determine)
+fix the size of a common radial impulse within the stated model.
+[Reversing six disjoint writings](SILENT.md) leaves all twelve sums
+matched but changes the next probe's work and phase. This detects the
+other, static component of the field on this preparation. A different way
+of inferring the electromagnetic field remains possible.
 
 These findings answer different questions. The release order and
 the price calculation follow from the repair. Effective spatial
@@ -67,9 +73,10 @@ From the repository root, with assertions enabled, run
 python -B -m pytest -q model/candidate_laws/duet -k face_signal
 python -B -m model.candidate_laws.duet.openwave.face_signal.native
 python -B -m model.candidate_laws.duet.openwave.face_signal.draw
+python -B -m model.candidate_laws.duet.openwave.face_signal.silent_sample
 ~~~
 
 The first command checks the exact calculations, direct detector
-comparisons and archived tape forecasts. The last two repeat the
+comparisons and archived tape forecasts. The last three repeat the
 stochastic measurements including their fixed seeds. Each module
 also runs individually with the same package prefix.

@@ -145,3 +145,43 @@ from other readings remain possible. The graph with twelve pentagonal
 faces uses a different curl and is outside this exclusion. Recovering
 a free transverse signal in calibrated space still requires identifying
 the fields and their evolution and testing the predicted travel times.
+
+## What two payments alone determine
+
+There is a positive reconstruction with a narrower claim than a free
+wave. Give an approved profitable face one symmetric radial current
+impulse of magnitude $x>0$ **per edge**, with direction set by its
+earlier sum. Allow an unknown common conversion $g>0$ from the drop
+in squared norm to credit. With $r=|\rho_f|$, the credit is
+
+$$
+W(r)=g(2rx-5x^2).
+$$
+
+Use only the first two matched pairs of earlier magnitude and credit
+in the [archive comparison](archive.json), namely $(4,3)$ and $(3,1)$.
+Their slope and intercept force $gx=1$ and $gx^2=1$, hence **$x=g=1$**.
+With the first bill alone, $x=3/5$ at $g=1$ also works. It predicts
+$9/5$ instead of one for the second.
+
+[Exact reconstruction](source.py) · [Counts](source.json).
+The two-bill fit reproduces the remaining 74 credits, including 13
+units at magnitude nine, and the outgoing signed sums on all 76
+transitions. Eleven of twelve faces have two or more distinct magnitudes
+and independently give the same fit. Face 9 has only one observation.
+This is a retrospective test. The observations were available before
+choosing the reconstruction. It assumes a common impulse, a signed
+earlier reading, knowledge of which faces released and the quadratic
+work law. More general currents can give the same bills.
+
+For a positive field representation **after the last cancellation**,
+use only the changing longitudinal sector. At each release let
+$\phi=-K\rho$, $E=-C\phi$, vector potential zero and $B=0$.
+In unit event steps set $J=s c_f$ from the earlier sign and the
+approved release, zero on unchanged steps. Since $C K C^T c_f=c_f$,
+this gives $\Delta E=-J$ and $D E=0$. These are sourced Ampère and
+Faraday on this sector. Equivalently, update one scalar potential at
+the releasing port by a signed unit, up to a constant. The time label
+here orders updates. It is not a measurement of elapsed time.
+The projected field predicts the payments. [The paired probe](SILENT.md)
+shows why it cannot on its own predict what a new traveller reads.

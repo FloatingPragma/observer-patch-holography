@@ -425,6 +425,17 @@ def evaluate():
             ),
             source="model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
         ),
+        "face_gauss": dict(
+            status="pass",
+            detail=(
+                "Two price readings fix a unit pulse within a common symmetric current model. "
+                f"It predicts {signal['current']['held_out_bills']} more credits and all "
+                f"{signal['current']['held_out_sums']} signed changes, including "
+                f"{signal['recorded']} with both cancellations known. Free Maxwell "
+                "evolution on the dual cell would leave this sum unchanged."
+            ),
+            source="model/candidate_laws/duet/openwave/face_signal/GAUSS.md",
+        ),
         "face_arrival": dict(
             status="pass",
             detail=(
