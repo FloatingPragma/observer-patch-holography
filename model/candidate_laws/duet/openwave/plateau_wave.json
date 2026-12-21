@@ -1,0 +1,186 @@
+{
+  "payees_per_sign": 5,
+  "next_ring_face_weight": "1/18",
+  "three_ready_lower": 8.53687729215774e-06,
+  "trials": [
+    {
+      "sign": 1,
+      "loads": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "walk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "debits": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "ring_word": [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "original_vs_blank": [
+        [
+          "odd",
+          -1
+        ],
+        [
+          "insufficient_reserve",
+          0
+        ]
+      ]
+    },
+    {
+      "sign": -1,
+      "loads": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "walk": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      "debits": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "ring_word": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "original_vs_blank": [
+        [
+          "odd",
+          -1
+        ],
+        [
+          "odd",
+          1
+        ]
+      ]
+    }
+  ],
+  "test_order": [
+    "plus",
+    "minus",
+    "plus_minus_difference"
+  ],
+  "tests": {
+    "pentagons": [
+      {
+        "test_edge": [
+          1,
+          5
+        ],
+        "single_face": 1,
+        "empty_face": 5,
+        "input_edge": [
+          1,
+          2
+        ],
+        "unit_second_change": -1,
+        "curl_squared": 6
+      },
+      {
+        "test_edge": [
+          1,
+          5
+        ],
+        "single_face": 5,
+        "empty_face": 1,
+        "input_edge": [
+          0,
+          1
+        ],
+        "unit_second_change": -1,
+        "curl_squared": 6
+      },
+      {
+        "test_edge": [
+          9,
+          19
+        ],
+        "single_face": 1,
+        "empty_face": 8,
+        "input_edge": [
+          1,
+          2
+        ],
+        "unit_second_change": 1,
+        "curl_squared": 20
+      }
+    ],
+    "triangles": [
+      {
+        "test_edge": [
+          0,
+          1
+        ],
+        "single_face": 1,
+        "empty_face": 0,
+        "input_edge": [
+          1,
+          2
+        ],
+        "unit_second_change": -1,
+        "curl_squared": 2
+      },
+      {
+        "test_edge": [
+          1,
+          2
+        ],
+        "single_face": 1,
+        "empty_face": 2,
+        "input_edge": [
+          0,
+          1
+        ],
+        "unit_second_change": 1,
+        "curl_squared": 4
+      },
+      {
+        "test_edge": [
+          0,
+          6
+        ],
+        "single_face": 0,
+        "empty_face": 6,
+        "input_edge": [
+          0,
+          1
+        ],
+        "unit_second_change": 1,
+        "curl_squared": 2
+      }
+    ]
+  }
+}

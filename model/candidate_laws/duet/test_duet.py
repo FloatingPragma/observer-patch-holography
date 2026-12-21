@@ -1,6 +1,7 @@
 """Rebuild the candidate assessment and test that the evidence checks discriminate."""
 
 import json
+from functools import cache
 from math import comb
 
 import numpy as np
@@ -11,6 +12,11 @@ from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
 from model.candidate_laws.duet.openwave import (
     additive_work,
+    arrival_forecast,
+    bridge_field,
+    circuit_clock,
+    circuit_memory,
+    circuit_return,
     clock_limit,
     cut_current,
     face_moments,
@@ -36,6 +42,7 @@ from model.candidate_laws.duet.openwave import (
     paired_exits,
     phase_lapse,
     phase_limit,
+    plateau_wave,
     quiet_arms,
     quiet_decay,
     quiet_echo,
@@ -44,6 +51,7 @@ from model.candidate_laws.duet.openwave import (
     real_transfer,
     refund_probe,
     release_clock,
+    release_link,
     release_sample,
     remaining_listener,
     remaining_pair,
@@ -53,6 +61,7 @@ from model.candidate_laws.duet.openwave import (
     reunion,
     rim_phase,
     ring_gate,
+    ring_locality,
     route_phase,
     second_meeting,
     second_phase,
@@ -342,6 +351,109 @@ def test_prices_hidden_from_one_listener_on_unrestricted_histories():
     assert rows[0]["triplet"] < rows[-1]["doublet"]
     for key in ("triplet", "doublet"):
         assert rows[0][key] > rows[1][key] > rows[2][key]
+
+
+def test_refusals_predict_a_funded_arrival():
+    forecast = arrival_forecast.verify()
+    for size in ("primary", "shorter"):
+        assert forecast[size]["DD_lower"] > 0.946
+        assert forecast[size]["TT_upper"] < 0.856
+        assert forecast[size]["first_score_DD_lower"] > 0.036
+        assert forecast[size]["first_score_TT_upper"] < -0.035
+        assert forecast[size]["twelve_listener_waits_upper"] < 4.1e-9
+    assert forecast["primary"]["disagreement"] < 6e-10
+    forecast_T, forecast_D = forecast["contacts"]
+    assert forecast_D["arrival"] - forecast_T["arrival"] > 0.09
+
+
+def test_circuit_renewal_separates_the_two_labels():
+    renewal = circuit_return.verify()
+    plus, minus = (renewal["ideal"][s] for s in "+-")
+    assert minus[0] - plus[0] > 2 * renewal["error_per_arm"] + renewal["quiet_lower"]
+    assert minus[1] - plus[1] > 2 * renewal["error_per_arm"] + renewal["private_lower"]
+    assert renewal["log10_support_lower"] < renewal["log10_support_upper"] < -400
+    assert renewal["ideal_D"][0] > minus[0]
+
+
+def test_face_marker_balances_the_three_hold_orders():
+    """Count interleavings from the restored ledger through the closing face."""
+    def orders(contacts):
+        previous, requirements = {}, []
+        for index, homes in enumerate(contacts):
+            parents = {previous[h] for h in homes if h in previous}
+            requirements.append(sum(1 << k for k in parents))
+            previous.update(dict.fromkeys(homes, index))
+
+        @cache
+        def count(done):
+            if done == (1 << len(contacts)) - 1:
+                return 1
+            return sum(
+                count(done | (1 << k))
+                for k, needed in enumerate(requirements)
+                if done & needed == needed and not (done >> k) & 1
+            )
+
+        return count(0)
+
+    graph = candidate.graph()
+
+    def interleavings(word, sign):
+        sim = circuit_return.checkpoint(graph, 1)
+        contacts = []
+        compare = sim.compare
+
+        def record(op, *args, **kwargs):
+            contacts.append(tuple(sim.actors(op)))
+            return compare(op, *args, **kwargs)
+
+        sim.compare = record
+        circuit_return.prepare(sim, word, circuit_return.WAITS, False)
+        circuit_clock.circuit(sim, sign, False)
+        marker = contacts.index(tuple(sim.face_homes[0]))
+        return orders(contacts), orders(contacts[:marker] + contacts[marker + 1 :])
+
+    for sign in "+-":
+        live, removed = zip(*(interleavings(w, sign) for w in circuit_return.WORDS))
+        assert live[0] == live[1] == live[2]
+        assert removed[0] == removed[1] < removed[2]
+
+
+def test_circuit_clocks_at_fixed_prices():
+    record = circuit_clock.verify()
+    for k in ("travel", "prices"):
+        assert record["plus"][k] == record["minus"][k]
+    fwd, rev, fr, rf, *other = record["rows"]
+    assert rev["quiet"] - fwd["quiet"] > 9e-6
+    assert fr["quiet"] - rf["quiet"] > 5e-6
+    assert rev["p17"] - fwd["p17"] > 3e-8
+    assert other[1]["p17"] < other[0]["p17"]
+    assert np.ptp([r["quiet"] for r in other[-4:]]) < 1e-14
+
+
+def test_circuit_memory_at_zero_winding():
+    record = json.loads(circuit_memory.RECEIPT.read_text())
+    assert all(w.count("+") == w.count("-") == 3 for w in record["words"])
+    assert record["held"] not in record["calibration"]
+    assert abs(record["forecast"] - record["replay"]) < 2e-12
+    singular = np.linalg.svd(record["ratios"], compute_uv=False)
+    assert singular[9] > 2e-11 and singular[10] < 1e-14
+    assert record["log10_local_match"] < -470
+
+
+def test_ring_phase_and_edge_readings():
+    field = json.loads(bridge_field.RECEIPT.read_text())
+    reach = json.loads(ring_locality.RECEIPT.read_text())
+    assert field["counts"]["one_cycle"] == len(reach["rings"]) == 16
+    phase = json.loads(release_link.RECEIPT.read_text())
+    assert abs(phase["inferred_angle"] + 5 / 18) < 1e-12
+    refund, rewrite, reverse = phase["contrast_matched"][2]
+    assert refund < rewrite < reverse
+    wave = json.loads(plateau_wave.RECEIPT.read_text())
+    assert wave["test_order"] == ["plus", "minus", "plus_minus_difference"]
+    for mesh in ("pentagons", "triangles"):
+        assert len(wave["tests"][mesh]) == 3
+        assert all(t["unit_second_change"] for t in wave["tests"][mesh])
 
 
 def test_remaining_pair_and_local_decision():

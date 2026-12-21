@@ -96,6 +96,62 @@
    "detail": "At one spare unit, 258 openings finish both cancellations. The limiting ready fraction at 11 identifies two, four or six remaining halves. The closest predictions differ by 0.002623.",
    "source": "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md"
   },
+  "bridge_field": {
+   "title": "The electric bill outside a circuit",
+   "why": "Check all surviving pairs for an independent change in a move's price at fixed local loads.",
+   "status": "pass",
+   "detail": "Of 48 surviving pairs, 16 have a circuit. On 2,782 unequal-load comparisons outside the circuit the opening and local loads fix the electric bill.",
+   "source": "model/candidate_laws/duet/openwave/BRIDGE_FIELD.md"
+  },
+  "arrival_forecast": {
+   "title": "Two listeners predict a later arrival",
+   "why": "Can blocked contacts with the survivor distinguish how often it reaches a third listener at a new price?",
+   "status": "pass",
+   "detail": "After 300 blocked comparisons per listener, agreement at 6 and 7 predicts a gap above 0.0909 in the probability of arrival at 8.",
+   "source": "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md"
+  },
+  "circuit_return": {
+   "title": "Renewing the outside comparison",
+   "why": "Check whether the observers can repeat a directional test under free proposals with no new input hands.",
+   "status": "pass",
+   "detail": "After 192 selected waits, the recurring triplet comparison separates quiet probabilities by at least 9.38e-06. Each match has probability below 10^-402 per eligible release.",
+   "source": "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
+  },
+  "circuit_clock": {
+   "title": "What a fresh listener learns about a closed route",
+   "why": "Keep the traveller's bills and the listeners' prices fixed. Compare opposite circuits and reverse the order of two circuits with zero net winding.",
+   "status": "pass",
+   "detail": "At matched prices the direction changes 17's next ready probability by 3.22981e-08. At zero net winding the order still changes it by 1.78215e-08.",
+   "source": "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md"
+  },
+  "circuit_memory": {
+   "title": "Memory across a common face record",
+   "why": "How many independent changes of the later probabilities can the order of three circuits each way produce?",
+   "status": "pass",
+   "detail": "Balanced routes span 10 real components before and 10 after the shared face record. A quantum memory carrying all history across it needs 4 levels.",
+   "source": "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md"
+  },
+  "release_link": {
+   "title": "A returning single detects a rewritten edge",
+   "why": "Predict a tag product at a new delay after measuring the phase shift on the same two clocks.",
+   "status": "pass",
+   "detail": "At nine ready answers, refund and rewrite give mean tag products 0.286530 and 0.414531. The inferred turn is -0.277778 radians.",
+   "source": "model/candidate_laws/duet/openwave/RELEASE_LINK.md"
+  },
+  "ring_locality": {
+   "title": "Which receivers can read a link phase?",
+   "why": "Trace the possible destinations of every displaced single after the first cancellation. Hide its intermediate detector answer.",
+   "status": "pass",
+   "detail": "On the 16 recurring rings, changing a link phase inside the ring leaves fresh exterior readings invariant without forwarded records.",
+   "source": "model/candidate_laws/duet/openwave/RING_LOCALITY.md"
+  },
+  "plateau_wave": {
+   "title": "Three equal edge readings after a release",
+   "why": "Test one source-free Maxwell step per interval on the five observers' shared face records. Keep the initial magnetic readings free.",
+   "status": "pass",
+   "detail": "Three consecutive ready face records have probability at least 8.536877e-06 per release. Both directions and all 5 payees contradict one source-free Maxwell step per interval on both tested meshes.",
+   "source": "model/candidate_laws/duet/openwave/PLATEAU_WAVE.md"
+  },
   "remaining_pair": {
    "title": "Where the surviving pair can go",
    "why": "Test whether two opposite signs can revisit the same homes at different times and whether either direction of a release is forbidden.",
@@ -1058,7 +1114,9 @@
       "model/candidate_laws/duet/openwave/FREE_PHASE.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
-      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md"
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
+      "model/candidate_laws/duet/openwave/RING_LOCALITY.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -1271,7 +1329,10 @@
       "model/candidate_laws/duet/openwave/HOME_PHASE.md",
       "model/candidate_laws/duet/openwave/FREE_INVARIANTS.md",
       "model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
-      "model/candidate_laws/duet/openwave/FOUR_PHASES.md"
+      "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1313,16 +1374,19 @@
       "model/candidate_laws/duet/openwave/CLOCK_LIMIT.md",
       "model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
       "model/candidate_laws/duet/openwave/PAID_RELAY.md",
-      "model/candidate_laws/duet/openwave/PAID_DECAY.md"
+      "model/candidate_laws/duet/openwave/PAID_DECAY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
+      "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
      ],
-     "note": "One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
+     "note": "One sign moves freely and two groups recover its label. With a surviving pair, refusals at 6 and 7 predict arrival at 8 above 94.6% or below 85.6% on its next qualifying contact. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
      "row_review": {
-      "reading": "One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely.",
+      "reading": "One sign moves freely and two groups recover its label. With a surviving pair, refusals at 6 and 7 predict arrival at 8 above 94.6% or below 85.6% on its next qualifying contact.",
       "limit": "The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
-      "source": "model/candidate_laws/duet/openwave/row_04/README.md",
+      "source": "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1343,16 +1407,21 @@
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
-      "model/candidate_laws/duet/openwave/QUIET_PROBE.md"
+      "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+      "model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/RELEASE_LINK.md",
+      "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "A third sign’s motion reveals two polarization axes after the original pair cancels. Its travelling doublet polarization is invisible before cancellation. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
+     "note": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters. Local turns and admission explain the contrast. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
      "row_review": {
-      "reading": "A third sign’s motion reveals two polarization axes after the original pair cancels. Its travelling doublet polarization is invisible before cancellation.",
-      "limit": "A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
-      "source": "model/candidate_laws/duet/openwave/POLARIZATION.md",
+      "reading": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters.",
+      "limit": "Local turns and admission explain the contrast. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
+      "source": "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1768,7 +1837,9 @@
       "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
-      "model/candidate_laws/duet/openwave/REVERSE_RATE.md"
+      "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
+      "model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
+      "model/candidate_laws/duet/openwave/RELEASE_LINK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -2026,16 +2097,20 @@
       "model/candidate_laws/duet/openwave/PAID_RELAY.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/PAID_CLOCKS.md",
-      "model/candidate_laws/duet/openwave/PAID_INCOMING.md"
+      "model/candidate_laws/duet/openwave/PAID_INCOMING.md",
+      "model/candidate_laws/duet/openwave/PLATEAU_WAVE.md",
+      "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "A supplied phase changes which way a half-unit is paid. Two relays pass a signed contrast on to separate listeners. At fixed clock types the fresh contrast fades. Local admissions and carried reserve explain these records. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
+     "note": "A shared contact explains the route signal at 17. Three equal edge readings after a release exclude one source-free Maxwell step per interval on both tested meshes. Other field readings and hidden steps remain possible. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "A supplied phase changes which way a half-unit is paid. Two relays pass a signed contrast on to separate listeners. At fixed clock types the fresh contrast fades.",
-      "limit": "Local admissions and carried reserve explain these records. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
+      "reading": "A shared contact explains the route signal at 17. Three equal edge readings after a release exclude one source-free Maxwell step per interval on both tested meshes.",
+      "limit": "Other field readings and hidden steps remain possible. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/PLATEAU_WAVE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2083,7 +2158,9 @@
       "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
       "model/candidate_laws/duet/openwave/PAID_INCOMING.md",
       "model/candidate_laws/duet/openwave/PAID_CLOCKS.md",
-      "model/candidate_laws/duet/openwave/PAID_DECAY.md"
+      "model/candidate_laws/duet/openwave/PAID_DECAY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
+      "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

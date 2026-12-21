@@ -15,11 +15,16 @@ from . import candidate as cand
 from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave import (
     additive_work,
+    arrival_forecast,
     backreaction,
     binding,
+    bridge_field,
     carried_current,
     central,
     charge_unit,
+    circuit_clock,
+    circuit_memory,
+    circuit_return,
     circulation,
     clock_control,
     clock_limit,
@@ -66,6 +71,7 @@ from .openwave import (
     pair_energy,
     paired_exits,
     phase,
+    plateau_wave,
     polarization,
     quiet_arms,
     quiet_decay,
@@ -79,6 +85,7 @@ from .openwave import (
     refund_probe,
     release,
     release_clock,
+    release_link,
     release_sample,
     remaining_listener,
     remaining_pair,
@@ -91,6 +98,7 @@ from .openwave import (
     return_time,
     reverse_rate,
     rim_phase,
+    ring_locality,
     rotation,
     route_phase,
     second_meeting,
@@ -164,6 +172,19 @@ def evaluate():
     listening = remaining_listener.verify()
     spacing = repeated_release.verify()
     received = split_release.verify()
+    bridges = bridge_field.verify()["counts"]
+    circuits = circuit_clock.verify()["rows"]
+    stored = circuit_memory.verify()
+    renewed = circuit_return.verify()
+    forecast = arrival_forecast.verify()
+    for row in circuits[:2]:
+        assert abs(row["quiet"] - renewed["ideal"][row["word"]][0]) < 1e-13
+    assert abs(circuits[8]["quiet"] - renewed["ideal_D"][0]) < 1e-13
+    local_phase = release_link.verify()
+    reach = ring_locality.verify()
+    plateau = plateau_wave.verify()
+    assert bridges["post_ledgers"] == trapped["post_ledgers"]
+    assert bridges["one_cycle"] == len(reach["rings"]) == trapped["releases"]["openings"]
     assert rates_11["unfinished"] == trapped["openings"] == listening["unfinished"]
     assert trapped["post_ledgers"] == listening["one_pair_ledgers"]
     paired = second_phase.verify(phase_work["unit_angle"])["rows"]
@@ -321,6 +342,79 @@ def evaluate():
                 f"six remaining halves. The closest predictions differ by {rates_11['closest_gap']:.6f}."
             ),
             source="model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
+        ),
+        "bridge_field": dict(
+            status="pass",
+            detail=(
+                f"Of {bridges['openings']} surviving pairs, {bridges['one_cycle']} have a "
+                f"circuit. On {bridges['unequal_comparisons']:,} unequal-load comparisons "
+                "outside the circuit the opening and local loads fix the electric bill."
+            ),
+            source="model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
+        ),
+        "arrival_forecast": dict(
+            status="pass",
+            detail=(
+                f"After {forecast['shorter']['questions']} blocked comparisons per "
+                "listener, agreement at 6 and 7 predicts a gap above "
+                f"{forecast['shorter']['gap_lower']:.4f} in the probability of arrival at 8."
+            ),
+            source="model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
+        ),
+        "circuit_return": dict(
+            status="pass",
+            detail=(
+                f"After {renewed['waits']} selected waits, the recurring triplet "
+                f"comparison separates quiet probabilities by at least {renewed['quiet_lower']:.6g}. "
+                f"Each match has probability below 10^{renewed['log10_support_upper']} per eligible release."
+            ),
+            source="model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
+        ),
+        "circuit_clock": dict(
+            status="pass",
+            detail=(
+                f"At matched prices the direction changes 17's next ready probability by "
+                f"{circuits[1]['p17'] - circuits[0]['p17']:.6g}. At zero net winding "
+                f"the order still changes it by {circuits[2]['p17'] - circuits[3]['p17']:.6g}."
+            ),
+            source="model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+        ),
+        "circuit_memory": dict(
+            status="pass",
+            detail=(
+                f"Balanced routes span {stored['prefix_rank']} real components before "
+                f"and {stored['suffix_rank']} after the shared face record. A quantum "
+                f"memory carrying all history across it needs {stored['dimension']} levels."
+            ),
+            source="model/candidate_laws/duet/openwave/CIRCUIT_MEMORY.md",
+        ),
+        "release_link": dict(
+            status="pass",
+            detail=(
+                f"At nine ready answers, refund and rewrite give mean tag products "
+                f"{local_phase['contrast_matched'][2][0]:.6f} and "
+                f"{local_phase['contrast_matched'][2][1]:.6f}. The inferred turn is "
+                f"{local_phase['inferred_angle']:.6f} radians."
+            ),
+            source="model/candidate_laws/duet/openwave/RELEASE_LINK.md",
+        ),
+        "ring_locality": dict(
+            status="pass",
+            detail=(
+                f"On the {len(reach['rings'])} recurring rings, changing a link phase "
+                "inside the ring leaves fresh exterior readings invariant without forwarded records."
+            ),
+            source="model/candidate_laws/duet/openwave/RING_LOCALITY.md",
+        ),
+        "plateau_wave": dict(
+            status="pass",
+            detail=(
+                f"Three consecutive ready face records have probability at least "
+                f"{plateau['three_ready_lower']:.7g} per release. Both directions and "
+                f"all {plateau['payees_per_sign']} payees contradict one source-free "
+                "Maxwell step per interval on both tested meshes."
+            ),
+            source="model/candidate_laws/duet/openwave/PLATEAU_WAVE.md",
         ),
         "remaining_pair": dict(
             status="pass",

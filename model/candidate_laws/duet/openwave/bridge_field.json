@@ -1,0 +1,2397 @@
+{
+  "counts": {
+    "openings": 48,
+    "post_ledgers": 1504,
+    "two_trees": 32,
+    "one_cycle": 16,
+    "face0": 8,
+    "face5": 8,
+    "vacancy": 8,
+    "double": 8,
+    "unequal_comparisons": 2782
+  },
+  "cases": [
+    {
+      "c": 2,
+      "d": 12,
+      "face": 0,
+      "carrier": "vacancy",
+      "moving_edges": [
+        14,
+        9
+      ],
+      "unequal_comparisons": 62,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "d": 10,
+      "face": 0,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "d": 11,
+      "face": 0,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "d": 14,
+      "face": 0,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "d": 5,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        8
+      ],
+      "unequal_comparisons": 55,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "d": 10,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "d": 13,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "d": 14,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 4,
+      "d": 19,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 5,
+      "d": 12,
+      "face": 5,
+      "carrier": "vacancy",
+      "moving_edges": [
+        14,
+        9
+      ],
+      "unequal_comparisons": 62,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 6,
+      "d": 2,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        8
+      ],
+      "unequal_comparisons": 55,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 6,
+      "d": 8,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 6,
+      "d": 9,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 6,
+      "d": 13,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 6,
+      "d": 18,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        8,
+        9
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 7,
+      "d": 5,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 7,
+      "d": 9,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 7,
+      "d": 14,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 7,
+      "d": 19,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 8,
+      "d": 5,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 8,
+      "d": 10,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 8,
+      "d": 15,
+      "face": 5,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 9,
+      "d": 11,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        12,
+        9
+      ],
+      "unequal_comparisons": 69,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 10,
+      "d": 2,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 10,
+      "d": 3,
+      "face": 0,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 10,
+      "d": 8,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 11,
+      "d": 2,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 11,
+      "d": 3,
+      "face": 0,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 11,
+      "d": 9,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          2,
+          9
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 12,
+      "d": 2,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 12,
+      "d": 5,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 13,
+      "d": 4,
+      "face": 0,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        14
+      ],
+      "unequal_comparisons": 62,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 13,
+      "d": 6,
+      "face": 5,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        14
+      ],
+      "unequal_comparisons": 62,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 14,
+      "d": 3,
+      "face": 0,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 14,
+      "d": 7,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        12
+      ],
+      "unequal_comparisons": 69,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 15,
+      "d": 8,
+      "face": 5,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "c": 15,
+      "d": 17,
+      "face": 5,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 15,
+      "d": 18,
+      "face": 5,
+      "carrier": "vacancy",
+      "moving_edges": [
+        11,
+        9
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 16,
+      "d": 2,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 16,
+      "d": 9,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          2,
+          9
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "c": 16,
+      "d": 18,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 16,
+      "d": 19,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          5,
+          19
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 17,
+      "d": 5,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        8
+      ],
+      "unequal_comparisons": 57,
+      "ambiguous_quiet_edges": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 17,
+      "d": 15,
+      "face": 5,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "c": 17,
+      "d": 19,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        9
+      ],
+      "unequal_comparisons": 60,
+      "ambiguous_quiet_edges": [
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    },
+    {
+      "c": 18,
+      "d": 15,
+      "face": 5,
+      "carrier": "double",
+      "moving_edges": [
+        9,
+        11
+      ],
+      "unequal_comparisons": 53,
+      "ambiguous_quiet_edges": [
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 18,
+      "d": 16,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        9,
+        12
+      ],
+      "unequal_comparisons": 69,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "c": 19,
+      "d": 17,
+      "face": null,
+      "carrier": null,
+      "moving_edges": [
+        12,
+        9
+      ],
+      "unequal_comparisons": 69,
+      "ambiguous_quiet_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          19
+        ]
+      ]
+    }
+  ],
+  "circuits": [
+    {
+      "sign": 1,
+      "vacancy_path": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "move_costs": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "face_1_at_19": [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "ring_control": [
+        {
+          "face": "waiting",
+          "incoming": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          },
+          "offered_field_cost": -1,
+          "result": "odd",
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "both_ready": 0.9533761508115264
+        },
+        {
+          "face": "released",
+          "incoming": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "offered_field_cost": 1,
+          "result": "insufficient_reserve",
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "both_ready": 0.9533761508115264
+        }
+      ]
+    },
+    {
+      "sign": -1,
+      "vacancy_path": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      "move_costs": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "face_1_at_19": [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "ring_control": [
+        {
+          "face": "waiting",
+          "incoming": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          },
+          "offered_field_cost": -1,
+          "result": "odd",
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "both_ready": 0.9533761508115264
+        },
+        {
+          "face": "released",
+          "incoming": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "offered_field_cost": 1,
+          "result": "insufficient_reserve",
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "both_ready": 0.9533761508115264
+        }
+      ]
+    }
+  ],
+  "common_probe": {
+    "prices2": {
+      "10": [
+        7,
+        8,
+        7,
+        6,
+        7
+      ],
+      "11": [
+        7,
+        6,
+        7
+      ]
+    },
+    "local_payments": [
+      {
+        "kind": "reserve",
+        "index": 19,
+        "choice": 1,
+        "before": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            6,
+            7
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            7,
+            6
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "outcome": "transferred"
+      },
+      {
+        "kind": "reserve",
+        "index": 19,
+        "choice": 1,
+        "before": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            8,
+            6
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "outcome": "transferred"
+      },
+      {
+        "kind": "reserve",
+        "index": 14,
+        "choice": 0,
+        "before": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            8,
+            6
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "outcome": "transferred"
+      }
+    ],
+    "contacts": [
+      {
+        "before": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            1,
+            2
+          ],
+          "reserve2": [
+            6,
+            6
+          ],
+          "electric": [
+            -1
+          ]
+        },
+        "bill": 1,
+        "chosen": [
+          0,
+          0,
+          2,
+          4
+        ],
+        "both_ready": 0.8956140098471781,
+        "branches": [
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "p": 0.0011054763047866798
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              3
+            ],
+            "p": 0.0011054763047866798
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "p": 0.11720424870338372
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "p": 0.0011054763047866798
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              3
+            ],
+            "p": 0.0011054763047866798
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              4
+            ],
+            "p": 0.11720424870338372
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "p": 0.006080119676326738
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "p": 0.006080119676326738
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              4
+            ],
+            "p": 0.6446233678686104
+          },
+          {
+            "outcome": [
+              0,
+              1
+            ],
+            "p": 0.0507548452231789
+          },
+          {
+            "outcome": [
+              1,
+              0
+            ],
+            "p": 0.0507548452231789
+          },
+          {
+            "outcome": [
+              1,
+              1
+            ],
+            "p": 0.002876299706464402
+          }
+        ]
+      },
+      {
+        "before": {
+          "load": [
+            1,
+            2
+          ],
+          "reserve2": [
+            6,
+            6
+          ],
+          "electric": [
+            -1
+          ]
+        },
+        "after": {
+          "load": [
+            2,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "bill": -1,
+        "chosen": [
+          0,
+          0,
+          2,
+          4
+        ],
+        "both_ready": 0.9533761508115249,
+        "branches": [
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "p": 0.0011767734009104098
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              3
+            ],
+            "p": 0.0011767734009104098
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "p": 0.12476327330638254
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "p": 0.0011767734009104098
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              3
+            ],
+            "p": 0.0011767734009104098
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              1,
+              4
+            ],
+            "p": 0.12476327330638254
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "p": 0.0064722537050072556
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              1
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "p": 0.0
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "p": 0.0064722537050072556
+          },
+          {
+            "outcome": [
+              0,
+              0,
+              2,
+              4
+            ],
+            "p": 0.6861980031851037
+          },
+          {
+            "outcome": [
+              0,
+              1
+            ],
+            "p": 0.023033676469788253
+          },
+          {
+            "outcome": [
+              1,
+              0
+            ],
+            "p": 0.023033676469788253
+          },
+          {
+            "outcome": [
+              1,
+              1
+            ],
+            "p": 0.000556496248897422
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "primary": {
+    "questions": 1000,
+    "threshold": 941,
+    "false_D": 3.4994980385346395e-10,
+    "false_T": 2.4839058939048e-10,
+    "disagreement": 5.98340393243944e-10,
+    "T_given_DD": 3.499498039048476e-10,
+    "D_given_TT": 2.483905895026306e-10,
+    "DD_lower": 0.9463664641033002,
+    "TT_upper": 0.855346083676983,
+    "gap_lower": 0.09102038042631723,
+    "first_score_DD_lower": 0.03725226356463292,
+    "first_score_TT_upper": -0.03587634926015292,
+    "raw_questions_per_panel": 1700,
+    "either_panel_exceeds_given_agreement_label": 3.219930909101236e-15,
+    "twelve_listener_waits_upper": 4.096e-09
+  },
+  "shorter": {
+    "questions": 300,
+    "threshold": 283,
+    "false_D": 0.00029584168059090755,
+    "false_T": 0.00041216352103171154,
+    "disagreement": 0.000708005201622619,
+    "T_given_DD": 0.0002959981112597318,
+    "D_given_TT": 0.0004122375258464554,
+    "DD_lower": 0.9463241555830365,
+    "TT_upper": 0.8554057154136361,
+    "gap_lower": 0.0909184401694005,
+    "first_score_DD_lower": 0.037212652827325846,
+    "first_score_TT_upper": -0.03582033596384936,
+    "raw_questions_per_panel": 510,
+    "either_panel_exceeds_given_agreement_label": 2.169523798995126e-05,
+    "twelve_listener_waits_upper": 4.096e-09
+  },
+  "contacts": [
+    {
+      "sector": "T",
+      "blocked": [
+        0.8509042650434758,
+        0.868532177350857
+      ],
+      "arrival": 0.8531563227692542
+    },
+    {
+      "sector": "D",
+      "blocked": [
+        0.9764098272813146,
+        0.9764098272813149
+      ],
+      "arrival": 0.9463688550703566
+    }
+  ]
+}
