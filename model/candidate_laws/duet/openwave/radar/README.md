@@ -1,10 +1,18 @@
 # What can a sender learn from a return?
 
+**The [clock change at cancellation](POLARITY.md) predicts a
+[beat from a sharp start](SHARP.md).** Observer 9 reads the beat
+after six moves and a final meeting. The payment survives when the beat vanishes.
+Two signs passing the same link give opposite work responses and
+the [same orientation of phase relative to their clocks](PAIR_PHASE.md).
+
 **One probe [clears a whole writing](NULL.md) on the axial
 contact.** Strict increase of work with magnitude suffices.
 With a [power law](NEUTRAL.md) five neutral readings determine
 the exponent. At larger separations a [family of arrival
 clocks](CONCAVE.md) fails to give a common inverse-range strength.
+Taking a [log after averaging](ATTENUATION.md) also fails unless
+the range assumptions change.
 
 **[Two neutral repairs calibrate a moving sign](RELATIVE.md).**
 Release it from 5 with the same launch prices and hands. Reversing
@@ -136,7 +144,12 @@ python -B -m model.candidate_laws.duet.openwave.radar.relative
 python -B -m model.candidate_laws.duet.openwave.radar.neutral
 python -B -m model.candidate_laws.duet.openwave.radar.erasure
 python -B -m model.candidate_laws.duet.openwave.radar.concave
+python -B -m model.candidate_laws.duet.openwave.radar.attenuation
+python -B -m model.candidate_laws.duet.openwave.radar.polarity
+python -B -m model.candidate_laws.duet.openwave.radar.sharp
+python -B -m model.candidate_laws.duet.openwave.radar.pair_phase
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Contrast.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Erasure.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Relative.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Bill.lean
