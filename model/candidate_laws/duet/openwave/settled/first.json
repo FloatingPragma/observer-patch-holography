@@ -1,0 +1,58 @@
+{
+  "offer": "13/125",
+  "A": {
+    "native": {
+      "ready": 0.488582452912137,
+      "strict_given_offer": 0.17549935531558075,
+      "first_strict": 0.018251932952820397
+    },
+    "central_blind": {
+      "ready": 0.488582452912137,
+      "strict_given_offer": 0.17549935531558075,
+      "first_strict": 0.018251932952820397
+    },
+    "score_blind": {
+      "ready": 0.48736015304638103,
+      "strict_given_offer": 0.17506030385729787,
+      "first_strict": 0.018206271601158976
+    }
+  },
+  "B": {
+    "native": {
+      "ready": 0.4887450437416314,
+      "strict_given_offer": 0.17555775812064756,
+      "first_strict": 0.018258006844547345
+    },
+    "central_blind": {
+      "ready": 0.4887450437416314,
+      "strict_given_offer": 0.17555775812064756,
+      "first_strict": 0.018258006844547345
+    },
+    "score_blind": {
+      "ready": 0.487362020209128,
+      "strict_given_offer": 0.1750609745442135,
+      "first_strict": 0.0182063413525982
+    }
+  },
+  "difference": {
+    "native": 6.0738917269480275e-06,
+    "central_blind": 6.0738917269480275e-06,
+    "score_blind": 6.975143922519078e-08
+  },
+  "ordinary": {
+    "offer_prefix": "2197/28056250",
+    "offer_word": "28561/14773500000",
+    "joint": {
+      "prefix": 4.5176964983616993e-07,
+      "ready": 0.3533065552778705,
+      "move_given_prefix": 0.002958748148129395,
+      "word_and_move": 1.336672614833833e-09
+    },
+    "split": {
+      "prefix": 4.5176964983617015e-07,
+      "ready": 0.3535101591664972,
+      "move_given_prefix": 0.0029604532187527018,
+      "word_and_move": 1.3374429139922708e-09
+    }
+  }
+}
