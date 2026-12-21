@@ -1,0 +1,524 @@
+{
+  "archive_sha256": "d701b25e7b42d9d9d0717b35c176479659b748cb989ecef9a085510759f2e5db",
+  "journal_sha256": "88d6150851dd5ac7c03c6b93323383335aac41c14c2a4d8ec6af88680297d163",
+  "delivery": {
+    "events": 27149,
+    "recipients": 20,
+    "versions": 4
+  },
+  "empty_calibration": {
+    "ready": 31066,
+    "total": 31858,
+    "p": 0.9751396823403855
+  },
+  "holder_marks": 1702,
+  "fixed_ready_load": {
+    "1": {
+      "prediction": 0.9316124098729667,
+      "home0": [
+        103,
+        111
+      ],
+      "home13": [
+        206,
+        214
+      ],
+      "pooled": [
+        1610,
+        1701
+      ]
+    },
+    "16": {
+      "prediction": 0.38756883404765047,
+      "home0": [
+        18,
+        111
+      ],
+      "home13": [
+        142,
+        214
+      ],
+      "pooled": [
+        768,
+        1691
+      ]
+    },
+    "32": {
+      "prediction": 0.20952716922622622,
+      "home0": [
+        23,
+        111
+      ],
+      "home13": [
+        105,
+        214
+      ],
+      "pooled": [
+        461,
+        1668
+      ]
+    }
+  },
+  "holder_ready_load": [
+    {
+      "scale": 0.7639320225002102,
+      "rank": 3,
+      "tests": [
+        {
+          "blocks": 212,
+          "moments": [
+            {
+              "lag": 4,
+              "observed": 0.932343684190239,
+              "law": 0.9270189602660212,
+              "empty_calibration": 0.9271094898781098,
+              "fixed_count_se": 0.010253039530482145
+            },
+            {
+              "lag": 8,
+              "observed": 0.8906538910652329,
+              "law": 0.859364152692695,
+              "empty_calibration": 0.859532006222049,
+              "fixed_count_se": 0.014698919797006287
+            }
+          ],
+          "wave_log_score_lower": 1.1016992579359337
+        },
+        {
+          "blocks": 106,
+          "moments": [
+            {
+              "lag": 8,
+              "observed": 0.8887103879559564,
+              "law": 0.859364152692695,
+              "empty_calibration": 0.859532006222049,
+              "fixed_count_se": 0.02078741172916067
+            },
+            {
+              "lag": 16,
+              "observed": 0.7727500476965165,
+              "law": 0.7385067469332335,
+              "empty_calibration": 0.7387952697201005,
+              "fixed_count_se": 0.029622233117525716
+            }
+          ],
+          "wave_log_score_lower": -0.33881910690989164
+        },
+        {
+          "blocks": 70,
+          "moments": [
+            {
+              "lag": 12,
+              "observed": 0.8261204360595048,
+              "law": 0.7966468633190723,
+              "empty_calibration": 0.7968802798224321,
+              "fixed_count_se": 0.03153353277774148
+            },
+            {
+              "lag": 24,
+              "observed": 0.6967528919166356,
+              "law": 0.6346462248361167,
+              "empty_calibration": 0.6350181803698778,
+              "fixed_count_se": 0.044228002752294826
+            }
+          ],
+          "wave_log_score_lower": 0.4827264693064616
+        },
+        {
+          "blocks": 53,
+          "moments": [
+            {
+              "lag": 16,
+              "observed": 0.7810911666980842,
+              "law": 0.7385067469332335,
+              "empty_calibration": 0.7387952697201005,
+              "fixed_count_se": 0.04189216382258232
+            },
+            {
+              "lag": 32,
+              "observed": 0.6290135573427448,
+              "law": 0.545392215265907,
+              "empty_calibration": 0.545818450560796,
+              "fixed_count_se": 0.05754137381275779
+            }
+          ],
+          "wave_log_score_lower": 0.44812858412933604
+        }
+      ]
+    },
+    {
+      "scale": 2,
+      "rank": 5,
+      "tests": [
+        {
+          "blocks": 212,
+          "moments": [
+            {
+              "lag": 4,
+              "observed": 0.8364779874213836,
+              "law": 0.8224759216761768,
+              "empty_calibration": 0.8226800249658094,
+              "fixed_count_se": 0.022872410782873262
+            },
+            {
+              "lag": 8,
+              "observed": 0.738993710691824,
+              "law": 0.6764666417370765,
+              "empty_calibration": 0.6768024234777448,
+              "fixed_count_se": 0.029255099971295568
+            }
+          ],
+          "wave_log_score_lower": 2.0352082348167153
+        },
+        {
+          "blocks": 106,
+          "moments": [
+            {
+              "lag": 8,
+              "observed": 0.7358490566037738,
+              "law": 0.6764666417370765,
+              "empty_calibration": 0.6768024234777448,
+              "fixed_count_se": 0.041372959147986936
+            },
+            {
+              "lag": 16,
+              "observed": 0.5157232704402518,
+              "law": 0.4576071173830382,
+              "empty_calibration": 0.45806152042534853,
+              "fixed_count_se": 0.04835473679322623
+            }
+          ],
+          "wave_log_score_lower": -0.009801195012898223
+        },
+        {
+          "blocks": 70,
+          "moments": [
+            {
+              "lag": 12,
+              "observed": 0.6285714285714288,
+              "law": 0.5563775246458901,
+              "empty_calibration": 0.5567918346435913,
+              "fixed_count_se": 0.05657719126130968
+            },
+            {
+              "lag": 24,
+              "observed": 0.38095238095238104,
+              "law": 0.30955594993108804,
+              "empty_calibration": 0.3100171471257763,
+              "fixed_count_se": 0.06126339873522731
+            }
+          ],
+          "wave_log_score_lower": 0.8852250722182998
+        },
+        {
+          "blocks": 53,
+          "moments": [
+            {
+              "lag": 16,
+              "observed": 0.5220125786163523,
+              "law": 0.4576071173830382,
+              "empty_calibration": 0.45806152042534853,
+              "fixed_count_se": 0.06838392457796184
+            },
+            {
+              "lag": 32,
+              "observed": 0.3333333333333334,
+              "law": 0.20940427387961372,
+              "empty_calibration": 0.20982035649438197,
+              "fixed_count_se": 0.06968668015079524
+            }
+          ],
+          "wave_log_score_lower": 2.36418821621767
+        }
+      ]
+    },
+    {
+      "scale": 3,
+      "rank": 4,
+      "tests": [
+        {
+          "blocks": 212,
+          "moments": [
+            {
+              "lag": 4,
+              "observed": 0.7712264150943399,
+              "law": 0.7484984437023936,
+              "empty_calibration": 0.7487705930044409,
+              "fixed_count_se": 0.03127148888653316
+            },
+            {
+              "lag": 8,
+              "observed": 0.6391509433962267,
+              "law": 0.5602499202249053,
+              "empty_calibration": 0.5606574009482221,
+              "fixed_count_se": 0.0376088714077846
+            }
+          ],
+          "wave_log_score_lower": 2.337451492146349
+        },
+        {
+          "blocks": 106,
+          "moments": [
+            {
+              "lag": 8,
+              "observed": 0.6367924528301887,
+              "law": 0.5602499202249053,
+              "empty_calibration": 0.5606574009482221,
+              "fixed_count_se": 0.0531869760104347
+            },
+            {
+              "lag": 16,
+              "observed": 0.38679245283018876,
+              "law": 0.3138799731120127,
+              "empty_calibration": 0.3143367212380156,
+              "fixed_count_se": 0.05677134665184702
+            }
+          ],
+          "wave_log_score_lower": 0.6994067462606777
+        },
+        {
+          "blocks": 70,
+          "moments": [
+            {
+              "lag": 12,
+              "observed": 0.5285714285714289,
+              "law": 0.41934619337273177,
+              "empty_calibration": 0.41980377458032897,
+              "fixed_count_se": 0.06914442246247547
+            },
+            {
+              "lag": 24,
+              "observed": 0.23571428571428577,
+              "law": 0.17585122989620053,
+              "empty_calibration": 0.17623520915189164,
+              "fixed_count_se": 0.06823830418066969
+            }
+          ],
+          "wave_log_score_lower": 0.8759168417704528
+        },
+        {
+          "blocks": 53,
+          "moments": [
+            {
+              "lag": 16,
+              "observed": 0.37735849056603765,
+              "law": 0.3138799731120127,
+              "empty_calibration": 0.3143367212380156,
+              "fixed_count_se": 0.08028680838922646
+            },
+            {
+              "lag": 32,
+              "observed": 0.16981132075471692,
+              "law": 0.09852063752079782,
+              "empty_calibration": 0.09880757431866591,
+              "fixed_count_se": 0.07575064598796447
+            }
+          ],
+          "wave_log_score_lower": 3.392210053034045
+        }
+      ]
+    },
+    {
+      "scale": 5,
+      "rank": 4,
+      "tests": [
+        {
+          "blocks": 212,
+          "moments": [
+            {
+              "lag": 4,
+              "observed": 0.6737421383647787,
+              "law": 0.623894030896284,
+              "empty_calibration": 0.6242553278977179,
+              "fixed_count_se": 0.04691325054216539
+            },
+            {
+              "lag": 8,
+              "observed": 0.5007861635220113,
+              "law": 0.3892437617880134,
+              "empty_calibration": 0.38969471440868725,
+              "fixed_count_se": 0.05274906994387532
+            }
+          ],
+          "wave_log_score_lower": 1.569682000247023
+        },
+        {
+          "blocks": 106,
+          "moments": [
+            {
+              "lag": 8,
+              "observed": 0.5047169811320743,
+              "law": 0.3892437617880134,
+              "empty_calibration": 0.38969471440868725,
+              "fixed_count_se": 0.07459845011719547
+            },
+            {
+              "lag": 16,
+              "observed": 0.2610062893081747,
+              "law": 0.1515107060908837,
+              "empty_calibration": 0.15186197043806834,
+              "fixed_count_se": 0.07224463731447674
+            }
+          ],
+          "wave_log_score_lower": 1.3945277212561635
+        },
+        {
+          "blocks": 70,
+          "moments": [
+            {
+              "lag": 12,
+              "observed": 0.42857142857142716,
+              "law": 0.24284685954315663,
+              "empty_calibration": 0.2432690017232026,
+              "fixed_count_se": 0.09187648354572618
+            },
+            {
+              "lag": 24,
+              "observed": 0.0595238095238085,
+              "law": 0.058974597189973645,
+              "empty_calibration": 0.05917980719940355,
+              "fixed_count_se": 0.08148337017639216
+            }
+          ],
+          "wave_log_score_lower": -0.9321534308434046
+        },
+        {
+          "blocks": 53,
+          "moments": [
+            {
+              "lag": 16,
+              "observed": 0.1823899371069163,
+              "law": 0.1515107060908837,
+              "empty_calibration": 0.15186197043806834,
+              "fixed_count_se": 0.10216934589885839
+            },
+            {
+              "lag": 32,
+              "observed": 0.08805031446540872,
+              "law": 0.022955494060158146,
+              "empty_calibration": 0.023062058065332743,
+              "fixed_count_se": 0.0864573168937423
+            }
+          ],
+          "wave_log_score_lower": 6.216003534832835
+        }
+      ]
+    },
+    {
+      "scale": 5.23606797749979,
+      "rank": 3,
+      "tests": [
+        {
+          "blocks": 212,
+          "moments": [
+            {
+              "lag": 4,
+              "observed": 0.665140592539322,
+              "law": 0.6109558721208923,
+              "empty_calibration": 0.6113244505844557,
+              "fixed_count_se": 0.04896974117565076
+            },
+            {
+              "lag": 8,
+              "observed": 0.48984925358885656,
+              "law": 0.37326707767900014,
+              "empty_calibration": 0.3737175838823867,
+              "fixed_count_se": 0.05515769773047253
+            }
+          ],
+          "wave_log_score_lower": 1.2712365553232023
+        },
+        {
+          "blocks": 106,
+          "moments": [
+            {
+              "lag": 8,
+              "observed": 0.49493741078618336,
+              "law": 0.37326707767900014,
+              "empty_calibration": 0.3737175838823867,
+              "fixed_count_se": 0.07800476419970993
+            },
+            {
+              "lag": 16,
+              "observed": 0.2524071850078877,
+              "law": 0.1393283112790207,
+              "empty_calibration": 0.13966483250288875,
+              "fixed_count_se": 0.07641695249278418
+            }
+          ],
+          "wave_log_score_lower": 1.1012716171782868
+        },
+        {
+          "blocks": 70,
+          "moments": [
+            {
+              "lag": 12,
+              "observed": 0.4214986115595445,
+              "law": 0.22804971297739038,
+              "empty_calibration": 0.22846269664065033,
+              "fixed_count_se": 0.09652867904767079
+            },
+            {
+              "lag": 24,
+              "observed": 0.03658044141669904,
+              "law": 0.05200667158907013,
+              "empty_calibration": 0.052195203756317816,
+              "fixed_count_se": 0.08758663243823572
+            }
+          ],
+          "wave_log_score_lower": -1.582621326713674
+        },
+        {
+          "blocks": 53,
+          "moments": [
+            {
+              "lag": 16,
+              "observed": 0.16230505971701278,
+              "law": 0.1393283112790207,
+              "empty_calibration": 0.13966483250288875,
+              "fixed_count_se": 0.10806989061051589
+            },
+            {
+              "lag": 32,
+              "observed": 0.1508606564937332,
+              "law": 0.01941237832386369,
+              "empty_calibration": 0.01950626543805997,
+              "fixed_count_se": 0.09442570626111121
+            }
+          ],
+          "wave_log_score_lower": 7.029726684596345
+        }
+      ]
+    }
+  ],
+  "loop_controls": {
+    "signed": [
+      3,
+      4,
+      3,
+      -4,
+      -13,
+      0,
+      1,
+      -4,
+      2,
+      1,
+      2,
+      -5
+    ],
+    "conditional_variances_times_three": [
+      52,
+      28,
+      54,
+      56,
+      64,
+      58,
+      60,
+      46,
+      52,
+      30,
+      42,
+      76
+    ]
+  }
+}

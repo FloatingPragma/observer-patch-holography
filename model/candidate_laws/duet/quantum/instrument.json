@@ -1,0 +1,329 @@
+{
+  "fair": {
+    "blank_seam": [
+      {
+        "loads": [
+          0,
+          0
+        ],
+        "choice": 0,
+        "after": [
+          0,
+          0
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          0,
+          0
+        ],
+        "choice": 1,
+        "after": [
+          0,
+          0
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          0,
+          1
+        ],
+        "choice": 0,
+        "after": [
+          0,
+          1
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          0,
+          1
+        ],
+        "choice": 1,
+        "after": [
+          1,
+          0
+        ],
+        "flux": 1,
+        "branches": 18
+      },
+      {
+        "loads": [
+          0,
+          2
+        ],
+        "choice": 0,
+        "after": [
+          1,
+          1
+        ],
+        "flux": 1,
+        "branches": 228
+      },
+      {
+        "loads": [
+          0,
+          2
+        ],
+        "choice": 1,
+        "after": [
+          1,
+          1
+        ],
+        "flux": 1,
+        "branches": 228
+      },
+      {
+        "loads": [
+          1,
+          0
+        ],
+        "choice": 0,
+        "after": [
+          0,
+          1
+        ],
+        "flux": -1,
+        "branches": 18
+      },
+      {
+        "loads": [
+          1,
+          0
+        ],
+        "choice": 1,
+        "after": [
+          1,
+          0
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          1,
+          1
+        ],
+        "choice": 0,
+        "after": [
+          1,
+          1
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          1,
+          1
+        ],
+        "choice": 1,
+        "after": [
+          1,
+          1
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          1,
+          2
+        ],
+        "choice": 0,
+        "after": [
+          1,
+          2
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          1,
+          2
+        ],
+        "choice": 1,
+        "after": [
+          2,
+          1
+        ],
+        "flux": 1,
+        "branches": 18
+      },
+      {
+        "loads": [
+          2,
+          0
+        ],
+        "choice": 0,
+        "after": [
+          1,
+          1
+        ],
+        "flux": -1,
+        "branches": 228
+      },
+      {
+        "loads": [
+          2,
+          0
+        ],
+        "choice": 1,
+        "after": [
+          1,
+          1
+        ],
+        "flux": -1,
+        "branches": 228
+      },
+      {
+        "loads": [
+          2,
+          1
+        ],
+        "choice": 0,
+        "after": [
+          1,
+          2
+        ],
+        "flux": -1,
+        "branches": 18
+      },
+      {
+        "loads": [
+          2,
+          1
+        ],
+        "choice": 1,
+        "after": [
+          2,
+          1
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          2,
+          2
+        ],
+        "choice": 0,
+        "after": [
+          2,
+          2
+        ],
+        "flux": 0,
+        "branches": 4
+      },
+      {
+        "loads": [
+          2,
+          2
+        ],
+        "choice": 1,
+        "after": [
+          2,
+          2
+        ],
+        "flux": 0,
+        "branches": 4
+      }
+    ],
+    "selected_setting_only_control": [
+      true,
+      false
+    ],
+    "active_refuses_both": true
+  },
+  "reserve": [
+    "empty_reserve",
+    "empty_reserve",
+    "empty_reserve",
+    "transferred",
+    "transferred",
+    "empty_reserve",
+    "transferred",
+    "transferred"
+  ],
+  "charged_reverse": {
+    "kind": "load",
+    "index": 1,
+    "choice": 0,
+    "before": {
+      "load": [
+        1,
+        0
+      ],
+      "reserve2": [
+        6,
+        6
+      ],
+      "electric": [
+        1
+      ]
+    },
+    "after": {
+      "load": [
+        0,
+        1
+      ],
+      "reserve2": [
+        7,
+        7
+      ],
+      "electric": [
+        0
+      ]
+    },
+    "outcome": "odd"
+  },
+  "face": [
+    [
+      "stable",
+      "waiting"
+    ],
+    [
+      "released",
+      "waiting"
+    ]
+  ],
+  "public_context": {
+    "ready_probability": 0.874945714379707,
+    "ready_suboutcomes": [
+      0.7419771210043646,
+      0.13296859337534248
+    ],
+    "conditional_remote_control_max_change": 0.006755505558957979,
+    "squared_weight_context_gap": 0.006765832423444529
+  },
+  "locality": {
+    "scheduler_draws": 64,
+    "distant_ready": [
+      0.8290291181804004,
+      0.9764098272813143
+    ],
+    "receiver_p4": [
+      0.17472617109771119,
+      0.17472617109771119,
+      0.8252738289022888
+    ],
+    "endpoint": 2,
+    "preceding_contacts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  }
+}
