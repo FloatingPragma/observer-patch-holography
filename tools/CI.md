@@ -1,6 +1,6 @@
 # Continuous integration
 
-Two workflows. Each finishes in well under 30 minutes.
+The model job has a 40 minute limit so slower runners can finish the full suite.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
