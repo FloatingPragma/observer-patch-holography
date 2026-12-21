@@ -58,6 +58,10 @@ def audit(info, tape, mode, hand):
     sign = np.ones(26, dtype=np.int64)
     sign[[2, 3, 9, 14, 15]] = -1
     require(np.array_equal(first, other * sign), "endpoint")
+    controls = data[:, :, 84:90].reshape(count, n, 3, 2)
+    taps = data[:, :, 90:102].reshape(count, n, 3, 4)
+    require(np.array_equal(controls[:, i, k], controls[:, j, l]), "brake settings")
+    require(np.array_equal(taps[:, i, k], taps[:, j, l]), "clock taps")
     if mode != "isolated":
         require(np.array_equal(meter[:, i, k, 7], meter[:, j, l, 7]), "contact impulse")
         require(np.array_equal(meter[:, i, k, 8], -meter[:, j, l, 8]), "contact work")

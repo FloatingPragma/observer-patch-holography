@@ -158,12 +158,13 @@ def challenge(data, near, arm):
 
 
 def read(info, tape, name, arm):
-    flow = audit(info, tape, "release", name)
     near = np.array(info["neighbors"])
     data = np.stack(
         [rows_at(tape["lab"][:, i], "release") for i in range(len(near))], axis=1
     )
-    return dict(flow=flow, **challenge(data, near, arm)), {}
+    predictions = challenge(data, near, arm)
+    flow = audit(info, tape, "release", name)
+    return dict(flow=flow, **predictions), {}
 
 
 def report(root, panel):

@@ -1,10 +1,11 @@
 # Can a carried phase change where a charge lands?
 
-**Yes, on Unison Anvil coherent.** A home can use two
-clocks to predict which end will receive its charge,
-the pressure on arrival and the power delivered to
-the entrance. A second weighing uses electric work at
-that end. The two weights agree on all 194 resolved
+**Yes, on Unison Anvil coherent.** Home 0 and the last
+home each use the crossing reports and two clocks to
+predict where a charge will land, its pressure on
+arrival and the power delivered to the entrance. A
+second weighing uses electric work at that end. With
+steering, the two weights agree on all 194 resolved
 predictions. Only 11 reach the far end. The other 183
 come back. These are guided charges in an experimental
 law. The final law remains open.
@@ -81,6 +82,9 @@ turn. Predict the next endpoint hit or the signed
 current when the charge stays between homes. Require
 distinct resolved predictions for the two choices
 of output. Then check the taps and the actual response.
+The reference tap must have unit visibility. The
+test tap can be dimmer. Check both components of
+their relative signal within the rounding intervals.
 Each line pools the three test bookings on one hand.
 
 | Setting | Sign unresolved | Zero difference | Negative overlap | Distinct forecasts there | Match with steering | Match without |
@@ -180,7 +184,13 @@ with a cross product on the Python replay. The
 [table](table.py) instead replaces the probe dynamics
 by one summed guide time and an integer orientation.
 It compares the complete journals, pass and version
-arrays and both receiver commitments. The reader
-also checks the parent energy and charge accounts.
-Each output JSON gives the counts and example
-addresses for one group of bookings.
+arrays and both receiver commitments. On each pilot
+it compares the two pairs of settings. In the reports
+delivered to home 0 it checks for opposite currents
+on the same contact at the same local mark. It replays
+the parent release rule to compare lab readings.
+The reader matches the brakes and both clock taps
+at the two ends of every contact and checks the
+parent energy and charge accounts. Each output JSON
+gives the counts and example addresses for one group
+of bookings.

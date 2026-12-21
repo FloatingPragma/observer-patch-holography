@@ -65,9 +65,10 @@ held at the home. No charge identifier travels in these
 reports. [The balance check](ledger.py) starts with
 the unmarked opening report, before the first echo.
 Discarding it loses the first conversions. It checks
-mobile and stored counts, charge against current, both
-ends of every pressure exchange and the energy account
-on every contact.
+mobile and stored counts and charge against current.
+On every contact it matches the brake settings and
+both clock readings at the two ends. It also checks
+the pressure exchanges and the energy account.
 
 The contact account includes the change in electric
 half square during transport, the unit conversion

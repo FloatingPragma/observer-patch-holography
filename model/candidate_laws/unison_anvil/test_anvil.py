@@ -100,9 +100,16 @@ def test_home_delivery_and_tamper():
     assert c.get("miss", 0) == 0 and c["match"] > 0
     f = result["flow"]
     assert f["captures"] > 0 and f["emissions"] > 0 and f["reassignments"] > 0
-    tape["lab"] = tape["lab"].copy()
-    # Corrupt one delivered outgoing energy only. The per-contact audit must fail.
-    idx = 102 - law.width("release") + 3
-    tape["lab"][-1, 0, idx] += 100
-    with pytest.raises(ArithmeticError, match="contact energy"):
-        ledger.audit(info, tape, "release", "loom")
+    # Change one copy only. Check both components of the control and both
+    # clocks, including a port with no forecast on this mark.
+    for column, reason in [
+        (84, "brake settings"),
+        (85, "brake settings"),
+        (90, "clock taps"),
+        (93, "clock taps"),
+        (105, "contact energy"),
+    ]:
+        lab = tape["lab"].copy()
+        lab[-1, 0, column - law.width("release")] += 100
+        with pytest.raises(ArithmeticError, match=reason):
+            ledger.audit(info, dict(tape, lab=lab), "release", "loom")

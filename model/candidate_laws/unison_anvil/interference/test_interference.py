@@ -87,22 +87,41 @@ def test_time_and_two_pressure_inversions():
     assert reader.forecast(energy, p, 0.5, charge, 0.0, 1, True)[0] == -1
 
 
-def test_delivery_and_alternative():
-    args = ("spindle", 1, 63192, "native")
+def test_order_on_one_booking():
+    args = ("spindle", 1, 63192)
+    arms = {arm: law.trial(*args, arm) for arm in table.ORDER_ARMS}
+    table.check_order(*args, arms)
+    # The two pairwise equalities alone allow a switch that ignores the order.
+    unchanged = dict(arms, circle=arms["double"], alternate=arms["grouped"])
+    with pytest.raises(ArithmeticError, match="no current reversal"):
+        table.check_order(*args, unchanged)
+
+
+@pytest.mark.parametrize("arm,choice", [("native", "active"), ("blind", "disabled")])
+def test_delivery_and_alternative(arm, choice):
+    args = ("spindle", 1, 63192, arm)
     primary = law.trial(*args)
     alternative = base.trial(*args, apparatus=table.Table)
     compare(primary, alternative, hands=True)
     assert two(primary) == two(alternative)
     info, tape = observer.delivered(*primary, who=0, corner_bundle=True)[:2]
-    result, _ = reader.read(info, tape, "spindle", "native")
+    result, _ = reader.read(info, tape, "spindle", arm)
     c = result["counts"]
-    assert c["active"] == c["issued"] > 0
+    assert c[choice] == c["issued"] > 0
+    assert c["ordinary_match"] == c["ordinary"] > 0
     assert c["unresolved"] > 0
-    assert result["reunion"]["counts"]["agree"] > 0
-    # A wrong response must be detected even when the interval of
-    # possible directions already includes the actual one.
+    r = result["reunion"]["counts"]
+    assert r["agree"] == r["weighed"] == r["single"] == r["issued"] > 0
+
+
+def test_visibility_and_relative_phase():
     row = np.zeros(26)
     row[11] = 1000000
     taps = np.array([1000000, 0, -1000000, 0])
     assert not routes.inspect({routes.ZERO}, row, taps)
     assert routes.inspect({(-1, 0, 0, 0)}, row, taps)
+    assert not routes.inspect({(-1, 0, 0, 0)}, row, [1000000, 0, -1000001, 0])
+    # Same complex product, but the second case loses reference visibility.
+    qs = {(-1, 1, 1, 1)}
+    assert routes.inspect(qs, row, [1000000, 0, -500000, -500000])
+    assert not routes.inspect(qs, row, [800000, 0, -625000, -625000])

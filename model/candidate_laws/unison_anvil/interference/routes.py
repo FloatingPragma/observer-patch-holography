@@ -149,6 +149,10 @@ def tap(q, E, p):
 def inspect(qs, record, taps):
     # Match the normalized response against the still-running reference.
     a, b, c, d = [obs(v / U) for v in taps]
+    # A weaker reference and a stronger test tap can give the same product.
+    # The reference has unit visibility and the test cannot exceed it.
+    if not (a * a + b * b).admits(1) or (c * c + d * d).l > 1:
+        return False
     real = a * c + b * d
     imag = a * d - b * c
     E, p = record[[11, 16]] / U

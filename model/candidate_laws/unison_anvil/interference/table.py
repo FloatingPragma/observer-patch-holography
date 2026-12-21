@@ -5,13 +5,17 @@ import sys
 import json
 from pathlib import Path
 import numpy as np
+from ...unison import observer
 from ...unison_tally.meters import require
 from ...unison_return_field.replay import label, two
-from ...unison_loom.circuit_work.release import load, compare
+from ...unison_loom.circuit_work.release import PIN, load, compare
 from ...unison_aperture import law as base
 from .. import law as anvil
+from ..ledger import rows_at
 from .routes import update, ZERO, ALL
 from .law import LAW, settings
+
+ORDER_ARMS = ("circle", "double", "alternate", "grouped")
 
 
 class Table(anvil.Field):
@@ -100,11 +104,35 @@ def distinguish():
         classes = {q: labels[s] for q, s in index.items()}
 
 
+def currents(sample):
+    """Compare reports received at home 0 in each sender's own clock order."""
+    _, tape, _, _ = observer.delivered(*sample, who=0, corner_bundle=True)
+    rows = np.stack([rows_at(home, "release") for home in tape["lab"].swapaxes(0, 1)])
+    contacts = rows[:, :, 6:84].reshape(*rows.shape[:2], 3, 26)
+    return rows[:, :, 0], np.sign(contacts[:, :, :, 3])
+
+
+def check_order(name, level, seed, arms):
+    """Compare the two orders on the same booking and hand."""
+    compare(arms["circle"], arms["alternate"], hands=True)
+    compare(arms["double"], arms["grouped"], hands=True)
+    a, x = currents(arms["alternate"])
+    b, y = currents(arms["grouped"])
+    require(np.array_equal(a, b), "pilot marks")
+    require(np.any(x * y < 0), "no current reversal")
+    original = anvil.trial(name, level, seed, "three", mode="release")
+    require(np.array_equal(original[1]["lab"], arms["double"][1]["lab"]), "parent lab")
+
+
 def check_table(root):
     for name in ("spindle", "loom"):
         parent = root / name
         rec = json.loads((parent / "manifest.json").read_bytes())
-        require(rec["hand"] == name and rec["law"] == LAW, "manifest")
+        require(
+            rec["hand"] == name and rec["law"] == LAW and rec["kernel"] == PIN,
+            "manifest",
+        )
+        pending = {}
         for spec, item in zip(settings(root.name), rec["releases"], strict=True):
             require(all(item[k] == v for k, v in spec.items()), "booking")
             old = load(parent / label(item))
@@ -114,6 +142,13 @@ def check_table(root):
             compare(old, new, hands=True)
             require(two(new) == item["receivers"], "receivers")
             print(name, label(item), "agree", flush=True)
+            if spec["arm"] in ORDER_ARMS:
+                booking = spec["level"], spec["seed"]
+                pending.setdefault(booking, {})[spec["arm"]] = old
+                if len(pending[booking]) == len(ORDER_ARMS):
+                    check_order(name, *booking, pending.pop(booking))
+                    print(name, *booking, "orders and parent agree", flush=True)
+        require(not pending, "incomplete pilot")
 
 
 if __name__ == "__main__":
