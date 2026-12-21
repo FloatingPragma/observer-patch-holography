@@ -2,6 +2,8 @@
 
 21 December 2026 · Experimental law · [Criteria](../REQUIREMENTS.md) · [Clock and gravity calculation](GRAVITY.md)
 
+[Scorecard](SCORECARD.md) · [Shared history](HISTORY.md) · [Particle and field tests](openwave/README.md)
+
 **What observer 0 can predict.** When a load changes, follow the memory
 across that contact. On the next visit it helps predict whether the
 new holder records a tick. On a complete 20-home run, this predicts

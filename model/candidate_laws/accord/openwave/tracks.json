@@ -1,0 +1,569 @@
+{
+  "seed": 1990003,
+  "pin": "b74bdac6ae9808cfc94686e94642dad4705db60321303036b10e7acf06639a8c",
+  "longest": 6,
+  "counts": {
+    "openings": 20,
+    "questions": 595,
+    "ticks": 324,
+    "moves": 59,
+    "holds": 63,
+    "like": 15,
+    "strict": 10
+  },
+  "pooled": {
+    "log_vs_fixed": 8.082629452400466,
+    "log_vs_reset": 3.2970897393814913,
+    "log_vs_swap_like": 9.571016574549617,
+    "changed_paths": 13
+  },
+  "first_after_move": {
+    "questions": 59,
+    "log_vs_fixed": 1.3616613389686056,
+    "log_vs_reset": 1.3241904323576457,
+    "log_vs_swap_like": 0.7077777675091805
+  },
+  "meetings": [
+    {
+      "seam": [
+        32,
+        46
+      ],
+      "version": [
+        1,
+        2
+      ],
+      "origins": [
+        2,
+        3
+      ]
+    },
+    {
+      "seam": [
+        39,
+        104
+      ],
+      "version": [
+        34,
+        35
+      ],
+      "origins": [
+        1,
+        8
+      ]
+    },
+    {
+      "seam": [
+        56,
+        94
+      ],
+      "version": [
+        12,
+        10
+      ],
+      "origins": [
+        0,
+        16
+      ]
+    },
+    {
+      "seam": [
+        56,
+        94
+      ],
+      "version": [
+        170,
+        169
+      ],
+      "origins": [
+        4,
+        6
+      ]
+    },
+    {
+      "seam": [
+        72,
+        182
+      ],
+      "version": [
+        35,
+        34
+      ],
+      "origins": [
+        11,
+        5
+      ]
+    },
+    {
+      "seam": [
+        87,
+        204
+      ],
+      "version": [
+        1,
+        2
+      ],
+      "origins": [
+        7,
+        17
+      ]
+    },
+    {
+      "seam": [
+        108,
+        231
+      ],
+      "version": [
+        1,
+        2
+      ],
+      "origins": [
+        9,
+        19
+      ]
+    },
+    {
+      "seam": [
+        123,
+        168
+      ],
+      "version": [
+        9,
+        7
+      ],
+      "origins": [
+        10,
+        14
+      ]
+    },
+    {
+      "seam": [
+        130,
+        140
+      ],
+      "version": [
+        29,
+        29
+      ],
+      "origins": [
+        15,
+        12
+      ]
+    },
+    {
+      "seam": [
+        159,
+        226
+      ],
+      "version": [
+        6,
+        6
+      ],
+      "origins": [
+        13,
+        18
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "origin": 0,
+      "sign": 1,
+      "path": [
+        0,
+        4
+      ],
+      "moves": 1,
+      "questions": 12,
+      "ticks": 9,
+      "end": {
+        "home": 4,
+        "version": 12,
+        "tick": 6
+      },
+      "log_vs_fixed": -0.05428916587279349,
+      "log_vs_reset": -0.06223485767552646
+    },
+    {
+      "origin": 1,
+      "sign": 1,
+      "path": [
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "moves": 4,
+      "questions": 35,
+      "ticks": 22,
+      "end": {
+        "home": 3,
+        "version": 34,
+        "tick": 23
+      },
+      "log_vs_fixed": 1.368439700588424,
+      "log_vs_reset": 0.4378610373348112
+    },
+    {
+      "origin": 2,
+      "sign": 1,
+      "path": [
+        2
+      ],
+      "moves": 0,
+      "questions": 1,
+      "ticks": 1,
+      "end": {
+        "home": 2,
+        "version": 1,
+        "tick": 1
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.0
+    },
+    {
+      "origin": 3,
+      "sign": -1,
+      "path": [
+        3
+      ],
+      "moves": 0,
+      "questions": 2,
+      "ticks": 2,
+      "end": {
+        "home": 3,
+        "version": 2,
+        "tick": 2
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": -0.004731645529663987
+    },
+    {
+      "origin": 4,
+      "sign": -1,
+      "path": [
+        4,
+        3,
+        8,
+        18,
+        9,
+        2,
+        1,
+        0,
+        1,
+        2,
+        9,
+        19,
+        5,
+        1,
+        0,
+        4
+      ],
+      "moves": 15,
+      "questions": 169,
+      "ticks": 86,
+      "end": {
+        "home": 4,
+        "version": 170,
+        "tick": 85
+      },
+      "log_vs_fixed": 0.323350764527679,
+      "log_vs_reset": -0.3364748770116018
+    },
+    {
+      "origin": 5,
+      "sign": 1,
+      "path": [
+        5,
+        15
+      ],
+      "moves": 1,
+      "questions": 33,
+      "ticks": 14,
+      "end": {
+        "home": 15,
+        "version": 34,
+        "tick": 21
+      },
+      "log_vs_fixed": -0.19334773439793096,
+      "log_vs_reset": 0.38537336383999504
+    },
+    {
+      "origin": 6,
+      "sign": 1,
+      "path": [
+        6,
+        16,
+        7,
+        16,
+        6,
+        16,
+        6,
+        15,
+        10,
+        11,
+        16,
+        11,
+        16,
+        7,
+        16,
+        11,
+        10,
+        11,
+        12,
+        17,
+        8,
+        3,
+        8,
+        17,
+        8,
+        3,
+        4,
+        7
+      ],
+      "moves": 27,
+      "questions": 172,
+      "ticks": 100,
+      "end": {
+        "home": 7,
+        "version": 169,
+        "tick": 77
+      },
+      "log_vs_fixed": 4.4584048753659475,
+      "log_vs_reset": 3.025709909832364
+    },
+    {
+      "origin": 7,
+      "sign": 1,
+      "path": [
+        7
+      ],
+      "moves": 0,
+      "questions": 1,
+      "ticks": 1,
+      "end": {
+        "home": 7,
+        "version": 1,
+        "tick": 1
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.0
+    },
+    {
+      "origin": 8,
+      "sign": -1,
+      "path": [
+        8,
+        17,
+        8
+      ],
+      "moves": 2,
+      "questions": 35,
+      "ticks": 20,
+      "end": {
+        "home": 8,
+        "version": 35,
+        "tick": 20
+      },
+      "log_vs_fixed": 0.6719107213889921,
+      "log_vs_reset": -0.0034055824058923114
+    },
+    {
+      "origin": 9,
+      "sign": -1,
+      "path": [
+        9
+      ],
+      "moves": 0,
+      "questions": 1,
+      "ticks": 1,
+      "end": {
+        "home": 9,
+        "version": 1,
+        "tick": 1
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.0
+    },
+    {
+      "origin": 10,
+      "sign": 1,
+      "path": [
+        10
+      ],
+      "moves": 0,
+      "questions": 9,
+      "ticks": 2,
+      "end": {
+        "home": 10,
+        "version": 9,
+        "tick": 2
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.01027740956781616
+    },
+    {
+      "origin": 11,
+      "sign": -1,
+      "path": [
+        11,
+        16,
+        6
+      ],
+      "moves": 2,
+      "questions": 36,
+      "ticks": 15,
+      "end": {
+        "home": 6,
+        "version": 35,
+        "tick": 17
+      },
+      "log_vs_fixed": 1.283172601945138,
+      "log_vs_reset": 0.0907676080660189
+    },
+    {
+      "origin": 12,
+      "sign": -1,
+      "path": [
+        12,
+        13,
+        12,
+        11
+      ],
+      "moves": 3,
+      "questions": 27,
+      "ticks": 18,
+      "end": {
+        "home": 11,
+        "version": 29,
+        "tick": 17
+      },
+      "log_vs_fixed": 0.1611057691457627,
+      "log_vs_reset": -0.27549918389584965
+    },
+    {
+      "origin": 13,
+      "sign": -1,
+      "path": [
+        13
+      ],
+      "moves": 0,
+      "questions": 6,
+      "ticks": 4,
+      "end": {
+        "home": 13,
+        "version": 6,
+        "tick": 4
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.029768739653615418
+    },
+    {
+      "origin": 14,
+      "sign": -1,
+      "path": [
+        14
+      ],
+      "moves": 0,
+      "questions": 7,
+      "ticks": 6,
+      "end": {
+        "home": 14,
+        "version": 7,
+        "tick": 6
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.10826884161157485
+    },
+    {
+      "origin": 15,
+      "sign": 1,
+      "path": [
+        15,
+        10,
+        14,
+        10
+      ],
+      "moves": 3,
+      "questions": 30,
+      "ticks": 13,
+      "end": {
+        "home": 10,
+        "version": 29,
+        "tick": 9
+      },
+      "log_vs_fixed": 0.2652770257510207,
+      "log_vs_reset": 0.009924495307608035
+    },
+    {
+      "origin": 16,
+      "sign": -1,
+      "path": [
+        16,
+        7
+      ],
+      "moves": 1,
+      "questions": 9,
+      "ticks": 5,
+      "end": {
+        "home": 7,
+        "version": 10,
+        "tick": 7
+      },
+      "log_vs_fixed": -0.20139510604177302,
+      "log_vs_reset": -0.046076810456703844
+    },
+    {
+      "origin": 17,
+      "sign": -1,
+      "path": [
+        17
+      ],
+      "moves": 0,
+      "questions": 2,
+      "ticks": 1,
+      "end": {
+        "home": 17,
+        "version": 2,
+        "tick": 1
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.0029971910503374414
+    },
+    {
+      "origin": 18,
+      "sign": 1,
+      "path": [
+        18
+      ],
+      "moves": 0,
+      "questions": 6,
+      "ticks": 2,
+      "end": {
+        "home": 18,
+        "version": 6,
+        "tick": 2
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": -0.07982663555565757
+    },
+    {
+      "origin": 19,
+      "sign": 1,
+      "path": [
+        19
+      ],
+      "moves": 0,
+      "questions": 2,
+      "ticks": 2,
+      "end": {
+        "home": 19,
+        "version": 2,
+        "tick": 2
+      },
+      "log_vs_fixed": 0.0,
+      "log_vs_reset": 0.0043907356482460426
+    }
+  ]
+}
