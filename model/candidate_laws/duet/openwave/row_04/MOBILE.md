@@ -143,6 +143,12 @@ carrier questions with $Q=3$ after a chosen local deadline. By recurrence
 and the [fixed-price comparison](../SECTORS.md), 362 or more ticks
 identifies D with either error below 0.000074.
 
+The [uniform bound](../PHASE_LIMIT.md) also works without a price
+cut or a minimum tick probability. Given recurrence, the chance
+that a panel remains undecided through 8,110 of its own incoming
+ready ticks is below .001. This is an analytic bound on a
+continuation, separate from the earlier stopping records.
+
 ## 2b · Scope of agreement and OW-04
 
 Match departure and arrival by their shared comparison and both tick
