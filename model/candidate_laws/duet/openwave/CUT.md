@@ -79,7 +79,8 @@ floor. Directed reserve transfers can first assemble this allocation
 from any distribution of the same surplus. The executable checks
 both signs and all 19 destinations from 0. The argument holds for
 every starting home. Reachability at the threshold gives a positive
-path. It alone does not establish almost-sure settlement.
+path. The [encounter proof](ENCOUNTER.md) establishes almost-sure
+settlement at that threshold for every pair on L0.
 
 ## 1 · Why every standard balanced opening settles
 

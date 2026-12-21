@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)
 
-A signed load can move indefinitely and carry a readable label. A free transfer starts a damped beat from a single sharp level. A stationary hand reproduces the conditional beat. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock comparison](openwave/CYCLE.md) · [Particle and field tests](openwave/README.md).
+A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).
 
 ## Checks on the executable and records
 
@@ -11,6 +11,8 @@ A passing check reproduces the result, including any null finding.
 | What is checked | Why OPH needs it | Result |
 | --- | --- | --- |
 | Declared inputs | Separate choices from predictions. | Pass. All declared inputs pass the provenance and forbidden-input checks. |
+| Annihilation threshold | When does a meeting become inevitable under free evolution? | Pass. All 1,740 terminal path and meeting combinations for 380 ordered openings leave two mobile halves. [Evidence](openwave/ENCOUNTER.md) |
+| Two arrivals and two payments | Can a receiver distinguish energy release from reserve already on hand? | Pass. At separation 3 the two receivers can spend the release. Without the incoming crossings, prior reserves can imitate both payments. [Evidence](openwave/MEETING.md) |
 | A full cycle on the receiver clock | Does the transfer start a beat, and can a stationary hand imitate it? | Pass. All 201 ages agree with the predicted phase step. A stationary hand gives the same conditional response. [Evidence](openwave/CYCLE.md) |
 | Conditional detector draws | Check the predicted contrast at five specified ages against phase erasure. | Pass. With 524,288 draws per age and arm, all ten counts agree within 1.52 standard errors. These are conditional draws. [Evidence](openwave/CYCLE.md) |
 | Energy released by a pair | Can two receivers spend the release and predict a frequency without a phase fit? | Pass. Cancellation releases 2 work units including the seam. The neutral log ready ratio is 0.0625. [Evidence](openwave/PAIR_ENERGY.md) |
@@ -83,7 +85,7 @@ The active rule is the exponential comparison on L0. Its five-level hands requir
 | FT-BORN | Records obey the quantum rules | Measured frequencies follow the Born rule. | **Partial** Complete native effects obey the trace rule and the correlation bound. The weights are supplied. Their independent derivation remains open. [Evidence](quantum/INSTRUMENT.md) |
 | FT-CURRENT | Twelve faithful port answers force su(3) + su(2) + u(1) | The gauge algebra comes out of the twelve-port cell. | **Partial** The three active settings resolve all 25 coordinates. Their inferred generators span 12 dimensions. The twelve reversible port responses and proper turns remain open. [Evidence](openwave/CURRENT.md) |
 | FT-GLOBAL | Global gauge group | The global group decides which charges can occur. | **Open** A uniform shift of the link generator leaves every comparison unchanged. The absolute charge reference and realized global group are open. [Evidence](openwave/CURRENT.md) |
-| FT-PAIRS | Paired unlike charges stay distinguishable | Particles are differences that comparisons keep finding. | **Demonstrated** In the signed-load dictionary both signs move, cross the cut and cancel. With standard reserves every balanced L0 opening settles almost surely. Electric identity remains open. [Evidence](openwave/CUT.md) |
+| FT-PAIRS | Paired unlike charges stay distinguishable | Particles are differences that comparisons keep finding. | **Demonstrated** All 380 ordered openings at minimum reserve cancel with probability one. Reversing the signs reverses the crossing record. Like signs survive. This establishes the signed-load comparison. Electric identity remains open. [Evidence](openwave/ENCOUNTER.md) |
 | FT-MATTER | Which excitation is which particle | Quarks, leptons, gauge bosons and Higgs make up the matter of our world. | **Open** A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics. [Evidence](openwave/row_04/MOBILE.md) |
 
 ## 4 · Layer 2 lives in that world
@@ -106,7 +108,7 @@ The present preparation has 20 homes.
 
 The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.
 
-1 demonstrated, 1 partial and 29 open of 31. Only the OpenWave maintainers award marks.
+1 demonstrated, 2 partial and 28 open of 31. Only the OpenWave maintainers award marks.
 
 | Row | Criterion | Assessment | Expected |
 | --- | --- | --- | --- |
@@ -117,7 +119,7 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | OW-05 | Magnetic moment μ (g ≈ 2, magnetostatics) | **Open** A charged contact adds a relative phase of −5/18 radians. A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open. [Evidence](openwave/ROTATION.md) | 🚧 |
 | OW-06 | Angular momentum J (spin ℏ/2) | **Open** Three calibrated polarization settings resolve a half-angle response for internal rotations. The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified. [Evidence](openwave/ROTATION.md) | 🚧 |
 | OW-07 | Spin-½ statistics (720° double cover) | **Open** The active ray has a minus sign at a prescribed half turn and a plus sign at both one and two turns. The dynamics has yet to select a half turn against a polar control or show the required sign in a physical rotation or exchange. [Evidence](openwave/ROTATION.md) | 🚧 |
-| OW-08 | Antimatter + annihilation | **Open** After a cancellation the distant receiver distinguishes released work from loss. A static seam and ordinary payments explain the readings. Conjugate particles and outgoing radiation remain unidentified. [Evidence](openwave/OUTGOING.md) | 🚧 |
+| OW-08 | Antimatter + annihilation | **Partial** At minimum reserve opposite signs disappear together almost surely. Both endpoints can pay other receivers. Like signs survive. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open. [Evidence](openwave/ENCOUNTER.md) | ⚠️ |
 | OW-09 | Neutrinos (neutral states) | **Open** At its own question 1,024 with 14, observer 13 detects the release through payments or clock answers. A neutral particle, its charge and a lightness bound remain open. [Evidence](openwave/OUTGOING.md) | 🚧 |
 | OW-10 | Neutrino oscillations (PMNS) | **Open** A home distinguishes two persistent labels from its own ticks. Three flavour readings, conversion during propagation and mixing angles remain open. [Evidence](openwave/SECTORS.md) | 🚧 |
 | OW-11 | Lepton mass spectrum (μ, τ) | **Open** Two blocks remain distinguishable while turns mix the lower scores. Three charged mass minima and both mass ratios remain open. [Evidence](openwave/SECTORS.md) | 🚧 |

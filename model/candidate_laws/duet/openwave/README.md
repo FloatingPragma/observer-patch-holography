@@ -14,7 +14,8 @@ predicts its rate in the declared units, yet a stationary hand gives
 the same curve. Identifying the beat with rest mass remains open.
 
 [OW-04](row_04/README.md) also covers a balanced pair at low reserve
-and a distinct pulse of reserve. A [free vacancy test](RELEASE.md)
+and a distinct pulse of reserve. In [OW-08](ENCOUNTER.md), two signs
+disappear and release work. The [free vacancy test](RELEASE.md)
 checks a premise shared with charge quantization and annihilation.
 The [return to the first pair](RETURN_CLOCK.md) measures a transition
 on the other hand. Its detector can start a clock on its own.
@@ -42,6 +43,8 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Meeting threshold](ENCOUNTER.md) · 04, 08, 22 | At minimum reserve a pair cancels almost surely. A shortest path between the initial homes remains. | A static contact record has no calibrated physical length. |
+| [Two receivers](MEETING.md) · 08 | The approach and the joint event distinguish release from untouched opening stores. | Two payments alone cannot identify radiation. |
 | [Full cycles](CYCLE.md) · 03, 30 | The next detector probability oscillates with age. Erasing coherence removes the oscillation. | A fixed hand gives the same conditional curve. Long intervals are rare. |
 | [Energy of a pair](PAIR_ENERGY.md) · 02, 03, 08 | Two receivers can spend the release. The price slope comes from a separate neutral hand. | The measured work needs an independent inertia comparison. |
 | [Sharp input](SELF_START.md) · 03 | An accepted comparison starts the beat without an initial superposition. | An intervening turn changes the reading at fixed age and price. |

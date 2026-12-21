@@ -31,9 +31,7 @@ def opening(graph, deviations, prices, level=4):
 def compare(law, kind, u, v, bit, answers):
     index = law.mesh.pair.tolist().index(sorted([u, v]))
     event = duet.Opportunity(kind, index, bit)
-    row, reports = law.compare(
-        event, recorded_choices=[dict(answer=a) for a in answers]
-    )
+    row, reports = law.compare(event, recorded_choices=[dict(answer=a) for a in answers])
     choices = {"readiness": ["ready", "wait"], "work": duet.LEVELS, "phase": range(5)}
     probability = 1.0
     for report in reports:
@@ -54,16 +52,12 @@ def neutral(graph, level):
         joint = np.zeros((2, 2))
         for bit, i, j in product(range(2), repeat=3):
             labels = ("ready", "wait")
-            row, prob = compare(
-                deepcopy(law), "load", 0, 6, bit, (labels[i], labels[j])
-            )
+            row, prob = compare(deepcopy(law), "load", 0, 6, bit, (labels[i], labels[j]))
             assert row["before"] == row["after"]
             assert row["before"]["reserve2"] == [6 + step, 8 - step]
             joint[i, j] += prob / 2
         assert abs(joint.sum() - 1) < 1e-12
-        rates.append(
-            [float(joint[0].sum()), float(joint[:, 0].sum()), float(joint[0, 0])]
-        )
+        rates.append([float(joint[0].sum()), float(joint[:, 0].sum()), float(joint[0, 0])])
     first, middle, last = rates
     assert abs(middle[0] ** 2 - first[0] * last[0]) < 1e-12
     assert abs(first[2] - last[2]) < 1e-12
@@ -71,9 +65,7 @@ def neutral(graph, level):
     assert abs(slope - log(last[1] / first[1])) < 1e-12
     odds = log(first[0] * (1 - last[0]) / (last[0] * (1 - first[0])))
     assert abs(odds - slope) > 0.1
-    return dict(
-        level=level, ready_0_6_both=rates, log_ready_ratio=slope, log_odds_ratio=odds
-    )
+    return dict(level=level, ready_0_6_both=rates, log_ready_ratio=slope, log_odds_ratio=odds)
 
 
 def contact(graph, signs, prices, bit, sender):
@@ -94,13 +86,9 @@ def contact(graph, signs, prices, bit, sender):
             for _ in range(2):
                 payment, _ = compare(law, "reserve", source, target, 0, BOTH)
                 assert payment["outcome"] in ("transferred", "empty_reserve")
-                count += (
-                    payment["after"]["reserve2"][1] - payment["before"]["reserve2"][1]
-                )
+                count += payment["after"]["reserve2"][1] - payment["before"]["reserve2"][1]
             received.append(count)
-    result = dict(
-        after=after, seam=row["after"]["electric"][0], received_halves=received
-    )
+    result = dict(after=after, seam=row["after"]["electric"][0], received_halves=received)
     if n == 1:
         # With equal prices neither empty payment attempt changes the account.
         back, _ = compare(law, "load", 0, 6, 1 - bit, BOTH + (3, 4))

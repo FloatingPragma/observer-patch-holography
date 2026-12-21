@@ -20,9 +20,11 @@ from .openwave import (
     cycle,
     cycle_sample,
     dispersion,
+    encounter,
     field,
     green,
     histories,
+    meeting,
     outgoing,
     pair_energy,
     phase,
@@ -88,6 +90,8 @@ def evaluate():
     region = regional_source.verify()["home13"]
     phase_cases = strict.verify()["comparisons"]
     signed = cut.verify()
+    minimum = encounter.verify()
+    incoming = meeting.verify()
     carried = mobile.verify()["runs"]
     pair_cases = confined.verify()
     excess = survivor.verify()
@@ -101,6 +105,22 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "encounter": dict(
+            status="pass",
+            detail=(
+                f"All {minimum['meeting_records']:,} terminal path and meeting combinations for "
+                f"{minimum['opening_pairs']} ordered openings leave two mobile halves."
+            ),
+            source="model/candidate_laws/duet/openwave/ENCOUNTER.md",
+        ),
+        "meeting": dict(
+            status="pass",
+            detail=(
+                f"At separation {incoming['distance']} the two receivers can spend the release. "
+                "Without the incoming crossings, prior reserves can imitate both payments."
+            ),
+            source="model/candidate_laws/duet/openwave/MEETING.md",
+        ),
         "cycle": dict(
             status="pass",
             detail=(

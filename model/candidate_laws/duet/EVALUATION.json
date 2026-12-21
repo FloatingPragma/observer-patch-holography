@@ -2,7 +2,7 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "duet",
  "title": "Duet",
- "summary": "A signed load can move indefinitely and carry a readable label. A free transfer starts a damped beat from a single sharp level. A stationary hand reproduces the conditional beat. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock comparison](openwave/CYCLE.md) · [Particle and field tests](openwave/README.md).",
+ "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
  "parameters": {
   "beta": {
    "value": 0.0625,
@@ -46,6 +46,20 @@
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
+  },
+  "encounter": {
+   "title": "Annihilation threshold",
+   "why": "When does a meeting become inevitable under free evolution?",
+   "status": "pass",
+   "detail": "All 1,740 terminal path and meeting combinations for 380 ordered openings leave two mobile halves.",
+   "source": "model/candidate_laws/duet/openwave/ENCOUNTER.md"
+  },
+  "meeting": {
+   "title": "Two arrivals and two payments",
+   "why": "Can a receiver distinguish energy release from reserve already on hand?",
+   "status": "pass",
+   "detail": "At separation 3 the two receivers can spend the release. Without the incoming crossings, prior reserves can imitate both payments.",
+   "source": "model/candidate_laws/duet/openwave/MEETING.md"
   },
   "cycle": {
    "title": "A full cycle on the receiver clock",
@@ -525,9 +539,10 @@
      "why": "Particles are differences that comparisons keep finding.",
      "status": "demonstrated",
      "evidence": [
+      "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "model/candidate_laws/duet/openwave/CUT.md"
      ],
-     "note": "In the signed-load dictionary both signs move, cross the cut and cancel. With standard reserves every balanced L0 opening settles almost surely. Electric identity remains open."
+     "note": "All 380 ordered openings at minimum reserve cancel with probability one. Reversing the signs reverses the crossing record. Like signs survive. This establishes the signed-load comparison. Electric identity remains open."
     },
     {
      "id": "FT-MATTER",
@@ -781,8 +796,12 @@
      "domain": "PARTICLE - FULL SPECTRUM",
      "regime": "both",
      "upstream_number": 8,
-     "status": "open",
+     "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
+      "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+      "model/candidate_laws/duet/openwave/MEETING.md",
       "model/candidate_laws/duet/openwave/OUTGOING.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/STRICT.md",
@@ -791,12 +810,12 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "After a cancellation the distant receiver distinguishes released work from loss. A static seam and ordinary payments explain the readings. Conjugate particles and outgoing radiation remain unidentified.",
+     "note": "At minimum reserve opposite signs disappear together almost surely. Both endpoints can pay other receivers. Like signs survive. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
      "row_review": {
-      "reading": "After a cancellation the distant receiver distinguishes released work from loss.",
-      "limit": "A static seam and ordinary payments explain the readings. Conjugate particles and outgoing radiation remain unidentified.",
-      "source": "model/candidate_laws/duet/openwave/OUTGOING.md",
-      "expected_mark": "🚧",
+      "reading": "At minimum reserve opposite signs disappear together almost surely. Both endpoints can pay other receivers. Like signs survive.",
+      "limit": "The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
+      "source": "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "expected_mark": "⚠️",
       "assessed": true
      }
     },
