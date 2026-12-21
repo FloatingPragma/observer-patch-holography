@@ -1188,3 +1188,47 @@ def test_delayed_question_has_a_three_symbol_classical_model():
     for m, word in enumerate(memory.question.WORDS):
         assert list(memory.BITS[m]) == [m // 2, int(word[-1] == "0")]
         assert (word + "000000")[-6:] == "000000"
+
+
+def test_uncontrolled_cancellation_and_a_previous_address():
+    import gzip
+    from .openwave.calorimeter import late
+
+    results = late.verify()
+    data = json.loads(gzip.decompress(late.run.ARCHIVE.read_bytes()))
+    sites, faces, _ = late.arrival.locations()
+    previous = np.zeros((2, 2), int)
+    questions = np.zeros(2, int)
+    direct = late.check_word(())
+    no_detour_forecast = 0
+    for m, _, records, _ in data:
+        y, tag = late.score(records[-1])
+        # Only the setting and the local answer are needed for scoring.
+        assert late.score([None, None, y, records[-1][-1]]) == (y, tag)
+        questions[y] += 1
+        first = all(0 not in (faces if r[0] == 1 else sites)[r[1]] for r in records[:-1])
+        previous[int(first)] += [1, int(tag == late.BITS[m, y])]
+        no_detour_forecast += direct[y, m] if late.BITS[m, y] else 1 - direct[y, m]
+    assert questions.tolist() == [1536, 1536]
+    assert previous.tolist() == [[2621, 2053], [451, 380]]
+    assert previous[:, 1].sum() == results["totals"]["correct"]
+    assert no_detour_forecast / len(data) == pytest.approx(0.83526591, abs=1e-7)
+    # Conditional upper tail with access to the previous address only.
+    tail = np.array([1.0])
+    for n, bound in zip(previous[:, 0], (0.75, 0.875), strict=True):
+        for _ in range(n):
+            tail = np.convolve(tail, (1 - bound, bound))
+    assert tail[previous[:, 1].sum() :].sum() == pytest.approx(0.000857202, abs=1e-9)
+
+
+def test_three_symbol_channel_and_its_boundary():
+    from .openwave.calorimeter import late
+
+    for port in range(12):
+        a, b = [late.arrival.turn(port, s)[1] for s in (-1, 1)]
+        assert abs(a @ b.conj()) ** 2 >= 0.75 - 1e-12
+    for u, v in ((0, 0), (1, 1), (0, 0.5), (1, 0.5), (0.72, 0.22), (0.4, 0.9)):
+        weights = late.three_symbols(u, v)
+        np.testing.assert_allclose(weights.sum(axis=1), 1, rtol=0, atol=1e-13)
+    with pytest.raises(AssertionError):
+        late.three_symbols(0.1, 0.7)

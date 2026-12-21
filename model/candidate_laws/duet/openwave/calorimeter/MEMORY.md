@@ -119,3 +119,10 @@ python -m model.candidate_laws.duet.openwave.calorimeter.question
 python -m model.candidate_laws.duet.openwave.calorimeter.question --padded
 python -m model.candidate_laws.duet.openwave.calorimeter.memory
 ```
+
+## Release without a chosen encounter
+
+In the [unrestricted follow-up](LATE.md), Duet chooses the detours,
+duration and question. Receiver 1 answers 2,433 of 3,072 correctly.
+A shared fair coin now suffices to construct the three-symbol model
+for any upper-plane route.

@@ -8,7 +8,7 @@ from ...receipts import same
 
 
 def verify():
-    from . import arrival, chart, memory, meter, origin, phase_credit, phase_static
+    from . import arrival, chart, late, memory, meter, origin, phase_credit, phase_static
 
     if not __debug__:
         raise RuntimeError("Use assertions")
@@ -36,5 +36,5 @@ def verify():
         ), name
     return dict(
         clock=forecasts, energy=empirical, source=origin.verify(), phase=phase,
-        flight=arrival.verify(), memory=memory.verify(),
+        flight=arrival.verify(), memory=memory.verify(), late=late.verify(),
     )
