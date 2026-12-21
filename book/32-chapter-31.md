@@ -1,6 +1,6 @@
 # 31. Why Does Anything Move?
 
-Benjamin Robins hung a broad iron plate from a frame in 1742, screwed a thick sheet of wood across the front of it, and fired a musket into the wood from twenty-five feet away.
+Suppose you need the speed of a bullet and the fastest clock within reach has a second hand. You can have the bullet push something heavier whose movement you can measure, and work back to its speed. Benjamin Robins hung a broad iron plate from a frame in 1742, screwed a thick sheet of wood across the front of it, and fired a musket into the wood from twenty-five feet away.
 
 The plate swung back. A narrow ribbon ran from the plate through a clamp gripped just tightly enough to hold, so the swing dragged a length of ribbon out through the slot and left it lying there. Robins picked up the ribbon and measured it. Its length is the chord of the arc the plate traveled, the chord gives the speed the plate left with, and the speed the plate left with gives the speed of a ball nobody had ever seen move: sixteen hundred and seventy feet per second, for a three-quarter-inch ball out of a forty-five-inch barrel. The same ball measured at seventy-five feet from the muzzle came in at fifteen hundred and fifty, and at a hundred and twenty-five feet at fourteen hundred and twenty-five. The difference was lost to air resistance.
 
@@ -14,7 +14,7 @@ Thirty chapters have built a world and none of them has said why a thing that ge
 
 ## A chain of readings
 
-Motion is a list of records. Put an observer beside the musket and let it write down, at each tick of its own clock, how far away the ball is. Chapter twenty-one made that clock out of the observer's own records, a count of what it has written, and chapter twenty-two turned counts of contacts into ranges. So a history of the ball is a list of ranges, one per tick, the kind of list chapter thirty scored.
+Put an observer beside the musket and let it write down, at each tick of its own clock, how far away the ball is. Its list of ranges is a record of motion. A second observer can make the same measurements and compare the two lists at shared events. Chapter twenty-one made that clock out of the observer's own records, a count of what it has written, and chapter twenty-two turned counts of contacts into ranges. So a history of the ball is a list of ranges, one per tick, the kind of list chapter thirty scored.
 
 Chapter thirty's rule walks that list and adds one contribution per step. For a body with nothing pulling at it, the contribution is half the body's mass times the square of the step, which is the speed part of the thrown ball's Lagrangian written out one tick at a time. The mass is the number a balance reads.
 

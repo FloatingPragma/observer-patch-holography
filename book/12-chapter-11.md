@@ -34,7 +34,7 @@ Chapter six counted that set for the icosahedral net. Thirty records that pass t
 
 ## Three verdicts
 
-Fix a list. Ask which consistent states carry it.
+Imagine a witness who says she saw a man in a red hat. Several people might fit her description. Another witness might eliminate all of them, or identify just one. The same question arises in the coin game. Fix the list of shared records. Ask which underlying arrangements of the coins could have produced every entry on it.
 
 The answer is a set: all the ways the world could be that would produce exactly this record and no other. In court it is the set of stories the testimony fits. The prosecution has one of them in mind, the defense usually has another, and the size of the set is what the argument is about. The set of consistent states carrying a given reading is called the **fiber** of that reading.
 
@@ -104,7 +104,7 @@ The order of construction runs one way. Readings are compared until they agree, 
 
 ## Paths and fibers
 
-Schedule independence and reconstruction sound alike. They are statements about different objects. The first does not give the second.
+Two readers can follow different routes through the same crossword clues and arrive at the same filled grid. That is independence from the order of work. A crossword with several possible answers can also be solved in any order. Whether the clues fix a unique answer is the separate problem of reconstruction, the question of which arrangements are compatible with the records.
 
 Confluence is a property of paths. It takes one starting state, lets two repair sequences run out of it, and says the branches come back together. Reconstruction is a property of fibers. It takes two starting states that happen to carry the same record and says they settle to the same place. The first says nothing whatever about the second, because the first never mentions a second starting state.
 

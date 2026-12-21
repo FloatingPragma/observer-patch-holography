@@ -22,7 +22,7 @@ Two equations, and feeding one into the other leaves everything standing on the 
 
 ## Nineteen loops, twenty faces
 
-Chapter six counted the independent loops in a wiring diagram of ports and seams. Lay a route that reaches every port and never closes on itself, which uses exactly one seam fewer than there are ports, and then put back the seams the route did not use: each one closes exactly one new loop. Seams, minus ports, plus one. On the twelve-port wiring that came to nineteen, and chapter twelve found the same nineteen again from the other end, as the nineteen loop readings that survive when every observer's private labeling is divided out.
+Chapter six counted independent loops in a wiring diagram of twelve people. Here we apply the same count to the twelve connections of a single cell, which have the same pattern of wiring. Lay a route that reaches every port and never closes on itself, which uses exactly one seam fewer than there are ports, and then put back the seams the route did not use: each one closes exactly one new loop. Seams, minus ports, plus one. On the twelve-port wiring that came to nineteen, and chapter twelve found the same nineteen again from the other end, as the nineteen loop readings that survive when every observer's private labeling is divided out.
 
 Count the faces of the same object. Twenty.
 

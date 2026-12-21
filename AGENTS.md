@@ -89,6 +89,8 @@ When a result changes the standing of a row, update its assessment in the same c
 
 Work aimed at a row of the OpenWave comparison table follows the [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md): research toward a row, a row packet, an audit, and every pull request to openwave-labs/openwave. Read them in full before such work. Working drafts and experiments stay with the tested law in `model/candidate_laws/<law>/openwave/`, eligible packages in [openwave/](openwave/README.md). The human owner files after the exact outgoing package passes review. Nothing in this repository authorizes posting upstream, opening an upstream pull request, moving the pin or recording a cell award.
 
+**Book and popular explanations.** Follow the [teaching guidance](docs/policies/STYLE_GUIDE.md#teaching-oph-to-a-general-reader) and the [book's reading order](book/README.md#reading-order). Explain familiar observations and ideas before introducing the technical vocabulary that describes them. Check first uses across the full manuscript, including section headings and summaries. Keep the introduction about computation, simulation theory and the reader's actual experience. Preserve the entertaining voice and vary the structure of chapters to suit their subjects.
+
 ## Before pushing to `main`
 
 [CI](tools/CI.md) checks the following. Run the matching command first:

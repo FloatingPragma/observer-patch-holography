@@ -126,13 +126,13 @@ The objection here comes with arithmetic attached. Twelve ports and thirty seams
 
 ## So we are living in a simulation?
 
-Records, repairs, updates, capacity. The vocabulary is a data center's vocabulary. The word turns up within a paragraph or two of the parts list.
+A computer game follows rules to produce the world that appears on a player's screen. In the usual simulation hypothesis, a machine in some other world produces the world we experience. The question this book asks is whether information following rules can be the basis of nature itself.
 
-The word carries an original. A flight simulator earns the name because there are aircraft aloft doing what the box is pointed at. Nothing is an imitation on its own.
+A flight simulator earns its name because there are aircraft aloft doing what the box imitates. The word "simulation" is useful when we run a model of nature on a laptop to test an idea. For the universe described by the proposal, the computations would themselves be the events that happen, including every experience of every inhabitant.
 
-Put the question to the inventory and look for the second end. Name the entry that substitutes for something, or the warehouse where the original repair rate is kept, or the object a loop residue resembles. The two-rule rewriter produced strings that described nothing filed anywhere else. Run the rules and the strings you get are the strings there are.
+Remember the game in chapter two, in which simple rules turn strings of letters into other strings of letters. The process produces real strings, and nobody needs a matching set of strings filed somewhere else to explain them. In OPH the computation is the universe's own process of producing and comparing information.
 
-The word computed arrives with fake attached to it. Watch one repair: a disagreement that was there is gone, the total sits where it started, and a fresh record says which pair came in and which went out. That is a change in the world, carried out by arithmetic. Coffee tastes the way it does by the same route, and so does a magnetic field. And no tick from outside appears in any of it: on every settled sphere of the law each home writes its journal on its own count, from its own readings and the news its neighbors send, and no record holds a clock outside the homes. The versions in those journals are each observer's own count.
+Consider two record-keepers each holding a number. They compare their readings, agree on an update and write down what happened. The record of this meeting is a fact both can check. When such rules are followed throughout a world, it is possible to ask whether the records its inhabitants can check give them the same readings of space, time, matter and gravity that we have. The claims are proved or tested against those readings. Your experience, in this picture, is part of the world itself.
 
 Appendix D explains how to replay the simulated world's law and the separate finite observer examples on a laptop. The laptop is inside the world that rule describes. Running the program makes a model of the rule, the way a weather program makes a model of rain. The machine of chapter thirty-six, the one that computes the whole history, is inside as well, built by observers who live there, and nothing outside the world is running the world.
 
