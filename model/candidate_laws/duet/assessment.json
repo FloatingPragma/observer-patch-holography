@@ -442,6 +442,10 @@
    "title": "Choosing a detector after departure",
    "why": "Can a single unknown input be read early and only a classical message kept until the query?"
   },
+  "relay_depth": {
+   "title": "Counting releases using one receiver",
+   "why": "Can a slower local wait reproduce the distribution of returns before payment?"
+  },
   "distant_clock": {
    "title": "Two answers at a distant clock",
    "why": "Do the correlations of a listener’s own marks resolve a change outside its direct contacts?"
@@ -1673,6 +1677,7 @@
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
       "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
       "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/RELAY_DEPTH.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
      ],
