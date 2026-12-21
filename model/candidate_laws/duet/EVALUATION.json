@@ -1558,6 +1558,27 @@
    "status": "pass",
    "detail": "Two counts at 0 and the ordered return probabilities violate the independent gate identity at four separations. For a clock at 2 the residual on a return through 1 after launch through 1 is −3.189 × 10⁻⁸ ticks.",
    "source": "model/candidate_laws/duet/openwave/radar/THERMAL.md"
+  },
+  "payment_memory": {
+   "title": "Memory after returning to the same home",
+   "why": "Can the last arrival and directed crossing totals predict the next payment?",
+   "status": "pass",
+   "detail": "The same last payment and directed counts give next-port shares 0.30678537 and 0.30680662. Repeated returns force at least nine coordinates for a fixed linear predictor.",
+   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+  },
+  "payment_balance": {
+   "title": "Testing reversible explanations",
+   "why": "Can a reversible equilibrium process with hidden memory reproduce short trips from the same launch?",
+   "status": "pass",
+   "detail": "Four backtracks suffice to violate a positivity test for equilibrium reversible memory. Suppressing the readiness phase restores positivity on the same test.",
+   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+  },
+  "one_tick": {
+   "title": "One ready answer between payments",
+   "why": "Can the observers recover a phase without a phase setting in their reader, then predict an extra sequence of answers?",
+   "status": "pass",
+   "detail": "Twelve path probabilities give 0.0625 radians per ready answer. One-answer tables independently predict all 81 entries for ready, wait, ready. No independent rest energy enters the test.",
+   "source": "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
   }
  },
  "requirements": [
@@ -1791,9 +1812,11 @@
       "model/candidate_laws/duet/openwave/HISTORIES.md",
       "model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
-      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md"
+      "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
      ],
-     "note": "Complete native effects obey the trace rule and the correlation bound. The weights are supplied. Their independent derivation remains open."
+     "note": "Complete native effects obey the trace rule and the correlation bound. Repeated payments require nine coordinates for a fixed linear predictor. A three-level quantum memory suffices on these records. The weights are supplied. Their independent derivation remains open."
     },
     {
      "id": "FT-CURRENT",
@@ -1821,7 +1844,9 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/radar/POWER.md",
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
-      "model/candidate_laws/duet/openwave/flight/BILLS.md"
+      "model/candidate_laws/duet/openwave/flight/BILLS.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -2093,16 +2118,18 @@
       "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
       "model/candidate_laws/duet/openwave/radar/PHASE.md",
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
-      "model/candidate_laws/duet/openwave/flight/FREE.md"
+      "model/candidate_laws/duet/openwave/flight/FREE.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
      "row_review": {
-      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait.",
+      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio.",
       "limit": "A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
-      "source": "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2156,7 +2183,8 @@
       "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
       "model/candidate_laws/duet/openwave/radar/CONE.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
-      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -2195,7 +2223,8 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
-      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
@@ -2471,7 +2500,9 @@
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md"
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
@@ -2972,7 +3003,8 @@
       "model/candidate_laws/duet/openwave/radar/PORT.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
-      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -3172,7 +3204,9 @@
       "model/candidate_laws/duet/openwave/flight/MATCHED.md",
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
-      "model/candidate_laws/duet/openwave/flight/OUTGOING.md"
+      "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
