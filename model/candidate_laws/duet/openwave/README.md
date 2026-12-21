@@ -34,6 +34,10 @@ that a linear hand observable with the full current ledger can
 conserve in conditional mean. [Fixed detector averages](CLOCK_LIMIT.md)
 settle to constants on both home and traveller ready clocks. This
 still lets a receiver distinguish two preparations long after release.
+On a [moving triplet](TRIPLET_MEMORY.md), a forecaster using the
+intervening records can eventually match fresh predictions without
+being told the launch phase. The bound allows the next test to
+depend on the records.
 
 A [balanced pair at lower reserve](CYCLE.md) gives a stronger test.
 One transfer starts an oscillation from a single sharp level. The
@@ -136,6 +140,14 @@ late tick loses the difference. [The second question](LATE_PAIR.md)
 retains it. The two listeners can identify the same local memory
 from long tick sequences alone. With [1,024 shared answers](LATE_PAIR.md#2b--a-finite-comparison)
 and prices each, the chance they disagree is below .000185.
+
+**What if two other signs arrive?** [Two probes](JOINT_PHASE.md)
+have identical individual detector distributions under two launches.
+When the observers compare their phase answers, the correlation
+reverses. The sharp answers written at cancellation predict the
+effect, including its attenuation with further transfers. The
+[earlier motion](JOINT_PHASE.md#can-motion-before-the-meeting-change-the-outside-answers)
+of the vacancy reverses the correlation at matched holder ticks and prices.
 
 **How much can a hand remember at one score?** On 0–1 two
 orientations give [opposite final answers](TURN_MEMORY.md) after

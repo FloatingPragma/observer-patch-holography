@@ -45,6 +45,7 @@ from .openwave import (
     green,
     histories,
     home_phase,
+    joint_phase,
     late_pair,
     listeners,
     locator,
@@ -85,6 +86,7 @@ from .openwave import (
     ticks,
     time_reader,
     transport_clock,
+    triplet_memory,
     turn_words,
     two_clocks,
     work_phase,
@@ -159,6 +161,8 @@ def evaluate():
     active, axial, *_ = outside_tick.verify()["rows"]
     clocks = two_clocks.verify()["listeners"]
     later = late_pair.verify()["listeners"]
+    joint_reading = joint_phase.verify()["readings"][0]["readings"][0]
+    triplet_test = triplet_memory.verify()
     draws = release_sample.verify()["arms"]
     many = many_signs.verify()["ten_each"]
     spontaneous = free_probe.verify()["preparations"]
@@ -279,6 +283,25 @@ def evaluate():
                 "two classes. The class alone leaves the launch uncertain."
             ),
             source="model/candidate_laws/duet/openwave/LATE_PAIR.md",
+        ),
+        "joint_phase": dict(
+            status="pass",
+            detail=(
+                f"At 6 and 5 the mean phase product is ±{joint_reading['product'][0]:.6f} "
+                f"on matches of probability {joint_reading['match']:.4g}. Independent signs "
+                "give zero. Two local readings predict the whole difference."
+            ),
+            source="model/candidate_laws/duet/openwave/JOINT_PHASE.md",
+        ),
+        "triplet_memory": dict(
+            status="pass",
+            detail=(
+                f"The early readiness contrast at 6 is {triplet_test['movement'][0]['contrast']:.5g}. "
+                f"After {triplet_test['turns_for_one_in_a_thousand']:,} nonaxial turns and another "
+                "holder tick, knowing the launch improves fresh predictions by at most .001 "
+                "in mean total variation given the records."
+            ),
+            source="model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
         ),
         "free_probe": dict(
             status="pass",

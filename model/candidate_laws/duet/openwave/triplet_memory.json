@@ -1,0 +1,72 @@
+{
+  "mixing": 0.06430780618346947,
+  "turn_loss": 1.2257135748259262e-07,
+  "turns_for_one_in_a_thousand": 56357011,
+  "instrument_cases": 36,
+  "movement": [
+    {
+      "sign": 1,
+      "receiver": 6,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.33479187906702773,
+      "negative": 0.3338191388976259,
+      "contrast": 0.0009727401694018534,
+      "per_opening": 5.89870343347536e-06
+    },
+    {
+      "sign": -1,
+      "receiver": 6,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.33479187906702773,
+      "negative": 0.3338191388976259,
+      "contrast": 0.0009727401694018534,
+      "per_opening": 5.89870343347536e-06
+    },
+    {
+      "sign": 1,
+      "receiver": 4,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.33479187906702773,
+      "negative": 0.33381913889762593,
+      "contrast": 0.0009727401694017979,
+      "per_opening": 5.898703433475023e-06
+    },
+    {
+      "sign": -1,
+      "receiver": 4,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.33479187906702773,
+      "negative": 0.33381913889762593,
+      "contrast": 0.0009727401694017979,
+      "per_opening": 5.898703433475023e-06
+    },
+    {
+      "sign": 1,
+      "receiver": 1,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.334958042925295,
+      "negative": 0.334958042925295,
+      "contrast": 0.0,
+      "per_opening": 0.0
+    },
+    {
+      "sign": -1,
+      "receiver": 1,
+      "joint_prefix": 0.006064007243684123,
+      "positive": 0.334958042925295,
+      "negative": 0.33495804292529496,
+      "contrast": 5.551115123125783e-17,
+      "per_opening": 3.366200231715923e-19
+    }
+  ],
+  "forecast": {
+    "archive_sha256": "b89d25b04b099ca2d73c9f49f7ac8c7be696e582f51973947265503b6bf3f119",
+    "questions": 3071,
+    "ready": 1263,
+    "nonaxial": 124,
+    "moves": 89,
+    "max_ready_difference": 0.016495549190817527,
+    "mean_ready_difference": 0.005483950542328742,
+    "informed_minus_blind": -0.5447162734430582
+  }
+}
