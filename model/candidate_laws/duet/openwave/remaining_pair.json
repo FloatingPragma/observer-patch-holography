@@ -1,0 +1,801 @@
+{
+  "openings": 48,
+  "post_ledgers": 1504,
+  "joint_pairs": 1472,
+  "overlap": {
+    "4": 4,
+    "1": 8,
+    "3": 8,
+    "2": 22,
+    "0": 6
+  },
+  "separation": {
+    "2": 40,
+    "1": 2,
+    "3": 6
+  },
+  "releases": {
+    "openings": 16,
+    "by_face": {
+      "0": 8,
+      "5": 8
+    },
+    "transitions": 32
+  },
+  "cases": [
+    {
+      "c": 2,
+      "d": 12,
+      "ledgers": 49,
+      "pairs": 47,
+      "nearest": 2,
+      "common_homes": [
+        7,
+        8,
+        16,
+        18
+      ],
+      "releases": [
+        {
+          "vacancy": 3,
+          "double": 12,
+          "face": 0,
+          "contrast": -3
+        },
+        {
+          "vacancy": 4,
+          "double": 12,
+          "face": 0,
+          "contrast": 3
+        }
+      ]
+    },
+    {
+      "c": 3,
+      "d": 10,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        6
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 10,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 4,
+          "double": 10,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 3,
+      "d": 11,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        6,
+        7,
+        17
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 11,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 4,
+          "double": 11,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 3,
+      "d": 14,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        9,
+        18
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 14,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 4,
+          "double": 14,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 4,
+      "d": 5,
+      "ledgers": 26,
+      "pairs": 26,
+      "nearest": 1,
+      "common_homes": [
+        2,
+        6
+      ],
+      "releases": []
+    },
+    {
+      "c": 4,
+      "d": 10,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        6,
+        16
+      ],
+      "releases": []
+    },
+    {
+      "c": 4,
+      "d": 13,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        8,
+        17
+      ],
+      "releases": []
+    },
+    {
+      "c": 4,
+      "d": 14,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 4,
+      "d": 19,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        2
+      ],
+      "releases": []
+    },
+    {
+      "c": 5,
+      "d": 12,
+      "ledgers": 49,
+      "pairs": 47,
+      "nearest": 2,
+      "common_homes": [
+        7,
+        10,
+        14,
+        16
+      ],
+      "releases": [
+        {
+          "vacancy": 6,
+          "double": 12,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 15,
+          "double": 12,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 6,
+      "d": 2,
+      "ledgers": 26,
+      "pairs": 26,
+      "nearest": 1,
+      "common_homes": [
+        4,
+        5
+      ],
+      "releases": []
+    },
+    {
+      "c": 6,
+      "d": 8,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        4,
+        7
+      ],
+      "releases": []
+    },
+    {
+      "c": 6,
+      "d": 9,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        5
+      ],
+      "releases": []
+    },
+    {
+      "c": 6,
+      "d": 13,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        10,
+        11
+      ],
+      "releases": []
+    },
+    {
+      "c": 6,
+      "d": 18,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 7,
+      "d": 5,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        6
+      ],
+      "releases": []
+    },
+    {
+      "c": 7,
+      "d": 9,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        3,
+        8
+      ],
+      "releases": []
+    },
+    {
+      "c": 7,
+      "d": 14,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        11,
+        12
+      ],
+      "releases": []
+    },
+    {
+      "c": 7,
+      "d": 19,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 8,
+      "d": 5,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        2,
+        9
+      ],
+      "releases": []
+    },
+    {
+      "c": 8,
+      "d": 10,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        12,
+        13
+      ],
+      "releases": []
+    },
+    {
+      "c": 8,
+      "d": 15,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        2
+      ],
+      "releases": [
+        {
+          "vacancy": 8,
+          "double": 1,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 8,
+          "double": 5,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 9,
+      "d": 11,
+      "ledgers": 34,
+      "pairs": 34,
+      "nearest": 2,
+      "common_homes": [
+        6,
+        13,
+        14
+      ],
+      "releases": []
+    },
+    {
+      "c": 10,
+      "d": 2,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        5,
+        19
+      ],
+      "releases": []
+    },
+    {
+      "c": 10,
+      "d": 3,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        5
+      ],
+      "releases": [
+        {
+          "vacancy": 10,
+          "double": 1,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 10,
+          "double": 2,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 10,
+      "d": 8,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        12,
+        13
+      ],
+      "releases": []
+    },
+    {
+      "c": 11,
+      "d": 2,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 11,
+      "d": 3,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        7,
+        17
+      ],
+      "releases": [
+        {
+          "vacancy": 11,
+          "double": 1,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 11,
+          "double": 2,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 11,
+      "d": 9,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        13,
+        14
+      ],
+      "releases": []
+    },
+    {
+      "c": 12,
+      "d": 2,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        8,
+        18
+      ],
+      "releases": []
+    },
+    {
+      "c": 12,
+      "d": 5,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        10,
+        14
+      ],
+      "releases": []
+    },
+    {
+      "c": 13,
+      "d": 4,
+      "ledgers": 49,
+      "pairs": 47,
+      "nearest": 2,
+      "common_homes": [
+        8,
+        9,
+        17,
+        19
+      ],
+      "releases": [
+        {
+          "vacancy": 13,
+          "double": 2,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 13,
+          "double": 3,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 13,
+      "d": 6,
+      "ledgers": 49,
+      "pairs": 47,
+      "nearest": 2,
+      "common_homes": [
+        9,
+        10,
+        11,
+        19
+      ],
+      "releases": [
+        {
+          "vacancy": 13,
+          "double": 5,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 13,
+          "double": 15,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 14,
+      "d": 3,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        5,
+        9,
+        18
+      ],
+      "releases": [
+        {
+          "vacancy": 14,
+          "double": 1,
+          "face": 0,
+          "contrast": 3
+        },
+        {
+          "vacancy": 14,
+          "double": 2,
+          "face": 0,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 14,
+      "d": 7,
+      "ledgers": 34,
+      "pairs": 34,
+      "nearest": 2,
+      "common_homes": [
+        5,
+        11,
+        12
+      ],
+      "releases": []
+    },
+    {
+      "c": 15,
+      "d": 8,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        4
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 8,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 6,
+          "double": 8,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 15,
+      "d": 17,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        4,
+        11,
+        16
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 17,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 6,
+          "double": 17,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 15,
+      "d": 18,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        14,
+        19
+      ],
+      "releases": [
+        {
+          "vacancy": 0,
+          "double": 18,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 6,
+          "double": 18,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 16,
+      "d": 2,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 2,
+      "common_homes": [
+        4
+      ],
+      "releases": []
+    },
+    {
+      "c": 16,
+      "d": 9,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 16,
+      "d": 18,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        12,
+        17
+      ],
+      "releases": []
+    },
+    {
+      "c": 16,
+      "d": 19,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        10,
+        15
+      ],
+      "releases": []
+    },
+    {
+      "c": 17,
+      "d": 5,
+      "ledgers": 27,
+      "pairs": 27,
+      "nearest": 3,
+      "common_homes": [],
+      "releases": []
+    },
+    {
+      "c": 17,
+      "d": 15,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        11,
+        16
+      ],
+      "releases": [
+        {
+          "vacancy": 17,
+          "double": 1,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 17,
+          "double": 5,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 17,
+      "d": 19,
+      "ledgers": 28,
+      "pairs": 28,
+      "nearest": 2,
+      "common_homes": [
+        13,
+        18
+      ],
+      "releases": []
+    },
+    {
+      "c": 18,
+      "d": 15,
+      "ledgers": 34,
+      "pairs": 32,
+      "nearest": 2,
+      "common_homes": [
+        2,
+        14,
+        19
+      ],
+      "releases": [
+        {
+          "vacancy": 18,
+          "double": 1,
+          "face": 5,
+          "contrast": 3
+        },
+        {
+          "vacancy": 18,
+          "double": 5,
+          "face": 5,
+          "contrast": -3
+        }
+      ]
+    },
+    {
+      "c": 18,
+      "d": 16,
+      "ledgers": 34,
+      "pairs": 34,
+      "nearest": 2,
+      "common_homes": [
+        2,
+        12,
+        17
+      ],
+      "releases": []
+    },
+    {
+      "c": 19,
+      "d": 17,
+      "ledgers": 34,
+      "pairs": 34,
+      "nearest": 2,
+      "common_homes": [
+        4,
+        13,
+        18
+      ],
+      "releases": []
+    }
+  ]
+}

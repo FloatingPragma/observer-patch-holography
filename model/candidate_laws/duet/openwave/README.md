@@ -22,6 +22,16 @@ to 11](FINAL_WORK.md) from six halves to four. Even with prices
 and payments hidden, the [fraction of ready answers](OUTSIDE_WORK.md)
 identifies the remaining amount in the long run.
 
+On the other 48 openings a [pair survives](REMAINING_PAIR.md).
+[One more bit on 10–11](REMAINING_LISTENER.md) lets 11
+distinguish all four outcomes. On sixteen of these openings
+the pair repeatedly releases one unit of work. On face 0 for
+the opening with extra signs at 3 and 10, two successive
+[release directions](REPEATED_RELEASE.md) tell all five homes
+whether the vacancy made a net circuit. Two outside observers
+can [confirm the split payment](SPLIT_RELEASE.md) on the same
+question. The intervals vary.
+
 **What can a second pair detect?** On [two fresh probes](SECOND_PHASE.md),
 reversing the first pair changes a joint phase reading while each
 detector alone gives the same distribution. A [different preparation](SECOND_WITNESS.md)

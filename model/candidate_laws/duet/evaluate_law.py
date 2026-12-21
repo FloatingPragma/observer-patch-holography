@@ -80,6 +80,9 @@ from .openwave import (
     release,
     release_clock,
     release_sample,
+    remaining_listener,
+    remaining_pair,
+    repeated_release,
     return_calibration,
     return_clock,
     return_link,
@@ -99,6 +102,7 @@ from .openwave import (
     self_start,
     separation_work,
     split,
+    split_release,
     stop_energy,
     strict,
     ticks,
@@ -156,6 +160,12 @@ def evaluate():
     thresholds = second_meeting.verify()["counts"]
     receipts = final_work.verify()["trials"]
     rates_11 = outside_work.verify()
+    trapped = remaining_pair.verify()
+    listening = remaining_listener.verify()
+    spacing = repeated_release.verify()
+    received = split_release.verify()
+    assert rates_11["unfinished"] == trapped["openings"] == listening["unfinished"]
+    assert trapped["post_ledgers"] == listening["one_pair_ledgers"]
     paired = second_phase.verify(phase_work["unit_angle"])["rows"]
     _, forward, reverse = [
         r for r in paired if r["price"] == 4 and r["probe"] == 1 and r["bit"] == 0
@@ -311,6 +321,42 @@ def evaluate():
                 f"six remaining halves. The closest predictions differ by {rates_11['closest_gap']:.6f}."
             ),
             source="model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
+        ),
+        "remaining_pair": dict(
+            status="pass",
+            detail=(
+                f"The surviving pair visits {trapped['joint_pairs']:,} joint locations across "
+                f"{trapped['openings']} openings. Both signs of a face release recur on "
+                f"{trapped['releases']['openings']} of them."
+            ),
+            source="model/candidate_laws/duet/openwave/REMAINING_PAIR.md",
+        ),
+        "remaining_listener": dict(
+            status="pass",
+            detail=(
+                f"A mark on 10–11 recurs for every surviving pair. Across "
+                f"{listening['one_pair_ledgers']:,} reachable ledgers, 11's mark and ready "
+                "fraction distinguish all four outcomes in the long run."
+            ),
+            source="model/candidate_laws/duet/openwave/REMAINING_LISTENER.md",
+        ),
+        "repeated_release": dict(
+            status="pass",
+            detail=(
+                f"For the pair at 3 and 10, bounds across {spacing['nodes']:,} configurations "
+                "put the mean gap between releases on face 0 above 480 and below 3,300,000 "
+                "face questions. Both directions recur with unbounded gaps."
+            ),
+            source="model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
+        ),
+        "split_release": dict(
+            status="pass",
+            detail=(
+                f"Two outside homes can confirm both halves at one shared question. The "
+                f"{received['native_sequences']} short routes give probability above "
+                "1.52e-8 per release. A return payment breaks retention."
+            ),
+            source="model/candidate_laws/duet/openwave/SPLIT_RELEASE.md",
         ),
         "second_phase": dict(
             status="pass",

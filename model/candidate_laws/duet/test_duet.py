@@ -45,6 +45,9 @@ from model.candidate_laws.duet.openwave import (
     refund_probe,
     release_clock,
     release_sample,
+    remaining_listener,
+    remaining_pair,
+    repeated_release,
     return_memory,
     return_reference,
     reunion,
@@ -56,6 +59,7 @@ from model.candidate_laws.duet.openwave import (
     second_question,
     second_sample,
     second_witness,
+    split_release,
     sectors,
     shared_class,
     trip_ticks,
@@ -338,6 +342,28 @@ def test_prices_hidden_from_one_listener_on_unrestricted_histories():
     assert rows[0]["triplet"] < rows[-1]["doublet"]
     for key in ("triplet", "doublet"):
         assert rows[0][key] > rows[1][key] > rows[2][key]
+
+
+def test_remaining_pair_and_local_decision():
+    support = remaining_pair.verify()
+    decision = remaining_listener.verify()
+    assert decision["unfinished"] == support["openings"] == 48
+    assert decision["one_pair_ledgers"] == support["post_ledgers"] == 1504
+    assert support["overlap"]["0"] == 6
+    for c, signs in ((3, [-3, 3]), (4, [])):
+        case = next(x for x in support["cases"] if x["c"] == c and x["d"] == 10)
+        assert sorted(r["contrast"] for r in case["releases"]) == signs
+    assert [10, 11, 6] in decision["fixed_contacts"]
+
+
+def test_free_release_signs_spacing_and_transfer():
+    bounds = repeated_release.verify()
+    assert bounds["nodes"] == 8855 + 7 * 210 + 26
+    assert min(bounds["positive_per_10000_low"]) > 0
+    assert max(bounds["positive_per_10000_high"]) < 10000
+    split = split_release.verify()
+    assert split["delivery_lower"] > split["retention_lower"] > 1.52e-8
+    assert split["native_sequences"] == 60
 
 
 def test_second_phase_controls_and_free_score():

@@ -42,6 +42,7 @@ all six alternatives. A nearest-entry decision is eventually correct
 almost surely. This is **not** a finite-time error estimate. Adjacent
 questions are correlated. The remaining 48 openings cannot finish
 both cancellations. The table gives no decision about those records.
+[A second bit on 10–11](REMAINING_LISTENER.md) includes them.
 
 In particular $(C,D)=(5,6)$ gives six halves and $(6,5)$ gives four.
 The same energy at opening can give different late clocks. On the
