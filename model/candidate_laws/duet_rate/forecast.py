@@ -27,11 +27,12 @@ def book():
     return edges, faces
 
 
-def counts(surveys):
+def counts(surveys, blocks=3):
     """No receipts, prices or outcomes supplied. Each comparison gives five marks."""
     masks = np.asarray(surveys)
     if (
-        masks.shape != (3 * 1536, 12)
+        blocks not in (2, 3)
+        or masks.shape != (blocks * 1536, 12)
         or masks.dtype.kind not in "iu"
         or np.any((masks < 0) | (masks > 31))
     ):
@@ -76,8 +77,8 @@ def response(rates, split):
     return weights / weights.sum()
 
 
-def forecast(surveys):
-    hits, n = counts(surveys)
+def forecast(surveys, blocks=3):
+    hits, n = counts(surveys, blocks)
     ranges = [identify(k, n) for k in hits]
     profile = [p["chosen"] for p in ranges]
     clock = np.exp(-np.asarray(profile) / 64)
@@ -163,8 +164,13 @@ def evaluate(rows):
     ]
     panels = []
     scores = []
+    later = []
     for name, prep, groups in rows:
         assert [s for s, _ in groups] == list(SPLITS)
+        # A separate chronological check. Exclude even the face readings of the last block.
+        early, ahead = forecast(
+            [r[0] for _, shots in groups[:2] for r in shots], blocks=2
+        )
         data, expected = forecast([r[0] for _, shots in groups for r in shots])
         free, writing, edge = opening(name, prep)
         truth = free + writing
@@ -177,6 +183,19 @@ def evaluate(rows):
             forecasts["exact"] = response(np.exp(-truth / 64), s)
             costs = [verify_return(prep["prices"], edge, r) for r in shots]
             targets = np.bincount([r[1] for r in shots], minlength=20)
+            if s == 8:
+                prior = {
+                    key: float(targets @ np.log(p / forecasts["exact"]))
+                    for key, p in ahead[s].items()
+                }
+                later.append(
+                    dict(
+                        setting=name,
+                        hits=early["hits"],
+                        chosen=[r["chosen"] for r in early["ranges"]],
+                        gains=prior,
+                    )
+                )
             # Scores relative to the exact forecast. Keep empirical wins as well as losses.
             gains = {
                 key: float(targets @ np.log(p / forecasts["exact"]))
@@ -193,7 +212,7 @@ def evaluate(rows):
                 )
             )
     summed = {key: sum(r["gains"][key] for r in scores) for key in scores[0]["gains"]}
-    return dict(panels=panels, scores=scores, summed=summed)
+    return dict(panels=panels, scores=scores, summed=summed, later=later)
 
 
 def report():
@@ -224,6 +243,13 @@ def main():
     for s in result["scores"]:
         print(s["setting"], s["split"], {k: round(v, 3) for k, v in s["gains"].items()})
     print(result["summed"])
+    print(
+        "earlier clocks",
+        {
+            k: sum(r["gains"][k] for r in result["later"])
+            for k in result["later"][0]["gains"]
+        },
+    )
     print({k: sum(r[k] for r in result["scores"]) for k in ("hops", "waits")})
 
 
