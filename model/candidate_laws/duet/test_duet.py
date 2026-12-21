@@ -1232,3 +1232,85 @@ def test_three_symbol_channel_and_its_boundary():
         np.testing.assert_allclose(weights.sum(axis=1), 1, rtol=0, atol=1e-13)
     with pytest.raises(AssertionError):
         late.three_symbols(0.1, 0.7)
+
+
+def test_ready_clock_has_two_detectors_at_equal_attempt_count():
+    from .openwave.free_age import refusal, witness
+
+    cases = refusal.check()["cases"]
+    a, b, c = cases[:3]
+    assert a["quadratures"] == b["quadratures"] != c["quadratures"]
+    assert b["attempts"] == c["attempts"] == 2
+    assert b["ready"] + 1 == c["ready"]
+    assert b["trip"]["ground"] != c["trip"]["ground"]
+    assert b["trip"]["ready_at_0"] != c["trip"]["ready_at_0"]
+    contrasts = witness.main()["ages"]["25"]
+    for field in ["shared", "only_four"]:
+        assert contrasts["trip"][field] != contrasts["trip"]["earlier"]
+    assert contrasts["holds"]["only_four"] == contrasts["holds"]["earlier"]
+
+
+def test_independent_native_forecast_on_free_histories():
+    from .openwave.free_age import replay
+    from .receipts import same
+
+    actual = replay.collect()
+    assert same(actual, json.loads((replay.HERE / "replay.json").read_text()))
+    assert len(actual["cases"]) == 24
+    assert actual["comparisons"] == 1272
+
+
+def test_upper_price_counts_and_stop_identity():
+    from .openwave.free_age import price_calibration, sharp_check
+    from .receipts import same
+
+    actual = sharp_check.check()
+    assert same(actual, json.loads((sharp_check.HERE / "slope.json").read_text()))
+    cal = price_calibration.verify()["calibration"]
+    low, high = actual["slope_bounds"]
+    assert low < cal["slope"] < high
+    assert 2 * cal["per_sign"] == 2
+    assert price_calibration.predicted(cal, 2, 4.5) == pytest.approx(cal["ground"])
+
+
+def test_clock_search_keeps_likelihood_maximum_inside_each_cell():
+    from .openwave.free_age import frequency
+
+    coeffs = [np.array([0.31, 0.49j, -0.15]), np.array([0.11j, 0, -0.71, 0.2])]
+    blocks = list(frequency.bins(coeffs))
+    centres = np.linspace(-3.0, 3.0, 101)
+    for h in (0.09, 0.001):
+        _, upper = frequency.bound(blocks, centres, h)
+        for t in np.linspace(-h, h, 17):
+            score, _ = frequency.bound(blocks, centres + t, 0.0)
+            assert np.all(score <= upper + 1e-11)
+
+
+def test_carried_age_receipt_cannot_be_replaced_by_question_rate():
+    from .openwave.free_age import alternative, guided
+
+    rescaled = json.loads(alternative.RECEIPT.read_text())["attempts"]
+    delayed = json.loads(guided.RECEIPT.read_text())
+    assert len(rescaled["bands"]) == 1
+    assert delayed["questions"]["bands"] == []
+    assert delayed["questions"]["upper_log_gain"] < -np.log(100)
+    assert delayed["ready"]["bands"][0][0] < 1 / 16 < delayed["ready"]["bands"][0][1]
+
+
+def test_signed_offset_is_an_opposite_change_of_clock_rate():
+    from .openwave.free_age import offset
+    from .receipts import same
+
+    c = np.array([0.1j, 0.3, -0.05j, -0.2 + 0.4j])
+    for w in np.linspace(-np.pi, np.pi, 23):
+        z = np.exp(-1j * w * np.arange(len(c)))
+        reverse = np.exp(-1j * (2 * offset.BETA - w) * np.arange(len(c)))
+        assert abs(offset.reflected(c) @ z) == pytest.approx(abs(c @ reverse))
+    actual = offset.collect()
+    assert same(actual, json.loads(offset.RECEIPT.read_text()))
+    for report in actual.values():
+        ((a, b),) = report["fixed_scale_asymmetry"]
+        lo, hi = report["free_scale_asymmetry"]
+        assert lo < a < 0 < b < hi
+    a, b = actual["guided"]["free_scale_asymmetry"]
+    assert -0.04 < a < b < 0.04

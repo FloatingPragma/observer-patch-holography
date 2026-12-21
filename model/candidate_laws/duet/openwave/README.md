@@ -210,6 +210,13 @@ can reproduce exactly for every length. A continuous memory still
 works. In the [archived unsteered flight](FLIGHT_LIKELIHOOD.md)
 the 3,071 answers weakly favour disabling this phase.
 
+[Adding a terminal tag](free_age/README.md) changes the comparison.
+Across 6,144 new free cancellations a phase following the holder's
+ready marks wins over disabling the phase by 241 nats. A slower
+rate per question can still fit. A [separate delay at 4](free_age/README.md#varying-the-delay)
+resolves that ambiguity. [Matched work](free_age/PAYMENT.md) gives
+two units per pair while leaving the individual shares ambiguous.
+
 **Do clocks scale together?** During [shared face questions](PHASE_LAPSE.md)
 adding half a unit changes two mean ready rates by the same factor.
 The phase inferred from later motion changes by a different factor.
