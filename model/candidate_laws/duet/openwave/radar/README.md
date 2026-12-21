@@ -1,5 +1,11 @@
 # What can a sender learn from a return?
 
+**Two [next-answer probabilities](BILL.md) identify the signed
+work of an approved move.** Five such comparisons predict whether
+observer 15 receives three units or zero from two circuits with
+identical energy on every edge. [Existing samples](BILL_ARCHIVE.md)
+leave several possible payments.
+
 **An observer can [weigh each leg of a round trip](TRANSIT.md).**
 The moving sign carries a clock. [Two transfers](THROUGH.md) preserve
 the effect of an unreported question. [Accepted holds](ADMISSION.md)
@@ -111,7 +117,10 @@ python -B -m model.candidate_laws.duet.openwave.radar.through
 python -B -m model.candidate_laws.duet.openwave.radar.admission
 python -B -m model.candidate_laws.duet.openwave.radar.front
 python -B -m model.candidate_laws.duet.openwave.radar.offset
+python -B -m model.candidate_laws.duet.openwave.radar.bill
+python -B -m model.candidate_laws.duet.openwave.radar.bill_archive
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Bill.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Transit.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Memory.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Occupation.lean
