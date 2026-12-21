@@ -645,3 +645,145 @@ def test_frame_relative_sign():
     assert results["1"]["upper"]["1"]["routes"]["forward"]["plus"][4] == pytest.approx(
         0.095336, abs=1e-6
     )
+
+
+def test_radar_forced_contacts():
+    from .openwave.radar import bridge, forced
+
+    result = forced.verify()
+    assert result["first_full_closure"] == 841
+    assert result["edges_one_report_earlier"] == 27
+    assert result["forced_per_1024"].count(30) == 7
+    assert result["rival_first_failure"] == 137
+    with pytest.raises(ValueError):
+        forced.force([(i, {5, i}) for i in range(4)])
+    predictions = bridge.verify()
+    assert predictions["witness_count"] == predictions["matched_bills"] == 30
+    assert predictions["single_write"] == ["19/30", "1"]
+
+
+def test_radar_joint_visits():
+    from .openwave.radar import visits
+
+    result = visits.verify()
+    assert result["weighted"]["directions"]["antipodes"] == 20
+    assert result["weighted"]["work_rms"] < 0.011
+    for key in ("weighted", "raw", "first", "last"):
+        panel = result[key]
+        assert panel["strongest_other"] < 0.5 < panel["weakest_edge"]
+        assert panel["directions"]["modes"] == 3
+    assert result["independent"]["work_rms"] > 0.24
+    assert result["independent"]["correct"] == 0
+
+
+def test_radar_paired_delay():
+    from .openwave.radar import paired
+
+    result = paired.verify()
+    pooled = result["pooled"]
+    assert result["prior"]["two_sided"] < 0.001
+    assert pooled["questions"]["two_sided"] > 0.3
+    assert pooled["additional"]["maximum"] == 894
+    assert pooled["additional"]["at"] >= 0.01 > pooled["additional"]["next"]
+    assert pooled["control"]["excess_per_payment"] > 0.86
+
+
+def test_radar_return_response():
+    from .openwave.radar import response
+
+    result = response.verify()
+    assert result["count"] == 512 and result["stays"] == 10116
+    assert result["given_stays"] > 86 and result["emitter_only"] > 26
+    assert result["zeros"][0] == 9
+    assert result["spatial"]["raw_transition"][-1] < -0.02
+    assert result["recovered"]["hit"][-1] == "1/43"
+
+
+def test_radar_pair_width():
+    from .openwave.radar import width
+
+    result = width.verify()
+    rows = result["cases"]
+    assert [r["marks"] for r in rows] == [76, 25, 0, 0, 0]
+    assert rows[0]["K"] < 0.75 < rows[1]["K"]
+    assert [r["K"] for r in rows[2:]] == [1, 1, None]
+    assert result["controls"][-1]["K"] == 1
+
+
+def test_radar_motion_clocks():
+    from .openwave.radar import volume
+
+    result = volume.verify()
+    assert result["max_changed_probability"] > 0.014
+    cases = result["cases"]
+    for row in cases.values():
+        assert row["predicted"] == pytest.approx(row["load_clock"], abs=2e-12, rel=0)
+    a = cases["AA"]
+    assert a["volume"] == pytest.approx(cases["AA+"]["volume"])
+    assert a["load_clock"] == pytest.approx(cases["BA"]["load_clock"])
+    assert a["load_clock"][5] == pytest.approx(a["load_clock"][13])
+    assert a["paid"][5] < a["paid"][13]
+    assert a["volume"][5] > a["volume"][13]
+
+
+def test_radar_motion_phase():
+    from .openwave.radar import phase
+
+    result = phase.verify()
+    assert result["return_test"]["excess"] > 0.0042
+    cases = result["cases"]
+    a, b = cases["perpendicular+"], cases["perpendicular-"]
+    assert a["direct"] == pytest.approx(b["direct"])
+    assert a["first_edge"][0] == pytest.approx(b["first_edge"][0])
+    assert a["hold"] == pytest.approx(b["hold"])
+    assert b["observed"][0] - a["observed"][0] > 0.006
+    for row in cases.values():
+        assert row["forecast"] == pytest.approx(row["observed"], abs=2e-12, rel=0)
+
+
+def test_radar_second_transfer():
+    from .openwave.radar import race
+
+    result = race.verify()
+    assert result["matched_controls"] == 8 and result["blocked_arms"] == 4
+    for case in result["cases"]:
+        assert case["arms"]["0"]["funded"]
+        for j in ("2", "5"):
+            arm = case["arms"][j]
+            if case["h"] == 6:
+                assert arm["R"] == arm["R_ready"] == 0
+                assert arm["p1"] is None
+            else:
+                assert arm["R_ready"] > arm["R"] > 0
+                assert arm["p1"] == pytest.approx(case["arms"]["0"]["p1"])
+
+
+def test_radar_return_work():
+    from .openwave.radar import power
+
+    result = power.verify()
+    assert len(result["cases"]) == 32
+    assert result["z"] == pytest.approx(result["blank_z"])
+    for name, work in (("blank", 0), ("written", 1), ("loop_1", 1), ("loop_2", 4)):
+        row = result["mixtures"][name]
+        assert len(row["events"]) == 15
+        assert row["work"] == pytest.approx(work, abs=1e-10)
+        assert abs(row["residual"]) < 2e-15
+    for row in result["comparisons"]:
+        if row["prior"] == "blind":
+            assert row["signed_joint"] == pytest.approx(row["blank_joint"])
+            assert row["signals"][0] - row["signals"][1] > 0.0019
+    assert result["split"]["apparent_work"] == pytest.approx(0.25)
+    assert result["split"]["residual"] > 7e-8
+
+
+def test_radar_echo_phase():
+    from .openwave.radar import echo_phase
+
+    result = echo_phase.verify()
+    assert result["held"] == 16 and result["max_selective_error"] > 0.24
+    for row in result["data"].values():
+        assert row["prediction"] == pytest.approx(row["contrast"], abs=3e-12)
+    assert result["data"]["48_2_-1_1"]["contrast"] < 0
+    assert result["data"]["48_1_-1_1"]["contrast"] > 0
+    assert result["controls"]["4"]["contrast"] == pytest.approx(0)

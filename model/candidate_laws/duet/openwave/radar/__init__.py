@@ -1,0 +1,90 @@
+"""Tests of visits, electric work and elapsed time on Duet L0."""
+
+
+def checks():
+    from . import bridge, forced, paired, phase, response, visits, volume, width
+    from . import echo_phase, power, race
+
+    if not __debug__:
+        raise RuntimeError("Run with assertions enabled")
+    proof = forced.verify()
+    v = visits.verify()
+    b = bridge.verify()
+    p = paired.verify()["pooled"]
+    t = response.verify()
+    w = width.verify()["cases"]
+    rates = volume.verify()["cases"]
+    signs = phase.verify()
+    charge = power.verify()
+    moves = race.verify()
+    echo = echo_phase.verify()
+    assert echo["held"] == 16 and charge["split"]["residual"] > 7e-8
+    assert moves["matched_controls"] == 8 and moves["blocked_arms"] == 4
+    a = signs["cases"]["perpendicular+"]
+    b_phase = signs["cases"]["perpendicular-"]
+    assert abs(a["observed"][0] - b_phase["observed"][0]) > 0.006
+    assert proof["uncompressed_sha256"] == v["uncompressed_sha256"]
+    assert proof["reports"] == v["reports"]
+    assert proof["distinct_witnesses"] == b["witness_count"]
+    assert p["payments"] == t["stays"] + t["count"]
+    assert p["returns"] == t["count"]
+    assert p["ticks"]["home"] <= t["ticks"]
+    assert t["emitter_only"] > 5 and t["given_stays"] > 5
+    assert p["additional"]["at"] >= 0.01 > p["additional"]["next"]
+    assert w[0]["K"] < 0.75 < w[1]["K"]
+    assert all(c["marks"] == 0 for c in w[2:])
+    for key in ("first", "last", "raw", "weighted"):
+        result = v[key]
+        assert result["correct"] == 30 and result["spurious"] == 0
+        assert result["directions"]["modes"] == 3
+    assert v["independent"]["correct"] == 0
+
+    def checked(page, detail):
+        return dict(
+            status="pass",
+            detail=detail,
+            source="model/candidate_laws/duet/openwave/radar/" + page + ".md",
+        )
+
+    return {
+        "forced_contacts": checked(
+            "FORCED",
+            f"With at most three neighbours, {b['witness_count']} reports from the first {proof['first_full_closure']} returns to 5 force the map. It predicts {b['angular_pairs']} angular cosines in the pulse chart and {b['matched_bills']} mean signed bills on six prescribed routes. A single writing gives 1 against 19/30.",
+        ),
+        "paired_visits": checked(
+            "VISITS",
+            f"Both halves of the {v['reports']} reports recover every link. The weighted response selects three modes and predicts mean work with RMS error {v['weighted']['work_rms']:.5f} before thresholding. Independent visits at the same marginal rates recover no links.",
+        ),
+        "paired_delay": checked(
+            "PAIRED",
+            f"With the whole stay assigned to local service, the one-sided 99% upper bound is {p['additional']['maximum']} extra sender ticks in {p['payments']} payments. Travel within stays remains possible.",
+        ),
+        "return_response": checked(
+            "RESPONSE",
+            f"Of {t['count']} circuits, {t['zeros'][0]} return before the first ready answer. Duet predicts {t['zeros'][1]:.2f} in expectation and two equal stages with the same mean predict {t['zeros'][2]:.2f}. Sender counts alone give log likelihood ratio {t['emitter_only']:.2f}.",
+        ),
+        "pair_width": checked(
+            "WIDTH",
+            f"With shared ready marks and payments, the radial coefficient of centred spread changes from {w[0]['K']:.6f} to {w[1]['K']:.6f} between one and two links. No shared ready mark exists at three links.",
+        ),
+        "motion_clocks": checked(
+            "VOLUME",
+            f"On {len(rates)} funded preparations, 20 directional determinants predict every one-end clock probability. The normalized volume at 5 in AA is {rates['AA']['volume'][5]:.6f} relative to 13 despite equal clock rates. Moving only the written work leaves these readings unchanged.",
+        ),
+        "motion_phase": checked(
+            "PHASE",
+            f"With all 60 first-payment probabilities matched, the chance of two successful transfers can differ by {signs['return_test']['excess']:.6f}. In a separate phase test, two settings at 5–15 predict the contrast at 5–1, {a['observed'][0]:.6f} versus {b_phase['observed'][0]:.6f}.",
+        ),
+        "second_transfer": checked(
+            "RACE",
+            f"Two movement probabilities recover the local rates on 32 funded contacts. Four onward comparisons are blocked. All {moves['matched_controls']} blank controls with shifted launch prices reproduce the movement readings.",
+        ),
+        "return_work": checked(
+            "POWER",
+            f"Across {len(charge['cases'])} preparations, six return probabilities give the prior edge work of 0, 1 or 4 units. Fifteen probabilities distinguish a fixed half signal from a mixture of blank and whole signals with the same apparent work.",
+        ),
+        "echo_phase": checked(
+            "ECHO_PHASE",
+            f"Three return probabilities and the probe sign predict the signed deposit. With an angle calibrated at 9–18 this predicts all {echo['held']} withheld phase contrasts at 0–1. A different preparation reverses the contrast at unchanged timing.",
+        ),
+    }

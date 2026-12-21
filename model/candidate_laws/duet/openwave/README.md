@@ -1,5 +1,27 @@
 # Duet particle and field tests
 
+**Can waiting times reveal what a charge crossed?** From the
+[return to 0](radar/POWER.md), two observers recover zero, one
+or four units of stored work without seeing the bills.
+[Movement alone](radar/RACE.md) leaves a launch-price ambiguity.
+With the sign known, the [timing reader](radar/ECHO_PHASE.md)
+predicts all 16 withheld phase contrasts on the same crossings.
+
+**What do the first payments leave out?**
+[Motion predicts the clock rates](radar/VOLUME.md) on five funded
+preparations. Even when every first-payment probability agrees,
+a return can distinguish two openings at 5. Two [quiet turns and
+their payment readings](radar/PHASE.md) at 5–15 predict how a
+relative phase changes the chance of payment at 5–1.
+
+**How much can home 5 infer from lists of visits?**
+[Thirty lists](radar/FORCED.md) force the complete contact map
+given the three-neighbour limit. The map [predicts the mean work](radar/VISITS.md)
+on all 30 contacts in a separate six-route experiment. On 512 new
+returns, [one sender's clock](radar/RESPONSE.md) distinguishes two
+timing laws with equal mean duration. The [relay clocks](radar/PAIRED.md)
+leave the physical range unresolved. See [how the preparations differ](radar/README.md).
+
 **Does a travelling hand measure a spatial direction?**
 Four [local measurements](frames/README.md) of polarization response
 predict the terminal probabilities of both signs on freely moving
