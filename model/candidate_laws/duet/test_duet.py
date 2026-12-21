@@ -1,5 +1,7 @@
 """Rebuild the candidate assessment and test that the evidence checks discriminate."""
 
+import json
+
 import numpy as np
 
 from model.candidate_laws.duet import candidate
@@ -13,8 +15,10 @@ from model.candidate_laws.duet.openwave import (
     face_moments,
     four_phases,
     free_probe,
+    late_pair,
     locator,
     many_signs,
+    outside_tick,
     paired_exits,
     phase_lapse,
     phase_limit,
@@ -28,8 +32,10 @@ from model.candidate_laws.duet.openwave import (
     rim_phase,
     ring_gate,
     second_question,
+    shared_class,
     trip_ticks,
     turn_memory,
+    two_clocks,
     upper_order,
 )
 from model.candidate_laws.duet.receipts import same
@@ -232,6 +238,58 @@ def test_same_release_probability_allows_different_work_and_tick_readings():
     arms = result["rows"][-2]["arms"]
     expected = arms[0]["joint_work"][1] - arms[1]["joint_work"][1]
     assert abs(sample["difference"] - expected) < 3 * sample["standard_error"]
+
+
+def test_unpaid_load_comparison_and_payment_can_have_opposite_effects():
+    result = outside_tick.verify()
+    target, axis, near, far = result["rows"]
+    assert target["delta_direct"] < 0 < target["delta_payment"]
+    assert target["check"]["contrast"] + target["check"]["tail"] < 0
+    assert axis["check"]["contrast"] - axis["check"]["tail"] > 0
+    assert abs(axis["delta_direct"]) < 1e-20
+    assert near["delta_direct"] == far["delta_direct"] == 0
+    assert result["matched"]["per_opening"] < -2.6e-8
+
+
+def test_two_outside_listeners_have_a_transient_response():
+    result = two_clocks.verify()
+    assert [row["home"] for row in result["listeners"]] == [2, 5]
+    for row in result["listeners"]:
+        assert row["per_opening"][0] > 5e-7
+        assert row["late_contrast"] == 0
+        assert abs(row["late"] / row["matched_given_release"] - 0.86209914) < 1e-8
+
+
+def test_a_second_answer_after_a_late_mark_can_identify_the_same_neighbour():
+    result = late_pair.verify()
+    first, second = result["listeners"]
+    assert first["two_given_T_D"] == second["two_given_T_D"]
+    assert first["two_given_T_D"][0] - first["two_given_T_D"][1] > 1e-6
+    assert first["contrast"] < -5e-7
+    tilted, axial, near, far = result["controls"]
+    assert tilted["contrast"] > axial["contrast"] > 0
+    assert near["contrast"] == far["contrast"] == 0
+
+
+def test_both_witnesses_switch_on_the_separate_positive_control():
+    data = json.loads(shared_class.RECEIPT.read_text())
+    table = shared_class.calibrate()
+    assert same(table, data["table"])
+    bound = 2 * max(row["affinity"] for row in table)**data["questions"]
+    assert same(bound, data["disagreement"]) and bound < 0.000185
+    assert [(r["source"], r["seed"]) for r in data["trials"]] == shared_class.PLAN
+    for row in [*data["trials"], data["conditioned"]]:
+        assert [w["home"] for w in row["witnesses"]] == [2, 5]
+        for witness in row["witnesses"]:
+            entries = [
+                (n, bit)
+                for n, counts in enumerate(witness["wait_ready"])
+                for bit, count in enumerate(counts)
+                for _ in range(count)
+            ]
+            decoded = shared_class.read(entries, table)
+            assert same(decoded, {k: witness[k] for k in decoded})
+            assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
 
 
 def test_homecoming_and_empty_are_distinct_at_identical_zero_flux():

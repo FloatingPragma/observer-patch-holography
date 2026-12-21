@@ -330,6 +330,18 @@
    "title": "Can the same cancellation rate hide different work readings?",
    "why": "Separate payment rate, work label and next tick on one release. Include waits and check fresh detector draws."
   },
+  "outside_tick": {
+   "title": "Can an unpaid observer detect the launch phase?",
+   "why": "Keep every first question and separate a load comparison from a reserve receipt. Change the direction of the port."
+  },
+  "two_clocks": {
+   "title": "Do two listeners retain the signal?",
+   "why": "Match the same release, include misses and compare an early answer with the limit on each listener's own ready clock."
+  },
+  "late_pair": {
+   "title": "Can two local tick sequences identify the same record?",
+   "why": "Hide all addresses, prices and replies of neighbours. Compare the first two questions after each ready mark and test a distant control."
+  },
   "many_signs": {
    "title": "Many moving signs",
    "why": "Recover regional totals after free evolution and challenge the result with complementary occupations."
@@ -908,6 +920,9 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
+      "model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
+      "model/candidate_laws/duet/openwave/TWO_CLOCKS.md",
+      "model/candidate_laws/duet/openwave/LATE_PAIR.md",
       "model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
@@ -928,9 +943,9 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "At minimum reserve opposite signs disappear together almost surely. Both endpoints can pay other receivers. Like signs survive. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
+     "note": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
      "row_review": {
-      "reading": "At minimum reserve opposite signs disappear together almost surely. Both endpoints can pay other receivers. Like signs survive.",
+      "reading": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment.",
       "limit": "The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
       "source": "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "expected_mark": "⚠️",
@@ -1473,6 +1488,9 @@
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
+      "model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
+      "model/candidate_laws/duet/openwave/TWO_CLOCKS.md",
+      "model/candidate_laws/duet/openwave/LATE_PAIR.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/LISTENERS.md",
@@ -1481,11 +1499,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "Once loads are single and faces stable, seam readings freeze. A payment loop can reverse sign with the choice of local clock. Matched ready comparisons account for the mean. A freely propagating transverse signal and speed calibration remain open.",
+     "note": "After the last cancellation two listeners detect a change of launch polarization. One question after a late tick the contrast vanishes. Two questions after, a common local label explains the signal. A freely propagating transverse signal and speed calibration remain open.",
      "row_review": {
-      "reading": "Once loads are single and faces stable, seam readings freeze. A payment loop can reverse sign with the choice of local clock. Matched ready comparisons account for the mean.",
+      "reading": "After the last cancellation two listeners detect a change of launch polarization. One question after a late tick the contrast vanishes. Two questions after, a common local label explains the signal.",
       "limit": "A freely propagating transverse signal and speed calibration remain open.",
-      "source": "model/candidate_laws/duet/openwave/CIRCULATION.md",
+      "source": "model/candidate_laws/duet/openwave/LATE_PAIR.md",
       "expected_mark": "🚧",
       "assessed": true
      }
