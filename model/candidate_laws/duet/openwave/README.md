@@ -15,6 +15,20 @@ the same curve. Identifying the beat with rest mass remains open.
 Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
 At equal price it depends on the sign and whether cancellation competes.
 
+**Which ticks does the next receiver hear?** On 0→1→2, moving
+the same extra ticks at 1 from after arrival to before it removes
+the [phase advance at 2](MOVING_DIAL.md). Keeping separate counts
+of ready answers and waits on 0→6→0 gives [refund probabilities](RETURN_MEMORY.md)
+that no fixed finite classical memory with constant transition rules
+can reproduce exactly for every length. A continuous memory still
+works. In the [archived unsteered flight](FLIGHT_LIKELIHOOD.md)
+the 3,071 answers weakly favour disabling this phase.
+
+**Do clocks scale together?** During [shared face questions](PHASE_LAPSE.md)
+adding half a unit changes two mean ready rates by the same factor.
+The phase inferred from later motion changes by a different factor.
+The local filters predict the difference.
+
 **Two signs can return far apart after using the same edges.**
 Their [combined work](COPY_WORK.md) can vanish or double relative
 to two separate circuits. The second clock reads the difference.

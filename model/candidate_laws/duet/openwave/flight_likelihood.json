@@ -1,0 +1,206 @@
+{
+  "archive_sha256": "b89d25b04b099ca2d73c9f49f7ac8c7be696e582f51973947265503b6bf3f119",
+  "models": [
+    "native",
+    "disabled",
+    "reversed",
+    "dephased"
+  ],
+  "runs": {
+    "D": {
+      "offers": 9485,
+      "moves": 59,
+      "questions": 1300,
+      "ready": 726,
+      "wait": 574,
+      "by_kind": {
+        "load": {
+          "wait": 268,
+          "ready": 345
+        },
+        "face": {
+          "wait": 270,
+          "ready": 329
+        },
+        "reserve": {
+          "wait": 36,
+          "ready": 52
+        }
+      },
+      "tape_sha256": "a89422b5c2831a000561353fc8021d6b396d5e87283114a59489b9583b3d1979",
+      "scores": {
+        "native": {
+          "log_likelihood": -738.4170694937632,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        },
+        "disabled": {
+          "log_likelihood": -738.4170694937632,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        },
+        "reversed": {
+          "log_likelihood": -738.4170694937632,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        },
+        "dephased": {
+          "log_likelihood": -738.4170694937632,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        }
+      },
+      "alternate_reordered_events": 9071
+    },
+    "T": {
+      "offers": 22083,
+      "moves": 89,
+      "questions": 3071,
+      "ready": 1263,
+      "wait": 1808,
+      "by_kind": {
+        "load": {
+          "wait": 854,
+          "ready": 585
+        },
+        "face": {
+          "wait": 801,
+          "ready": 573
+        },
+        "reserve": {
+          "wait": 153,
+          "ready": 105
+        }
+      },
+      "tape_sha256": "b669dec5f81fa8b897a322b041bf2220aad92958e40976e06a4c24853aee53d5",
+      "scores": {
+        "native": {
+          "log_likelihood": -2061.655940174004,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        },
+        "disabled": {
+          "log_likelihood": -2060.2027383188315,
+          "native_minus": -1.453201855172665,
+          "native_minus_ready": -9.815623613623302,
+          "native_minus_wait": 8.362421758450637,
+          "conditional_information": 0.598256736380547,
+          "fluctuation_scale": 1.093578796706374,
+          "mean_probability_difference": 0.006589774470346697,
+          "max_probability_difference": 0.03001108925639462
+        },
+        "reversed": {
+          "log_likelihood": -2062.3566314737723,
+          "native_minus": 0.7006912997682093,
+          "native_minus_ready": -0.790600113938126,
+          "native_minus_wait": 1.4912914137063353,
+          "conditional_information": 0.3553002421633572,
+          "fluctuation_scale": 0.8431761318483753,
+          "mean_probability_difference": 0.0055950704874158244,
+          "max_probability_difference": 0.019280205203171752
+        },
+        "dephased": {
+          "log_likelihood": -2060.568768651607,
+          "native_minus": -1.0871715223970568,
+          "native_minus_ready": -5.520746355625988,
+          "native_minus_wait": 4.433574833228931,
+          "conditional_information": 0.2743030111167985,
+          "fluctuation_scale": 0.7406920568340909,
+          "mean_probability_difference": 0.005115808510695314,
+          "max_probability_difference": 0.020253732901590382
+        }
+      },
+      "alternate_reordered_events": 21196
+    },
+    "D_loss": {
+      "offers": 9713,
+      "moves": 49,
+      "questions": 1331,
+      "ready": 589,
+      "wait": 742,
+      "by_kind": {
+        "load": {
+          "wait": 351,
+          "ready": 290
+        },
+        "face": {
+          "wait": 335,
+          "ready": 255
+        },
+        "reserve": {
+          "wait": 56,
+          "ready": 44
+        }
+      },
+      "tape_sha256": "a4ff9d6e0365cf514d522466ad6c4f25cda431a8f2cbaa0e324c84b13ccce1a4",
+      "scores": {
+        "native": {
+          "log_likelihood": -901.6969201216081,
+          "native_minus": 0.0,
+          "native_minus_ready": 0.0,
+          "native_minus_wait": 0.0,
+          "conditional_information": 0.0,
+          "fluctuation_scale": 0.0,
+          "mean_probability_difference": 0.0,
+          "max_probability_difference": 0.0
+        },
+        "disabled": {
+          "log_likelihood": -901.5572056067064,
+          "native_minus": -0.13971451490169784,
+          "native_minus_ready": 0.3440947416795552,
+          "native_minus_wait": -0.48380925658125307,
+          "conditional_information": 0.003849329661903431,
+          "fluctuation_scale": 0.0877896779721524,
+          "mean_probability_difference": 0.00037908531474541076,
+          "max_probability_difference": 0.004702969523326994
+        },
+        "reversed": {
+          "log_likelihood": -901.4685871315272,
+          "native_minus": -0.22833299008084396,
+          "native_minus_ready": 0.22012142510664034,
+          "native_minus_wait": -0.4484544151874843,
+          "conditional_information": 0.009395816595213014,
+          "fluctuation_scale": 0.13729480462206736,
+          "mean_probability_difference": 0.0005445041766550114,
+          "max_probability_difference": 0.010585177866855255
+        },
+        "dephased": {
+          "log_likelihood": -901.6190746915104,
+          "native_minus": -0.0778454300977387,
+          "native_minus_ready": 0.8415834990555027,
+          "native_minus_wait": -0.9194289291532414,
+          "conditional_information": 0.009979353333103938,
+          "fluctuation_scale": 0.14138965910117438,
+          "mean_probability_difference": 0.0006776305211708814,
+          "max_probability_difference": 0.008770548709594816
+        }
+      },
+      "alternate_reordered_events": 9352
+    }
+  }
+}
