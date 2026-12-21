@@ -1,0 +1,740 @@
+{
+  "changed_half_moves": [
+    0,
+    2,
+    2
+  ],
+  "changed_half_phase": [
+    0.7826307792423436,
+    0.4499771087636885
+  ],
+  "left_weight": 0.3541304813750996,
+  "marginal": [
+    0.7741658720869832,
+    0.4631480025814868
+  ],
+  "both_zero": 0.3577714481842152,
+  "covariance": -0.000781929139625881,
+  "cases": [
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": 1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": false,
+          "work": null
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -29.862896594101933,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": 1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": false,
+          "work": null
+        }
+      ],
+      "log10_offered": -29.869198964598617,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": 1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.13816822157268,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": 1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": false,
+          "work": null
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": false,
+          "work": null
+        }
+      ],
+      "log10_offered": -24.663607057558327,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": 1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": false,
+          "work": null
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -29.94432680945879,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": 1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": false,
+          "work": null
+        }
+      ],
+      "log10_offered": -29.950629179955477,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": 1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.219598436929537,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": 1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": false,
+          "work": null
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": false,
+          "work": null
+        }
+      ],
+      "log10_offered": -24.745037272915184,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": 1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 3.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -30.02575702481565,
+      "phase_zero": [
+        0.79907031885899,
+        0.4058852819290137
+      ],
+      "log10_return": -37.25328472533881
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": 1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 3.0
+        }
+      ],
+      "log10_offered": -30.032059395312338,
+      "phase_zero": [
+        0.7605107552724778,
+        0.49454517220280975
+      ],
+      "log10_return": -36.992303246312865
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": 1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.301028652286398,
+      "phase_zero": [
+        0.7605107552724778,
+        0.4058852819290137
+      ],
+      "log10_return": -30.491765162129248
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": 1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 3.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 3.0
+        }
+      ],
+      "log10_offered": -24.826467488272044,
+      "phase_zero": [
+        0.7990703188589902,
+        0.4945451722028098
+      ],
+      "log10_return": -32.82350252995289
+    },
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": -1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -29.841183219585012,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": -1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -29.8096493109293,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": -1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.090028080176626,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": -1,
+      "price": 3.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -24.66360705755833,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": -1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -29.92261343494187,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": -1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -29.891079526286155,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": -1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.171458295533483,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": -1,
+      "price": 4.0,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -24.745037272915184,
+      "phase_zero": [],
+      "log10_return": null
+    },
+    {
+      "pattern": [
+        1,
+        0
+      ],
+      "sign": -1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -30.00404365029873,
+      "phase_zero": [
+        0.7010345009029483,
+        0.40588528192901385
+      ],
+      "log10_return": -38.08718488788829
+    },
+    {
+      "pattern": [
+        0,
+        1
+      ],
+      "sign": -1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            5,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -29.972509741643016,
+      "phase_zero": [
+        0.7605107552724777,
+        0.32250149354234364
+      ],
+      "log10_return": -37.590821461294496
+    },
+    {
+      "pattern": [
+        0,
+        0
+      ],
+      "sign": -1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": 1.0
+        }
+      ],
+      "log10_offered": -24.252888510890344,
+      "phase_zero": [
+        0.7605107552724776,
+        0.4058852819290138
+      ],
+      "log10_return": -31.740159185498918
+    },
+    {
+      "pattern": [
+        1,
+        1
+      ],
+      "sign": -1,
+      "price": 4.5,
+      "gates": [
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        },
+        {
+          "ticks": [
+            4,
+            3
+          ],
+          "moved": true,
+          "work": -1.0
+        }
+      ],
+      "log10_offered": -24.826467488272044,
+      "phase_zero": [
+        0.7010345009029483,
+        0.32250149354234353
+      ],
+      "log10_return": -33.040649770904515
+    }
+  ]
+}

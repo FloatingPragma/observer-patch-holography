@@ -50,6 +50,7 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Two gates on one cut](SPLIT.md) · 01 | Both gate clocks match. One positive departure permits one of two moves at reserve 4. Two half-strength signals would permit both. | The integer load is declared. An electric unit and the physical impossibility of a split remain open. |
 | [Work and quantum phase](WORK_PHASE.md) · 01, 12, 20 | The payment at 9–18 predicts a phase on the returning single, including a second source passage. | A common phase shift is invisible. Which electric unit acts on the travelling sign remains open. |
 | [Work potential](DIPOLE.md) · 20 | The mean of six source routes has zero circulation. Every individual route has nonzero circulation. | Shortest routes to a closer endpoint can fail even after averaging. |
 | [Two range models](RANGE_TEST.md) · 20 | The second interior shell gives one third of the first. Both proposed point-source laws miss it. | Physical ranges, the far-field limit and strength need independent calibration. |

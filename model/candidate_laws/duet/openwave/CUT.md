@@ -135,3 +135,8 @@ values. To identify electric charge, compare the cut with an
 independent electric response, including a test sensitive to a
 fractional alternative. The [outgoing work](OUTGOING.md) still
 needs a radiation comparison before it can identify annihilation.
+
+The [two-gate test](SPLIT.md) now measures the transported unit
+from probe motion, payments and a phase comparison on a closed cut.
+Its half-strength control changes the input of the detector.
+An absolute electric reference still needs independent evidence.

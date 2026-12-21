@@ -47,6 +47,13 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "split": {
+   "title": "Unit transfer at two gates",
+   "why": "Can one trial distinguish a whole passage on either route from a half-strength response on both?",
+   "status": "pass",
+   "detail": "Across 24 cases the two gates resolve whole passages. The return phase indicators have covariance -0.00078193 after route mixing.",
+   "source": "model/candidate_laws/duet/openwave/SPLIT.md"
+  },
   "work_phase": {
    "title": "Work and relative phase",
    "why": "Does the same crossing give a phase that the observers can predict from a payment?",
@@ -667,8 +674,9 @@
      "domain": "PARTICLE - ELECTRON",
      "regime": "static",
      "upstream_number": 1,
-     "status": "open",
+     "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/SPLIT.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
@@ -678,11 +686,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "The single can read a relative link phase that is invisible on the surviving sign. The signed integer alone supplies no electric unit or exclusion of isolated fractions.",
+     "note": "Motion, work and return phase resolve a signed unit crossing one of two gates. A simultaneous half-strength response would change the readings. The load alphabet is declared. Electric charge and the impossibility of separated electric halves remain open.",
      "row_review": {
-      "reading": "The single can read a relative link phase that is invisible on the surviving sign.",
-      "limit": "The signed integer alone supplies no electric unit or exclusion of isolated fractions.",
-      "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
+      "reading": "Motion, work and return phase resolve a signed unit crossing one of two gates. A simultaneous half-strength response would change the readings.",
+      "limit": "The load alphabet is declared. Electric charge and the impossibility of separated electric halves remain open.",
+      "source": "model/candidate_laws/duet/openwave/SPLIT.md",
       "expected_mark": "🚧",
       "assessed": true
      }

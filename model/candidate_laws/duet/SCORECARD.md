@@ -11,6 +11,7 @@ A passing check reproduces the result, including any null finding.
 | What is checked | Why OPH needs it | Result |
 | --- | --- | --- |
 | Declared inputs | Separate choices from predictions. | Pass. All declared inputs pass the provenance and forbidden-input checks. |
+| Unit transfer at two gates | Can one trial distinguish a whole passage on either route from a half-strength response on both? | Pass. Across 24 cases the two gates resolve whole passages. The return phase indicators have covariance -0.00078193 after route mixing. [Evidence](openwave/SPLIT.md) |
 | Work and relative phase | Does the same crossing give a phase that the observers can predict from a payment? | Pass. A phase step of 0.277778 radians at one crossing predicts the response of the returning single for both signs and a repeated passage. [Evidence](openwave/WORK_PHASE.md) |
 | Signed work on all contacts | Do probe payments integrate to a potential predicted by an independent clock comparison? | Pass. On 1,008 conditional histories the mean over six source routes gives the graph potential predicted by a reserve pulse. [Evidence](openwave/DIPOLE.md) |
 | Potential and distance | Hold out a second shell after calibrating the first. | Pass. The ratio on the two interior shells is 1/3. Flat chords predict 0.292893 and the round point-source comparison gives 0.316228. [Evidence](openwave/RANGE_TEST.md) |
@@ -116,11 +117,11 @@ The present preparation has 20 homes.
 
 The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.
 
-1 demonstrated, 3 partial and 27 open of 31. Only the OpenWave maintainers award marks.
+1 demonstrated, 4 partial and 26 open of 31. Only the OpenWave maintainers award marks.
 
 | Row | Criterion | Assessment | Expected |
 | --- | --- | --- | --- |
-| OW-01 | Charge quantization | **Open** The single can read a relative link phase that is invisible on the surviving sign. The signed integer alone supplies no electric unit or exclusion of isolated fractions. [Evidence](openwave/CARRIED_CURRENT.md) | 🚧 |
+| OW-01 | Charge quantization | **Partial** Motion, work and return phase resolve a signed unit crossing one of two gates. A simultaneous half-strength response would change the readings. The load alphabet is declared. Electric charge and the impossibility of separated electric halves remain open. [Evidence](openwave/SPLIT.md) | 🚧 |
 | OW-02 | Electron rest energy (mass) | **Open** Cancellation pays two work units. The incoming phase changes readiness at 6 while each matched heading has the same probability per ready tick. Inertial recoil and an independent 511 keV calibration remain open. [Evidence](openwave/RECOIL.md) | 🚧 |
 | OW-03 | de Broglie clock (Zitterbewegung) | **Partial** A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals. A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open. [Evidence](openwave/CYCLE.md) | ⚠️ |
 | OW-04 | Particle stability (Derrick escape) | **Demonstrated** One sign moves freely and two groups recover its label after release. With a balanced pair at fixed reserve, distant signs persist and close signs cancel almost surely. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph. [Evidence](openwave/row_04/README.md) | ⚠️ |

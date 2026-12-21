@@ -40,6 +40,7 @@ from .openwave import (
     rotation,
     sectors,
     self_start,
+    split,
     strict,
     ticks,
     transport_clock,
@@ -89,6 +90,7 @@ def evaluate():
     potential = dipole.verify()
     ranged = range_test.verify(potential["work_potential"])
     phase_work = work_phase.verify()
+    gates = split.verify()
     directions = equal_range.verify()
     heading = recoil.verify()["common"][0]
     winding = rotation.verify()["phase"]
@@ -121,6 +123,14 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "split": dict(
+            status="pass",
+            detail=(
+                f"Across {len(gates['cases'])} cases the two gates resolve whole passages. "
+                f"The return phase indicators have covariance {gates['covariance']:.8f} after route mixing."
+            ),
+            source="model/candidate_laws/duet/openwave/SPLIT.md",
+        ),
         "work_phase": dict(
             status="pass",
             detail=(
