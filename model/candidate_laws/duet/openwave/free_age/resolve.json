@@ -1,0 +1,2224 @@
+{
+ "sharp": {
+  "6": [
+   0.8290291181804004,
+   0.8824969025845955,
+   0.8824969025845955
+  ],
+  "7": [
+   0.8035225736890608,
+   0.8553453273074225,
+   0.8553453273074225
+  ]
+ },
+ "cases": {
+  "native": {
+   "double": {
+    "angles": {
+     "hold": 0.06249999999995986,
+     "face0": 0.06249999999999594,
+     "out": 0.06249999999996339,
+     "back": 0.06250000000001875,
+     "face4": 0.06250000000007096
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8122056505079547,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163353038316665,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06249999999995986,
+      "condition": 1.6471649231379226,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.812164822012356,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166992833424882,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.1249999999999558,
+      "condition": 1.6471649231379235,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8121119747941945,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8170502582225562,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999997088,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8339916537323924,
+        "log10_prefix": -4.309376068375341
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290452553402837,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.06249999999996339,
+      "condition": 1.6471649231379244,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8344515914952525,
+        "log10_prefix": -6.83772706357302
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290953757405535,
+        "log10_prefix": -6.829610803779067
+       }
+      ],
+      "phase": 0.12500000000002215,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8349442184581414,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291820298424202,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.1875000000000151,
+      "condition": 1.647164923137924,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162497547010761,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163196846083188,
+        "log10_prefix": -6.506634949585171
+       }
+      ],
+      "phase": 0.06250000000001875,
+      "condition": 2.2063344417754385,
+      "determinant": 0.009003375668719522
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816523869761499,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8169525009036923,
+        "log10_prefix": -9.007005647606709
+       }
+      ],
+      "phase": 0.1250000000000897,
+      "condition": 2.2063344417754376,
+      "determinant": 0.008457888712612131
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8167809243224033,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8175909000727838,
+        "log10_prefix": -11.507218390652097
+       }
+      ],
+      "phase": 0.18750000000005404,
+      "condition": 2.206334441775439,
+      "determinant": 0.007945451140450487
+     }
+    }
+   },
+   "vacancy": {
+    "angles": {
+     "hold": 0.06250000000001929,
+     "face0": 0.06249999999997706,
+     "out": 0.06250000000001375,
+     "back": 0.06249999999999389,
+     "face4": 0.062499999999988225
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8112101789510385,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162497547010761,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06250000000001929,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811121031377564,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165238697614992,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.12499999999999635,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811022444202755,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8167809243224033,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999998643,
+      "condition": 1.6471649231379228,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8339916537323926,
+        "log10_prefix": -4.309376068375341
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290452553402837,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.06250000000001375,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8344515914952526,
+        "log10_prefix": -6.837727063573019
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290953757405535,
+        "log10_prefix": -6.829610803779068
+       }
+      ],
+      "phase": 0.1250000000000457,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8349442184581413,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291820298424202,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.18749999999999264,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163353038316665,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8153566137533843,
+        "log10_prefix": -6.506634949585171
+       }
+      ],
+      "phase": 0.06249999999999389,
+      "condition": 2.2063344417754855,
+      "determinant": 0.009003375668719681
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166992833424882,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8160283194407236,
+        "log10_prefix": -9.007005647606707
+       }
+      ],
+      "phase": 0.12499999999998211,
+      "condition": 2.2063344417754855,
+      "determinant": 0.008457888712612282
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8170502582225564,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816712205529233,
+        "log10_prefix": -11.507218390652097
+       }
+      ],
+      "phase": 0.18749999999995987,
+      "condition": 2.2063344417754847,
+      "determinant": 0.007945451140450636
+     }
+    }
+   }
+  },
+  "signed": {
+   "double": {
+    "angles": {
+     "hold": 0.06249999999995986,
+     "face0": 0.06249999999999594,
+     "out": 0.12500000000000333,
+     "back": 1.974217904147952e-15,
+     "face4": 0.06250000000005279
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8122056505079547,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163353038316665,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06249999999995986,
+      "condition": 1.6471649231379226,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.812164822012356,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166992833424882,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.1249999999999558,
+      "condition": 1.6471649231379235,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8121119747941945,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8170502582225562,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999997088,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8342951874563382,
+        "log10_prefix": -4.309376068375341
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290839309636442,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.12500000000000333,
+      "condition": 1.6471649231379244,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8347691769582949,
+        "log10_prefix": -6.83772706357302
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291614177449261,
+        "log10_prefix": -6.829610803779067
+       }
+      ],
+      "phase": 0.18750000000001757,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8352750352406257,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292766100759181,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.2500000000000251,
+      "condition": 1.647164923137924,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816304969128143,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165998533671651,
+        "log10_prefix": -6.506476915583367
+       }
+      ],
+      "phase": 1.974217904147952e-15,
+      "condition": 2.268638485625002,
+      "determinant": 0.009190169237323645
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166059231495645,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8172681482312621,
+        "log10_prefix": -9.006681502847456
+       }
+      ],
+      "phase": 0.06250000000005476,
+      "condition": 2.268638485625002,
+      "determinant": 0.00863336503100839
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8168908792856864,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8179431243298914,
+        "log10_prefix": -11.506719772770612
+       }
+      ],
+      "phase": 0.1250000000000562,
+      "condition": 2.2686384856250026,
+      "determinant": 0.008110295886166357
+     }
+    }
+   },
+   "vacancy": {
+    "angles": {
+     "hold": 0.06250000000001929,
+     "face0": 0.06249999999997706,
+     "out": 0.1250000000000054,
+     "back": 4.2774721256538885e-15,
+     "face4": 0.06249999999998625
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8112101789510385,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162497547010761,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06250000000001929,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811121031377564,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165238697614992,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.12499999999999635,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811022444202755,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8167809243224033,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999998643,
+      "condition": 1.6471649231379228,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8342951874563382,
+        "log10_prefix": -4.30937606837534
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290839309636442,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.1250000000000054,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.834769176958295,
+        "log10_prefix": -6.837727063573019
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291614177449261,
+        "log10_prefix": -6.829610803779068
+       }
+      ],
+      "phase": 0.18750000000003972,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8352750352406256,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292766100759181,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.2500000000000046,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816304969128143,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8155580908152008,
+        "log10_prefix": -6.506476915583365
+       }
+      ],
+      "phase": 4.2774721256538885e-15,
+      "condition": 2.2686384856250084,
+      "determinant": 0.009190169237323654
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166938015216403,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162634349958051,
+        "log10_prefix": -9.006681502847456
+       }
+      ],
+      "phase": 0.06249999999999052,
+      "condition": 2.2686384856250066,
+      "determinant": 0.008633365031008398
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.817071021658576,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8169823349156838,
+        "log10_prefix": -11.50671977277061
+       }
+      ],
+      "phase": 0.124999999999981,
+      "condition": 2.2686384856250066,
+      "determinant": 0.008110295886166364
+     }
+    }
+   }
+  },
+  "moving": {
+   "double": {
+    "angles": {
+     "hold": 0.06249999999995986,
+     "face0": 0.06249999999999594,
+     "out": 0.12500000000000333,
+     "back": 0.1250000000000159,
+     "face4": 0.0624999999999504
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8122056505079547,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163353038316665,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06249999999995986,
+      "condition": 1.6471649231379226,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.812164822012356,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166992833424882,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.1249999999999558,
+      "condition": 1.6471649231379235,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8121119747941945,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8170502582225562,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999997088,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8342951874563382,
+        "log10_prefix": -4.309376068375341
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290839309636442,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.12500000000000333,
+      "condition": 1.6471649231379244,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8347691769582949,
+        "log10_prefix": -6.83772706357302
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291614177449261,
+        "log10_prefix": -6.829610803779067
+       }
+      ],
+      "phase": 0.18750000000001757,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8352750352406257,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292766100759181,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.2500000000000251,
+      "condition": 1.647164923137924,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8161698761616216,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8171061795901124,
+        "log10_prefix": -6.506476915583367
+       }
+      ],
+      "phase": 0.1250000000000159,
+      "condition": 2.268638485625002,
+      "determinant": 0.009190169237323645
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816416801149336,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8177444118291446,
+        "log10_prefix": -9.006681502847456
+       }
+      ],
+      "phase": 0.1874999999999663,
+      "condition": 2.268638485625002,
+      "determinant": 0.00863336503100839
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166457091474477,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8183854424482881,
+        "log10_prefix": -11.506719772770612
+       }
+      ],
+      "phase": 0.2500000000000176,
+      "condition": 2.2686384856250026,
+      "determinant": 0.008110295886166357
+     }
+    }
+   },
+   "vacancy": {
+    "angles": {
+     "hold": 0.06250000000001929,
+     "face0": 0.06249999999997706,
+     "out": 0.1250000000000054,
+     "back": 0.1250000000000201,
+     "face4": 0.06250000000001008
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8112101789510385,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162497547010761,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": 0.06250000000001929,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811121031377564,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165238697614992,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.12499999999999635,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.811022444202755,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8167809243224033,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.18749999999998643,
+      "condition": 1.6471649231379228,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8342951874563382,
+        "log10_prefix": -4.30937606837534
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8290839309636442,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.1250000000000054,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.834769176958295,
+        "log10_prefix": -6.837727063573019
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8291614177449261,
+        "log10_prefix": -6.829610803779068
+       }
+      ],
+      "phase": 0.18750000000003972,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8352750352406256,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292766100759181,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.2500000000000046,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163406403552791,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8161910813360325,
+        "log10_prefix": -6.506476915583365
+       }
+      ],
+      "phase": 0.1250000000000201,
+      "condition": 2.2686384856250084,
+      "determinant": 0.009190169237323654
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166790649529587,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8168770970731918,
+        "log10_prefix": -9.006681502847456
+       }
+      ],
+      "phase": 0.18750000000003017,
+      "condition": 2.2686384856250066,
+      "determinant": 0.008633365031008398
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8170031828317478,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8175726345199427,
+        "log10_prefix": -11.50671977277061
+       }
+      ],
+      "phase": 0.24999999999996658,
+      "condition": 2.2686384856250066,
+      "determinant": 0.008110295886166364
+     }
+    }
+   }
+  },
+  "separate": {
+   "double": {
+    "angles": {
+     "hold": -0.047499999999967714,
+     "face0": 0.18249999999995803,
+     "out": 0.232499999999988,
+     "back": -0.14749999999997818,
+     "face4": -0.11750000000001606
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8126809525247503,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162652652633157,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": -0.047499999999967714,
+      "condition": 1.6471649231379226,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8121177068296848,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166977746017198,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.13499999999999032,
+      "condition": 1.6471649231379235,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8114567088909558,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8169230021614511,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.3174999999999737,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8348297675630522,
+        "log10_prefix": -4.30937606837534
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292102367522173,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.232499999999988,
+      "condition": 1.6471649231379244,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8359542035521149,
+        "log10_prefix": -6.83772706357302
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8296188662028567,
+        "log10_prefix": -6.829610803779067
+       }
+      ],
+      "phase": 0.41500000000001624,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8371396709574968,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.83026815713283,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.5975000000000236,
+      "condition": 1.647164923137924,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163364349245971,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8168324655478229,
+        "log10_prefix": -6.506198727664934
+       }
+      ],
+      "phase": -0.14749999999997818,
+      "condition": 2.399654744016339,
+      "determinant": 0.009427169928522595
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8166184291307231,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165887018554651,
+        "log10_prefix": -9.00611121041613
+       }
+      ],
+      "phase": -0.26499999999999424,
+      "condition": 2.399654744016338,
+      "determinant": 0.008856006576216506
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8168173287562175,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162702428414439,
+        "log10_prefix": -11.505843002231767
+       }
+      ],
+      "phase": -0.382500000000002,
+      "condition": 2.3996547440163383,
+      "determinant": 0.00831944826205983
+     }
+    }
+   },
+   "vacancy": {
+    "angles": {
+     "hold": -0.04750000000001712,
+     "face0": 0.1825000000000374,
+     "out": 0.23249999999999144,
+     "back": -0.1475000000000136,
+     "face4": -0.11749999999996932
+    },
+    "panels": {
+     "hold_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8117312134859347,
+        "log10_prefix": -4.1665612346839325
+       },
+       {
+        "word": [
+         "hold",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8163303004884667,
+        "log10_prefix": -4.1665612346839325
+       }
+      ],
+      "phase": -0.04750000000001712,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "hold_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8110708980464634,
+        "log10_prefix": -6.694912229881611
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8165084101027618,
+        "log10_prefix": -6.694912229881611
+       }
+      ],
+      "phase": 0.1350000000000203,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "hold_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8103442552231085,
+        "log10_prefix": -9.22314948677898
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "hold"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8164719156045028,
+        "log10_prefix": -9.22314948677898
+       }
+      ],
+      "phase": 0.31750000000001194,
+      "condition": 1.6471649231379228,
+      "determinant": 0.00851124809422245
+     },
+     "out_0": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8348297675630522,
+        "log10_prefix": -4.309376068375341
+       },
+       {
+        "word": [
+         "hold",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8292102367522173,
+        "log10_prefix": -4.3012598085813885
+       }
+      ],
+      "phase": 0.23249999999999144,
+      "condition": 1.6471649231379233,
+      "determinant": 0.009644507611636143
+     },
+     "out_1": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8359542035521147,
+        "log10_prefix": -6.837727063573019
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8296188662028567,
+        "log10_prefix": -6.829610803779068
+       }
+      ],
+      "phase": 0.4149999999999753,
+      "condition": 1.647164923137923,
+      "determinant": 0.00906017643477499
+     },
+     "out_2": {
+      "rows": [
+       {
+        "word": [
+         "prepare",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.8371396709574969,
+        "log10_prefix": -9.365964320470388
+       },
+       {
+        "word": [
+         "hold",
+         "face0",
+         "face0",
+         "out"
+        ],
+        "holder": 4,
+        "price": 3.0,
+        "ready": 0.83026815713283,
+        "log10_prefix": -9.357848060676437
+       }
+      ],
+      "phase": 0.597500000000043,
+      "condition": 1.647164923137923,
+      "determinant": 0.00851124809422245
+     },
+     "back_0": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8161351392372808,
+        "log10_prefix": -4.425047496947794
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8156219464609271,
+        "log10_prefix": -6.506198727664935
+       }
+      ],
+      "phase": -0.1475000000000136,
+      "condition": 2.399654744016345,
+      "determinant": 0.009427169928522595
+     },
+     "back_1": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.816249930707884,
+        "log10_prefix": -6.9262550870265205
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8152517370322081,
+        "log10_prefix": -9.006111210416133
+       }
+      ],
+      "phase": -0.2649999999999829,
+      "condition": 2.3996547440163445,
+      "determinant": 0.008856006576216506
+     },
+     "back_2": {
+      "rows": [
+       {
+        "word": [
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8162780333266467,
+        "log10_prefix": -9.427348938804935
+       },
+       {
+        "word": [
+         "prepare",
+         "out",
+         "face4",
+         "face4",
+         "back"
+        ],
+        "holder": 0,
+        "price": 3.5,
+        "ready": 0.8148209133796552,
+        "log10_prefix": -11.505843002231767
+       }
+      ],
+      "phase": -0.38249999999997697,
+      "condition": 2.399654744016345,
+      "determinant": 0.00831944826205984
+     }
+    }
+   }
+  }
+ }
+}
