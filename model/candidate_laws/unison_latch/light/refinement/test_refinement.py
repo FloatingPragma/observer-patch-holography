@@ -7,13 +7,14 @@ import json
 import numpy as np
 import pytest
 
+from ....unison_relay.echo.test_echo import compare
 from . import budget, chart, read, acquire
 
 
 @pytest.fixture(scope="module")
 def data():
     raw = read.report()
-    assert json.loads(read.OUT.read_text()) == json.loads(json.dumps(raw))
+    compare(json.loads(json.dumps(raw)), json.loads(read.OUT.read_text()))
     return raw
 
 

@@ -12,9 +12,15 @@ OUT = predict.HERE / "score.json"
 
 def report():
     pins = json.loads(predict.FILE.read_bytes())
-    if pins != json.loads(json.dumps(predict.report())):
+    forecast = json.loads(json.dumps(predict.report()))
+    expected = np.array(pins.pop("thresholds"))
+    calculated = np.array(forecast.pop("thresholds"))
+    if (
+        pins != forecast
+        or calculated.shape != expected.shape
+        or not np.allclose(expected, calculated, rtol=0, atol=1e-12)
+    ):
         raise ValueError("forecast changed")
-    expected = np.array(pins["thresholds"])
     limits = collect.read()
     lo, hi = limits.transpose(2, 0, 1)
     if (

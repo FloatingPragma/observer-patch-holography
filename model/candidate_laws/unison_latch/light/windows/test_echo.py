@@ -10,7 +10,10 @@ from . import echo, held
 def test_three_mirrors():
     result = echo.report()
     saved = json.loads(echo.OUT.read_text())
-    assert result.pop("prediction") == pytest.approx(saved.pop("prediction"))
+    prediction, reference = result.pop("prediction"), saved.pop("prediction")
+    for key in ("angles", "totals"):
+        np.testing.assert_allclose(prediction.pop(key), reference.pop(key), atol=1e-12, rtol=0)
+    assert prediction == pytest.approx(reference)
     assert result == saved
     p = echo.proposed(next(held.load())[1][0])
     t = np.array(p["totals"])

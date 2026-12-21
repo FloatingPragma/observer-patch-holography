@@ -26,7 +26,7 @@ def scores():
     return single.report()
 
 
-def test_all_six_are_unmodified_latch_runs(records):
+def test_all_six_are_unmodified_latch_runs(records, latch_archive_replay):
     header = json.loads(gzip.decompress(held.paths("held")[0].read_bytes()))
     assert [key for key, _ in records] == [
         (s, 0, -1, 0) for s in range(202612919, 202612925)

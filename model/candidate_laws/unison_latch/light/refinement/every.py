@@ -4,7 +4,6 @@ from pathlib import Path
 import json
 import numpy as np
 
-from ....chime import ports
 from ....unison_loom import connection
 from . import cone, ordinary
 
@@ -17,10 +16,9 @@ def entrance(data, mask):
     x, z = (lo + hi) / 2, (lo - hi) / 2
     r2 = x * x + z * z
     incoming = z / np.sqrt(r2) * np.sqrt(1 + r2)
-    c = np.zeros((len(mask), 1, 1), complex)
-    c[mask, 0, 0] = np.expm1(1j * (np.sqrt(1 / 3) * (incoming - (-incoming)) / 2))
-    port = data.mesh.port
-    links = np.eye(5) + c * ports.P[port] + c.conj() * ports.Q[port]
+    contrast = np.zeros(len(mask))
+    contrast[mask] = incoming - (-incoming)
+    links = connection.turns(data.mesh.port, contrast)
     return links, np.zeros_like(links)
 
 

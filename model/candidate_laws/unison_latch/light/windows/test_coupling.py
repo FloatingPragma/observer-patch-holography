@@ -6,7 +6,7 @@ from . import coupling
 
 
 @pytest.fixture(scope="module")
-def data():
+def data(latch_archive_replay):
     return coupling.report()
 
 

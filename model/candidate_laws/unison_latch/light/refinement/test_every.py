@@ -21,7 +21,7 @@ def test_receipts_cover_every_close():
         assert len(r["predictions"]) == r["writes"]
 
 
-def test_late_numerics_without_inadmissible_readings():
+def test_late_numerics_without_inadmissible_readings(archive_arithmetic):
     seed, (info, t, _) = next(every.cone.controls("holdout"))
     assert seed == 202612911
     data = every.cone.inputs(info, t)

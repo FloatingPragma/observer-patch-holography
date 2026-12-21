@@ -5,13 +5,14 @@ from math import cosh, sqrt
 import numpy as np
 import pytest
 from ....unison_reply import packet
+from ....unison_relay.echo.test_echo import compare
 from ... import law
 from . import radial as r, score, orders, sky
 
 
-def test_certificate_and_controlled_readings():
+def test_certificate_and_controlled_readings(collect_archive_replay):
     data = score.report()
-    assert data == json.loads(score.OUT.read_text())
+    compare(data, json.loads(score.OUT.read_text()))
     assert (data["cases"], data["writes"], data["receivers"], data["distinct"]) == (
         88,
         440,

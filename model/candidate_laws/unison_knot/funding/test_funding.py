@@ -19,7 +19,9 @@ def test_panel():
     saved = json.loads((acquire.HERE / "read.json").read_text())
     for label in ("primary", "control"):
         assert actual[label]["includes_target"]
-        assert actual.pop(label) == pytest.approx(saved.pop(label), abs=1e-12)
+        result, reference = actual.pop(label), saved.pop(label)
+        np.testing.assert_allclose(result.pop("three_se"), reference.pop("three_se"), atol=1e-12, rtol=0)
+        assert result == pytest.approx(reference, abs=1e-12)
     assert actual == saved
     assert actual["settlements"] == 128
     assert actual["receiver_checks"] == 2560

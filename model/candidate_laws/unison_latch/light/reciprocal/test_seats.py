@@ -16,7 +16,7 @@ def runs():
     return dict(seats.load())
 
 
-def test_input_streams_and_full_digests(runs):
+def test_input_streams_and_full_digests(runs, latch_archive_replay):
     cases = json.loads(gzip.decompress(seats.BOOK.read_bytes()))["cases"]
     assert list(runs) == list(product((0, 1), repeat=4))
     assert sum(len(hand) for _, _, hand in runs.values()) == 96

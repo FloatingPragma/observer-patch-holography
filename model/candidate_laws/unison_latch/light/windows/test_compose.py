@@ -4,13 +4,14 @@ import json
 import numpy as np
 import pytest
 
+from ....unison_relay.echo.test_echo import compare
 from . import compose
 
 
 @pytest.fixture(scope="module")
 def report():
     data = compose.report()
-    assert json.loads(json.dumps(data)) == json.loads(compose.OUT.read_text())
+    compare(json.loads(json.dumps(data)), json.loads(compose.OUT.read_text()))
     return data
 
 

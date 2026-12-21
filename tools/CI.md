@@ -64,9 +64,17 @@ recognizes the original native identities of `connection.py` and `law.py`
 for their exact reviewed revisions after the portable replay adapter and
 optional control inputs were added. The original and reviewed native
 implementations return identical complete settlements for Level 0 seeds
-1990001 and 202612220 and Level 1 seed 6092. All other revisions, files and
-opt-in arithmetic contexts use their actual SHA-256. The stored receipts
+1990001 and 202612220 and Level 1 seed 6092. All other revisions and files
+use their actual SHA-256. The stored receipts
 retain their original source identities and their complete content hashes.
+
+The [Latch replay fixture](../model/candidate_laws/unison_latch/conftest.py)
+also selects the original arithmetic for complete settlements with ordinary
+and controlled draw streams. The [paired threshold replay](../model/candidate_laws/unison_latch/light/reciprocal/conftest.py)
+checks the independently calculated detector rays against their recorded
+values within rounding tolerance and uses the exact recorded preparation
+to reproduce the full receipt. Numeric reports compare floating-point
+values within stated tolerances and keep the discrete comparisons exact.
 
 ## Adding tests
 

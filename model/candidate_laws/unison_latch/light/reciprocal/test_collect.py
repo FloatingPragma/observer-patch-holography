@@ -66,7 +66,7 @@ def columns(tape):
     return left, right
 
 
-def test_full_receipts_and_conditional_thresholds():
+def test_full_receipts_and_conditional_thresholds(collect_archive_replay):
     brackets = collect.read()
     assert brackets.shape == (4, 2, 2)
     np.testing.assert_array_equal(brackets[..., 1] - brackets[..., 0], 2.0**-22)

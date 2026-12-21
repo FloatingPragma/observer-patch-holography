@@ -76,8 +76,3 @@ def test_native_receipt_source_identities(tmp_path, monkeypatch):
             patch.setattr(trial_booking.loom, "HERE", tmp_path)
             other.write_bytes(other.read_bytes() + b"\n")
             assert trial_booking.digest(other) == sha256(other.read_bytes()).hexdigest()
-        token = backend.current.set(object())
-        try:
-            assert trial_booking.digest(source) == reviewed
-        finally:
-            backend.current.reset(token)

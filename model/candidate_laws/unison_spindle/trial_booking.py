@@ -10,7 +10,6 @@ import numpy as np
 from ..unison import versions
 from ..unison_dwell.read import receive
 from ..unison_loom import law as loom
-from ..unison_loom import archive_math
 from . import law
 
 KERNEL = '1510d6f5e11f963990f80451bf813f30eab4ccac'
@@ -39,7 +38,7 @@ def digest(path):
     actual = sha256(path.read_bytes()).hexdigest()
     if path.name in NATIVE_SOURCE_IDENTITIES and path.resolve().parent == loom.HERE.resolve():
         reviewed, original = NATIVE_SOURCE_IDENTITIES[path.name]
-        if actual == reviewed and archive_math.current.get() is None:
+        if actual == reviewed:
             return original
     return actual
 

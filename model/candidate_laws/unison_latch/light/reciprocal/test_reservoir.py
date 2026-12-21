@@ -16,7 +16,7 @@ def runs():
     return dict(r.load())
 
 
-def test_inputs_and_replay(runs):
+def test_inputs_and_replay(runs, latch_archive_replay):
     cases = json.loads(gzip.decompress(r.BOOK.read_bytes()))["cases"]
     positions = (9, 5, 21, 33, 69)
     assert list(runs) == list(product(positions, (0, 1), (0, 1), (0, 1)))
