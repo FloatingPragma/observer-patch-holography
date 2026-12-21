@@ -1,5 +1,8 @@
 # Following a sign through free transfers
 
+The [reunion test](../REUNION.md) compares both local clocks
+on the immediate returns in these same two releases.
+
 ## Test fixed before drawing the records
 
 At L0 put one double at 0 and singles elsewhere. Use blank edges, $Q=19$

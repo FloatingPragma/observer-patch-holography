@@ -17,6 +17,7 @@ from .openwave import (
     binding,
     carried_current,
     central,
+    charge_unit,
     circulation,
     clock_control,
     copy_work,
@@ -40,12 +41,15 @@ from .openwave import (
     outgoing,
     pair_energy,
     phase,
+    polarization,
+    quiet_probe,
     range_test,
     recoil,
     release,
     return_calibration,
     return_clock,
     return_link,
+    return_time,
     rotation,
     sectors,
     self_start,
@@ -53,6 +57,7 @@ from .openwave import (
     split,
     strict,
     ticks,
+    time_reader,
     transport_clock,
     turn_words,
     work_phase,
@@ -102,6 +107,11 @@ def evaluate():
     ranged = range_test.verify(potential["work_potential"])
     phase_work = work_phase.verify()
     circuit = loop.verify()
+    signals = charge_unit.verify()
+    angles = polarization.verify()["signs"]
+    neutral = quiet_probe.verify()["cases"]
+    times = return_time.verify()["panels"]
+    inferred = time_reader.verify()["panels"]
     response = central.verify()
     witnesses = listeners.verify()["both_ready"]
     lengths = separation_work.verify()["affine_clock_work"]
@@ -145,6 +155,47 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "time_reader": dict(
+            status="pass",
+            detail=(
+                f"Return deadlines recover {inferred[0]['early_rank']} components including normalization. "
+                f"They predict work tag zero at 15 with probability {inferred[0]['work_direct'][0]:.6f} "
+                "in a separate cancellation test."
+            ),
+            source="model/candidate_laws/duet/openwave/TIME_READER.md",
+        ),
+        "return_time": dict(
+            status="pass",
+            detail=(
+                f"Observer 0 expects {times[0]['T']['0']['mean']:.5f} ticks for a double and "
+                f"{times[1]['T']['0']['mean']:.5f} for a vacancy. Observer 6 has one geometric law."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_TIME.md",
+        ),
+        "quiet_probe": dict(
+            status="pass",
+            detail=(
+                f"At 2 the payment probability changes by {neutral[0]['difference']['9']:.8f}. "
+                "The same comparison through 8 gives zero change."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+        ),
+        "charge_unit": dict(
+            status="pass",
+            detail=(
+                f"Work fixes an integer in {len(signals['matched'])} comparisons. A mean of one half "
+                "from whole passages requires a work excess of at least one quarter."
+            ),
+            source="model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+        ),
+        "polarization": dict(
+            status="pass",
+            detail=(
+                f"Two axes {angles[0]['axes_angle']:.6f} radians apart are inferred from motion "
+                "of a third sign after cancellation."
+            ),
+            source="model/candidate_laws/duet/openwave/POLARIZATION.md",
+        ),
         "loop": dict(
             status="pass",
             detail=(

@@ -21,6 +21,15 @@ to two separate circuits. The second clock reads the difference.
 The work remaining in a closed, stable trail is either zero or ten.
 With every price and squared edge reading matched, reversing a
 [stable circuit](RING_GATE.md) changes the next permitted exit.
+A [stationary single](QUIET_PROBE.md) can detect the difference
+before the sign moves.
+
+**The sender can read the travelling phase by timing the return.**
+[Two clocks](RETURN_TIME.md) give different distributions for the
+same trip. [Four launch settings](TIME_READER.md) let the sender
+predict a separate work reading from return times alone.
+On the [archived trips between 5 and 19](REUNION.md), even
+separate clock rates for the two homes fail a flat return test.
 
 **One payment predicts a phase on the single going the other way.**
 On the [recurring pair](RETURN_LINK.md), observers can repeat this
@@ -44,6 +53,9 @@ second sign. Averaging six matched source routes gives a
 [potential](DIPOLE.md) predicted by a separate reserve pulse.
 The same signal survives cancellation. A sign placed at the final
 address from the start gives zero contrast on the comparable edges.
+Two payments can [distinguish a mean half](CHARGE_UNIT.md) from a
+fixed half. After cancellation, [the motion of a third sign](POLARIZATION.md)
+can reveal the polarization of the sign that disappeared.
 
 [OW-04](row_04/README.md) also covers a balanced pair at low reserve
 and a distinct pulse of reserve. In [OW-08](ENCOUNTER.md), two signs
