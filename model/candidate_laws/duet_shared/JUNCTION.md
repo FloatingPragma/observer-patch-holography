@@ -400,14 +400,15 @@ joint comparison or singular value decomposition. The
 include redaction, ties, likelihood bounds and corruption.
 
 Run at the OPH root with one BLAS thread, Python 3.12 and
-NumPy 2.3.5. Use a new directory containing the plans
-PLAN.md, NATIVE.md and REPEAT.md from the replay archive.
-These three text files supply provenance hashes only. For
-a new experiment write the designs above in those files
-before drawing, retaining the new hashes. Source bytes and
-library versions can change the manifests.
+NumPy 2.3.5. The three plan files supply provenance hashes
+only. For a fresh experiment the first command copies the
+designs on this page into a new directory. Its hashes will
+differ from those of the original plans written before each
+panel. Source bytes and library versions can also change the
+manifests.
 
 ~~~sh
+python -c "from pathlib import Path; p=Path('trial'); p.mkdir(); src=Path('model/candidate_laws/duet_shared/JUNCTION.md').read_bytes(); [(p/n).write_bytes(src) for n in ('PLAN.md','NATIVE.md','REPEAT.md')]"
 python -m model.candidate_laws.duet_shared.fork_trial trial calibration
 python -m model.candidate_laws.duet_shared.fork_clock trial
 python -m model.candidate_laws.duet_shared.fork_trial trial held

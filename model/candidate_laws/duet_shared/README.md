@@ -19,6 +19,26 @@ give a different prediction. The final law remains open.
 [Work measured by a signed probe](JUNCTION.md) ·
 [Which way the halves meet](RIM.md)
 
+## What survives a change of instrument?
+
+The [Duet work experiment](../duet/quantum/WORK_CLOCK.md)
+compares the two holders before and after a hand changes homes.
+Here the apparatus asks what can be learned when the individual
+clock rates coincide, the path is unknown or the detector changes.
+The [free return calculation](../duet/quantum/RETURNS.md)
+explains why the choice of stopping event matters.
+
+| Question | Comparison | Limit |
+| --- | --- | --- |
+| Does readiness determine a transfer? | [Change only the shared draw](TRIALS.md) and test flights with the individual rates held fixed. | Joint answers distinguish the laws. A traveller can accumulate arbitrarily many marks between two home ticks. |
+| Can the clocks locate work? | [Withhold five homes](FACE.md) or [reverse the source](JUNCTION.md). | The signed prices explain a change of direction. A point prediction fails on changing the hands. |
+| Which geometry predicts the destination? | [Change the launch depth](RIM.md) and compare the receiver with two clocks on the same journey. | Even at the same midpoint and with the same radial clock statistics, the receiving probabilities can differ. |
+
+These are finite tests on the complete twenty homes. The end
+of a booked preparation and the publication of local reports
+are supplied where specified. No identification of proper time,
+stress or particle mass follows from a reserve reading.
+
 ## 1 · What changes at a contact
 
 Keep Duet's [local rules](../duet/SPEC.md) for all offers, payment,

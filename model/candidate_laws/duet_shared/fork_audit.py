@@ -71,6 +71,38 @@ def apply_load(model, event, row, hands, rng):
     return out
 
 
+def check_event(model, hands, rng, shared, op, row):
+    kind, index, choice, homes, before, after, bits, action = row
+    assert (kind, index, choice) == (op.kind, op.index, op.choice)
+    assert tuple(homes) == model.actors(op)
+    old = model.snapshot(op)
+    assert before == [old[k] for k in ("load", "reserve2", "electric")]
+    draw = rng.random() if shared else None
+    answers = []
+    allowed = True
+    for h in homes:
+        extra = int(model.reserve2[h]) - 6
+        yes = bool(draw < exp(-extra / 32)) if shared else None
+        rates, tick, wait = instrument(0 if shared else extra)
+        v = hands[h]
+        ready = rng.random() < (abs(v) ** 2 @ rates) and yes is not False
+        if yes is not False:
+            hands[h] = unit(v * (tick if ready else wait))
+        allowed = allowed and ready
+        answers.append(["readiness", h, "ready" if ready else "wait", yes])
+    if allowed:
+        rec = model.apply(op)
+        assert action == rec["outcome"]
+        if kind == "load" and action != "insufficient_reserve":
+            answers += apply_load(model, op, rec, hands, rng)
+    else:
+        assert action == "waiting"
+    new = model.snapshot(op)
+    assert after == [new[k] for k in ("load", "reserve2", "electric")]
+    assert answers == bits, (op, answers, bits)
+    return old, new
+
+
 def check(info, rows):
     route = tuple(info["route"])
     assert route == fork_trial.routes()[info["code"]]
@@ -91,7 +123,7 @@ def check(info, rows):
     rng = np.random.default_rng([seed, 0])
     plan = iter(fork_trial.booking(route, info["sign"], info["source"]))
     booked = next(plan)
-    for n, (kind, index, choice, homes, before, after, bits, action) in enumerate(rows):
+    for n, row in enumerate(rows):
         if n < info["booked"]:
             op = booked
         else:
@@ -105,35 +137,10 @@ def check(info, rows):
                 int(rng.integers(12 if q == "face" else 30)),
                 int(rng.integers(5 if q == "face" else 2)),
             )
-        assert (kind, index, choice) == (op.kind, op.index, op.choice)
-        assert tuple(homes) == model.actors(op)
-        old = model.snapshot(op)
-        assert before == [old[k] for k in ("load", "reserve2", "electric")]
-        draw = rng.random() if shared else None
-        answers = []
-        allowed = True
-        for h in homes:
-            extra = int(model.reserve2[h]) - 6
-            yes = bool(draw < exp(-extra / 32)) if shared else None
-            rates, tick, wait = instrument(0 if shared else extra)
-            v = hands[h]
-            ready = rng.random() < (abs(v) ** 2 @ rates) and yes is not False
-            if yes is not False:
-                hands[h] = unit(v * (tick if ready else wait))
-            allowed = allowed and ready
-            answers.append(["readiness", h, "ready" if ready else "wait", yes])
-        if allowed:
-            rec = model.apply(op)
-            assert action == rec["outcome"]
-            if kind == "load" and action != "insufficient_reserve":
-                answers += apply_load(model, op, rec, hands, rng)
-            if n < info["booked"]:
-                booked = next(plan, None)
-        else:
-            assert action == "waiting"
-        new = model.snapshot(op)
-        assert after == [new[k] for k in ("load", "reserve2", "electric")]
-        assert answers == bits, (seed, n, answers, bits)
+        old, new = check_event(model, hands, rng, shared, op, row)
+        action = row[-1]
+        if n < info["booked"] and action != "waiting":
+            booked = next(plan, None)
         stopped = n >= info["booked"] and (
             new["load"] != old["load"] or action == "released"
         )

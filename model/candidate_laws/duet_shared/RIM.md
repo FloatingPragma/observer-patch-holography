@@ -18,6 +18,13 @@ leaves motion coupled to that axis open.
 [Angular calculation](rim_field.py) · [Integer bounds](rim_bounds.py) ·
 [Clocks](rim_time.py) · [Replay](rim_replay.py)
 
+**With the usual instruments and no booked contacts**, the
+mean alignment at the first reunion is below .624 in Duet and
+.629 in Duet Shared for every adjacent source. Both round
+charts require more than .636 for this scalar transport and
+bearing calibration. [The free comparison](#removing-the-bookings)
+uses the native cancellation bound from Duet.
+
 ## 1 · Which question can be asked without a shared clock?
 
 After a strict repair, two homes each hold one extra half.
@@ -420,3 +427,404 @@ for zero in either panel. These windows change the question
 and the stopping rule as well as the apparatus. This checks
 the need for a stop that does not select the clock label.
 It does not isolate a hand effect.
+
+## Removing the bookings
+
+The [first receipt calculation](../duet/openwave/FIRST_LIGHT.md)
+starts with a double and vacancy on adjacent homes. Keep the
+same prices of three, otherwise single loads and blank edges.
+Use **every** lottery offer, including those before cancellation.
+Let the participants read the source pair at strict repair and
+the receiver at the first reunion. No departure deadline, phase
+tag or successful path is selected. [The bound](rim_native.py)
+uses the rate enclosures and contact symmetries from that
+calculation. [The releases](rim_release.py) use the default
+opening hands everywhere.
+
+### 1 · What is independent of the hands?
+
+At the reserve floor the signs cannot move into the singles.
+No reserve can move either. Only the mutual load comparison
+can repair the pair. It has a uniformly positive chance at
+each offer, so cancellation occurs almost surely. It leaves
+two extra halves on the source pair, one written edge, all
+loads single and all faces stable. Thereafter the only
+changes of position are payments. The same positive lower
+bound argument as before gives eventual reunion.
+
+Duet's usual receiving measurement of the two singles
+leaves product hands. Subsequent quiet turns and filters
+are local. For each home write $s_i$ for its current mean
+of $\exp((g-\gamma)/16)$ over the hand scores, where
+$\gamma=(3+\sqrt5)/2$. Thus
+$\exp(-\gamma/16)\le s_i\le1$. Condition on the past, before
+drawing the next address. The same factor applies whichever
+neighbour is chosen. In units of $1/600$ per offer the rate
+of a directed payment $i\to j$ is
+
+$$
+p q\, s_i s_j
+\begin{cases}
+\exp(-1/32) & \text{closing in Duet},\\
+1 & \text{otherwise}.
+\end{cases}
+$$
+
+For the shared draw, one holder and two holders have the
+same joint admission rate. This calculation applies at
+distinct placements through the closing move. It allows
+the factors to depend on the complete past and to change
+even when the placement is unchanged.
+
+### 2a · A bound uniform over those factors
+
+Put $V(h)$ equal to an upper enclosure of the observed
+cosine at each possible receiver. Seek one number $V(x)$
+per distinct placement satisfying
+
+$$
+\sum_{i\to j} a_{ij}(x) [V(x_{ij})-V(x)]\le0,
+$$
+
+where $x_{ij}$ is the next placement or the terminal address.
+Sum this drift inequality to reunion or a finite cut.
+Boundedness and almost sure reunion then give $X\le V(x_0)$
+at the source pair $x_0$. Reverse both inequalities for a
+lower bound.
+
+For fixed $V$ the expression is affine separately in each
+$s_i$. At most eight homes appear, so testing at most 256
+corners per placement covers every history. The calculation
+uses a sparse solve to **propose** $V$, then checks all 190
+placements at every corner using integers. It rounds $V$ in
+units of $10^{-9}$ and takes the adverse end of each directed
+rate interval in units of $10^{-10}$. Relabelling the contact
+graph maps every oriented source edge to 0–1. No symmetry of
+the port phases or of the prepared hands is needed for the
+corner bound.
+
+| Bounds used | Upper bound on $X$ |
+| --- | ---: |
+| Allow unrelated rate factors on each direction in Duet | .712458 |
+| One factor per home in Duet | .623440 |
+| One factor per home in Duet Shared | .628493 |
+
+This distinction matters. The first bound alone would
+leave the centred chart open. Even for a fixed choice of
+angular calibration the corners need not be attainable.
+
+For the upper opening $e_4$ of the first receipt experiment,
+Duet's two phase-4 answers have joint probability at least
+.87. On that branch all hands stay upper. Otherwise only
+the source homes may leave the upper block. Use the adverse
+directed rates separately on each branch and combine the
+nested bounds with weights .87 and .13. This gives
+
+$$
+.46271<X<.48278,\qquad .32246<Y<.34075 .
+$$
+
+Thus even with the native detector this opening violates
+$Y\le X^{\sqrt3}$. The stronger two-moment statement here
+requires the specified upper opening. The uniform first
+moment bound above also covers the usual opening.
+
+### 2b · The comparison with a round ball
+
+At the adjacent midpoint, $r^2=(3+\sqrt5)/6$ and
+$r\sqrt{1-r^2}=1/3$. The smallest normalized first
+moment on $0\le K\le1$ occurs at one. Use the closed
+form above with $\arcsin r=\pi/2-\arctan w$ and
+$w=\sqrt{1-r^2}/r<.382$. Substituting
+$\arctan w\le w-w^3/3+w^5/5$, $\pi>3.14$ and
+$r^2<.87268$ gives $X>.636$. The gap is a prediction
+for an observer comparing **receiver addresses**, with
+no clock convention. A different bearing detector or
+transport with an internal direction remains possible.
+
+### Free launches with the default opening
+
+Use ten independent trials in each sense of all thirty
+source edges for each law. The [reader](rim_free_read.py)
+checks the signed preparation, all waits and answers, the
+strict cancellation and the closing receipt. In 1,200 runs
+the laws made 2,967,239 comparisons. The cap of 150,000 per
+release would abort the run. No trial reached it.
+
+| Law | Releases | $X$ and standard error | Upper end of interval |
+| --- | ---: | ---: | ---: |
+| Duet | 600 | .45542 ± .02392 | .57628 |
+| Duet Shared | 600 | .47622 ± .02407 | .59708 |
+
+Use the two-sided Hoeffding radius
+$\sqrt{2\log(2/.025)/600}=.12086$ separately on each law.
+Both intervals miss .636. The test concerns the mean over
+the two senses of all edges. The integer calculation above
+applies to each edge separately. The samples alone would
+not resolve a gap as small as .636 minus .629.
+
+### Does the clock comparison survive changing hands?
+
+After reading these bearings we tested the clocks on the
+same releases. There is a distinction between the agreement
+of averages and the full distributional forecast above.
+
+At any offer let $r_i$ be the current probability of a ready
+answer at holder $i$ if asked. Before drawing the next
+address, the probabilities of a designated load and face
+mark at this home are $.65(3/30)r_i/2$ and $.25(3/12)r_i/5$.
+They have ratio $13:5$ whatever the hand. Before cancellation
+both probabilities vanish because there are no holders.
+There is at most one designated mark in a question. Thus
+$D=L-13F/5$ has conditional mean increment zero. The
+conditional second moment of its increment is $13/5$ times
+the probability of a mark. At first reunion this gives
+
+$$
+E[D]=0,\qquad E[D^2]=(13/5) E[L+F].
+$$
+
+For a finite cut, sum the conditional identities. Cross
+terms vanish. The positive chance of closing in boundedly
+many offers gives a geometric tail on each law, so the first
+two moments pass to the limit. The calculation works even
+when a ready answer changes later rates. It does not justify
+conditioning on the final total when those rates can change.
+
+For a proposed load fraction $a$ on every mark, use
+
+$$
+R(a)=\frac{\int_0^1 u^L(1-u)^F\,du}{a^L(1-a)^F}.
+$$
+
+With $u$ fixed the next multiplier is one without a mark,
+$u/a$ on load and $(1-u)/(1-a)$ on face. Its conditional
+mean is one. Mixing preserves this property, and stopping
+leaves expectation at most one by nonnegativity. Accumulate
+counts across releases for each law separately. Test $13/18$
+and the control $1/2$ at .05/4 by comparing $\log R$ to
+$\log 80$. This is an additional check chosen after the
+angular experiment.
+
+| Law | $L,F$ | Mean $D$ | Mean $D^2-2.6(L+F)$ | $\log R(13/18)$ | $\log R(1/2)$ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Duet | 90,538 and 34,502 | 1.39 ± .90 | −52.32 ± 41.61 | −4.69 | 13,008.56 |
+| Duet Shared | 76,776 and 29,411 | .51 ± .97 | 101.23 ± 69.89 | −5.50 | 10,939.54 |
+
+Only equal designation rates fail this check. Standard errors
+in the two middle columns describe variation across entire runs.
+Neither counter supplies an independent time unit. For instance,
+changing the offer mixture would change the ratio while leaving
+the same operator for each ready answer.
+
+## Which predictions survived the deeper launches?
+
+Use all 6,144 additional launches. After booking, the laws
+made 19,242,443 comparisons up to the first reunion. The
+readings below omit the simulator's proposal counts. Observer
+13 compares only the launch and closing reports and the
+holders' two totals. We fixed the two angular moments, contact
+prediction, two round predictions and dipole contrasts locally
+before collection. We added the other checks while collecting
+the deeper launches, before reading their outcomes. These
+are separate comparisons. The plans have no external timestamp.
+
+### 2a · Where will the payment arrive?
+
+| Law and $d$ | Releases | $X$ | $Y$ | Two error bounds |
+| --- | ---: | ---: | ---: | ---: |
+| Duet 2 | 3,072 | .26901 ± .01055 | .12079 ± .00838 | .06621 and .04966 |
+| Duet 3 | 1,536 | .13171 ± .01500 | .04416 ± .01174 | .09364 and .07023 |
+| Duet Shared 2 | 1,536 | .25476 ± .01497 | .11350 ± .01165 | .09364 and .07023 |
+
+The last column uses the ranges 2 and 1.5 times
+$\sqrt{\log(2/\delta)/(2n)}$ with $\delta=.05/21$.
+The 21 comparisons are the two moments in three groups
+under three predictions, plus three one-sided contrasts.
+The displayed ± values use one standard error over releases.
+They describe sampling spread and do not set the decision.
+
+All six predictions from the contacts fall within the bounds.
+The raw chart misses all six. The centred chart misses five.
+Its second moment at three is .08311, still compatible with
+the sample. At two the two charts predict .51220 and .23010
+for $Y$, and at three the raw chart predicts .21214.
+
+### 2b · Could one change the calibration?
+
+Let $t$ be the centred ratio $X_d/X_1$ predicted at each
+depth. Under either chart with constant positive gain the
+mean contrast $X_d-tX_1$ must be nonnegative. Use the
+one-sided bound $\sqrt{2(1/n_d+t^2/n_1)\log(1/\delta)}$.
+The first and third rows reject that prediction. The
+middle row leaves it open under this bound.
+
+| Law and $d$ | $t$ | Contrast | Bound | Additional log product |
+| --- | ---: | ---: | ---: | ---: |
+| Duet 2 | .72593 | −.08215 ± .01295 | .07750 | 18.81 |
+| Duet 3 | .43226 | −.07739 ± .01566 | .09274 | 11.65 |
+| Duet Shared 2 | .72593 | −.11094 ± .01670 | .09969 | 21.67 |
+
+The last column is a separate test. Pair each deeper launch
+with the next one or two adjacent launches in manifest order,
+ring first. Let $w$ be $t$ times their average cosine minus
+the deeper cosine. Average the five products of $1+\lambda w$
+over these disjoint groups for $\lambda=.05,.10,.15,.20,.25$.
+The factors are positive. Independence and the arithmetic
+mean bound on a geometric mean give expected product at most
+one under the contrast hypothesis, even if individual means
+vary across the preparation. All three log values exceed
+$\log 60$ at .05/3.
+
+The further fourth moment test is **unresolved** in these
+samples. At two we read −.00826 ± .00524 on Duet and
+−.02180 ± .00734 on Duet Shared. Multiply $1+.15 P_4(x)$
+on adjacent runs and $1-.15 P_4(x)$ at two. A fixed gain on
+isotropic angular diffusion requires that at least one of the
+two products have expectation at most one. The smaller logs
+are .90 and 3.59. Neither clears $\log 40$ at .025 per law.
+This illustrates the distinction between the signs proved
+for the finite law and the precision of the observed counts.
+
+### 2a · Testing the clocks on the same releases
+
+| Law and $d$ | Mean $L$ | Mean $F$ | Predicted means | Binomial probability |
+| --- | ---: | ---: | ---: | ---: |
+| Duet 1 | 133.33 ± 3.46 | 51.13 ± 1.33 | 130.50 and 50.19 | .322 |
+| Duet 2 | 183.69 ± 3.62 | 70.65 ± 1.40 | 183.76 and 70.68 | .999 |
+| Duet 3 | 220.09 ± 5.30 | 84.67 ± 2.06 | 217.04 and 83.48 | .934 |
+| Duet Shared 1 | 121.08 ± 3.26 | 46.77 ± 1.26 | 126.48 and 48.65 | .155 |
+| Duet Shared 2 | 183.89 ± 5.02 | 70.61 ± 1.93 | 179.74 and 69.13 | .644 |
+
+The last column tests the conditional label probability
+$13/18$ at .01 per panel, two-sided. The counts come from
+the upper opening. For each of these five panels and both
+clocks also test the discount at $t=.2$ times one, the
+cosine and the second polynomial. Use the same two-sided
+Hoeffding bound with ranges 1, 2 and 1.5 at .05/30.
+None of the thirty errors exceeds its bound.
+
+For example, Duet at three predicts .11508 for the
+discounted cosine. The two readings are .10631 ± .00836
+and .10651 ± .00837. Using the load discount per face
+mark would give .13214. The simultaneous bound .09609
+leaves this control open on that comparison alone.
+
+### Forecasting a second detector
+
+We retained the launch, receiver and load counts to predict
+the fraction of releases in each of ten groups. Use $x>0$
+or $x\le0$ and face counts of zero, 1–4, 5–16, 17–64
+or at least 65. For each release spread its weight over
+the five counts using the binomial probabilities with $L$
+trials and probability $5/13$. The control uses $L$ as
+the count. The [calculation](rim_thin.py) saved both
+forecasts before scoring the face totals. The original
+records contain both counts. This split checks the reader
+and its distributional prediction on the same releases.
+
+| Law and $d$ | Largest error | Largest paired standard error | Bound | Largest control error |
+| --- | ---: | ---: | ---: | ---: |
+| Duet 2 | .00381 | .00416 | .06795 | .12663 |
+| Duet 3 | .01375 | .00496 | .09609 | .17513 |
+| Duet Shared 2 | .00756 | .00609 | .09609 | .13737 |
+
+Each actual indicator minus its forecast lies between
+−1 and 1. Use $\sqrt{2\log(60/.05)/n}$ for the thirty
+two-sided comparisons. Even counting the thirty control
+comparisons in the same family raises the bounds only to
+.07119 and .10067. Every panel distinguishes the control.
+We did not assume independent clocks on the same run.
+
+### 2b · Time and radius
+
+The Duet ratio of the two inward increments is .723 on
+load and .718 on face. For each proposed ratio $b$ compare
+$(N_3-N_2)-b(N_2-N_1)$ using panel means.
+
+| Prediction | Load contrast | Face contrast |
+| --- | ---: | ---: |
+| Payment, .625 | 4.92 ± 8.21 | 1.82 ± 3.17 |
+| Raw, 1.24312 | −26.21 ± 10.61 | −10.25 ± 4.09 |
+| Centred, .90704 | −9.29 ± 9.25 | −3.69 ± 3.57 |
+
+The errors use the variances of the three independent
+release means with coefficients $b,-(1+b),1$. These are
+secondary estimates, with no bound on a single count.
+Both clocks use the same path. Their agreement alone
+cannot distinguish the centred time prediction from the
+payment model at this precision.
+
+The [single listener test](../duet/openwave/RELAY_DEPTH.md)
+also distinguishes a change in the number of releases from
+a change of rate by keeping more than a mean. Here, the
+pair of addresses predicts a receiver even when a midpoint
+and two radial clocks do not. To claim a shared metric we
+would need independent ranges and a transverse signal at
+matched events that distinguish this description from the
+two addresses and their payments. Neither a source of
+curvature nor a particle mass is measured by this test.
+
+## Reproduce the comparison
+
+The [compact reports](rim_pages.json.gz) hold 13,488 records.
+Each gives the law, two launch homes, receiver and two counts.
+The four panels in order are ring, face, deeper and free.
+Use the [reader](rim_report.py) to recalculate the tables and
+the [tests](test_rim_report.py) to check the original digest
+and decisions. Use the other commands for the integer bounds.
+
+```sh
+python -m model.candidate_laws.duet_shared.rim_report
+python -m model.candidate_laws.duet_shared.rim_native
+python -m pytest -q model/candidate_laws/duet_shared
+```
+
+We used the Python executables of Duet and experimental Duet
+Shared. Duet's `candidate.py` is unchanged from `e07252c9a`
+through `9d6d7f1cf`. The unbooked study uses the bounds
+from `4193f1930`. These are fresh Level 0 experiments.
+No Spindle, Loom or Collider archive supplies the readings.
+We used NumPy 2.3.5, Python 3.13 for generation and 3.12
+for the Linux checks, with one BLAS thread.
+
+From the repository root, choose a new directory in place
+of `trial`. The preparation command copies only the adjacent
+panels and uses this description for the new plan files.
+For the original adjacent experiments see [the face study](FACE.md).
+The two producers below call the full law for every opportunity,
+including refusals.
+
+```sh
+python -m model.candidate_laws.duet_shared.rim_report --prepare trial
+python -m model.candidate_laws.duet_shared.rim_trial trial
+python -m model.candidate_laws.duet_shared.rim_read trial
+python -m model.candidate_laws.duet_shared.rim_thin trial seal
+python -m model.candidate_laws.duet_shared.rim_thin trial score
+python -m model.candidate_laws.duet_shared.rim_replay trial
+python -m model.candidate_laws.duet_shared.rim_score trial
+python -m model.candidate_laws.duet_shared.rim_time trial
+python -m model.candidate_laws.duet_shared.rim_release trial
+python -m model.candidate_laws.duet_shared.rim_free_read trial
+python -m model.candidate_laws.duet_shared.rim_report --compare trial
+```
+
+The [booked replay](rim_replay.py) checks all 14,760 booked
+and 19,242,443 later comparisons. It uses the layout and port
+turns from Duet, reconstructs the route by contact distances
+and recalculates each outcome in the upper sector. The
+[free replay](rim_free_read.py) checks all 2,967,239 comparisons
+by a second hand calculation sharing Duet's ledger, turns and
+measurement bases. Both check each packet against its manifest.
+The compact reports omit the raw packets. A fresh replay can
+compare the reports even when the new plan files change the
+manifest hashes.
+
+| Original record | SHA-256 |
+| --- | --- |
+| Ring manifest | `a9c7f37838e0915b6012ebd351295a3eb27f31d0a81bc8736e5494337e821fa3` |
+| Face manifest | `03f36d6c96253ba001292847a07c9adadd042692d92fef09064a5178579021e8` |
+| Deeper manifest | `fac2e45e6f36a3ca9c503f67db354ad20ddc72fd34b84aa213bc65f82b37ccfa` |
+| Free manifest | `064acb6e7396065aacdf50ea5ed902410666cbb6d12faf6f3da43cddebcfdc98` |
+| Face count forecast | `dc03580f12d9827f25441c1ff536bfefbd027423648501a6ea90254f62c5ec1d` |
+| Uncompressed reports | `f663d04802e5e69fc2aec6d44a6c52ce37de654d509f0bfb0047883c8e13073b` |
