@@ -301,6 +301,10 @@
   "refund_probe": {
    "title": "Recovering work from a third observer",
    "why": "Resolve two matchings with equal withdrawals and equal pentagon totals. Predict the costs of fully funded crossings."
+  },
+  "locator": {
+   "title": "Locating a sign after free motion",
+   "why": "Recover position, sign and stabilized edge readings with third-party payments. Test a blank and opposing erased trails."
   }
  },
  "groups": [
@@ -628,6 +632,7 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/SPLIT.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
@@ -643,11 +648,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "Two payments force a whole trail reading given equal sharing and the reserve lattice. A mean half has a different writing cost from a fixed half. Electric identity and the impossibility of separated electric halves remain open.",
+     "note": "After any free delay a payment test locates one sign. With its opening contribution restored, every region reads zero or a whole sign. This excludes two separated halves for that reading. Electric identity and a general exclusion for electric charge remain open.",
      "row_review": {
-      "reading": "Two payments force a whole trail reading given equal sharing and the reserve lattice. A mean half has a different writing cost from a fixed half.",
-      "limit": "Electric identity and the impossibility of separated electric halves remain open.",
-      "source": "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "reading": "After any free delay a payment test locates one sign. With its opening contribution restored, every region reads zero or a whole sign. This excludes two separated halves for that reading.",
+      "limit": "Electric identity and a general exclusion for electric charge remain open.",
+      "source": "model/candidate_laws/duet/openwave/LOCATOR.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -750,6 +755,7 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/row_04/SURVIVOR.md",
       "model/candidate_laws/duet/openwave/row_04/CONFINED.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
@@ -1187,6 +1193,7 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+      "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
