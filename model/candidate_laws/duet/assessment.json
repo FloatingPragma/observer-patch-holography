@@ -849,6 +849,18 @@
   "first_mark_direction": {
    "title": "A delay bound on the return",
    "why": "Does the matching rate vanish before a positive local deadline, and what changes if the sender reads only the time?"
+  },
+  "locate_clock": {
+   "title": "A clock at an unknown home",
+   "why": "Can a sender locate one stationary triplet from three probabilities and predict the return times on the same contacts?"
+  },
+  "ordered_reversal": {
+   "title": "Direction on balanced links",
+   "why": "Does moving the triplet reverse an ordered pair of port readings while every stationary payment current remains zero?"
+  },
+  "clock_memory": {
+   "title": "Memory on one sender list",
+   "why": "Do first returns in ready ticks and questions agree with independent gates calibrated by one answer?"
   }
  },
  "groups": [
@@ -1445,7 +1457,9 @@
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/flight/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
-      "model/candidate_laws/duet/openwave/radar/CONE.md"
+      "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "model/candidate_laws/duet/openwave/radar/LOCATE.md",
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1482,16 +1496,18 @@
       "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
       "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
       "model/candidate_laws/duet/openwave/frames/README.md",
-      "model/candidate_laws/duet/openwave/frames/AXES.md"
+      "model/candidate_laws/duet/openwave/frames/AXES.md",
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters. Local turns and admission explain the contrast. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
+     "note": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters. On a separate one-spare test, moving a stationary triplet reverses the difference between two ordered return probabilities at zero stationary current. Local turns and admission explain the contrast. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
      "row_review": {
-      "reading": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters.",
+      "reading": "A third sign reveals two polarization axes. Opposite circuits with matched bills change a listener’s clock. At zero net winding the order still matters. On a separate one-spare test, moving a stationary triplet reverses the difference between two ordered return probabilities at zero stationary current.",
       "limit": "Local turns and admission explain the contrast. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
-      "source": "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
+      "source": "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2065,7 +2081,9 @@
       "model/candidate_laws/duet/openwave/flight/COMPASS.md",
       "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
       "model/candidate_laws/duet/openwave/radar/CONE.md",
-      "model/candidate_laws/duet/openwave/radar/PORT.md"
+      "model/candidate_laws/duet/openwave/radar/PORT.md",
+      "model/candidate_laws/duet/openwave/radar/LOCATE.md",
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2254,16 +2272,19 @@
       "model/candidate_laws/duet/openwave/radar/RACE.md",
       "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
       "model/candidate_laws/duet/openwave/radar/CONE.md",
-      "model/candidate_laws/duet/openwave/radar/PORT.md"
+      "model/candidate_laws/duet/openwave/radar/PORT.md",
+      "model/candidate_laws/duet/openwave/radar/LOCATE.md",
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
+      "model/candidate_laws/duet/openwave/radar/THERMAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. On the 512 one-spare returns, a turn two contacts away changes the odds of return through a specified neighbour. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+     "note": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. On the 512 one-spare returns, a turn two contacts away changes the odds of return through a specified neighbour.",
+      "reading": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports.",
       "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2369,7 +2390,9 @@
       "model/candidate_laws/duet/openwave/flight/RACE.md",
       "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
       "model/candidate_laws/duet/openwave/radar/CONE.md",
-      "model/candidate_laws/duet/openwave/radar/PORT.md"
+      "model/candidate_laws/duet/openwave/radar/PORT.md",
+      "model/candidate_laws/duet/openwave/radar/LOCATE.md",
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"

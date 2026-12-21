@@ -4,7 +4,7 @@
 def checks():
     from . import bridge, forced, paired, phase, response, visits, volume, width
     from . import echo_phase, power, race
-    from . import cone, endpoint
+    from . import cone, endpoint, reciprocal
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -21,6 +21,8 @@ def checks():
     echo = echo_phase.verify()
     clocks = endpoint.verify()
     returns = cone.verify(clocks, proof["neighbours"])
+    remote = reciprocal.verify()
+    location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
     assert observed["far"]["visited"] == 157
@@ -55,6 +57,18 @@ def checks():
         )
 
     return {
+        "locate_clock": checked(
+            "LOCATE",
+            f"Three same-port probabilities at 0 distinguish {len(location['templates'])} locations even with an error of 0.000029 each. An independent gate predicts the mean times by launch port to within {location['clock_error']:.6f} ticks.",
+        ),
+        "ordered_reversal": checked(
+            "REVERSAL",
+            "With the lower clock at 2 the conditional probability for 1 then 4 differs from the reverse by −1.682 × 10⁻¹¹. Moving it to 15 reverses the difference. Every link still has zero stationary current.",
+        ),
+        "clock_memory": checked(
+            "THERMAL",
+            "Two counts at 0 and the ordered return probabilities violate the independent gate identity at four separations. For a clock at 2 the residual on a return through 1 after launch through 1 is −3.189 × 10⁻⁸ ticks.",
+        ),
         "forced_contacts": checked(
             "FORCED",
             f"With at most three neighbours, {b['witness_count']} reports from the first {proof['first_full_closure']} returns to 5 force the map. It predicts {b['angular_pairs']} angular cosines in the pulse chart and {b['matched_bills']} mean signed bills on six prescribed routes. A single writing gives 1 against 19/30.",
