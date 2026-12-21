@@ -60,6 +60,7 @@ from .openwave import (
     face_clocks,
     face_signal,
     free_signal,
+    energy_clock,
     quiet_partner,
     impulse,
     writer,
@@ -1819,10 +1820,11 @@ def evaluate():
             source="model/candidate_laws/duet/openwave/FIELD.md",
         ),
     }
-    added = free_signal.checks()
-    if checks.keys() & added.keys():
-        ev.fail("duplicate Duet evidence key")
-    checks.update(added)
+    for suite in (free_signal, energy_clock):
+        added = suite.checks()
+        if checks.keys() & added.keys():
+            ev.fail("duplicate Duet evidence key")
+        checks.update(added)
     if checks["parameters"]["status"] != "pass":
         ev.fail(checks["parameters"]["detail"])
     checks["parameters"]["scorecard_summary"] = (

@@ -1,5 +1,12 @@
 # Does the clock response establish gravity?
 
+**A stored unit can move while every later passive clock law stays
+the same.** [Two crossing bills](energy_clock/WEIGH.md) recover the
+unit. [A paid return](energy_clock/ECHO.md) changes when the spare
+reserve moves instead. The [boundary comparison](energy_clock/RIM.md)
+constrains pressure explanations and [two nested readings](energy_clock/NESTED.md)
+test whether one positive energy calibration accounts for local entropy.
+
 The [two-face calculation](../geometry/SOURCE.md) tests a shared
 premise of OW-19 and OW-26 through OW-28. The [spatial
 reconstruction](../README.md) supplies two conditional round charts.

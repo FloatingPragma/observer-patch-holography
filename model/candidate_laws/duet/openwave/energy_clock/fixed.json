@@ -1,0 +1,643 @@
+{
+  "common": {
+    "addresses": [
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        7,
+        17
+      ],
+      [
+        7,
+        17
+      ],
+      [
+        7,
+        17
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "ticks": [
+      4,
+      1,
+      0,
+      0,
+      1,
+      0,
+      5,
+      6,
+      0,
+      0,
+      0,
+      1,
+      4,
+      1,
+      0,
+      0,
+      6,
+      5,
+      0,
+      0
+    ],
+    "cancellations": [
+      {
+        "pair": [
+          0,
+          4
+        ],
+        "ticks": [
+          4,
+          1
+        ],
+        "answers": [
+          "ready",
+          "ready",
+          3,
+          3,
+          4,
+          4
+        ],
+        "before": {
+          "load": [
+            0,
+            2
+          ],
+          "reserve2": [
+            6,
+            6
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            1,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            1
+          ]
+        }
+      },
+      {
+        "pair": [
+          11,
+          12
+        ],
+        "ticks": [
+          1,
+          4
+        ],
+        "answers": [
+          "ready",
+          "ready",
+          3,
+          3,
+          4,
+          4
+        ],
+        "before": {
+          "load": [
+            2,
+            0
+          ],
+          "reserve2": [
+            6,
+            6
+          ],
+          "electric": [
+            0
+          ]
+        },
+        "after": {
+          "load": [
+            1,
+            1
+          ],
+          "reserve2": [
+            7,
+            7
+          ],
+          "electric": [
+            -1
+          ]
+        }
+      }
+    ],
+    "prices2": [
+      7,
+      6,
+      6,
+      6,
+      7,
+      6,
+      6,
+      10,
+      6,
+      6,
+      6,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "arms": {
+    "A": {
+      "vacancies": [
+        1,
+        12
+      ],
+      "outcomes": [
+        "odd",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "strict",
+        "strict"
+      ],
+      "probability": 4.1453350881754694e-47,
+      "signed_edges": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          11,
+          12,
+          -1
+        ]
+      ],
+      "face_sums": [
+        -2,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "C": {
+      "vacancies": [
+        6,
+        12
+      ],
+      "outcomes": [
+        "transferred",
+        "transferred",
+        "odd",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "strict",
+        "strict"
+      ],
+      "probability": 4.178221528580613e-47,
+      "signed_edges": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          6,
+          -1
+        ],
+        [
+          11,
+          12,
+          -1
+        ]
+      ],
+      "face_sums": [
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "B": {
+      "vacancies": [
+        0,
+        13
+      ],
+      "outcomes": [
+        "transferred",
+        "odd",
+        "transferred",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "strict",
+        "strict"
+      ],
+      "probability": 3.501270894690041e-47,
+      "signed_edges": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          11,
+          12,
+          -1
+        ],
+        [
+          12,
+          13,
+          -1
+        ]
+      ],
+      "face_sums": [
+        -1,
+        0,
+        -1,
+        -2,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "B'": {
+      "vacancies": [
+        0,
+        17
+      ],
+      "outcomes": [
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "odd",
+        "empty_reserve",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "transferred",
+        "empty_reserve",
+        "empty_reserve",
+        "strict",
+        "strict"
+      ],
+      "probability": 3.086934763158275e-47,
+      "signed_edges": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          11,
+          12,
+          -1
+        ],
+        [
+          12,
+          17,
+          -1
+        ]
+      ],
+      "face_sums": [
+        -1,
+        0,
+        -2,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "cuts": [
+    {
+      "homes": [
+        0,
+        1
+      ],
+      "internal_cost": {
+        "A": 1,
+        "C": 0,
+        "B": 0,
+        "B'": 0
+      },
+      "readings": {
+        "internal": {
+          "edges": 1,
+          "pooled_with_B": [
+            "C",
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 1.0986122886681098
+        },
+        "incident": {
+          "edges": 5,
+          "pooled_with_B": [
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 0.6931471805599453
+        },
+        "witnessed_faces": {
+          "edges": 15,
+          "pooled_with_B": [
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 0.6931471805599453
+        }
+      }
+    },
+    {
+      "homes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "internal_cost": {
+        "A": 2,
+        "C": 2,
+        "B": 1,
+        "B'": 1
+      },
+      "readings": {
+        "internal": {
+          "edges": 5,
+          "pooled_with_B": [
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 0.6931471805599453
+        },
+        "incident": {
+          "edges": 13,
+          "pooled_with_B": [
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 0.6931471805599453
+        },
+        "witnessed_faces": {
+          "edges": 25,
+          "pooled_with_B": [
+            "B",
+            "B'"
+          ],
+          "entropy_slope": 0.6931471805599453
+        }
+      }
+    }
+  ],
+  "complete_crossings": [
+    {
+      "homes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15
+      ],
+      "crossing_edges": [
+        6,
+        8,
+        19,
+        20,
+        27,
+        29
+      ],
+      "crossing_faces": [
+        1,
+        4,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "homes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        15
+      ],
+      "crossing_edges": [
+        7,
+        8,
+        19,
+        20,
+        26,
+        27,
+        29
+      ],
+      "crossing_faces": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "homes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        19
+      ],
+      "crossing_edges": [
+        6,
+        7,
+        19,
+        20,
+        27,
+        28,
+        29
+      ],
+      "crossing_faces": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "homes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        15,
+        19
+      ],
+      "crossing_edges": [
+        19,
+        20,
+        26,
+        27,
+        28,
+        29
+      ],
+      "crossing_faces": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

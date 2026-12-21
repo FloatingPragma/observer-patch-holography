@@ -1271,6 +1271,34 @@
    "status": "pass",
    "detail": "With selected preparations, a probe moves in 211 of 2,880 first questions against zero on the blank arm. The sign dependence persists with all preparation tags.",
    "source": "model/candidate_laws/duet/openwave/free_signal/ACTIVE.md"
+  },
+  "energy_location": {
+   "title": "Weigh a stored unit",
+   "why": "Can the sign-reversed credits locate it independently of the final prices?",
+   "status": "pass",
+   "detail": "The original cancellations and separate paired probes locate the same stored unit in all 4 arrangements. Changing an intervening face breaks the probe calibration.",
+   "source": "model/candidate_laws/duet/openwave/energy_clock/WEIGH.md"
+  },
+  "energy_echo": {
+   "title": "Emission and repayment",
+   "why": "Distinguish selection of returns from a change in the two clocks.",
+   "status": "pass",
+   "detail": "Home 5 counts 24.83 and 27.96 ticks on matched returns against 24.83 and 28.03 predicted. Moving only the written unit changes neither clock law.",
+   "source": "model/candidate_laws/duet/openwave/energy_clock/ECHO.md"
+  },
+  "energy_equilibrium": {
+   "title": "Local entropy at equilibrium",
+   "why": "Can one positive ball weight account for two nested records?",
+   "status": "pass",
+   "detail": "At equilibrium over 210 allocations the same positive shift gives decreasing entropy slopes for all three nested readings. With all directly witnessed faces a nondecreasing fit misses by at least 0.5493 nats per unit on one size.",
+   "source": "model/candidate_laws/duet/openwave/energy_clock/NESTED.md"
+  },
+  "energy_boundary": {
+   "title": "Work across a boundary",
+   "why": "Does a shifted static unit change the local crossing signals?",
+   "status": "pass",
+   "detail": "On 16 separating regions the complete later crossing measurements agree despite a unit of extra work inside. Local receipt histories and signed readings away from the boundary can still distinguish the preparations.",
+   "source": "model/candidate_laws/duet/openwave/energy_clock/RIM.md"
   }
  },
  "requirements": [
@@ -1364,10 +1392,11 @@
      "why": "Einstein's equation compares regions of one shared geometry.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/ECHO.md",
       "model/candidate_laws/duet/geometry/CLOCK.md",
       "model/candidate_laws/duet/README.md"
      ],
-     "note": "Observer 13’s clock agrees with the predicted motion. Two curvature assignments survive. Common rulers and frames remain open."
+     "note": "Two local clocks time a paid return between 5 and 19. Competing transfers predict the delay. Observer 13’s clock agrees with the predicted motion. Two curvature assignments survive. Common rulers and frames remain open."
     },
     {
      "id": "G2",
@@ -1376,9 +1405,10 @@
      "why": "Gravity follows from entropy when entropy measures matter.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/NESTED.md",
       "model/candidate_laws/duet/geometry/SOURCE.md"
      ],
-     "note": "Face work predicts the local clock shift. A price on the face can come from outside the proposed ball. Localized stress is open."
+     "note": "Moving a stored unit gives a smaller entropy slope on a larger set of fresh reports, even with all witnessed faces. Face work predicts the local clock shift. A price on the face can come from outside the proposed ball. Localized stress is open."
     },
     {
      "id": "G3",
@@ -1387,12 +1417,13 @@
      "why": "Energy and momentum are conserved in our world.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/RIM.md",
       "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region",
       "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
       "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/CUT_CURRENT.md"
      ],
-     "note": "Three collectors recover the work crossing three nested sets of homes, even when it runs against the sign. A home set can differ from the proposed ball. Proper regions and conserved momentum remain open."
+     "note": "Fresh crossing reports on sixteen boundaries can miss a change of stored work. A finite balance identity constrains pressure corrections if all forces are read from those reports. Three collectors recover the work crossing three nested sets of homes, even when it runs against the sign. A home set can differ from the proposed ball. Proper regions and conserved momentum remain open."
     },
     {
      "id": "G4",
@@ -1401,9 +1432,10 @@
      "why": "Stationary entropy at fixed volume gives Einstein's equation.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/FIXED.md",
       "model/candidate_laws/duet/geometry/SOURCE.md"
      ],
-     "note": "Opposite entropy shifts would require opposite area shifts at saturation. The fixed charts give zero. The ceiling and proper-volume premise remain open."
+     "note": "Keeping the cancellation participants fixed preserves the conflict between changing internal entropy and any area and volume inferred solely from later passive clocks. Opposite entropy shifts would require opposite area shifts at saturation. The fixed charts give zero. The ceiling and proper-volume premise remain open."
     },
     {
      "id": "G5",
@@ -1423,9 +1455,10 @@
      "why": "One Newton constant holds for all matter.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/THEORY.md",
       "model/candidate_laws/duet/geometry/SOURCE.md"
      ],
-     "note": "No common positive gain reconciles the fixed charts with the two nonzero entropy slopes. Other area calibrations remain open."
+     "note": "If static clock gradients come from the passive survey alone, other source terms must offset a whole unit of measured work. No common positive gain reconciles the fixed charts with the two nonzero entropy slopes. Other area calibrations remain open."
     }
    ]
   },
@@ -2266,17 +2299,22 @@
      "upstream_number": 19,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/RIM.md",
+      "model/candidate_laws/duet/openwave/energy_clock/WEIGH.md",
+      "model/candidate_laws/duet/openwave/energy_clock/FIXED.md",
+      "model/candidate_laws/duet/openwave/energy_clock/THEORY.md",
+      "model/candidate_laws/duet/openwave/energy_clock/README.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L122"
      ],
-     "note": "Moving work between launch regions changes the local tick rate. An independent excess in motion and light with a predicted amplitude and profile remains open.",
+     "note": "One stored unit shifts between regions while the timed passive records and the later crossing measurements can agree on sixteen boundaries. An independently calibrated mass, motion and light response and a predicted excess profile remain open.",
      "row_review": {
-      "reading": "Moving work between launch regions changes the local tick rate.",
-      "limit": "An independent excess in motion and light with a predicted amplitude and profile remains open.",
-      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
+      "reading": "One stored unit shifts between regions while the timed passive records and the later crossing measurements can agree on sixteen boundaries.",
+      "limit": "An independently calibrated mass, motion and light response and a predicted excess profile remain open.",
+      "source": "model/candidate_laws/duet/openwave/energy_clock/RIM.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2504,6 +2542,12 @@
      "upstream_number": 26,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/NESTED.md",
+      "model/candidate_laws/duet/openwave/energy_clock/THEORY.md",
+      "model/candidate_laws/duet/openwave/energy_clock/FIXED.md",
+      "model/candidate_laws/duet/openwave/energy_clock/RIM.md",
+      "model/candidate_laws/duet/openwave/energy_clock/WEIGH.md",
+      "model/candidate_laws/duet/openwave/energy_clock/README.md",
       "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
@@ -2511,11 +2555,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L131"
      ],
-     "note": "A shift of the launch weights changes the two face entropies in opposite directions at fixed total work. There is no calibrated area response, inverse-square attraction or independently predicted coupling yet.",
+     "note": "For the same positive shift the entropy slope decreases on larger groups of observers. A common positive nested-ball first law gives the opposite ordering under its stress assumptions. The physical entropy, stress and area at fixed proper volume remain open, as do inverse-square attraction and its strength.",
      "row_review": {
-      "reading": "A shift of the launch weights changes the two face entropies in opposite directions at fixed total work.",
-      "limit": "There is no calibrated area response, inverse-square attraction or independently predicted coupling yet.",
-      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
+      "reading": "For the same positive shift the entropy slope decreases on larger groups of observers. A common positive nested-ball first law gives the opposite ordering under its stress assumptions.",
+      "limit": "The physical entropy, stress and area at fixed proper volume remain open, as do inverse-square attraction and its strength.",
+      "source": "model/candidate_laws/duet/openwave/energy_clock/NESTED.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2529,6 +2573,11 @@
      "upstream_number": 27,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/ECHO.md",
+      "model/candidate_laws/duet/openwave/energy_clock/README.md",
+      "model/candidate_laws/duet/openwave/energy_clock/FIXED.md",
+      "model/candidate_laws/duet/openwave/energy_clock/THEORY.md",
+      "model/candidate_laws/duet/openwave/energy_clock/RIM.md",
       "model/candidate_laws/duet/openwave/face_clocks/README.md",
       "model/candidate_laws/duet/openwave/face_clocks/CYCLE.md",
       "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
@@ -2546,11 +2595,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Local prices predict the tick response at 13. At five other clocks, moving one opposing load changes the returning intervals even at fixed prices. Competing cancellation predicts the change. A universal lapse and a matched light deflection or delay remain open.",
+     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Local prices predict the tick response at 13. At five other clocks, moving one opposing load changes the returning intervals even at fixed prices. Competing cancellation predicts the change.",
-      "limit": "A universal lapse and a matched light deflection or delay remain open.",
-      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
+      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged.",
+      "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+      "source": "model/candidate_laws/duet/openwave/energy_clock/ECHO.md",
       "expected_mark": "🚧",
       "assessed": true
      }
