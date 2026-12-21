@@ -58,6 +58,19 @@ def test_clock_rates_from_anonymous_answers():
             clock.read(data[0], data[1], data[0])
 
 
+def test_three_rates_survive_different_reply_efficiencies():
+    from .openwave.five_receivers import efficiency
+
+    for data in efficiency.verify().values():
+        assert data["gains"][0] > 1 > data["gains"][1]
+        assert data["ratio"] == data["independent"]
+        assert data["held"] == data["rates"]["01"]["odds"]
+        for name, result in data["rates"].items():
+            assert result["rows"] == (5 if name.endswith("2") else 6)
+            assert result["upper"] / result["p"] == pytest.approx(data["ratio"], abs=3e-7)
+            assert result["gap"] == pytest.approx(d.GAMMA)
+
+
 def test_multiport_work_prediction_and_reversed_trips():
     from .openwave.five_receivers import measure
 

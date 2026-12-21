@@ -78,14 +78,16 @@ def read(base, yes, no):
     )
 
 
-def expose(path, sign):
+def expose(path, sign, with_upper=False):
     ans = []
+    upper = []
     for extra in ("", "R", "W"):
         prob, lottery, _ = m.table(path, sign, extra)
         if extra:
             m.native(path, sign, extra, prob, [(3, 7)])
         ans.append(m.complex_rows(prob) * lottery[:, None])
-    return ans
+        upper.append(prob[:, 4].mean(axis=1) * lottery)
+    return (ans, np.array(upper)) if with_upper else ans
 
 
 def collect():
