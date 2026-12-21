@@ -83,3 +83,60 @@ Under the declared lottery, the probability of a sum at most
 after viewing the five distances. This tail describes that endpoint
 alone and does not account for selection. The result remains in
 the original comparison.
+
+### Independent repetition
+
+The short return does **not** recur. The separate repeat uses
+128 Duet releases with the same preparation, cut, forecast and
+alternation of 0 and 13 as sender. It keeps every release.
+The farthest destination was fixed as the primary comparison
+before drawing these seeds.
+
+| Opposite return | First panel | Repeat |
+| --- | ---: | ---: |
+| Number of releases | 96 | 128 |
+| Paused face marks | 69,395 | 120,875 |
+| Mean ± sample SE | 722.86 ± 43.08 | 944.34 ± 51.01 |
+| Predicted mean ± predicted SE | 878.36 ± 55.09 | 878.36 ± 47.71 |
+| Visits observed and expected | 5,472 and 6,384 | 9,052 and 8,512 |
+| Face error in conditional standard deviations | −2.84 | +1.01 |
+| Probability of this sum or less | .001294 | .914006 |
+| Probability of this sum or more | .998707 | .086019 |
+
+Both components move in the other direction. The repeat gives no
+evidence of a systematic shortening at the opposite home. It does
+not explain why the first panel was short. The two samples remain
+separate.
+
+| Contact distance | Paused | Continuous | Visit before first return |
+| --- | ---: | ---: | ---: |
+| 1 | 431 ± 30 | 442 ± 30 | .527 ± .004 |
+| 2 | 647 ± 29 | 669 ± 30 | .368 ± .005 |
+| 3 | 777 ± 30 | 806 ± 30 | .306 ± .006 |
+| 4 | 862 ± 35 | 895 ± 36 | .283 ± .007 |
+| 5 | 944 ± 51 | 984 ± 54 | .276 ± .008 |
+
+Use the [same endpoint calibration](RANGES.md#what-the-releases-show)
+within the repeat alone. The mean interior error is $-54\pm31$ for
+contact resistance, $22\pm25$ for the round chart with $K$ near
+.7082 and $93\pm22$ for the chart at $K=1$. The relative sample
+errors change with the far endpoint. A small fitted error on one
+sample cannot establish a geometry. The exact inequality about
+constant speed concerns the means under the law.
+
+### Replay
+
+Use the [original files](RANGES.md#replay) in their common parent.
+From the repository root, replace `ROOT` with that parent. The first
+command requires a fresh `replicate` subdirectory name. The next
+two commands check and read the records without new draws.
+
+~~~sh
+python -m model.candidate_laws.duet_shared.opposite ROOT run
+python -m model.candidate_laws.duet_shared.opposite ROOT verify
+python -m model.candidate_laws.duet_shared.opposite ROOT score
+~~~
+
+The 4,329,173 comparisons use seeds 261020000 through 261020127.
+The repeat manifest has SHA-256
+`a112ffd77580739d8a129230b28734866cb3bd955677f4cda8a39e08bf5fb890`.
