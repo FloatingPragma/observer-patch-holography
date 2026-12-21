@@ -19,6 +19,7 @@ from .openwave import (
     central,
     circulation,
     clock_control,
+    copy_work,
     current,
     cut,
     cycle,
@@ -136,6 +137,7 @@ def evaluate():
     transported = transport_clock.verify()["direct"][0]["tests"][0]
     started = self_start.verify()["cases"]
     release_work = pair_energy.verify()
+    copies = copy_work.verify()
     native_cycle = cycle.verify()["panels"][0]
     sampling = cycle_sample.verify()
     worst = max(abs(x) for b in sampling["bins"] for x in b["standard_errors"])
@@ -343,6 +345,15 @@ def evaluate():
                 f"The neutral log ready ratio is {release_work['inverse_price']:.4f}."
             ),
             source="model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+        ),
+        "copy_work": dict(
+            status="pass",
+            detail=(
+                f"The {copies['stable']['signed_circuits']} nonzero stable closed trails each cost ten. "
+                f"Adding two gives costs {', '.join(copies['stable']['ordered_sums'])}. "
+                "Home 13's ready probability distinguishes erasure and reinforcement."
+            ),
+            source="model/candidate_laws/duet/openwave/COPY_WORK.md",
         ),
         "self_start": dict(
             status="pass",
