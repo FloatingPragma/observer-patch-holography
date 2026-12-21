@@ -11,6 +11,8 @@ the same prices in every run.
 | [Four preparations](PREPARE.md) | A cancellation writes one unit on a contact and releases two spare halves. Route those halves independently. |
 | [Reversed probes](WEIGH.md) | Two credits locate the unit. An intervening release breaks the calibration. |
 | [Emission and return](ECHO.md) | 65,536 free continuations distinguish a delay caused by competing payments from a change in the reply rates. |
+| [Two fixed landmarks](LANDMARKS.md) | Across 8,192 consecutive returns on one history, the homes distinguish two recipients without measuring elapsed time. |
+| [Electric work](PROFILE.md) | The same visits predict an antipodal dipole profile. A direct cancellation retains additional circulation. |
 | [Stationary readings](NESTED.md) | More observers distinguish more of the possible writers. The entropy response per unit decreases for three nested readings. |
 | [Same cancellation participants](FIXED.md) | Move one incoming sign and change which distant edge compensates for it. Both cancellation receipts stay fixed. |
 | [Boundary contacts](RIM.md) | Even individual edge readings in the later crossing contacts agree on sixteen separating regions. |

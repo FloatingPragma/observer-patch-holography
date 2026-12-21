@@ -571,3 +571,18 @@ def test_energy_clock_stress_and_larger_readers():
     assert len(rim.verify()["regions"]) == 16
     for cut, ratio in zip(fixed.verify()["cuts"], (3, 2), strict=True):
         assert cut["readings"]["internal"]["entropy_slope"] == pytest.approx(np.log(ratio))
+
+
+def test_energy_clock_fixed_landmarks_and_work():
+    from .openwave.energy_clock import landmarks, profile
+
+    flags = landmarks.verify()
+    near, far = flags["raw_bounds"]
+    assert near[0] - far[1] > 0.174 * flags["scale"]
+    assert all(b["merges"] and b["waits"] for b in flags["blocks"])
+    measured = profile.verify()
+    assert measured["max_mean_steps"] == 25
+    assert len(measured["equal_route_contrasts"]) == 30
+    assert measured["direct_01_contrast"] == "1"
+    assert measured["direct_01_irrotational"] == "19/30"
+    assert measured["profile"][:3] == ["7/12", "1/4", "1/12"]

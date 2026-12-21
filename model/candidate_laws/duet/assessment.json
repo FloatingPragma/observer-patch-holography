@@ -713,6 +713,14 @@
   "energy_boundary": {
    "title": "Work across a boundary",
    "why": "Does a shifted static unit change the local crossing signals?"
+  },
+  "energy_landmarks": {
+   "title": "Two fixed landmarks",
+   "why": "Distinguish a change of recipient from a change in elapsed time on one history."
+  },
+  "energy_profile": {
+   "title": "Electric work from the same visits",
+   "why": "Can a neutral detector recover signed work without fitting its profile?"
   }
  },
  "groups": [
@@ -1742,6 +1750,7 @@
      "upstream_number": 20,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/PROFILE.md",
       "model/candidate_laws/duet/openwave/free_signal/TWO.md",
       "model/candidate_laws/duet/openwave/free_signal/ACTIVE.md",
       "model/candidate_laws/duet/openwave/free_signal/PASSIVE.md",
@@ -1797,11 +1806,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+     "note": "On a single neutral history, visits predict the profile measured on all 30 contacts after averaging six antipodal routes. The direct 0–1 bill retains an extra 11/30 in contrast. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability.",
-      "limit": "Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/calorimeter/README.md",
+      "reading": "On a single neutral history, visits predict the profile measured on all 30 contacts after averaging six antipodal routes. The direct 0–1 bill retains an extra 11/30 in contrast. Neutral arrival clocks also predict eight work values after subtracting circulation.",
+      "limit": "Physical range and independent strength remain open. A common inverse distance law fails on the tested homogeneous 3D charts.",
+      "source": "model/candidate_laws/duet/openwave/energy_clock/PROFILE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2027,17 +2036,18 @@
      "upstream_number": 28,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/energy_clock/LANDMARKS.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L133"
      ],
-     "note": "The comparison uses separate releases with different openings. One late observer still needs a calibrated signal history and an unfitted prediction of acceleration.",
+     "note": "On one history home 5 distinguishes landmarks 19 and 17 across 8,192 returns. Correcting for intervening payments gives the same two predicted ratios in each block. A common rescaling can preserve those comparisons. A physical ruler, redshift history and unfitted acceleration remain open.",
      "row_review": {
-      "reading": "The comparison uses separate releases with different openings.",
-      "limit": "One late observer still needs a calibrated signal history and an unfitted prediction of acceleration.",
-      "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
+      "reading": "On one history home 5 distinguishes landmarks 19 and 17 across 8,192 returns. Correcting for intervening payments gives the same two predicted ratios in each block.",
+      "limit": "A common rescaling can preserve those comparisons. A physical ruler, redshift history and unfitted acceleration remain open.",
+      "source": "model/candidate_laws/duet/openwave/energy_clock/LANDMARKS.md",
       "expected_mark": "🚧",
       "assessed": true
      }
