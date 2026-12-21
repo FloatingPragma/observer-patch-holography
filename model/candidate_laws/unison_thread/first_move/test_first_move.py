@@ -5,7 +5,7 @@ from itertools import product
 import numpy as np
 import pytest
 
-from ..compass import second
+from ..compass import late, second
 from . import settings, read
 
 
@@ -68,6 +68,37 @@ def test_foreign_arrival_guard_and_first_transfer(key, naive, bad):
     assert np.sum(np.any(before & (code // 9 % 3 != 1), axis=1)) == bad
 
 
+def archived_axes(key, info, pairs, g, load):
+    """Recover the dipole basis from load changes alone, before reading meters."""
+    path = late.ROOT / (key + ".npz")
+    assert settings.archive.digest(path) == json.loads(
+        (late.ROOT / "hashes.json").read_bytes()
+    )["reports"][path.name]
+    with np.load(path) as saved:
+        signal = saved["signal"]
+
+    # Invert the edge differences on zero-mean functions. The constant
+    # mode has no effect because each transfer conserves total load.
+    n = len(info["faces"])
+    lap = 3 * np.eye(n)
+    lap[np.arange(n)[:, None], info["neighbors"]] = -1
+    divergence = np.zeros((n, 3))
+    a, b = pairs.T
+    np.add.at(divergence, a, g)
+    np.add.at(divergence, b, -g)
+    potential = np.linalg.solve(lap + 1 / n, divergence)
+    np.testing.assert_allclose(potential[a] - potential[b], g, atol=1e-10, rtol=0)
+
+    # A degenerate eigenspace can change by one orthogonal matrix. All
+    # recorded displacements must agree under that same change of basis.
+    x = (load.astype(float) - info["initial_loads"]) @ potential
+    left, strength, right = np.linalg.svd(x.T @ signal)
+    assert strength[-1] > 1e-6
+    axes = left @ right
+    np.testing.assert_allclose(x @ axes, signal, atol=1e-9, rtol=0)
+    return g @ axes
+
+
 @pytest.mark.parametrize("key", settings.packet.keys())
 def test_projection_from_archived_equal_load_meters(key):
     data = settings.load(key)
@@ -75,6 +106,7 @@ def test_projection_from_archived_equal_load_meters(key):
     pairs, g = settings.gradient(info, False)
     words, _, _, address = settings.packet.read(key)
     load = words[settings.FIRST - 1 : -1, :, -1] // 3 % 3
+    g = archived_axes(key, info, pairs, g, load)
     mask = load[:, pairs[:, 0]] == load[:, pairs[:, 1]]
     gram = np.einsum("se,ei,ej->sij", mask, g, g, optimize=True)
     val, basis = np.linalg.eigh(gram)
