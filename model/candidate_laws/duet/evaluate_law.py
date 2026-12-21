@@ -14,6 +14,7 @@ from . import candidate as cand
 from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave import (
     binding,
+    carried_current,
     clock_control,
     current,
     cut,
@@ -75,6 +76,7 @@ def evaluate():
     clock = ticks.verify()
     returning = return_clock.verify()
     panel = current.verify()["tomography"]
+    moving_panel = carried_current.verify()["panels"]
     winding = rotation.verify()["phase"]
     outward = field.verify()["tests"][0]["same_contact"]
     shared = histories.verify()["shared_order"]
@@ -105,6 +107,15 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "carried_current": dict(
+            status="pass",
+            detail=(
+                f"Across {sum(c['checks'] for c in moving_panel)} sign and word combinations, "
+                f"the carried response has rank {moving_panel[0]['certified_rank']}. "
+                "The returning single detects the link."
+            ),
+            source="model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
+        ),
         "encounter": dict(
             status="pass",
             detail=(

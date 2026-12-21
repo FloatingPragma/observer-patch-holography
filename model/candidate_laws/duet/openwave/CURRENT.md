@@ -1,5 +1,9 @@
 # Which turns can observer 1 read?
 
+This test ends at cancellation. A [separate calculation](CARRIED_CURRENT.md)
+shows exactly which ten components remain visible when the sign
+persists. The full 25-component reading uses a sharp final measurement.
+
 **2a · Observer measurements.** Home 0 first meets 6 then 4. Reverse
 those meetings, keeping the same detector and number of ticks. At the
 end, home 1 gives phase answer 4 with probability **0.030417** in the

@@ -43,6 +43,7 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Current on the travelling sign](CARRIED_CURRENT.md) · 01, 12 | Both signs give rank ten after a transfer. A return detects a link phase on the single. | The phase between the two blocks of a surviving sign is invisible to all these records. |
 | [Meeting threshold](ENCOUNTER.md) · 04, 08, 22 | At minimum reserve a pair cancels almost surely. A shortest path between the initial homes remains. | A static contact record has no calibrated physical length. |
 | [Two receivers](MEETING.md) · 08 | The approach and the joint event distinguish release from untouched opening stores. | Two payments alone cannot identify radiation. |
 | [Full cycles](CYCLE.md) · 03, 30 | The next detector probability oscillates with age. Erasing coherence removes the oscillation. | A fixed hand gives the same conditional curve. Long intervals are rare. |

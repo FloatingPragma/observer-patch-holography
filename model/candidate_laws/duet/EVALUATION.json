@@ -47,6 +47,13 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "carried_current": {
+   "title": "Visible response after transfer",
+   "why": "Which quantum readings survive without a final cancellation?",
+   "status": "pass",
+   "detail": "Across 338 sign and word combinations, the carried response has rank 10. The returning single detects the link.",
+   "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md"
+  },
   "encounter": {
    "title": "Annihilation threshold",
    "why": "When does a meeting become inevitable under free evolution?",
@@ -517,9 +524,10 @@
      "why": "The gauge algebra comes out of the twelve-port cell.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md"
      ],
-     "note": "The three active settings resolve all 25 coordinates. Their inferred generators span 12 dimensions. The twelve reversible port responses and proper turns remain open."
+     "note": "The persistent sign exposes ten linear components and eight ideal generator directions. Cancellation gives a separate rank-25 reading with twelve inferred generators. Realizing twelve faithful reversible ports and the proper turns remains open."
     },
     {
      "id": "FT-GLOBAL",
@@ -608,6 +616,7 @@
      "upstream_number": 1,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/CUT.md"
@@ -615,11 +624,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "A return resolves a relative link phase. Any common charge shift gives identical records. An electric unit and the exclusion of isolated fractional charges remain open.",
+     "note": "The single can read a relative link phase that is invisible on the surviving sign. The signed integer alone supplies no electric unit or exclusion of isolated fractions.",
      "row_review": {
-      "reading": "A return resolves a relative link phase. Any common charge shift gives identical records.",
-      "limit": "An electric unit and the exclusion of isolated fractional charges remain open.",
-      "source": "model/candidate_laws/duet/openwave/CURRENT.md",
+      "reading": "The single can read a relative link phase that is invisible on the surviving sign.",
+      "limit": "The signed integer alone supplies no electric unit or exclusion of isolated fractions.",
+      "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -900,17 +909,18 @@
      "upstream_number": 12,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
      ],
-     "note": "The link distinguishes a relative block response. A common charge offset cancels. An identified constituent with fractional electric charge and its distant whole-charge comparison remain open.",
+     "note": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
      "row_review": {
-      "reading": "The link distinguishes a relative block response. A common charge offset cancels.",
-      "limit": "An identified constituent with fractional electric charge and its distant whole-charge comparison remain open.",
-      "source": "model/candidate_laws/duet/openwave/CURRENT.md",
+      "reading": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign.",
+      "limit": "A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
+      "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "expected_mark": "🚧",
       "assessed": true
      }

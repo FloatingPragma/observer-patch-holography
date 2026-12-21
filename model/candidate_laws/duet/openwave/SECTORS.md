@@ -164,9 +164,10 @@ reserve history without selecting future payees.
 
 ## Which particle tests use this comparison?
 
-* **OW-04.** This is persistent local memory. There is no transfer of
-  the identified hand between settled homes. Keep the [mobile
-  reserve pulse](row_04/README.md) distinct.
+* **OW-04.** This is persistent local memory. On single loads there
+  is no transfer of the identified hand. With a [surviving sign](row_04/MOBILE.md)
+  both labels travel. The [mobile reserve pulse](row_04/README.md)
+  is a separate excitation.
 * **OW-10 and OW-11.** The two stable labels and three score entries
   supply neither three flavour transitions nor three charged mass
   minima with ratios $1:207:3477$. The [particle paper's family
