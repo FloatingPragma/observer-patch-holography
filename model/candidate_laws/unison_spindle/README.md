@@ -14,6 +14,10 @@ closed flux differences in a conditional 3+1D chart. The
 records leave inertial mass, three-dimensional motion and the
 source of gravity open.
 
+**Can the loads pay for the field?** A [closed route](circuit_work/README.md)
+can restore every load while the quadratic electric cost grows
+without a fixed bound.
+
 **Does the field remember a trip?** In [four public L3
 histories](three_station/after_return/early/README.md), a receiver
 using the full delivery can recover one hidden early departure

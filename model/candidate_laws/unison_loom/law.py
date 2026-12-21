@@ -43,8 +43,10 @@ class Loom(Weave):
         self.pending = self.read(versions.changes(codes))
 
 
-def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None):
-    rng = np.random.default_rng(seed)
+def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None,
+             draws=None, mesh_type=Mesh):
+    """A supplied draw stream sets the preparation and meter inputs only."""
+    rng = np.random.default_rng(seed) if draws is None else draws
     faces = sphere.sphere(level).tolist()
     n = len(faces)
     initial = np.array([0, 1, 1, 1, 1, 1, 2], dtype=np.uint8)[rng.integers(7, size=n)]
@@ -72,7 +74,7 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, expe
 
     flags = [stop_word()]
     writes = exchange(log, flags[0], np.random.default_rng([seed, hand_stream]))
-    mesh = Mesh(log)
+    mesh = mesh_type(log)
     edge_count = len(sides)
     links = None
     electric = np.zeros((edge_count, 5, 5), complex)

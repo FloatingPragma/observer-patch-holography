@@ -64,6 +64,20 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 |---|---|---|
 | Executable reference | [Unison Spindle](unison_spindle/README.md) | A five-level clock with two frequencies records signs as neighbours repair their loads. |
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
+| Finite work test | [Unison Reserve](unison_reserve/README.md) | A pair can pay for a field change. The split probabilities fail conditional fairness. |
+| Fair contact test | [Unison Ring](unison_ring/README.md) | Ring bounds the central electric cost while keeping the same ideal paths and hand signs. |
+| Recoil and clock test | [Unison Pair](unison_pair/README.md) | A new neutral packet gives three rest readings. Which signal sets the range remains open. |
+| Common charge | [Unison Balance](unison_balance/README.md) | Recoil and port readings agree on a restricted invariant. The phases give no independent duration. |
+| Signal delay | [Unison Fold](unison_fold/README.md) and [Unison Strip Relay](unison_strip_relay/README.md) | The first service misses an early field change. With local relays, echoes and recoil agree on a prepared line. |
+| Measured motion | [Unison Tally](unison_tally/README.md) | A repair starts a moving clock. A short echo can miss a winding. The field has no influence on the route. |
+| Field response | [Unison Pressure](unison_pressure/README.md) | The last electric readings can change the next flight. [Two frequencies](unison_pressure/fringes/README.md) distinguish readings that one frequency leaves tied. |
+| Rest frequency | [Return field](unison_return_field/README.md) | One comparison gives a common frequency on free links. [Charged returns](unison_return_field/current/README.md) source the electric record and lose the uniform rest setting. |
+| Timing a transfer | [Opposed triplets](unison_opposed/README.md) | Two interference readings predict the motion of the charge center in one exchange. Timing both directions together needs an extra comparison. |
+| Following overlapping clocks | [Unison Duplex](unison_duplex/README.md) | The total electric current reveals individual transfers and rest cycles. The oscillation drops out of the bid for motion. |
+| Weighing a guided signal | [Unison Counterflow](unison_counterflow/README.md) | Electric work and whole clock marks measure an inertial weight. It predicts transfers and clock phases on other trips. The taps help set the weight. |
+| Following charges from a repair | [Unison Aperture](unison_aperture/README.md) | Strict repairs release opposite charges. A receiver can weigh them from their motion. Three responses to port turns affect the clock. Their spatial meaning remains open. |
+| Timing a charge on a guide | [Unison Rail](unison_rail/README.md) | Transmission or reflection keeps two clocks in step with the measured transfer. Two voltages weigh the charge on release. This costs both transverse responses. |
+| Weighing by recoil | [Unison Anvil](unison_anvil/README.md) | A finite local instrument catches or deflects the charge. Pressure and power give separate weights. Its three response directions fail a shared flat space test around five homes. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
 | Small experiment | [Unison Induction](unison_induction/README.md) | A third home reads a phase change through the electric field. An isolated carrier follows the same route with its free turn disabled. |
 | Small experiment | [Unison Crossing](unison_crossing/README.md) | Splitting a transfer across the field update changes which home captures the carrier. Survival over seven transfers depends on the apparatus. |
