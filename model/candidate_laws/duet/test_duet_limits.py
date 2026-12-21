@@ -11,6 +11,86 @@ from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
 
+def test_three_exit_prediction_and_price_slope():
+    from .openwave.collective_modes import triplet
+
+    results = triplet.verify()
+    recovered = results["cross_readout"]
+    values = recovered["inferred_exit"]
+    assert values["hazard"] == pytest.approx(results["panels"][0]["hazard"], abs=1e-8)
+    assert sum(values["first_mark"]) == pytest.approx(values["hazard"])
+    assert values["price_slope"] == pytest.approx(results["clock"]["signed_step"])
+    assert recovered["refund_maximum_error"] > 0.012
+    actual = results["panels"][1]["measured"][15]
+    assert recovered["inferred_refund"][1]["16"] == pytest.approx(actual[5], abs=1e-8)
+    assert recovered["vacancy_held_16"][1] == pytest.approx(actual[4], abs=1e-8)
+    assert abs(recovered["vacancy_held_16"][2] - actual[5]) > 0.009
+
+
+def test_shared_phase_needs_four_receivers():
+    from .openwave.phase_control import measure
+
+    results = measure.verify()["coincidence"]
+    for mask, rate in results["iid"].items():
+        excess = results["together"][mask] - rate
+        flipped = results["reversed_first"][mask] - rate
+        assert excess == pytest.approx(-flipped, abs=2e-15)
+        if mask == "1111":
+            assert excess > 8e-10
+        else:
+            assert abs(excess) < 2e-15
+
+
+def test_clock_rates_from_anonymous_answers():
+    from .openwave.five_receivers import clock
+
+    for result in clock.verify().values():
+        combined = result["challenge"]
+        data = np.array(combined["real"]) + 1j * np.array(combined["imag"])
+        reply = clock.read(*data)
+        assert reply["p0"] == pytest.approx(exp(-7 / 16))
+        assert reply["price_gap"] == pytest.approx(reply["phase_gap"])
+        assert reply["phase_gap"] == pytest.approx(d.GAMMA)
+        assert result["01040"] == result["04010"]
+        assert result["0123401"]["price"] == 4.5
+        assert result["0432121"]["price"] == 6.5
+        with pytest.raises(ValueError):
+            clock.read(data[0], data[1], data[0])
+
+
+def test_three_rates_survive_different_reply_efficiencies():
+    from .openwave.five_receivers import efficiency
+
+    for data in efficiency.verify().values():
+        assert data["gains"][0] > 1 > data["gains"][1]
+        assert data["ratio"] == data["independent"]
+        assert data["held"] == data["rates"]["01"]["odds"]
+        for name, result in data["rates"].items():
+            assert result["rows"] == (5 if name.endswith("2") else 6)
+            assert result["upper"] / result["p"] == pytest.approx(data["ratio"], abs=3e-7)
+            assert result["gap"] == pytest.approx(d.GAMMA)
+
+
+def test_multiport_work_prediction_and_reversed_trips():
+    from .openwave.five_receivers import measure
+
+    for sign, outcome in measure.verify().items():
+        routes = outcome["routes"]
+        assert len(routes) == 22
+        held = routes["0432104012"]
+        assert held["relative"] == pytest.approx(int(sign) * 5 / 6)
+        assert held["decoded"] == sum(held["bills"]) == 3
+        assert min(routes["0123401"]["ready"]) > max(routes["0432121"]["ready"]) + 0.09
+        a, b = routes["01040"], routes["04010"]
+        assert a["angle"] == pytest.approx(b["angle"], abs=1e-11)
+        assert a["decoded"] == b["decoded"] == 0
+        assert max(abs(np.subtract(a["ready"], b["ready"]))) > 0.001
+        assert routes["012w"]["angle"] == pytest.approx(routes["012"]["angle"])
+        assert routes["012r"]["angle"] != pytest.approx(routes["012"]["angle"])
+        if sign == "-1":
+            assert outcome["order"]["ab"] > 10 * outcome["order"]["ba"]
+
+
 def test_additive_ledger_and_native_readers():
     result = conservation.certificate()
     assert result["rows"] == 4500

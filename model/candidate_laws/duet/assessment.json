@@ -514,6 +514,18 @@
    "title": "A question chosen at the free encounter",
    "why": "Does information survive free motion with no filtering of routes and no control of the last detector setting?"
   },
+  "three_receivers": {
+   "title": "One beat at three exits",
+   "why": "Can early cancellation answers predict the phase on another exit and the clock at a returning sign?"
+  },
+  "five_receivers": {
+   "title": "Phase, payment and the next tick",
+   "why": "Can one-edge calibrations recover work after a circuit and distinguish two orders at equal price?"
+  },
+  "shared_preparation": {
+   "title": "Four receivers and a shared launch",
+   "why": "Can local turns reproduce a fourfold signal that every triple misses?"
+  },
   "free_age": {
    "title": "A clock carried through free motion",
    "why": "With neither a prepared beat nor a selected route, does observer 1 detect phase advance on the moving sign?"
@@ -1041,6 +1053,8 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/collective_modes/README.md",
+      "model/candidate_laws/duet/openwave/five_receivers/README.md",
       "model/candidate_laws/duet/openwave/free_age/README.md",
       "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
       "model/candidate_laws/duet/openwave/free_age/PRICE_CALIBRATION.md",
@@ -1084,11 +1098,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "One sharp level suffices to start a beat. In 6,144 releases the phase follows the moving holder. A separate guided delay distinguishes ready marks from all questions at any constant rate. A portable oscillator still fits. Raw returns depend on intervening turns. The proper clock and a rigid frequency tied to independently measured rest mass remain open.",
+     "note": "A sharp level starts a beat. In 6,144 releases the phase follows the holder. On a separate launch, early cancellation probabilities predict two other exits. With calibrated turns both signs give .0625 radians per mark. The two raw beats differ. A portable oscillator fits. Proper time and frequency rigidity at the independently calibrated rest energy remain open.",
      "row_review": {
-      "reading": "One sharp level suffices to start a beat. In 6,144 releases the phase follows the moving holder. A separate guided delay distinguishes ready marks from all questions at any constant rate.",
-      "limit": "A portable oscillator still fits. Raw returns depend on intervening turns. The proper clock and a rigid frequency tied to independently measured rest mass remain open.",
-      "source": "model/candidate_laws/duet/openwave/free_age/README.md",
+      "reading": "A sharp level starts a beat. In 6,144 releases the phase follows the holder. On a separate launch, early cancellation probabilities predict two other exits. With calibrated turns both signs give .0625 radians per mark.",
+      "limit": "The two raw beats differ. A portable oscillator fits. Proper time and frequency rigidity at the independently calibrated rest energy remain open.",
+      "source": "model/candidate_laws/duet/openwave/collective_modes/README.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1627,7 +1641,8 @@
       "model/candidate_laws/duet/openwave/impulse/BOUND.md",
       "model/candidate_laws/duet/openwave/impulse/WORD.md",
       "model/candidate_laws/duet/openwave/impulse/BIAS.md",
-      "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md"
+      "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md",
+      "model/candidate_laws/duet/openwave/five_receivers/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1929,6 +1944,9 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/five_receivers/README.md",
+      "model/candidate_laws/duet/openwave/collective_modes/README.md",
+      "model/candidate_laws/duet/openwave/phase_control/README.md",
       "model/candidate_laws/duet/openwave/free_age/README.md",
       "model/candidate_laws/duet/openwave/free_age/PAYMENT.md",
       "model/candidate_laws/duet/openwave/free_age/PRICE_CALIBRATION.md",
@@ -1980,11 +1998,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "On 6,144 free releases phase advances away from home. On a separate 0→1 transfer, delays distinguish three local rates from an extra relative crossing phase. The inferred extra step is zero. A carried hand fits. A spatial wavelength, inertial momentum and massive dispersion remain open.",
+     "note": "On selected routes one-edge calibration and work predict phase at five receivers and the next tick. Three free exits share a damped oscillation. A supplied launch correlation alone can produce a fourfold signal. One carried oscillator still fits the free exits. No independent wavelength, inertial momentum or massive dispersion has been established.",
      "row_review": {
-      "reading": "On 6,144 free releases phase advances away from home. On a separate 0→1 transfer, delays distinguish three local rates from an extra relative crossing phase. The inferred extra step is zero.",
-      "limit": "A carried hand fits. A spatial wavelength, inertial momentum and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+      "reading": "On selected routes one-edge calibration and work predict phase at five receivers and the next tick. Three free exits share a damped oscillation. A supplied launch correlation alone can produce a fourfold signal.",
+      "limit": "One carried oscillator still fits the free exits. No independent wavelength, inertial momentum or massive dispersion has been established.",
+      "source": "model/candidate_laws/duet/openwave/five_receivers/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }

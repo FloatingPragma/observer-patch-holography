@@ -1,5 +1,19 @@
 # Duet particle and field tests
 
+**Can one clock predict three exits?** On a [free visit at 6](collective_modes/README.md)
+the two signs give different damped beats. Early conditional readings
+recover the exit probability and predict later readings at 16 and 0.
+With calibrated turns the common phase step equals the independently
+inferred price slope. One local memory still accounts for all three exits.
+
+**Can a receiver read a traveller's bill?** On [five routes to external
+receivers](five_receivers/README.md) the phase and one-edge calibrations
+recover the work and predict the next tick. Reversing two fully refunded
+trips changes that tick probability. A [refusal at the end](five_receivers/CLOCK.md)
+separates the three local rates from the effect of the order.
+In a [four-receiver control](phase_control/README.md)
+a correlated launch produces a signal invisible to every triple.
+
 **Does a signed bill steer the first move?** In a [free departure](impulse/README.md)
 with ample reserve, the probability of any direction changes by less
 than 0.000000147 under source reversal. After arrival, 1 sees a different
