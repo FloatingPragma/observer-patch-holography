@@ -2,7 +2,7 @@
 
 
 def checks():
-    from . import bridge, forced, paired, response, visits, width
+    from . import bridge, forced, paired, phase, response, visits, volume, width
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -12,6 +12,11 @@ def checks():
     p = paired.verify()["pooled"]
     t = response.verify()
     w = width.verify()["cases"]
+    rates = volume.verify()["cases"]
+    signs = phase.verify()
+    a = signs["cases"]["perpendicular+"]
+    b_phase = signs["cases"]["perpendicular-"]
+    assert abs(a["observed"][0] - b_phase["observed"][0]) > 0.006
     assert proof["uncompressed_sha256"] == v["uncompressed_sha256"]
     assert proof["reports"] == v["reports"]
     assert proof["distinct_witnesses"] == b["witness_count"]
@@ -55,5 +60,13 @@ def checks():
         "pair_width": checked(
             "WIDTH",
             f"With shared ready marks and payments, the radial coefficient of centred spread changes from {w[0]['K']:.6f} to {w[1]['K']:.6f} between one and two links. No shared ready mark exists at three links.",
+        ),
+        "motion_clocks": checked(
+            "VOLUME",
+            f"On {len(rates)} funded preparations, 20 directional determinants predict every one-end clock probability. The normalized volume at 5 in AA is {rates['AA']['volume'][5]:.6f} relative to 13 despite equal clock rates. Moving only the written work leaves these readings unchanged.",
+        ),
+        "motion_phase": checked(
+            "PHASE",
+            f"With all 60 first-payment probabilities matched, the chance of two successful transfers can differ by {signs['return_test']['excess']:.6f}. In a separate phase test, two settings at 5–15 predict the contrast at 5–1, {a['observed'][0]:.6f} versus {b_phase['observed'][0]:.6f}.",
         ),
     }

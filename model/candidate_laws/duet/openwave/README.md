@@ -1,5 +1,12 @@
 # Duet particle and field tests
 
+**What do the first payments leave out?**
+[Motion predicts the clock rates](radar/VOLUME.md) on five funded
+preparations. Even when every first-payment probability agrees,
+a return can distinguish two openings at 5. Two [quiet turns and
+their payment readings](radar/PHASE.md) at 5–15 predict how a
+relative phase changes the chance of payment at 5–1.
+
 **How much can home 5 infer from lists of visits?**
 [Thirty lists](radar/FORCED.md) force the complete contact map
 given the three-neighbour limit. The map [predicts the mean work](radar/VISITS.md)
