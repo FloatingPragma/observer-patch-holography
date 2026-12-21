@@ -1,0 +1,2558 @@
+{
+  "cases": [
+    {
+      "field": 1,
+      "case": [
+        0,
+        0
+      ],
+      "weight": 1.2148043099371119e-17,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "credit": 3,
+      "indices": [
+        2,
+        0
+      ],
+      "blank": [
+        [
+          -0.08647701032282634,
+          0.18756067421593597
+        ],
+        [
+          0.15966471487200562,
+          0.13101320029505356
+        ]
+      ],
+      "same": [
+        -0.17239390733011914,
+        -0.11374366154720461,
+        -0.19443127363583518
+      ],
+      "opposite": [
+        0.15966471487200581,
+        -0.13101320029505364,
+        -0.009011731312839527
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": 1,
+      "case": [
+        0,
+        1
+      ],
+      "weight": 6.003009819774722e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "credit": 3,
+      "indices": [
+        3,
+        1
+      ],
+      "blank": [
+        [
+          0.11603123091486947,
+          -0.09534925892321251
+        ],
+        [
+          -0.06297948668329333,
+          -0.13633895988283928
+        ]
+      ],
+      "same": [
+        0.14859613478754427,
+        -0.021769622206817052,
+        0.07174198310707292
+      ],
+      "opposite": [
+        -0.0231785332206772,
+        0.1483828943057911,
+        0.10479919551222652
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": 1,
+      "case": [
+        1,
+        0
+      ],
+      "weight": 5.64102031635361e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "credit": 3,
+      "indices": [
+        3,
+        -1
+      ],
+      "blank": [
+        [
+          0.08514823448305935,
+          0.1215213764435246
+        ],
+        [
+          -0.023574496247805377,
+          0.14649883922739143
+        ]
+      ],
+      "same": [
+        -0.032692594583554946,
+        -0.14473721369332143,
+        -0.1354053277047902
+      ],
+      "opposite": [
+        0.017501988036357052,
+        -0.14734770844192363,
+        -0.10737697393172468
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": 1,
+      "case": [
+        1,
+        1
+      ],
+      "weight": 2.787535414191315e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "credit": 3,
+      "indices": [
+        4,
+        0
+      ],
+      "blank": [
+        [
+          -0.017218668531653675,
+          -0.10651384546186268
+        ],
+        [
+          0.061851769574516546,
+          -0.08840837302867549
+        ]
+      ],
+      "same": [
+        0.08781753943818324,
+        0.06268781052245856,
+        0.1028407720808768
+      ],
+      "opposite": [
+        0.061851769574516546,
+        0.08840837302867555,
+        0.1078377601676504
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": 1,
+      "case": "cross",
+      "weight": 4.634469348066149e-19,
+      "plus": {
+        "end": 5,
+        "ticks": 3,
+        "waits": 0,
+        "moves": 2,
+        "extra": -1
+      },
+      "minus": {
+        "end": 1,
+        "ticks": 3,
+        "waits": 1,
+        "moves": 0,
+        "extra": 0
+      },
+      "credit": 1,
+      "indices": [
+        1,
+        -1
+      ],
+      "blank": [
+        [
+          0.15672694209404234,
+          0.16340112733239595
+        ],
+        [
+          0.20856916317569849,
+          -0.08810316091852798
+        ]
+      ],
+      "same": [
+        0.10591141677142163,
+        -0.20011505337959345,
+        -0.09654519264082179
+      ],
+      "opposite": [
+        0.17641453459329434,
+        0.14191960673521686,
+        0.21938440614415003
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            10
+          ],
+          "after": [
+            9,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "wait"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": false,
+          "outcome": "waiting"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            8,
+            7
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            7
+          ],
+          "after": [
+            9,
+            6
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            9,
+            9
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            10,
+            6
+          ],
+          "after": [
+            7,
+            11
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": 1,
+      "case": "left",
+      "weight": 3.6499553110304165e-10,
+      "plus": {
+        "end": 5,
+        "ticks": 3,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 15,
+        "ticks": 1,
+        "waits": 0,
+        "moves": 0,
+        "extra": 0
+      },
+      "credit": 1,
+      "indices": [
+        0,
+        0
+      ],
+      "blank": [
+        [
+          0.23428886676577376,
+          0.07562920619076208
+        ],
+        [
+          0.24614024074812624,
+          0.005102137188449835
+        ]
+      ],
+      "same": [
+        0.234288866765774,
+        -0.07562920619076224,
+        0.08006995510685472
+      ],
+      "opposite": [
+        0.2461402407481264,
+        -0.005102137188449846,
+        0.14360243469811604
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            6,
+            15
+          ],
+          "kind": "reserve",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            6,
+            15
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            5,
+            15
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            6
+          ],
+          "after": [
+            7,
+            9
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": [
+        0,
+        0
+      ],
+      "weight": 1.214804309937112e-17,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "credit": -1,
+      "indices": [
+        -2,
+        0
+      ],
+      "blank": [
+        [
+          -0.08647701032282634,
+          0.18756067421593597
+        ],
+        [
+          0.15966471487200562,
+          0.13101320029505356
+        ]
+      ],
+      "same": [
+        0.02545086336433905,
+        -0.20496227306682674,
+        -0.14869930043485807
+      ],
+      "opposite": [
+        0.1596647148720059,
+        -0.13101320029505364,
+        -0.009011731312839555
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": [
+        0,
+        1
+      ],
+      "weight": 6.003009819774722e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "credit": -1,
+      "indices": [
+        -1,
+        1
+      ],
+      "blank": [
+        [
+          0.11603123091486947,
+          -0.09534925892321251
+        ],
+        [
+          -0.06297948668329333,
+          -0.13633895988283928
+        ]
+      ],
+      "same": [
+        0.08543682160263602,
+        0.12351225542133448,
+        0.1500718972986491
+      ],
+      "opposite": [
+        -0.0231785332206772,
+        0.148382894305791,
+        0.10479919551222658
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": [
+        1,
+        0
+      ],
+      "weight": 5.64102031635361e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "credit": -1,
+      "indices": [
+        -1,
+        -1
+      ],
+      "blank": [
+        [
+          0.08514823448305935,
+          0.1215213764435246
+        ],
+        [
+          -0.023574496247805377,
+          0.14649883922739143
+        ]
+      ],
+      "same": [
+        0.11520776873275135,
+        -0.0935138320887974,
+        -0.0056864044313871265
+      ],
+      "opposite": [
+        0.017501988036357108,
+        -0.14734770844192369,
+        -0.10737697393172468
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": false,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": [
+        1,
+        1
+      ],
+      "weight": 2.787535414191315e-18,
+      "plus": {
+        "end": 1,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "minus": {
+        "end": 0,
+        "ticks": 4,
+        "waits": 0,
+        "moves": 3,
+        "extra": -1
+      },
+      "credit": -1,
+      "indices": [
+        0,
+        0
+      ],
+      "blank": [
+        [
+          -0.017218668531653675,
+          -0.10651384546186268
+        ],
+        [
+          0.061851769574516546,
+          -0.08840837302867549
+        ]
+      ],
+      "same": [
+        -0.017218668531653686,
+        0.10651384546186277,
+        0.074879875250498
+      ],
+      "opposite": [
+        0.06185176957451656,
+        0.08840837302867555,
+        0.10783776016765038
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            6
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": "cross",
+      "weight": 5.251541772546777e-19,
+      "plus": {
+        "end": 5,
+        "ticks": 3,
+        "waits": 0,
+        "moves": 2,
+        "extra": 1
+      },
+      "minus": {
+        "end": 1,
+        "ticks": 3,
+        "waits": 1,
+        "moves": 0,
+        "extra": 0
+      },
+      "credit": 1,
+      "indices": [
+        -1,
+        1
+      ],
+      "blank": [
+        [
+          0.15672694209404234,
+          0.163401127332396
+        ],
+        [
+          0.20856916317569849,
+          -0.08810316091852803
+        ]
+      ],
+      "same": [
+        0.19552689875806387,
+        -0.11415995205719537,
+        0.025988177609082064
+      ],
+      "opposite": [
+        0.22473370692188843,
+        0.027532231380584693,
+        0.15686600925760086
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            0,
+            6
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            10
+          ],
+          "after": [
+            9,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "wait"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            7,
+            8
+          ],
+          "moved": false,
+          "outcome": "waiting"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            8
+          ],
+          "after": [
+            8,
+            7
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "reserve",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            7
+          ],
+          "after": [
+            9,
+            6
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            9,
+            9
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            1,
+            5
+          ],
+          "kind": "load",
+          "choice": 1,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    },
+    {
+      "field": -1,
+      "case": "left",
+      "weight": 3.6499553110304165e-10,
+      "plus": {
+        "end": 5,
+        "ticks": 3,
+        "waits": 0,
+        "moves": 1,
+        "extra": 0
+      },
+      "minus": {
+        "end": 15,
+        "ticks": 1,
+        "waits": 0,
+        "moves": 0,
+        "extra": 0
+      },
+      "credit": 1,
+      "indices": [
+        0,
+        0
+      ],
+      "blank": [
+        [
+          0.23428886676577376,
+          0.07562920619076208
+        ],
+        [
+          0.24614024074812624,
+          0.005102137188449835
+        ]
+      ],
+      "same": [
+        0.234288866765774,
+        -0.07562920619076224,
+        0.08006995510685472
+      ],
+      "opposite": [
+        0.2461402407481264,
+        -0.005102137188449846,
+        0.14360243469811604
+      ],
+      "records": [
+        {
+          "homes": [
+            0,
+            1
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 1,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            6,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": true,
+          "outcome": "strict"
+        },
+        {
+          "homes": [
+            6,
+            15
+          ],
+          "kind": "reserve",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            6
+          ],
+          "after": [
+            7,
+            7
+          ],
+          "moved": false,
+          "outcome": "transferred"
+        },
+        {
+          "homes": [
+            6,
+            15
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 5,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            7,
+            7
+          ],
+          "after": [
+            6,
+            6
+          ],
+          "moved": true,
+          "outcome": "odd"
+        },
+        {
+          "homes": [
+            5,
+            15
+          ],
+          "kind": "load",
+          "choice": 0,
+          "port": 0,
+          "answers": [
+            "ready",
+            "ready"
+          ],
+          "before": [
+            8,
+            6
+          ],
+          "after": [
+            7,
+            9
+          ],
+          "moved": true,
+          "outcome": "strict"
+        }
+      ]
+    }
+  ]
+}
