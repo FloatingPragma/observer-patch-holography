@@ -1,5 +1,21 @@
 # Duet particle and field tests
 
+**What does a moving sign carry?** In 8,192 [late-choice trials](DELAYED_CHOICE.md)
+the recipient answers a question chosen after departure more accurately
+than any early measurement on the same trusted input followed by
+classical storage. After cancellation, [the next two payments](POLARIZED_RELEASE.md)
+need only the recorded tag. A separate [three-level calculation](COHERENT_TRANSFER.md)
+tests how much coherence survives on a rare selected route.
+
+[Twelve phase comparisons](ELECTRIC_IDENTITY.md) locate one cancelled
+pair. Two pairs can give the same terminal answers. [Clocks along
+the route](CLOCK_PHASE.md) separate the two examples and predict the
+phase at the end. On free proposals [three listeners](FIRST_LIGHT.md)
+can locate a cancellation from the mean times of their first receipts.
+Even without payments, [successive face answers](DISTANT_CLOCK.md)
+can distinguish a change beyond direct contact. These calculations
+use different preparations. None by itself fixes a distance scale.
+
 **A surviving load can start a clock.** At the usual reserve,
 opposite signs cancel until only the opening excess remains. With one
 excess, [two groups of receivers](row_04/MOBILE.md) identify its hand

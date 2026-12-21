@@ -20,9 +20,15 @@ from model.candidate_laws.duet.openwave import (
     circuit_memory,
     circuit_return,
     clock_limit,
+    clock_phase,
+    coherent_transfer,
     cut_current,
+    delayed_choice,
+    distant_clock,
+    electric_identity,
     face_moments,
     final_work,
+    first_light,
     four_phases,
     free_probe,
     histories,
@@ -45,6 +51,7 @@ from model.candidate_laws.duet.openwave import (
     phase_lapse,
     phase_limit,
     plateau_wave,
+    polarized_release,
     quiet_arms,
     quiet_decay,
     quiet_echo,
@@ -363,6 +370,80 @@ def test_prices_hidden_from_one_listener_on_unrestricted_histories():
     assert rows[0]["triplet"] < rows[-1]["doublet"]
     for key in ("triplet", "doublet"):
         assert rows[0][key] > rows[1][key] > rows[2][key]
+
+
+def test_late_choice_keeps_every_miss_and_tracks_payment():
+    choice = delayed_choice.verify()
+    release = polarized_release.verify()
+    assert choice["trials"] == release["trials"] == 8192
+    live = choice["live"]
+    assert live["right"] + live["miss"] == live["tested"] == 3616
+    assert live["no_departure"] + live["tested"] + choice["cross"]["tested"] == 8192
+    assert live["score"] - live["radius99"] > choice["classical"]
+    for name in ("cross", "control", "control_cross"):
+        row = choice[name]
+        assert row["score"] + row["radius99"] < choice["classical"]
+    assert release["reverse_hits"] == 0
+    assert (
+        release["no_release"]
+        == live["no_departure"] + live["miss"] + choice["cross"]["miss"]
+    )
+    for name in ("aligned", "crossed"):
+        group = release[name]
+        for key in ("release_gap", "all_gap"):
+            gap = group[key]
+            assert abs(gap["observed"] - gap["predicted"]) < gap["radius99"]
+            assert (gap["one_sided_exact"] < 0.001) == (name == "aligned")
+    assert release["clock_gap"]["one_sided_exact"] < 3e-8
+
+
+def test_coherent_triplet_beats_both_lower_rank_bounds():
+    panel = json.loads(coherent_transfer.RECEIPT.read_text())
+    assert panel["rank"] == 10 and panel["quantum_rank_lower"] == 3
+    assert panel["dephased"] < panel["rank_one_bound"] < panel["rank_two_bound"]
+    assert panel["rank_two_bound"] < panel["fidelity"] < 1
+    assert panel["max_log10"] < -17
+    np.testing.assert_allclose(panel["forecast"], panel["measured"], rtol=0, atol=1e-12)
+
+
+def test_terminal_phases_predict_a_move_only_in_the_single_pair_panel():
+    evidence = json.loads(electric_identity.RECEIPT.read_text())
+    assert evidence["writer_pairs"] == 306 and len(evidence["routes"]) == 12
+    cases = evidence["cases"]
+    assert cases["detour"]["recovered"] == cases["short"]["recovered"]
+    assert cases["detour"]["first_move"] == [0, 0]
+    assert cases["short"]["first_move"][0] > 0.018
+    a, b = cases["pair_A"], cases["pair_B"]
+    assert a["path_sums"] == b["path_sums"]
+    assert a["gate_signs"] != b["gate_signs"]
+
+
+def test_clock_predicts_phase_and_a_retry_after_a_wait():
+    table = json.loads(clock_phase.RECEIPT.read_text())
+    assert table["edges"] == 30
+    assert len(table["cases"]) == 9
+    for case in table["cases"].values():
+        assert len(case["terminal"]) == 12
+        np.testing.assert_allclose(case["terminal"], case["predicted"], atol=1e-11, rtol=0)
+    assert abs(table["clocks_at_two"] - np.exp(-1 / 16)) < 1e-12
+    wait = table["wait"]
+    assert abs(wait["prediction"] - wait["retry_A"]) < 1e-12
+    assert abs(wait["unchanged_ratio"] - wait["retry_A"]) > 1e-4
+    assert abs(wait["reset"] - wait["retry_A"]) > 1e-3
+
+
+def test_remote_clock_pairs_and_first_receipt_bands():
+    clock = json.loads(distant_clock.RECEIPT.read_text())
+    pair = clock["pairs"]
+    assert pair["D"][1] < clock["threshold"] < pair["iid"][0] < pair["T"][0]
+    assert clock["four_answer_gap"] > 6.411e-12
+    timing = json.loads(first_light.RECEIPT.read_text())
+    assert timing["distinguishable"] == [[6], [14, 19], [20]]
+    bands = timing["bands"]
+    assert len(bands) == 6
+    for band in bands:
+        assert band["score"][1] < band["preloaded"][0] < band["independent"][0]
+    assert len({tuple(s["bands"][:3]) for s in timing["sources"]}) == 20
 
 
 def test_refusals_predict_a_funded_arrival():

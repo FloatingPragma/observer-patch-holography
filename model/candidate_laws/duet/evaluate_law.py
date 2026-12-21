@@ -28,10 +28,15 @@ from .openwave import (
     circulation,
     clock_control,
     clock_limit,
+    clock_phase,
+    coherent_transfer,
     copy_work,
     current,
     cut,
     cut_current,
+    delayed_choice,
+    distant_clock,
+    electric_identity,
     cycle,
     cycle_sample,
     deflection,
@@ -42,6 +47,7 @@ from .openwave import (
     equal_range,
     field,
     final_work,
+    first_light,
     first_return,
     flight_likelihood,
     four_phases,
@@ -73,6 +79,7 @@ from .openwave import (
     phase,
     plateau_wave,
     polarization,
+    polarized_release,
     quiet_arms,
     quiet_decay,
     quiet_echo,
@@ -177,6 +184,13 @@ def evaluate():
     stored = circuit_memory.verify()
     renewed = circuit_return.verify()
     forecast = arrival_forecast.verify()
+    transfer = coherent_transfer.verify()
+    choice = delayed_choice.verify()
+    remote = distant_clock.verify()
+    identity = electric_identity.verify()
+    phase_from_clock = clock_phase.verify()
+    first = first_light.verify()
+    follow_up = polarized_release.verify()
     for row in circuits[:2]:
         assert abs(row["quiet"] - renewed["ideal"][row["word"]][0]) < 1e-13
     assert abs(circuits[8]["quiet"] - renewed["ideal_D"][0]) < 1e-13
@@ -351,6 +365,70 @@ def evaluate():
                 "outside the circuit the opening and local loads fix the electric bill."
             ),
             source="model/candidate_laws/duet/openwave/BRIDGE_FIELD.md",
+        ),
+        "coherent_transfer": dict(
+            status="pass",
+            detail=(
+                f"On selected histories the calculated fidelity is {transfer['fidelity']:.6f}, "
+                f"above the two-level bound {transfer['rank_two_bound']}. Dephasing gives "
+                f"{transfer['dephased']:.6f}. The histories are exceptionally rare."
+            ),
+            source="model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
+        ),
+        "delayed_choice": dict(
+            status="pass",
+            detail=(
+                f"Over {choice['trials']:,} launches with prescribed contacts, the aligned "
+                f"score is {choice['live']['score']:.4f} against a classical limit of "
+                f"{choice['classical']:.4f} for trusted inputs. Dephasing gives "
+                f"{choice['control']['score']:.4f}."
+            ),
+            source="model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+        ),
+        "distant_clock": dict(
+            status="pass",
+            detail=(
+                "At 10 the first mark has the same law. Two consecutive face answers "
+                f"separate the openings by at least {remote['two_answer_gap']:.5g} "
+                "in probability. A random admission control comes close."
+            ),
+            source="model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
+        ),
+        "clock_phase": dict(
+            status="pass",
+            detail=(
+                f"Along twelve paths successive clock ratios identify {phase_from_clock['edges']} "
+                "signed edges and predict the final phase. With identical terminal contrasts, "
+                f"two preparations give a ready ratio of {phase_from_clock['clocks_at_two']:.6f} at 2."
+            ),
+            source="model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+        ),
+        "electric_identity": dict(
+            status="pass",
+            detail=(
+                f"With one writing pair, {len(identity['routes'])} paths identify the endpoints "
+                f"on all {identity['writer_pairs']} placements in the panel and recover the signed edges. "
+                "Two pairs can hide a change in the movement price."
+            ),
+            source="model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
+        ),
+        "first_light": dict(
+            status="pass",
+            detail=(
+                f"On face 7, {len(first['detectors'])} listeners distinguish {len(first['sources'])} "
+                f"source edges by bounded mean scores with a deadline of {first['deadline']:,} "
+                "questions. Two more listeners test the identification."
+            ),
+            source="model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
+        ),
+        "polarized_release": dict(
+            status="pass",
+            detail=(
+                "On all aligned trials the receipt rate at 9 changes by "
+                f"{follow_up['aligned']['all_gap']['observed']:.4f}. The reversed offer "
+                f"gives {follow_up['reverse_hits']} arrivals. Ordinary payments suffice."
+            ),
+            source="model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
         ),
         "arrival_forecast": dict(
             status="pass",
