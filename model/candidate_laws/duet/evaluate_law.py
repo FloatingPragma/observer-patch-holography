@@ -58,6 +58,7 @@ from .openwave import (
     free_age,
     second_visit,
     face_clocks,
+    face_signal,
     quiet_partner,
     impulse,
     writer,
@@ -213,6 +214,7 @@ def evaluate():
     departures = impulse.verify()
     repeat_visit = second_visit.verify()
     face = face_clocks.verify()
+    signal = face_signal.verify()
     partner = quiet_partner.verify()
     three_readings = triplet.verify()
     coincidence = shared_launch.verify()["coincidence"]
@@ -422,6 +424,45 @@ def evaluate():
                 f"{choice['control']['score']:.4f}."
             ),
             source="model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+        ),
+        "face_arrival": dict(
+            status="pass",
+            detail=(
+                "After cancellation at 13–14 the mean first-release tick count at 6 "
+                "minus that at 15 has opposite signs on two routes. The magnitude is "
+                f"at least {signal['launch']['ticks'][0]:.3f} even with every tag. "
+                f"Native trials give {signal['ordinary']['L']['tick_gap']['mean']:+.3f} "
+                f"and {signal['ordinary']['R']['tick_gap']['mean']:+.3f} with supplied preparation."
+            ),
+            source="model/candidate_laws/duet/openwave/face_signal/TRIGGER.md",
+        ),
+        "face_depth": dict(
+            status="pass",
+            detail=(
+                f"Home 6 sees magnitude three on {signal['first']['magnitudes'][2]:,} "
+                f"of {signal['first']['total']:,} first questions on face 5. "
+                f"All five releases precede any ordinary transfer in {signal['first']['clean']:,} "
+                f"trials against a prediction of {signal['clean']:.4%}."
+            ),
+            source="model/candidate_laws/duet/openwave/face_signal/DEPTH.md",
+        ),
+        "face_fork": dict(
+            status="pass",
+            detail=(
+                "After a two-pair preparation 19 and 8 see separate releases. The chance "
+                "of seeing a specified one alone at the next root question exceeds "
+                f"{signal['fork']['one_only_lower_each']:.4f}. Stored work contributes."
+            ),
+            source="model/candidate_laws/duet/openwave/face_signal/FORK.md",
+        ),
+        "face_probe": dict(
+            status="pass",
+            detail=(
+                "Reversing a trail changes the phase at 16 by "
+                f"{signal['angle']:.6f} radians. Any one interruption erases the "
+                "difference on the selected contacts. Signed crossing work also fits."
+            ),
+            source="model/candidate_laws/duet/openwave/face_signal/PROBE.md",
         ),
         "relay_depth": dict(
             status="pass",

@@ -117,6 +117,34 @@
    "detail": "Over 8,192 launches with prescribed contacts, the aligned score is 0.9530 against a classical limit of 0.8660 for trusted inputs. Dephasing gives 0.7323.",
    "source": "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
   },
+  "face_arrival": {
+   "title": "Which listener answers first?",
+   "why": "Change only the preparation route and compare two clocks after the same cancellation.",
+   "status": "pass",
+   "detail": "After cancellation at 13–14 the mean first-release tick count at 6 minus that at 15 has opposite signs on two routes. The magnitude is at least 2.334 even with every tag. Native trials give +8.348 and -7.438 with supplied preparation.",
+   "source": "model/candidate_laws/duet/openwave/face_signal/TRIGGER.md"
+  },
+  "face_depth": {
+   "title": "How far did the relay get?",
+   "why": "Ask whether a first question at 6 resolves earlier releases with no control over offers or payments.",
+   "status": "pass",
+   "detail": "Home 6 sees magnitude three on 5,852 of 131,072 first questions on face 5. All five releases precede any ordinary transfer in 5,966 trials against a prediction of 4.5275%.",
+   "source": "model/candidate_laws/duet/openwave/face_signal/DEPTH.md"
+  },
+  "face_fork": {
+   "title": "Two separate payments",
+   "why": "Test for outgoing work at two disjoint groups and account for the energy spent before cancellation.",
+   "status": "pass",
+   "detail": "After a two-pair preparation 19 and 8 see separate releases. The chance of seeing a specified one alone at the next root question exceeds 0.1495. Stored work contributes.",
+   "source": "model/candidate_laws/duet/openwave/face_signal/FORK.md"
+  },
+  "face_probe": {
+   "title": "A new detector reads the trail",
+   "why": "Change the earlier orientation and interrupt each successive release before a fresh phase comparison.",
+   "status": "pass",
+   "detail": "Reversing a trail changes the phase at 16 by 0.555556 radians. Any one interruption erases the difference on the selected contacts. Signed crossing work also fits.",
+   "source": "model/candidate_laws/duet/openwave/face_signal/PROBE.md"
+  },
   "relay_depth": {
    "title": "Counting releases using one receiver",
    "why": "Can a slower local wait reproduce the distribution of returns before payment?",
@@ -1846,6 +1874,13 @@
      "upstream_number": 8,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_signal/README.md",
+      "model/candidate_laws/duet/openwave/face_signal/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/face_signal/DEPTH.md",
+      "model/candidate_laws/duet/openwave/face_signal/MIRROR.md",
+      "model/candidate_laws/duet/openwave/face_signal/TRAIL.md",
+      "model/candidate_laws/duet/openwave/face_signal/FORK.md",
+      "model/candidate_laws/duet/openwave/face_signal/PROBE.md",
       "model/candidate_laws/duet/openwave/calorimeter/README.md",
       "model/candidate_laws/duet/openwave/calorimeter/LATE.md",
       "model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
@@ -1894,11 +1929,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. In 8,192 trials, the input bit changes listener 9’s receipt rate by 4.63 percentage points on aligned settings. Reversing the first payment gives zero receipts. The preparation and contacts are supplied. Ordinary payments explain reception. Electric identity and the radiative channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. After the same cancellation, changing the incoming route swaps which of 6 and 15 receives a release first. A second preparation pays two disjoint groups. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. In 8,192 trials, the input bit changes listener 9’s receipt rate by 4.63 percentage points on aligned settings. Reversing the first payment gives zero receipts.",
-      "limit": "The preparation and contacts are supplied. Ordinary payments explain reception. Electric identity and the radiative channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
+      "reading": "Opposite signs cancel and like signs survive. After the same cancellation, changing the incoming route swaps which of 6 and 15 receives a release first. A second preparation pays two disjoint groups.",
+      "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+      "source": "model/candidate_laws/duet/openwave/face_signal/README.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2480,6 +2515,13 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_signal/README.md",
+      "model/candidate_laws/duet/openwave/face_signal/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/face_signal/DEPTH.md",
+      "model/candidate_laws/duet/openwave/face_signal/MIRROR.md",
+      "model/candidate_laws/duet/openwave/face_signal/TRAIL.md",
+      "model/candidate_laws/duet/openwave/face_signal/FORK.md",
+      "model/candidate_laws/duet/openwave/face_signal/PROBE.md",
       "model/candidate_laws/duet/openwave/calorimeter/PHASE_CREDIT.md",
       "model/candidate_laws/duet/openwave/settled/BLIND.md",
       "model/candidate_laws/duet/openwave/settled/PHASE.md",
@@ -2522,11 +2564,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "A shared contact explains the route signal at 17. Three equal edge readings after a release exclude one source-free Maxwell step per interval on both tested meshes. Other field readings and hidden steps remain possible. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
+     "note": "A divergence-free change of the incoming trail reverses the delay between two listeners. A separate probe reads a phase. Three equal readings still exclude one free Maxwell step per interval on the tested meshes. A classical discharge with a signed probe response fits. Spatial transversality, Maxwell evolution and a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "A shared contact explains the route signal at 17. Three equal edge readings after a release exclude one source-free Maxwell step per interval on both tested meshes.",
-      "limit": "Other field readings and hidden steps remain possible. Transverse propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/PLATEAU_WAVE.md",
+      "reading": "A divergence-free change of the incoming trail reverses the delay between two listeners. A separate probe reads a phase. Three equal readings still exclude one free Maxwell step per interval on the tested meshes.",
+      "limit": "A classical discharge with a signed probe response fits. Spatial transversality, Maxwell evolution and a calibrated limiting speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/face_signal/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }

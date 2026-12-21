@@ -11,6 +11,52 @@ from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
 
+def test_face_signal_from_charges_and_clocks():
+    from .openwave.face_signal import fork, mirror, probe, rates, trail, trigger
+
+    assert trail.verify()["structural"]["short_flow_words_after_each_release"][-1] == 0
+    data = trigger.verify()
+    assert data["any_tags"]["ticks"][0] > 2.33
+    for receipt in data["receipts"]:
+        left, right = (receipt["arms"][k] for k in ("L", "R"))
+        assert left["last_two"] == right["last_two"]
+        assert left["marker"] == right["marker"]
+        assert left["local"]["6"] == right["local"]["15"]
+        assert left["local"]["15"] == right["local"]["6"]
+        assert left["local"]["6"] != left["local"]["15"]
+    branches = mirror.verify()["arms"][0]["panels"]
+    assert branches["C"]["mean_to_edge"][1] < branches["A"]["mean_to_edge"][0]
+    predictions = rates.verify()
+    p = predictions["priced"]
+    assert 0.04527 < p["no_transfer"][-1] < 0.04528
+    assert p["first_release_at_first_question"] < p["last_release_pays_6"]
+    assert fork.verify()["timing"]["one_only_lower_each"] > 0.1495
+    for result in probe.verify().values():
+        angles = {k: v["relative_angle"] for k, v in result["panels"].items()}
+        assert angles["+1 all"] - angles["-1 all"] == pytest.approx(5 / 9)
+        assert max(abs(v) for k,v in angles.items() if "wait" in k) < 1e-11
+
+
+def test_face_signal_gauss_on_observer_pairs():
+    from .openwave.face_signal import archive, gauss
+
+    saved = archive.verify()
+    assert (saved["count"], saved["both_known"], len(saved["without_reference"])) == (76,64,2)
+    assert saved["unchanged"]["waiting_above_threshold"] == 15385
+    assert all(abs(x["before"] - x["after"]) == 5 for x in saved["paid"])
+    panels = gauss.verify()["panels"]
+    assert {p["transverse_times120"] for p in panels} == {128}
+    for p in panels:
+        assert p["terminal_times120"] == 232
+        for receipt in p["receipts"]:
+            assert sum(receipt["change"]) == 0
+            assert sorted(map(abs, receipt["change"])) == [0]*6 + [1]*5 + [5]
+    plus, minus = (p for p in panels if p["arm"] == "A")
+    for a,b in zip(plus["observer15"], minus["observer15"], strict=True):
+        assert a["readings"] == [-3,-3,2]
+        assert b["readings"] == [3,3,-2]
+
+
 def test_quiet_partner_cancellation():
     from .openwave import quiet_partner
 
