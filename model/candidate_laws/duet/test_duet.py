@@ -15,9 +15,12 @@ from model.candidate_laws.duet.openwave import (
     face_moments,
     four_phases,
     free_probe,
+    joint_phase,
+    joint_phase_sample,
     late_pair,
     locator,
     many_signs,
+    meeting_phase,
     outside_tick,
     paired_exits,
     phase_lapse,
@@ -34,6 +37,7 @@ from model.candidate_laws.duet.openwave import (
     second_question,
     shared_class,
     trip_ticks,
+    triplet_memory,
     turn_memory,
     two_clocks,
     upper_order,
@@ -290,6 +294,76 @@ def test_both_witnesses_switch_on_the_separate_positive_control():
             decoded = shared_class.read(entries, table)
             assert same(decoded, {k: witness[k] for k in decoded})
             assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
+
+
+def test_joint_phase_only_survives_in_a_product_of_two_readings():
+    data = joint_phase.verify()
+    assert 0.00022 < data["minimum_per_release"] < data["bound_per_release"] < 0.332
+    first, _, other, reverse = data["readings"]
+    assert 4.17e-8 < first["incoming_match"] < 4.19e-8
+    for panel in data["readings"]:
+        for case in panel["readings"]:
+            positive, negative, erased = case["product"]
+            assert abs(positive + negative) < 1e-12 and abs(erased) < 1e-12
+    assert first["readings"][0]["product"][0] > 0.17
+    assert other["readings"][0]["product"][0] > 0.12
+    assert reverse["readings"][0]["product"][0] < -0.04
+    a = phase_limit.verify()["uniform_factor"]
+    eta = joint_phase.ETA
+    assert eta**2 * (a * eta)**23 < .001 < eta**2 * (a * eta)**22
+    assert eta**4 * a**4542 < .001 < eta**4 * a**4541
+
+
+def test_calibration_follows_a_single_through_tilt_wait_hold_and_transfer():
+    from model.candidate_laws.duet.quantum.instrument import Branch, event
+
+    for index in (0, 3):
+        sim, strict = joint_phase.opening(candidate.graph(), 1, 1)
+        sim.compare(strict, Branch((0, 0, 0, 0, index, 0)))
+        ray = candidate.basis(0)[:, 0]
+        for peer, choice, mask in [(4, 1, (0, 0)), (6, 1, (1, 0)), (6, 0, (0, 0)), (6, 1, (0, 0))]:
+            row, answers = sim.compare(event(sim, (0, peer), choice), Branch(mask))
+            ray, read = joint_phase.follow(sim, row, answers, 0, ray)
+        p = answers[-1]["probabilities"]
+        assert read is not None and read[0] == 6
+        expected = (p[0] - p[3]) / (p[0] + p[3])
+        assert abs(joint_phase.X[index] * read[2] - expected) < 1e-12
+
+
+def test_triplet_forecast_has_an_early_contrast_and_a_late_bound():
+    data = triplet_memory.verify()
+    assert data["instrument_cases"] == 36
+    assert data["forecast"]["questions"] == 3071
+    assert data["turns_for_one_in_a_thousand"] == 56357011
+    for row in data["movement"]:
+        if row["receiver"] == 1:
+            assert abs(row["contrast"]) < 1e-12
+        else:
+            assert 5.89e-6 < row["per_opening"] < 5.91e-6
+
+
+def test_the_cancellation_remembers_motion_with_the_same_holder_prices():
+    data = meeting_phase.verify()["rows"]
+    for bit in (0, 1):
+        move, stay = [next(row for row in data if row["setting"] == bit and row["route"] == name)
+                      for name in ("return", "stationary")]
+        assert move["prior_tick_prices"] == stay["prior_tick_prices"]
+        assert move["prior_holder_ticks"] == stay["prior_holder_ticks"] == [8, 4]
+        assert move["outside_product"][0] < 0 < stay["outside_product"][0]
+
+
+def test_free_exit_histories_include_all_stops_and_misses():
+    sample = json.loads(joint_phase_sample.RECEIPT.read_text())
+    assert sample["limit"] == joint_phase_sample.LIMIT == 8
+    for i, row in enumerate(sample["arms"]):
+        minus, zero, plus = row["minus_zero_plus"]
+        n = row["trials"]
+        assert row["seed"] == 202622081 + i
+        assert n == joint_phase_sample.N == minus + zero + plus
+        assert 0 < minus + plus <= row["routes"] < n
+        assert (plus - minus) / n == row["observed"]
+        assert 0 < row["s"] * row["predicted"] <= (minus + plus) / n
+        assert 0 < row["conditional_standard_error"] <= np.sqrt(minus + plus) / n
 
 
 def test_homecoming_and_empty_are_distinct_at_identical_zero_flux():

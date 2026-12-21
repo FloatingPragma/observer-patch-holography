@@ -1,0 +1,33 @@
+{
+  "limit": 8,
+  "arms": [
+    {
+      "s": 1,
+      "seed": 202622081,
+      "trials": 2048,
+      "routes": 198,
+      "minus_zero_plus": [
+        82,
+        1869,
+        97
+      ],
+      "observed": 0.00732421875,
+      "predicted": 0.00810262601047139,
+      "conditional_standard_error": 0.006486855420789038
+    },
+    {
+      "s": -1,
+      "seed": 202622082,
+      "trials": 2048,
+      "routes": 210,
+      "minus_zero_plus": [
+        102,
+        1865,
+        81
+      ],
+      "observed": -0.01025390625,
+      "predicted": -0.010171080622952083,
+      "conditional_standard_error": 0.0065347247937147515
+    }
+  ]
+}

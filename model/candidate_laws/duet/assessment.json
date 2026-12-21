@@ -342,6 +342,14 @@
    "title": "Can two local tick sequences identify the same record?",
    "why": "Hide all addresses, prices and replies of neighbours. Compare the first two questions after each ready mark and test a distant control."
   },
+  "joint_phase": {
+   "title": "Two probes with identical individual readings",
+   "why": "Reverse only a joint launch phase. Compare fresh outside answers with the predictions from the two sharp cancellation records."
+  },
+  "triplet_memory": {
+   "title": "How much do new answers add to a moving sign's history?",
+   "why": "Compare a forecaster given the launch phase with one using only subsequent readings. Bound the gain even when the detector depends on the history."
+  },
   "many_signs": {
    "title": "Many moving signs",
    "why": "Recover regional totals after free evolution and challenge the result with complementary occupations."
@@ -753,6 +761,7 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
@@ -837,6 +846,7 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
@@ -918,6 +928,7 @@
      "upstream_number": 8,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
       "model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
@@ -943,11 +954,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
+     "note": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Two surviving probes can distinguish launches jointly. Local detector records explain the correlation. Electric identity and radiative channels remain open.",
      "row_review": {
-      "reading": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment.",
-      "limit": "The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
-      "source": "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "reading": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Two surviving probes can distinguish launches jointly.",
+      "limit": "Local detector records explain the correlation. Electric identity and radiative channels remain open.",
+      "source": "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1485,6 +1496,7 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
@@ -1517,6 +1529,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",

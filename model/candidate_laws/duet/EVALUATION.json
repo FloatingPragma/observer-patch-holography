@@ -103,6 +103,20 @@
    "detail": "Two questions after a late tick, the launch contrast tends to -5.046e-07 at both 2 and 5. Long tick records distinguish the same two classes. The class alone leaves the launch uncertain.",
    "source": "model/candidate_laws/duet/openwave/LATE_PAIR.md"
   },
+  "joint_phase": {
+   "title": "Two probes with identical individual readings",
+   "why": "Reverse only a joint launch phase. Compare fresh outside answers with the predictions from the two sharp cancellation records.",
+   "status": "pass",
+   "detail": "At 6 and 5 the mean phase product is ±0.171446 on matches of probability 5.493e-05. Independent signs give zero. Two local readings predict the whole difference.",
+   "source": "model/candidate_laws/duet/openwave/JOINT_PHASE.md"
+  },
+  "triplet_memory": {
+   "title": "How much do new answers add to a moving sign's history?",
+   "why": "Compare a forecaster given the launch phase with one using only subsequent readings. Bound the gain even when the detector depends on the history.",
+   "status": "pass",
+   "detail": "The early readiness contrast at 6 is 0.00097274. After 56,357,011 nonaxial turns and another holder tick, knowing the launch improves fresh predictions by at most .001 in mean total variation given the records.",
+   "source": "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md"
+  },
   "free_probe": {
    "title": "A second sign in free motion",
    "why": "Predict a movement that distinguishes an opposite source from a like or absent one, without selecting its route.",
@@ -1063,6 +1077,7 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
@@ -1147,6 +1162,7 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
@@ -1228,6 +1244,7 @@
      "upstream_number": 8,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "model/candidate_laws/duet/openwave/ENCOUNTER.md",
       "model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
       "model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
@@ -1253,11 +1270,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment. The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
+     "note": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Two surviving probes can distinguish launches jointly. Local detector records explain the correlation. Electric identity and radiative channels remain open.",
      "row_review": {
-      "reading": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Other receivers can detect the launch even before a payment.",
-      "limit": "The signed pair has no established electric identity. A static seam and payments account for the energy. Radiation remains open.",
-      "source": "model/candidate_laws/duet/openwave/ENCOUNTER.md",
+      "reading": "At minimum reserve opposite signs disappear together almost surely. Like signs survive. Two surviving probes can distinguish launches jointly.",
+      "limit": "Local detector records explain the correlation. Electric identity and radiative channels remain open.",
+      "source": "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1795,6 +1812,7 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
@@ -1827,6 +1845,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
