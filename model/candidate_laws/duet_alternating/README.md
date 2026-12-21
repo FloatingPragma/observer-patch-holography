@@ -50,6 +50,8 @@ At split eight on the first standing pattern at zero background the detector gav
 
 ## 2b · Observer comparison
 
+In the [clock transfer test](TICKS.md) each participant's own ready ticks through payment estimate the other participant's rate. All four held refund totals agree. The inferred common ratio across backgrounds lies between 0.7665 and 0.7859 under independent replies. Counting the occasions when both waited distinguishes a competing account with the same tick sequences.
+
 The contact calibration is a supplied list of pairs from the [Duet address book](../duet/openwave/calorimeter/audit.py). Only the adjacency enters. As a separate check, [the outward transfers](test_return.py) in the new return experiment recover every one of those thirty pairs without using any scheduled refund.
 
 The [reader](read.py) knows the collector address, its clock count, the background, the calibrated contact book and the probe preparation. It gets neither the sign nor the source split for the forecast. At the observed destinations the summed log probability improves by 37.38 natural log units over always leaving the booking uncharged and 4,312.65 over charging every booking. On the charged trials it gains 31.19 over putting a charge at a uniformly unknown home. It loses 1.91 to the uncharged alternative in the resting split-four panel at zero background. All scores are in [the results](results.json). In the separate repetition it gains 4.12 over the uncharged alternative.
