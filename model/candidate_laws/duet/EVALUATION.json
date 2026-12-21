@@ -285,6 +285,27 @@
    "detail": "With three spare halves the crossing rotation is invisible. A fourth permits a new turn. Separate delays recover three clock steps and a zero extra spatial step, and distinguish a compensated control.",
    "source": "model/candidate_laws/duet/openwave/impulse/GRADIENT.md"
   },
+  "visit_filter": {
+   "title": "The same clock at two visits",
+   "why": "Does a moving sign keep the same phase step when the probability of a tick changes?",
+   "status": "pass",
+   "detail": "After the same sign returns from 6 to 0, the ground rate changes from 0.829029 to 0.803523. Both visits give 0.0625 radians per ready answer and zero per wait in selected records. The rarest matches are calculated only.",
+   "source": "model/candidate_laws/duet/openwave/second_visit/FILTERS.md"
+  },
+  "visit_price": {
+   "title": "A joint payment and the next tick",
+   "why": "Can first-visit readings predict the next answer on a move, a debit and a credit after refund?",
+   "status": "pass",
+   "detail": "All six next-answer forecasts fit the simultaneous 99% intervals in 524,288 fresh conditional launches. A debit at 0 leads to more ticks than a credit. The price-matched movement effect remains below sample resolution.",
+   "source": "model/candidate_laws/duet/openwave/second_visit/README.md"
+  },
+  "visit_control": {
+   "title": "Which traveller returns the tag?",
+   "why": "Is conditional tag agreement distinguishable from dephasing of the single travelling the other way?",
+   "status": "pass",
+   "detail": "The complementary single gives 473 matches in 599 informative pairs in the fresh draw. A loss of phase predicts half. The selection count is low across both draws (728 against 815.5 expected). The discrepancy is unresolved.",
+   "source": "model/candidate_laws/duet/openwave/second_visit/ECHO.md"
+  },
   "three_receivers": {
    "title": "One beat at three exits",
    "why": "Can early cancellation answers predict the phase on another exit and the clock at a returning sign?",
@@ -1541,7 +1562,9 @@
       "model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
       "model/candidate_laws/duet/openwave/impulse/README.md",
       "model/candidate_laws/duet/openwave/impulse/WORD.md",
-      "model/candidate_laws/duet/openwave/impulse/BIAS.md"
+      "model/candidate_laws/duet/openwave/impulse/BIAS.md",
+      "model/candidate_laws/duet/openwave/second_visit/README.md",
+      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -1564,6 +1587,10 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
+      "model/candidate_laws/duet/openwave/second_visit/README.md",
+      "model/candidate_laws/duet/openwave/second_visit/ECHO.md",
+      "model/candidate_laws/duet/openwave/second_visit/SAMPLE.md",
       "model/candidate_laws/duet/openwave/collective_modes/README.md",
       "model/candidate_laws/duet/openwave/five_receivers/README.md",
       "model/candidate_laws/duet/openwave/free_age/README.md",
@@ -1609,11 +1636,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp level starts a beat. In 6,144 releases the phase follows the holder. On a separate launch, early cancellation probabilities predict two other exits. With calibrated turns both signs give .0625 radians per mark. The two raw beats differ. A portable oscillator fits. Proper time and frequency rigidity at the independently calibrated rest energy remain open.",
+     "note": "A sharp launch starts the beat. On two visits by the same sign, ground readiness changes from .829029 to .803523. Both give .0625 radians per ready mark and zero per wait in the resolved comparison. A portable oscillator still fits. The phase inversion uses rare conditional records. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
      "row_review": {
-      "reading": "A sharp level starts a beat. In 6,144 releases the phase follows the holder. On a separate launch, early cancellation probabilities predict two other exits. With calibrated turns both signs give .0625 radians per mark.",
-      "limit": "The two raw beats differ. A portable oscillator fits. Proper time and frequency rigidity at the independently calibrated rest energy remain open.",
-      "source": "model/candidate_laws/duet/openwave/collective_modes/README.md",
+      "reading": "A sharp launch starts the beat. On two visits by the same sign, ground readiness changes from .829029 to .803523. Both give .0625 radians per ready mark and zero per wait in the resolved comparison.",
+      "limit": "A portable oscillator still fits. The phase inversion uses rare conditional records. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+      "source": "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2504,7 +2531,9 @@
       "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
       "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
       "model/candidate_laws/duet/openwave/impulse/README.md",
-      "model/candidate_laws/duet/openwave/free_age/CROSSING.md"
+      "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
+      "model/candidate_laws/duet/openwave/second_visit/README.md",
+      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

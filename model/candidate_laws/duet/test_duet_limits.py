@@ -11,6 +11,55 @@ from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
 
+def test_second_visit_phase_and_price():
+    from .openwave import second_visit
+
+    result = second_visit.verify()
+    for sign, answers in result["motion"]["signs"].items():
+        before, after = (result["rates"][sign][str(home)] for home in (6, 0))
+        assert after["p0"] / before["p0"] == pytest.approx(exp(-1 / 32))
+        assert after["angle"] == before["angle"] == 0.0625
+        assert after["wait"] == before["wait"] == 0
+        assert after["reserve_control"] == pytest.approx(7 / 96)
+        for table in answers["outcomes"].values():
+            for hit, move, debit, credit in table:
+                assert 0 < hit < 1
+                assert debit / credit == pytest.approx(exp(1 / 16))
+        _, move, debit, credit = answers["outcomes"]["0/0"][0]
+        assert move > debit + 0.01
+        assert debit > credit + 0.05
+        assert answers["changes"]["erase"]["0/0"][1] < -0.007
+    audit = result["counts"]
+    assert audit["confirmation"]["observed"][-2:] == [599, 473]
+    assert audit["combined"]["lower_tail"] < 0.001
+    assert audit["combined"]["observed"][-2] == 728
+
+
+def test_second_visit_bracket_bias():
+    from .openwave.second_visit import bracket
+
+    readings = bracket.verify()
+    pooled = readings["pooled"]
+    assert pooled["size"] == 25929 and pooled["question_ratio"] > 1.25
+    assert abs(pooled["adjusted_ratio"] - 1) < .001
+    for arm in readings["arms"].values():
+        for key in ("questions", "second_moment", "ready", "marks_6"):
+            assert abs(arm[key]["residual"]) < 2 * arm[key]["se"]
+
+
+def test_second_visit_full_instrument_and_settlement():
+    from .openwave.second_visit import echo, full, settle
+
+    assert settle.verify() == dict(blank=210, away=11, can_cancel=221,
+                                   longest_shortest=1, delivery_rounds=5)
+    for independent, reference in zip(full.verify(), echo.verify()["panels"], strict=True):
+        assert independent["sign"] == reference["sign"]
+        for key in ("informative_per_launch", "agreement"):
+            assert independent[key] == pytest.approx(reference["all_marks"][key], abs=1e-12)
+        assert reference["all_marks"]["agreement_dephased"] == 0.5
+        assert independent["agreement"] > 0.74
+
+
 def test_three_exit_prediction_and_price_slope():
     from .openwave.collective_modes import triplet
 
