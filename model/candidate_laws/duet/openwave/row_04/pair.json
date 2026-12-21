@@ -1,0 +1,38 @@
+{
+  "archive_manifests": {
+    "balanced_runs": "54a6cd00b44ab622e3fda06e3d79b886de149ca7ed4aa730941a30c0aa9af842",
+    "watch_runs": "8e3019319e1651d1c2a5158a3c85cd02e19f69da9ee43b8ccdd24e7df2e896ad"
+  },
+  "archives": {
+    "balanced_runs": {
+      "escapes": 87,
+      "first_local_payment_ticks": {
+        "maximum": 116,
+        "median": 15.0,
+        "minimum": 1
+      },
+      "immediate_reunions": 33,
+      "trials": 120
+    },
+    "watch_runs": {
+      "escapes": 87,
+      "first_local_payment_ticks": {
+        "maximum": 204,
+        "median": 17.0,
+        "minimum": 1
+      },
+      "immediate_reunions": 33,
+      "trials": 120
+    }
+  },
+  "elapsed": "Ready ticks since split through each launch holder's first subsequent payment",
+  "escapes": 174,
+  "immediate_reunions": 66,
+  "law": "ExponentialRepair, settled L0, two reserve halves",
+  "observed_escape_fraction": 0.725,
+  "predicted_escape_fraction": 0.673574570289,
+  "predicted_fraction_sd_independent_trials": 0.030267685502,
+  "projection_sha256": "f9bdb302ddbef072144dc58c491a621d399dfe626c3e560b3352f84cdd25b441",
+  "scope": "Retrospective comparison up to first reunion, contact adjacency only",
+  "trials": 240
+}

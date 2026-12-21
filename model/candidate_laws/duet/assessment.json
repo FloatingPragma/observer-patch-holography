@@ -1,0 +1,999 @@
+{
+ "title": "Duet",
+ "summary": "The observers repeatedly recognise a mobile clock disturbance on one settled 20-home sphere. The minimum reserve makes one half-unit indivisible. Diffusion explains the pulse readings. [What the proof establishes](openwave/row_04/README.md) · [Shared particle tests](openwave/README.md).",
+ "checks": {
+  "parameters": {
+   "title": "Declared inputs",
+   "why": "Separate choices from predictions."
+  },
+  "pulse": {
+   "title": "Single release",
+   "why": "Identify the same pulse across local clocks."
+  },
+  "persistence": {
+   "title": "Late detection",
+   "why": "Check whether the clock response survives free evolution."
+  },
+  "pair": {
+   "title": "Breakup control",
+   "why": "Test whether reunion implies uninterrupted contact."
+  },
+  "phase": {
+   "title": "Phase transport",
+   "why": "Distinguish source phase from receiver memory."
+  },
+  "release": {
+   "title": "Free vacancy and double",
+   "why": "Check a receiver's own record over all routes, including misses."
+  },
+  "ticks": {
+   "title": "Clock phase at fixed turns",
+   "why": "Separate clock advance from the effect of a port turn."
+  }
+ },
+ "groups": [
+  {
+   "id": "history",
+   "title": "1 · A patch is a history",
+   "intro": "The delivery check uses all 20 homes after the pulse returns.",
+   "criteria": [
+    {
+     "id": "H-BALL",
+     "title": "A journal is a ball of contacts",
+     "requires": "Version r of every journal holds exactly the repair records within its causal cone r_origin + d <= r.",
+     "why": "An observer's history is what reached it, one contact per round.",
+     "status": "open",
+     "evidence": [],
+     "note": "Delivery after four versions is checked. Earlier versions need a separate comparison."
+    },
+    {
+     "id": "H-SURFACE",
+     "title": "Journals are recovered from the surface",
+     "requires": "Every journal entry of a named observer follows from the contacts recorded on the surface of its cut.",
+     "why": "A patch of the surface holds the whole history of its observer.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "H-FIELD",
+     "title": "A patch reads as a quantum field in 2+1 dimensions",
+     "requires": "On finer screens the readings of a patch converge to a quantum field in two space dimensions and one time.",
+     "why": "The fields of physics are how observers read their histories.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "2 · The patches hold a shared world",
+   "intro": "Shared records constrain order. The contact graph has no calibrated radial or time units.",
+   "criteria": [
+    {
+     "id": "W-BALL",
+     "title": "Each observer reconstructs a ball around itself",
+     "requires": "Each observer keeps one count and three coordinates forming nested balls related by an exact frame shift.",
+     "why": "Space is how observers read their records.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "W-FIELD",
+     "title": "Surface channels decode into a 3+1D field",
+     "requires": "Surface channels generate the 3+1D field inside the observer's causal diamond.",
+     "why": "Observers see three dimensions of space while their records lie on a two-dimensional sphere.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "W-ORDER",
+     "title": "Who read whose record is one causal order",
+     "requires": "The reads between journal versions form one partial order shared by every observer.",
+     "why": "Observers agree on which event came before which.",
+     "status": "open",
+     "evidence": [],
+     "note": "Shared payments have matched keys. A whole-history order theorem remains open."
+    },
+    {
+     "id": "G1",
+     "title": "Common proper geometry and observer frames",
+     "requires": "Observers place their records in one geometry with calibrated distances and clocks and relate their frames.",
+     "why": "Einstein's equation compares regions of one shared geometry.",
+     "status": "open",
+     "evidence": [],
+     "note": "Home ticks lack a common range calibration."
+    },
+    {
+     "id": "G2",
+     "title": "Regional entropy measures the matter stress",
+     "requires": "The entropy change of a ball is the flux of the stress of the matter that moves through it.",
+     "why": "Gravity follows from entropy when entropy measures matter.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "G3",
+     "title": "Independent conservation of the regional matter stress",
+     "requires": "A stress tensor measured on the same balls is conserved independently of the entropy readings.",
+     "why": "Energy and momentum are conserved in our world.",
+     "status": "open",
+     "evidence": [],
+     "note": "Conserved total price leaves regional stress open."
+    },
+    {
+     "id": "G4",
+     "title": "Stationary generalized entropy at fixed proper volume",
+     "requires": "At the bound, the first variation of entropy plus area vanishes at fixed proper volume.",
+     "why": "Stationary entropy at fixed volume gives Einstein's equation.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "G5",
+     "title": "Ten timelike observers and shrinking-ball error control",
+     "requires": "Observers in ten states of motion read the same small balls with bounded errors.",
+     "why": "Ten frames fix all ten components of Einstein's equation.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "G6",
+     "title": "Universal coupling and one positive Newton constant",
+     "requires": "One positive coupling converts entropy into area for every source.",
+     "why": "One Newton constant holds for all matter.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "title": "3 · Layer 1 computes the laws",
+   "intro": "The active rule is the exponential comparison on L0. Its five-level hands require their own checks.",
+   "criteria": [
+    {
+     "id": "FT-SEAM",
+     "title": "One fair repair rule",
+     "requires": "Locality, conservation, fairness and recording define one complete quantum seam operation.",
+     "why": "Every settled record and coherent tie comes from this single local rule.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "FT-CONFLUENCE",
+     "title": "Every order of service gives one history",
+     "requires": "Compatible schedules leave identical observer record distributions.",
+     "why": "Shared facts cannot depend on who repairs first.",
+     "status": "open",
+     "evidence": [],
+     "note": "Reordering payment records preserves the pair verdict. Changing the repair schedule is a separate test."
+    },
+    {
+     "id": "FT-LOCAL",
+     "title": "No signal without contact",
+     "requires": "A local write leaves the statistics of every separate register unchanged.",
+     "why": "An observer learns of a distant change only through contacts.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "FT-BORN",
+     "title": "Records obey the quantum rules",
+     "requires": "Outcome weights follow traces against one state with Lueders update and Tsirelson bound.",
+     "why": "Measured frequencies follow the Born rule.",
+     "status": "open",
+     "evidence": [],
+     "note": "The tested doublet has normalized outcomes. A complete operational derivation remains open."
+    },
+    {
+     "id": "FT-CURRENT",
+     "title": "Twelve faithful port answers force su(3) + su(2) + u(1)",
+     "requires": "The twelve port answers are faithful, reversible and closed, and every turn of the cell acts through them.",
+     "why": "The gauge algebra comes out of the twelve-port cell.",
+     "status": "open",
+     "evidence": [],
+     "note": "The turn checks preserve a doublet. They do not measure the full current."
+    },
+    {
+     "id": "FT-GLOBAL",
+     "title": "Global gauge group",
+     "requires": "Loops, fluxes and charged lines select one global form of the gauge group.",
+     "why": "The global group decides which charges can occur.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    },
+    {
+     "id": "FT-PAIRS",
+     "title": "Paired unlike charges stay distinguishable",
+     "requires": "Unlike charges remain distinguishable and propagate without artificial tree trapping.",
+     "why": "Particles are differences that comparisons keep finding.",
+     "status": "open",
+     "evidence": [],
+     "note": "The two released halves have no measured opposite charges."
+    },
+    {
+     "id": "FT-MATTER",
+     "title": "Which excitation is which particle",
+     "requires": "Each lasting pattern of the law is identified with one particle type by its records.",
+     "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
+     "status": "open",
+     "evidence": [],
+     "note": "A lasting response has no species identification."
+    }
+   ]
+  },
+  {
+   "id": "layer2",
+   "title": "4 · Layer 2 lives in that world",
+   "intro": "A composite observer needs an operational comparison with its parts.",
+   "criteria": [
+    {
+     "id": "PATCH-OBSERVER",
+     "title": "A patch of observers is an observer",
+     "requires": "Pooled journals of a patch match the contact ball around the patch and agree on overlaps.",
+     "why": "A composite observer has one history, like a cell.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "title": "5 · The loop closes",
+   "intro": "The present preparation has 20 homes.",
+   "criteria": [
+    {
+     "id": "SIZE-202",
+     "title": "The level 202 sphere and the observed vacuum",
+     "requires": "From one cell area and the whole screen as horizon, the level 202 sphere gives Lambda and expansion rates.",
+     "why": "The size of the sphere sets the cosmological constant that observers measure.",
+     "status": "open",
+     "evidence": [],
+     "note": "Unassessed on Duet."
+    }
+   ]
+  },
+  {
+   "id": "openwave",
+   "title": "OpenWave empirical criteria",
+   "intro": "The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.",
+   "criteria": [
+    {
+     "id": "OW-01",
+     "title": "Charge quantization",
+     "requires": "Show integer topological charge and exclude splitting one charge into two half charges.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "static",
+     "upstream_number": 1,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/RELEASE.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
+     ],
+     "note": "The signed seam record tracks changes of load. Integer labels are supplied. No calibrated charge or independent exclusion of fractional signals.",
+     "row_review": {
+      "reading": "The signed seam record tracks changes of load.",
+      "limit": "Integer labels are supplied. No calibrated charge or independent exclusion of fractional signals.",
+      "source": "model/candidate_laws/duet/openwave/RELEASE.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-02",
+     "title": "Electron rest energy (mass)",
+     "requires": "Select a localized state dynamically, anchor 511 keV and validate another quantity fixed by the same anchor.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "static",
+     "upstream_number": 2,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/RELEASE.md",
+      "model/candidate_laws/duet/openwave/TICKS.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
+     ],
+     "note": "The logged half-unit is a supplied preparation. No dynamical mass selection or anchored prediction.",
+     "row_review": {
+      "reading": "The logged half-unit is a supplied preparation.",
+      "limit": "No dynamical mass selection or anchored prediction.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-03",
+     "title": "de Broglie clock (Zitterbewegung)",
+     "requires": "Resolve a self-starting, frequency-rigid clock at the independently calibrated rest energy divided by ℏ.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "dynamic",
+     "upstream_number": 3,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/RELEASE.md",
+      "model/candidate_laws/duet/openwave/TICKS.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
+     ],
+     "note": "A transported two-score clock shifts by −0.163627 radians per extra sender tick. The score gap and reference are supplied. The stable pulse has no such measured beat.",
+     "row_review": {
+      "reading": "A transported two-score clock shifts by −0.163627 radians per extra sender tick.",
+      "limit": "The score gap and reference are supplied. The stable pulse has no such measured beat.",
+      "source": "model/candidate_laws/duet/openwave/TICKS.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-04",
+     "title": "Particle stability (Derrick escape)",
+     "requires": "Release a prepared excitation and measure its persistence in free evolution.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "dynamic",
+     "upstream_number": 4,
+     "status": "demonstrated",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/row_04/pulse.json",
+      "model/candidate_laws/duet/openwave/row_04/pair.json",
+      "model/candidate_laws/duet/openwave/row_04/persistence.py",
+      "model/candidate_laws/duet/openwave/row_04/DESIGN.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
+     ],
+     "note": "The same mobile clock disturbance survives 103 handoffs and stays detectable at arbitrarily late local visits. Only one reserve half on the settled doublet sphere. The floor forces indivisibility. One review recommends Partial pending particle identification.",
+     "row_review": {
+      "reading": "The same mobile clock disturbance survives 103 handoffs and stays detectable at arbitrarily late local visits.",
+      "limit": "Only one reserve half on the settled doublet sphere. The floor forces indivisibility. One review recommends Partial pending particle identification.",
+      "source": "model/candidate_laws/duet/openwave/row_04/README.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-05",
+     "title": "Magnetic moment μ (g ≈ 2, magnetostatics)",
+     "requires": "Measure the stationary electron's intrinsic static dipole, gyromagnetic factor near two and Larmor response.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "dynamic",
+     "upstream_number": 5,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
+     ],
+     "note": "No Duet assessment yet. Measure the stationary electron's intrinsic static dipole, gyromagnetic factor near two and Larmor response.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Measure the stationary electron's intrinsic static dipole, gyromagnetic factor near two and Larmor response.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-06",
+     "title": "Angular momentum J (spin ℏ/2)",
+     "requires": "Measure angular momentum hbar/2 on the same identified electron.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "dynamic",
+     "upstream_number": 6,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
+     ],
+     "note": "No Duet assessment yet. Measure angular momentum hbar/2 on the same identified electron.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Measure angular momentum hbar/2 on the same identified electron.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-07",
+     "title": "Spin-½ statistics (720° double cover)",
+     "requires": "Measure a minus sign under a full turn or exchange of two cores. Test a dynamically selected half turn against a polar control for partial credit.",
+     "domain": "PARTICLE - ELECTRON",
+     "regime": "static",
+     "upstream_number": 7,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
+     ],
+     "note": "No Duet assessment yet. Measure a minus sign under a full turn or exchange of two cores. Test a dynamically selected half turn against a polar control for partial credit.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Measure a minus sign under a full turn or exchange of two cores. Test a dynamically selected half turn against a polar control for partial credit.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-08",
+     "title": "Antimatter + annihilation",
+     "requires": "Observe annihilation to radiation and test the two- and three-photon channels of positronium.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "both",
+     "upstream_number": 8,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/RELEASE.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
+     ],
+     "note": "Opposite load deviations cancel almost surely with two spare halves. A missing half prevents cancellation. Conjugate electric charges and outgoing radiation are unestablished.",
+     "row_review": {
+      "reading": "Opposite load deviations cancel almost surely with two spare halves. A missing half prevents cancellation.",
+      "limit": "Conjugate electric charges and outgoing radiation are unestablished.",
+      "source": "model/candidate_laws/duet/openwave/RELEASE.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-09",
+     "title": "Neutrinos (neutral states)",
+     "requires": "Identify electrically neutral, light excitations among the products of a decay.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "both",
+     "upstream_number": 9,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L112"
+     ],
+     "note": "No Duet assessment yet. Identify electrically neutral, light excitations among the products of a decay.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Identify electrically neutral, light excitations among the products of a decay.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-10",
+     "title": "Neutrino oscillations (PMNS)",
+     "requires": "Distinguish three neutrino flavours, observe oscillations and extract PMNS angles.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "both",
+     "upstream_number": 10,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L113"
+     ],
+     "note": "No Duet assessment yet. Distinguish three neutrino flavours, observe oscillations and extract PMNS angles.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Distinguish three neutrino flavours, observe oscillations and extract PMNS angles.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-11",
+     "title": "Lepton mass spectrum (μ, τ)",
+     "requires": "Resolve three charged-lepton minima and compare their relative masses with 1, 207 and 3477.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 11,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L114"
+     ],
+     "note": "No Duet assessment yet. Resolve three charged-lepton minima and compare their relative masses with 1, 207 and 3477.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Resolve three charged-lepton minima and compare their relative masses with 1, 207 and 3477.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-12",
+     "title": "Quarks",
+     "requires": "Recover fractional electric charge on the identified constituent.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 12,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
+     ],
+     "note": "No Duet assessment yet. Recover fractional electric charge on the identified constituent.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Recover fractional electric charge on the identified constituent.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-13",
+     "title": "Baryons: bound state (p, n)",
+     "requires": "Recover a persistent bound composite whose three constituents are identified as quarks.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 13,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L116"
+     ],
+     "note": "No Duet assessment yet. Recover a persistent bound composite whose three constituents are identified as quarks.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Recover a persistent bound composite whose three constituents are identified as quarks.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-14",
+     "title": "Baryons: mass ordering + charge profile",
+     "requires": "Distinguish neutron and proton, obtain a heavier neutron and resolve the charge distribution.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 14,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L117"
+     ],
+     "note": "No Duet assessment yet. Distinguish neutron and proton, obtain a heavier neutron and resolve the charge distribution.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Distinguish neutron and proton, obtain a heavier neutron and resolve the charge distribution.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-15",
+     "title": "Baryons: exact masses",
+     "requires": "Predict the proton and neutron rest energies of 938.3 and 939.6 MeV.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 15,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L118"
+     ],
+     "note": "No Duet assessment yet. Predict the proton and neutron rest energies of 938.3 and 939.6 MeV.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Predict the proton and neutron rest energies of 938.3 and 939.6 MeV.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-16",
+     "title": "Deuteron (binding + quadrupole)",
+     "requires": "Demonstrate deuteron binding and measure its electric quadrupole.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 16,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L119"
+     ],
+     "note": "No Duet assessment yet. Demonstrate deuteron binding and measure its electric quadrupole.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Demonstrate deuteron binding and measure its electric quadrupole.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-17",
+     "title": "Nuclear structure (levels, halos)",
+     "requires": "Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "both",
+     "upstream_number": 17,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L120"
+     ],
+     "note": "No Duet assessment yet. Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-18",
+     "title": "Mesons (π, K)",
+     "requires": "Identify pion and kaon states and a strange decay such as Lambda^0 -> p + pi-.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 18,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L121"
+     ],
+     "note": "No Duet assessment yet. Identify pion and kaon states and a strange decay such as Lambda^0 -> p + pi-.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Identify pion and kaon states and a strange decay such as Lambda^0 -> p + pi-.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-19",
+     "title": "Dark matter candidate",
+     "requires": "Demonstrate a stable neutral massive state or predict the excess gravity of galaxies from the law with amount and profile never fitted.",
+     "domain": "PARTICLE - FULL SPECTRUM",
+     "regime": "static",
+     "upstream_number": 19,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L122"
+     ],
+     "note": "No Duet assessment yet. Demonstrate a stable neutral massive state or predict the excess gravity of galaxies from the law with amount and profile never fitted.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Demonstrate a stable neutral massive state or predict the excess gravity of galaxies from the law with amount and profile never fitted.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-20",
+     "title": "Electric force (Coulomb 1/r, electrostatics)",
+     "requires": "Recover the far-field inverse-distance potential at elementary charge and derive its strength without fitting.",
+     "domain": "FORCES",
+     "regime": "static",
+     "upstream_number": 20,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
+     ],
+     "note": "No Duet assessment yet. Recover the far-field inverse-distance potential at elementary charge and derive its strength without fitting.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Recover the far-field inverse-distance potential at elementary charge and derive its strength without fitting.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-21",
+     "title": "Lorentz covariance (+ Coulomb = EM)",
+     "requires": "Establish Lorentz covariance including contraction of boosted states and an operational signal-speed bound.",
+     "domain": "FORCES",
+     "regime": "dynamic",
+     "upstream_number": 21,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
+     ],
+     "note": "No Duet assessment yet. Establish Lorentz covariance including contraction of boosted states and an operational signal-speed bound.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Establish Lorentz covariance including contraction of boosted states and an operational signal-speed bound.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-22",
+     "title": "Strong force: confinement",
+     "requires": "Measure a linear confining potential between identified colour charges near 1 GeV/fm.",
+     "domain": "FORCES",
+     "regime": "static",
+     "upstream_number": 22,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
+     ],
+     "note": "No Duet assessment yet. Measure a linear confining potential between identified colour charges near 1 GeV/fm.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Measure a linear confining potential between identified colour charges near 1 GeV/fm.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-23",
+     "title": "Running coupling",
+     "requires": "Resolve a coupling that changes with measurement scale.",
+     "domain": "FORCES",
+     "regime": "static",
+     "upstream_number": 23,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L128"
+     ],
+     "note": "No Duet assessment yet. Resolve a coupling that changes with measurement scale.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Resolve a coupling that changes with measurement scale.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-24",
+     "title": "Weak force: muon decay",
+     "requires": "Observe an identified muon decay into an electron with neutral products.",
+     "domain": "FORCES",
+     "regime": "dynamic",
+     "upstream_number": 24,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L129"
+     ],
+     "note": "No Duet assessment yet. Observe an identified muon decay into an electron with neutral products.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Observe an identified muon decay into an electron with neutral products.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-25",
+     "title": "Weak force: beta decay (n → p)",
+     "requires": "Resolve neutron decay into a proton, an electron and an antineutrino, and measure parity violation.",
+     "domain": "FORCES",
+     "regime": "dynamic",
+     "upstream_number": 25,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L130"
+     ],
+     "note": "No Duet assessment yet. Resolve neutron decay into a proton, an electron and an antineutrino, and measure parity violation.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Resolve neutron decay into a proton, an electron and an antineutrino, and measure parity violation.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-26",
+     "title": "Gravity: Newton limit (GEM)",
+     "requires": "Derive attractive inverse-square gravity between masses and obtain its strength without fitting.",
+     "domain": "FORCES",
+     "regime": "both",
+     "upstream_number": 26,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L131"
+     ],
+     "note": "No Duet assessment yet. Derive attractive inverse-square gravity between masses and obtain its strength without fitting.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Derive attractive inverse-square gravity between masses and obtain its strength without fitting.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-27",
+     "title": "Gravity: local metric phenomena",
+     "requires": "Predict light bending and gravitational time dilation or Shapiro delay.",
+     "domain": "FORCES",
+     "regime": "both",
+     "upstream_number": 27,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
+     ],
+     "note": "No Duet assessment yet. Predict light bending and gravitational time dilation or Shapiro delay.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Predict light bending and gravitational time dilation or Shapiro delay.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-28",
+     "title": "Cosmology: Λ / cosmic acceleration",
+     "requires": "Obtain an unfitted cosmological constant and identify the remaining gaps and a falsification.",
+     "domain": "FORCES",
+     "regime": "static",
+     "upstream_number": 28,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L133"
+     ],
+     "note": "No Duet assessment yet. Obtain an unfitted cosmological constant and identify the remaining gaps and a falsification.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Obtain an unfitted cosmological constant and identify the remaining gaps and a falsification.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-29",
+     "title": "EM waves (Maxwell)",
+     "requires": "Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed.",
+     "domain": "WAVES + QUANTUM EMERGENCE",
+     "regime": "dynamic",
+     "upstream_number": 29,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
+     ],
+     "note": "No Duet assessment yet. Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    },
+    {
+     "id": "OW-30",
+     "title": "Quantum wave equation (Klein-Gordon)",
+     "requires": "Show that matter waves obey ω² = k² + m² in calibrated units.",
+     "domain": "WAVES + QUANTUM EMERGENCE",
+     "regime": "dynamic",
+     "upstream_number": 30,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/RELEASE.md",
+      "model/candidate_laws/duet/openwave/TICKS.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
+     ],
+     "note": "The measured load channel has relaxation modes on the finite graph. No calibrated matter-wave dispersion.",
+     "row_review": {
+      "reading": "The measured load channel has relaxation modes on the finite graph.",
+      "limit": "No calibrated matter-wave dispersion.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": true
+     }
+    },
+    {
+     "id": "OW-31",
+     "title": "Orbital quantization (atomic structure)",
+     "requires": "Observe standing-wave bound levels with a hydrogen-like spectrum.",
+     "domain": "WAVES + QUANTUM EMERGENCE",
+     "regime": "static",
+     "upstream_number": 31,
+     "status": "open",
+     "evidence": [
+      "model/candidate_laws/duet/openwave/README.md"
+     ],
+     "sources": [
+      "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L138"
+     ],
+     "note": "No Duet assessment yet. Observe standing-wave bound levels with a hydrogen-like spectrum.",
+     "row_review": {
+      "reading": "No Duet assessment yet.",
+      "limit": "Observe standing-wave bound levels with a hydrogen-like spectrum.",
+      "source": "model/candidate_laws/duet/openwave/README.md",
+      "expected_mark": "🚧",
+      "assessed": false
+     }
+    }
+   ]
+  }
+ ]
+}

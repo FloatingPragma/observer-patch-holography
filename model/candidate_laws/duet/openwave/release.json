@@ -1,0 +1,45 @@
+{
+  "first_two_matching_reports_probability": 0.003446014073,
+  "cases": [
+    {
+      "source": 1,
+      "p4_by_last_choice": [
+        0.174726171098,
+        0.584301916906
+      ],
+      "joint_event_and_outcome4": 0.001307810737
+    },
+    {
+      "source": -1,
+      "p4_by_last_choice": [
+        0.825273828902,
+        0.415698083094
+      ],
+      "joint_event_and_outcome4": 0.002138203336
+    }
+  ],
+  "absolute_gap": 0.0008303926,
+  "receiver_only": {
+    "first_touch": "11/80",
+    "one_oriented_load": "13/1200",
+    "clean_contrast": 0.650547657805,
+    "clean_fraction_of_upper_bound": "27225/38773",
+    "unconditional_probability_gap_lower": "6/10000"
+  },
+  "reachability": [
+    {
+      "available_halves": 1,
+      "pre_cancellation_configurations": 20,
+      "one_step_to_strict": 0,
+      "can_reach_strict": 0,
+      "longest_shortest_path_in_actions": null
+    },
+    {
+      "available_halves": 2,
+      "pre_cancellation_configurations": 216,
+      "one_step_to_strict": 2,
+      "can_reach_strict": 216,
+      "longest_shortest_path_in_actions": 11
+    }
+  ]
+}

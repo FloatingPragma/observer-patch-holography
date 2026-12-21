@@ -85,6 +85,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Carry](unison_carry/README.md) | Recording excess flux removes a transport failure for one double and one vacancy. A tag on the load predicts the same endpoint. |
 | Small experiment | [Unison Twin](unison_twin/README.md) | A returning clock can record more turns than the clock at home. Matching the visit order at both ends removes that reversal. Neither order measures time in flight. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
+| Candidate | [Duet](duet/README.md) · [Scorecard](duet/SCORECARD.md) | A local work measurement sets the chance of a clock tick. Neighbours exchange a payment when both are ready. Can observers follow the resulting clock change after release? |
 
 ## What we have learned
 
