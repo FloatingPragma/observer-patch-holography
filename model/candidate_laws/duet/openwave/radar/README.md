@@ -1,5 +1,12 @@
 # What can a sender learn from a return?
 
+**Home 0 can [locate a stationary clock](LOCATE.md) at any of
+16 other homes.** Separate the three launch directions and count
+returns through the same neighbour. Pooling the launch directions
+hides the effect on the mean time. An [independent gate](THERMAL.md)
+locates the clock too. It misses a [directional imbalance](REVERSAL.md)
+that reverses when the clock moves from 2 to 15.
+
 **The clock alone can miss a [directional signal](CONE.md).**
 The first outgoing payment at the opposite home changes which
 neighbour brings the half back. The difference is [strict at
@@ -37,6 +44,7 @@ preparations. Each comparison uses only the clocks in its own row.
 
 | Spare halves | Preparation and reading | What the comparison establishes |
 | --- | --- | --- |
+| One | Stationary lower triplet away from 0 and its neighbours. Count all questions and ready answers at 0 after departure through receipt. | [Three frequencies](LOCATE.md) recover the location. The [order of the names](REVERSAL.md) tests reciprocity on the same returns. |
 | Three | At A with an extra half at 5. Follow the next payment out at each visit until 5 receives a payment on this chain. | [Thirty reports from the first 841](FORCED.md) force the links. [Joint visit frequencies](VISITS.md) recover three angular modes before thresholding and give a separate statistical estimate of work. |
 | One | Start separately at 0, 13, 5 and 19. Collect 128 first returns at each. Count ready load and face answers. | [Sender and relays](PAIRED.md) bound extra registered delay when each relay stay is local service. [The sender alone](RESPONSE.md) distinguishes two waiting laws. |
 | Two | Write on 0–1 and place the second spare at one of five separations. Count a shared ready answer or a payment. | The [spread of the pair](WIDTH.md) disagrees with a constant coefficient of 3/4 inferred from a separate angular fit. No such shared question reaches three links. |
@@ -77,7 +85,10 @@ Run from the repository root in the model environment.
 python -B -m pytest -q model/candidate_laws/duet -k test_radar_
 python -B -m model.candidate_laws.duet.openwave.radar.visits --replay
 python -B -m model.candidate_laws.duet.openwave.radar.paired --replay
+python -B -m model.candidate_laws.duet.openwave.radar.reciprocal
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Occupation.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Reversal.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Visits.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Delay.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Volume.lean

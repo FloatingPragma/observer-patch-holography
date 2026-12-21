@@ -647,6 +647,28 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_remote_clock():
+    from .openwave.radar import locate, reciprocal
+
+    report = reciprocal.verify()
+    atlas = report["location"]["templates"]
+    assert report["port_maps"]["2_15"] == [6, 1, 4]
+    assert len(atlas) == 16
+    assert report["location"]["tick_gap"] > 0.35357
+    for key, case in report["certified"].items():
+        selected, margin = locate.decode(case["locator"]["same"], atlas)
+        assert selected == key and margin > 0.00005914
+        if "direction" in case:
+            lo, hi = map(float, case["direction"])
+            assert hi < 0 if key in ("2", "9") else lo > 0
+            assert float(case["memory"][1]) < 0
+    with pytest.raises(ValueError):
+        locate.decode(["19/30"] * 3, atlas)
+    moments = report["moments"]["2"]
+    ports = np.array(moments["ready"][0])
+    assert 1.35e-6 < moments["scaled_visits"][0][0] - (ports @ ports)[0, 0] < 1.36e-6
+
+
 def test_radar_return_ports():
     from .openwave.radar import cone, endpoint
 
