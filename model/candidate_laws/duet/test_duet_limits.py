@@ -647,6 +647,39 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_clock_at_cancellation():
+    from .openwave.radar import polarity, sharp
+
+    launch = polarity.verify()
+    for reading, beat in zip(launch, sharp.verify(launch), strict=True):
+        ground, excited = reading["panels"]
+        assert abs(ground["phase"] - excited["phase"] - beat["frequency"]) < 1e-10
+        assert abs(beat["frequency"] - reading["gain"]) < 1e-10
+        assert 0 < beat["question"] < beat["frequency"]
+        assert beat["age"][0][1] * beat["age"][50][1] < 0
+        assert abs(beat["hold"][1]) < 1e-12
+        assert 0 < beat["late"] < 1e-33
+
+
+def test_radar_pair_orientation():
+    from .openwave.radar import pair_phase
+
+    rows = pair_phase.verify()["rows"]
+    assert len(rows) == 4
+    for row in rows:
+        assert row["native"]["witness"] > 0 > row["odd"]["witness"]
+        assert abs(row["erased"]["witness"]) < 1e-24
+
+
+def test_radar_log_range():
+    from .openwave.radar import attenuation
+
+    result = attenuation.verify()
+    assert result["lower_bound"] == "3/2"
+    assert result["held_upper"] == "1/18"
+    assert result["offset_witness"]["offset"] > 0
+
+
 def test_radar_neutral_scale():
     from .openwave.radar import concave, erasure, neutral
 

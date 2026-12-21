@@ -9,6 +9,7 @@ def checks():
     from . import admission, front, offset, through, transit
     from . import bill, bill_archive, relative
     from . import concave, erasure, neutral
+    from . import attenuation, pair_phase, polarity, sharp
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -41,6 +42,11 @@ def checks():
     growth = neutral.verify([double, vacancy])
     clear = erasure.verify()
     radial = concave.verify()
+    logarithm = attenuation.verify()
+    launch = polarity.verify()
+    readings = launch[0]["panels"]
+    released = sharp.verify(launch)
+    joint = pair_phase.verify()["rows"]
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -76,6 +82,22 @@ def checks():
         )
 
     return {
+        "terminal_clock": checked(
+            "POLARITY",
+            f"The terminal contrasts give {readings[0]['phase']:.7f} and {readings[1]['phase']:.7f} radians per ready tick for either sign. The difference agrees with the log change {launch[0]['gain']:.7f} at 19, also seen with no contrast.",
+        ),
+        "sharp_cancellation": checked(
+            "SHARP",
+            f"After a first hold the sharp signs give {released[0]['frequency']:.7f} and {released[1]['frequency']:.7f} radians per ready tick at cancellation. Pooling the answers gives {released[0]['question']:.7f} per question. An axial hold alone gives zero signal.",
+        ),
+        "joint_writer_phase": checked(
+            "PAIR_PHASE",
+            f"Opposite work responses on two visits. The joint orientation is positive in {len(joint)} panels and reverses if only the negative sign’s writer phase reverses.",
+        ),
+        "logarithmic_range": checked(
+            "ATTENUATION",
+            f"All common positive mixtures of log discounts give a strength ratio above {logarithm['lower_bound']}. The second work would be below {logarithm['held_upper']} against 1/12. Fitting an offset with four weights can reproduce all four intervals.",
+        ),
         "neutral_power": checked(
             "NEUTRAL",
             f"Five neutral readings give power {growth['exponent']:.6f} in a power family. A third lap gives {growth['third'][1]:.6f} against {growth['rival']:.6f} for a rival that agrees on the first two.",
