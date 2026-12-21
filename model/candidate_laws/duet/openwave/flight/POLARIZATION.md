@@ -3,7 +3,9 @@
 **Three payment probabilities recover three coordinates of the
 incoming doublet.** They predict a fourth probability at another
 group, even with both terminal tags hidden. Keeping only the
-winner's name loses the signal. A single classical record at the
+winner's name loses the signal on these first questions. With
+[intervening free transfers](RACE.md) even the final split can
+change. A single classical record at the
 meeting suffices to explain how the launch affects the later
 payments.
 
