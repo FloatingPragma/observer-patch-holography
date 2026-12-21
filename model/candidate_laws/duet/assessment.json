@@ -414,6 +414,22 @@
    "title": "A clock reads the remaining work",
    "why": "Hide all prices and payments. Test whether one listener's own fraction of ready answers identifies the freely transferable amount."
   },
+  "remaining_pair": {
+   "title": "Where the surviving pair can go",
+   "why": "Test whether two opposite signs can revisit the same homes at different times and whether either direction of a release is forbidden."
+  },
+  "remaining_listener": {
+   "title": "One listener distinguishes four outcomes",
+   "why": "Combine one comparison at the reserve floor with the ready fraction to distinguish survival from three possible final amounts."
+  },
+  "repeated_release": {
+   "title": "A recurring source on five observers' clocks",
+   "why": "Bound the next release time and test whether either direction or the interval repeats rigidly."
+  },
+  "split_release": {
+   "title": "Two outside recipients compare balances",
+   "why": "Distinguish two retained halves from two receipts of the same half."
+  },
   "second_phase": {
    "title": "New probes read an earlier cancellation",
    "why": "Use two phase preparations to isolate the effect of the signed edge at fixed detector marginals."
@@ -844,6 +860,7 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
+      "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
@@ -893,6 +910,8 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/REMAINING_PAIR.md",
+      "model/candidate_laws/duet/openwave/REMAINING_LISTENER.md",
       "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MANY_SIGNS.md",
       "model/candidate_laws/duet/openwave/LOCATOR.md",
@@ -1042,6 +1061,9 @@
       "model/candidate_laws/duet/openwave/SECOND_WITNESS.md",
       "model/candidate_laws/duet/openwave/FINAL_WORK.md",
       "model/candidate_laws/duet/openwave/OUTSIDE_WORK.md",
+      "model/candidate_laws/duet/openwave/REMAINING_LISTENER.md",
+      "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/SPLIT_RELEASE.md",
       "model/candidate_laws/duet/openwave/PAID_DECAY.md"
      ],
      "sources": [
@@ -1418,6 +1440,7 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "model/candidate_laws/duet/openwave/SECOND_MEETING.md",
+      "model/candidate_laws/duet/openwave/REMAINING_PAIR.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
@@ -1595,6 +1618,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/QUIET_WAVE.md",
+      "model/candidate_laws/duet/openwave/REPEATED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/SPLIT_RELEASE.md",
       "model/candidate_laws/duet/openwave/SECOND_PHASE.md",
       "model/candidate_laws/duet/openwave/QUIET_ARMS.md",
       "model/candidate_laws/duet/openwave/QUIET_RANK.md",
