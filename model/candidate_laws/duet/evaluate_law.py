@@ -22,6 +22,7 @@ from .openwave import (
     cycle,
     cycle_sample,
     deflection,
+    dipole,
     dispersion,
     encounter,
     equal_range,
@@ -32,6 +33,7 @@ from .openwave import (
     outgoing,
     pair_energy,
     phase,
+    range_test,
     recoil,
     release,
     return_clock,
@@ -41,6 +43,7 @@ from .openwave import (
     strict,
     ticks,
     transport_clock,
+    work_phase,
 )
 from .openwave.row_04 import confined, mobile, pair, persistence, pulse, survivor
 from .quantum import instrument, patch, surface
@@ -83,6 +86,9 @@ def evaluate():
     moving_panel = carried_current.verify()["panels"]
     coarse = backreaction.verify()["two_step"]
     steering = deflection.verify()["cases"][0]
+    potential = dipole.verify()
+    ranged = range_test.verify(potential["work_potential"])
+    phase_work = work_phase.verify()
     directions = equal_range.verify()
     heading = recoil.verify()["common"][0]
     winding = rotation.verify()["phase"]
@@ -115,6 +121,30 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "work_phase": dict(
+            status="pass",
+            detail=(
+                f"A phase step of {phase_work['unit_angle']:.6f} radians at one crossing predicts "
+                "the response of the returning single for both signs and a repeated passage."
+            ),
+            source="model/candidate_laws/duet/openwave/WORK_PHASE.md",
+        ),
+        "dipole": dict(
+            status="pass",
+            detail=(
+                f"On {potential['probes']['histories']:,} conditional histories the mean over six "
+                "source routes gives the graph potential predicted by a reserve pulse."
+            ),
+            source="model/candidate_laws/duet/openwave/DIPOLE.md",
+        ),
+        "range_test": dict(
+            status="pass",
+            detail=(
+                f"The ratio on the two interior shells is {ranged['observed_shell2_to_shell1']}. "
+                "Flat chords predict 0.292893 and the round point-source comparison gives 0.316228."
+            ),
+            source="model/candidate_laws/duet/openwave/RANGE_TEST.md",
+        ),
         "recoil": dict(
             status="pass",
             detail=(

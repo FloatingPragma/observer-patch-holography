@@ -13,6 +13,13 @@ receiver reads a damped beat. A [separate energy comparison](PAIR_ENERGY.md)
 predicts its rate in the declared units, yet a stationary hand gives
 the same curve. Identifying the beat with rest mass remains open.
 
+**A source leaves work that a second sign can measure.** A
+[face comparison](DEFLECTION.md) can change the direction of the
+second sign. Averaging six matched source routes gives a
+[potential](DIPOLE.md) predicted by a separate reserve pulse.
+The same signal survives cancellation. A sign placed at the final
+address from the start gives zero contrast on the comparable edges.
+
 [OW-04](row_04/README.md) also covers a balanced pair at low reserve
 and a distinct pulse of reserve. In [OW-08](ENCOUNTER.md), two signs
 disappear and release work. The [free vacancy test](RELEASE.md)
@@ -43,7 +50,10 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
-| [Motion after arrival](RECOIL.md) · 02, 30 | The sign's phase changes when 6 is ready. The neighbours' records determine which steps are favoured per ready tick. | The test leaves inertial recoil open. |
+| [Work and quantum phase](WORK_PHASE.md) · 01, 12, 20 | The payment at 9–18 predicts a phase on the returning single, including a second source passage. | A common phase shift is invisible. Which electric unit acts on the travelling sign remains open. |
+| [Work potential](DIPOLE.md) · 20 | The mean of six source routes has zero circulation. Every individual route has nonzero circulation. | Shortest routes to a closer endpoint can fail even after averaging. |
+| [Two range models](RANGE_TEST.md) · 20 | The second interior shell gives one third of the first. Both proposed point-source laws miss it. | Physical ranges, the far-field limit and strength need independent calibration. |
+| [Motion after arrival](RECOIL.md) · 02, 30 | The incoming phase changes how often 6 is ready. The neighbours' records determine which steps are favoured per ready tick. | The test leaves inertial recoil open. |
 | [Phase and motion](BACKREACTION.md) · 05, 20 | Pooling two phase replies hides both the link phase and the joint sign from subsequent work and motion records. | Separate phase replies resolve them. A common electric and mechanical normalization is missing. |
 | [Source and probe](DEFLECTION.md) · 20 | A source moving past a face changes which way a second sign can move. Reversing one sign reverses the effect. | At high reserve only the work and later clocks distinguish the two directions. |
 | [Two equal ranges](EQUAL_RANGE.md) · 20, 22, 23 | Changing the source route reverses the bias between two approaches at equal contact distance. | The last source position alone cannot predict the work. |

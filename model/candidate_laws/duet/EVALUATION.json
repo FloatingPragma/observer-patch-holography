@@ -2,7 +2,7 @@
  "schema": "oph.law_evaluation.v2",
  "candidate": "duet",
  "title": "Duet",
- "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
+ "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
  "parameters": {
   "beta": {
    "value": 0.0625,
@@ -46,6 +46,27 @@
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
+  },
+  "work_phase": {
+   "title": "Work and relative phase",
+   "why": "Does the same crossing give a phase that the observers can predict from a payment?",
+   "status": "pass",
+   "detail": "A phase step of 0.277778 radians at one crossing predicts the response of the returning single for both signs and a repeated passage.",
+   "source": "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+  },
+  "dipole": {
+   "title": "Signed work on all contacts",
+   "why": "Do probe payments integrate to a potential predicted by an independent clock comparison?",
+   "status": "pass",
+   "detail": "On 1,008 conditional histories the mean over six source routes gives the graph potential predicted by a reserve pulse.",
+   "source": "model/candidate_laws/duet/openwave/DIPOLE.md"
+  },
+  "range_test": {
+   "title": "Potential and distance",
+   "why": "Hold out a second shell after calibrating the first.",
+   "status": "pass",
+   "detail": "The ratio on the two interior shells is 1/3. Flat chords predict 0.292893 and the round point-source comparison gives 0.316228.",
+   "source": "model/candidate_laws/duet/openwave/RANGE_TEST.md"
   },
   "recoil": {
    "title": "Direction at the next ready tick",
@@ -409,7 +430,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/GREEN.md",
-      "model/candidate_laws/duet/openwave/DISPERSION.md"
+      "model/candidate_laws/duet/openwave/DISPERSION.md",
+      "model/candidate_laws/duet/openwave/DIPOLE.md"
      ],
      "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
@@ -554,7 +576,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
-      "model/candidate_laws/duet/openwave/BACKREACTION.md"
+      "model/candidate_laws/duet/openwave/BACKREACTION.md",
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
      ],
      "note": "The persistent sign exposes ten linear components and eight ideal generator directions. Cancellation gives a separate rank-25 reading with twelve inferred generators. Realizing twelve faithful reversible ports and the proper turns remains open."
     },
@@ -565,7 +588,8 @@
      "why": "The global group decides which charges can occur.",
      "status": "open",
      "evidence": [
-      "model/candidate_laws/duet/openwave/CURRENT.md"
+      "model/candidate_laws/duet/openwave/CURRENT.md",
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
      ],
      "note": "A uniform shift of the link generator leaves every comparison unchanged. The absolute charge reference and realized global group are open."
     },
@@ -648,7 +672,8 @@
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
-      "model/candidate_laws/duet/openwave/CUT.md"
+      "model/candidate_laws/duet/openwave/CUT.md",
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -942,7 +967,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
@@ -1132,23 +1158,26 @@
      "domain": "FORCES",
      "regime": "static",
      "upstream_number": 20,
-     "status": "open",
+     "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/DIPOLE.md",
       "model/candidate_laws/duet/openwave/DEFLECTION.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
-      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
+      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
+      "model/candidate_laws/duet/openwave/RANGE_TEST.md",
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "After a source passes a face, like signs can move apart and unlike signs together at the reserve floor. Changing the route can reverse the bias at equal range. Electric identity, calibrated radial work and the far-field strength remain open.",
+     "note": "Averaging six matched source routes gives a signed work potential predicted by an independent pulse. Cancellation leaves the same exterior reading. The held ratio 1/3 misses both range models. Electric identity, physical 1/r and independent strength remain open.",
      "row_review": {
-      "reading": "After a source passes a face, like signs can move apart and unlike signs together at the reserve floor. Changing the route can reverse the bias at equal range.",
-      "limit": "Electric identity, calibrated radial work and the far-field strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/DEFLECTION.md",
+      "reading": "Averaging six matched source routes gives a signed work potential predicted by an independent pulse. Cancellation leaves the same exterior reading.",
+      "limit": "The held ratio 1/3 misses both range models. Electric identity, physical 1/r and independent strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/DIPOLE.md",
       "expected_mark": "🚧",
       "assessed": true
      }

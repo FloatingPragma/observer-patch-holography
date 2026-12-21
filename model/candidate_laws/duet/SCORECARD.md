@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)
 
-A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).
+A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).
 
 ## Checks on the executable and records
 
@@ -11,6 +11,9 @@ A passing check reproduces the result, including any null finding.
 | What is checked | Why OPH needs it | Result |
 | --- | --- | --- |
 | Declared inputs | Separate choices from predictions. | Pass. All declared inputs pass the provenance and forbidden-input checks. |
+| Work and relative phase | Does the same crossing give a phase that the observers can predict from a payment? | Pass. A phase step of 0.277778 radians at one crossing predicts the response of the returning single for both signs and a repeated passage. [Evidence](openwave/WORK_PHASE.md) |
+| Signed work on all contacts | Do probe payments integrate to a potential predicted by an independent clock comparison? | Pass. On 1,008 conditional histories the mean over six source routes gives the graph potential predicted by a reserve pulse. [Evidence](openwave/DIPOLE.md) |
+| Potential and distance | Hold out a second shell after calibrating the first. | Pass. The ratio on the two interior shells is 1/3. Flat chords predict 0.292893 and the round point-source comparison gives 0.316228. [Evidence](openwave/RANGE_TEST.md) |
 | Direction at the next ready tick | Separate memory of the incoming hand from local detector bias. | Pass. Each matched heading has probability 0.07456239 per ready tick. Changing incoming phase changes readiness. [Evidence](openwave/RECOIL.md) |
 | Phase and motion | Test which phase changes have observable consequences for work and motion. | Pass. All 576 two-contact weights survive removing the joint sign when phase replies 0 and 3 are pooled. Separate replies detect its removal. [Evidence](openwave/BACKREACTION.md) |
 | Source, face and probe | Can a source alter a second sign's free motion without crossing either probe edge? | Pass. After the face pays, like signs at the reserve floor give a hit toward 0 with probability 0.049576. Reversing one sign redirects it toward 3. [Evidence](openwave/DEFLECTION.md) |
@@ -113,7 +116,7 @@ The present preparation has 20 homes.
 
 The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.
 
-1 demonstrated, 2 partial and 28 open of 31. Only the OpenWave maintainers award marks.
+1 demonstrated, 3 partial and 27 open of 31. Only the OpenWave maintainers award marks.
 
 | Row | Criterion | Assessment | Expected |
 | --- | --- | --- | --- |
@@ -136,7 +139,7 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | OW-17 | Nuclear structure (levels, halos) | **Open** Every distribution of a fixed surplus is reachable at equal ledger cost on settled singles. Nuclear energies, excitations and halo lifetimes require distinct preparations. [Evidence](openwave/BINDING.md) | 🚧 |
 | OW-18 | Mesons (π, K) | **Open** Only strict comparisons change the numbers of vacancies and doubles. They remove one of each. That count cannot label pions, kaons or the products of a strange decay. [Evidence](openwave/STRICT.md) | 🚧 |
 | OW-19 | Dark matter candidate | **Open** Moving work between launch regions changes the local tick rate. An independent excess in motion and light with a predicted amplitude and profile remains open. [Evidence](openwave/GRAVITY.md) | 🚧 |
-| OW-20 | Electric force (Coulomb 1/r, electrostatics) | **Open** After a source passes a face, like signs can move apart and unlike signs together at the reserve floor. Changing the route can reverse the bias at equal range. Electric identity, calibrated radial work and the far-field strength remain open. [Evidence](openwave/DEFLECTION.md) | 🚧 |
+| OW-20 | Electric force (Coulomb 1/r, electrostatics) | **Partial** Averaging six matched source routes gives a signed work potential predicted by an independent pulse. Cancellation leaves the same exterior reading. The held ratio 1/3 misses both range models. Electric identity, physical 1/r and independent strength remain open. [Evidence](openwave/DIPOLE.md) | 🚧 |
 | OW-21 | Lorentz covariance (+ Coulomb = EM) | **Open** Two observer clocks give decaying modes of the conditional position response. Boosted frame comparisons, contraction and a limiting signal speed remain open. [Evidence](openwave/DISPERSION.md) | 🚧 |
 | OW-22 | Strong force: confinement | **Open** The least work increases by one unit per extra contact at separations one through five. This bound uses integer payments. Colour, physical range and the Cornell slope remain open. [Evidence](openwave/FIELD.md) | 🚧 |
 | OW-23 | Running coupling | **Open** Two approaches at equal contact range exchange their work readings when the source changes route. A running coupling requires independent scales, strength and onset. [Evidence](openwave/EQUAL_RANGE.md) | 🚧 |

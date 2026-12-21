@@ -1,0 +1,464 @@
+{
+  "clock": [
+    {
+      "paid": 1,
+      "inferred": 1.0000000000000009,
+      "tick_9_18": [
+        2,
+        3
+      ],
+      "log10_probability": -33.074142873240355,
+      "contrast": -0.548138207415737
+    },
+    {
+      "paid": 1,
+      "inferred": 1.0000000000000149,
+      "tick_9_18": [
+        2,
+        4
+      ],
+      "log10_probability": -35.08410203931113,
+      "contrast": -0.6118923788171704
+    },
+    {
+      "paid": 1,
+      "inferred": 1.000000000000008,
+      "tick_9_18": [
+        2,
+        5
+      ],
+      "log10_probability": -37.09123363830504,
+      "contrast": -0.6538708194049224
+    }
+  ],
+  "log_ready_ratio": 0.16362712429686843,
+  "delta": 0.16362712429686813,
+  "unit_angle": 0.2777777777777779,
+  "merged_error": 2.220446049250313e-16,
+  "readings": [
+    {
+      "passes": 0,
+      "source": 1,
+      "probe": 1,
+      "tag": 0,
+      "field_from_work": 0,
+      "records": [
+        {
+          "paid": 1,
+          "inferred": 1.0000000000000009,
+          "tick_9_18": [
+            2,
+            3
+          ],
+          "log10_probability": -33.074142873240355,
+          "contrast": -0.548138207415737
+        },
+        {
+          "paid": 1,
+          "inferred": 1.0000000000000149,
+          "tick_9_18": [
+            2,
+            4
+          ],
+          "log10_probability": -35.08410203931113,
+          "contrast": -0.6118923788171704
+        }
+      ],
+      "quadratures": [
+        -0.5499737011855544,
+        -0.47560061584761054
+      ],
+      "relative_angle": 7.41914217317095e-19
+    },
+    {
+      "passes": 1,
+      "source": -1,
+      "probe": 1,
+      "tag": 0,
+      "field_from_work": 1,
+      "records": [
+        {
+          "paid": -1,
+          "inferred": -0.9999999999999967,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -32.869794788015675,
+          "contrast": -0.39714292865460565,
+          "predicted": -0.39714292865460565
+        },
+        {
+          "paid": -1,
+          "inferred": -1.000000000000004,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -34.87975395408645,
+          "contrast": -0.48570549527087203,
+          "predicted": -0.48570549527087203
+        }
+      ],
+      "quadratures": [
+        -0.3984728001384953,
+        -0.6081829045115875
+      ],
+      "relative_angle": 0.2777777777777779
+    },
+    {
+      "passes": 1,
+      "source": 1,
+      "probe": 1,
+      "tag": 0,
+      "field_from_work": -1,
+      "records": [
+        {
+          "paid": 3,
+          "inferred": 2.9999999999999853,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -32.848694932684175,
+          "contrast": -0.6571101290079815,
+          "predicted": -0.6571101290079813
+        },
+        {
+          "paid": 3,
+          "inferred": 2.999999999999992,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -34.85865409875495,
+          "contrast": -0.6911681519243981,
+          "predicted": -0.6911681519243981
+        }
+      ],
+      "quadratures": [
+        -0.6593105257903268,
+        -0.3065561096641953
+      ],
+      "relative_angle": -0.2777777777777799
+    },
+    {
+      "passes": 2,
+      "source": -1,
+      "probe": 1,
+      "tag": 0,
+      "field_from_work": 2,
+      "records": [
+        {
+          "paid": -3,
+          "inferred": -2.9999999999999933,
+          "tick_9_18": [
+            6,
+            5
+          ],
+          "log10_probability": -46.80063620697978,
+          "contrast": -0.21570043984286705,
+          "predicted": -0.21570043984286688
+        },
+        {
+          "paid": -3,
+          "inferred": -2.9999999999999933,
+          "tick_9_18": [
+            6,
+            6
+          ],
+          "log10_probability": -48.81059537305055,
+          "contrast": -0.32228169732867906,
+          "predicted": -0.3222816973286788
+        }
+      ],
+      "quadratures": [
+        -0.21642273361498898,
+        -0.6941384718951837
+      ],
+      "relative_angle": 0.5555555555555559
+    },
+    {
+      "passes": 2,
+      "source": 1,
+      "probe": 1,
+      "tag": 0,
+      "field_from_work": -2,
+      "records": [
+        {
+          "paid": 5,
+          "inferred": 4.999999999999996,
+          "tick_9_18": [
+            6,
+            5
+          ],
+          "log10_probability": -46.72802022365007,
+          "contrast": -0.7157042931715196,
+          "predicted": -0.7157042931715194
+        },
+        {
+          "paid": 5,
+          "inferred": 4.999999999999996,
+          "tick_9_18": [
+            6,
+            6
+          ],
+          "log10_probability": -48.73797938972084,
+          "contrast": -0.7174550880574335,
+          "predicted": -0.7174550880574332
+        }
+      ],
+      "quadratures": [
+        -0.7181008981761978,
+        -0.114009288344863
+      ],
+      "relative_angle": -0.5555555555555556
+    },
+    {
+      "passes": 0,
+      "source": 1,
+      "probe": -1,
+      "tag": 0,
+      "field_from_work": 0,
+      "records": [
+        {
+          "paid": 1,
+          "inferred": 1.0000000000000149,
+          "tick_9_18": [
+            2,
+            3
+          ],
+          "log10_probability": -33.074142873240355,
+          "contrast": 0.3666788564268788
+        },
+        {
+          "paid": 1,
+          "inferred": 1.0000000000000009,
+          "tick_9_18": [
+            2,
+            4
+          ],
+          "log10_probability": -35.08410203931113,
+          "contrast": 0.2573786184756153
+        }
+      ],
+      "quadratures": [
+        0.36790671602029856,
+        -0.6271456498274732
+      ],
+      "relative_angle": 1.5192169324308905e-17
+    },
+    {
+      "passes": 1,
+      "source": -1,
+      "probe": -1,
+      "tag": 0,
+      "field_from_work": 1,
+      "records": [
+        {
+          "paid": 3,
+          "inferred": 2.9999999999999987,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -32.869794788015675,
+          "contrast": 0.5240245048444021,
+          "predicted": 0.5240245048444023
+        },
+        {
+          "paid": 3,
+          "inferred": 2.9999999999999853,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -34.879753954086446,
+          "contrast": 0.43116124231889474,
+          "predicted": 0.4311612423188948
+        }
+      ],
+      "quadratures": [
+        0.5257792515503621,
+        -0.5022182756825008
+      ],
+      "relative_angle": 0.2777777777777786
+    },
+    {
+      "passes": 1,
+      "source": 1,
+      "probe": -1,
+      "tag": 0,
+      "field_from_work": -1,
+      "records": [
+        {
+          "paid": -1,
+          "inferred": -0.9999999999999967,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -32.848694932684175,
+          "contrast": 0.18122154503560703,
+          "predicted": 0.18122154503560692
+        },
+        {
+          "paid": -1,
+          "inferred": -1.000000000000004,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -34.85865409875495,
+          "contrast": 0.06386390249661648,
+          "predicted": 0.06386390249661619
+        }
+      ],
+      "quadratures": [
+        0.18182838289578426,
+        -0.7039925120083784
+      ],
+      "relative_angle": -0.27777777777777746
+    },
+    {
+      "passes": 2,
+      "source": -1,
+      "probe": -1,
+      "tag": 0,
+      "field_from_work": 2,
+      "records": [
+        {
+          "paid": 5,
+          "inferred": 5.000000000000007,
+          "tick_9_18": [
+            6,
+            5
+          ],
+          "log10_probability": -46.80063620697978,
+          "contrast": 0.641195488123826,
+          "predicted": 0.6411954881238261
+        },
+        {
+          "paid": 5,
+          "inferred": 4.999999999999989,
+          "tick_9_18": [
+            6,
+            6
+          ],
+          "log10_probability": -48.81059537305055,
+          "contrast": 0.5718886209006344,
+          "predicted": 0.5718886209006345
+        }
+      ],
+      "quadratures": [
+        0.6433425931928833,
+        -0.3387880245436964
+      ],
+      "relative_angle": 0.5555555555555562
+    },
+    {
+      "passes": 2,
+      "source": 1,
+      "probe": -1,
+      "tag": 0,
+      "field_from_work": -2,
+      "records": [
+        {
+          "paid": -3,
+          "inferred": -3.0000000000000013,
+          "tick_9_18": [
+            6,
+            5
+          ],
+          "log10_probability": -46.72802022365007,
+          "contrast": -0.018129229009241063,
+          "predicted": -0.018129229009241302
+        },
+        {
+          "paid": -3,
+          "inferred": -3.0000000000000053,
+          "tick_9_18": [
+            6,
+            6
+          ],
+          "log10_probability": -48.73797938972084,
+          "contrast": -0.13454697935534224,
+          "predicted": -0.13454697935534263
+        }
+      ],
+      "quadratures": [
+        -0.018189936484924868,
+        -0.7268673496595078
+      ],
+      "relative_angle": -0.5555555555555556
+    }
+  ],
+  "controls": [
+    {
+      "passes": 1,
+      "source": 1,
+      "probe": 1,
+      "tag": 3,
+      "field_from_work": -1,
+      "records": [
+        {
+          "paid": 3,
+          "inferred": 2.9999999999999853,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -32.848694932684175,
+          "contrast": 0.6571101290079815
+        },
+        {
+          "paid": 3,
+          "inferred": 2.999999999999992,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -34.85865409875495,
+          "contrast": 0.6911681519243981
+        }
+      ],
+      "quadratures": [
+        0.6593105257903268,
+        0.3065561096641953
+      ]
+    },
+    {
+      "passes": 1,
+      "source": 1,
+      "probe": 1,
+      "tag": 4,
+      "field_from_work": -1,
+      "records": [
+        {
+          "paid": 3,
+          "inferred": 2.9999999999999853,
+          "tick_9_18": [
+            4,
+            3
+          ],
+          "log10_probability": -31.220659344622852,
+          "contrast": 0.0
+        },
+        {
+          "paid": 3,
+          "inferred": 3.000000000000005,
+          "tick_9_18": [
+            4,
+            4
+          ],
+          "log10_probability": -33.19942358959482,
+          "contrast": 0.0
+        }
+      ],
+      "quadratures": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
