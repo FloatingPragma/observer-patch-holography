@@ -154,7 +154,7 @@ def audit(sim, op, before, after, yes, pr, code, checked, read, follow):
     checked.add((op.kind, op.index, op.choice, rec["outcome"], tuple(draw)))
 
 
-def visit(sim, hands, entries, out, first, rng, checked, clocks=None):
+def visit(sim, hands, entries, out, first, rng, checked, clocks=None, first6=None):
     settings, cdf, codes, peers, slots, rates, u, post = lottery(sim, first)
     age = np.zeros(len(out), int)
     sampled = set()
@@ -180,6 +180,17 @@ def visit(sim, hands, entries, out, first, rng, checked, clocks=None):
             if axis == int(first):
                 age[rows] += ready
         action = np.where(yes.all(axis=1), codes[k], QUIET)
+        if first6 is not None:
+            assert first and clocks is not None
+            # At 6's first question, retain a ready answer on a contact
+            # excluding 0. Read the outcome before any selection on return.
+            eligible = (
+                (slots[1, k] >= 0) & (slots[0, k] < 0)
+                & (clocks[entries, 1] == 1) & (clocks[entries, 3] == 1)
+            )
+            assert np.all(first6[entries[eligible]] == -1)
+            assert set(action[eligible]) <= {QUIET, 15, 16}
+            first6[entries[eligible]] = action[eligible] == QUIET
         turn(hands, entries[action == HOLD], u)
         moved = entries[action == MOVE]
         reads = move(hands, moved, first, u, rng)
@@ -225,14 +236,14 @@ def visit(sim, hands, entries, out, first, rng, checked, clocks=None):
     return post[MOVE]
 
 
-def panel(s, seed=SEED, clocks=None):
+def panel(s, seed=SEED, clocks=None, first6=None):
     rng = np.random.default_rng([seed, int(s < 0)])
     sim = launch(s)
     out = np.full((N, 7), -1, int)
     out[:, 0] = s
     hands = np.repeat(sim.hands[list(PAIR), None, :], N, axis=1)
     checks = [set(), set()]
-    refund = visit(sim, hands, np.arange(N), out, True, rng, checks[0], clocks)
+    refund = visit(sim, hands, np.arange(N), out, True, rng, checks[0], clocks, first6)
     again = np.flatnonzero(out[:, 4] == MOVE)
     if clocks is not None:
         assert np.array_equal(clocks[:, 3], out[:, 1])

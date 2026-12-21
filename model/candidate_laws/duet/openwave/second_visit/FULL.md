@@ -65,3 +65,38 @@ The two calculations agree on the last probability to within
 $10^{-14}$. Both use the same proposal law and native detectors.
 This rules out the reduction of the two hands as an explanation of
 the shortfall at that scale. The count discrepancy remains open.
+
+## Where the deficit starts
+
+The [stage audit](audit.py) also checks the first two probabilities
+without a matrix inverse. Among the six equally likely approved
+load settings at 6 there is one hold, one refund and four
+cancellations. Ignoring holds gives the refund probability $1/5$.
+Given refund, the number $H$ of preceding holds has probability
+$5/6^{h+1}$ at $h$. No clock calibration enters this distribution.
+
+The upper hand at 0 starts in $e_4$. Until refund it sees $h$ turns
+and the refund turns it back once. The [port operation](../../candidate.py)
+and the phase analyser give probability
+$(1+1/\sqrt5)\sin^2((h-1)\pi/12)/2$ for tag 0 or 3 combined.
+The work labels sum out. Summing this geometric series with
+$z=\exp(i\pi/6)$ gives
+
+$$
+P(0\ \text{or}\ 3\mid\text{refund})
+=\frac{1+1/\sqrt5}{4}\left(1-\Re\frac{5}{z(6-z)}\right)
+=.04251909065\ldots .
+$$
+
+Across both draws, 129,941 of 655,360 launches refund against
+131,072 expected. The descriptive binomial lower tail is .000237.
+Among these refunds, 5,356 qualify on the first tag against
+5,524.97 expected, lower tail .0100. The deficit therefore starts
+before the second visit. These checks followed inspection of the
+counts. They share records with the other tests.
+
+The sampler keeps a separate stream for each seed and sign. The
+audit verifies that all ten PCG64 initial states and increments are
+distinct. That check excludes identical initial streams. It cannot
+distinguish chance variation from every possible implementation
+error.
