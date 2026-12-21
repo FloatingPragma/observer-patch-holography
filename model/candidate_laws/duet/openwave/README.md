@@ -69,6 +69,12 @@ With every price and squared edge reading matched, reversing a
 A [stationary single](QUIET_PROBE.md) can detect the difference
 before the sign moves.
 
+**Can a third observer tell where work was left?** Even when every
+home balance and pentagon total agrees, [two opposite probes](REFUND_PROBE.md)
+recover which contacts paid a refund and in which direction. Observers
+15 and 8 see opposite changes. Reversing each trial restores the prices,
+loads and edge readings, while the clocks continue.
+
 **The sender can read the travelling phase by timing the return.**
 [Two clocks](RETURN_TIME.md) give different distributions for the
 same trip. [Four launch settings](TIME_READER.md) let the sender

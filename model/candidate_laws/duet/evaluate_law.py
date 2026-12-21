@@ -56,6 +56,7 @@ from .openwave import (
     quiet_probe,
     range_test,
     recoil,
+    refund_probe,
     release,
     return_calibration,
     return_clock,
@@ -136,6 +137,7 @@ def evaluate():
     home = home_phase.verify()["arms"]["home_waits"]
     late = clock_limit.verify()["prediction"]["late_ready_minus_wait"]
     reunion = four_phases.verify()["panels"]["home_waits"]
+    paid_edges = refund_probe.verify()["arms"]
     stops = stop_energy.verify()["rows"]
     rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
     two_gaps = dual_clock.verify()
@@ -182,6 +184,15 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "refund_probe": dict(
+            status="pass",
+            detail=(
+                "Observers 15 and 8 distinguish the two repairs with opposite payment contrasts. "
+                f"Two probes predict {2 * sum(len(a['edges']) for a in paid_edges.values())} "
+                "fully funded costs from payments to third homes."
+            ),
+            source="model/candidate_laws/duet/openwave/REFUND_PROBE.md",
+        ),
         "clock_limit": dict(
             status="pass",
             detail=(

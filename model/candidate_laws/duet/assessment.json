@@ -297,6 +297,10 @@
   "four_phases": {
    "title": "Two frequencies at each end of a trip",
    "why": "Can a late solution reconcile both calibrated clocks with a flat inertial return?"
+  },
+  "refund_probe": {
+   "title": "Recovering work from a third observer",
+   "why": "Resolve two matchings with equal withdrawals and equal pentagon totals. Predict the costs of fully funded crossings."
   }
  },
  "groups": [
@@ -624,6 +628,7 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/SPLIT.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -1182,6 +1187,7 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+      "model/candidate_laws/duet/openwave/REFUND_PROBE.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/REVERSE_RATE.md"

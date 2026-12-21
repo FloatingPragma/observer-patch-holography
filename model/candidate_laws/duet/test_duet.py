@@ -15,6 +15,7 @@ from model.candidate_laws.duet.openwave import (
     paired_exits,
     phase_lapse,
     phase_limit,
+    refund_probe,
     return_memory,
     reunion,
     ring_gate,
@@ -141,6 +142,16 @@ def test_two_gaps_at_both_ends_of_a_return():
     assert sum(arm["held_traveller_answers"] for arm in panels.values()) == 660
     for arm in panels.values():
         assert abs(arm["measured"] - arm["one_more"]) > 0.005
+
+
+def test_payments_resolve_a_difference_hidden_from_every_face_total():
+    arms = refund_probe.verify()["arms"]
+    p, s = arms["P"], arms["S"]
+    assert p["incidence"] == s["incidence"] and p["face"] == s["face"][::-1]
+    for n, detector, direction in ((1, 15, 1), (6, 8, -1)):
+        first, second = (a["edges"][n]["relay"] for a in (p, s))
+        assert all(o["detector"] == detector for o in first + second)
+        assert sum(sum(o["paid"]) for o in first) - sum(sum(o["paid"]) for o in second) == 4 * direction
 
 
 def test_motion_after_a_closed_circuit():

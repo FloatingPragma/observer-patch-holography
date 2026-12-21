@@ -1,0 +1,1895 @@
+{
+  "max_distance": 6,
+  "arms": {
+    "P": {
+      "edges": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              6,
+              0
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6,
+              0
+            ],
+            "paid": 0,
+            "drained": 26,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "plus": {
+            "path": [
+              5,
+              1
+            ],
+            "paid": 1,
+            "drained": 31,
+            "funded_cost": -1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6,
+              0,
+              1
+            ],
+            "paid": 0,
+            "drained": 25,
+            "funded_cost": 3.0
+          },
+          "signed": -1,
+          "relay": [
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                1,
+                1,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.8890312646929266,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 0.9394130628134761
+                  },
+                  {
+                    "moved": 1,
+                    "ready": [
+                      0.9172521464075163,
+                      0.9172521464075163
+                    ],
+                    "joint_ratio": 0.9394130628134751
+                  },
+                  {
+                    "moved": 2,
+                    "ready": [
+                      0.9463688550703567,
+                      0.8890312646929266
+                    ],
+                    "joint_ratio": 0.9394130628134758
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703572,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703572,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                1,
+                1,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.8890312646929261,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 0.9394130628134757
+                  },
+                  {
+                    "moved": 1,
+                    "ready": [
+                      0.9172521464075167,
+                      0.9172521464075163
+                    ],
+                    "joint_ratio": 0.9394130628134757
+                  },
+                  {
+                    "moved": 2,
+                    "ready": [
+                      0.9463688550703567,
+                      0.8890312646929266
+                    ],
+                    "joint_ratio": 0.9394130628134758
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "edge": [
+            2,
+            9
+          ],
+          "plus": {
+            "path": [
+              5,
+              1,
+              2
+            ],
+            "paid": 0,
+            "drained": 32,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13,
+              18,
+              8,
+              3,
+              2
+            ],
+            "paid": 0,
+            "drained": 27,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            9,
+            18
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9
+            ],
+            "paid": 1,
+            "drained": 30,
+            "funded_cost": -1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              19,
+              9
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 3.0
+          },
+          "signed": -1,
+          "relay": [
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            18,
+            13
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              19,
+              9,
+              18
+            ],
+            "paid": 0,
+            "drained": 27,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            13,
+            12
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18,
+              13
+            ],
+            "paid": 1,
+            "drained": 30,
+            "funded_cost": -1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 3.0
+          },
+          "signed": -1,
+          "relay": [
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            12,
+            11
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18,
+              13,
+              12
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13,
+              12
+            ],
+            "paid": 0,
+            "drained": 28,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "edge": [
+            11,
+            16
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              10,
+              11
+            ],
+            "paid": 1,
+            "drained": 29,
+            "funded_cost": -1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              11
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 3.0
+          },
+          "signed": -1,
+          "relay": [
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            16,
+            6
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              10,
+              11,
+              16
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              11,
+              16
+            ],
+            "paid": 0,
+            "drained": 27,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            6,
+            0
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              6
+            ],
+            "paid": 1,
+            "drained": 30,
+            "funded_cost": -1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 3.0
+          },
+          "signed": -1,
+          "relay": [
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "curl": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "incidence": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "face": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "S": {
+      "edges": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              6,
+              0
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 3.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6,
+              0
+            ],
+            "paid": 1,
+            "drained": 28,
+            "funded_cost": -1.0
+          },
+          "signed": 1,
+          "relay": [
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 4,
+              "opposite": 8,
+              "detector": 7,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "plus": {
+            "path": [
+              5,
+              1
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6,
+              0,
+              1
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703572,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703572,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 5,
+              "opposite": 14,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  15,
+                  10
+                ],
+                "blank": [
+                  0.9463688550703572,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703572,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "edge": [
+            2,
+            9
+          ],
+          "plus": {
+            "path": [
+              5,
+              1,
+              2
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 3.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13,
+              18,
+              8,
+              3,
+              2
+            ],
+            "paid": 1,
+            "drained": 25,
+            "funded_cost": -1.0
+          },
+          "signed": 1,
+          "relay": [
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 3,
+              "opposite": 17,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            9,
+            18
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              19,
+              9
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 19,
+              "opposite": 10,
+              "detector": 5,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            18,
+            13
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 3.0
+          },
+          "minus": {
+            "path": [
+              14,
+              19,
+              9,
+              18
+            ],
+            "paid": 1,
+            "drained": 29,
+            "funded_cost": -1.0
+          },
+          "signed": 1,
+          "relay": [
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 8,
+              "opposite": 7,
+              "detector": 17,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            13,
+            12
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18,
+              13
+            ],
+            "paid": 0,
+            "drained": 26,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13
+            ],
+            "paid": 0,
+            "drained": 31,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 14,
+              "opposite": 15,
+              "detector": 19,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            12,
+            11
+          ],
+          "plus": {
+            "path": [
+              5,
+              19,
+              9,
+              18,
+              13,
+              12
+            ],
+            "paid": 0,
+            "drained": 25,
+            "funded_cost": 3.0
+          },
+          "minus": {
+            "path": [
+              14,
+              13,
+              12
+            ],
+            "paid": 1,
+            "drained": 30,
+            "funded_cost": -1.0
+          },
+          "signed": 1,
+          "relay": [
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                1,
+                1,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.8890312646929266,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 0.9394130628134761
+                  },
+                  {
+                    "moved": 1,
+                    "ready": [
+                      0.9172521464075163,
+                      0.9172521464075163
+                    ],
+                    "joint_ratio": 0.9394130628134751
+                  },
+                  {
+                    "moved": 2,
+                    "ready": [
+                      0.9463688550703567,
+                      0.8890312646929266
+                    ],
+                    "joint_ratio": 0.9394130628134758
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                1,
+                1,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.8890312646929266,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 0.9394130628134761
+                  },
+                  {
+                    "moved": 1,
+                    "ready": [
+                      0.9172521464075163,
+                      0.9172521464075163
+                    ],
+                    "joint_ratio": 0.9394130628134751
+                  },
+                  {
+                    "moved": 2,
+                    "ready": [
+                      0.9463688550703567,
+                      0.8890312646929266
+                    ],
+                    "joint_ratio": 0.9394130628134758
+                  }
+                ]
+              }
+            },
+            {
+              "start": 17,
+              "opposite": 4,
+              "detector": 8,
+              "paid": [
+                0,
+                0,
+                0
+              ],
+              "clock": {
+                "pair": [
+                  8,
+                  3
+                ],
+                "blank": [
+                  0.9463688550703567,
+                  0.9463688550703572
+                ],
+                "splits": [
+                  {
+                    "moved": 0,
+                    "ready": [
+                      0.9463688550703567,
+                      0.9463688550703572
+                    ],
+                    "joint_ratio": 1.0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "edge": [
+            11,
+            16
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              10,
+              11
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              11
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 10,
+              "opposite": 5,
+              "detector": 15,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            16,
+            6
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              10,
+              11,
+              16
+            ],
+            "paid": 0,
+            "drained": 28,
+            "funded_cost": 3.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              11,
+              16
+            ],
+            "paid": 1,
+            "drained": 29,
+            "funded_cost": -1.0
+          },
+          "signed": 1,
+          "relay": [
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "start": 7,
+              "opposite": 3,
+              "detector": 4,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": [
+            6,
+            0
+          ],
+          "plus": {
+            "path": [
+              5,
+              15,
+              6
+            ],
+            "paid": 0,
+            "drained": 30,
+            "funded_cost": 1.0
+          },
+          "minus": {
+            "path": [
+              14,
+              10,
+              15,
+              6
+            ],
+            "paid": 0,
+            "drained": 29,
+            "funded_cost": 1.0
+          },
+          "signed": 0,
+          "relay": [
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "start": 15,
+              "opposite": 19,
+              "detector": 10,
+              "paid": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "curl": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "incidence": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "face": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
