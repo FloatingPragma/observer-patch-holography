@@ -1467,6 +1467,34 @@
    "status": "pass",
    "detail": "Both 7 and 16 see two releases on face 11 in each of 19 productive orders after two forward circuits. Retracing pays zero with the same meeting refund.",
    "source": "model/candidate_laws/duet/openwave/flight/OUTGOING.md"
+  },
+  "stable_meetings": {
+   "title": "The first payment from a stable opening",
+   "why": "Which contact records give a face payment after an opposite pair meets with no previously active face?",
+   "status": "pass",
+   "detail": "Of 270 reachable stable contact records, exactly 12 activate one payment. The meeting edge is blank and its ends are equally far from 0 in contact steps. Moving the opening from 13 to 3 breaks this test.",
+   "source": "model/candidate_laws/duet/openwave/flight/TRIGGER.md"
+  },
+  "prior_releases": {
+   "title": "Work available before cancellation",
+   "why": "Of the observed later credits, which have a fully stable past and which can also occur if the loads are held fixed?",
+   "status": "pass",
+   "detail": "In 51 of 128 free trials no face could already pay. These produced 5 units after cancellation. The other trials produced 260. Holding the pair in place gives a total between 207 and 228.",
+   "source": "model/candidate_laws/duet/openwave/flight/RECORDS.md"
+  },
+  "payment_polarization": {
+   "title": "Polarization from a payment",
+   "why": "Do three payment probabilities after cancellation predict a fourth when the receiving tags are hidden?",
+   "status": "pass",
+   "detail": "Three conditional payment probabilities recover the internal polarization and predict 5 held readings. At fixed exposure the share of fresh wins stays one half. Changing one spectator gives 0.54082.",
+   "source": "model/candidate_laws/duet/openwave/flight/POLARIZATION.md"
+  },
+  "payment_map": {
+   "title": "Contact distances from payment reports",
+   "why": "Can named participants in earlier payments recover the contact distances that predict a later release?",
+   "status": "pass",
+   "detail": "The names on 38 payments reconstruct all 30 contacts. With the meeting refund and prior stability, the map predicts whether a face pays on all 49 further eligible releases.",
+   "source": "model/candidate_laws/duet/openwave/flight/COMPASS.md"
   }
  },
  "requirements": [
@@ -1869,7 +1897,8 @@
       "model/candidate_laws/duet/openwave/radar/POWER.md",
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
       "model/candidate_laws/duet/openwave/flight/BILLS.md",
-      "model/candidate_laws/duet/openwave/flight/RESIDUE.md"
+      "model/candidate_laws/duet/openwave/flight/RESIDUE.md",
+      "model/candidate_laws/duet/openwave/flight/TRIGGER.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -1924,7 +1953,9 @@
       "model/candidate_laws/duet/openwave/second_visit/README.md",
       "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
       "model/candidate_laws/duet/openwave/radar/RACE.md",
-      "model/candidate_laws/duet/openwave/flight/BALANCE.md"
+      "model/candidate_laws/duet/openwave/flight/BALANCE.md",
+      "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/flight/RECORDS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -2057,7 +2088,8 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/FREE.md",
       "model/candidate_laws/duet/openwave/flight/MATCHED.md",
-      "model/candidate_laws/duet/openwave/flight/FREE.md"
+      "model/candidate_laws/duet/openwave/flight/FREE.md",
+      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -2129,14 +2161,15 @@
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/frames/CHART.md",
       "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
-      "model/candidate_laws/duet/openwave/radar/PHASE.md"
+      "model/candidate_laws/duet/openwave/radar/PHASE.md",
+      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
+     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three conditional payment rates recover the internal orientation even with the terminal tags hidden. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
      "row_review": {
-      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response.",
+      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three conditional payment rates recover the internal orientation even with the terminal tags hidden.",
       "limit": "The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
       "source": "model/candidate_laws/duet/openwave/frames/CHART.md",
       "expected_mark": "🚧",
@@ -2249,16 +2282,21 @@
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/ORDER.md",
-      "model/candidate_laws/duet/openwave/flight/OUTGOING.md"
+      "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
+      "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/flight/RECORDS.md",
+      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md",
+      "model/candidate_laws/duet/openwave/flight/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. After the same cancellation, changing the incoming route swaps which of 6 and 15 receives a release first. A second preparation pays two disjoint groups. Following two free releases a second pair reads the first orientation in its phase. Even without prescribed contacts, two late sums at 1 recover both opening signs for four known placements. With one pair from 0 and 13, recorded prices predict the full remaining payout on 128 free releases. In 79 cases observers receive a total of 265 units causally after cancellation. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. After the same cancellation, changing the incoming route swaps which of 6 and 15 receives a release first. A second preparation pays two disjoint groups. Following two free releases a second pair reads the first orientation in its phase. Even without prescribed contacts, two late sums at 1 recover both opening signs for four known placements. With one pair from 0 and 13, recorded prices predict the full remaining payout on 128 free releases. In 79 cases observers receive a total of 265 units causally after cancellation.",
+      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair.",
       "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/flight/BALANCE.md",
+      "source": "model/candidate_laws/duet/openwave/flight/README.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2614,7 +2652,9 @@
       "model/candidate_laws/duet/openwave/flight/RESIDUE.md",
       "model/candidate_laws/duet/openwave/flight/MATCHED.md",
       "model/candidate_laws/duet/openwave/flight/FREE.md",
-      "model/candidate_laws/duet/openwave/flight/BALANCE.md"
+      "model/candidate_laws/duet/openwave/flight/BALANCE.md",
+      "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -2654,7 +2694,8 @@
       "model/candidate_laws/duet/openwave/radar/PAIRED.md",
       "model/candidate_laws/duet/openwave/radar/VOLUME.md",
       "model/candidate_laws/duet/openwave/radar/RACE.md",
-      "model/candidate_laws/duet/openwave/flight/ORDER.md"
+      "model/candidate_laws/duet/openwave/flight/ORDER.md",
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2943,16 +2984,20 @@
       "model/candidate_laws/duet/openwave/flight/BILLS.md",
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/ORDER.md",
-      "model/candidate_laws/duet/openwave/flight/OUTGOING.md"
+      "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
+      "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
+      "model/candidate_laws/duet/openwave/flight/RECORDS.md",
+      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work. Returns at 0–1 predict all 16 phase contrasts using a separate angle calibration. At equal travel counts and meeting refund, two listeners see two payments or none according to the preceding route. A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
+     "note": "A route change at fixed divergence reverses the first-release delay. In 64 events the signed sum changes by five, contrary to free Maxwell evolution on the tested electric reading. Calibrated returns predict 16 phase contrasts. At a stable meeting the polarization changes both first-payment probabilities together while the relative share stays fixed. A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work. Returns at 0–1 predict all 16 phase contrasts using a separate angle calibration. At equal travel counts and meeting refund, two listeners see two payments or none according to the preceding route.",
+      "reading": "A route change at fixed divergence reverses the first-release delay. In 64 events the signed sum changes by five, contrary to free Maxwell evolution on the tested electric reading. Calibrated returns predict 16 phase contrasts. At a stable meeting the polarization changes both first-payment probabilities together while the relative share stays fixed.",
       "limit": "A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
+      "source": "model/candidate_laws/duet/openwave/flight/POLARIZATION.md",
       "expected_mark": "🚧",
       "assessed": true
      }

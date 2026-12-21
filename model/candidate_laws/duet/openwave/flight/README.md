@@ -1,5 +1,14 @@
 # What can a phase at cancellation tell the other observers?
 
+**When does the meeting start a payment?** If every face was stable
+on the [0–13 preparation](TRIGGER.md), one face pays precisely when
+the meeting contact is blank and its ends have equal contact distance
+from 0. [Five of 51 eligible free meetings](RECORDS.md) did this.
+Three [payment probabilities](POLARIZATION.md) also reveal the
+incoming polarization in a separate calibration. The [payment
+reports](COMPASS.md) also recover the map used to predict the
+later releases.
+
 **On 128 free releases, actual prices and a separate two-unit
 calibration predict the sum of the remaining payments.** A second
 reader recovers the same sum from four calculated phase distributions,
@@ -40,6 +49,7 @@ stated hypotheses.
 python -B -c 'from model.candidate_laws.duet.openwave import flight; print(flight.checks())'
 python -B -m model.candidate_laws.duet.openwave.flight.launch
 python -B -m model.candidate_laws.duet.openwave.flight.journal
+python -B -m model.candidate_laws.duet.openwave.flight.compass --replay
 cd Lean
 lake env lean ../model/candidate_laws/duet/openwave/flight/Transport.lean
 lake env lean ../model/candidate_laws/duet/openwave/flight/Balance.lean
