@@ -1,5 +1,11 @@
 # What can a sender learn from a return?
 
+**The last arrival and all the crossing counts leave out information.**
+Two [routes with the same counts](MEMORY.md) give different odds
+for the next payment. The repeated returns require nine coordinates
+in a fixed linear description. On those same contacts, [twelve path
+probabilities](ONE_TICK.md) recover the phase of a single ready answer.
+
 **Home 0 can [locate a stationary clock](LOCATE.md) at any of
 16 other homes.** Separate the three launch directions and count
 returns through the same neighbour. Pooling the launch directions
@@ -86,7 +92,10 @@ python -B -m pytest -q model/candidate_laws/duet -k test_radar_
 python -B -m model.candidate_laws.duet.openwave.radar.visits --replay
 python -B -m model.candidate_laws.duet.openwave.radar.paired --replay
 python -B -m model.candidate_laws.duet.openwave.radar.reciprocal
+python -B -m model.candidate_laws.duet.openwave.radar.memory
+python -B -m model.candidate_laws.duet.openwave.radar.one_tick
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Memory.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Occupation.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Reversal.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Visits.lean

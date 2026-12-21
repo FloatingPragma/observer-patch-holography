@@ -5,6 +5,7 @@ def checks():
     from . import bridge, forced, paired, phase, response, visits, volume, width
     from . import echo_phase, power, race
     from . import cone, endpoint, reciprocal
+    from . import memory, one_tick
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -22,6 +23,8 @@ def checks():
     clocks = endpoint.verify()
     returns = cone.verify(clocks, proof["neighbours"])
     remote = reciprocal.verify()
+    repeated = memory.verify()
+    tick = one_tick.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -57,6 +60,18 @@ def checks():
         )
 
     return {
+        "payment_memory": checked(
+            "MEMORY",
+            f"The same last payment and directed counts give next-port shares {float(repeated['held']['252']['observed']):.8f} and {float(repeated['held']['522']['observed']):.8f}. Repeated returns force at least nine coordinates for a fixed linear predictor.",
+        ),
+        "payment_balance": checked(
+            "MEMORY",
+            "Four backtracks suffice to violate a positivity test for equilibrium reversible memory. Suppressing the readiness phase restores positivity on the same test.",
+        ),
+        "one_tick": checked(
+            "ONE_TICK",
+            f"Twelve path probabilities give {float(tick['short']['step'])} radians per ready answer. One-answer tables independently predict all 81 entries for ready, wait, ready. No independent rest energy enters the test.",
+        ),
         "locate_clock": checked(
             "LOCATE",
             f"Three same-port probabilities at 0 distinguish {len(location['templates'])} locations even with an error of 0.000029 each. An independent gate predicts the mean times by launch port to within {location['clock_error']:.6f} ticks.",

@@ -522,10 +522,10 @@ def test_free_signal_link_from_two_receipts():
 
     recovered = Counter()
     for run in json.loads(late.OUT.read_text())["runs"]:
-        for event in run["seal"]["events"]:
-            if "strict" not in event:
+        for entry in run["seal"]["events"]:
+            if "strict" not in entry:
                 continue
-            before, after = event["before"], event["after"]
+            before, after = entry["before"], entry["after"]
             gain = after["load"][0] - before["load"][0]
             debit2 = sum(before["reserve2"]) - sum(after["reserve2"])
             assert abs(gain) == 1 and (debit2 + 2) % 4 == 0
@@ -645,6 +645,21 @@ def test_frame_relative_sign():
     assert results["1"]["upper"]["1"]["routes"]["forward"]["plus"][4] == pytest.approx(
         0.095336, abs=1e-6
     )
+
+
+def test_radar_repeated_payments():
+    from .openwave.radar import memory, one_tick
+
+    result = memory.verify()
+    a, b = (result["held"][word] for word in ("252", "522"))
+    assert float(b["observed"]) - float(a["observed"]) > 2.125e-5
+    assert float(result["quadratic"]) < 0 < float(result["zero_phase"])
+    assert len(result["inputs"]) == 100
+    clock = one_tick.verify()
+    assert len(clock["short"]["inputs"]) == 12
+    assert float(clock["angle"]) == float(clock["short"]["step"]) == 0.0625
+    assert clock["measured"] == clock["forecast"]
+    assert float(clock["zero"]) - float(clock["measured"]) > 0.0036
 
 
 def test_radar_remote_clock():
