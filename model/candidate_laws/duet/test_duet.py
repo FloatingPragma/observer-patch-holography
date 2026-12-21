@@ -15,6 +15,8 @@ from model.candidate_laws.duet.openwave import (
     reunion,
     ring_gate,
     trip_ticks,
+    turn_memory,
+    upper_order,
 )
 from model.candidate_laws.duet.receipts import same
 
@@ -83,6 +85,24 @@ def test_trip_ticks_at_matched_prices():
         for arm in panel["arms"]:
             held = next(row for row in arm["withheld"] if row["index"] == 13)
             assert abs(held["observed"] - held["same_population_other_time"]) > 0.008
+
+
+def test_turn_memory_at_fixed_score():
+    witness = turn_memory.verify()
+    for panel in witness["panels"]:
+        contrast = [arm["minus"] - arm["plus"] for arm in panel["controls"]]
+        np.testing.assert_allclose(contrast, [-0.5, 0, 1, -1, 1, -0.5], atol=2e-12)
+    assert witness["witness"]["exact_homogeneous"] == 24
+
+
+def test_upper_turn_order_before_cancellation():
+    result = upper_order.verify()
+    a, b = result["panels"][0]["distinct_port"]
+    assert abs(a["before_tags"] - b["before_tags"]) < 1e-14
+    assert b["phase4"] - a["phase4"] > 0.028
+    for row in (a, b):
+        fixed = row["protected_placement"]
+        assert abs(fixed["phase4_per_opening"] / fixed["before_tags"] - row["phase4"]) < 1e-12
 
 
 def test_additive_energy_controls():

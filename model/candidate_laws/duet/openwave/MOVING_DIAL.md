@@ -159,3 +159,10 @@ independent rest energy and a spatial wavelength on the same mode
 distinct questions. The [rest-frequency implication](../../../../Lean/Geometry/InternalClockRestFrequency.lean)
 assumes the mass and frame. [P4](../../REQUIREMENTS.md) still needs
 a calibrated momentum and a held dispersion test.
+
+On separate preparations [two frequencies](DUAL_CLOCK.md)
+resolve whole periods of the slow beat, and [three ready
+moments](FACE_MOMENTS.md) predict filtering on the way to a refund.
+At one score [repeated turns](TURN_MEMORY.md) alone give a period
+of twelve, even when the vacancy stays home. A periodic tag by
+itself cannot select the clock that belongs in a dispersion law.
