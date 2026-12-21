@@ -873,6 +873,10 @@
   "one_tick": {
    "title": "One ready answer between payments",
    "why": "Can the observers recover a phase without a phase setting in their reader, then predict an extra sequence of answers?"
+  },
+  "randomized_clock_price": {
+   "title": "Weighing the clock on the same visit",
+   "why": "Can two answers and a randomized payment direction calibrate the internal gap without selecting a sharp hand?"
   }
  },
  "groups": [
@@ -1337,7 +1341,8 @@
       "model/candidate_laws/duet/openwave/radar/RACE.md",
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
-      "model/candidate_laws/duet/openwave/flight/RECORDS.md"
+      "model/candidate_laws/duet/openwave/flight/RECORDS.md",
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -1414,16 +1419,17 @@
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
      "row_review": {
-      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio.",
+      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit.",
       "limit": "A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "source": "model/candidate_laws/duet/openwave/radar/SPENDING.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2298,7 +2304,8 @@
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
-      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -2500,7 +2507,8 @@
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

@@ -647,6 +647,16 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_visit_price():
+    from .openwave.radar import spending
+
+    report = spending.verify()
+    assert report["calibration"]["gap"] == pytest.approx(1)
+    for case in report["visits"].values():
+        assert float(case["paid"]) - float(case["blocked"]) > 0.026
+    assert report["precision"]["minimum"] > 4 * report["precision"]["error"]
+
+
 def test_radar_repeated_payments():
     from .openwave.radar import memory, one_tick
 

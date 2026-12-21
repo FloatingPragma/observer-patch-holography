@@ -8,6 +8,7 @@ after **ready, wait, ready**. The phase setting enters the forward
 model. Neither inversion receives it as an input.
 
 [Reader](one_tick.py) · [Tables and predictions](one_tick.json)
+· [Work calibration](SPENDING.md)
 · [Why nine coordinates suffice](MEMORY.md) · [Rule](../../SPEC.md)
 
 ## 2a · Where the clock is read
