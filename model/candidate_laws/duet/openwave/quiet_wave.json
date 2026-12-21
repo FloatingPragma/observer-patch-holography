@@ -1,0 +1,22 @@
+{
+  "modes_at_most": 11,
+  "launch": "Y",
+  "detector": "third ready at 15 after ignored questions or ready marks",
+  "initial_above": "4.11e-10",
+  "cases": [
+    {
+      "degree": 1,
+      "stride": 600000,
+      "contrasts": 12,
+      "late_upper": "5.2e-20",
+      "error_above": "2e-13"
+    },
+    {
+      "degree": 2,
+      "stride": 1000000,
+      "contrasts": 62,
+      "late_upper": "1.5e-33",
+      "error_above": "1.78e-28"
+    }
+  ]
+}

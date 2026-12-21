@@ -326,6 +326,30 @@
    "title": "A second answer without scheduled contacts",
    "why": "Reverse just the opening phase at 0. Sum all preceding questions and compare readiness at 6 with axial and distant controls."
   },
+  "quiet_arms": {
+   "title": "Two listeners without a moving load",
+   "why": "Predict a third answer at 15 from earlier rates and a third answer at 7. Match signed turns to check the source of the signal."
+  },
+  "quiet_echo": {
+   "title": "A phase signal across two quiet links",
+   "why": "Test whether equilibrium spectators keep a launch at 0 hidden from observer 15."
+  },
+  "quiet_rank": {
+   "title": "Three launch readings at a single listener",
+   "why": "Compare equal individual rates with the full distribution of three ready and wait answers."
+  },
+  "quiet_decay": {
+   "title": "Decay on two local clocks",
+   "why": "Bound all fresh readings after a specified number of discarded questions or ready ticks, allowing every earlier history."
+  },
+  "quiet_memory": {
+   "title": "Which distinctions last?",
+   "why": "Separate unequal probabilities at arbitrarily late visits from labels readable at fixed accuracy."
+  },
+  "quiet_wave": {
+   "title": "A free field on one cell",
+   "why": "Test a fixed detector response against every stable step size on the zero-current cell using a finite list of delays."
+  },
   "release_clock": {
    "title": "Can the same cancellation rate hide different work readings?",
    "why": "Separate payment rate, work label and next tick on one release. Include waits and check fresh detector draws."
@@ -811,6 +835,7 @@
      "status": "demonstrated",
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/README.md",
+      "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MANY_SIGNS.md",
       "model/candidate_laws/duet/openwave/LOCATOR.md",
       "model/candidate_laws/duet/openwave/row_04/SURVIVOR.md",
@@ -996,17 +1021,19 @@
      "upstream_number": 10,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
+      "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
       "model/candidate_laws/duet/openwave/SECTORS.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L113"
      ],
-     "note": "A home distinguishes two persistent labels from its own ticks. Three flavour readings, conversion during propagation and mixing angles remain open.",
+     "note": "On quiet singles at minimum reserve, only the pattern of two local clock types remains distinguishable at fixed accuracy in fresh records. Three flavour readings, conversion during propagation and mixing angles remain open.",
      "row_review": {
-      "reading": "A home distinguishes two persistent labels from its own ticks.",
+      "reading": "On quiet singles at minimum reserve, only the pattern of two local clock types remains distinguishable at fixed accuracy in fresh records.",
       "limit": "Three flavour readings, conversion during propagation and mixing angles remain open.",
-      "source": "model/candidate_laws/duet/openwave/SECTORS.md",
+      "source": "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1496,6 +1523,12 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/QUIET_WAVE.md",
+      "model/candidate_laws/duet/openwave/QUIET_ARMS.md",
+      "model/candidate_laws/duet/openwave/QUIET_RANK.md",
+      "model/candidate_laws/duet/openwave/QUIET_ECHO.md",
+      "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
+      "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
       "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
@@ -1511,11 +1544,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "After the last cancellation two listeners detect a change of launch polarization. One question after a late tick the contrast vanishes. Two questions after, a common local label explains the signal. A freely propagating transverse signal and speed calibration remain open.",
+     "note": "With loads and prices fixed, a listener two links away can recover three launch coordinates from repeated three-answer records. Even with stationary spectators a phase signal recurs at arbitrarily late delays and fades below fixed resolution. Local admission and turn histories explain the signal. Transverse free propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "After the last cancellation two listeners detect a change of launch polarization. One question after a late tick the contrast vanishes. Two questions after, a common local label explains the signal.",
-      "limit": "A freely propagating transverse signal and speed calibration remain open.",
-      "source": "model/candidate_laws/duet/openwave/LATE_PAIR.md",
+      "reading": "With loads and prices fixed, a listener two links away can recover three launch coordinates from repeated three-answer records. Even with stationary spectators a phase signal recurs at arbitrarily late delays and fades below fixed resolution.",
+      "limit": "Local admission and turn histories explain the signal. Transverse free propagation, Maxwell dynamics and a calibrated limiting speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/QUIET_ARMS.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1529,6 +1562,8 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/QUIET_DECAY.md",
+      "model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
       "model/candidate_laws/duet/openwave/TRIPLET_MEMORY.md",
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",

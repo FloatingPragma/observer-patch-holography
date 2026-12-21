@@ -59,7 +59,12 @@ from .openwave import (
     paired_exits,
     phase,
     polarization,
+    quiet_arms,
+    quiet_decay,
+    quiet_echo,
     quiet_probe,
+    quiet_rank,
+    quiet_wave,
     range_test,
     real_transfer,
     recoil,
@@ -157,6 +162,11 @@ def evaluate():
     outside = rim_phase.verify()["rows"]
     payments = return_reference.verify()["rows"]
     quiet_ticks = second_question.verify()["panels"]
+    quiet_pair = quiet_arms.verify()
+    quiet_signal = quiet_echo.verify()
+    quiet_tomography = quiet_rank.verify()
+    quiet_loss = quiet_decay.verify()
+    wave_test = quiet_wave.verify(quiet_tomography, quiet_loss)["cases"][0]
     encounter_clock = release_clock.verify()["rows"]
     active, axial, *_ = outside_tick.verify()["rows"]
     clocks = two_clocks.verify()["listeners"]
@@ -246,6 +256,67 @@ def evaluate():
                 "three like signs. The axial and distant controls give zero."
             ),
             source="model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+        ),
+        "quiet_arms": dict(
+            status="pass",
+            detail=(
+                "With the first two answer laws matched separately at 7 and 15, "
+                "their third probabilities change by about "
+                f"{quiet_pair['third_differences'][0]} and {quiet_pair['third_differences'][1]} "
+                "parts per trillion. Matching the source's answers and signed turns "
+                "removes the outside contrast on this fixed floor."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_ARMS.md",
+        ),
+        "quiet_echo": dict(
+            status="pass",
+            detail=(
+                "With stationary spectators the first two answers at 15 agree. "
+                "Changing the phase at 0 shifts the third ready probability by "
+                f"{quiet_signal['rows'][1]['third']:.3g}. Each link needs at least "
+                "two load offers for this single unselected reading."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_ECHO.md",
+        ),
+        "quiet_rank": dict(
+            status="pass",
+            detail=(
+                "With 6 and 15 prepared in the ground ray, three answer statistics at "
+                f"15 have rank {quiet_tomography['rank']} on the score-one plane at 0. "
+                "When all three individual rates agree, the first wait together "
+                "with the third ready answer can still distinguish the launches."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_RANK.md",
+        ),
+        "quiet_decay": dict(
+            status="pass",
+            detail=(
+                "At fixed local sectors the centered effect contracts by a factor at most "
+                f"{quiet_loss['question_factor']} per question or {quiet_loss['tick_factor']} "
+                "per ready tick. After 600,000 discarded ticks the two-arm launch "
+                "changes any fresh binary probability by less than 5e-20."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_DECAY.md",
+        ),
+        "quiet_memory": dict(
+            status="pass",
+            detail=(
+                f"The phase contrast recurs within every {9 ** len(quiet_signal['path'])} "
+                "delays on either clock. Only the distribution of fixed clock types "
+                f"survives at fixed accuracy. At {floor['questions']} fresh questions per "
+                "home the joint error for twenty calls is below 0.15%."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_MEMORY.md",
+        ),
+        "quiet_wave": dict(
+            status="pass",
+            detail=(
+                "A stable zero-current Maxwell cell with a fixed step per local mark "
+                "and an affine detector misses the quiet phase contrast at one of "
+                f"{wave_test['contrasts']} delays by more than {wave_test['error_above']}. "
+                "Damping, a changing clock and other sources remain possible."
+            ),
+            source="model/candidate_laws/duet/openwave/QUIET_WAVE.md",
         ),
         "release_clock": dict(
             status="pass",
