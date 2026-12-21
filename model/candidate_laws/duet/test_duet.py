@@ -6,7 +6,16 @@ from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
 from model.candidate_laws.duet.geometry import face_means
 from model.candidate_laws.duet.geometry.source import F
-from model.candidate_laws.duet.openwave import phase_lapse, phase_limit, return_memory, reunion, ring_gate
+from model.candidate_laws.duet.openwave import (
+    additive_work,
+    face_moments,
+    phase_lapse,
+    phase_limit,
+    return_memory,
+    reunion,
+    ring_gate,
+    trip_ticks,
+)
 from model.candidate_laws.duet.receipts import same
 
 
@@ -56,6 +65,32 @@ def test_two_clocks_on_shared_faces():
         ratio = high["per_question_from_motion"] / low["per_question_from_motion"]
         assert abs(ratio - report["phase_ratio"]) < 1e-5
         assert report["ready_ratio"] - ratio > 5e-4
+
+
+def test_face_calibration_without_supplied_populations():
+    result = face_moments.verify()
+    assert abs(result["phase_ratio"] - 0.9687223907) < 1e-9
+    for arm in result["panels"]:
+        assert arm["max_refund_error"] < 1e-11
+
+
+def test_trip_ticks_at_matched_prices():
+    report = trip_ticks.verify()
+    assert [panel["lender"] for panel in report["panels"]] == [1, 4]
+    for panel in report["panels"]:
+        assert [a["material_ticks"] for a in panel["arms"]] == [6, 7]
+        assert [a["trip_ticks"] for a in panel["arms"]] == [2, 3]
+        for arm in panel["arms"]:
+            held = next(row for row in arm["withheld"] if row["index"] == 13)
+            assert abs(held["observed"] - held["same_population_other_time"]) > 0.008
+
+
+def test_additive_energy_controls():
+    report = additive_work.verify()
+    assert report["linear_system"]["altered_bills"] == [60, 24, 30]
+    changed = report["comparisons"][0]
+    assert changed["bright"]["work_ground"] - changed["dark"]["work_ground"] > 0.038
+    assert abs(changed["bright"]["launch"] - changed["dark"]["launch"]) < 1e-13
 
 
 def test_motion_after_a_closed_circuit():

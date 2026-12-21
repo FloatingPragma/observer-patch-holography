@@ -47,6 +47,34 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "additive_work": {
+   "title": "Can the hand carry another conserved energy?",
+   "why": "Test every additive linear hand reading and every edge bill at each address, keeping all answers.",
+   "status": "pass",
+   "detail": "The 240 bills have rank 140. In the tested additive class no separate conserved energy of the hand survives.",
+   "source": "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md"
+  },
+  "stop_energy": {
+   "title": "How much can a moving pair pay at its stop?",
+   "why": "Vary earlier movement and clock records at the same stop. Check the outgoing payments against independent edge work.",
+   "status": "pass",
+   "detail": "All 12 matched stops release 2 work units after the edge correction. The hand meter still distinguishes arrival histories.",
+   "source": "model/candidate_laws/duet/openwave/STOP_ENERGY.md"
+  },
+  "reverse_rate": {
+   "title": "Does a quicker refund measure more work?",
+   "why": "Compare the two rates after calibrating the receiving single. Keep the identity of the sole wait at fixed yield.",
+   "status": "pass",
+   "detail": "At equal refund probability, home 0 supplies the only wait with conditional probability 0.183137 or 0.816863.",
+   "source": "model/candidate_laws/duet/openwave/REVERSE_RATE.md"
+  },
+  "dual_clock": {
+   "title": "Can two frequencies identify the same elapsed count?",
+   "why": "Check the phase advance of one returning vacancy against two independently calibrated gaps and a separate link signal.",
+   "status": "pass",
+   "detail": "Nine calibrated readings recover phase advances of 0.062500 and 0.163627 radians per tick in a returning vacancy after link correction.",
+   "source": "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
+  },
   "moving_dial": {
    "title": "Which ticks change the phase at the next receiver?",
    "why": "Move ticks before arrival at the same price and compare the phase inferred after two transfers.",
@@ -616,7 +644,9 @@
      "why": "Energy and momentum are conserved in our world.",
      "status": "open",
      "evidence": [
-      "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region"
+      "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region",
+      "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md"
      ],
      "note": "Boundary payments account for the change of work on the five homes. Those payments can leave the proposed ball empty. Stress on proper balls remains open."
     },
@@ -857,6 +887,7 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "model/candidate_laws/duet/openwave/COPY_WORK.md",
       "model/candidate_laws/duet/openwave/RECOIL.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
@@ -869,16 +900,19 @@
       "model/candidate_laws/duet/openwave/SELF_START.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RETURN_TIME.md",
-      "model/candidate_laws/duet/openwave/TIME_READER.md"
+      "model/candidate_laws/duet/openwave/TIME_READER.md",
+      "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
+      "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "Two signs return five contacts apart. Their separate circuits cost ten each. On the same edges they cost zero or forty together, as a later clock confirms. Shared trail work accounts for the difference. An independent rest-energy measurement with one 511 keV anchor remains open.",
+     "note": "After subtracting the edge work every strict stop releases two units. Changing the transit changes the hand meter while leaving spendable recovery fixed. These readings supply no separate kinetic calibration. An independently selected rest energy and a second prediction using the 511 keV anchor remain open.",
      "row_review": {
-      "reading": "Two signs return five contacts apart. Their separate circuits cost ten each. On the same edges they cost zero or forty together, as a later clock confirms.",
-      "limit": "Shared trail work accounts for the difference. An independent rest-energy measurement with one 511 keV anchor remains open.",
-      "source": "model/candidate_laws/duet/openwave/COPY_WORK.md",
+      "reading": "After subtracting the edge work every strict stop releases two units. Changing the transit changes the hand meter while leaving spendable recovery fixed.",
+      "limit": "These readings supply no separate kinetic calibration. An independently selected rest energy and a second prediction using the 511 keV anchor remain open.",
+      "source": "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -907,7 +941,11 @@
       "model/candidate_laws/duet/openwave/RETURN_TIME.md",
       "model/candidate_laws/duet/openwave/MOVING_DIAL.md",
       "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
-      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md",
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+      "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
+      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1056,7 +1094,8 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/LISTENERS.md",
       "model/candidate_laws/duet/openwave/TIME_READER.md",
-      "model/candidate_laws/duet/openwave/POLARIZATION.md"
+      "model/candidate_laws/duet/openwave/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1365,7 +1404,8 @@
       "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
       "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
-      "model/candidate_laws/duet/openwave/POLARIZATION.md"
+      "model/candidate_laws/duet/openwave/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/REVERSE_RATE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1390,7 +1430,10 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md",
+      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md",
+      "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -1542,7 +1585,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/QUIET_PROBE.md"
+      "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+      "model/candidate_laws/duet/openwave/PHASE_LAPSE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -1635,7 +1679,11 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/RETURN_TIME.md",
       "model/candidate_laws/duet/openwave/FLIGHT_LIKELIHOOD.md",
-      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md"
+      "model/candidate_laws/duet/openwave/RETURN_MEMORY.md",
+      "model/candidate_laws/duet/openwave/ADDITIVE_WORK.md",
+      "model/candidate_laws/duet/openwave/STOP_ENERGY.md",
+      "model/candidate_laws/duet/openwave/REVERSE_RATE.md",
+      "model/candidate_laws/duet/openwave/DUAL_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
