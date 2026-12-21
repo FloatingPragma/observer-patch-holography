@@ -22,6 +22,11 @@ from model.candidate_laws.duet.openwave import (
     many_signs,
     meeting_phase,
     outside_tick,
+    paid_clocks,
+    paid_decay,
+    paid_incoming,
+    paid_launch,
+    paid_relay,
     paired_exits,
     phase_lapse,
     phase_limit,
@@ -300,6 +305,91 @@ def test_both_witnesses_switch_on_the_separate_positive_control():
             decoded = shared_class.read(entries, table)
             assert same(decoded, {k: witness[k] for k in decoded})
             assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
+
+
+def test_paid_incoming_same_clock_word_and_crossed_payees():
+    # Only the contacts at 0 or 1 matter here. Average the other filters.
+    g, m, d = np.exp((np.array([0, 1, candidate.GAMMA]) - 3) / 16)
+    r = np.exp(-1 / 32)
+    h = g + (m - g) * 6 * (2 - np.sqrt(3)) / 25
+    a = np.pi / 6
+    for sign in (1, -1):
+        u = candidate.pulse(1, -sign * a)[1:3, 1:3]
+        rows = np.array([candidate.pulse(p, a)[0, 1:3] @ u for p in (5, 0)])
+        x, y = [np.trace(rows.conj().T @ rows @ p).real for p in paid_launch.PAULI[:2]]
+        phase = (-y + 1j * x) / np.hypot(x, y)
+        for bit in (0, 1):
+            scores = np.zeros((2, 2, 2))
+            for arm, relative in enumerate((phase, -phase)):
+                vector = np.array([1, relative]) / np.sqrt(2)
+                for i, first in enumerate((4, 6)):
+                    low = abs(rows[i] @ vector) ** 2
+                    source = r * (low * g**2 + (1 - low) * m**2)
+                    for j, second in enumerate((4, 6)):
+                        s = paid_incoming.arrival(sign, vector)[0]
+                        prob = 6.5 / 125**3
+                        for home, choice, kind, outcome in (
+                            (first, bit, "load", "quiet"),
+                            (second, 0, "reserve", "transferred"),
+                            (1, 0, "reserve", "empty_reserve"),
+                        ):
+                            op = paid_incoming.event(s, (0, home), choice, kind)
+                            rec, answers = s.compare(op, paid_incoming.Branch((0, 0)))
+                            assert rec["outcome"] == outcome
+                            prob *= np.prod([ans["probabilities"][0] for ans in answers])
+                        scores[arm, i, j] = prob
+                        pred = 6.5 / 125**3 * r * m * g * source * d * (h if i == j else g)
+                        assert abs(prob - pred) < 1e-19
+            np.testing.assert_allclose(scores[0], scores[1, ::-1, ::-1], rtol=1e-13, atol=0)
+            conditional = scores / scores.sum(axis=2, keepdims=True)
+            np.testing.assert_allclose(conditional[0], conditional[1], rtol=1e-13, atol=0)
+            p6 = scores[:, :, 1].sum(axis=1) / scores.sum(axis=(1, 2))
+            expected = 1.96241528e-6 if sign == 1 else 4.94688282e-6
+            assert abs(p6[0] - p6[1] - expected) < 1e-13
+            assert abs(scores[0].sum() - 5.75793711693e-6) < 1e-16
+            assert abs(conditional[0, 0, 0] - h / (g + h)) < 1e-14
+
+
+def test_paid_incoming_matching_ticks_refund_and_later_marker():
+    for sign, split in ((1, 7.961915e-7), (-1, 3.313665e-7)):
+        sim = paid_incoming.arrival(sign, [0, 1])[0]
+        table = paid_launch.responses(sim)
+        mark = paid_incoming.marker(sim)
+        axis = np.cross(table[1, 1:], mark[:, 1:].sum(axis=0))
+        axis /= np.linalg.norm(axis)
+        block = sum(c * p for c, p in zip(axis, paid_launch.PAULI, strict=True))
+        rows = []
+        for v in np.linalg.eigh(block)[1].T[::-1]:
+            vector = candidate.pulse(1, sign * np.pi / 6)[1:3, 1:3] @ v
+            _, ray, _, chance = paid_incoming.arrival(sign, vector)
+            assert abs(chance - 0.027914030574) < 1e-12
+            rows.append(paid_incoming.row(table, mark, ray))
+        a, b = rows
+        for key in ("ticks", "refund"):
+            assert abs(a[key] - b[key]) < 1e-12
+        for key in ("1", "marker"):
+            assert abs(sum(a[key]) - sum(b[key])) < 1e-12
+        assert abs(sum(a["marker"]) - 0.000116455913114) < 1e-12
+        assert abs(a["questions"] - b["questions"]) > 1e-5
+        assert a["direction"] < 0 < b["direction"]
+        assert abs(a["six_given_marker"] - b["six_given_marker"] - split) < 2e-10
+
+
+def test_paid_relay_and_stable_cell_exclusion():
+    launch = paid_launch.verify()
+    relay = json.loads(paid_relay.RECEIPT.read_text())
+    for panel in ("matched", "held"):
+        for sign in ("plus", "minus"):
+            arm = relay[panel][sign]
+            diff = arm["6"]["first_tick"] - arm["4"]["first_tick"]
+            assert abs(diff - relay["gain"] * launch[panel][sign]["direction"]) < 1e-14
+    clocks = json.loads(paid_clocks.RECEIPT.read_text())
+    decay = json.loads(paid_decay.RECEIPT.read_text())
+    assert clocks["payments"][2][1] > 1.91e-6
+    for bounds in decay["launch"]["three_T"].values():
+        for d, stride, floor in ((11, 800000, 9.3e-10), (61, 1200000, 8.28e-25)):
+            late = bounds[f"at_{stride}"]
+            assert (1.91e-6 - (2**d - 1) * late) / 2**d > floor
 
 
 def test_quiet_local_readers_and_the_signed_turn_control():
