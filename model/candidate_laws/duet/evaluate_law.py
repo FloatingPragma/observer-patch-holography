@@ -58,6 +58,7 @@ from .openwave import (
     free_age,
     second_visit,
     face_clocks,
+    quiet_partner,
     impulse,
     writer,
     first_return,
@@ -212,6 +213,7 @@ def evaluate():
     departures = impulse.verify()
     repeat_visit = second_visit.verify()
     face = face_clocks.verify()
+    partner = quiet_partner.verify()
     three_readings = triplet.verify()
     coincidence = shared_launch.verify()["coincidence"]
     transport = five_receivers.verify()
@@ -649,6 +651,39 @@ def evaluate():
                 "zero extra spatial step, and distinguish a compensated control."
             ),
             source="model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+        ),
+        "quiet_partner": dict(
+            status="pass",
+            detail=(
+                "Excluding every question that names the changed home, observer 6 sees "
+                f"tag 4 in {partner['single']['10']['without_face4']['bins']['all']['tag4']['observed']:.2%} "
+                "of strict exits versus "
+                f"{partner['single']['12']['without_face4']['bins']['all']['tag4']['observed']:.2%}. "
+                "Both placements have the same loss law. Waits matter at fixed ready count."
+            ),
+            source="model/candidate_laws/duet/openwave/quiet_partner/README.md",
+        ),
+        "quiet_direction": dict(
+            status="pass",
+            detail=(
+                "Complete dephasing matches the unsigned detector. Comparing one sign "
+                "from 15 with the first-question cancellation at 6 gives "
+                f"{partner['single']['10']['direction']['plus']} positive and "
+                f"{partner['single']['10']['direction']['minus']} negative scores. "
+                "Classical memory of the signed turns also fits."
+            ),
+            source="model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
+        ),
+        "quiet_mixed": dict(
+            status="pass",
+            detail=(
+                "Three decay rates in calculated terminal probabilities give a mixed "
+                f"contrast of {partner['double']['direct']['9']['interaction'][1]:.5f} "
+                "on the withheld setting. Independent draws give "
+                f"{partner['sample']['contrast']:.5f} ± {partner['sample']['standard_error']:.5f} "
+                "(one standard error). Local orientation memory fits."
+            ),
+            source="model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
         ),
         "five_clocks": dict(
             status="pass",

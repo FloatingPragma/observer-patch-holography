@@ -514,6 +514,18 @@
    "title": "A question chosen at the free encounter",
    "why": "Does information survive free motion with no filtering of routes and no control of the last detector setting?"
   },
+  "quiet_partner": {
+   "title": "A detector at fixed loss",
+   "why": "Can observer 6 detect which neighbour can turn with its partner when the risk of cancellation stays fixed?"
+  },
+  "quiet_direction": {
+   "title": "One matched direction",
+   "why": "Does the first quiet setting discriminate upper memory from erasure even when every unsigned reading agrees?"
+  },
+  "quiet_mixed": {
+   "title": "Two directions at one partner",
+   "why": "Can one strict setting and two single-contact controls predict a second setting with both contacts available?"
+  },
   "five_clocks": {
    "title": "A change outside five clocks",
    "why": "Can the loss of a travelling sign predict which intervals the five observers complete?"
@@ -1125,7 +1137,8 @@
       "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
-      "model/candidate_laws/duet/openwave/impulse/AXIAL.md"
+      "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1241,7 +1254,10 @@
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
       "model/candidate_laws/duet/openwave/POLARIZATION.md",
-      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1268,7 +1284,8 @@
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/STRICT.md",
-      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md"
+      "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -1331,7 +1348,10 @@
       "model/candidate_laws/duet/openwave/PAID_DECAY.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
-      "model/candidate_laws/duet/openwave/free_age/README.md"
+      "model/candidate_laws/duet/openwave/free_age/README.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1874,7 +1894,8 @@
       "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RELAY_DEPTH.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
-      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md"
+      "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -1956,7 +1977,9 @@
       "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
-      "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md"
+      "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md",
+      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"

@@ -11,6 +11,30 @@ from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
 
+def test_quiet_partner_cancellation():
+    from .openwave import quiet_partner
+
+    data = quiet_partner.verify()
+    on, off = (data["single"][key] for key in ("10", "12"))
+    assert [arm["all"]["bins"]["all"]["strict"]["k"] for arm in (on, off)] == [87128, 87131]
+    for name in ("all", "without_face4"):
+        assert on[name]["slope"]["bounds"][1] < off[name]["slope"]["bounds"][0]
+        lo, hi = on[name]["slope"]["turns_bounds"]
+        assert lo < data["theory"]["hazards"]["quiet"] / 165 < hi
+    assert on["wait"]["excess"] > 200 and abs(off["wait"]["excess"]) < 6
+    assert (on["direction"]["plus"], on["direction"]["minus"]) == (254, 71)
+    assert len(data["support"]["panels"]) == 8
+    assert data["double"]["recovered"]["overlap_sq"] == .2
+    for n, p in data["early"]["setting1"].items():
+        assert p == pytest.approx(data["double"]["direct"][n]["cells"][3][1], abs=6e-7)
+    assert data["sample"]["contrast"] > 7 * data["sample"]["standard_error"]
+    resolution = data["resolution"]
+    assert resolution["scalar_bound_test"] > 1.006
+    assert resolution["equal_prior_success_bound"] < .50006
+    assert abs(resolution["native"]["residual"]) < 1
+    assert resolution["comparison"]["residual"] < -7
+
+
 def test_face_clocks_observer_predictions():
     from .openwave import face_clocks
 
