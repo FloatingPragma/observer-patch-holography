@@ -13,6 +13,9 @@ from model.evaluation import evaluate as ev
 
 from . import candidate as cand
 from .geometry import ball, clock as spatial_clock, source as regional_source
+from .openwave.collective_modes import triplet
+from .openwave.phase_control import measure as shared_launch
+from .openwave.five_receivers import measure as five_receivers
 from .openwave import (
     additive_work,
     arrival_forecast,
@@ -205,6 +208,9 @@ def evaluate():
     comparison = calorimeter.verify()
     age = free_age.verify()
     departures = impulse.verify()
+    three_readings = triplet.verify()
+    coincidence = shared_launch.verify()["coincidence"]
+    transport = five_receivers.verify()
     at_one = departures["high"]["to_one"]
     phase_record = age["free"]
     alternatives = phase_record["comparisons"]["pooled"]["joint"]
@@ -639,6 +645,37 @@ def evaluate():
                 "zero extra spatial step, and distinguish a compensated control."
             ),
             source="model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+        ),
+        "three_receivers": dict(
+            status="pass",
+            detail=(
+                f"Two damped responses at {three_readings['panels'][0]['angle']:.6f} and "
+                f"{three_readings['panels'][1]['angle']:.6f} radians per ready answer at 6 "
+                f"recover one step of {three_readings['clock']['signed_step']:.4f} with calibrated turns. "
+                "Early probabilities at 15 predict late readings at 16 and 0. "
+                "A single local oscillator with three exits fits."
+            ),
+            source="model/candidate_laws/duet/openwave/collective_modes/README.md",
+        ),
+        "five_receivers": dict(
+            status="pass",
+            detail=(
+                f"Both signs give work {transport['1']['routes']['0432104012']['decoded']:.0f} "
+                "from the nine-move phase. After two fully refunded trips, reversing "
+                f"their order changes a vacancy's next tick probability by "
+                f"{transport['-1']['order']['tick_gap']:.6f}. The six measured responses "
+                "predict that change on selected routes."
+            ),
+            source="model/candidate_laws/duet/openwave/five_receivers/README.md",
+        ),
+        "shared_preparation": dict(
+            status="pass",
+            detail=(
+                "Every three-receiver marginal agrees with independent launches. "
+                f"The fourfold excess {coincidence['together']['1111'] - coincidence['iid']['1111']:.4g} "
+                "comes from the supplied phase correlation and local turns alone."
+            ),
+            source="model/candidate_laws/duet/openwave/phase_control/README.md",
         ),
         "free_age": dict(
             status="pass",
