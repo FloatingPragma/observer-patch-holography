@@ -15,6 +15,24 @@ With [many signs](MANY_SIGNS.md) the payment counts can leave two
 possible charge assignments. Observing which home receives a work
 answer distinguishes them.
 
+**What can travel when the loads stay put?** With every price
+fixed, a launch at 0 changes the third answers of
+[two listeners](QUIET_ARMS.md) two links away. In a separate
+[one-listener preparation](QUIET_RANK.md), the distribution of
+three answers at 15 identifies all three coordinates of a
+two-level preparation at 0. When the individual rates agree,
+counting a first wait together with a third ready answer still
+reveals a difference. These are tiny ensemble effects.
+
+With [stationary spectators](QUIET_ECHO.md) a phase signal can
+recur [arbitrarily late](QUIET_MEMORY.md) even as every fresh
+contrast at fixed clock types [falls below any fixed accuracy](QUIET_DECAY.md).
+A [twelve-delay test](QUIET_WAVE.md) excludes a stable free
+Maxwell cell with a fixed step and an affine detector for the
+ground receiver's signal. Local readiness decisions and signed
+turns explain the observations. Transverse propagation and a
+calibrated speed remain open.
+
 **What makes a whole unit?** Keeping the endpoint prices while
 allowing [real transfers](REAL_TRANSFER.md) still forbids two
 exact halves. The same gates resolve a split on a finer price grid.
@@ -225,6 +243,8 @@ Only the OpenWave maintainers can award credit.
 | [Work and clocks](../geometry/SOURCE.md) · 19, 26–28 | A shift of launch weights changes the clock and entropy readings at opposite faces. | Fixed-volume area response and calibrated gravitational motion remain open. |
 | [Energy controls](CLOCK_CONTROL.md) · 02, 03 | The frequency persists when the endpoint payment reverses and when the carrier takes an extra unit. | The transition cannot weigh the entire carrier. |
 | [Home memory](SECTORS.md) · 10, 11, 24, 25, 31 | A local clock distinguishes two persistent classes even with uncontrolled turns. | A change in an inferred label can arise from counting error. |
+| [Late differences](QUIET_MEMORY.md) · 04, 10, 30 | Phase contrasts can recur indefinitely. The pattern of local clock types determines exactly what remains distinguishable at fixed accuracy on quiet singles. | This pattern stays at fixed homes. No mass or dispersion follows. |
+| [Quiet signal](QUIET_ARMS.md) · 29 | Two sites detect a launch through successive admissions. A single listener can recover [three coordinates](QUIET_RANK.md) from repeated trials. | Matching source answers and signed turns removes the difference. The [closed-cell test](QUIET_WAVE.md) assumes a fixed step per local mark. |
 | [Work and phase](RETURN_CLOCK.md) · 02, 03, 30 | Work alone predicts the returning single's phase advance. Two early phase readings select the same value from the calibrated response. | A clock of the detector itself fits. The pulse, vacancy and returning single have different records. |
 | [Port and charge tests](CURRENT.md) · 01, 12 | Combining phase and work raises the response rank from 10 to 25. Two orders of turns give different answers. | A common shift of the charges leaves the link readings unchanged. |
 | [Axial rotations](ROTATION.md) · 05, 06, 07 | A relative minus appears at half a turn on one ray. A full turn gives plus. | A physical rotation and an independently measured magnetic dipole remain open. |

@@ -25,6 +25,11 @@ from model.candidate_laws.duet.openwave import (
     paired_exits,
     phase_lapse,
     phase_limit,
+    quiet_arms,
+    quiet_decay,
+    quiet_echo,
+    quiet_rank,
+    quiet_wave,
     real_transfer,
     refund_probe,
     release_clock,
@@ -35,6 +40,7 @@ from model.candidate_laws.duet.openwave import (
     rim_phase,
     ring_gate,
     second_question,
+    sectors,
     shared_class,
     trip_ticks,
     triplet_memory,
@@ -294,6 +300,93 @@ def test_both_witnesses_switch_on_the_separate_positive_control():
             decoded = shared_class.read(entries, table)
             assert same(decoded, {k: witness[k] for k in decoded})
             assert decoded["decision"] == ("D" if row is data["conditioned"] else "T")
+
+
+def test_quiet_local_readers_and_the_signed_turn_control():
+    data = quiet_arms.verify()
+    assert data["third_differences"] == [0.226, 0.253]
+    for row in data["listeners"]:
+        assert set(row["replies"]) == {f"{a}{b}{c}" for a in "RW" for b in "RW" for c in "RW"}
+        assert abs(row["second"][1:] @ np.array(data["blind"])) < 1e-5
+    plus, minus = data["control"]["arms"]
+    assert plus["pooled"] - minus["pooled"] > 1e-7
+    assert max(abs(x - y) for x, y in zip(plus["matched"], minus["matched"], strict=True)) < 1e-12
+    assert abs(plus["either"] - minus["either"]) < 1e-12
+
+
+def test_quiet_recurrence_and_observer_resolution():
+    echo = quiet_echo.verify()
+    assert echo["path"] == [0, 6, 15]
+    assert echo["rank"] == 2
+    phase = echo["rows"][1]
+    assert phase["joint_bounds"][0] > 0 > phase["third_bounds"][1]
+    loss = quiet_decay.verify()
+    assert sum(g["pivots"] for g in loss["certificates"].values()) == 189
+    assert min(g["smallest_pivot"] for g in loss["certificates"].values()) > 2e-5
+    # QUIET_MEMORY. Every averaged mark map is invertible, even though
+    # ignoring many marks suppresses fresh contrasts at fixed pattern.
+    sim = quiet_arms.opening(candidate.graph())
+    p, (ready, wait) = sim.readiness_amplitudes(sim.store_levels(0))
+    r = np.outer(ready[:3].conj(), ready[:3])
+    assert max(np.max(abs(r - 1)), 1 - p[4]) < 0.18
+    assert np.max(abs(r + np.outer(wait[:3], wait[:3]) - 1)) < 0.055
+    assert 0.18 + 4 * 0.055 + (1 - np.cos(2 * np.pi / 6)) < 1
+    b = 1 / p[:3]
+    b /= b.sum()
+    assert min(b) > 0.25
+    u = b @ p[:3]
+    v = b @ ((p[:3] - u) ** 2)
+    assert u * (1 - u) + 2 * v / (1 - loss["question_factor"]) < 14.85
+    assert min(b) ** (-10) / np.sqrt(2) * loss["tick_factor"] ** 350000 < 7.19e-8
+    assert 20 * np.exp(-2048 * (p[4] - p[1]) ** 2 / 2) < 0.0024
+    floor = sectors.envelope(384, 362, 3, 976, sectors.F(9814, 10000))
+    assert 20 * max(floor["triplet_as_doublet_bound"], floor["doublet_as_triplet_bound"]) < 0.00148
+    # Pinch away the coupling between the two scores. A fresh reading
+    # then distinguishes initial scores by a fixed amount for all turns.
+    for port in (0, 1, 5):
+        generator = (candidate.pulse(port, np.pi / 6)[:3, :3] - np.eye(3)) / np.expm1(1j * np.pi / 6)
+        generator[0, 1:] = generator[1:, 0] = 0
+        z, a = np.linalg.eigh(generator)
+        turn = (a * np.exp(1j * z * np.pi / 6)) @ a.conj().T
+        meter = np.diag(p[:3])
+        np.testing.assert_allclose(turn.conj().T @ meter @ turn, meter, atol=1e-12, rtol=0)
+    assert p[1] - p[0] > 0.05
+
+
+def test_quiet_detector_and_the_stable_cell():
+    rank = quiet_rank.verify()
+    assert rank["rank"] == 3 and rank["determinant_bounds"][0] > 0
+    assert rank["matched_joint_bounds_1e12"][0] > 0.00056
+    affine, quadratic = quiet_wave.verify(rank, quiet_decay.verify())["cases"]
+    assert affine["contrasts"] == 12 and float(affine["error_above"]) >= 2e-13
+    assert quadratic["contrasts"] == 62 and float(quadratic["error_above"]) >= 1.78e-28
+
+
+def test_quiet_wave_control_includes_the_actual_free_step():
+    # Four times the source-free update with h = 1/2 in (E,B) order.
+    k = np.asarray(candidate.graph()[1], dtype=object)
+    eye = np.eye(50, dtype=object)
+    step = np.block([
+        [4 * eye[:30, :30] - k.T @ k, 2 * k.T],
+        [-2 * k, 4 * eye[:20, :20]],
+    ])
+    base = step @ step + 16 * eye
+    product = step - 4 * eye
+    for value in (2, 3, 5):
+        product = product @ (base - (8 - value) * step)
+    middle = base - 5 * step
+    product = product @ (middle @ middle - 5 * (step @ step))
+    assert not product.any()
+    # A single face circulation, with no static gradient component.
+    start = np.r_[k[0], np.zeros(20)].astype(float)
+    state = start.copy()
+    stride = np.linalg.matrix_power(step.astype(float) / 4, 600000)
+    responses = []
+    for _ in range(11):
+        state = stride @ state
+        responses.append(start @ state / (start @ start))
+    peak = max(abs(x) for x in responses)
+    assert peak > 1 / 2047 > peak * 0.999922**600000
 
 
 def test_joint_phase_only_survives_in_a_product_of_two_readings():
