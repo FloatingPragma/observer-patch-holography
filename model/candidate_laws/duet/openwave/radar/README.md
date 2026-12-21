@@ -5,6 +5,8 @@ Two [routes with the same counts](MEMORY.md) give different odds
 for the next payment. The repeated returns require nine coordinates
 in a fixed linear description. On those same contacts, [twelve path
 probabilities](ONE_TICK.md) recover the phase of a single ready answer.
+The [direction of an offer](SPENDING.md) lets the same observer
+measure the score gap in units of spendable work.
 
 **Home 0 can [locate a stationary clock](LOCATE.md) at any of
 16 other homes.** Separate the three launch directions and count
@@ -94,6 +96,7 @@ python -B -m model.candidate_laws.duet.openwave.radar.paired --replay
 python -B -m model.candidate_laws.duet.openwave.radar.reciprocal
 python -B -m model.candidate_laws.duet.openwave.radar.memory
 python -B -m model.candidate_laws.duet.openwave.radar.one_tick
+python -B -m model.candidate_laws.duet.openwave.radar.spending
 cd Lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Memory.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Occupation.lean

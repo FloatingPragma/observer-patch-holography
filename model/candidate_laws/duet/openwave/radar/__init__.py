@@ -5,7 +5,7 @@ def checks():
     from . import bridge, forced, paired, phase, response, visits, volume, width
     from . import echo_phase, power, race
     from . import cone, endpoint, reciprocal
-    from . import memory, one_tick
+    from . import memory, one_tick, spending
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -25,6 +25,7 @@ def checks():
     remote = reciprocal.verify()
     repeated = memory.verify()
     tick = one_tick.verify()
+    price = spending.verify()["visits"]["5"]
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -60,6 +61,10 @@ def checks():
         )
 
     return {
+        "randomized_clock_price": checked(
+            "SPENDING",
+            f"After a half payment, 2 answers ready with probability {float(price['paid']):.6f} against {float(price['blocked']):.6f} when the reverse offer is blocked. The logarithmic ratio calibrates the triplet gap at one work unit.",
+        ),
         "payment_memory": checked(
             "MEMORY",
             f"The same last payment and directed counts give next-port shares {float(repeated['held']['252']['observed']):.8f} and {float(repeated['held']['522']['observed']):.8f}. Repeated returns force at least nine coordinates for a fixed linear predictor.",
