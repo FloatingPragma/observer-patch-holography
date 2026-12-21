@@ -1,0 +1,538 @@
+{
+  "checked_ages": 101,
+  "panels": [
+    {
+      "sign": 1,
+      "opposite": 13,
+      "settings": {
+        "quiet": 48,
+        "insufficient_reserve": 10,
+        "odd": 2,
+        "empty_reserve": 60,
+        "stable": 60
+      },
+      "launch": 0.03762558192878016,
+      "exit_hazard": 0.07692925911913386,
+      "hold_given_no_exit": 0.08334058887590994,
+      "unturned_angle": 0.062499999999999986,
+      "unturned_modulus": 0.9966014374028042,
+      "modes": {
+        "radians_per_tick": 0.06780528501909615,
+        "modulus": 0.9911094838548303,
+        "real_decay": 0.9904156940326494,
+        "coefficients": {
+          "return": {
+            "limit": 0.8294339504982723,
+            "decay_weight": -0.010924324563988981,
+            "cosine": -0.0026242204083456806,
+            "sine": -0.01457103340270251
+          }
+        }
+      },
+      "samples": [
+        {
+          "ticks": 1,
+          "exit": "return",
+          "per_opening": 0.002894508141707329,
+          "reading": 0.8158854055259371,
+          "erased": 0.8097591635135425,
+          "no_earlier_hold": 0.8158854055259371,
+          "excess_per_opening": 1.773245738294579e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "return",
+          "per_opening": 0.0026718357748514833,
+          "reading": 0.8150409556989913,
+          "erased": 0.8095195644730414,
+          "no_earlier_hold": 0.8157873705951318,
+          "excess_per_opening": 1.4752250604443917e-05
+        },
+        {
+          "ticks": 10,
+          "exit": "return",
+          "per_opening": 0.0014082820421148163,
+          "reading": 0.8097267718641427,
+          "erased": 0.8092119986820511,
+          "no_earlier_hold": 0.8142426015568374,
+          "excess_per_opening": 7.249458281018836e-07
+        },
+        {
+          "ticks": 20,
+          "exit": "return",
+          "per_opening": 0.0006324693620043065,
+          "reading": 0.8079093500677099,
+          "erased": 0.8125276316441536,
+          "no_earlier_hold": 0.810994853356357,
+          "excess_per_opening": -2.9209216022096073e-06
+        },
+        {
+          "ticks": 50,
+          "exit": "return",
+          "per_opening": 5.729134857883472e-05,
+          "reading": 0.8259778488734195,
+          "erased": 0.828035384267063,
+          "no_earlier_hold": 0.804520236759676,
+          "excess_per_opening": -1.1787897745052e-07
+        },
+        {
+          "ticks": 75,
+          "exit": "return",
+          "per_opening": 7.743970191921298e-06,
+          "reading": 0.8308471042330918,
+          "erased": 0.8257128860842762,
+          "no_earlier_hold": 0.8101557895047226,
+          "excess_per_opening": 3.975923230324974e-08
+        },
+        {
+          "ticks": 101,
+          "exit": "return",
+          "per_opening": 9.662139092199638e-07,
+          "reading": 0.8214734832019563,
+          "erased": 0.820817125300079,
+          "no_earlier_hold": 0.8141401053529717,
+          "excess_per_opening": 6.341821342203248e-10
+        }
+      ]
+    },
+    {
+      "sign": -1,
+      "opposite": 13,
+      "settings": {
+        "quiet": 48,
+        "insufficient_reserve": 10,
+        "odd": 2,
+        "empty_reserve": 60,
+        "stable": 60
+      },
+      "launch": 0.03762558192878017,
+      "exit_hazard": 0.07692925911913386,
+      "hold_given_no_exit": 0.08334058887590994,
+      "unturned_angle": 0.062499999999999986,
+      "unturned_modulus": 0.9966014374028042,
+      "modes": {
+        "radians_per_tick": 0.08190296519297954,
+        "modulus": 0.9896131750513294,
+        "real_decay": 0.9934130027535492,
+        "coefficients": {
+          "return": {
+            "limit": 0.8294339504982702,
+            "decay_weight": -0.014030220092065632,
+            "cosine": 0.0005646531109763368,
+            "sine": -0.010632126037611624
+          }
+        }
+      },
+      "samples": [
+        {
+          "ticks": 1,
+          "exit": "return",
+          "per_opening": 0.00289450814170733,
+          "reading": 0.8159683835171793,
+          "erased": 0.8097591635135426,
+          "no_earlier_hold": 0.8159683835171793,
+          "excess_per_opening": 1.7972637854178333e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "return",
+          "per_opening": 0.0026718357748514838,
+          "reading": 0.8151922677922425,
+          "erased": 0.8095195644730415,
+          "no_earlier_hold": 0.8159524396397683,
+          "excess_per_opening": 1.5156531668359988e-05
+        },
+        {
+          "ticks": 10,
+          "exit": "return",
+          "per_opening": 0.0014082820421148167,
+          "reading": 0.8100889246032265,
+          "erased": 0.8092489211386327,
+          "no_earlier_hold": 0.8149964557194914,
+          "excess_per_opening": 1.182961794501658e-06
+        },
+        {
+          "ticks": 20,
+          "exit": "return",
+          "per_opening": 0.0006324693620043066,
+          "reading": 0.8083481090839771,
+          "erased": 0.8125973680453107,
+          "no_earlier_hold": 0.8121766249027282,
+          "excess_per_opening": -2.6875261042657108e-06
+        },
+        {
+          "ticks": 50,
+          "exit": "return",
+          "per_opening": 5.729134857883473e-05,
+          "reading": 0.8239458080695535,
+          "erased": 0.8234254216990315,
+          "no_earlier_hold": 0.8045388926315457,
+          "excess_per_opening": 2.9813636949249735e-08
+        },
+        {
+          "ticks": 75,
+          "exit": "return",
+          "per_opening": 7.743970191921302e-06,
+          "reading": 0.8221676305992768,
+          "erased": 0.8187496085023827,
+          "no_earlier_hold": 0.8091234493164134,
+          "excess_per_opening": 2.6469061233676442e-08
+        },
+        {
+          "ticks": 101,
+          "exit": "return",
+          "per_opening": 9.66213909219964e-07,
+          "reading": 0.8185903122935507,
+          "erased": 0.8209766903912825,
+          "no_earlier_hold": 0.8141678091786877,
+          "excess_per_opening": -2.3057517106863335e-09
+        }
+      ]
+    },
+    {
+      "sign": 1,
+      "opposite": 15,
+      "settings": {
+        "quiet": 50,
+        "strict": 2,
+        "insufficient_reserve": 6,
+        "odd": 2,
+        "empty_reserve": 60,
+        "stable": 60
+      },
+      "launch": 0.03762558192878016,
+      "exit_hazard": 0.23078777735740158,
+      "hold_given_no_exit": 0.10001044816324733,
+      "unturned_angle": 0.062499999999999986,
+      "unturned_modulus": 0.9966014374028042,
+      "modes": {
+        "radians_per_tick": 0.07185147475927571,
+        "modulus": 0.9896399178362862,
+        "real_decay": 0.9896601088955345,
+        "coefficients": {
+          "return": {
+            "limit": 0.8294339504982456,
+            "decay_weight": -0.008615729554001774,
+            "cosine": -0.0049328154183068,
+            "sine": -0.016137933120514838
+          },
+          "cancel": {
+            "limit": 0.42557773904954893,
+            "decay_weight": 0.11167744744911859,
+            "cosine": 0.1257230886326027,
+            "sine": 0.08391462672837031
+          }
+        }
+      },
+      "samples": [
+        {
+          "ticks": 1,
+          "exit": "return",
+          "per_opening": 0.002894508141707329,
+          "reading": 0.8158854055259371,
+          "erased": 0.8097591635135425,
+          "no_earlier_hold": 0.8158854055259371,
+          "excess_per_opening": 1.773245738294579e-05
+        },
+        {
+          "ticks": 1,
+          "exit": "cancel",
+          "per_opening": 0.005789016283414658,
+          "reading": 0.6629782751312709,
+          "erased": 0.6601290681284466,
+          "no_earlier_hold": 0.6629782751312709,
+          "excess_per_opening": 1.649410573416904e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "return",
+          "per_opening": 0.002226491041139792,
+          "reading": 0.8148916571224337,
+          "erased": 0.8094716396582012,
+          "no_earlier_hold": 0.8157873705951318,
+          "excess_per_opening": 1.206762032693484e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "cancel",
+          "per_opening": 0.004452982082279584,
+          "reading": 0.666161801965786,
+          "erased": 0.6568732423896163,
+          "no_earlier_hold": 0.6630169494846343,
+          "excess_per_opening": 4.1361789362870105e-05
+        },
+        {
+          "ticks": 10,
+          "exit": "return",
+          "per_opening": 0.0002728917232638446,
+          "reading": 0.8091493897200054,
+          "erased": 0.8094066268815574,
+          "no_earlier_hold": 0.8142426015568374,
+          "excess_per_opening": -7.019789230342943e-08
+        },
+        {
+          "ticks": 10,
+          "exit": "cancel",
+          "per_opening": 0.0005457834465276892,
+          "reading": 0.6646815938880516,
+          "erased": 0.614331847303081,
+          "no_earlier_hold": 0.6629144241187588,
+          "excess_per_opening": 2.7480058222941003e-05
+        },
+        {
+          "ticks": 20,
+          "exit": "return",
+          "per_opening": 1.979028865088764e-05,
+          "reading": 0.808573954995386,
+          "erased": 0.8141298737103908,
+          "no_earlier_hold": 0.810994853356357,
+          "excess_per_opening": -1.0995323509081426e-07
+        },
+        {
+          "ticks": 20,
+          "exit": "cancel",
+          "per_opening": 3.958057730177528e-05,
+          "reading": 0.6057029140220336,
+          "erased": 0.5385893115939966,
+          "no_earlier_hold": 0.6618806680423681,
+          "excess_per_opening": 2.6563951289035315e-06
+        },
+        {
+          "ticks": 50,
+          "exit": "return",
+          "per_opening": 7.548096139448884e-09,
+          "reading": 0.8305931798538622,
+          "erased": 0.8310999272678559,
+          "no_earlier_hold": 0.804520236759676,
+          "excess_per_opening": -3.824978199241569e-12
+        },
+        {
+          "ticks": 50,
+          "exit": "cancel",
+          "per_opening": 1.5096192278897767e-08,
+          "reading": 0.4039279107112223,
+          "erased": 0.4380657635357596,
+          "no_earlier_hold": 0.6577830641345791,
+          "excess_per_opening": -5.153515902279283e-10
+        },
+        {
+          "ticks": 75,
+          "exit": "return",
+          "per_opening": 1.0690347808836348e-11,
+          "reading": 0.8302872725682068,
+          "erased": 0.8251415023560058,
+          "no_earlier_hold": 0.8101557895047226,
+          "excess_per_opening": 5.5010073312778026e-14
+        },
+        {
+          "ticks": 75,
+          "exit": "cancel",
+          "per_opening": 2.1380695617672697e-11,
+          "reading": 0.47845459986719496,
+          "erased": 0.5146633754605494,
+          "no_earlier_hold": 0.6592652486454589,
+          "excess_per_opening": -7.741688096501276e-13
+        },
+        {
+          "ticks": 101,
+          "exit": "return",
+          "per_opening": 1.1646419351928805e-14,
+          "reading": 0.8208384288914642,
+          "erased": 0.8218404357501847,
+          "no_earlier_hold": 0.8141401053529717,
+          "excess_per_opening": -1.1669792070168276e-17
+        },
+        {
+          "ticks": 101,
+          "exit": "cancel",
+          "per_opening": 2.329283870385761e-14,
+          "reading": 0.5158277431068023,
+          "erased": 0.4912777943598996,
+          "no_earlier_hold": 0.6621346099488452,
+          "excess_per_opening": 5.71837996349577e-16
+        }
+      ]
+    },
+    {
+      "sign": -1,
+      "opposite": 15,
+      "settings": {
+        "quiet": 50,
+        "strict": 2,
+        "insufficient_reserve": 6,
+        "odd": 2,
+        "empty_reserve": 60,
+        "stable": 60
+      },
+      "launch": 0.03762558192878017,
+      "exit_hazard": 0.23078777735740158,
+      "hold_given_no_exit": 0.10001044816324733,
+      "unturned_angle": 0.062499999999999986,
+      "unturned_modulus": 0.9966014374028042,
+      "modes": {
+        "radians_per_tick": 0.08776964104117052,
+        "modulus": 0.9879522958797239,
+        "real_decay": 0.9930440751697217,
+        "coefficients": {
+          "return": {
+            "limit": 0.829433950498261,
+            "decay_weight": -0.012658757700440969,
+            "cosine": -0.0008068092806406751,
+            "sine": -0.011882179198009582
+          },
+          "cancel": {
+            "limit": 0.42557773904955465,
+            "decay_weight": 0.1556904302104529,
+            "cosine": 0.07612055463375644,
+            "sine": 0.06853400111638647
+          }
+        }
+      },
+      "samples": [
+        {
+          "ticks": 1,
+          "exit": "return",
+          "per_opening": 0.00289450814170733,
+          "reading": 0.8159683835171793,
+          "erased": 0.8097591635135426,
+          "no_earlier_hold": 0.8159683835171793,
+          "excess_per_opening": 1.7972637854178333e-05
+        },
+        {
+          "ticks": 1,
+          "exit": "cancel",
+          "per_opening": 0.00578901628341466,
+          "reading": 0.6573887238937646,
+          "erased": 0.6601290681284464,
+          "no_earlier_hold": 0.6573887238937646,
+          "excess_per_opening": -1.5863897396734628e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "return",
+          "per_opening": 0.0022264910411397922,
+          "reading": 0.8150402175379382,
+          "erased": 0.8094716396582013,
+          "no_earlier_hold": 0.8159524396397683,
+          "excess_per_opening": 1.2398388761123334e-05
+        },
+        {
+          "ticks": 2,
+          "exit": "cancel",
+          "per_opening": 0.0044529820822795845,
+          "reading": 0.6610343038096781,
+          "erased": 0.6573603580471619,
+          "no_earlier_hold": 0.6573308220563591,
+          "excess_per_opening": 1.6360014651751772e-05
+        },
+        {
+          "ticks": 10,
+          "exit": "return",
+          "per_opening": 0.00027289172326384464,
+          "reading": 0.8094690795720202,
+          "erased": 0.8094546860478761,
+          "no_earlier_hold": 0.8149964557194914,
+          "excess_per_opening": 3.927873607528233e-09
+        },
+        {
+          "ticks": 10,
+          "exit": "cancel",
+          "per_opening": 0.0005457834465276893,
+          "reading": 0.6634806518966816,
+          "erased": 0.6193791685925919,
+          "no_earlier_hold": 0.6572780961921022,
+          "excess_per_opening": 2.4069859554689418e-05
+        },
+        {
+          "ticks": 20,
+          "exit": "return",
+          "per_opening": 1.9790288650887645e-05,
+          "reading": 0.8090156564928428,
+          "erased": 0.8141437327934784,
+          "no_earlier_hold": 0.8121766249027282,
+          "excess_per_opening": -1.0148611021335479e-07
+        },
+        {
+          "ticks": 20,
+          "exit": "cancel",
+          "per_opening": 3.958057730177529e-05,
+          "reading": 0.6102666860733414,
+          "erased": 0.5555700933644986,
+          "no_earlier_hold": 0.658155223768439,
+          "excess_per_opening": 2.1649227158560735e-06
+        },
+        {
+          "ticks": 50,
+          "exit": "return",
+          "per_opening": 7.548096139448885e-09,
+          "reading": 0.8266330472062065,
+          "erased": 0.8244996359770582,
+          "no_earlier_hold": 0.8045388926315457,
+          "excess_per_opening": 1.6103193062590656e-11
+        },
+        {
+          "ticks": 50,
+          "exit": "cancel",
+          "per_opening": 1.509619227889777e-08,
+          "reading": 0.4846704093498325,
+          "erased": 0.5254357349545454,
+          "no_earlier_hold": 0.6623631925958487,
+          "excess_per_opening": -6.154011936406206e-10
+        },
+        {
+          "ticks": 75,
+          "exit": "return",
+          "per_opening": 1.069034780883635e-11,
+          "reading": 0.8205417577071353,
+          "erased": 0.8185380087213163,
+          "no_earlier_hold": 0.8091234493164134,
+          "excess_per_opening": 2.1420773580008306e-14
+        },
+        {
+          "ticks": 75,
+          "exit": "cancel",
+          "per_opening": 2.13806956176727e-11,
+          "reading": 0.5546841383654876,
+          "erased": 0.5502678446232483,
+          "no_earlier_hold": 0.6612174502019479,
+          "excess_per_opening": 9.442343226105086e-14
+        },
+        {
+          "ticks": 101,
+          "exit": "return",
+          "per_opening": 1.1646419351928806e-14,
+          "reading": 0.8211931155370413,
+          "erased": 0.8235452678773763,
+          "no_earlier_hold": 0.8141678091786877,
+          "excess_per_opening": -2.7394152535161282e-17
+        },
+        {
+          "ticks": 101,
+          "exit": "cancel",
+          "per_opening": 2.3292838703857613e-14,
+          "reading": 0.4972884806031908,
+          "erased": 0.48644794329548147,
+          "no_earlier_hold": 0.6582080061754577,
+          "excess_per_opening": 2.5250688697162457e-16
+        }
+      ]
+    }
+  ],
+  "wait_words": [
+    {
+      "holder": 3,
+      "peer": 3,
+      "rank": 9
+    },
+    {
+      "holder": 3.5,
+      "peer": 19,
+      "rank": 9
+    },
+    {
+      "holder": 19,
+      "peer": 19,
+      "rank": 9
+    }
+  ]
+}

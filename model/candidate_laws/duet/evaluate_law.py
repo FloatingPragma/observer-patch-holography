@@ -16,6 +16,7 @@ from .openwave import (
     backreaction,
     binding,
     carried_current,
+    circulation,
     clock_control,
     current,
     cut,
@@ -27,6 +28,8 @@ from .openwave import (
     encounter,
     equal_range,
     field,
+    first_return,
+    free_phase,
     green,
     histories,
     meeting,
@@ -36,7 +39,9 @@ from .openwave import (
     range_test,
     recoil,
     release,
+    return_calibration,
     return_clock,
+    return_link,
     rotation,
     sectors,
     self_start,
@@ -90,6 +95,11 @@ def evaluate():
     potential = dipole.verify()
     ranged = range_test.verify(potential["work_potential"])
     phase_work = work_phase.verify()
+    recurrent = return_link.verify()
+    calibrated = return_calibration.verify()
+    forecasts = free_phase.verify()["runs"]
+    modes = first_return.verify()["panels"]
+    currents = circulation.verify()["two_half_clocks"]
     gates = split.verify()
     directions = equal_range.verify()
     heading = recoil.verify()["common"][0]
@@ -123,6 +133,52 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "return_link": dict(
+            status="pass",
+            detail=(
+                f"The first question after a marked departure gives a return with probability "
+                f"{recurrent['first_question_return']:.6f}. For both signs, receivers 1 and 4 "
+                "predict the phase contrast at 6 including misses."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_LINK.md",
+        ),
+        "return_calibration": dict(
+            status="pass",
+            detail=(
+                f"A blank and a refund at 1 give {calibrated['angle']:.6f} radians per link unit, "
+                f"{calibrated['clock_step']:.6f} per extra tick and inverse price "
+                f"{calibrated['inverse_price']:.6f}. Five other comparisons agree."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
+        ),
+        "free_phase": dict(
+            status="pass",
+            detail=(
+                f"On {sum(r['all']['moves'] for r in forecasts.values())} archived moves, "
+                f"the predicted angle gains {sum(r['all']['log_vs']['deleted'] for r in forecasts.values()):.2f} "
+                "nats over zero. Two crossings account for most of the gain."
+            ),
+            source="model/candidate_laws/duet/openwave/FREE_PHASE.md",
+        ),
+        "first_return": dict(
+            status="pass",
+            detail=(
+                f"With earlier holds included, the {len(modes)} first-exit frequencies span "
+                f"{min(r['modes']['radians_per_tick'] for r in modes):.5f} to "
+                f"{max(r['modes']['radians_per_tick'] for r in modes):.5f} radians per holder tick. "
+                "Every oscillatory mode decays."
+            ),
+            source="model/candidate_laws/duet/openwave/FIRST_RETURN.md",
+        ),
+        "circulation": dict(
+            status="pass",
+            detail=(
+                f"Two released halves give a loop sum of {currents['tail_sum']:+.7f} on the "
+                f"tail clocks and {currents['head_sum']:+.7f} on the head clocks. "
+                "Matched ready comparisons remove the bias."
+            ),
+            source="model/candidate_laws/duet/openwave/CIRCULATION.md",
+        ),
         "split": dict(
             status="pass",
             detail=(
