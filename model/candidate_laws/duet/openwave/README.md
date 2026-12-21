@@ -1,5 +1,12 @@
 # Duet particle and field tests
 
+**Can waiting times reveal what a charge crossed?** From the
+[return to 0](radar/POWER.md), two observers recover zero, one
+or four units of stored work without seeing the bills.
+[Movement alone](radar/RACE.md) leaves a launch-price ambiguity.
+With the sign known, the [timing reader](radar/ECHO_PHASE.md)
+predicts all 16 withheld phase contrasts on the same crossings.
+
 **What do the first payments leave out?**
 [Motion predicts the clock rates](radar/VOLUME.md) on five funded
 preparations. Even when every first-payment probability agrees,

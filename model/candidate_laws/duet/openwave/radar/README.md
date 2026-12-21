@@ -15,6 +15,13 @@ work at **all 30 contacts** in the [six-route experiment](../DIPOLE.md).
 A single writing on 0–1 gives 1 where this rule predicts 19/30.
 The extra circulation matters.
 
+**A returning charge can measure how much work was there before it
+crossed.** [Six event probabilities](POWER.md) give zero, one or four
+units. Fifteen test whether a mixture concealed different magnitudes.
+The [second movement](RACE.md) alone can be imitated by changing the
+launch reserve. With a calibrated sign the [return times and waits](ECHO_PHASE.md)
+predict the phase contrast at the crossing on sixteen preparations.
+
 ## Which records go together?
 
 All experiments use [Duet L0](../../SPEC.md). The rows separate the
@@ -26,6 +33,7 @@ preparations. Each comparison uses only the clocks in its own row.
 | One | Start separately at 0, 13, 5 and 19. Collect 128 first returns at each. Count ready load and face answers. | [Sender and relays](PAIRED.md) bound extra registered delay when each relay stay is local service. [The sender alone](RESPONSE.md) distinguishes two waiting laws. |
 | Two | Write on 0–1 and place the second spare at one of five separations. Count a shared ready answer or a payment. | The [spread of the pair](WIDTH.md) disagrees with a constant coefficient of 3/4 inferred from a separate angular fit. No such shared question reaches three links. |
 | At least one at each home | Prepare the writer and excess reserves independently. Take the first question on both local lists. | [Twenty directional determinants](VOLUME.md) predict every local ready rate. Two [settings at 5–15](PHASE.md) recover a phase and predict a new payment at 5–1. |
+| One moving sign with funded return | The charge enters 1 from 0. Both homes identify its immediate reversal, prefix waits and the next answers at 0. | The [work comparison](POWER.md) keeps tag 4 at entry. The [phase test](ECHO_PHASE.md) keeps every tag at entry and changes the single prepared at 1. |
 
 **1 · Persistence.** When halves meet, following the next payment
 preserves an event chain. The flags do not establish that any particular
@@ -65,11 +73,17 @@ cd Lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Visits.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Delay.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Volume.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Release.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Power.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Spread.lean
 ~~~
 
 [Visits.lean](Visits.lean) checks the resistance identities,
 [Delay.lean](Delay.lean) checks the conditional count identities and
 [Volume.lean](Volume.lean) proves uniqueness of the positive clock rates
 given exact products on a connected graph with a pentagon.
+[Release.lean](Release.lean) compares two arrival rates,
+[Power.lean](Power.lean) proves the six-moment work identity and
+[Spread.lean](Spread.lean) proves the fifteen-moment test.
 The finite map certificate, record generation, likelihood calculations
 and detector comparisons use the linked Python readers.

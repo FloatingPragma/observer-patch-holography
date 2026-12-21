@@ -769,6 +769,18 @@
   "motion_phase": {
    "title": "A relative phase from payments",
    "why": "Can two settings at one contact predict a later payment at another, even with identical first rates?"
+  },
+  "second_transfer": {
+   "title": "The next free movement",
+   "why": "Do the charge’s next movements distinguish a written contact from a change in launch reserve?"
+  },
+  "return_work": {
+   "title": "Stored work from returns and waits",
+   "why": "Can observers weigh a crossing with the bills, prices and probe signs hidden, including a control for heterogeneous mixtures?"
+  },
+  "echo_phase": {
+   "title": "A phase prediction from later returns",
+   "why": "Does the charge’s return predict an independent phase contrast recorded by the other participant at entry?"
   }
  },
  "groups": [
@@ -849,7 +861,9 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
       "model/candidate_laws/duet/openwave/radar/VISITS.md",
-      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
@@ -1026,7 +1040,9 @@
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
       "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
-      "model/candidate_laws/duet/openwave/frames/README.md"
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -1161,14 +1177,16 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. The price rule is supplied and electric identity remains open.",
+     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. The price rule is supplied and electric identity remains open.",
      "row_review": {
-      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement.",
+      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work.",
       "limit": "The price rule is supplied and electric identity remains open.",
       "source": "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
       "expected_mark": "🚧",
@@ -1214,7 +1232,8 @@
       "model/candidate_laws/duet/openwave/impulse/WORD.md",
       "model/candidate_laws/duet/openwave/impulse/BIAS.md",
       "model/candidate_laws/duet/openwave/second_visit/README.md",
-      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md"
+      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
+      "model/candidate_laws/duet/openwave/radar/RACE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -1287,7 +1306,8 @@
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
-      "model/candidate_laws/duet/openwave/radar/PHASE.md"
+      "model/candidate_laws/duet/openwave/radar/PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1886,14 +1906,17 @@
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
       "model/candidate_laws/duet/openwave/radar/VISITS.md",
-      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict all eight circulation-corrected work values. With four well-funded homes, reversing a signed bill shifts the next clock at 1 while the first direction probability changes by less than 0.000000147. A test sign distinguishes 180 pairs of histories with matched passive readings through its first local movement probability. Arrival price explains the shift. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices.",
      "row_review": {
-      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation.",
+      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices.",
       "limit": "Physical range and independent strength remain open. A common inverse distance law fails on the tested homogeneous 3D charts.",
       "source": "model/candidate_laws/duet/openwave/radar/VISITS.md",
       "expected_mark": "🚧",
@@ -1924,7 +1947,8 @@
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/PAIRED.md",
-      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md",
+      "model/candidate_laws/duet/openwave/radar/RACE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2062,7 +2086,9 @@
       "model/candidate_laws/duet/openwave/energy_clock/README.md",
       "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/RACE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L131"
@@ -2106,14 +2132,16 @@
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/PAIRED.md",
       "model/candidate_laws/duet/openwave/radar/README.md",
-      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md",
+      "model/candidate_laws/duet/openwave/radar/POWER.md",
+      "model/candidate_laws/duet/openwave/radar/RACE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence.",
+      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities.",
       "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
       "source": "model/candidate_laws/duet/openwave/radar/README.md",
       "expected_mark": "🚧",
@@ -2204,16 +2232,17 @@
       "model/candidate_laws/duet/openwave/DISTANT_CLOCK.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
       "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
-      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work. A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
+     "note": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work. Returns at 0–1 predict all 16 phase contrasts using a separate angle calibration. A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
      "row_review": {
-      "reading": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work.",
+      "reading": "At fixed divergence on the home graph, a route change reverses the first-release delay. In 64 archived events after both cancellations the signed sum changes by five. Free Maxwell steps on the paper’s cell preserve that sum if the edges are electric readings. At a separate pair, two free releases shift the signed phase by 5/18 radians, also compatible with a response to crossing work. Returns at 0–1 predict all 16 phase contrasts using a separate angle calibration.",
       "limit": "A longitudinal discharge fits the work. A transverse field, paired Maxwell evolution and propagation at a calibrated limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/face_signal/GAUSS.md",
+      "source": "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2282,7 +2311,8 @@
       "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
       "model/candidate_laws/duet/openwave/frames/STAR.md",
       "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
-      "model/candidate_laws/duet/openwave/radar/PHASE.md"
+      "model/candidate_laws/duet/openwave/radar/PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

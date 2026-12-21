@@ -739,3 +739,51 @@ def test_radar_motion_phase():
     assert b["observed"][0] - a["observed"][0] > 0.006
     for row in cases.values():
         assert row["forecast"] == pytest.approx(row["observed"], abs=2e-12, rel=0)
+
+
+def test_radar_second_transfer():
+    from .openwave.radar import race
+
+    result = race.verify()
+    assert result["matched_controls"] == 8 and result["blocked_arms"] == 4
+    for case in result["cases"]:
+        assert case["arms"]["0"]["funded"]
+        for j in ("2", "5"):
+            arm = case["arms"][j]
+            if case["h"] == 6:
+                assert arm["R"] == arm["R_ready"] == 0
+                assert arm["p1"] is None
+            else:
+                assert arm["R_ready"] > arm["R"] > 0
+                assert arm["p1"] == pytest.approx(case["arms"]["0"]["p1"])
+
+
+def test_radar_return_work():
+    from .openwave.radar import power
+
+    result = power.verify()
+    assert len(result["cases"]) == 32
+    assert result["z"] == pytest.approx(result["blank_z"])
+    for name, work in (("blank", 0), ("written", 1), ("loop_1", 1), ("loop_2", 4)):
+        row = result["mixtures"][name]
+        assert len(row["events"]) == 15
+        assert row["work"] == pytest.approx(work, abs=1e-10)
+        assert abs(row["residual"]) < 2e-15
+    for row in result["comparisons"]:
+        if row["prior"] == "blind":
+            assert row["signed_joint"] == pytest.approx(row["blank_joint"])
+            assert row["signals"][0] - row["signals"][1] > 0.0019
+    assert result["split"]["apparent_work"] == pytest.approx(0.25)
+    assert result["split"]["residual"] > 7e-8
+
+
+def test_radar_echo_phase():
+    from .openwave.radar import echo_phase
+
+    result = echo_phase.verify()
+    assert result["held"] == 16 and result["max_selective_error"] > 0.24
+    for row in result["data"].values():
+        assert row["prediction"] == pytest.approx(row["contrast"], abs=3e-12)
+    assert result["data"]["48_2_-1_1"]["contrast"] < 0
+    assert result["data"]["48_1_-1_1"]["contrast"] > 0
+    assert result["controls"]["4"]["contrast"] == pytest.approx(0)
