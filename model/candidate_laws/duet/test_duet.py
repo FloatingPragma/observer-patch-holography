@@ -1109,3 +1109,82 @@ def test_turn_order_changes_free_transfer_without_a_phase_label():
     delta = result["difference"]
     assert delta["native"] == pytest.approx(delta["central_blind"], abs=2e-13)
     assert delta["native"] > 80 * delta["score_blind"] > 0
+
+
+def test_two_pairs_independent_stopping_rule_and_reordering():
+    from .openwave.calorimeter import audit
+
+    data = audit.run()
+    assert data == json.loads(audit.HERE.joinpath("audit.json").read_text())
+    assert data["counts"]["trials_approvals_suffice"] == 0
+    assert data["witness_trial_5"]["static"] == ["-19/15", "-23/15"]
+
+
+def test_corrected_work_needs_the_neighbour_measurement():
+    from .openwave.calorimeter import meter
+
+    data = json.loads(meter.RECEIPT.read_text())
+    # Equal total prices and equal squared face contrast at 8→18 and 14→13.
+    a, b = [data["trials"][i] for i in (12, 18)]
+    assert a["debit"] == b["debit"] and a["features"][:2] == b["features"][:2]
+    for weights, equal in (([25, 6, 1], False), ([25, 6, 0], True)):
+        x, y = [meter.decode(r["debit"], r["features"], weights) for r in (a, b)]
+        assert (x["static"] == y["static"]) == equal
+
+
+def test_permuting_free_flights_at_a_shared_price():
+    from .openwave.calorimeter import order
+
+    order.verify()
+
+
+def test_free_arrival_masks_the_last_tag_and_ignores_extra_ticks():
+    import gzip
+    from .openwave.calorimeter import arrival, flight
+
+    books = json.loads(gzip.decompress(flight.ARCHIVE.read_bytes()))
+    rows = next(r for _, _, r, _ in books if arrival.observe(r)[5]["departures"])
+    p, q, last, y, word, counts = arrival.observe(rows)
+    # Holding the setting fixed and changing the answer cannot change either forecast.
+    flipped = deepcopy(rows)
+    flipped[-1][-1] = 0 if y else 4
+    # A ready response at 1 with a refusal at 5 never triggers the port turn.
+    extra = rows[:-1] + [[0, rows[-1][1], rows[-1][2], 1, 0]] + [flipped[-1]]
+    a, b, c, z, turns, changed = arrival.observe(extra)
+    np.testing.assert_array_equal([a, b, c], [p, q, last])
+    assert turns == word and z == 1 - y
+    assert changed["tick_1"] == counts["tick_1"] + 1
+    assert changed["tick_5"] == counts["tick_5"]
+    assert q[0] == pytest.approx(q[1], abs=1e-12)
+    assert p[0] != pytest.approx(p[1])
+
+
+def test_arrival_matches_two_native_histories_even_on_a_detour():
+    import gzip
+    from .openwave.calorimeter import arrival, flight, paired_arrival
+
+    books = json.loads(gzip.decompress(flight.ARCHIVE.read_bytes()))
+    for label in (0, 1):
+        book = next(b for b in books if b[0] == label and arrival.observe(b[2])[5]["departures"])
+        assert max(paired_arrival.paired(book)) < 1e-12
+
+
+def test_delayed_question_has_a_three_symbol_classical_model():
+    from .openwave.calorimeter import memory
+
+    report = memory.verify()
+    assert report["totals"]["correct"] == 1609
+    assert report["tail"] < 0.0001
+    # Every shared-randomness draw uses at most three answer pairs.
+    p = np.zeros((4, 2))
+    for mapping, weight in report["controls"]["three_symbols"].items():
+        assert weight > 0 and len(set(mapping)) <= 3
+        for index, symbol in enumerate(map(int, mapping)):
+            p[index] += weight * np.array(divmod(symbol, 2))
+    np.testing.assert_allclose(p, report["predictions"], atol=1e-12, rtol=0)
+    observed = np.where(memory.BITS, p, 1 - p).mean()
+    assert observed > 0.79
+    # Supplying the previous address together with one stored bit is sufficient.
+    for m, word in enumerate(memory.question.WORDS):
+        assert list(memory.BITS[m]) == [m // 2, int(word[-1] == "0")]
+        assert (word + "000000")[-6:] == "000000"

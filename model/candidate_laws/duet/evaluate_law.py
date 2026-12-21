@@ -51,6 +51,7 @@ from .openwave import (
     holder_rate,
     split_exit,
     settled,
+    calorimeter,
     writer,
     first_return,
     flight_likelihood,
@@ -199,6 +200,12 @@ def evaluate():
     rate = holder_rate.verify()
     split_reading = split_exit.verify()
     after = settled.verify()
+    comparison = calorimeter.verify()
+    free_work = comparison["energy"]
+    arrival_order = comparison["flight"]
+    delayed = comparison["memory"]["totals"]
+    clock_work = comparison["clock"]
+    moving = free_work["counts"]
     arms = after["audit"]["pooled"]
     writer_paths, work_survey = writer.verify()
     follow_up = polarized_release.verify()
@@ -479,7 +486,7 @@ def evaluate():
             detail=(
                 f"On {after['interleaved']['paths']} guided routes from 8 to 18 the predicted "
                 "terminal phase ratios decode the signed work by rounding. Two ten-step "
-                "routes with the same bills and waiting laws predict different contrasts."
+                "routes with the same bills and carrier tick laws predict different contrasts."
             ),
             source="model/candidate_laws/duet/openwave/settled/PRICE.md",
         ),
@@ -503,6 +510,71 @@ def evaluate():
                 "A phase between the two blocks alone cannot account for these changes."
             ),
             source="model/candidate_laws/duet/openwave/settled/BLIND.md",
+        ),
+        "free_work": dict(
+            status="pass",
+            detail=(
+                f"All {len(free_work['trials'])} releases give the same net price change. "
+                "Three closed trips calibrate a circulation subtraction. The residual work "
+                "separates all eight openings and agrees with the neutral clock forecast."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/README.md",
+        ),
+        "moving_bill": dict(
+            status="pass",
+            detail=(
+                f"The displacement and circulation terms recover {moving['moves']} of "
+                f"{moving['moves']} actual transfer bills, including {moving['strict']} strict stops. "
+                f"Using the present charges in place of the displacement misses {moving['active_misses']}."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/README.md",
+        ),
+        "clock_chart": dict(
+            status="pass",
+            detail=(
+                f"The neutral kernel predicts {clock_work['signed']['all_pair_entries']:,} "
+                "contact differences. With common monotone clock calibration the free ratio "
+                "2.5 falls below the inverse geodesic distance bound of 2.5741."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/CHART.md",
+        ),
+        "phase_circuit": dict(
+            status="pass",
+            detail=(
+                f"With one intervening face, the phase identifies the carrier credit. "
+                f"The combined contrast has magnitude {comparison['phase']['target']} with "
+                "the face held and with all three tested payees."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/PHASE_CREDIT.md",
+        ),
+        "writer_control": dict(
+            status="pass",
+            detail=(
+                f"Two extra face answers select one of {comparison['source']['count']['paths']:,} "
+                "simple paths. With additional pairs a probe can move or fail even at "
+                "identical labelled face contrasts and identical total work."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/origin/README.md",
+        ),
+        "order_at_cancellation": dict(
+            status="pass",
+            detail=(
+                f"Using free turns and the final answer at 5, observers recover the hidden "
+                f"order in {arrival_order['totals']['correct']} of {len(arrival_order['trials'])} "
+                f"releases. The gain over equal odds is "
+                f"{arrival_order['log_ratios']['over_hidden_coin']:.2f} nats. "
+                "The two orders give identical distributions for all earlier free answers."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/ARRIVAL.md",
+        ),
+        "delayed_question": dict(
+            status="pass",
+            detail=(
+                f"Receiver 5 gets {delayed['correct']:,} of {delayed['trials']:,} questions right. "
+                "A single bit fixed before the question with no other input falls short. "
+                "Three symbols and shared randomness reproduce all eight tag probabilities."
+            ),
+            source="model/candidate_laws/duet/openwave/calorimeter/MEMORY.md",
         ),
         "first_light": dict(
             status="pass",

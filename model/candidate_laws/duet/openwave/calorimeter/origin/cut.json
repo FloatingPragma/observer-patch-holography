@@ -1,0 +1,84 @@
+{
+  "seed": 202612220037,
+  "sha256": "126567ec06c9bcd60809a12f41141c3b01dcd979be51f5dd5f2a1cfa064136b9",
+  "matched_questions": {
+    "4": 16,
+    "7": 14
+  },
+  "common": {
+    "before": {
+      "f": [
+        -2,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "measures": {
+        "raw": 7,
+        "face_square": 6,
+        "shifted_square": 36,
+        "corrected": "59/10"
+      }
+    },
+    "after": {
+      "f": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        -2,
+        -2
+      ],
+      "measures": {
+        "raw": 9,
+        "face_square": 16,
+        "shifted_square": 48,
+        "corrected": "97/15"
+      }
+    }
+  },
+  "arms": {
+    "-1": {
+      "read": {
+        "moved": false,
+        "ready_ticks": 1,
+        "prices": [
+          6,
+          7
+        ]
+      },
+      "potential_11_10": [
+        "61/60",
+        "29/30"
+      ]
+    },
+    "1": {
+      "read": {
+        "moved": true,
+        "ready_ticks": 1,
+        "prices": [
+          8,
+          7
+        ]
+      },
+      "potential_11_10": [
+        "-59/60",
+        "-31/30"
+      ]
+    }
+  }
+}
