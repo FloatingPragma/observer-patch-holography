@@ -53,7 +53,7 @@ def keys():
             yield arm, i
 
 
-def opening(key):
+def opening(key, model=Split):
     arm, i = key
     sign = 1 - 2 * (i % 2)
     graph, adj, bound = apparatus()
@@ -62,7 +62,7 @@ def opening(key):
     if arm == 3:
         sim = duet.ExponentialRepair(loads, *graph)
     else:
-        sim = Split(loads, *graph, pay=arm != 2)
+        sim = model(loads, *graph, pay=arm != 2)
     sim.reserve2[:] = 6
     route = OTHER_ROUTE if arm == 4 else OUT
     sim.reserve2[[0, route.holder, route.target]] = (10, 8, 8 if arm == 0 else 7)
@@ -74,10 +74,10 @@ def opening(key):
     return sim, sign, adj, bound
 
 
-def one(key, delay=None):
+def settle(key, delay=None, model=Split):
     arm, i = key
     rng = np.random.default_rng([SEED, arm, i])
-    sim, sign, adj, bound = opening(key)
+    sim, sign, adj, bound = opening(key, model)
     rows = []
 
     def ask(op):
@@ -129,7 +129,11 @@ def one(key, delay=None):
     for _ in range(bound):
         bank = [m | bank[a] | bank[b] | bank[c] for m, (a, b, c) in zip(bank, adj, strict=True)]
     assert all(m == (1 << 20) - 1 for m in bank)
-    return rows
+    return sim, rows
+
+
+def one(key, delay=None):
+    return settle(key, delay)[1]
 
 
 def offset(key):
