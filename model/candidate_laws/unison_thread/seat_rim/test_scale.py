@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
+from ..reading_check import check_readings
 from . import read, run, scale
 
 HERE = Path(__file__).parent
@@ -64,7 +65,7 @@ def test_finite_stock():
 
 def test_fixed_volume_and_metric_choice():
     report = scale.report()
-    assert report == json.loads((HERE / "scale.json").read_bytes())
+    check_readings(report, json.loads((HERE / "scale.json").read_bytes()))
     for m, p in report.items():
         a, b = p["ref"], p["change"]
         assert a["volume"] == pytest.approx(b["volume"], abs=1e-12)
@@ -107,5 +108,5 @@ def test_own_observation_without_other_end():
 
 def test_replay():
     d = read.report()
-    assert d == json.loads((HERE / "results.json").read_bytes())
+    check_readings(d, json.loads((HERE / "results.json").read_bytes()))
     assert d["n"] == len(run.BOOK)

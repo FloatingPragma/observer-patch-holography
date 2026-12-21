@@ -6,6 +6,7 @@ import numpy as np
 import pytest
 
 from ..compass import late, second
+from ..reading_check import check_readings
 from . import settings, read
 
 
@@ -148,7 +149,7 @@ def test_fair_offers_and_likelihood():
         np.testing.assert_allclose(alt @ (read.PROB / alt), 1)
     allrows = np.concatenate([read.read(k)[0] for k in settings.packet.keys()])
     summary = read.measure(allrows)
-    assert summary == json.loads((settings.HERE / "results.json").read_bytes())["joint"]
+    check_readings(summary, json.loads((settings.HERE / "results.json").read_bytes())["joint"])
     _, _, _, ans, high, low = allrows.T
     weight = read.PROB[high] / read.PROB[low]
     p = weight / (1 + weight)
