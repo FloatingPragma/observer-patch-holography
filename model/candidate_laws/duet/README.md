@@ -103,8 +103,9 @@ free motion at independently calibrated distances.
 
 Two calculations narrow the choice of instruments. For a sum of
 [local quantum readings and edge terms](quantum/CONSERVATION.md)
-conserved in mean at each setting, the work unit fixes the energy
-up to constants and opening loads. A [clock comparison](quantum/RETURNS.md)
+conserved in mean under Duet's random offers for all the stated
+openings, the work unit fixes the energy up to constants and opening
+loads. A [clock comparison](quantum/RETURNS.md)
 shows how a detector can keep a twelve-turn beat when observers select
 particular settings. It gives conditions under which the mean reading
 converges even after conditioning on the age at return.

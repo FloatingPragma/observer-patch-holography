@@ -21,6 +21,9 @@ def test_additive_ledger_and_native_readers():
     assert result["single"]["worst"] < 2e-12
     assert result["ring"] == {"moves": 98, "largest": 5, "refusals": 2}
     assert result["operators"]["next_singular"] > 0.15
+    lottery = result["lottery"]
+    assert lottery["isolated"] == pytest.approx(lottery["direct"], abs=2e-12)
+    assert lottery["isolated"] - lottery["raw"] > 0.003
 
 
 def test_wait_sweeps_and_floor_offer():

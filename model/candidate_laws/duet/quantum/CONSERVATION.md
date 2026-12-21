@@ -5,11 +5,11 @@ and compare their load and edge readings. A question also changes the
 hands they carry. Could the hands supply another conserved term,
 perhaps one that balances only after averaging the detector answers?
 
-For additive quantum readings conserved in mean **at every offered
-setting** across all openings, the reserve unit fixes the energy up
-to constants and signed opening loads. If each opening contains at
-most one kind of sign, three more terms survive across both kinds. This result
-uses the complete 20-home Duet graph and the specified preparations.
+For additive quantum readings conserved in mean **under the native
+random offers**, the reserve unit fixes the energy up to constants
+and signed opening loads. If each opening contains at most one kind
+of sign, three more terms survive across both kinds. The result uses
+the complete 20-home Duet graph and the specified preparations.
 The final law remains open.
 
 ## 1 · Substrate
@@ -72,8 +72,9 @@ $$
 $$
 
 has the same conditional mean after the question as before, given the
-input and the specific offer, including its setting. Sum all readiness,
-work and phase outcomes with their actual probabilities. Then
+input. Average over the full proposal lottery and all readiness,
+work and phase answers with their actual probabilities. Require this
+at every reachable input. Then
 
 $$
  F=C+cE+\sum_i d_i b_i .
@@ -84,32 +85,23 @@ first claim allows nonlinear functions. This second claim allows changes
 on individual branches at the outset and restricts the form of the
 reading. Neither claim gives a hand ray to an observer.
 
-**1. Offer from an empty reserve.** At a blank opening let a neighbour
-at the floor offer half a unit to the home under test. Even joint
-readiness leaves the ledger fixed. The mean action on either local
-table is $A\mapsto R^\dagger A R+W^\dagger A W$ for the diagonal ready
-and wait filters. The sum of the two changes has zero expectation on
-every product input. Varying one ray at a time forces each change to be
-scalar. Its diagonal is zero, so it vanishes. This tests each home at
-every load and price.
+**1. Use uniform loads to constrain the hands.** Take a blank ledger
+with the same load at every home. The charges and edges stay fixed.
+Choose the total reserve and restrict each hand to a specified block,
+triplet or doublet. All branches preserve these restrictions. There
+are finitely many reserve allocations and a compact product of rays.
+Thus $F$ has a maximum. Since its mean is unchanged and every offer
+has positive probability, each possible answer at a maximum attains
+that same maximum.
 
-Between unequal scores the multiplier of a matrix entry is the inner
-product of two unit vectors of ready and wait amplitudes. Their ready
-probabilities differ, so its modulus is less than one. Thus $A$ has
-no entries between different scores and commutes with both filters.
-
-**2. Turn at equal loads.** Offer a load question with the same load
-at both ends. Only joint readiness adds anything to the filtering.
-It applies opposed turns $U,V$ with no detector. The expectation of
-
-$$
- (U^\dagger A_i U-A_i)\otimes I
- + I\otimes(V^\dagger A_j V-A_j)
-$$
-
-vanishes on all product rays since both ready filters are invertible.
-Each local change is scalar by independent variation and zero by its
-trace. Each table therefore commutes with all incident turns.
+At a maximizing allocation the maximizing rays are the product of
+the top eigenspaces of the compressed local tables. A wait at both
+ends of an edge preserves that product. Each local top space is
+therefore invariant under its wait filter $W$. The diagonal entries
+of $W$ distinguish the scores, so the ready filter $R$, a function
+of $W$, maps the space onto itself. Joint readiness on the same
+load question gives the quiet turn times $R$. Hence every incident
+turn preserves the top space.
 
 Every home sees ports 0, 1 and 5. At angle $\pi/6$ each turn has
 distinct phases on its two rank-one [port projectors](../../chime/ports.py)
@@ -124,19 +116,65 @@ that line. A complex plane in three dimensions contains at most two
 such distinct lines. Otherwise the restricted quadratic vanishes
 identically and the plane lies in its one-dimensional bilinear
 orthogonal complement. Since nonorthogonal eigenvectors of a Hermitian
-operator have the same eigenvalue, $A_i$ is scalar on each of the
-triplet and doublet blocks.
+operator have the same eigenvalue, any commuting Hermitian matrix is
+scalar on each block. An invariant subspace of
+unitary turns reduces them in finite dimension. Its projector commutes
+with the turns, so within either block the top space must be the whole
+block. This proves scalar compression at that allocation.
 
-**3. Move reserve.** Use inputs each in a definite block. A funded
-reserve transfer preserves the blocks and all other outcomes leave
-the reading unchanged. Joint readiness has positive probability.
-The donor's half-step increment thus equals the receiver's, independently
-of either load, reserve or block. Connectivity gives a common linear
-term $cQ_i$ plus a function of home, load and block.
+Funded reserve transfers reach every allocation of the same total
+while preserving maximality. Thus for each list of blocks the value
+is constant over all such allocations. Varying the total covers every
+price. Comparing a half-unit transfer with arbitrary endpoint prices
+and blocks gives a common slope $c_a$ for each uniform load $a$.
 
-**4. Compare the receiving detectors.** Filtering alone preserves the
-mean. Subtract that mean to compare the joint-ready continuations.
-At home $i$ prepare a double load with a doublet hand and at $j$ a
+The block-diagonal part by itself preserves the mean on these uniform
+openings. The reserve sum is fixed, and each home preserves its mean
+block weights under the complete filters and quiet turns. Subtract
+this part and maximize the remaining sum of cross terms on unrestricted
+product rays at fixed total reserve. The same wait and turn argument
+applies. Each top space contains a pure block ray, since its projector
+is scalar on each block. Hence the maximum is zero. Applying the same
+argument to the negative gives minimum zero. Varying one ray at a time
+eliminates every cross term. The tables depend only on the local load
+and price, so this reduction holds also at mixed loads.
+
+**2. Isolate an odd move in the lottery.** Use only singles and one
+kind of sign on a blank ledger. Choose definite blocks at all homes
+and prices strictly above the floor. All odd moves are funded. The two
+reserve directions cancel in mean since their probabilities agree and
+the table slopes are constant at each load. Faces are stable. Holds,
+waits and quiet comparisons preserve the block labels.
+
+For a sign at $i$ and a single at $j$, the contribution of the moving
+choice to the mean change therefore has the form
+
+$$
+ K_{ij}\, z_i z_j,\qquad z_i=\exp(-Q_i/16).
+$$
+
+Indeed each ready probability is $z_i$ times a positive factor fixed
+by the input ray. On readiness the price cancels from the normalized
+ray up to overall phase. The prices travel with the loads and each
+pays half a unit. Thus the change conditional on moving, averaged over
+the receiving detectors, is independent of the two prices even if the
+slopes differ.
+
+The total drift vanishes for all those prices. Take the difference
+between two prices at $i$, then between two at $j$. Only their
+common edge contributes to both differences. Its coefficient is
+therefore zero. This proves balance conditional on that move. It also
+applies to a funded move in a ledger with some other prices at the
+floor, since only the two local inputs enter its change.
+
+**3. Compare the slopes.** Put one sign at the floor and all singles
+above it. Moves out of the sign are blocked. Only incoming reserve
+transfers at that home can change the mean. Every such transfer has
+the same increment $(c_a-c_1)/2$ and has positive probability.
+Thus $c_a=c_1$ for both kinds of sign. Write $c$ for the common slope.
+
+**4. Compare the receiving detectors.** Use the odd move isolated
+in step 2. At home $i$ prepare a double load with a doublet hand and at $j$ a
 single with a triplet hand. Give both reserve 4.5. Select the transfer
 of the double. The single arriving at $i$ carries the hand from $j$.
 
@@ -148,8 +186,12 @@ the doublet. For ray 1 the outgoing doublet weight is zero. All other
 terms agree, including the block of the moving double. The two single
 coefficients must agree at $i$. Each home admits this test.
 
-In a funded strict repair of opposite deviations both outputs are
-singles. Hold one input fixed and vary the other between the triplet
+Allow both signs. In a strict repair both outputs are singles. With
+the common slope and block-independent singles, the conditional change
+is independent of the prices and of the two proposed orientations.
+At prices above the floor, the same two-price difference isolates
+the strict edge. Its conditional change must also vanish.
+Hold one input fixed and vary the other between the triplet
 and doublet. The output value is independent of both blocks. The
 input coefficients therefore agree for loads 0 and 2 as well.
 
@@ -174,10 +216,26 @@ Move one double among singles around it in either direction, without
 face offers. For any finite number of laps sufficiently large opening
 reserves fund all steps. Each prescribed transfer has positive
 probability. At lap $k$ a crossing takes the magnitude from $k-1$ to
-$k$. Only the crossing changes that edge and every failure leaves the
-edge sum fixed. Mean conservation at that offer therefore equates the
-two successive values. Every edge belongs to a pentagon. This proves
-the formula for both signs at all reachable magnitudes.
+$k$.
+
+There is one more point for the lottery. Fix any finite prefix of
+this walk with all participants ready and fixed positive detector
+answers. At sufficiently high opening prices the same prefix works
+for every independent increase of those prices. The hands at its end
+are independent of these increases as rays. The prices at its end
+are a permutation of the opening prices plus fixed shifts. All next
+moves can be funded.
+
+The remaining edge sum changes only on joint action. Its mean drift
+is a polynomial of degree at most one in each $z_i$ separately.
+Each active edge contributes a pair monomial and each face a
+five-home monomial. Independent variation between two high prices
+at each home forces every coefficient to vanish by interpolation.
+On the edge about to be crossed there is only one moving choice.
+It has positive weight. Its change must vanish, even when a face
+release can change the same edge. Thus each successive edge value
+agrees with its predecessor. Every edge belongs to a pentagon and
+the two directions give both signs.
 
 ### What changes when signs can only travel?
 
@@ -201,10 +259,8 @@ and sum the doublet weights separately on each kind of sign.
 Independence here is across the stated openings. On one fixed release
 the number of signs is fixed.
 
-The empty offer and quiet turn tests use only like signs or singles.
-For the reserve step, compare any donor to a single and any receiver
-to a single. This gives the same common slope without opposite signs.
-The two single probes also apply. Write the residual difference
+Steps 1 through 3 and the single probes use at most one kind of sign.
+Write the residual difference
 between doublet and triplet coefficients on a sign at $i$ as
 $\delta_i^\pm$. Compare its odd transfer into a single, once with
 a pure doublet on the sign and once with a pure triplet. Conditional
@@ -287,12 +343,31 @@ opposite sign. The calculation checks the whole two-hand operator
 with absolute tolerance $2\times10^{-12}$. The finite checks test
 bounded tables and particular prices. The proof covers all prices.
 
+**Check the lottery separately.** Use the fourth power of the 0–1
+edge reading as a deliberately false invariant. Follow three positive
+laps of the pentagon with all opening reserves at 32. The next
+0-to-1 move takes the magnitude from three to four. Both incident
+faces can also change the edge. For each of 16 preparations raise
+a subset of four opening prices by 16, tracing each price through
+the exchanges. The four final prices varied are the two endpoints
+and one other participant unique to each of the two faces.
+
+Sum all 180 offers, with every non-action contributing zero.
+Raising a price multiplies its variable by $r=\exp(-1)$. For the
+two endpoint variables, take the difference of the low and high
+drifts divided by $1-r$. This gives 0.25731352 with the other
+prices low. For each remaining variable take the high value minus
+$r$ times the low, divided by $1-r$. This removes both face terms.
+The isolated edge contribution is 0.26038675. It agrees within
+$2\times10^{-12}$ with the moving offer probability times joint
+readiness times $4^4-3^4$.
+
 ## 2b · Emergent consensus universe
 
 Observers who match reserve transfers can fix the work unit. The
-opening offsets remain free. The argument allows energies of interacting
+opening offsets remain free. The argument leaves open energies of interacting
 sets of homes, readings that depend on history, a different detector
-and conservation only after averaging a particular lottery of settings.
+and conservation required only on a particular starting ensemble.
 It leaves open how motion or binding draws on the existing budget.
 A physical energy comparison needs an independent clock and a measured
 response of the same preparation to a change in motion.

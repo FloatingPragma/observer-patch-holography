@@ -243,6 +243,85 @@ def pump(graph):
     return dict(moves=count, largest=maximum, refusals=refused)
 
 
+def lottery(graph):
+    """Recover one edge coefficient from total drift, with two active faces.
+
+    Use the fourth power of the 0--1 reading as a deliberately false
+    conservation law. Only joint readiness can change it. Work and phase
+    labels come later and have total probability one.
+    """
+    base = d.ExponentialRepair(np.r_[2, np.ones(19, int)], *graph)
+    base.hands[:] = np.eye(5)[4]
+    links = base.mesh.pair.tolist()
+    edge = links.index([0, 1])
+    faces = [f for f, edges in enumerate(base.face_edges) if edge in edges]
+    extra = [min(set(base.face_homes[f]) - {0, 1}) for f in faces]
+    assert len(set(extra)) == 2
+    route = [0, 1, 2, 3, 4, 0]
+    moves = [
+        d.Opportunity("load", links.index(sorted((a, b))), int(a > b))
+        for a, b in zip(route, route[1:])
+    ] * 3
+    # Trace the carried prices back to the opening, before any questions.
+    source = np.arange(20)
+    for op in moves:
+        a, b = base.actors(op)
+        source[a], source[b] = source[b], source[a]
+    cells = [0, 1, *extra]
+    offers = [
+        (d.Opportunity(kind, index, choice), weight / 60)
+        for kind, weight in zip(("load", "face", "reserve"), d.OFFER_WEIGHTS, strict=True)
+        for index, choice in (
+            product(range(12), range(5)) if kind == "face" else product(range(30), range(2))
+        )
+    ]
+    assert len(offers) == 180 and abs(sum(w for _, w in offers) - 1) < 1e-12
+    values = np.empty((2,) * 4)
+    for bits in np.ndindex(values.shape):
+        sim = deepcopy(base)
+        sim.reserve2.fill(64)
+        sim.reserve2[source[cells]] += 32 * np.array(bits)
+        sim.energy2 = sim.total()
+        for op in moves:
+            row, _ = sim.compare(op, Branch((0, 0)))
+            assert row["outcome"] == "odd"
+        assert sim.electric[edge] == -3
+        assert min(sim.reserve2) >= 13
+        assert np.all(abs(sim.cycles[:, faces].T @ sim.electric) > 2)
+        if not any(bits):
+            reference = sim.reserve2.copy()
+            rates = [sim.readiness_amplitudes(sim.store_levels(i))[0] for i in (0, 1)]
+            expected = (
+                (4**4 - 3**4)
+                * d.OFFER_WEIGHTS[0]
+                / 60
+                * np.prod([abs(sim.hands[i]) ** 2 @ rates[i] for i in (0, 1)])
+            )
+        difference = sim.reserve2 - reference
+        assert np.array_equal(
+            difference[cells], 32 * np.array(bits)
+        ) and difference.sum() == 32 * sum(bits)
+        total = 0.0
+        for op, weight in offers:
+            trial = deepcopy(sim)
+            size = len(sim.actors(op))
+            row, replies = trial.compare(op, Branch([0] * size))
+            assert row["outcome"] != "insufficient_reserve"
+            joint = np.prod([r["probabilities"][0] for r in replies[:size]])
+            total += weight * joint * (int(trial.electric[edge]) ** 4 - 3**4)
+        values[bits] = total
+    r = np.exp(-1)
+    # Difference in the two endpoint prices. Each face term survives.
+    for _ in range(2):
+        values = (values[0] - values[1]) / (1 - r)
+    raw = float(values[0, 0])
+    # Interpolate each remaining variable to zero.
+    for _ in range(2):
+        values = (values[1] - r * values[0]) / (1 - r)
+    assert abs(values - expected) < 2e-12 and abs(raw - expected) > 1e-6
+    return dict(raw=raw, isolated=float(values), direct=float(expected))
+
+
 def certificate():
     """Check lower and upper rank bounds against integer ledger differences."""
     if not __debug__:
@@ -268,6 +347,7 @@ def certificate():
         operators=operators(graph),
         single=probes(graph),
         ring=pump(graph),
+        lottery=lottery(graph),
     )
 
 
