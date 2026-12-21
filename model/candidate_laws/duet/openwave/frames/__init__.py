@@ -2,7 +2,7 @@
 
 
 def checks():
-    from . import chart, forecast, star, survey
+    from . import chart, forecast, relative, star, survey
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -10,6 +10,13 @@ def checks():
     scores = forecast.verify()
     geometry = chart.verify()
     timing = star.verify()
+    signs = relative.verify()
+    count, resolved = relative.width_check()
+    assert count == 552 and resolved > 0.2
+    upper = signs["1"]["upper"]["1"]["routes"]["forward"]
+    mixed = signs["-1"]["mixed"]["2"]["routes"]
+    assert abs(upper["contrast"]) > 0.8
+    assert mixed["reverse"]["contrast"] - mixed["forward"]["contrast"] > 0.007
     assert geometry["first"]["sha256"] == scores["sha256"]
     primary = scores["opening_0"]["scores"]["reverse_on_descent"]
     assert primary["excess"] > 3 * primary["conditional_sd"]
@@ -41,5 +48,9 @@ def checks():
         "star_clock": checked(
             "STAR",
             f"A ready reply without travel calibrates {timing['calibration']['paired']:.6f} radians. The six retraced paths give relative counts 1, 1, 1, 2, 2, 2. No smooth metric realizes all six exactly as shortest distances.",
+        ),
+        "relative_sign": checked(
+            "RELATIVE",
+            f"All {count} local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities {upper['plus'][4]:.6f} and {upper['minus'][4]:.6f} after the loop. With a lower reference the order of the turns and clock readings matters.",
         ),
     }
