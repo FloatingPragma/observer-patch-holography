@@ -119,8 +119,11 @@ is all ones. For neutral $b$, $D^TG b$ is perpendicular to every
 divergence-free addition. Its squared norm $b^TG b$ gives the table.
 This repeats the argument of [Coulomb's law in one cell](../../../../paper/screen_microphysics_and_observer_synchronization.tex#L1473)
 and [`thomson_minimum`](../../../../Lean/Screen/DiscreteCoulombGreen.lean#L619)
-on **20 homes**. The paper's matrix uses 12 ports. Neither real-valued
-minimum is a measured Duet potential.
+on **20 homes**. The paper's matrix uses 12 ports. The direct bill here includes
+circulation. A later [measurement on two free pairs](calorimeter/README.md)
+recovers the 20-home real minimum by subtracting the work in closed
+turns. That comparison uses final signed face reports as well as
+the total bill. Independent range and strength remain open.
 
 ## 2b · What remains after the pair disappears?
 

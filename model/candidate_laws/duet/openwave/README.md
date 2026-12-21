@@ -20,6 +20,15 @@ use different preparations. None by itself fixes a distance scale.
 similar mean delays, the distribution of those counts separates
 two pending releases from one slower release on prescribed routes.
 
+[Two freely cancelling pairs](calorimeter/README.md) leave the same net
+reserve change in 24 trials. Subtracting the work of circulation
+distinguishes all eight preparations. [Neutral first arrivals](calorimeter/CHART.md)
+predict all eight values. A literal inverse distance law on the tested
+homogeneous 3D charts fails a held ratio under common clock calibration.
+[Which source is present](calorimeter/origin/README.md) and [which
+trip occurred first](calorimeter/ORDER.md) can still affect the next
+move at equal total work.
+
 [One free pulse](writer/README.md) selects paths for a guided work
 test between any two homes. In [154 histories](writer/SURVEY.md) probe
 bills reveal the endpoints or a blank. After face repair only opposite

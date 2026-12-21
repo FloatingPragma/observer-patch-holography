@@ -10,6 +10,12 @@ recorded by 18 immediately after strict cancellation. One path gives a
 nonzero contrast even though its moving load never visits any home on
 the writer's face. The intervening face comparisons do touch that face.
 
+The [two-pair work measurement](../calorimeter/README.md) includes
+release amounts and the remaining circulation. It recovers a common
+directed contrast even when raw endpoint prices differ. A [phase
+test](../calorimeter/PHASE_CREDIT.md) compares two such schedules
+without using the final price.
+
 [Verifier](interleaved.py) · [Full bounds and two traces](interleaved.json)
 · [Earlier test with faces held](README.md) · [Contact and weight checks](../writer/README.md)
 

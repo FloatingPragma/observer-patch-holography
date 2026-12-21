@@ -1,0 +1,200 @@
+{
+  "journal_sha256": "88d6150851dd5ac7c03c6b93323383335aac41c14c2a4d8ec6af88680297d163",
+  "clock": [
+    "1",
+    "40/129",
+    "31/258",
+    "13/258",
+    "4/129",
+    "1/43"
+  ],
+  "discount_row_sum": "132/43",
+  "prefix": {
+    "pins": {
+      "rate": "b965de2eaa3cbce13917fe17e2e90d3e7fd31efa3a92608feada33476d4da26d",
+      "direction": "c537be5648de408a1e83b56f3f8b9ac091d2d3d46fe91c362739478dd764c66f"
+    },
+    "runs": [
+      {
+        "start": 0,
+        "last_completed_payment": 3507,
+        "visits": 17
+      },
+      {
+        "start": 0,
+        "last_completed_payment": 3294,
+        "visits": 15
+      },
+      {
+        "start": 13,
+        "last_completed_payment": 2887,
+        "visits": 19
+      },
+      {
+        "start": 5,
+        "last_completed_payment": 2881,
+        "visits": 18
+      },
+      {
+        "start": 19,
+        "last_completed_payment": 2997,
+        "visits": 18
+      },
+      {
+        "start": 0,
+        "last_completed_payment": 5636,
+        "visits": 19
+      },
+      {
+        "start": 13,
+        "last_completed_payment": 5488,
+        "visits": 19
+      },
+      {
+        "start": 5,
+        "last_completed_payment": 5137,
+        "visits": 19
+      },
+      {
+        "start": 19,
+        "last_completed_payment": 5657,
+        "visits": 19
+      }
+    ],
+    "counts": [
+      9,
+      27,
+      54,
+      54,
+      27,
+      9
+    ],
+    "means": [
+      1.0,
+      0.279864119,
+      0.109711635,
+      0.045046934,
+      0.02815367,
+      0.042457472
+    ],
+    "precision": {
+      "shell_se": [
+        0.036665115,
+        0.024628189,
+        0.018415007,
+        0.017427188,
+        0.021145349
+      ],
+      "gap_se": [
+        0.038630644,
+        0.02515401,
+        0.015355308,
+        0.014981342
+      ]
+    }
+  },
+  "characteristic": "x**4*(x - 3)*(x - 1)**5*(x + 2)**4*(x**2 - 5)**3",
+  "signed": {
+    "all_pair_entries": 11400,
+    "placements_with_four_probes": 240,
+    "two_to_zero_lists": 589,
+    "denominator": 5184000,
+    "probes": [
+      {
+        "probe": [
+          6,
+          15
+        ],
+        "distances_to_zero": [
+          1,
+          2
+        ],
+        "common_distance_to_two": 3,
+        "mean": "2/15",
+        "predicted_free_pair_work": [
+          "19/15",
+          "9/5"
+        ]
+      },
+      {
+        "probe": [
+          5,
+          19
+        ],
+        "distances_to_zero": [
+          2,
+          3
+        ],
+        "common_distance_to_two": 2,
+        "mean": "1/12",
+        "predicted_free_pair_work": [
+          "41/30",
+          "17/10"
+        ]
+      },
+      {
+        "probe": [
+          8,
+          18
+        ],
+        "distances_to_zero": [
+          3,
+          4
+        ],
+        "common_distance_to_two": 2,
+        "mean": "1/30",
+        "predicted_free_pair_work": [
+          "22/15",
+          "8/5"
+        ]
+      },
+      {
+        "probe": [
+          14,
+          13
+        ],
+        "distances_to_zero": [
+          4,
+          5
+        ],
+        "common_distance_to_two": 3,
+        "mean": "1/60",
+        "predicted_free_pair_work": [
+          "3/2",
+          "47/30"
+        ]
+      }
+    ]
+  },
+  "bounds": {
+    "logarithmic": [
+      2.574109729,
+      2.574109732
+    ],
+    "positive_arc": [
+      [
+        2.696723313,
+        2.696723316
+      ],
+      [
+        2.59096024,
+        2.590960243
+      ],
+      [
+        2.596679132,
+        2.596679135
+      ]
+    ],
+    "flux_boundary": [
+      [
+        1.650593659,
+        1.650593662
+      ],
+      [
+        2.401890883,
+        2.401890886
+      ]
+    ],
+    "per_probe_tolerance": "0.00068"
+  }
+}

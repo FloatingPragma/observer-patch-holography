@@ -177,7 +177,7 @@
    "title": "Work from a terminal phase comparison",
    "why": "Can two phase readings reveal signed work when intermediate prices change?",
    "status": "pass",
-   "detail": "On 561 guided routes from 8 to 18 the predicted terminal phase ratios decode the signed work by rounding. Two ten-step routes with the same bills and waiting laws predict different contrasts.",
+   "detail": "On 561 guided routes from 8 to 18 the predicted terminal phase ratios decode the signed work by rounding. Two ten-step routes with the same bills and carrier tick laws predict different contrasts.",
    "source": "model/candidate_laws/duet/openwave/settled/PRICE.md"
   },
   "free_after_cancel": {
@@ -193,6 +193,41 @@
    "status": "pass",
    "detail": "The first free comparison after an ordinary matched arrival gives move probabilities 0.00623192 and 0.00623551. In a separate guided preparation the first free cancellation scores differ by 0.00000607. A phase between the two blocks alone cannot account for these changes.",
    "source": "model/candidate_laws/duet/openwave/settled/BLIND.md"
+  },
+  "free_work": {
+   "title": "Work after two free cancellations",
+   "why": "Can the same circuit calibration account for two pairs with arbitrary motion and intervening face payments?",
+   "status": "pass",
+   "detail": "All 24 releases give the same net price change. Three closed trips calibrate a circulation subtraction. The residual work separates all eight openings and agrees with the neutral clock forecast.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/README.md"
+  },
+  "moving_bill": {
+   "title": "What pays for the next move?",
+   "why": "Does the charge still present suffice to predict the debit on an accepted transfer?",
+   "status": "pass",
+   "detail": "The displacement and circulation terms recover 726 of 726 actual transfer bills, including 48 strict stops. Using the present charges in place of the displacement misses 717.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/README.md"
+  },
+  "clock_chart": {
+   "title": "From first arrival to work",
+   "why": "Can an independent clock predict the four contrasts and can a radial law in a homogeneous 3D space reproduce them?",
+   "status": "pass",
+   "detail": "The neutral kernel predicts 11,400 contact differences. With common monotone clock calibration the free ratio 2.5 falls below the inverse geodesic distance bound of 2.5741.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/CHART.md"
+  },
+  "phase_circuit": {
+   "title": "Reading work despite face payments",
+   "why": "With the two endpoint bills equal, can the native phase and the final face reports recover the static contrast?",
+   "status": "pass",
+   "detail": "With one intervening face, the phase identifies the carrier credit. The combined contrast has magnitude 1/12 with the face held and with all three tested payees.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/PHASE_CREDIT.md"
+  },
+  "writer_control": {
+   "title": "What identifies a hidden source?",
+   "why": "What can another charge distinguish at equal final prices and face readings?",
+   "status": "pass",
+   "detail": "Two extra face answers select one of 7,838 simple paths. With additional pairs a probe can move or fail even at identical labelled face contrasts and identical total work.",
+   "source": "model/candidate_laws/duet/openwave/calorimeter/origin/README.md"
   },
   "first_light": {
    "title": "Locating a cancellation by its first payments",
@@ -1337,6 +1372,7 @@
      "upstream_number": 1,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/origin/README.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/REAL_TRANSFER.md",
       "model/candidate_laws/duet/openwave/FREE_PROBE.md",
@@ -1613,6 +1649,7 @@
      "upstream_number": 8,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/README.md",
       "model/candidate_laws/duet/openwave/settled/PRICE.md",
       "model/candidate_laws/duet/openwave/settled/FREE.md",
       "model/candidate_laws/duet/openwave/JOINT_PHASE.md",
@@ -1945,6 +1982,10 @@
      "upstream_number": 20,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/README.md",
+      "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
+      "model/candidate_laws/duet/openwave/calorimeter/PHASE_CREDIT.md",
+      "model/candidate_laws/duet/openwave/calorimeter/origin/README.md",
       "model/candidate_laws/duet/openwave/settled/BLIND.md",
       "model/candidate_laws/duet/openwave/settled/README.md",
       "model/candidate_laws/duet/openwave/settled/INTERLEAVED.md",
@@ -1986,11 +2027,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "After settlement, guided endpoint bills recover the graph potential difference in the route average. Allowing faces to pay between moves reverses both tested signs. A released probe distinguishes an earlier pair from a blank at 7. The launch, prices and route comparison are supplied. Calibrated 1/r and independent strength remain open.",
+     "note": "After two free cancellations, neutral arrival clocks predict all eight values of the work left after subtracting circulation. The signed differences are 8, 5, 2 and 1 in sixtieths, up to orientation. This measures displacement from the opening. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "After settlement, guided endpoint bills recover the graph potential difference in the route average. Allowing faces to pay between moves reverses both tested signs. A released probe distinguishes an earlier pair from a blank at 7.",
-      "limit": "The launch, prices and route comparison are supplied. Calibrated 1/r and independent strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/settled/README.md",
+      "reading": "After two free cancellations, neutral arrival clocks predict all eight values of the work left after subtracting circulation. The signed differences are 8, 5, 2 and 1 in sixtieths, up to orientation.",
+      "limit": "This measures displacement from the opening. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/calorimeter/README.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2064,6 +2105,7 @@
      "upstream_number": 23,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
@@ -2141,6 +2183,7 @@
      "upstream_number": 26,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
@@ -2220,6 +2263,7 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/calorimeter/PHASE_CREDIT.md",
       "model/candidate_laws/duet/openwave/settled/BLIND.md",
       "model/candidate_laws/duet/openwave/settled/PHASE.md",
       "model/candidate_laws/duet/openwave/settled/PRICE.md",

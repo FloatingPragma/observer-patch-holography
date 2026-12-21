@@ -1109,3 +1109,29 @@ def test_turn_order_changes_free_transfer_without_a_phase_label():
     delta = result["difference"]
     assert delta["native"] == pytest.approx(delta["central_blind"], abs=2e-13)
     assert delta["native"] > 80 * delta["score_blind"] > 0
+
+def test_two_pairs_independent_stopping_rule_and_reordering():
+    from .openwave.calorimeter import audit
+
+    data = audit.run()
+    assert data == json.loads(audit.HERE.joinpath("audit.json").read_text())
+    assert data["counts"]["trials_approvals_suffice"] == 0
+    assert data["witness_trial_5"]["static"] == ["-19/15", "-23/15"]
+
+
+def test_corrected_work_needs_the_neighbour_measurement():
+    from .openwave.calorimeter import meter
+
+    data = json.loads(meter.RECEIPT.read_text())
+    # Equal total prices and equal squared face contrast at 8→18 and 14→13.
+    a, b = [data["trials"][i] for i in (12, 18)]
+    assert a["debit"] == b["debit"] and a["features"][:2] == b["features"][:2]
+    for weights, equal in (([25, 6, 1], False), ([25, 6, 0], True)):
+        x, y = [meter.decode(r["debit"], r["features"], weights) for r in (a, b)]
+        assert (x["static"] == y["static"]) == equal
+
+
+def test_permuting_free_flights_at_a_shared_price():
+    from .openwave.calorimeter import order
+
+    order.verify()

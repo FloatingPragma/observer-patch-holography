@@ -1,0 +1,282 @@
+{
+  "pin": "31350c2197bff9e9a4c75e808e212a35a0cd663248dd2074db0949da49aa7c31",
+  "calibration": {
+    "determinant": 9600,
+    "weights": [
+      "5/24",
+      "1/20",
+      "1/120"
+    ]
+  },
+  "witness_trial_5": {
+    "one_based": [
+      1267,
+      1268
+    ],
+    "edges": [
+      [
+        6,
+        15
+      ],
+      [
+        11,
+        16
+      ]
+    ],
+    "bill_in_half_units": 2,
+    "static": [
+      "-19/15",
+      "-23/15"
+    ],
+    "cross": "-4/15"
+  },
+  "counts": {
+    "approved_last": 3,
+    "missing_approved": 88,
+    "stale_approved": 95,
+    "releases": 78,
+    "trials_approvals_suffice": 0
+  },
+  "runs": [
+    {
+      "trial": 0,
+      "bill": -1,
+      "correction": "26/15",
+      "work": "19/15",
+      "approved_last": 0,
+      "missing_approved": 3,
+      "stale_approved": 4,
+      "releases": 4
+    },
+    {
+      "trial": 1,
+      "bill": -1,
+      "correction": "26/15",
+      "work": "19/15",
+      "approved_last": 0,
+      "missing_approved": 8,
+      "stale_approved": 1,
+      "releases": 1
+    },
+    {
+      "trial": 2,
+      "bill": -1,
+      "correction": "26/15",
+      "work": "19/15",
+      "approved_last": 0,
+      "missing_approved": 2,
+      "stale_approved": 5,
+      "releases": 3
+    },
+    {
+      "trial": 3,
+      "bill": -1,
+      "correction": "6/5",
+      "work": "9/5",
+      "approved_last": 0,
+      "missing_approved": 2,
+      "stale_approved": 8,
+      "releases": 3
+    },
+    {
+      "trial": 4,
+      "bill": -1,
+      "correction": "6/5",
+      "work": "9/5",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 5,
+      "releases": 6
+    },
+    {
+      "trial": 5,
+      "bill": -1,
+      "correction": "6/5",
+      "work": "9/5",
+      "approved_last": 0,
+      "missing_approved": 1,
+      "stale_approved": 5,
+      "releases": 2
+    },
+    {
+      "trial": 6,
+      "bill": -1,
+      "correction": "49/30",
+      "work": "41/30",
+      "approved_last": 0,
+      "missing_approved": 8,
+      "stale_approved": 3,
+      "releases": 1
+    },
+    {
+      "trial": 7,
+      "bill": -1,
+      "correction": "49/30",
+      "work": "41/30",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 6,
+      "releases": 4
+    },
+    {
+      "trial": 8,
+      "bill": -1,
+      "correction": "49/30",
+      "work": "41/30",
+      "approved_last": 1,
+      "missing_approved": 2,
+      "stale_approved": 5,
+      "releases": 5
+    },
+    {
+      "trial": 9,
+      "bill": -1,
+      "correction": "13/10",
+      "work": "17/10",
+      "approved_last": 1,
+      "missing_approved": 1,
+      "stale_approved": 4,
+      "releases": 5
+    },
+    {
+      "trial": 10,
+      "bill": -1,
+      "correction": "13/10",
+      "work": "17/10",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 5,
+      "releases": 6
+    },
+    {
+      "trial": 11,
+      "bill": -1,
+      "correction": "13/10",
+      "work": "17/10",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 7,
+      "releases": 10
+    },
+    {
+      "trial": 12,
+      "bill": -1,
+      "correction": "23/15",
+      "work": "22/15",
+      "approved_last": 0,
+      "missing_approved": 1,
+      "stale_approved": 5,
+      "releases": 3
+    },
+    {
+      "trial": 13,
+      "bill": -1,
+      "correction": "23/15",
+      "work": "22/15",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 5,
+      "releases": 8
+    },
+    {
+      "trial": 14,
+      "bill": -1,
+      "correction": "23/15",
+      "work": "22/15",
+      "approved_last": 0,
+      "missing_approved": 1,
+      "stale_approved": 5,
+      "releases": 4
+    },
+    {
+      "trial": 15,
+      "bill": -1,
+      "correction": "7/5",
+      "work": "8/5",
+      "approved_last": 0,
+      "missing_approved": 11,
+      "stale_approved": 0,
+      "releases": 0
+    },
+    {
+      "trial": 16,
+      "bill": -1,
+      "correction": "7/5",
+      "work": "8/5",
+      "approved_last": 0,
+      "missing_approved": 10,
+      "stale_approved": 0,
+      "releases": 0
+    },
+    {
+      "trial": 17,
+      "bill": -1,
+      "correction": "7/5",
+      "work": "8/5",
+      "approved_last": 0,
+      "missing_approved": 10,
+      "stale_approved": 0,
+      "releases": 0
+    },
+    {
+      "trial": 18,
+      "bill": -1,
+      "correction": "3/2",
+      "work": "3/2",
+      "approved_last": 0,
+      "missing_approved": 0,
+      "stale_approved": 5,
+      "releases": 2
+    },
+    {
+      "trial": 19,
+      "bill": -1,
+      "correction": "3/2",
+      "work": "3/2",
+      "approved_last": 1,
+      "missing_approved": 0,
+      "stale_approved": 5,
+      "releases": 2
+    },
+    {
+      "trial": 20,
+      "bill": -1,
+      "correction": "3/2",
+      "work": "3/2",
+      "approved_last": 0,
+      "missing_approved": 11,
+      "stale_approved": 0,
+      "releases": 0
+    },
+    {
+      "trial": 21,
+      "bill": -1,
+      "correction": "43/30",
+      "work": "47/30",
+      "approved_last": 0,
+      "missing_approved": 4,
+      "stale_approved": 4,
+      "releases": 4
+    },
+    {
+      "trial": 22,
+      "bill": -1,
+      "correction": "43/30",
+      "work": "47/30",
+      "approved_last": 0,
+      "missing_approved": 11,
+      "stale_approved": 0,
+      "releases": 0
+    },
+    {
+      "trial": 23,
+      "bill": -1,
+      "correction": "43/30",
+      "work": "47/30",
+      "approved_last": 0,
+      "missing_approved": 2,
+      "stale_approved": 8,
+      "releases": 5
+    }
+  ]
+}
