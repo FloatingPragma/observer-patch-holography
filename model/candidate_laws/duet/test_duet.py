@@ -307,7 +307,13 @@ def test_quiet_local_readers_and_the_signed_turn_control():
     assert data["third_differences"] == [0.226, 0.253]
     for row in data["listeners"]:
         assert set(row["replies"]) == {f"{a}{b}{c}" for a in "RW" for b in "RW" for c in "RW"}
-        assert abs(row["second"][1:] @ np.array(data["blind"])) < 1e-5
+        # The receipt rounds each response to .001 and the unit axis to
+        # 1e-7. collect() checks the null on the unrounded probabilities.
+        response = np.array(row["second"][1:])
+        axis = np.array(data["blind"])
+        rounding = 0.0005 * np.linalg.norm(axis, 1) + 5e-8 * (np.linalg.norm(response, 1) + 0.0015)
+        assert abs(response @ axis) <= rounding
+        assert row["third"][1:] @ axis > 0.22
     plus, minus = data["control"]["arms"]
     assert plus["pooled"] - minus["pooled"] > 1e-7
     assert max(abs(x - y) for x, y in zip(plus["matched"], minus["matched"], strict=True)) < 1e-12
