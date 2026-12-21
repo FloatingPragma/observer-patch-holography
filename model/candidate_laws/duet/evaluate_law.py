@@ -45,6 +45,7 @@ from .openwave import (
     histories,
     home_phase,
     listeners,
+    locator,
     loop,
     meeting,
     moving_dial,
@@ -138,6 +139,7 @@ def evaluate():
     late = clock_limit.verify()["prediction"]["late_ready_minus_wait"]
     reunion = four_phases.verify()["panels"]["home_waits"]
     paid_edges = refund_probe.verify()["arms"]
+    located = locator.verify()
     stops = stop_energy.verify()["rows"]
     rates = reverse_rate.verify()["fixed_yield"][0]["arms"]
     two_gaps = dual_clock.verify()
@@ -184,6 +186,16 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "locator": dict(
+            status="pass",
+            detail=(
+                f"{located['codes']['fixed_with_empty']} fixed binary tests distinguish "
+                "40 signed positions and a blank. After home 0's 256th ready answer "
+                f"the two releases give positive signs at {located['trials']['D']['decoded'][0]} "
+                f"and {located['trials']['T']['decoded'][0]}. All 60 stabilized readings agree."
+            ),
+            source="model/candidate_laws/duet/openwave/LOCATOR.md",
+        ),
         "refund_probe": dict(
             status="pass",
             detail=(

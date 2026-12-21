@@ -12,6 +12,7 @@ from model.candidate_laws.duet.openwave import (
     cut_current,
     face_moments,
     four_phases,
+    locator,
     paired_exits,
     phase_lapse,
     phase_limit,
@@ -142,6 +143,16 @@ def test_two_gaps_at_both_ends_of_a_return():
     assert sum(arm["held_traveller_answers"] for arm in panels.values()) == 660
     for arm in panels.values():
         assert abs(arm["measured"] - arm["one_more"]) > 0.005
+
+
+def test_homecoming_and_empty_are_distinct_at_identical_zero_flux():
+    data = locator.verify()
+    home = data["trials"]["T"]
+    assert home["decoded"] == [0, 1] and not any(home["recovered"])
+    assert data["erased"]["decoded"] == [0, -1]
+    assert data["empty"]["decoded"] is None
+    assert len({tuple(x["locator"]) for x in [home, data["empty"], data["erased"]]}) == 3
+    assert data["trials"]["D"]["cut_changes"] == [-1, 1] + [0] * 18
 
 
 def test_payments_resolve_a_difference_hidden_from_every_face_total():

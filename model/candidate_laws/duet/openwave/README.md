@@ -7,6 +7,11 @@ from their own clock records. In a separate [phase comparison](TRANSPORT_CLOCK.m
 an extra ready tick at either of two earlier holders changes the phase
 read at the third.
 
+After an arbitrary free interval, [27 payment tests](LOCATOR.md)
+distinguish every signed position and an empty control. The same
+sign can read all thirty edges after the faces stop paying.
+A return home can leave all thirty blank while the sign survives.
+
 **What survives free motion?** At the usual reserve a lone sign's
 [upper or lower label](FREE_INVARIANTS.md) exhausts the distinctions
 that a linear hand observable with the full current ledger can
