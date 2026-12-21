@@ -45,6 +45,7 @@ from .openwave import (
     green,
     histories,
     home_phase,
+    late_pair,
     listeners,
     locator,
     loop,
@@ -52,6 +53,7 @@ from .openwave import (
     meeting,
     moving_dial,
     outgoing,
+    outside_tick,
     pair_energy,
     paired_exits,
     phase,
@@ -62,14 +64,18 @@ from .openwave import (
     recoil,
     refund_probe,
     release,
+    release_clock,
+    release_sample,
     return_calibration,
     return_clock,
     return_link,
     return_memory,
+    return_reference,
     return_time,
     reverse_rate,
     rim_phase,
     rotation,
+    second_question,
     sectors,
     self_start,
     separation_work,
@@ -80,6 +86,7 @@ from .openwave import (
     time_reader,
     transport_clock,
     turn_words,
+    two_clocks,
     work_phase,
 )
 from .openwave.row_04 import confined, mobile, pair, persistence, pulse, survivor
@@ -146,6 +153,13 @@ def evaluate():
     located = locator.verify()
     splits = real_transfer.verify()["trials"]
     outside = rim_phase.verify()["rows"]
+    payments = return_reference.verify()["rows"]
+    quiet_ticks = second_question.verify()["panels"]
+    encounter_clock = release_clock.verify()["rows"]
+    active, axial, *_ = outside_tick.verify()["rows"]
+    clocks = two_clocks.verify()["listeners"]
+    later = late_pair.verify()["listeners"]
+    draws = release_sample.verify()["arms"]
     many = many_signs.verify()["ten_each"]
     spontaneous = free_probe.verify()["preparations"]
     stops = stop_energy.verify()["rows"]
@@ -210,6 +224,61 @@ def evaluate():
                 "The same response survives cancellation. A sign at 13 from the start gives zero."
             ),
             source="model/candidate_laws/duet/openwave/RIM_PHASE.md",
+        ),
+        "return_reference": dict(
+            status="pass",
+            detail=(
+                f"Receiver 6 predicts {sum(len(r['paid']) for r in payments if r['writer'] != 'blank')} nonblank work totals "
+                "from phase probabilities without either sign. The probe's return changes "
+                "orientation with its sign. The other writer's phase keeps its orientation."
+            ),
+            source="model/candidate_laws/duet/openwave/RETURN_REFERENCE.md",
+        ),
+        "second_question": dict(
+            status="pass",
+            detail=(
+                f"Changing the phase at 0 shifts the second ready probability at 6 by "
+                f"{quiet_ticks[0]['contrast']:.5g} on singles. The same effect occurs with "
+                "three like signs. The axial and distant controls give zero."
+            ),
+            source="model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+        ),
+        "release_clock": dict(
+            status="pass",
+            detail=(
+                "With the third sign at 13, release rates agree. The predicted difference "
+                f"in work-1 probability per release is {encounter_clock[-1]['contrast']['work_one_given_release']:.5f}. "
+                f"Fresh draws give {draws[0]['work_one']} and {draws[1]['work_one']} such "
+                f"answers in {draws[0]['trials']} openings per arm."
+            ),
+            source="model/candidate_laws/duet/openwave/RELEASE_CLOCK.md",
+        ),
+        "outside_tick": dict(
+            status="pass",
+            detail=(
+                f"At 15 the second ready probability changes by {active['delta_total']:.3g}. "
+                f"Load questions with 6 contribute {active['delta_direct']:.3g}. "
+                f"On the axial port this contribution vanishes and the total at 16 is {axial['delta_total']:+.3g}."
+            ),
+            source="model/candidate_laws/duet/openwave/OUTSIDE_TICK.md",
+        ),
+        "two_clocks": dict(
+            status="pass",
+            detail=(
+                "With equal launch payments and work distributions, each of 2 and 5 gains "
+                f"at least {math.floor(min(row['per_opening'][0] for row in clocks) * 1e9) / 1e9:g} "
+                "per opening in its early score. The first answer after many ticks loses the contrast."
+            ),
+            source="model/candidate_laws/duet/openwave/TWO_CLOCKS.md",
+        ),
+        "late_pair": dict(
+            status="pass",
+            detail=(
+                "Two questions after a late tick, the launch contrast tends to "
+                f"{later[0]['contrast']:.4g} at both 2 and 5. Long tick records distinguish the same "
+                "two classes. The class alone leaves the launch uncertain."
+            ),
+            source="model/candidate_laws/duet/openwave/LATE_PAIR.md",
         ),
         "free_probe": dict(
             status="pass",
