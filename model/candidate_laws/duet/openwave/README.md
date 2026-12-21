@@ -32,6 +32,26 @@ whether the vacancy made a net circuit. Two outside observers
 can [confirm the split payment](SPLIT_RELEASE.md) on the same
 question. The intervals vary.
 
+**Can a failed contact predict a later arrival?** For the 3,10 opening,
+[listeners 6 and 7](ARRIVAL_FORECAST.md) use 300 blocked comparisons
+each. Depending on which label they agree on, the probability of
+arrival at 8 on its next qualifying funded contact exceeds 94.6%
+or falls below 85.6%. Holding the vacancy in place gives zero.
+
+**What survives when the work is returned?** For the 3,10 opening,
+two circuits leave the same bills and balances. [Observer 17](CIRCUIT_CLOCK.md)
+can still distinguish their order through 8. With three turns each way,
+the probabilities of later records reveal [ten independent components](CIRCUIT_MEMORY.md)
+of the earlier route. The listener comparison can [recur without
+fresh inputs](CIRCUIT_RETURN.md) on exceptionally rare histories.
+
+Three readings separate the possible causes. [Shared edges](BRIDGE_FIELD.md)
+show circulation. [Two local tags](RELEASE_LINK.md) measure the effect of
+rewriting an edge. That phase [stays inside the ring](RING_LOCALITY.md)
+when records are withheld. And [three successive face records](PLATEAU_WAVE.md)
+exclude one source-free Maxwell step per interval for two proposed
+interpretations of the edge readings.
+
 **What can a second pair detect?** On [two fresh probes](SECOND_PHASE.md),
 reversing the first pair changes a joint phase reading while each
 detector alone gives the same distribution. A [different preparation](SECOND_WITNESS.md)
