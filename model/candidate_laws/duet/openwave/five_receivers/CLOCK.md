@@ -7,6 +7,7 @@ rate is .587870 in either order. On two six-move arrivals at 1, the
 ground rates differ. Neither the price nor the path enters the decoder.
 
 [Calculation](clock.py) · [36 checks and two anonymous examples](clock.json)
+· [Different efficiencies on ready and wait](EFFICIENCY.md)
 · [Preparation, contact matching and delivery](README.md).
 Run from the repository root
 
