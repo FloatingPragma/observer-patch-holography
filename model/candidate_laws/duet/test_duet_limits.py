@@ -1,0 +1,70 @@
+"""Cross-check Duet's conservation and conditional clock calculations."""
+
+from math import exp, log10, pi
+
+import numpy as np
+import pytest
+
+from model.candidate_laws.duet import candidate as d
+from model.candidate_laws.duet.quantum import conservation, return_filter
+from model.candidate_laws.duet.quantum.instrument import Branch, event
+
+
+def test_additive_ledger_and_native_readers():
+    result = conservation.certificate()
+    assert result["rows"] == 4500
+    assert result["columns"] - result["rank"] == 41
+    assert result["rank"] - result["like_only"] == 1
+    assert result["carried"]["offers"] == 240
+    assert result["carried"]["worst"] < 2e-12
+    assert result["single"]["receiver_directions"] == 60
+    assert result["single"]["worst"] < 2e-12
+    assert result["ring"] == {"moves": 98, "largest": 5, "refusals": 2}
+    assert result["operators"]["next_singular"] > 0.15
+
+
+def test_wait_sweeps_and_floor_offer():
+    sim = d.ExponentialRepair(np.ones(20, int), *d.graph())
+    sim.reserve2.fill(6)
+    sim.energy2 = sim.total()
+    sim.hands[:] = np.ones(5) / np.sqrt(5)
+    wait = np.sqrt(1 - np.exp((d.SCORES - 3) / 16))
+    for sweep in (1, 2, 3):
+        for edge in range(len(sim.mesh.pair)):
+            row, _ = sim.compare(d.Opportunity("load", edge, 0), Branch((1, 1)))
+            assert row["outcome"] == "waiting" and row["before"] == row["after"]
+        predicted = wait ** (6 * sweep)
+        predicted /= sum(predicted)
+        np.testing.assert_allclose(
+            abs(sim.hands) ** 2, np.tile(predicted, (20, 1)), atol=1e-12, rtol=0
+        )
+    row, _ = sim.compare(event(sim, (0, 1), 0, "reserve"), Branch((0, 0)))
+    assert row["outcome"] == "empty_reserve" and row["before"] == row["after"]
+
+
+def test_conditional_work_against_chime_projectors():
+    result = return_filter.collect()
+    # Independently use Chime's Cartesian rays, with no phase fit,
+    # eigensolver frame, native pulse call or transition probability table.
+    normal = d.ports.N[1]
+    ray = np.cross(normal, [0, 0, 1])
+    rotating = d.ports.P[1, :3, :3] @ ray
+    fixed = ray - rotating
+    analyser = normal @ (np.eye(3) + np.expm1(1j * pi / 6) * d.ports.P[0, :3, :3])
+
+    def work(v):
+        return 0.4 / 3 + 0.6 * abs(analyser @ v) ** 2
+
+    for key, sign in (("forward", 1), ("reverse", -1)):
+        assert len(result[key]) == 25
+        for n, point in enumerate(result[key]):
+            expected = work(fixed + np.exp(1j * n * sign * pi / 6) * rotating)
+            assert point["prior_ticks"] == n
+            assert point["work0"] == pytest.approx(expected, abs=2e-12)
+    assert result["ground"] == pytest.approx(work(normal), abs=2e-12)
+    assert abs(result["forward"][0]["work0"] - result["forward"][6]["work0"]) > 0.02
+    assert abs(result["mixed"][6] - (result["ground"] + result["mean"]) / 2) > 0.01
+    ready = exp((1 + d.GAMMA - 7) / 16)
+    offer = 0.65 / 60
+    chance = (ready * offer / (67 / 240)) ** 12 * ready * offer / (5 / 24)
+    assert result["forward"][12]["log10_per_opening"] == pytest.approx(log10(chance), abs=2e-12)
