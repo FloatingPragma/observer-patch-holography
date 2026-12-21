@@ -163,7 +163,8 @@ def prepare(graph, elevated, offset):
     return d.ExponentialRepair(loads, *graph)
 
 
-def paired(graph, adj, elevated, moves):
+def survey_pair(graph, adj, elevated, moves):
+    """Keep both full reports available before compacting the shared payment record."""
     results = []
     for offset in (1, 0):
         sim = prepare(graph, elevated, offset)
@@ -172,7 +173,11 @@ def paired(graph, adj, elevated, moves):
             row, _ = sim.compare(op, Branch((0, 0)))
             assert row["outcome"] == "odd"
         results.append(survey(sim, adj))
-    pos, neg = results
+    return results
+
+
+def paired(graph, adj, elevated, moves):
+    pos, neg = survey_pair(graph, adj, elevated, moves)
     for field in (
         "payments",
         "higher_sites",
@@ -189,7 +194,7 @@ def paired(graph, adj, elevated, moves):
     return dict(
         positive=pos,
         shifted=dict(
-            work_at_high=0,
+            work_at_high=neg["work_at_high"],
             cut_charge=neg["cut_charge"],
             negative_sites=np.flatnonzero(neg["signed_now"]).tolist(),
         ),
@@ -223,6 +228,12 @@ def free_trial(graph, adj):
     )
 
 
+TEN_EACH = (
+    [2, 9, 18, 0, 3, 4, 6, 7, 8, 10],
+    [(2, 1), (1, 5), (5, 15), (9, 2), (2, 1), (18, 9), (9, 19), (19, 5)],
+)
+
+
 def collect():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -231,12 +242,7 @@ def collect():
     proof = bounds(graph, adj)
     uniform = [survey(prepare(graph, (), fill), adj) for fill in range(3)]
     assert uniform[0] == uniform[1] == uniform[2]
-    equal = paired(
-        graph,
-        adj,
-        [2, 9, 18, 0, 3, 4, 6, 7, 8, 10],
-        [(2, 1), (1, 5), (5, 15), (9, 2), (2, 1), (18, 9), (9, 19), (19, 5)],
-    )
+    equal = paired(graph, adj, *TEN_EACH)
     assert max(equal["positive"]["recovered_edges"]) == 2
     circuit = paired(graph, adj, [0, 13], [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)])
     assert circuit["positive"]["payments"]["face_halves"] == [10]

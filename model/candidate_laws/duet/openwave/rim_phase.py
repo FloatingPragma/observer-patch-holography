@@ -94,7 +94,7 @@ def detector(sim, op):
     return float(sum(raw)), raw / sum(raw)
 
 
-def history(graph, name, sign, probe, orientation, axis, c, dipole):
+def history(graph, name, sign, probe, orientation, axis, c, dipole, *, mark=None, tick=False):
     path = WRITERS[name] if name == "live" else WRITERS[name][::-1]
     loads = np.ones(20, int)
     loads[15], loads[6] = 1 + probe, 1 - probe
@@ -108,7 +108,7 @@ def history(graph, name, sign, probe, orientation, axis, c, dipole):
     sim.reserve2[:] = 2 * PRICE
     sim.hands[:] = np.eye(5)[4]
     if axis is not None:
-        sim.hands[15] = law.basis(axis)[:, 0]
+        sim.hands[15] = law.basis(axis)[:, 3 if axis == -1 else 0]
     sim.energy2 = sim.total()
     sim.check()
     ops = []
@@ -120,6 +120,8 @@ def history(graph, name, sign, probe, orientation, axis, c, dipole):
         key = (0,) * len(sim.actors(op)) + {"odd": (2, 4), "strict": (2, 2, 4, 4)}.get(
             outcome, ()
         )
+        if outcome == "hold":
+            outcome, key = "odd", (0, 0)
         if outcome == "waiting":
             key = (1, 1)
         row, reads = sim.compare(op, Branch(key))
@@ -141,6 +143,31 @@ def history(graph, name, sign, probe, orientation, axis, c, dipole):
     face = law.Opportunity("face", 5, sim.face_homes[5].index(1))
     ask(face, "released" if name == "rewrite" else "stable")
     assert sim.reserve2[15] == 2 * PRICE
+    if tick:
+        # 6 waits. Home 15 gets one more ready answer without a turn.
+        op = event(sim, (6, 15), 0)
+        row, reads = sim.compare(op, Branch((1, 0)))
+        assert row["outcome"] == "waiting"
+        weight *= reads[0]["probabilities"][1] * reads[1]["probabilities"][0]
+        ops.append(op)
+    if mark is not None:
+        # A round trip or four reserve transfers on the same axial port.
+        contact = event(sim, (10, 15), 0)
+        before = sim.snapshot(contact)
+        assert sim.mesh.port[contact.index] == 1
+        if mark:
+            move = loop.move(sim, 15, 10, probe).choice
+            for choice, new, kind in (
+                (1 - move, 15, "hold"), (move, 10, "odd"),
+                (move, 10, "hold"), (1 - move, 15, "odd"),
+            ):
+                ask(event(sim, (10, 15), choice), kind)
+                assert sim.load[new] == 1 + probe
+        else:
+            for choice in (1, 0, 1, 0):
+                ask(event(sim, (10, 15), choice, "reserve"), "transferred")
+        assert sim.snapshot(contact) == before
+        assert abs(sim.hands[10, 4]) > 1 - 1e-12
     # Audit only. The phase decoder gets no load, edge or reserve entries.
     e = sim.electric.copy()
     s = sign if name == "live" or (path and path[0] == 13) else 0
@@ -155,7 +182,9 @@ def history(graph, name, sign, probe, orientation, axis, c, dipole):
     assert sim.reserve2[15] == 2 * PRICE - work
     hit, phase = detector(sim, stop)
     ops.append(stop)
-    assert [sum(h in sim.actors(op) for op in ops) for h in (6, 15)] == [2, 4]
+    assert [sum(h in sim.actors(op) for op in ops) for h in (6, 15)] == [
+        2 + int(tick), 4 + 4 * (mark is not None) + int(tick)
+    ]
     chance = proposals(sim, ops)
     assert 0 < weight * hit * chance <= 1
     return (
