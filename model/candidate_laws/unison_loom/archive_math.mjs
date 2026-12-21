@@ -1,4 +1,4 @@
-// The same three numerical operations as Loom. The caller runs the law,
+// Arithmetic and normal draws only. The caller runs the law,
 // including ordering, consent, measurements, delivery and commitments.
 import { readSync, writeSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -8,6 +8,9 @@ const kernel = name => import(pathToFileURL(join(process.argv[2], name + '.js'))
 const { Mesh } = await kernel('connection');
 const { Loom } = await kernel('loom');
 const { appointments } = await kernel('candidate');
+const { PCG64, Generator } = await kernel('random');
+const pcg = new PCG64(0);
+const draws = new Generator(pcg);
 
 // One request at a time. Never interpret a partial pipe read as a value.
 function read(bytes, eof = false) {
@@ -39,6 +42,19 @@ for (;;) {
   if (!header) break;
   const n = header.readUInt32LE(1);
   switch (header.toString('ascii', 0, 1)) {
+    case 'N': {
+      // NumPy supplies the PCG state right before the first normal draw.
+      // This sampler uses whole words. It never uses the buffered uint32.
+      const state = read(32);
+      const word = i => state.readBigUInt64LE(i) | (state.readBigUInt64LE(i + 8) << 64n);
+      pcg.setState(word(0), word(16));
+      send(draws.normal(n));
+      const { state: { state: end } } = pcg.state;
+      state.writeBigUInt64LE(BigInt.asUintN(64, end), 0);
+      state.writeBigUInt64LE(end >> 64n, 8);
+      send(state.subarray(0, 16));
+      break;
+    }
     case 'M': {
       const chart = JSON.parse(read(n).toString('utf8'));
       mesh = new Mesh(chart, appointments(chart));

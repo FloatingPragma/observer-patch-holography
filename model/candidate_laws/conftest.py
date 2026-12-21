@@ -13,7 +13,7 @@ def archive_arithmetic():
         yield
         return
 
-    from model.candidate_laws.unison_loom.archive_math import arithmetic
+    from model.candidate_laws.unison_shuttle.archive_draws import replay
 
-    with arithmetic(root):
+    with replay(root):
         yield

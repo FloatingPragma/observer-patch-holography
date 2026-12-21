@@ -45,8 +45,14 @@ export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
 The [archive arithmetic fixture](../model/candidate_laws/conftest.py) runs only where
 the test module requests it. It verifies the [kernel digest](../model/candidate_laws/unison_loom/archive_math.py)
 before starting Node. The Collider supplies the operation order of the original NumPy and
-Accelerate build for port rotations, loop products and seam updates. Python still runs
-the repair, records the outcomes and verifies the deliveries. With the variable unset
+Accelerate build for port rotations, loop products and seam updates. In ordinary
+[Shuttle and Thread replays](../model/candidate_laws/unison_shuttle/archive_draws.py),
+NumPy and the Collider also draw the same normal errors from the same PCG64 state.
+The final state must agree exactly. Only the logarithm in the normal tail can change
+the accepted value. The replay rejects differences outside the tail or larger than
+two units in the last place. It uses the original arithmetic for the entire draw,
+without consulting any receipt. The controlled openings keep their own samplers.
+Python runs the repair, records the outcomes and verifies the deliveries. With the variable unset
 the same tests run with native NumPy. Different rounding can change later appointments,
 the number of repairs and the seals. A native run with a different seal is a separate
 history. Keep the original digests for comparison.
