@@ -1,0 +1,356 @@
+{
+  "indices": 1004,
+  "cases": {
+    "-1_21": {
+      "choice": 0,
+      "outcome": "odd",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          12
+        ]
+      ],
+      "inferred": -1,
+      "indices": 18,
+      "erased_total_variation": 0.03329257487806244
+    },
+    "-1_12": {
+      "choice": 1,
+      "outcome": "odd",
+      "loads": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          21,
+          23
+        ],
+        [
+          24,
+          22
+        ]
+      ],
+      "inferred": -1,
+      "indices": 18,
+      "erased_total_variation": 0.02856543291896478
+    },
+    "-1_20": {
+      "choice": 0,
+      "outcome": "strict",
+      "loads": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          23
+        ],
+        [
+          22,
+          14
+        ]
+      ],
+      "inferred": -1,
+      "indices": 228,
+      "erased_total_variation": 0.015522821007106224
+    },
+    "-1_02": {
+      "choice": 1,
+      "outcome": "strict",
+      "loads": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          23
+        ],
+        [
+          26,
+          18
+        ]
+      ],
+      "inferred": -1,
+      "indices": 228,
+      "erased_total_variation": 0.0055620883211667865
+    },
+    "hold_-1": {
+      "choice": 1,
+      "outcome": "odd",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          19
+        ]
+      ],
+      "inferred": null,
+      "indices": 4,
+      "erased_total_variation": 0.0
+    },
+    "1_21": {
+      "choice": 0,
+      "outcome": "odd",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          16
+        ]
+      ],
+      "inferred": 1,
+      "indices": 18,
+      "erased_total_variation": 0.038709619788225014
+    },
+    "1_12": {
+      "choice": 1,
+      "outcome": "odd",
+      "loads": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          21,
+          23
+        ],
+        [
+          20,
+          18
+        ]
+      ],
+      "inferred": 1,
+      "indices": 18,
+      "erased_total_variation": 0.024567970948353092
+    },
+    "1_20": {
+      "choice": 0,
+      "outcome": "strict",
+      "loads": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          23
+        ],
+        [
+          26,
+          18
+        ]
+      ],
+      "inferred": 1,
+      "indices": 228,
+      "erased_total_variation": 0.01722740297424694
+    },
+    "1_02": {
+      "choice": 1,
+      "outcome": "strict",
+      "loads": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          23
+        ],
+        [
+          22,
+          14
+        ]
+      ],
+      "inferred": 1,
+      "indices": 228,
+      "erased_total_variation": 0.004670438219761093
+    },
+    "hold_1": {
+      "choice": 1,
+      "outcome": "odd",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          19
+        ]
+      ],
+      "inferred": null,
+      "indices": 4,
+      "erased_total_variation": 0.0
+    },
+    "quiet": {
+      "choice": 0,
+      "outcome": "quiet",
+      "loads": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          21,
+          19
+        ],
+        [
+          21,
+          19
+        ]
+      ],
+      "inferred": null,
+      "indices": 4,
+      "erased_total_variation": 0.0
+    },
+    "refuse_0": {
+      "choice": 0,
+      "outcome": "insufficient_reserve",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "inferred": null,
+      "indices": 4,
+      "erased_total_variation": 0.0
+    },
+    "refuse_1": {
+      "choice": 1,
+      "outcome": "insufficient_reserve",
+      "loads": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "half_units": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "inferred": null,
+      "indices": 4,
+      "erased_total_variation": 0.0
+    }
+  }
+}
