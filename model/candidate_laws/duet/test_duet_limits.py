@@ -647,6 +647,16 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_local_energy_split():
+    from .openwave.radar import partition
+
+    readings = partition.verify()
+    assert readings["allocations"] == 3**20
+    assert readings["dimension"] == 20 and readings["even_dimension"] == 1
+    assert readings["wrong_edges"] == 6 and readings["moved_halves"] == 60
+    assert readings["error"] < .06
+
+
 def test_radar_clock_at_cancellation():
     from .openwave.radar import polarity, sharp
 

@@ -9,7 +9,7 @@ def checks():
     from . import admission, front, offset, through, transit
     from . import bill, bill_archive, relative
     from . import concave, erasure, neutral
-    from . import attenuation, pair_phase, polarity, sharp
+    from . import attenuation, pair_phase, partition, polarity, sharp
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -47,6 +47,7 @@ def checks():
     readings = launch[0]["panels"]
     released = sharp.verify(launch)
     joint = pair_phase.verify()["rows"]
+    allocation = partition.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -82,6 +83,10 @@ def checks():
         )
 
     return {
+        "local_energy_split": checked(
+            "PARTITION",
+            f"From {allocation['measurements']} clock bills the additive prices predict {allocation['withheld']} more. On the half-unit grid {allocation['allocations']:,} allocations preserve every home’s inventory changes. Even edge costs leave three. A real half transfer changes both replies.",
+        ),
         "terminal_clock": checked(
             "POLARITY",
             f"The terminal contrasts give {readings[0]['phase']:.7f} and {readings[1]['phase']:.7f} radians per ready tick for either sign. The difference agrees with the log change {launch[0]['gain']:.7f} at 19, also seen with no contrast.",

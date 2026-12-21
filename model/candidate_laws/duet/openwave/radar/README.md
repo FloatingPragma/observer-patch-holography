@@ -1,5 +1,9 @@
 # What can a sender learn from a return?
 
+**[Clock payments determine the pair cost](PARTITION.md).** Even
+requiring agreement on the energy change at each home leaves
+three possible splits on the half-unit grid with even edge costs.
+
 **The [clock change at cancellation](POLARITY.md) predicts a
 [beat from a sharp start](SHARP.md).** Observer 9 reads the beat
 after six moves and a final meeting. The payment survives when the beat vanishes.
@@ -148,7 +152,9 @@ python -B -m model.candidate_laws.duet.openwave.radar.attenuation
 python -B -m model.candidate_laws.duet.openwave.radar.polarity
 python -B -m model.candidate_laws.duet.openwave.radar.sharp
 python -B -m model.candidate_laws.duet.openwave.radar.pair_phase
+python -B -m model.candidate_laws.duet.openwave.radar.partition
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Offset.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Contrast.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Erasure.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Relative.lean

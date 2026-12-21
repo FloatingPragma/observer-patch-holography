@@ -949,6 +949,10 @@
   "logarithmic_range": {
    "title": "Using the log of a neutral arrival score",
    "why": "Can one positive mixture of log discounts predict the field work with a constant strength?"
+  },
+  "local_energy_split": {
+   "title": "What each home can weigh",
+   "why": "Can local clock payments and agreement on all inventory changes separate the two signs’ contributions?"
   }
  },
  "groups": [
@@ -1426,16 +1430,17 @@
       "model/candidate_laws/duet/openwave/radar/BILL.md",
       "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
-      "model/candidate_laws/duet/openwave/radar/SHARP.md"
+      "model/candidate_laws/duet/openwave/radar/SHARP.md",
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
+     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
      "row_review": {
-      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat.",
+      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs.",
       "limit": "The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/POLARITY.md",
+      "source": "model/candidate_laws/duet/openwave/radar/PARTITION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1508,7 +1513,8 @@
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "model/candidate_laws/duet/openwave/radar/THROUGH.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
-      "model/candidate_laws/duet/openwave/radar/SHARP.md"
+      "model/candidate_laws/duet/openwave/radar/SHARP.md",
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1788,7 +1794,8 @@
       "model/candidate_laws/duet/openwave/radar/NULL.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
       "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
-      "model/candidate_laws/duet/openwave/radar/SHARP.md"
+      "model/candidate_laws/duet/openwave/radar/SHARP.md",
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -2169,7 +2176,8 @@
       "model/candidate_laws/duet/openwave/radar/CONCAVE.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
       "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
-      "model/candidate_laws/duet/openwave/radar/ATTENUATION.md"
+      "model/candidate_laws/duet/openwave/radar/ATTENUATION.md",
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -2418,7 +2426,8 @@
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
       "model/candidate_laws/duet/openwave/radar/SPENDING.md",
       "model/candidate_laws/duet/openwave/radar/ADMISSION.md",
-      "model/candidate_laws/duet/openwave/radar/BILL.md"
+      "model/candidate_laws/duet/openwave/radar/BILL.md",
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
