@@ -169,3 +169,8 @@ matched histories for a joint comparison. No journal delivery time
 was measured. Shared contacts fix comparisons and local order. They
 supply no simultaneous distant positions or elapsed time in a
 reconstructed metric.
+
+The [source and probe comparison](DEFLECTION.md) uses a face to
+change a second sign's motion without the source traversing either
+probe edge. A [change of route](EQUAL_RANGE.md) changes the work at
+fixed contact range. Both compare actual moves at the probe.

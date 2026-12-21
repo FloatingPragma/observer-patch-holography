@@ -13,6 +13,7 @@ from model.evaluation import evaluate as ev
 from . import candidate as cand
 from .geometry import ball, clock as spatial_clock, source as regional_source
 from .openwave import (
+    backreaction,
     binding,
     carried_current,
     clock_control,
@@ -20,8 +21,10 @@ from .openwave import (
     cut,
     cycle,
     cycle_sample,
+    deflection,
     dispersion,
     encounter,
+    equal_range,
     field,
     green,
     histories,
@@ -29,6 +32,7 @@ from .openwave import (
     outgoing,
     pair_energy,
     phase,
+    recoil,
     release,
     return_clock,
     rotation,
@@ -77,6 +81,10 @@ def evaluate():
     returning = return_clock.verify()
     panel = current.verify()["tomography"]
     moving_panel = carried_current.verify()["panels"]
+    coarse = backreaction.verify()["two_step"]
+    steering = deflection.verify()["cases"][0]
+    directions = equal_range.verify()
+    heading = recoil.verify()["common"][0]
     winding = rotation.verify()["phase"]
     outward = field.verify()["tests"][0]["same_contact"]
     shared = histories.verify()["shared_order"]
@@ -107,6 +115,38 @@ def evaluate():
     boundary = surface.verify()
     checks = {
         "parameters": ev.parameter_check(cand),
+        "recoil": dict(
+            status="pass",
+            detail=(
+                f"Each matched heading has probability {heading['move_to_0_15_16'][0]:.8f} "
+                "per ready tick. Changing incoming phase changes readiness."
+            ),
+            source="model/candidate_laws/duet/openwave/RECOIL.md",
+        ),
+        "backreaction": dict(
+            status="pass",
+            detail=(
+                f"All {coarse['coarse_histories']} two-contact weights survive removing the joint sign "
+                "when phase replies 0 and 3 are pooled. Separate replies detect its removal."
+            ),
+            source="model/candidate_laws/duet/openwave/BACKREACTION.md",
+        ),
+        "deflection": dict(
+            status="pass",
+            detail=(
+                "After the face pays, like signs at the reserve floor give a hit toward 0 with "
+                f"probability {steering['arms'][0]['hit']:.6f}. Reversing one sign redirects it toward 3."
+            ),
+            source="model/candidate_laws/duet/openwave/DEFLECTION.md",
+        ),
+        "equal_range": dict(
+            status="pass",
+            detail=(
+                f"Across {directions['preparations']} preparations the source route controls the bias "
+                "between two steps at the same contact range."
+            ),
+            source="model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
+        ),
         "carried_current": dict(
             status="pass",
             detail=(

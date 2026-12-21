@@ -1,0 +1,156 @@
+{
+  "common": [
+    {
+      "sign": 1,
+      "launch_ray": "plus",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.8416776870616954,
+      "move_to_0_15_16": [
+        0.07456239464190692,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.2236871839257207,
+        "refused": 0.0,
+        "peer_wait": 0.0253529048758313,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 2.8054156733197323e-06
+    },
+    {
+      "sign": 1,
+      "launch_ray": "minus",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.8193924989979295,
+      "move_to_0_15_16": [
+        0.07456239464190689,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.22368718392572068,
+        "refused": 0.0,
+        "peer_wait": 0.025352904875831368,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 2.7568153204676915e-06
+    },
+    {
+      "sign": 1,
+      "launch_ray": "upper",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.9463688550703565,
+      "move_to_0_15_16": [
+        0.07456239464190687,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.22368718392572065,
+        "refused": 0.0,
+        "peer_wait": 0.025352904875831403,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 3.448446075232058e-06
+    },
+    {
+      "sign": -1,
+      "launch_ray": "plus",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.8194899779192382,
+      "move_to_0_15_16": [
+        0.07456239464190692,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.2236871839257207,
+        "refused": 0.0,
+        "peer_wait": 0.0253529048758313,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 2.7570279060630064e-06
+    },
+    {
+      "sign": -1,
+      "launch_ray": "minus",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.8415802081403871,
+      "move_to_0_15_16": [
+        0.07456239464190689,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.22368718392572068,
+        "refused": 0.0,
+        "peer_wait": 0.025352904875831368,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 2.8052030877244187e-06
+    },
+    {
+      "sign": -1,
+      "launch_ray": "upper",
+      "phase_tag_at_0": 4,
+      "reserve2_at_16": 7,
+      "next_question_ready": 0.9463688550703565,
+      "move_to_0_15_16": [
+        0.07456239464190685,
+        0.07456239464190689,
+        0.07456239464190689
+      ],
+      "no_move": {
+        "hold": 0.22368718392572062,
+        "refused": 0.0,
+        "peer_wait": 0.025352904875831438,
+        "other_questions": 0.5272727272727273
+      },
+      "matched_probability": 3.448446075232058e-06
+    }
+  ],
+  "peer_control": {
+    "sign": 1,
+    "launch_ray": "plus",
+    "phase_tag_at_0": 0,
+    "reserve2_at_16": 7,
+    "next_question_ready": 0.8416776870616958,
+    "move_to_0_15_16": [
+      0.06893511689052247,
+      0.07456239464190689,
+      0.07456239464190689
+    ],
+    "no_move": {
+      "hold": 0.21805990617433624,
+      "refused": 0.0,
+      "peer_wait": 0.0366074603786002,
+      "other_questions": 0.5272727272727273
+    },
+    "matched_probability": 7.145637193465702e-08
+  },
+  "price_control": {
+    "sign": 1,
+    "launch_ray": "plus",
+    "phase_tag_at_0": 4,
+    "reserve2_at_16": 6,
+    "next_question_ready": 0.8416776870616954,
+    "move_to_0_15_16": [
+      0.07456239464190692,
+      0.07456239464190689,
+      0.0
+    ],
+    "no_move": {
+      "hold": 0.1491247892838138,
+      "refused": 0.1538585182382677,
+      "peer_wait": 0.020619175921377374,
+      "other_questions": 0.5272727272727273
+    },
+    "matched_probability": 2.8054156733197323e-06
+  }
+}

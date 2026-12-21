@@ -1,0 +1,189 @@
+{
+  "preparations": 36,
+  "probability_range": [
+    6.276035594010796e-25,
+    1.428451537342794e-23
+  ],
+  "marker_ticks": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    0,
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+  ],
+  "terminal_distances": [
+    5,
+    4,
+    4
+  ],
+  "cases": {
+    "3.0": {
+      "like": {
+        "probe_price": 3.0,
+        "tested": {
+          "proposed_work": 3,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "difference": 0.0
+      },
+      "absent": {
+        "probe_price": 3.0,
+        "tested": {
+          "proposed_work": 1,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "difference": 0.0
+      },
+      "opposite": {
+        "probe_price": 3.0,
+        "tested": {
+          "proposed_work": -1,
+          "motion": 0.04513906090753847,
+          "motion_and_ready": 0.04271820139001828,
+          "ready_given_motion": 0.9463688550703567
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "difference": 0.045139060907538
+      }
+    },
+    "3.5": {
+      "like": {
+        "probe_price": 3.5,
+        "tested": {
+          "proposed_work": 3,
+          "motion": 0.0,
+          "motion_and_ready": 0.0,
+          "ready_given_motion": null
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.04375027800463821,
+          "motion_and_ready": 0.042718201390018286,
+          "ready_given_motion": 0.9764098272813144
+        },
+        "difference": -0.043750278004638
+      },
+      "absent": {
+        "probe_price": 3.5,
+        "tested": {
+          "proposed_work": 1,
+          "motion": 0.04375027800463821,
+          "motion_and_ready": 0.04271820139001828,
+          "ready_given_motion": 0.9764098272813143
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.04375027800463819,
+          "motion_and_ready": 0.04271820139001826,
+          "ready_given_motion": 0.9764098272813143
+        },
+        "difference": 0.0
+      },
+      "opposite": {
+        "probe_price": 3.5,
+        "tested": {
+          "proposed_work": -1,
+          "motion": 0.04375027800463821,
+          "motion_and_ready": 0.04013003640567995,
+          "ready_given_motion": 0.9172521464075163
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.043750278004638196,
+          "motion_and_ready": 0.04271820139001827,
+          "ready_given_motion": 0.9764098272813144
+        },
+        "difference": 0.0
+      }
+    },
+    "4.5": {
+      "like": {
+        "probe_price": 4.5,
+        "tested": {
+          "proposed_work": 3,
+          "motion": 0.0410995826592782,
+          "motion_and_ready": 0.04013003640567993,
+          "ready_given_motion": 0.9764098272813144
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.04109958265927821,
+          "motion_and_ready": 0.037698680410676075,
+          "ready_given_motion": 0.9172521464075163
+        },
+        "difference": -0.0,
+        "joint_log_ratio": 0.0625
+      },
+      "absent": {
+        "probe_price": 4.5,
+        "tested": {
+          "proposed_work": 1,
+          "motion": 0.041099582659278225,
+          "motion_and_ready": 0.03769868041067607,
+          "ready_given_motion": 0.9172521464075158
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.0410995826592782,
+          "motion_and_ready": 0.03769868041067606,
+          "ready_given_motion": 0.9172521464075163
+        },
+        "difference": 0.0,
+        "joint_log_ratio": 0.0
+      },
+      "opposite": {
+        "probe_price": 4.5,
+        "tested": {
+          "proposed_work": -1,
+          "motion": 0.04109958265927821,
+          "motion_and_ready": 0.03541463282861959,
+          "ready_given_motion": 0.8616786482289195
+        },
+        "comparison": {
+          "proposed_work": 1,
+          "motion": 0.041099582659278204,
+          "motion_and_ready": 0.037698680410676075,
+          "ready_given_motion": 0.9172521464075164
+        },
+        "difference": 0.0,
+        "joint_log_ratio": -0.0625
+      }
+    }
+  }
+}

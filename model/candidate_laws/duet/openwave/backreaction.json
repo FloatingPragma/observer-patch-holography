@@ -1,0 +1,657 @@
+{
+  "local": {
+    "local_matrix_unit_checks": 312,
+    "readiness_matrix_unit_checks": 78,
+    "coherent_merge_ready_gap": 0.07369035455045692
+  },
+  "pairs": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        2
+      ],
+      "e": -1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        1,
+        0
+      ],
+      "e": 1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        1
+      ],
+      "e": 0,
+      "admitted_outcome": "quiet",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        2
+      ],
+      "e": -1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        1,
+        0
+      ],
+      "e": 1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        1
+      ],
+      "e": 0,
+      "admitted_outcome": "quiet",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        2,
+        0
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        2
+      ],
+      "e": -1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        1,
+        0
+      ],
+      "e": 1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 15,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        1
+      ],
+      "e": 0,
+      "admitted_outcome": "quiet",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        9,
+        19
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        5,
+        19
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        12,
+        17
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        7,
+        16
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        6,
+        16
+      ],
+      "read_kind": "load",
+      "setting": 0,
+      "load": [
+        0,
+        2
+      ],
+      "e": 0,
+      "admitted_outcome": "strict",
+      "coarse_branches": 147,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        0,
+        1
+      ],
+      "e": 0,
+      "admitted_outcome": "insufficient_reserve",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "load",
+      "setting": 1,
+      "load": [
+        1,
+        0
+      ],
+      "e": 1,
+      "admitted_outcome": "odd",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "read_kind": "reserve",
+      "setting": 0,
+      "load": [
+        1,
+        0
+      ],
+      "e": 1,
+      "admitted_outcome": "transferred",
+      "coarse_branches": 4,
+      "basis_effects": 169,
+      "max_off_block": 0.0,
+      "max_phase_change": 0.0
+    }
+  ],
+  "raw_link": {
+    "electric": 1,
+    "raw_native": [
+      0.4166441621004155,
+      1.7687133729844933e-33,
+      0.0,
+      0.5471280516651776,
+      0.03622778623440691
+    ],
+    "raw_removed": [
+      0.5176822011705531,
+      1.768713372984494e-33,
+      0.0,
+      0.44609001259504,
+      0.03622778623440693
+    ],
+    "merged": [
+      0.9637722137655931,
+      1.7687133729844933e-33,
+      0.0,
+      0.03622778623440691
+    ],
+    "native_phase_contrast": -0.13048388956476215,
+    "removed_phase_contrast": 0.07159218857551308
+  },
+  "raw_strict": {
+    "native_xz": 0.7587221013097907,
+    "removed_xz": -3.0531133177191805e-16,
+    "native_given_tags": [
+      0.7587221013097905,
+      -0.7587221013097907
+    ],
+    "removed_given_tags": [
+      0.7587221013097906,
+      0.7587221013097907
+    ]
+  },
+  "changed_ledger": [
+    {
+      "e_before": 1,
+      "recipient_price2": 38,
+      "next_ready": 0.35920110161455454
+    },
+    {
+      "e_before": 0,
+      "recipient_price2": 36,
+      "next_ready": 0.38236758230588413
+    }
+  ],
+  "two_step": {
+    "coarse_histories": 576,
+    "matched_first_ready_probability": 0.8040780954386277,
+    "max_difference": 0.0
+  }
+}

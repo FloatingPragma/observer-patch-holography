@@ -43,6 +43,10 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Motion after arrival](RECOIL.md) · 02, 30 | The sign's phase changes when 6 is ready. The neighbours' records determine which steps are favoured per ready tick. | The test leaves inertial recoil open. |
+| [Phase and motion](BACKREACTION.md) · 05, 20 | Pooling two phase replies hides both the link phase and the joint sign from subsequent work and motion records. | Separate phase replies resolve them. A common electric and mechanical normalization is missing. |
+| [Source and probe](DEFLECTION.md) · 20 | A source moving past a face changes which way a second sign can move. Reversing one sign reverses the effect. | At high reserve only the work and later clocks distinguish the two directions. |
+| [Two equal ranges](EQUAL_RANGE.md) · 20, 22, 23 | Changing the source route reverses the bias between two approaches at equal contact distance. | The last source position alone cannot predict the work. |
 | [Current on the travelling sign](CARRIED_CURRENT.md) · 01, 12 | Both signs give rank ten after a transfer. A return detects a link phase on the single. | The phase between the two blocks of a surviving sign is invisible to all these records. |
 | [Meeting threshold](ENCOUNTER.md) · 04, 08, 22 | At minimum reserve a pair cancels almost surely. A shortest path between the initial homes remains. | A static contact record has no calibrated physical length. |
 | [Two receivers](MEETING.md) · 08 | The approach and the joint event distinguish release from untouched opening stores. | Two payments alone cannot identify radiation. |

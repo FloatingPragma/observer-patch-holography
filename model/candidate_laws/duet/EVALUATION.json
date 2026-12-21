@@ -47,6 +47,34 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "recoil": {
+   "title": "Direction at the next ready tick",
+   "why": "Separate memory of the incoming hand from local detector bias.",
+   "status": "pass",
+   "detail": "Each matched heading has probability 0.07456239 per ready tick. Changing incoming phase changes readiness.",
+   "source": "model/candidate_laws/duet/openwave/RECOIL.md"
+  },
+  "backreaction": {
+   "title": "Phase and motion",
+   "why": "Test which phase changes have observable consequences for work and motion.",
+   "status": "pass",
+   "detail": "All 576 two-contact weights survive removing the joint sign when phase replies 0 and 3 are pooled. Separate replies detect its removal.",
+   "source": "model/candidate_laws/duet/openwave/BACKREACTION.md"
+  },
+  "deflection": {
+   "title": "Source, face and probe",
+   "why": "Can a source alter a second sign's free motion without crossing either probe edge?",
+   "status": "pass",
+   "detail": "After the face pays, like signs at the reserve floor give a hit toward 0 with probability 0.049576. Reversing one sign redirects it toward 3.",
+   "source": "model/candidate_laws/duet/openwave/DEFLECTION.md"
+  },
+  "equal_range": {
+   "title": "Work at equal range",
+   "why": "Separate dependence on the source route from dependence on its last position.",
+   "status": "pass",
+   "detail": "Across 36 preparations the source route controls the bias between two steps at the same contact range.",
+   "source": "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
+  },
   "carried_current": {
    "title": "Visible response after transfer",
    "why": "Which quantum readings survive without a final cancellation?",
@@ -525,7 +553,8 @@
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
-      "model/candidate_laws/duet/openwave/CURRENT.md"
+      "model/candidate_laws/duet/openwave/CURRENT.md",
+      "model/candidate_laws/duet/openwave/BACKREACTION.md"
      ],
      "note": "The persistent sign exposes ten linear components and eight ideal generator directions. Cancellation gives a separate rank-25 reading with twelve inferred generators. Realizing twelve faithful reversible ports and the proper turns remains open."
     },
@@ -642,6 +671,7 @@
      "upstream_number": 2,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/RECOIL.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
@@ -655,11 +685,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "A cancellation releases two model work units. Each endpoint can spend one more unit than after the matched transfer. The stationary clock control and the missing recoil and external energy calibrations leave the 511 keV prediction open.",
+     "note": "Cancellation pays two work units. The incoming phase changes readiness at 6 while each matched heading has the same probability per ready tick. Inertial recoil and an independent 511 keV calibration remain open.",
      "row_review": {
-      "reading": "A cancellation releases two model work units. Each endpoint can spend one more unit than after the matched transfer.",
-      "limit": "The stationary clock control and the missing recoil and external energy calibrations leave the 511 keV prediction open.",
-      "source": "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
+      "reading": "Cancellation pays two work units. The incoming phase changes readiness at 6 while each matched heading has the same probability per ready tick.",
+      "limit": "Inertial recoil and an independent 511 keV calibration remain open.",
+      "source": "model/candidate_laws/duet/openwave/RECOIL.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -734,17 +764,18 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "A charged contact adds a relative phase of −5/18 radians. A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open.",
+     "note": "The receiver can detect a link phase. Pooling two phase replies hides it from all subsequent work and motion comparisons on this protocol. A static dipole, Larmor response and common normalization giving g near 2 remain open.",
      "row_review": {
-      "reading": "A charged contact adds a relative phase of −5/18 radians.",
-      "limit": "A stationary dipole, its Larmor response and a common normalization giving g near 2 remain open.",
-      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
+      "reading": "The receiver can detect a link phase. Pooling two phase replies hides it from all subsequent work and motion comparisons on this protocol.",
+      "limit": "A static dipole, Larmor response and common normalization giving g near 2 remain open.",
+      "source": "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1103,18 +1134,21 @@
      "upstream_number": 20,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/DEFLECTION.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/BACKREACTION.md",
+      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Reciprocal visit counts recover the graph’s real-flow profile across all 190 pairs. Diffusion suffices. Independent electric force, physical range and the far-field strength remain open.",
+     "note": "After a source passes a face, like signs can move apart and unlike signs together at the reserve floor. Changing the route can reverse the bias at equal range. Electric identity, calibrated radial work and the far-field strength remain open.",
      "row_review": {
-      "reading": "Reciprocal visit counts recover the graph’s real-flow profile across all 190 pairs. Diffusion suffices.",
-      "limit": "Independent electric force, physical range and the far-field strength remain open.",
-      "source": "model/candidate_laws/duet/openwave/GREEN.md",
+      "reading": "After a source passes a face, like signs can move apart and unlike signs together at the reserve floor. Changing the route can reverse the bias at equal range.",
+      "limit": "Electric identity, calibrated radial work and the far-field strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/DEFLECTION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1153,7 +1187,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/FIELD.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
@@ -1176,17 +1211,18 @@
      "upstream_number": 23,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L128"
      ],
-     "note": "Opposite payments occur at fixed contact separation and prices. A running coupling requires independent scales, strength and onset.",
+     "note": "Two approaches at equal contact range exchange their work readings when the source changes route. A running coupling requires independent scales, strength and onset.",
      "row_review": {
-      "reading": "Opposite payments occur at fixed contact separation and prices.",
+      "reading": "Two approaches at equal contact range exchange their work readings when the source changes route.",
       "limit": "A running coupling requires independent scales, strength and onset.",
-      "source": "model/candidate_laws/duet/openwave/FIELD.md",
+      "source": "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1359,7 +1395,8 @@
       "model/candidate_laws/duet/openwave/TICKS.md",
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
-      "model/candidate_laws/duet/openwave/SELF_START.md"
+      "model/candidate_laws/duet/openwave/SELF_START.md",
+      "model/candidate_laws/duet/openwave/RECOIL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

@@ -141,3 +141,8 @@ single-sign proof. The next comparison is a joint particle and
 field reading that retains the identity of the excitation through
 that measurement. A constituent charge and the group acting on
 composite sectors remain open.
+
+The [joint comparison](BACKREACTION.md) now bounds what survives when
+two phase replies are pooled. Even after cancellation, all subsequent
+work and motion probabilities in that protocol are insensitive to the
+joint sign. The separate phase replies still distinguish it.
