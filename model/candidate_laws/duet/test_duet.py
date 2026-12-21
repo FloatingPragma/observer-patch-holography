@@ -1314,3 +1314,53 @@ def test_signed_offset_is_an_opposite_change_of_clock_rate():
         assert lo < a < 0 < b < hi
     a, b = actual["guided"]["free_scale_asymmetry"]
     assert -0.04 < a < b < 0.04
+
+def test_next_holder_identifies_five_phases_separately():
+    from .openwave.free_age import resolve
+    from .receipts import same
+
+    report = resolve.run()
+    assert same(report, json.loads(resolve.RECEIPT.read_text()))
+    for case, readings in report["cases"].items():
+        for record in readings.values():
+            assert len(record["angles"]) == 5
+            for key, angle in record["angles"].items():
+                assert angle == pytest.approx(1 / 16 + resolve.CONTROLS[case].get(key, 0))
+            for panel in record["panels"].values():
+                assert abs(panel["determinant"]) > 1e-4
+                if case == "native":
+                    assert panel["condition"] < 2.21
+    assert report["cases"]["signed"]["double"]["angles"]["back"] == pytest.approx(0)
+
+
+def test_billed_phase_compares_each_leg_before_its_turn():
+    from .openwave.free_age import carrier, crossing
+    from .receipts import same
+
+    # A hold, a rejected offer, then two complete trips and cancellation.
+    own = [(0, 1, 7, (0, 1)), (0, 0, 7, None), (0, 1, 7, (5, -1)),
+           (4, 1, 6, None), (4, 1, 6, (5, -1)), (0, 1, 7, (0, -1)),
+           (6, 1, 6, (0, -1)), (0, 1, 7, (1, 1))]
+    for i, weights in enumerate([(1, 1), (1, -1), (1, 0), (0, 1)]):
+        for x in (-2.3, -0.0625, 0.03125, 0.0625):
+            v = np.eye(3, dtype=complex)[0]
+            for j, (h, ready, q, turn) in enumerate(own):
+                if ready:
+                    v[0] *= carrier.STEP
+                    angle = carrier.BETA
+                    if j + 1 < len(own) and own[j + 1][0] != h:
+                        angle += x * weights[int(h != 0)]
+                    v[1:] *= np.exp(-1j * angle)
+                else:
+                    v[1:] *= carrier.wait(q)
+                if turn:
+                    v = carrier.mix(*turn) @ v
+            for tag in range(3):
+                a = crossing.coefficients(own, tag, [1, -1, 1, -1])[i]
+                predicted = a @ np.exp(-1j * x * np.arange(len(a)))
+                assert abs(predicted) == pytest.approx(abs(v[tag]), abs=1e-11)
+    result = crossing.run()
+    assert same(result, json.loads(crossing.RECEIPT.read_text()))
+    assert result["free"]["tests"]["all"]["bands"][0][0] < -1 / 16
+    assert result["guided"]["tests"]["all"]["bands"][0][0] > -1 / 32
+    assert result["guided"]["tests"]["bill"]["bands"][0][0] < -1 / 16
