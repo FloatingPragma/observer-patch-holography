@@ -1,0 +1,298 @@
+[
+  {
+    "source": 10,
+    "sign": 1,
+    "settlement": {
+      "blank": 210,
+      "away": 9,
+      "can_cancel": 219,
+      "terminal": 434,
+      "delivery_rounds": 5
+    },
+    "launch": 0.04691791997665239,
+    "first_approval": 0.1670718332298177,
+    "quiet_per_offer": 0.020656483267583063,
+    "exit_hazard_per_ready": 0.23078777735740158,
+    "strict_per_launch": 0.6666666666666666,
+    "refund_per_launch": 0.3333333333333333,
+    "work_given_exit": [
+      0.13333333333333333,
+      0.13333333333333333,
+      0.7333333333333333
+    ],
+    "strict_tag4_population_contrast": {
+      "base": 0.9629703323318273,
+      "before_launch": 0.9837055123522365,
+      "per_question": 0.9802702328780644,
+      "mean_power": 0.9051185120527911
+    },
+    "exclude_face4": {
+      "strict_per_launch": 0.3726248493825728,
+      "strict_tag4_if_excluding_since_launch": 0.9474285937121252,
+      "launch_without_prior_face4": 0.04611391475380047,
+      "strict_tag4_if_excluding_since_opening": 0.9475535637348422
+    },
+    "phase_given_strict": [
+      0.03565000953550292,
+      0.0,
+      0.0,
+      0.03565000953550292,
+      0.9286999809289919
+    ],
+    "phase_given_refund": [
+      0.021185107132233986,
+      0.0,
+      0.0,
+      0.021185107132233986,
+      0.9576297857355308
+    ],
+    "phase_per_launch": [
+      0.03082837540107994,
+      0.0,
+      0.0,
+      0.03082837540107994,
+      0.9383432491978382
+    ],
+    "strict_4_without_prior": 0.9358011371755804,
+    "witness_strict_4": {
+      "none": [
+        0.9814851661659137,
+        0.9814851661659136
+      ],
+      "prior": [
+        0.9807549140662825,
+        0.868951515191293
+      ],
+      "later": [
+        0.8532018568238238,
+        0.9650052556988132
+      ],
+      "opposite_pair": [
+        0.9814851661659137,
+        0.9814851661659137
+      ]
+    }
+  },
+  {
+    "source": 12,
+    "sign": 1,
+    "settlement": {
+      "blank": 210,
+      "away": 11,
+      "can_cancel": 221,
+      "terminal": 438,
+      "delivery_rounds": 5
+    },
+    "launch": 0.04691791997665239,
+    "first_approval": 0.1670718332298177,
+    "quiet_per_offer": 0.0,
+    "exit_hazard_per_ready": 0.23078777735740158,
+    "strict_per_launch": 0.6666666666666666,
+    "refund_per_launch": 0.3333333333333333,
+    "work_given_exit": [
+      0.13333333333333333,
+      0.13333333333333333,
+      0.7333333333333333
+    ],
+    "strict_tag4_population_contrast": {
+      "base": 0.9629703323318273,
+      "before_launch": 1.0,
+      "per_question": 1.0,
+      "mean_power": 1.0000000000000004
+    },
+    "exclude_face4": {
+      "strict_per_launch": 0.3726248493825728,
+      "strict_tag4_if_excluding_since_launch": 0.9814851661659136,
+      "launch_without_prior_face4": 0.04611391475380047,
+      "strict_tag4_if_excluding_since_opening": 0.9814851661659136
+    },
+    "phase_given_strict": [
+      0.009257416917043118,
+      0.0,
+      0.0,
+      0.009257416917043118,
+      0.9814851661659126
+    ],
+    "phase_given_refund": [
+      0.021185107132233986,
+      0.0,
+      0.0,
+      0.021185107132233986,
+      0.9576297857355308
+    ],
+    "phase_per_launch": [
+      0.013233313655440074,
+      0.0,
+      0.0,
+      0.013233313655440074,
+      0.9735333726891188
+    ],
+    "strict_4_without_prior": 0.9814851661659126,
+    "witness_strict_4": {
+      "none": [
+        0.9814851661659137,
+        0.9814851661659136
+      ],
+      "prior": [
+        0.9814851661659137,
+        0.9814851661659136
+      ],
+      "later": [
+        0.9814851661659137,
+        0.9814851661659136
+      ],
+      "opposite_pair": [
+        0.9814851661659139,
+        0.9814851661659139
+      ]
+    }
+  },
+  {
+    "source": 10,
+    "sign": -1,
+    "settlement": {
+      "blank": 210,
+      "away": 9,
+      "can_cancel": 219,
+      "terminal": 434,
+      "delivery_rounds": 5
+    },
+    "launch": 0.0469179199766524,
+    "first_approval": 0.1670718332298177,
+    "quiet_per_offer": 0.020656483267583063,
+    "exit_hazard_per_ready": 0.23078777735740158,
+    "strict_per_launch": 0.6666666666666666,
+    "refund_per_launch": 0.3333333333333333,
+    "work_given_exit": [
+      0.13333333333333333,
+      0.13333333333333333,
+      0.7333333333333333
+    ],
+    "strict_tag4_population_contrast": {
+      "base": 0.9629703323318273,
+      "before_launch": 0.9837055123522365,
+      "per_question": 0.9802702328780644,
+      "mean_power": 0.9051194537664377
+    },
+    "exclude_face4": {
+      "strict_per_launch": 0.37262568155651,
+      "strict_tag4_if_excluding_since_launch": 0.9474285589500047,
+      "launch_without_prior_face4": 0.04611391475380047,
+      "strict_tag4_if_excluding_since_opening": 0.9475535289630124
+    },
+    "phase_given_strict": [
+      0.03564978651905971,
+      0.0,
+      0.0,
+      0.03564978651905971,
+      0.9287004269618778
+    ],
+    "phase_given_refund": [
+      0.021185107132233986,
+      0.0,
+      0.0,
+      0.021185107132233986,
+      0.9576297857355309
+    ],
+    "phase_per_launch": [
+      0.030828226723451133,
+      0.0,
+      0.0,
+      0.030828226723451133,
+      0.9383435465530955
+    ],
+    "strict_4_without_prior": 0.9358015905967322,
+    "witness_strict_4": {
+      "none": [
+        0.9814851661659137,
+        0.9814851661659137
+      ],
+      "prior": [
+        0.9807549140662823,
+        0.868951515191293
+      ],
+      "later": [
+        0.8532018568238237,
+        0.965005255698813
+      ],
+      "opposite_pair": [
+        0.9814851661659136,
+        0.9814851661659136
+      ]
+    }
+  },
+  {
+    "source": 12,
+    "sign": -1,
+    "settlement": {
+      "blank": 210,
+      "away": 11,
+      "can_cancel": 221,
+      "terminal": 438,
+      "delivery_rounds": 5
+    },
+    "launch": 0.0469179199766524,
+    "first_approval": 0.1670718332298177,
+    "quiet_per_offer": 0.0,
+    "exit_hazard_per_ready": 0.23078777735740158,
+    "strict_per_launch": 0.6666666666666666,
+    "refund_per_launch": 0.3333333333333333,
+    "work_given_exit": [
+      0.13333333333333333,
+      0.13333333333333333,
+      0.7333333333333333
+    ],
+    "strict_tag4_population_contrast": {
+      "base": 0.9629703323318273,
+      "before_launch": 1.0,
+      "per_question": 1.0,
+      "mean_power": 1.0
+    },
+    "exclude_face4": {
+      "strict_per_launch": 0.37262568155651,
+      "strict_tag4_if_excluding_since_launch": 0.9814851661659136,
+      "launch_without_prior_face4": 0.04611391475380047,
+      "strict_tag4_if_excluding_since_opening": 0.9814851661659136
+    },
+    "phase_given_strict": [
+      0.009257416917043116,
+      0.0,
+      0.0,
+      0.009257416917043116,
+      0.9814851661659122
+    ],
+    "phase_given_refund": [
+      0.021185107132233986,
+      0.0,
+      0.0,
+      0.021185107132233986,
+      0.9576297857355309
+    ],
+    "phase_per_launch": [
+      0.013233313655440074,
+      0.0,
+      0.0,
+      0.013233313655440074,
+      0.9735333726891184
+    ],
+    "strict_4_without_prior": 0.9814851661659122,
+    "witness_strict_4": {
+      "none": [
+        0.9814851661659137,
+        0.9814851661659137
+      ],
+      "prior": [
+        0.9814851661659137,
+        0.9814851661659137
+      ],
+      "later": [
+        0.9814851661659137,
+        0.9814851661659137
+      ],
+      "opposite_pair": [
+        0.981485166165914,
+        0.9814851661659136
+      ]
+    }
+  }
+]

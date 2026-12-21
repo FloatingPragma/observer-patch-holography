@@ -1,0 +1,211 @@
+{
+  "initial_squared_load": 6,
+  "initial_half_reserve": 122,
+  "surviving_opposite_count": 4,
+  "excluded_faces": [
+    4,
+    5
+  ],
+  "common_rates_by_sign": {
+    "1": {
+      "launch": 0.04691791997665239,
+      "launch_excluding_prior_faces": 0.04451995924546848,
+      "first_exit_per_ready": 0.23078777735740158,
+      "per_launch": {
+        "strict": 0.6666666666666672,
+        "refund": 0.3333333333333336,
+        "excluded": 0.0
+      },
+      "per_launch_excluding_faces": {
+        "strict": 0.2585938700747509,
+        "refund": 0.12929693503737544,
+        "excluded": 0.6121091948878739
+      }
+    },
+    "-1": {
+      "launch": 0.0469179199766524,
+      "launch_excluding_prior_faces": 0.04451995924546848,
+      "first_exit_per_ready": 0.23078777735740158,
+      "per_launch": {
+        "strict": 0.666666666666667,
+        "refund": 0.3333333333333335,
+        "excluded": 0.0
+      },
+      "per_launch_excluding_faces": {
+        "strict": 0.2585942220720489,
+        "refund": 0.12929711103602445,
+        "excluded": 0.6121086668919269
+      }
+    }
+  },
+  "panels": [
+    {
+      "sign": 1,
+      "source": 10,
+      "other": 5,
+      "quiet_opponents": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 8,
+        "can_cancel": 218,
+        "terminal": 433,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": 1,
+      "source": 10,
+      "other": 13,
+      "quiet_opponents": [
+        [
+          10,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 12,
+        "can_cancel": 222,
+        "terminal": 440,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": 1,
+      "source": 12,
+      "other": 5,
+      "quiet_opponents": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 10,
+        "can_cancel": 220,
+        "terminal": 437,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": 1,
+      "source": 12,
+      "other": 13,
+      "quiet_opponents": [
+        [
+          12,
+          13
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 12,
+        "can_cancel": 222,
+        "terminal": 440,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": -1,
+      "source": 10,
+      "other": 5,
+      "quiet_opponents": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 8,
+        "can_cancel": 218,
+        "terminal": 433,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": -1,
+      "source": 10,
+      "other": 13,
+      "quiet_opponents": [
+        [
+          10,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 12,
+        "can_cancel": 222,
+        "terminal": 440,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": -1,
+      "source": 12,
+      "other": 5,
+      "quiet_opponents": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 10,
+        "can_cancel": 220,
+        "terminal": 437,
+        "delivery_rounds": 5
+      }
+    },
+    {
+      "sign": -1,
+      "source": 12,
+      "other": 13,
+      "quiet_opponents": [
+        [
+          12,
+          13
+        ]
+      ],
+      "settlement": {
+        "blank": 210,
+        "away": 12,
+        "can_cancel": 222,
+        "terminal": 440,
+        "delivery_rounds": 5
+      }
+    }
+  ]
+}

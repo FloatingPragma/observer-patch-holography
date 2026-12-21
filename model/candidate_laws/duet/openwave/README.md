@@ -1,5 +1,15 @@
 # Duet particle and field tests
 
+**What does a cancellation reveal when the loss rate stays fixed?**
+[Observer 6](quiet_partner/README.md) distinguishes two preparations
+even after every question naming the changed home is excluded. The
+chance of a ready answer stays the same. [One direction from 15](quiet_partner/TURNS.md)
+distinguishes two accounts that match all the unsigned readings.
+[Two contact directions together](quiet_partner/MIXED.md) produce a
+response that either direction alone fails to predict by addition.
+The first two question counts suffice in a calibrated three-component
+description of the partner's polarization.
+
 **Can the loss of a traveller change five clocks?** Between
 [two shared meetings](face_clocks/README.md) moving an opposing sign
 changes which journeys finish. [Observer 1's next entry](face_clocks/LOCAL.md)
