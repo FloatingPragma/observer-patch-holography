@@ -65,6 +65,11 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Executable reference | [Unison Spindle](unison_spindle/README.md) | A five-level clock with two frequencies records signs as neighbours repair their loads. |
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
 | Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
+| Small experiment | [Unison Induction](unison_induction/README.md) | A third home reads a phase change through the electric field. An isolated carrier follows the same route with its free turn disabled. |
+| Small experiment | [Unison Crossing](unison_crossing/README.md) | Splitting a transfer across the field update changes which home captures the carrier. Survival over seven transfers depends on the apparatus. |
+| Small experiment | [Unison Work](unison_work/README.md) | The electric energy change predicts a crossing. With the routing apparatus removed, the charged carrier often stops early. |
+| Small experiment | [Unison Carry](unison_carry/README.md) | Recording excess flux removes a transport failure for one double and one vacancy. A tag on the load predicts the same endpoint. |
+| Small experiment | [Unison Twin](unison_twin/README.md) | A returning clock can record more turns than the clock at home. Matching the visit order at both ends removes that reversal. Neither order measures time in flight. |
 | Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
 
 ## What we have learned
