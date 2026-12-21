@@ -149,6 +149,11 @@ def panel(sign, source):
                 continue
             sim.load[:], sim.reserve2[:], sim.electric[:] = load, q, e
             row = sim.apply(op)
+            # Once 6 loses the launch sign, restoration before a strict
+            # cancellation requires this same directed setting.
+            if load[6] != 1 + sign and sim.load[6] == 1 + sign:
+                assert op == event(sim, (0, 6), int(sign < 0))
+                assert row["outcome"] == "odd" and not e.any()
             if row["outcome"] == "strict":
                 assert max(abs(sim.cycles.T @ sim.electric)) <= 2
                 assert (

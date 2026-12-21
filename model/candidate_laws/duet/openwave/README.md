@@ -2,7 +2,9 @@
 
 **Can the loss of a traveller change five clocks?** Between
 [two shared meetings](face_clocks/README.md) moving an opposing sign
-changes which journeys finish. On [three disjoint groups](face_clocks/CYCLE.md)
+changes which journeys finish. [Observer 1's next entry](face_clocks/LOCAL.md)
+distinguishes the two placements statistically even with no access
+to another journal. On [three disjoint groups](face_clocks/CYCLE.md)
 the first clock comparison missed its prediction. The independent
 check agrees with unit product. [Cancellation records](face_clocks/PHASE.md)
 recover the phase without the interior answers. The [work comparison](face_clocks/PAIR.md)
