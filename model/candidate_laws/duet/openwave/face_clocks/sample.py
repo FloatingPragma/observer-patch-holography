@@ -177,7 +177,7 @@ def stream(arm, sign):
     return rng
 
 
-def panel(arm, sign):
+def panel(arm, sign, trace=None):
     rng = stream(arm, sign)
     sim = opening(arm, sign)
     ops, codes, slots, peers, (p, filt), turn = catalogue(sim, arm)
@@ -208,6 +208,8 @@ def panel(arm, sign):
         v = hand[who] * np.array(filt)[(~ready).astype(int)]
         hand[who] = v / np.linalg.norm(v, axis=1)[:, None]
         action = np.where(yes.all(axis=1) | (codes[k] == MARK), codes[k], OTHER)
+        if trace is not None:
+            trace(ops, active, k, yes, pr, action, rows)
         held = active[action == HOLD]
         hand[held] = hand[held] @ turn.T
         for i in np.flatnonzero(active < len(histories)):

@@ -41,6 +41,26 @@ def test_face_clocks_observer_predictions():
     assert detector["controls"]["shifted"]["contrast_mismatch"] > .0008
 
 
+def test_face_clocks_local_report():
+    from .openwave.face_clocks import local
+
+    data = local.verify()
+    near, far = (data[key] for key in ("near", "far"))
+    assert (near["total"], far["total"]) == (14987, 16750)
+    assert near["interval"][1] < far["interval"][0]
+    for panel in (near, far):
+        assert panel["null_p"] > .1
+        for trial in panel["signs"].values():
+            raw, pred = trial["observed"], trial["calculated"]
+            assert 0 < len(raw["mimic"]) < len(raw["possible"]) < raw["refund"]
+            assert raw["no_departure"] + len(raw["mimic"]) == raw["local"]
+            assert pred["coarse"][0] < pred["no_departure"] < pred["upper"] < pred["coarse"][1]
+    for sign in ("1", "-1"):
+        low = far["signs"][sign]["calculated"]["coarse"][0]
+        high = near["signs"][sign]["calculated"]["coarse"][1]
+        assert low - high > .01046
+
+
 def test_face_clocks_pair_energy_control():
     from .openwave.face_clocks import pair
 

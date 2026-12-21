@@ -8,6 +8,7 @@ meeting.** It also changes which journeys can finish. Accounting
 for the lost journeys predicts the change in the five clocks.
 
 [Preparation and settlement](SETTLE.md) · [Draws](SAMPLE.md) ·
+[Observer 1's next question](LOCAL.md) ·
 [Three clock ratios](CYCLE.md) · [Phase from cancellation](PHASE.md) ·
 [Two signs and their work](PAIR.md) ·
 [Earlier two-home test](../second_visit/README.md)
@@ -163,6 +164,7 @@ From the repository root, with assertions enabled, run
 ~~~sh
 python -B -c "from model.candidate_laws.duet.openwave import face_clocks as f; f.verify()"
 python -B -m model.candidate_laws.duet.openwave.face_clocks.pair
+python -B -m model.candidate_laws.duet.openwave.face_clocks.local
 ~~~
 
 This checks the [integer support](settle.py), direct [simulation](sample.py),
