@@ -288,6 +288,13 @@ crossing and lets their comparison steer the charge.
 The next landing tests a relative phase. A finite
 orientation register reproduces those readings.
 
+The [corner experiment](corner/README.md) asks whether
+two earlier comparisons predict a landing after a third
+bend. In [Unison Anvil transverse](transverse/README.md)
+two other homes can then weigh the charge from recoil
+alone. Both use experimental rules. Their response
+directions admit a local memory explanation.
+
 ## Replay
 
 From the repository root set `output` to a new directory.
