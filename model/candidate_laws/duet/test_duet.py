@@ -12,13 +12,17 @@ from model.candidate_laws.duet.openwave import (
     cut_current,
     face_moments,
     four_phases,
+    free_probe,
     locator,
+    many_signs,
     paired_exits,
     phase_lapse,
     phase_limit,
+    real_transfer,
     refund_probe,
     return_memory,
     reunion,
+    rim_phase,
     ring_gate,
     trip_ticks,
     turn_memory,
@@ -143,6 +147,41 @@ def test_two_gaps_at_both_ends_of_a_return():
     assert sum(arm["held_traveller_answers"] for arm in panels.values()) == 660
     for arm in panels.values():
         assert abs(arm["measured"] - arm["one_more"]) > 0.005
+
+
+def test_real_transfers_and_the_fine_grid_control():
+    result = real_transfer.verify()
+    assert result["mixed_bill"] == {"total": "1", "edge": "5/3"}
+    for row in result["trials"]:
+        assert (row["costs"][0] == row["costs"][1]) == (row["share"] == "1/2")
+        if row["share"] == "1/2":
+            assert row["price_grid"] == 8
+            assert row["recovered"] == (["1/2"] if row["source"] == 1 else ["-1/2"]) * 2
+
+
+def test_free_movement_requires_an_opposite_source():
+    result = free_probe.verify()
+    for row in result["preparations"]:
+        opposite = row["probe"] != row["source"]
+        assert (row["hit_lower_bound"] >= 2.466e-6) == opposite
+    assert result["orientation_control"]["orientations"] == 240
+    assert all(row["all_history_hit"] == 0 for row in result["absent_source"])
+
+
+def test_complementary_payments_need_the_work_detector():
+    d = many_signs.verify()["ten_each"]
+    a, b = d["positive"], d["shifted"]
+    assert a["payments"] == b["payments"]
+    assert (a["cut_charge"], b["cut_charge"]) == (4, -1)
+    assert (a["work_at_high"], b["work_at_high"]) == (1, 0)
+
+
+def test_exterior_phase_reads_displacement_and_retains_the_opening_ambiguity():
+    r = rim_phase.verify()
+    assert len({tuple(rim["homes"]) for rim in r["certificate"]["rims"]}) == 3
+    rows = {a["writer"]: a for a in r["rows"] if a["probe"] == -1 and a["orientation"] == 1}
+    assert [rows[k]["decoded_walk"] for k in ["live", "detour", "rewrite"]] == [-2, 4, 10]
+    assert [rows[k]["decoded_cut"] for k in ["live", "short", "placed", "return"]] == [1, 1, 0, 0]
 
 
 def test_homecoming_and_empty_are_distinct_at_identical_zero_flux():

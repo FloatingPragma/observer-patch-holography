@@ -1,0 +1,193 @@
+{
+  "route": [
+    6,
+    0,
+    1,
+    2
+  ],
+  "local_integer_cases": 8,
+  "orientation_control": {
+    "orientations": 240,
+    "classical_controls": 1920,
+    "minimum_address": "28561/7386750000",
+    "maximum_address": "28561/7386750000",
+    "rigorous_lower": "16827527966769/9024241684971520000",
+    "rigorous_lower_float": 1.864702714555246e-06,
+    "extra_budget_lower": "209682766102329/352509440819200000000",
+    "extra_budget_lower_float": 5.948287955495469e-07
+  },
+  "preparations": [
+    {
+      "source": -1,
+      "probe": -1,
+      "orders": [
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302777,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "insufficient_reserve",
+            "terminal_price2": [
+              6,
+              6
+            ],
+            "source_departure_observed": false
+          }
+        },
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302777,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "insufficient_reserve",
+            "terminal_price2": [
+              6,
+              6
+            ],
+            "source_departure_observed": false
+          }
+        }
+      ],
+      "clean_branch_union": 2.4660999334577735e-06,
+      "hit_lower_bound": 0.0
+    },
+    {
+      "source": -1,
+      "probe": 1,
+      "orders": [
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170862,
+          "conditional_upper_tags": 0.5712055662302774,
+          "joint_match": 1.2330499667288861e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "odd",
+            "terminal_price2": [
+              7,
+              7
+            ],
+            "source_departure_observed": false
+          }
+        },
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170862,
+          "conditional_upper_tags": 0.5712055662302774,
+          "joint_match": 1.2330499667288861e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "odd",
+            "terminal_price2": [
+              7,
+              7
+            ],
+            "source_departure_observed": false
+          }
+        }
+      ],
+      "clean_branch_union": 2.4660999334577722e-06,
+      "hit_lower_bound": 2.4660999334577722e-06
+    },
+    {
+      "source": 1,
+      "probe": -1,
+      "orders": [
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302779,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "odd",
+            "terminal_price2": [
+              7,
+              7
+            ],
+            "source_departure_observed": false
+          }
+        },
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302779,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "odd",
+            "terminal_price2": [
+              7,
+              7
+            ],
+            "source_departure_observed": false
+          }
+        }
+      ],
+      "clean_branch_union": 2.4660999334577735e-06,
+      "hit_lower_bound": 2.4660999334577735e-06
+    },
+    {
+      "source": 1,
+      "probe": 1,
+      "orders": [
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302779,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "insufficient_reserve",
+            "terminal_price2": [
+              6,
+              6
+            ],
+            "source_departure_observed": false
+          }
+        },
+        {
+          "address_match": "28561/14773500000",
+          "conditional_sum": 0.6378090292170865,
+          "conditional_upper_tags": 0.5712055662302779,
+          "joint_match": 1.2330499667288868e-06,
+          "readings": {
+            "reserve2_at_arrival": 6,
+            "departure_tick": 1,
+            "outcome": "insufficient_reserve",
+            "terminal_price2": [
+              6,
+              6
+            ],
+            "source_departure_observed": false
+          }
+        }
+      ],
+      "clean_branch_union": 2.4660999334577735e-06,
+      "hit_lower_bound": 0.0
+    }
+  ],
+  "absent_source": [
+    {
+      "probe": -1,
+      "observed_second": "insufficient_reserve",
+      "all_history_hit": 0
+    },
+    {
+      "probe": 1,
+      "observed_second": "insufficient_reserve",
+      "all_history_hit": 0
+    }
+  ]
+}
