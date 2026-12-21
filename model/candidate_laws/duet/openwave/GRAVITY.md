@@ -22,6 +22,18 @@ implication from these same local readings to a shared change in
 ranges or motion would establish that change even if the instrument
 could not directly resolve it.
 
+## 2a · What changes at fixed prices?
+
+In a separate [five-clock test](face_clocks/README.md), one opposing
+load moves from 12 to 16 in the preparation. The price of every
+home stays fixed until the traveller leaves or the five meet again.
+The extra cancellation opportunity reduces how often they meet in
+time and changes the ticks counted on completed journeys. Discarding
+just the corresponding approvals in the 12 arm predicts the joint
+clock records in the 16 arm. This mechanism survives a price control.
+The [three relative rates](face_clocks/CYCLE.md) still leave a
+common time scale undetermined.
+
 ## 2b · What the same readings must predict next
 
 The [fixed-volume argument](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2360)

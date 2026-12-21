@@ -1,5 +1,13 @@
 # Duet particle and field tests
 
+**Can the loss of a traveller change five clocks?** Between
+[two shared meetings](face_clocks/README.md) moving an opposing sign
+changes which journeys finish. On [three disjoint groups](face_clocks/CYCLE.md)
+the first clock comparison missed its prediction. The independent
+check agrees with unit product. [Cancellation records](face_clocks/PHASE.md)
+recover the phase without the interior answers. The [work comparison](face_clocks/PAIR.md)
+tests the two signs separately and together.
+
 **What changes when the same sign returns?** Across [two free visits](second_visit/README.md)
 the chance of ticking changes. The [phase step](second_visit/FILTERS.md)
 per tick agrees. On a fresh sample the next answer at 0 is more often

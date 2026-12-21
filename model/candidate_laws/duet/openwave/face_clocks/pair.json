@@ -1,0 +1,415 @@
+{
+  "paths": {
+    "double_near": {
+      "calibration": {
+        "ground": 0.8035225736890608,
+        "upper": 0.9463688550703567,
+        "floor": 0.9764098272813143,
+        "slope": 0.06250000000000017,
+        "blank_angle": 0.16362712429685244,
+        "conversion": 0.9999999999999023
+      },
+      "work": {
+        "strict": {
+          "before": {
+            "load": [
+              2,
+              0
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              1
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              -1
+            ]
+          }
+        },
+        "transfer": {
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          }
+        },
+        "hold": {
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          }
+        },
+        "gain": 1.0,
+        "debit": -1.0,
+        "pair": 2.0
+      }
+    },
+    "double_far": {
+      "calibration": {
+        "ground": 0.8035225736890608,
+        "upper": 0.9463688550703567,
+        "floor": 0.9764098272813143,
+        "slope": 0.06250000000000017,
+        "blank_angle": 0.16362712429685244,
+        "conversion": 0.9999999999999023
+      },
+      "work": {
+        "strict": {
+          "before": {
+            "load": [
+              2,
+              0
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              1
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              -1
+            ]
+          }
+        },
+        "transfer": {
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              0,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              -1
+            ]
+          }
+        },
+        "hold": {
+          "before": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              0
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          }
+        },
+        "gain": 1.0,
+        "debit": -1.0,
+        "pair": 2.0
+      }
+    },
+    "vacancy_near": {
+      "calibration": {
+        "ground": 0.8035225736890608,
+        "upper": 0.9463688550703567,
+        "floor": 0.9764098272813143,
+        "slope": 0.06250000000000017,
+        "blank_angle": 0.16362712429685244,
+        "conversion": 0.9999999999999023
+      },
+      "work": {
+        "strict": {
+          "before": {
+            "load": [
+              0,
+              2
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              1
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              1
+            ]
+          }
+        },
+        "transfer": {
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          }
+        },
+        "hold": {
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          }
+        },
+        "gain": 1.0,
+        "debit": -1.0,
+        "pair": 2.0
+      }
+    },
+    "vacancy_far": {
+      "calibration": {
+        "ground": 0.8035225736890608,
+        "upper": 0.9463688550703567,
+        "floor": 0.9764098272813143,
+        "slope": 0.06250000000000017,
+        "blank_angle": 0.16362712429685244,
+        "conversion": 0.9999999999999023
+      },
+      "work": {
+        "strict": {
+          "before": {
+            "load": [
+              0,
+              2
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              1
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              1
+            ]
+          }
+        },
+        "transfer": {
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              2,
+              1
+            ],
+            "reserve2": [
+              6,
+              6
+            ],
+            "electric": [
+              1
+            ]
+          }
+        },
+        "hold": {
+          "before": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          },
+          "after": {
+            "load": [
+              1,
+              2
+            ],
+            "reserve2": [
+              7,
+              7
+            ],
+            "electric": [
+              0
+            ]
+          }
+        },
+        "gain": 1.0,
+        "debit": -1.0,
+        "pair": 2.0
+      }
+    }
+  },
+  "predicted_sum": 0.12499999999998812,
+  "steps": [
+    0.0625,
+    0.0625
+  ],
+  "shifted": [
+    0.078125,
+    0.046875
+  ],
+  "shifted_maximum_changes": [
+    8.689872786506571e-07,
+    1.4545589326772851e-06,
+    8.700565262485631e-07,
+    1.4509152553465092e-06
+  ]
+}
