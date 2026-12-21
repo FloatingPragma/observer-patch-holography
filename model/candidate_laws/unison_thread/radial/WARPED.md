@@ -117,7 +117,15 @@ $2r_*\cdot p_1=-2r_*\cdot p_2=\|r_*\|^2$.
 The two weights can therefore multiply **different** positive
 responses. The reader evaluates the two inner products separately
 and checks nonnegativity before normalizing by total projected
-band power. Temporal weights are common to the two bands.
+band power. When nearly equal cuts give a negative weight through
+cancellation, it repeats the projection and both signed products
+in exact fractions of the same floating-point inputs. Both products
+must equal the exact squared norm. Over the whole history the sum
+of absolute changes to both weights, discrepancies with computed
+power and rounding back to binary64 must fit within one spacing
+at the band power threshold $10^{-12}$. This limits the total
+change in weights divided by any retained band power to less
+than $2^{-52}$. Temporal weights are common to the two bands.
 The measured differences cancel any time-independent additive
 offset *after* the gain. An offset multiplied by an unknown
 time-varying gain falls outside this argument.

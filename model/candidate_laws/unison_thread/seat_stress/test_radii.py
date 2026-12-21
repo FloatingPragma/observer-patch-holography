@@ -5,10 +5,13 @@ from unittest.mock import patch
 import json
 
 import numpy as np
+import pytest
 
 from ...unison_weave.law import Weave, TEST
 from . import larger, radii, settle
 from ..seat_joint import run
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_support_and_bound():

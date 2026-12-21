@@ -139,6 +139,12 @@ bounds the Taylor remainder by $2D^2$. Apply the tangent
 inequality for log at a positive argument, sum the linear
 terms before bounding each coordinate and keep every box
 that could improve an extreme. Subdivide to depth 13.
+Rounding a tie between a corner and a witness can change
+the number of boxes visited. The [test](test_clock.py)
+counts the centres scored and checks the intervals, budget
+and witness against the archive. If the count differs, it
+also repeats the search with separate products and sums
+for the budget, requiring the archived count and enclosure.
 An independent check bounds each probability separately before
 taking logs and repeats the three exclusions at A = 1.
 The padding is an assumption on numerical accuracy. The

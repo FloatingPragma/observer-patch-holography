@@ -9,6 +9,35 @@ from scipy.linalg import expm
 from . import project, warped as w
 
 
+def test_recheck_signed_weights_on_nearly_identical_cuts():
+    # The sum is (2, 2), the difference (0, 2u), hence r = (-u, u).
+    u = 2.0**-50
+    first = np.array([[1.0, 1 + u]])
+    last = np.array([[1.0, 1 - u]])
+    power = np.array([[2 * u**2]])
+    group = np.array([0, 0])
+    c = np.array([[[-u**2]], [[5 * u**2]]])
+    checked = w.recheck_weights(c.copy(), power, group, first, last)
+    np.testing.assert_array_equal(checked, np.stack((power, power)))
+    # A material discrepancy on either side or in the independently computed
+    # power must stop the calculation even when the exact projection is positive.
+    for bad in (-np.spacing(w.POWER_FLOOR), -1.0, np.nan, -np.inf):
+        wrong = c.copy()
+        wrong[0, 0, 0] = bad
+        with pytest.raises(ArithmeticError):
+            w.recheck_weights(wrong, power, group, first, last)
+    with pytest.raises(ArithmeticError):
+        w.recheck_weights(c.copy(), power + 1, group, first, last)
+    with pytest.raises(ArithmeticError):
+        w.recheck_weights(c + [[[0]], [[1]]], power, group, first, last)
+    # Each correction fits separately but all 64 exceed the joint limit.
+    with pytest.raises(ArithmeticError):
+        w.recheck_weights(
+            c.repeat(64, axis=1), power.repeat(64, axis=0), group,
+            first.repeat(64, axis=0), last.repeat(64, axis=0),
+        )
+
+
 @pytest.mark.parametrize("a,b", [(0, 1), (0.75, 1.25), (1, 2)])
 def test_layer_controls(a, b):
     # From the regular flat centre move outward through two nonconstant

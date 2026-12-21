@@ -83,8 +83,26 @@ def design(level, arm):
     return rule, mode(c, arm)[2]
 
 
+def _opening_draws(expected, lo, hi):
+    """Recover only the imposed opening inputs after checking the seeded design."""
+    offered = np.stack((lo, hi))
+    scale = sqrt(6)
+    if (
+        offered.shape != expected.shape
+        or offered.dtype != expected.dtype
+        or not np.allclose(offered, scale * expected, rtol=0, atol=1e-13)
+    ):
+        raise ValueError("opening differs from the prescribed drive")
+    # Shuttle multiplies by sqrt(6) at zero initial electric field.
+    # Numerical eigensolvers can differ in the last bits of the drive.
+    draws = offered / scale
+    if not np.array_equal(scale * draws, offered):
+        raise ValueError("opening cannot be reproduced by the offer scale")
+    return draws
+
+
 @contextmanager
-def prepare(setting):
+def prepare(setting, *, opening=None):
     """Only initial loads, first contrast and six held offer orders change."""
     level, arm, power, side = setting
     seed = SEEDS[level]
@@ -117,6 +135,8 @@ def prepare(setting):
                     half = 2.0 ** (-power) * (2 * b + side * pulse) / sqrt(2)
                     raw[0] = mean + half
                     raw[1] = mean - half
+                    if opening is not None:
+                        return _opening_draws(raw, *opening)
             elif size not in ((10 * 4**level + 2, 4), len(rule)):
                 raise ValueError("unexpected errors")
             return raw
@@ -143,6 +163,13 @@ def execute(setting, kernel=None):
         if kernel is None:
             return law.simulate(level, SEEDS[level], late=True)
         return law.settle(level, SEEDS[level], kernel)
+
+
+def replay_opening(setting, lo, hi):
+    """Use exactly the two imposed first offers. Regenerate all later readings."""
+    level = setting[0]
+    with prepare(setting, opening=(lo, hi)):
+        return law.simulate(level, SEEDS[level], late=True)
 
 
 def extract(sample, setting):
@@ -198,7 +225,8 @@ def load(view=VIEW, replay=False):
             with np.load(BytesIO(raw), allow_pickle=False) as f:
                 data = dict(f)
             if replay:
-                new, receipt = extract(execute(setting), setting)
+                sample = replay_opening(setting, data["lo"], data["hi"])
+                new, receipt = extract(sample, setting)
                 if row != dict(receipt, file=row["file"]) or data.keys() != new.keys():
                     raise ValueError("different replay")
                 for k in data:

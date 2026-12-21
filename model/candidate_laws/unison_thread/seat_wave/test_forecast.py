@@ -15,6 +15,8 @@ from model.candidate_laws.unison_thread.seat_wave import forecast as f
 from model.candidate_laws.unison_thread.seat_wave import settle as s
 from model.candidate_laws.unison_thread.seat_wave import test_wave as audit
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 KEYS = tuple(str(i) for i in range(1932001, 1932007))
 ALPHA = 0.01 / 30
 
