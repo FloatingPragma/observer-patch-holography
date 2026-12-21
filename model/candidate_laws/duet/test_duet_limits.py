@@ -871,3 +871,38 @@ def test_flight_payment_map():
     assert result["records"]["payments"] == 38 and result["contacts"] == 30
     assert result["refund_only"] == 25 and result["distance_only"] == 3
     assert {s for s, n in result["origin_errors"].items() if not n} == {"0", "13"}
+
+
+def test_flight_retry():
+    from .openwave.flight import funded, retry
+
+    data = retry.collect()
+    assert data["trials"] == 96 and data["minimum_ready_pair"] > 0.84
+    assert data["waits_tested"] == 2016 and data["checks"] == 672
+    assert data["uncalibrated_tag4"] < 0.94
+    rng = np.random.default_rng(202612220527)
+    for panel in funded.PANELS:
+        sim, records = retry.run(funded.HANDS["oblique"], panel, 8, rng)
+        assert np.all(sim.load == 1)
+        assert np.array_equal(sim.reserve2, funded.prices(8))
+        assert len(records) >= 6 + panel.count("1")
+
+
+def test_flight_race():
+    from .openwave.flight import certificate, decode, race
+
+    data = race.verify()
+    p = data["probabilities"]
+    assert p["winner"]["None"]["tag03"] - 0.5 > 2.57e-10
+    assert p["winner"]["4"]["tag03"] < p["winner"]["4"]["upper"]
+    assert p["winner"]["8"]["tag03"] > p["winner"]["8"]["upper"]
+    assert abs(p["without_turns"]["None"]["tag03"] - 0.5) < 2e-13
+    result = decode.verify(data=data)
+    assert result["results"]["oblique"]["vector"] == pytest.approx([0, 0.6, 0.8])
+    assert result["plus_minus"][1] > 0.0005
+    assert result["singular"][-1] > 0.00027
+    # Mutating an unreachable-at-launch allocation still fails the global test.
+    points, v = race.solve(2, "winner")
+    v[points.index((19, 19)), 9] += 1e-9
+    with pytest.raises(AssertionError):
+        certificate.check(points, v, "winner", False)

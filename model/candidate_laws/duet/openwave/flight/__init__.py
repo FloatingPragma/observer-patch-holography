@@ -4,6 +4,7 @@
 def checks():
     from . import balance, bills, matched, order, outgoing, read, residue
     from . import compass, polarization, trigger, trigger_records
+    from . import decode, funded, race, retry
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -19,6 +20,14 @@ def checks():
     actual = trigger_records.verify()
     panel = polarization.verify()
     placement = compass.verify()
+    calibrated = funded.verify()
+    active = retry.collect()
+    competition = race.verify()
+    reading = decode.verify(calibrated, competition)
+    assert calibrated["trials"] == active["trials"] == 96
+    assert active["max_error"] < 2e-12
+    assert reading["singular"][-1] > 0.000270
+    gap = competition["probabilities"]["winner"]["None"]["tag03"] - 0.5
     assert placement["contacts"] == 30 and placement["errors"] == 0
     assert placement["triggers"] == actual["triggers"]
     assert actual["reported"] == paid["reported"]
@@ -92,5 +101,21 @@ def checks():
         "payment_map": tested(
             "COMPASS",
             f"The names on {placement['records']['payments']} payments reconstruct all {placement['contacts']} contacts. With the meeting refund and prior stability, the map predicts whether a face pays on all {placement['tested']} further eligible releases.",
+        ),
+        "funded_preparation": tested(
+            "RETRY",
+            f"With supplied offers all {active['trials']} detector distributions agree with the selected arrivals. Every wait and outcome is retained. Each required offer succeeds with probability at least {active['minimum_ready_pair']:.5f}.",
+        ),
+        "first_tick_payment": tested(
+            "LOCAL",
+            "In three placements the chance of a two-half payment to 4 changes by more than .00088 between terminal tag classes. Both first questions and first ticks distinguish them.",
+        ),
+        "eventual_share": tested(
+            "RACE",
+            f"With equal outer prices, free continuations shift the eventual face 7 share by {gap:.2e} between terminal tags. The shift vanishes on disabling the quiet turns at 3.",
+        ),
+        "one_home_orientation": tested(
+            "DECODE",
+            f"Three first-tick rates at 4 recover the internal polarization and predict {3*len(reading['results'])} held rates. A bit at cancellation explains the full response.",
         ),
     }

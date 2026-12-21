@@ -1,5 +1,13 @@
 # What can a phase at cancellation tell the other observers?
 
+**Observer 4 can recover the incoming orientation from
+[three local payment rates](DECODE.md).** The [first tick](LOCAL.md)
+is enough on repeated preparations. A [controlled approach](RETRY.md)
+keeps all waits and detector outcomes and reaches the same
+[funded meeting](FUNDED.md). After release, even the
+[winning group's name](RACE.md) retains a small signal. The two
+groups share the meeting observers.
+
 **When does the meeting start a payment?** If every face was stable
 on the [0–13 preparation](TRIGGER.md), one face pays precisely when
 the meeting contact is blank and its ends have equal contact distance
@@ -42,7 +50,7 @@ No grade or official result changes.
 From the repository root, the first command checks all receipts.
 The other two separately replay the unsteered trials, including
 settlement and previous-version delivery. No new random sample is drawn
-on a replay. The two Lean files check the finite algebra under the
+on a replay. The Lean files check the finite implications under the
 stated hypotheses.
 
 ~~~sh
@@ -53,4 +61,5 @@ python -B -m model.candidate_laws.duet.openwave.flight.compass --replay
 cd Lean
 lake env lean ../model/candidate_laws/duet/openwave/flight/Transport.lean
 lake env lean ../model/candidate_laws/duet/openwave/flight/Balance.lean
+lake env lean ../model/candidate_laws/duet/openwave/flight/Race.lean
 ~~~
