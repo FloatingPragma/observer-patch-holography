@@ -132,15 +132,7 @@ these later readings.
 
 At one unknown mark the target supplies 64 loop components
 and the means of 35 pairs of opening offers. No closing
-reading enters. Under the declared instrument each opening
-mean has variance three about its electric signal and its
-error is independent of the contrast. With the exact gains
-through 20 the two early templates are thus Gaussian means
-with common covariance $3I$. For equal sign probabilities
-projecting the full early record onto their difference
-$\Delta$ gives the best sign accuracy
-$\Phi(\|\Delta\|/\sqrt{12})$. This ceiling applies only
-to those instruments given the specified calibration.
+reading enters.
 
 ### What do the scores test?
 
@@ -157,16 +149,34 @@ Average each factor over the four queries of a booking
 before taking its log. Under independent bookings the
 product has expectation one under its respective null.
 Markov's inequality bounds the chance of a log sum reaching
-$\log(600)$ by $1/600$. For the comparison with early readings,
-condition on the calibration in each eligible booking.
+$\log(600)$ by $1/600$. The crossed forecasts are diagnostics.
+They share inputs.
+
+## 2b · Emergent consensus universe
+
+### How well could each receiver read the sign through mark 20?
+
+Under the declared instrument each pair of opening offers has
+an average with error variance three. This error is independent
+of the contrast that decides the transfer. The independent
+loop errors have the same variance. Conditioning on the gains
+and on reaching mark 31 therefore leaves these errors unchanged.
+For each sign the target panels through 20 have a joint Gaussian
+distribution with covariance $3I$. Write $\Delta$ for the
+difference between the two predicted means. With equal sign
+probabilities the best reader projects the record onto $\Delta$
+and chooses the nearer mean. Its success probability is
+$\Phi(\|\Delta\|/\sqrt{12})$. This ceiling applies only to
+those instruments given the specified calibration.
+
+Condition on the calibration in each eligible booking.
 Later sign accuracy averaged within a booking lies in $[0,1]$.
 Hoeffding's inequality gives the lower advantage reported
 in the plan for the mean conditional accuracy less the mean
 early ceiling. The six tests together spend at most 0.01 by
 a union bound. This allowance covers the replication alone.
-The crossed forecasts are diagnostics. They share inputs.
 
-## 2b · Emergent consensus universe
+### What can the receivers agree on?
 
 The observers can match their reports by origin and label
 after delivery. Agreement at those events does not identify

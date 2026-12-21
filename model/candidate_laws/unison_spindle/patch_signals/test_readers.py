@@ -13,6 +13,8 @@ from ...chime import sphere
 from ..field_forecast import signs
 from ..field_return import survey
 from ..field_return.panel import GROUPS
+from ..local_exposure import panel
+from ..paired_signals import standalone
 from . import audit, clock, records, score, signal, study
 from .apparatus import apparatus, layout
 
@@ -108,10 +110,46 @@ def test_grouping_and_perfect_separation():
     assert result['label_log'] == pytest.approx(2*np.log(4), abs=1e-6)
 
 
+def test_average_within_booking_before_logs_and_cross_to_next():
+    # Forecasts of +/- 1/4 at a reading of 6 log(3) give odds of 3 to 1.
+    # The sign and the two pairs of marks use separate components.
+    amplitude = 6*np.log(3)
+    pairs = np.array([1, 1, -1, -1])
+    rows = []
+    for i in range(3):
+        pred = np.zeros((2, 31, 99))
+        pred[0, signal.MARKS-1, i] = .25
+        pred[1, signal.MARKS-1, i] = -.25
+        pred[:, signal.MARKS-1, 3+i] = .25*pairs
+        held = np.zeros((4, 99))
+        held[:, i] = amplitude
+        held[4-i:, i] *= -1
+        held[:, 3+i] = amplitude*pairs
+        held[0, 3+i] *= -1
+        # The next forecast favours the wrong sign and mark pair in all four queries.
+        following = (i+1) % 3
+        held[:, following] = -amplitude
+        held[:, 3+following] = -amplitude*pairs
+        rows.append((pred, held, 1))
+
+    matched = score.score(rows)
+    crossed = score.score(rows, crossed=True)
+    assert matched['sign'] == [3, 3, 2, 1]
+    assert matched['label'] == [0, 1.5, 1.5, 1.5]
+    assert crossed['sign'] == crossed['label'] == [0]*4
+    # Each factor is 3/2 or 1/2. The sign is favoured 4, 3 and 2 times,
+    # the correct mark pair three times in each booking.
+    assert matched['sign_log'] == pytest.approx(np.log(1.5*1.25*1), abs=1e-6)
+    assert matched['label_log'] == pytest.approx(3*np.log(1.25), abs=1e-6)
+    for key in ('sign_log', 'label_log'):
+        assert crossed[key] == pytest.approx(3*np.log(.5), abs=1e-6)
+
+
 def test_panel_accounting():
     plan = (HERE/'PLAN.md').read_text(encoding='utf-8')
     data = json.loads((HERE/'findings.json').read_bytes())
     assert sha256(plan.encode()).hexdigest() == data['plan'] == study.PLAN
+    assert data['kernel'] == standalone.KERNEL
     assert data['receivers'] == [0, 160, 319]
     groups = list(GROUPS.values())
     for name, residues in [('selection', [0]), ('confirmation', [1, 2, 3]),
@@ -132,6 +170,7 @@ def test_panel_accounting():
                     assert len(res[k]) == 4 and all(0 <= v <= n for v in res[k])
     for name in ('initial', 'repeat'):
         group = data[name]
+        assert group['starts'] == len(panel.pins(repeat=name == 'repeat'))
         assert group['queries'] == 2*group['starts']
         assert group['agree'] == group['both_right']+group['both_wrong']
         assert sum(group['hits']) == group['queries']+group['both_right']-group['both_wrong']

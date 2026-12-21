@@ -78,6 +78,8 @@ and joint order. Crossing forecasts to the next eligible
 start gives 627 and 610 sign hits, 306 and 302 mark hits
 in the replication. All four crossed log scores are negative.
 
+## 2b · Emergent consensus universe
+
 ### Does the later panel carry more sign information?
 
 Give an early reader both exact means and every target panel
@@ -96,8 +98,6 @@ both directions. The first check gives lower advantages
 of −1.92 and 0.38 points. Keep those comparisons separate.
 These results do not establish an asymmetry. The two
 directions reuse the same settlements.
-
-## 2b · Emergent consensus universe
 
 ### Can they also match marks with disjoint inputs?
 
