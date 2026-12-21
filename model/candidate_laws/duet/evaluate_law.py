@@ -60,6 +60,7 @@ from .openwave import (
     paid_incoming,
     paid_launch,
     paid_relay,
+    paid_strict,
     pair_energy,
     paired_exits,
     phase,
@@ -172,6 +173,7 @@ def evaluate():
     pay_relay = paid_relay.verify(first_pay)
     pay_sign = paid_incoming.verify()["cases"][0]
     pay_late = paid_decay.verify()
+    strict_pay = paid_strict.verify()["rows"]
     quiet_pair = quiet_arms.verify()
     quiet_signal = quiet_echo.verify()
     quiet_tomography = quiet_rank.verify()
@@ -303,6 +305,16 @@ def evaluate():
                 "A first question at the terminal alone can reverse the sign."
             ),
             source="model/candidate_laws/duet/openwave/PAID_RELAY.md",
+        ),
+        "paid_strict": dict(
+            status="pass",
+            detail=(
+                "With one phase answer retained, the next specified reserve offer to 2 "
+                f"pays with probabilities {strict_pay['plus'][0]['payment']:.6f} and "
+                f"{strict_pay['minus'][0]['payment']:.6f}. "
+                "The split vanishes at fixed second tag or on erasing the first."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_STRICT.md",
         ),
         "paid_decay": dict(
             status="pass",

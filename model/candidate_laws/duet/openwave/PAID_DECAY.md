@@ -13,6 +13,10 @@ experiment. They also pay 1 more often by exactly the same amount
 in the limit. The local class of clock left at 1 explains both
 differences. The signed mean in each arm tends to zero.
 
+The [strict phase test](PAID_STRICT.md) uses this same bound
+on a different preparation. A [payment detector](PAID_STREAM.md)
+can recover the persistent clock types from one continuing history.
+
 [Calculation](paid_decay.py) · [Receipt](paid_decay.json) ·
 [Duet](../SPEC.md) · [Floor comparison](QUIET_DECAY.md).
 From the repository root run
