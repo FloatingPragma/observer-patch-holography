@@ -1,5 +1,15 @@
 # Duet particle and field tests
 
+**What changes when the same sign returns?** Across [two free visits](second_visit/README.md)
+the chance of ticking changes. The [phase step](second_visit/FILTERS.md)
+per tick agrees. On a fresh sample the next answer at 0 is more often
+ready after paying than after receiving. A different signal belongs
+to the [single travelling the other way](second_visit/ECHO.md).
+Fewer pairs of tags qualified for that comparison than predicted.
+On [25,929 returns](second_visit/BRACKET.md) the two homes count
+different numbers of questions. Selecting a return explains the
+observed excess of .801 questions at 0.
+
 **Can one clock predict three exits?** On a [free visit at 6](collective_modes/README.md)
 the two signs give different damped beats. Early conditional readings
 recover the exit probability and predict later readings at 16 and 0.
