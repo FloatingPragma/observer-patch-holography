@@ -8,6 +8,7 @@ def checks():
     from . import memory, one_tick, spending
     from . import admission, front, offset, through, transit
     from . import bill, bill_archive, relative
+    from . import concave, erasure, neutral
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -37,6 +38,9 @@ def checks():
     pair = calibrated["cases"][0]["clock"]
     archive = bill_archive.verify()
     double, vacancy = relative.verify()
+    growth = neutral.verify([double, vacancy])
+    clear = erasure.verify()
+    radial = concave.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -72,6 +76,18 @@ def checks():
         )
 
     return {
+        "neutral_power": checked(
+            "NEUTRAL",
+            f"Five neutral readings give power {growth['exponent']:.6f} in a power family. A third lap gives {growth['third'][1]:.6f} against {growth['rival']:.6f} for a rival that agrees on the first two.",
+        ),
+        "unit_erasure": checked(
+            "NULL",
+            f"After a neutral correction the two bias readings agree at positive credit. The move and hold ratio saturates the unit bound for both probes. The upper limits on residual work in conditional draws are {clear['resolution'][0]['upper']:.3f} and {clear['resolution'][1]['upper']:.3f}.",
+        ),
+        "concave_range": checked(
+            "CONCAVE",
+            f"All increasing concave scores of neutral first arrival fail a common inverse-range strength for the {len(radial['work'])} work contrasts. A transform of the mean fitted to the field passes.",
+        ),
         "relative_mixture": checked(
             "RELATIVE",
             f"The two absolute receiver products agree across one and two laps. Equal effective half and three-half responses match both directional ratios but give a product ratio of {double['mixture']['alternative']:.7f} instead of one.",

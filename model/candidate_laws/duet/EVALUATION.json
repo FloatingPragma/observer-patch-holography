@@ -1663,6 +1663,27 @@
    "status": "pass",
    "detail": "Reversing the writer at 14 preserves all three first movement probabilities at 5. A single circuit gives the predicted ratio 1.284025. Accepted holds on the second question match the onward contrast.",
    "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+  },
+  "neutral_power": {
+   "title": "Measure the seam price exponent",
+   "why": "Can five local clock rates select a power and predict a third correction cycle?",
+   "status": "pass",
+   "detail": "Five neutral readings give power 2.000000 in a power family. A third lap gives 0.109550 against 0.080149 for a rival that agrees on the first two.",
+   "source": "model/candidate_laws/duet/openwave/radar/NEUTRAL.md"
+  },
+  "unit_erasure": {
+   "title": "Calibrate an intact charge by erasure",
+   "why": "Can an arbitrary mixture counterfeit a unit when the edge cost only increases with magnitude?",
+   "status": "pass",
+   "detail": "After a neutral correction the two bias readings agree at positive credit. The move and hold ratio saturates the unit bound for both probes. The upper limits on residual work in conditional draws are 0.206 and 0.174.",
+   "source": "model/candidate_laws/duet/openwave/radar/NULL.md"
+  },
+  "concave_range": {
+   "title": "Neutral arrival clocks and inverse range",
+   "why": "Could a different concave average of the same first arrivals give a constant strength?",
+   "status": "pass",
+   "detail": "All increasing concave scores of neutral first arrival fail a common inverse-range strength for the 4 work contrasts. A transform of the mean fitted to the field passes.",
+   "source": "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
   }
  },
  "requirements": [
@@ -2073,16 +2094,18 @@
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
       "model/candidate_laws/duet/openwave/radar/BILL.md",
       "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md",
-      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
+      "model/candidate_laws/duet/openwave/radar/NULL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights. The price rule is supplied and electric identity remains open.",
+     "note": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights. A positive comparison after erasure fixes one unit per writer. Both signs clear a whole writing for any strictly increasing magnitude cost on the funded axial test. The price rule is supplied and electric identity remains open.",
      "row_review": {
-      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights.",
+      "reading": "Even allowing real transfers, the endpoint bills exclude exact halves after any finite history from whole openings. A rim tested by intact unit probes reads whole transfers. Eighth-unit payments admit a split. On blank openings with at most two pairs, twelve late sums uniquely identify every one-pair placement. Fifteen return probabilities distinguish a fixed half signal from a mixture giving the same apparent work. Two neutral payments give probe responses +1 and −1 without supplying the price slope. Absolute receiver rates distinguish fixed responses from mixtures with common weights. A positive comparison after erasure fixes one unit per writer. Both signs clear a whole writing for any strictly increasing magnitude cost on the funded axial test.",
       "limit": "The price rule is supplied and electric identity remains open.",
-      "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/NULL.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2134,7 +2157,8 @@
       "model/candidate_laws/duet/openwave/radar/SPENDING.md",
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "model/candidate_laws/duet/openwave/radar/ADMISSION.md",
-      "model/candidate_laws/duet/openwave/radar/BILL.md"
+      "model/candidate_laws/duet/openwave/radar/BILL.md",
+      "model/candidate_laws/duet/openwave/radar/NEUTRAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -2490,7 +2514,8 @@
       "model/candidate_laws/duet/openwave/flight/LOCAL.md",
       "model/candidate_laws/duet/openwave/flight/DECODE.md",
       "model/candidate_laws/duet/openwave/flight/RACE.md",
-      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/NULL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -2865,16 +2890,19 @@
       "model/candidate_laws/duet/openwave/radar/ADMISSION.md",
       "model/candidate_laws/duet/openwave/radar/BILL.md",
       "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md",
-      "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+      "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
+      "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
+      "model/candidate_laws/duet/openwave/radar/NULL.md",
+      "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift. A test sign distinguishes 180 pairs of histories with matched passive readings. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
+     "note": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift. All increasing concave scores of one-spare arrival fail a constant inverse-range strength on four independently computed work contrasts. A test sign distinguishes 180 pairs of histories with matched passive readings. A common inverse distance law fails on the tested homogeneous 3D charts. Physical range and independent strength remain open.",
      "row_review": {
-      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift.",
+      "reading": "Thirty unordered visit lists at 5 force the map under a three-neighbour bound. With unit conductance it predicts all 30 mean signed bills on six antipodal routes. One writing on 0–1 gives 1 against 19/30. Neutral arrival clocks predict eight more work values after subtracting circulation. A returning probe measures 0, 1 and 4 units of stored edge work without reading prices. Two contacts from 0 predict the last contact at 13 on 128 settled pairs. The next replies after a move and a hold identify a common odd bill. Five contacts predict a neutral payout of three or zero at equal stored energy. Reversing a writer changes two-move probabilities at identical first movement rates. Accepted holds reproduce the shift. All increasing concave scores of one-spare arrival fail a constant inverse-range strength on four independently computed work contrasts.",
       "limit": "Physical range and independent strength remain open. A common inverse distance law fails on the tested homogeneous 3D charts.",
-      "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/CONCAVE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2913,7 +2941,8 @@
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
-      "model/candidate_laws/duet/openwave/radar/FRONT.md"
+      "model/candidate_laws/duet/openwave/radar/FRONT.md",
+      "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2970,16 +2999,17 @@
       "model/candidate_laws/duet/openwave/calorimeter/CHART.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L128"
      ],
-     "note": "Two approaches at equal contact range exchange their work readings when the source changes route. A running coupling requires independent scales, strength and onset.",
+     "note": "Two approaches at equal contact range exchange their work readings when the source changes route. Across four intervals the apparent inverse-range strength grows even with a fixed interaction for a family of first-arrival clocks. A running coupling requires independent scales, strength and onset.",
      "row_review": {
-      "reading": "Two approaches at equal contact range exchange their work readings when the source changes route.",
+      "reading": "Two approaches at equal contact range exchange their work readings when the source changes route. Across four intervals the apparent inverse-range strength grows even with a fixed interaction for a family of first-arrival clocks.",
       "limit": "A running coupling requires independent scales, strength and onset.",
-      "source": "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/CONCAVE.md",
       "expected_mark": "🚧",
       "assessed": true
      }

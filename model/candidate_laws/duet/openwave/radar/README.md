@@ -1,5 +1,11 @@
 # What can a sender learn from a return?
 
+**One probe [clears a whole writing](NULL.md) on the axial
+contact.** Strict increase of work with magnitude suffices.
+With a [power law](NEUTRAL.md) five neutral readings determine
+the exponent. At larger separations a [family of arrival
+clocks](CONCAVE.md) fails to give a common inverse-range strength.
+
 **[Two neutral repairs calibrate a moving sign](RELATIVE.md).**
 Release it from 5 with the same launch prices and hands. Reversing
 a distant writer leaves the first transfer probability unchanged.
@@ -127,7 +133,11 @@ python -B -m model.candidate_laws.duet.openwave.radar.offset
 python -B -m model.candidate_laws.duet.openwave.radar.bill
 python -B -m model.candidate_laws.duet.openwave.radar.bill_archive
 python -B -m model.candidate_laws.duet.openwave.radar.relative
+python -B -m model.candidate_laws.duet.openwave.radar.neutral
+python -B -m model.candidate_laws.duet.openwave.radar.erasure
+python -B -m model.candidate_laws.duet.openwave.radar.concave
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Erasure.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Relative.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Bill.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Transit.lean

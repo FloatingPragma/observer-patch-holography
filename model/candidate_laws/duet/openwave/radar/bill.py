@@ -114,13 +114,16 @@ def sharp(graph, beta, eta):
     ) / beta
 
 
-def sources(graph, orientation, sign, laps=(2, 2)):
+def sources(graph, orientation, sign, laps=(2, 2), *, extra4=0, partner=False):
     loads = np.ones(20, int)
     loads[[4, 14]] += orientation
     loads[[7, 13]] -= orientation
     loads[11] += sign
+    if partner:
+        loads[9] -= sign
     sim = law.ExponentialRepair(loads, *graph)
     sim.reserve2[11] = 23
+    sim.reserve2[4] += extra4
     sim.energy2 = sim.total()
     sim.check()
     sim.hands[:] = np.eye(5)[4]
@@ -135,7 +138,8 @@ def sources(graph, orientation, sign, laps=(2, 2)):
         op = event(sim, sorted((path[0], other)), 0)
         rec, _ = sim.compare(op, Branch([0, 0, 0, 0, 4, 4]))
         assert rec["outcome"] == "strict"
-    assert np.count_nonzero(sim.load - 1) == 1 and sim.load[11] == 1 + sign
+    assert np.count_nonzero(sim.load - 1) == 1 + int(partner)
+    assert sim.load[11] == 1 + sign and sim.load[9] == 1 - int(partner) * sign
     assert min(abs(sim.hands[i, 4]) for i in range(20) if i != 11) > 1 - 1e-13
     return sim
 
