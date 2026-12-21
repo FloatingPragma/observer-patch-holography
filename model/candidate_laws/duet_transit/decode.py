@@ -33,11 +33,11 @@ def interval(k, n, comparisons):
     return (outer(0.0), outer(1.0))
 
 
-def weight(blank, holder, travelling, visits):
+def weight(blank, holder, travelling, visits, comparisons=39):
     """Prices from stationary surveys. One travelling amount per twenty-home round."""
     guesses = [blank / (19 * visits), holder / visits, travelling / (20 * visits)]
     bounds = [
-        interval(k, n * visits, 39)
+        interval(k, n * visits, comparisons)
         for k, n in zip((blank, holder, travelling), (19, 1, 20), strict=True)
     ]
     if bounds[0][0] <= bounds[1][1]:

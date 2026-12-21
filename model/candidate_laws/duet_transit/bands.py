@@ -179,6 +179,15 @@ def payment():
     )
 
 
+def payment_echo(graph, calibration):
+    """Forecast each echo from the visits and earlier payments, without survey answers."""
+    for split in (0, 4, 8):
+        for t in TIMES:
+            q = decode.arm(graph, split, t)[0]
+            for m, g in zip((24, 192), calibration["coherence"], strict=True):
+                yield split, t, m, float(g + (1 - g) * (q @ q))
+
+
 def report():
     digest, groups = marks()
     graph = tuple(map(tuple, walk.report()["neighbours"]))
