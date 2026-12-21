@@ -17,7 +17,8 @@ give a different prediction. The final law remains open.
 [Predicting a missing face](OUTSIDE.md) ·
 [Testing the prediction after a strict repair](FACE.md) ·
 [Work measured by a signed probe](JUNCTION.md) ·
-[Which way the halves meet](RIM.md)
+[Which way the halves meet](RIM.md) ·
+[What the second signature reveals](SIGNATURES.md)
 
 ## What survives a change of instrument?
 
