@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 import numpy as np
 
+from ..reading_check import check_readings
 from . import local, extension, run, reach, test_phase as phase, test_joint
 
 
@@ -43,8 +44,9 @@ def test_local_choices():
 
 def test_information_and_sign():
     result = extension.report()
-    assert (
-        json.dumps(result, indent=1) + "\n" == (run.HERE / "extension.json").read_text()
+    check_readings(
+        json.loads(json.dumps(result, allow_nan=False)),
+        json.loads((run.HERE / "extension.json").read_bytes()),
     )
     assert result["cases"][1]["positive"] is None
     for i, k in enumerate((0, 4)):
@@ -123,7 +125,10 @@ def test_phase_slope_and_family_control():
     from . import variation
 
     r = variation.report()
-    assert json.dumps(r, indent=1) + "\n" == (run.HERE / "variation.json").read_text()
+    check_readings(
+        json.loads(json.dumps(r, allow_nan=False)),
+        json.loads((run.HERE / "variation.json").read_bytes()),
+    )
     k0, k1, k2 = r["positives"]
     assert [k0, k1, k2] == [10, 3, 23]
 
