@@ -33,6 +33,21 @@ ground receiver's signal. Local readiness decisions and signed
 turns explain the observations. Transverse propagation and a
 calibrated speed remain open.
 
+**Can phase direct spendable energy?** With one spare half,
+[two launches](PAID_LAUNCH.md) match the mean question and tick
+counts but favour opposite recipients. Either [full count
+distribution](PAID_CLOCKS.md) predicts the recipient frequencies.
+[Two relays](PAID_RELAY.md) pass the same half on to 7 or 15.
+[Late payments](PAID_DECAY.md) lose the launch contrast at fixed
+clock types. After cancellation a lasting change in traffic is
+balanced by equal payments in reverse.
+
+A [double or vacancy arriving from 1](PAID_INCOMING.md) can bring
+the phase to 0. Even with the same sequence of ticks, the payment
+direction depends on phase. Keep the earlier contacts and replies
+as well, and the conditional direction at first exit no longer
+depends on the launch. Local readiness explains this comparison.
+
 **What makes a whole unit?** Keeping the endpoint prices while
 allowing [real transfers](REAL_TRANSFER.md) still forbids two
 exact halves. The same gates resolve a split on a finer price grid.

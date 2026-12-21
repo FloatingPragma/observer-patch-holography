@@ -55,6 +55,11 @@ from .openwave import (
     moving_dial,
     outgoing,
     outside_tick,
+    paid_clocks,
+    paid_decay,
+    paid_incoming,
+    paid_launch,
+    paid_relay,
     pair_energy,
     paired_exits,
     phase,
@@ -162,6 +167,11 @@ def evaluate():
     outside = rim_phase.verify()["rows"]
     payments = return_reference.verify()["rows"]
     quiet_ticks = second_question.verify()["panels"]
+    first_pay = paid_launch.verify()
+    pay_clock = paid_clocks.verify()
+    pay_relay = paid_relay.verify(first_pay)
+    pay_sign = paid_incoming.verify()["cases"][0]
+    pay_late = paid_decay.verify()
     quiet_pair = quiet_arms.verify()
     quiet_signal = quiet_echo.verify()
     quiet_tomography = quiet_rank.verify()
@@ -256,6 +266,53 @@ def evaluate():
                 "three like signs. The axial and distant controls give zero."
             ),
             source="model/candidate_laws/duet/openwave/SECOND_QUESTION.md",
+        ),
+        "paid_launch": dict(
+            status="pass",
+            detail=(
+                "At equal mean questions and ticks the difference in first payments "
+                f"to 6 versus 4 changes by {first_pay['change']:.6g}. The signed "
+                f"next ready score has gain {first_pay['gain']:.6f}. Waits reverse the sign."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_LAUNCH.md",
+        ),
+        "paid_incoming": dict(
+            status="pass",
+            detail=(
+                "A double arriving from 1 changes which like sign receives a payment. "
+                f"The short contrast {pay_sign['short_split']:.5g} becomes "
+                f"{pay_sign['split']:.5g} when all first exits count. "
+                "The edge debit and the sending detector answers agree."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_INCOMING.md",
+        ),
+        "paid_clocks": dict(
+            status="pass",
+            detail=(
+                f"{len(pay_clock['discounts'])} averages from either source clock predict "
+                "all three recipient probabilities. A stochastic rule on the question "
+                "count reproduces the marginals and fails the joint comparison."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_CLOCKS.md",
+        ),
+        "paid_relay": dict(
+            status="pass",
+            detail=(
+                "On a relay's first ready tick, 15 versus 7 reproduces the payment "
+                f"contrast at 6 versus 4 with gain {pay_relay['gain']:.7g}. "
+                "A first question at the terminal alone can reverse the sign."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_RELAY.md",
+        ),
+        "paid_decay": dict(
+            status="pass",
+            detail=(
+                "A moving half loses fresh contrast at fixed clock types. "
+                "After cancellation the arm difference in late payments to each listener "
+                f"approaches {pay_late['two_halves']['cancellation']['ticks']['contrast']:.5g} "
+                "per matched tick and is balanced by equal reverse traffic."
+            ),
+            source="model/candidate_laws/duet/openwave/PAID_DECAY.md",
         ),
         "quiet_arms": dict(
             status="pass",

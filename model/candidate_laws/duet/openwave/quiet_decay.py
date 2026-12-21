@@ -1,5 +1,6 @@
 """Uniform loss of launch information on the question and ready clocks at the floor."""
 
+from copy import deepcopy
 from fractions import Fraction
 from itertools import product
 import json
@@ -92,14 +93,18 @@ def native_gram(branches, weights, mark):
     return np.linalg.eigvalsh(matrix)
 
 
-def native_gaps(sim):
+def native_gaps(sim, *, extra=(0, 0), bounds=GAPS):
     """Cross-check the canonical proof using native branches and no canonical frame."""
     weights = np.exp(-law.BETA * np.array([0, 1, 1]))
     gaps = {}
     for peer in (6, 4, 1):
+        trial = deepcopy(sim)
+        trial.reserve2[[0, peer]] = law.MINIMUM2 + np.asarray(extra)
+        trial.energy2 = trial.total()
+        trial.check()
         tt, td = [], []
         for bit in (0, 1):
-            branches, row = pair_branches(sim, event(sim, (0, peer), bit))
+            branches, row = pair_branches(trial, event(trial, (0, peer), bit))
             assert row["outcome"] == "quiet"
             for key, k in branches.items():
                 assert len(key) == 2
@@ -107,7 +112,7 @@ def native_gaps(sim):
                 tt.append((key, t[:3, :3, :3, :3].reshape(9, 9)))
                 # D starts in e3. Trace its unrecorded outgoing coordinate.
                 td.extend((key, t[:3, j, :3, 3]) for j in (3, 4))
-        for name in GAPS:
+        for name in bounds:
             two = name.startswith("TT")
             mark = None if name.endswith("question") else int(name.startswith("DT"))
             vals = native_gram(
@@ -118,16 +123,16 @@ def native_gaps(sim):
             if peer == 1:  # axial control admits extra zero modes
                 check(vals[dim], 0)
             else:
-                assert vals[dim] > float(GAPS[name])
+                assert vals[dim] > float(bounds[name])
                 check(vals[dim], gaps.setdefault(name, float(vals[dim])))
     return gaps
 
 
-def port_blocks(iv):
+def port_blocks(iv, extra=0):
     """Canonical nonaxial turn. Row and column separately preserve the residual line."""
     beta = iv.mpf(1) / 16
     z = [iv.mpf(1), iv.exp(-beta), iv.exp(-beta)]
-    phase = [3 * beta, 2 * beta, 2 * beta]
+    phase = [(level + iv.mpf(extra) / 2) * beta for level in (3, 2, 2)]
     p = [iv.exp(-t) for t in phase]
     r = [iv.mpc(iv.cos(t), iv.sin(t)) * iv.sqrt(q) for t, q in zip(phase, p, strict=True)]
     w = [iv.mpc(iv.sqrt(1 - q)) for q in p]
@@ -153,14 +158,16 @@ def port_blocks(iv):
     return parts, entries, p
 
 
-def certificate(iv, name, parts, entries, p):
-    """Positive pivots of the interval Schur complements of D + projection - g I."""
+def certificate(iv, name, parts, entries, p, *, peer=None, d_extra=0, bounds=GAPS):
+    """Positive pivots of the interval Schur complements of L + projection - g I."""
 
     def conj(z):
         return iv.mpc(z.real, -z.imag)
 
-    d = iv.exp(((3 + iv.sqrt(5)) / 2 - 3) / 16)
-    g = iv.mpf(GAPS[name])
+    if peer is None:
+        peer = entries
+    d = iv.exp(((3 + iv.sqrt(5)) / 2 - 3 - iv.mpf(d_extra) / 2) / 16)
+    g = iv.mpf(bounds[name])
     question = name.endswith("question")
     two = name.startswith("TT")
     count = pivots = 0
@@ -175,7 +182,7 @@ def certificate(iv, name, parts, entries, p):
             for j, y in enumerate(ids):
                 w, r, u, v, q = entries[x[0], y[0]]
                 if two:
-                    a, b, s, t, z = entries[x[1], y[1]]
+                    a, b, s, t, z = peer[x[1], y[1]]
                     f, h = w * (a + b), r * a + (u * t + v * s) / 2
                     q = q * z
                 elif name == "DT_tick":
@@ -197,7 +204,7 @@ def certificate(iv, name, parts, entries, p):
             pivots += 1
         count += 1
     assert pivots == (81 if two else 9)
-    return dict(gap=float(GAPS[name]), blocks=count, pivots=pivots, smallest_pivot=minimum)
+    return dict(gap=float(bounds[name]), blocks=count, pivots=pivots, smallest_pivot=minimum)
 
 
 def uniform_bounds(iv):
