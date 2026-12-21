@@ -12,8 +12,9 @@ The marks belong to separate clocks.
 
 This is **Unison Anvil transverse** with the Spindle hand,
 steering on, Level 2 seed 132193. The
-[receipts](results.json) give the SHA-256 of each run
-manifest and one such example per setting. The final law
+[receipts](results.json) give counts per booking, the
+SHA-256 of each run manifest and one such example per
+transverse setting. The final law
 remains open. Spindle remains the reference law and Loom
 its control.
 

@@ -16,6 +16,25 @@ from ..corner import fit
 from . import audit, law, metric, rank, read, scale
 
 
+def test_missing_or_duplicated_turn_invalidates_a_booking():
+    events = [{"source": [87, 1073]}, {"source": [81, 1109]}]
+    counts = dict(
+        sources=4, resolved=2, no_pair=1, work_conflict=1, clock=1, no_clock=1
+    )
+    item = dict(
+        primary=dict(events=[], counts={}),
+        scale=dict(events=events, counts=counts),
+    )
+    assert audit.booking(item)["failed"] == 1
+    counts["no_pair"] = 0
+    with pytest.raises(ArithmeticError, match="source count"):
+        audit.booking(item)
+    counts["no_pair"] = 1
+    events[1] = events[0]
+    with pytest.raises(ArithmeticError, match="duplicate turn"):
+        audit.booking(item)
+
+
 def test_exchange_conservation_swap_and_inverse():
     rng = np.random.default_rng(1284)
     for k, l in product(range(3), repeat=2):

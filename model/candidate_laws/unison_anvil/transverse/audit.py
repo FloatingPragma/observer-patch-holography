@@ -40,11 +40,53 @@ def witness(readings, m2):
     return max(0, left) < right
 
 
+def booking(item):
+    """Keep the unresolved turns and check the counts before pooling settings."""
+    data = item["scale"]
+    c = Counter(data["counts"])
+    events = data["events"]
+    require(len(events) == c["resolved"], "scale reports")
+    require(len({tuple(e["source"]) for e in events}) == len(events), "duplicate turn")
+    failures = (
+        "work_conflict",
+        "work_sign",
+        "small_work",
+        "ambiguous",
+        "inconsistent",
+        "weak",
+        "wide",
+    )
+    lost = sum(c[k] for k in failures)
+    require(c["sources"] == c["resolved"] + c["no_pair"] + lost, "source count")
+    require(
+        c["resolved"] == c["clock"] + c["clock_miss"] + c["no_clock"],
+        "clock count",
+    )
+    forward = item["primary"]
+    f = Counter(forward["counts"])
+    require(f["issued"] == len(forward["events"]), "forward count")
+    return dict(
+        turns=f["turn"],
+        quiet=f["quiet"],
+        forecasts=f["issued"],
+        discriminating=f["distinct"],
+        transverse=f["distinct_h"],
+        axial=f["distinct_axial"],
+        sources=c["sources"],
+        no_pair=c["no_pair"],
+        failed=lost,
+        resolved=c["resolved"],
+        clock=c["clock"],
+        later=c["later"],
+    )
+
+
 def audit(data):
     cases = dict(data["cases"])
     totals = defaultdict(Counter)
     stamps = {}
     examples = {}
+    bookings = {}
     for level, seed in BOOK:
         for law in ("cross", "axial"):
             for name in ("spindle", "loom"):
@@ -62,7 +104,7 @@ def audit(data):
                     total = totals[group]
                     res = item["scale"]
                     c = res["counts"]
-                    require(c.get("resolved", 0) == len(res["events"]), "scale reports")
+                    bookings[k] = booking(item)
                     total.update(c)
                     total.update(
                         {"pairs_" + key: n for key, n in res["every_pair"].items()}
@@ -96,6 +138,7 @@ def audit(data):
         training=data["training"],
         transfer_manifest=data["transfer_manifest"],
         manifests=stamps,
+        bookings=bookings,
         groups=dict(totals),
         examples=examples,
     )
