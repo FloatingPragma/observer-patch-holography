@@ -6,11 +6,14 @@ import json
 from math import fsum, tan
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.chime import memory
 from model.candidate_laws.unison import versions
 from model.candidate_laws.unison_thread import law
 from model.candidate_laws.unison_thread.seat_stress import cross_run as source
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 STEPS = (0.0, 0.25, -0.25, 1 / 32, -1 / 32, 1 / 256, -1 / 256)
 CONTACT = {104, 105, 107, 242}

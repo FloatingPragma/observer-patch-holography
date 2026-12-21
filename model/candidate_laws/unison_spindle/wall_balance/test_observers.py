@@ -18,6 +18,8 @@ from . import (
     stations,
 )
 
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
+
 
 def stored(name):
     return json.loads((power.HERE / (name + ".json")).read_bytes())

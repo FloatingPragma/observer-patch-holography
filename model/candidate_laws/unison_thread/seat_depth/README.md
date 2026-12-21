@@ -123,10 +123,15 @@ for gravity, particle transport or a third measured distance.
 
 ## Reproduce from the repository root
 
-Use NumPy 2.3.5 and matching numerical libraries for bitwise replay.
-The tests regenerate all late histories, compare seals and archives,
-audit random draws including the release, and recover the probes and
-trigonometric predictions independently from recorded openings.
+The replay runs Unison Thread. The final law remains open.
+Use NumPy 2.3.5 and matching field arithmetic for bitwise replay.
+The numerical eigensolver can change the last bits of the imposed
+opening. Replay checks each first offer against the seeded design
+to $10^{-13}$ in absolute units. It recovers the draws that give those
+exact offers after multiplication by $\sqrt{6}$. The tests also check
+the drive against an independent spectral projection. The replay
+regenerates every later offer, detector reading and seal and compares
+the full history digest and both receipts exactly.
 
 ```sh
 d=model/candidate_laws/unison_thread/seat_depth

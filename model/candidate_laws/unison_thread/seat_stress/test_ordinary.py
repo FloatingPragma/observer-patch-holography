@@ -4,6 +4,7 @@ import json
 from math import log, sqrt
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.chime import ports, sphere
 from model.candidate_laws.unison import versions
@@ -11,6 +12,8 @@ from model.candidate_laws.unison_loom import connection
 from model.candidate_laws.unison_weave.law import setup
 from model.candidate_laws.unison_thread import law, window
 from model.candidate_laws.unison_thread.seat_stress import forecast, settle
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def from_prefix(geometry, opening, writes):

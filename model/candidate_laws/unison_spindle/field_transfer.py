@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
-from ..chime import ports, sphere
+from ..chime import sphere
 from ..unison_loom import connection, facets, quantum_surface as quantum, relativity as kg
 from . import centred_order as order, growing_view as view
 from .clock import HERE, LOW
@@ -25,10 +25,9 @@ def prepare(info, first_difference):
     code = codes[mesh.pair[:,0], :, mesh.slot[:,0]].T
     current = code//3 % 3-code//27
     z = np.sqrt(kg.S)*first_difference/2
-    a = np.expm1(1j*z)[:,None,None]
     # Same floating point operations as the generator, initialized solely from
     # the public contrast. The independent reader checks the short window.
-    link = np.eye(5)+a*ports.P[mesh.port]+a.conj()*ports.Q[mesh.port]
+    link = connection.turns(mesh.port, first_difference)
     electric = np.zeros_like(link)
     phase = z.copy()
     polarization, check = [], []

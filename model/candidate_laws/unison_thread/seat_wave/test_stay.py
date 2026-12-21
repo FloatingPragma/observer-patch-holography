@@ -3,12 +3,15 @@
 from hashlib import sha256
 import json
 import numpy as np
+import pytest
 from scipy.special import ndtr
 
 from ..reading_check import check_readings
 from . import coarse
 from . import launch as l
 from . import launch_check, settle as s, stay as h
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_scores_and_integrals():
