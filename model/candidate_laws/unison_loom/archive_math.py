@@ -57,10 +57,38 @@ class Operations:
             pipe.write(arg)
         pipe.flush()
 
-    def matrices(self, count):
-        block = self.process.stdout.read(400 * count)
-        if len(block) != 400 * count:
+    def receive(self, size):
+        block = self.process.stdout.read(size)
+        if len(block) != size:
             raise EOFError("short reply from Collider arithmetic")
+        return block
+
+    def normal(self, before, native, after):
+        """Check an independent replay of the exact PCG64 stream, including its end."""
+        self.send(
+            b"N",
+            native.size,
+            before["state"].to_bytes(16, "little"),
+            before["inc"].to_bytes(16, "little"),
+        )
+        raw = self.receive(8 * native.size)
+        end = int.from_bytes(self.receive(16), "little")
+        if end != after["state"] or before["inc"] != after["inc"]:
+            raise ArithmeticError("different PCG64 stream")
+        replay = np.frombuffer(raw, "<f8").reshape(native.shape)
+        # Only the tail's log1p can change the value of an accepted draw.
+        changed = native != replay
+        x = native[changed]
+        if x.size and not np.all(
+            np.isfinite(x)
+            & (np.abs(x) >= 3.654152885361009)
+            & (np.abs(x - replay[changed]) <= 2 * np.spacing(np.abs(x)))
+        ):
+            raise ArithmeticError("normal draw beyond tail rounding")
+        return replay.copy()
+
+    def matrices(self, count):
+        block = self.receive(400 * count)
         return np.frombuffer(block, "<c16").reshape(count, 5, 5).copy()
 
     def turns(self, port, delta):
