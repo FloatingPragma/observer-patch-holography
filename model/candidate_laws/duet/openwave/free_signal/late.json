@@ -1,0 +1,9305 @@
+{
+  "seed": 202612220317,
+  "total": 24,
+  "delivery_rounds": 5,
+  "controls": {
+    "6": {
+      "correct": 24,
+      "unsigned_correct": 24,
+      "same_sign_correct": 19
+    },
+    "15": {
+      "correct": 24,
+      "unsigned_correct": 24,
+      "same_sign_correct": 17
+    }
+  },
+  "runs": [
+    {
+      "n": 0,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            6,
+            6
+          ],
+          "6": [
+            7,
+            7
+          ],
+          "11": [
+            6,
+            6
+          ],
+          "15": [
+            10,
+            10
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 1,
+          "insufficient_reserve": 3,
+          "odd": 1,
+          "quiet": 16,
+          "stable": 11,
+          "strict": 2,
+          "transferred": 2,
+          "waiting": 2
+        },
+        "question_records": 112,
+        "ready_records": 110,
+        "load_bills": {
+          "1": 2
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              6
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                11
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              7
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              1,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              15
+            ],
+            "face": 5,
+            "question": 13,
+            "tick": 13,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              17
+            ],
+            "face": 0,
+            "question": 15,
+            "tick": 15,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              11
+            ],
+            "face": 11,
+            "question": 11,
+            "tick": 10,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              15
+            ],
+            "face": 5,
+            "question": 13,
+            "tick": 12,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              18
+            ],
+            "face": 4,
+            "question": 10,
+            "tick": 10,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              10,
+              30
+            ],
+            "face": 3,
+            "question": 33,
+            "tick": 31,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              13
+            ],
+            "face": 9,
+            "question": 17,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              6,
+              18
+            ],
+            "face": 4,
+            "question": 18,
+            "tick": 18,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 1,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            6962,
+            6255
+          ],
+          "6": [
+            6950,
+            6513
+          ],
+          "11": [
+            6962,
+            6296
+          ],
+          "15": [
+            6970,
+            6319
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 2693,
+          "insufficient_reserve": 4425,
+          "odd": 1258,
+          "quiet": 22290,
+          "released": 1,
+          "stable": 8412,
+          "strict": 2,
+          "transferred": 1510,
+          "waiting": 9747
+        },
+        "question_records": 138455,
+        "ready_records": 127755,
+        "load_bills": {
+          "-1": 323,
+          "1": 329
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              2000
+            ],
+            "face": 0,
+            "payee": 2,
+            "credit": 1
+          },
+          {
+            "event": [
+              6,
+              6
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              6950
+            ],
+            "strict": [
+              6,
+              16
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            11,
+            16,
+            1
+          ],
+          [
+            10,
+            11,
+            1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            6,
+            16,
+            -1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              6883
+            ],
+            "face": 0,
+            "question": 6963,
+            "tick": 6256,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              6893
+            ],
+            "face": 5,
+            "question": 6974,
+            "tick": 6267,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              6884
+            ],
+            "face": 11,
+            "question": 6953,
+            "tick": 6516,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              0,
+              6893
+            ],
+            "face": 5,
+            "question": 6961,
+            "tick": 6524,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              6954
+            ],
+            "face": 4,
+            "question": 6964,
+            "tick": 6298,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              10,
+              7040
+            ],
+            "face": 3,
+            "question": 6971,
+            "tick": 6305,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              6954
+            ],
+            "face": 4,
+            "question": 6972,
+            "tick": 6321,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              5,
+              6976
+            ],
+            "face": 9,
+            "question": 6979,
+            "tick": 6328,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 0
+          }
+        ]
+      },
+      "products": {
+        "6": 4,
+        "15": 0
+      }
+    },
+    {
+      "n": 2,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            104,
+            100
+          ],
+          "6": [
+            98,
+            94
+          ],
+          "11": [
+            96,
+            94
+          ],
+          "15": [
+            102,
+            95
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 66,
+          "insufficient_reserve": 53,
+          "odd": 29,
+          "quiet": 378,
+          "stable": 161,
+          "strict": 2,
+          "transferred": 8,
+          "waiting": 82
+        },
+        "question_records": 2149,
+        "ready_records": 2058,
+        "load_bills": {
+          "-1": 7,
+          "1": 12
+        },
+        "events": [
+          {
+            "event": [
+              6,
+              9
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              92
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                10
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                11,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            5,
+            15,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              120
+            ],
+            "face": 0,
+            "question": 106,
+            "tick": 102,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              133
+            ],
+            "face": 5,
+            "question": 122,
+            "tick": 118,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              115
+            ],
+            "face": 11,
+            "question": 99,
+            "tick": 95,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              133
+            ],
+            "face": 5,
+            "question": 111,
+            "tick": 107,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              93
+            ],
+            "face": 3,
+            "question": 97,
+            "tick": 95,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              103
+            ],
+            "face": 4,
+            "question": 98,
+            "tick": 96,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              103
+            ],
+            "face": 4,
+            "question": 103,
+            "tick": 96,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              5,
+              113
+            ],
+            "face": 9,
+            "question": 108,
+            "tick": 100,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 3,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            14,
+            13
+          ],
+          "6": [
+            12,
+            11
+          ],
+          "11": [
+            11,
+            11
+          ],
+          "15": [
+            11,
+            11
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 3,
+          "insufficient_reserve": 3,
+          "odd": 3,
+          "quiet": 37,
+          "stable": 23,
+          "strict": 2,
+          "transferred": 2,
+          "waiting": 4
+        },
+        "question_records": 226,
+        "ready_records": 222,
+        "load_bills": {
+          "-1": 1,
+          "1": 3
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              1
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                11
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              12
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              12
+            ],
+            "face": 5,
+            "question": 18,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              16
+            ],
+            "face": 0,
+            "question": 23,
+            "tick": 22,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              12
+            ],
+            "face": 5,
+            "question": 14,
+            "tick": 13,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              14
+            ],
+            "face": 11,
+            "question": 17,
+            "tick": 15,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              15
+            ],
+            "face": 3,
+            "question": 17,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              16
+            ],
+            "face": 4,
+            "question": 24,
+            "tick": 23,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              18
+            ],
+            "face": 9,
+            "question": 12,
+            "tick": 12,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              6,
+              16
+            ],
+            "face": 4,
+            "question": 19,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 4,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            0,
+            0
+          ],
+          "6": [
+            2,
+            2
+          ],
+          "11": [
+            1,
+            1
+          ],
+          "15": [
+            2,
+            1
+          ]
+        },
+        "outcomes": {
+          "quiet": 5,
+          "strict": 2,
+          "waiting": 1
+        },
+        "question_records": 19,
+        "ready_records": 18,
+        "load_bills": {
+          "1": 2
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              1
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                11
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              1
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              3,
+              0
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              3
+            ],
+            "face": 5,
+            "question": 1,
+            "tick": 1,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              6
+            ],
+            "face": 0,
+            "question": 5,
+            "tick": 5,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              3
+            ],
+            "face": 5,
+            "question": 4,
+            "tick": 4,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              4
+            ],
+            "face": 11,
+            "question": 5,
+            "tick": 5,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              8
+            ],
+            "face": 3,
+            "question": 5,
+            "tick": 5,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              20
+            ],
+            "face": 4,
+            "question": 22,
+            "tick": 22,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              1
+            ],
+            "face": 9,
+            "question": 3,
+            "tick": 1,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              6,
+              20
+            ],
+            "face": 4,
+            "question": 14,
+            "tick": 10,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 5,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            27,
+            27
+          ],
+          "6": [
+            28,
+            26
+          ],
+          "11": [
+            33,
+            33
+          ],
+          "15": [
+            36,
+            34
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 11,
+          "insufficient_reserve": 17,
+          "odd": 18,
+          "quiet": 93,
+          "stable": 52,
+          "strict": 2,
+          "transferred": 3,
+          "waiting": 17
+        },
+        "question_records": 600,
+        "ready_records": 583,
+        "load_bills": {
+          "-1": 3,
+          "1": 8
+        },
+        "events": [
+          {
+            "event": [
+              5,
+              24
+            ],
+            "strict": [
+              5,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              3,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              1
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            5,
+            -1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            5,
+            15,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              35
+            ],
+            "face": 0,
+            "question": 30,
+            "tick": 30,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              39
+            ],
+            "face": 5,
+            "question": 34,
+            "tick": 34,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              39
+            ],
+            "face": 5,
+            "question": 32,
+            "tick": 30,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              44
+            ],
+            "face": 11,
+            "question": 33,
+            "tick": 31,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              30
+            ],
+            "face": 4,
+            "question": 41,
+            "tick": 40,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              10,
+              55
+            ],
+            "face": 3,
+            "question": 46,
+            "tick": 45,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              28
+            ],
+            "face": 9,
+            "question": 39,
+            "tick": 37,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              6,
+              30
+            ],
+            "face": 4,
+            "question": 41,
+            "tick": 38,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 6,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            10857,
+            9939
+          ],
+          "6": [
+            10808,
+            9812
+          ],
+          "11": [
+            10697,
+            9562
+          ],
+          "15": [
+            10645,
+            9269
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 4427,
+          "insufficient_reserve": 7155,
+          "odd": 1619,
+          "quiet": 33576,
+          "released": 5,
+          "stable": 12358,
+          "strict": 2,
+          "transferred": 2290,
+          "waiting": 16989
+        },
+        "question_records": 215315,
+        "ready_records": 196530,
+        "load_bills": {
+          "-1": 398,
+          "1": 405,
+          "3": 1
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              4022
+            ],
+            "face": 0,
+            "payee": 2,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              4045
+            ],
+            "face": 0,
+            "payee": 2,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              4108
+            ],
+            "face": 0,
+            "payee": 2,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              7155
+            ],
+            "face": 9,
+            "payee": 14,
+            "credit": 1
+          },
+          {
+            "event": [
+              6,
+              29
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                9
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              10799
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                2
+              ]
+            },
+            "bill": 3,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              0,
+              4,
+              0
+            ]
+          },
+          {
+            "event": [
+              6,
+              10808
+            ],
+            "face": 4,
+            "payee": 11,
+            "credit": 1
+          }
+        ],
+        "edges": [
+          [
+            11,
+            16,
+            -1
+          ],
+          [
+            10,
+            11,
+            -1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            6,
+            16,
+            1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              10810
+            ],
+            "face": 5,
+            "question": 10859,
+            "tick": 9940,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              10821
+            ],
+            "face": 0,
+            "question": 10868,
+            "tick": 9949,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              10810
+            ],
+            "face": 5,
+            "question": 10810,
+            "tick": 9814,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              10817
+            ],
+            "face": 11,
+            "question": 10819,
+            "tick": 9823,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              10816
+            ],
+            "face": 4,
+            "question": 10701,
+            "tick": 9566,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              10,
+              10701
+            ],
+            "face": 3,
+            "question": 10708,
+            "tick": 9570,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              10816
+            ],
+            "face": 4,
+            "question": 10652,
+            "tick": 9276,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              5,
+              10665
+            ],
+            "face": 9,
+            "question": 10665,
+            "tick": 9289,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 0
+          }
+        ]
+      },
+      "products": {
+        "6": 4,
+        "15": 0
+      }
+    },
+    {
+      "n": 7,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            0,
+            0
+          ],
+          "6": [
+            3,
+            2
+          ],
+          "11": [
+            4,
+            4
+          ],
+          "15": [
+            3,
+            3
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 1,
+          "insufficient_reserve": 2,
+          "quiet": 9,
+          "stable": 3,
+          "strict": 2,
+          "waiting": 2
+        },
+        "question_records": 47,
+        "ready_records": 45,
+        "load_bills": {
+          "1": 2
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              3
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                11
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              2
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              7
+            ],
+            "face": 5,
+            "question": 4,
+            "tick": 4,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              21
+            ],
+            "face": 0,
+            "question": 15,
+            "tick": 14,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              7
+            ],
+            "face": 5,
+            "question": 8,
+            "tick": 6,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              16
+            ],
+            "face": 11,
+            "question": 16,
+            "tick": 12,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              5
+            ],
+            "face": 3,
+            "question": 6,
+            "tick": 6,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              17
+            ],
+            "face": 4,
+            "question": 13,
+            "tick": 13,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              17
+            ],
+            "face": 4,
+            "question": 12,
+            "tick": 12,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              5,
+              17
+            ],
+            "face": 9,
+            "question": 19,
+            "tick": 19,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 8,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            17,
+            17
+          ],
+          "6": [
+            19,
+            19
+          ],
+          "11": [
+            27,
+            27
+          ],
+          "15": [
+            16,
+            14
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 10,
+          "insufficient_reserve": 8,
+          "odd": 8,
+          "quiet": 82,
+          "stable": 36,
+          "strict": 2,
+          "transferred": 2,
+          "waiting": 12
+        },
+        "question_records": 446,
+        "ready_records": 434,
+        "load_bills": {
+          "-1": 2,
+          "1": 4
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              17
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                10,
+                8
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                9,
+                11
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              1
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              18
+            ],
+            "face": 0,
+            "question": 18,
+            "tick": 18,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              28
+            ],
+            "face": 5,
+            "question": 32,
+            "tick": 31,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              19
+            ],
+            "face": 11,
+            "question": 22,
+            "tick": 21,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              28
+            ],
+            "face": 5,
+            "question": 33,
+            "tick": 32,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              20
+            ],
+            "face": 4,
+            "question": 32,
+            "tick": 32,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              10,
+              30
+            ],
+            "face": 3,
+            "question": 39,
+            "tick": 39,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              20
+            ],
+            "face": 4,
+            "question": 18,
+            "tick": 16,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              5,
+              19
+            ],
+            "face": 9,
+            "question": 23,
+            "tick": 21,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 9,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            9305,
+            8250
+          ],
+          "6": [
+            9322,
+            8617
+          ],
+          "11": [
+            9323,
+            8597
+          ],
+          "15": [
+            9411,
+            8395
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 3802,
+          "insufficient_reserve": 5952,
+          "odd": 1625,
+          "quiet": 29668,
+          "released": 2,
+          "stable": 11290,
+          "strict": 2,
+          "transferred": 2111,
+          "waiting": 13860
+        },
+        "question_records": 187891,
+        "ready_records": 172627,
+        "load_bills": {
+          "-1": 404,
+          "1": 408,
+          "3": 1
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              16
+            ],
+            "face": 5,
+            "payee": 15,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              9303
+            ],
+            "face": 5,
+            "payee": 6,
+            "credit": 1
+          },
+          {
+            "event": [
+              1,
+              16
+            ],
+            "strict": [
+              1,
+              5
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                8,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                9
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              9314
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                9
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                6
+              ],
+              "electric": [
+                -2
+              ]
+            },
+            "bill": 3,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              0
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            5,
+            -1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            5,
+            15,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              9308
+            ],
+            "face": 5,
+            "question": 9313,
+            "tick": 8258,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              9317
+            ],
+            "face": 0,
+            "question": 9323,
+            "tick": 8268,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              9307
+            ],
+            "face": 11,
+            "question": 9326,
+            "tick": 8621,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              9308
+            ],
+            "face": 5,
+            "question": 9329,
+            "tick": 8624,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              9325
+            ],
+            "face": 4,
+            "question": 9328,
+            "tick": 8600,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              10,
+              9577
+            ],
+            "face": 3,
+            "question": 9331,
+            "tick": 8603,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              9290
+            ],
+            "face": 9,
+            "question": 9412,
+            "tick": 8396,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              6,
+              9325
+            ],
+            "face": 4,
+            "question": 9415,
+            "tick": 8399,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 10,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            50,
+            43
+          ],
+          "6": [
+            53,
+            44
+          ],
+          "11": [
+            40,
+            39
+          ],
+          "15": [
+            46,
+            43
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 26,
+          "insufficient_reserve": 28,
+          "odd": 9,
+          "quiet": 176,
+          "stable": 71,
+          "strict": 2,
+          "transferred": 6,
+          "waiting": 47
+        },
+        "question_records": 988,
+        "ready_records": 936,
+        "load_bills": {
+          "-1": 2,
+          "1": 7
+        },
+        "events": [
+          {
+            "event": [
+              6,
+              2
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              48
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              0,
+              3
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            5,
+            15,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              60
+            ],
+            "face": 5,
+            "question": 51,
+            "tick": 44,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              0,
+              61
+            ],
+            "face": 0,
+            "question": 52,
+            "tick": 45,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              60
+            ],
+            "face": 5,
+            "question": 54,
+            "tick": 45,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              0,
+              71
+            ],
+            "face": 11,
+            "question": 63,
+            "tick": 54,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              55
+            ],
+            "face": 4,
+            "question": 41,
+            "tick": 40,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              10,
+              51
+            ],
+            "face": 3,
+            "question": 42,
+            "tick": 41,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              55
+            ],
+            "face": 4,
+            "question": 48,
+            "tick": 45,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              5,
+              76
+            ],
+            "face": 9,
+            "question": 79,
+            "tick": 74,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 11,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            32,
+            31
+          ],
+          "6": [
+            33,
+            31
+          ],
+          "11": [
+            40,
+            39
+          ],
+          "15": [
+            37,
+            36
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 15,
+          "insufficient_reserve": 18,
+          "odd": 11,
+          "quiet": 131,
+          "stable": 49,
+          "strict": 2,
+          "transferred": 6,
+          "waiting": 20
+        },
+        "question_records": 672,
+        "ready_records": 652,
+        "load_bills": {
+          "-1": 4,
+          "1": 6
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              32
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                9,
+                8
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                9,
+                10
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              2
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              33
+            ],
+            "face": 0,
+            "question": 33,
+            "tick": 32,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              45
+            ],
+            "face": 5,
+            "question": 39,
+            "tick": 38,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              35
+            ],
+            "face": 11,
+            "question": 35,
+            "tick": 32,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              45
+            ],
+            "face": 5,
+            "question": 44,
+            "tick": 38,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              42
+            ],
+            "face": 3,
+            "question": 46,
+            "tick": 45,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              38
+            ],
+            "face": 4,
+            "question": 48,
+            "tick": 47,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              37
+            ],
+            "face": 9,
+            "question": 38,
+            "tick": 37,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              6,
+              38
+            ],
+            "face": 4,
+            "question": 40,
+            "tick": 38,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 12,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            92,
+            89
+          ],
+          "6": [
+            96,
+            90
+          ],
+          "11": [
+            106,
+            101
+          ],
+          "15": [
+            88,
+            82
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 47,
+          "insufficient_reserve": 71,
+          "odd": 16,
+          "quiet": 385,
+          "released": 1,
+          "stable": 135,
+          "strict": 2,
+          "transferred": 23,
+          "waiting": 61
+        },
+        "question_records": 1962,
+        "ready_records": 1901,
+        "load_bills": {
+          "-1": 3,
+          "1": 6
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              13
+            ],
+            "face": 5,
+            "payee": 6,
+            "credit": 1
+          },
+          {
+            "event": [
+              6,
+              2
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              3,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              102
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                6,
+                8
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                9,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              0,
+              4,
+              0
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              118
+            ],
+            "face": 0,
+            "question": 106,
+            "tick": 103,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              120
+            ],
+            "face": 5,
+            "question": 108,
+            "tick": 105,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              112
+            ],
+            "face": 11,
+            "question": 100,
+            "tick": 94,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              120
+            ],
+            "face": 5,
+            "question": 112,
+            "tick": 105,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              99
+            ],
+            "face": 4,
+            "question": 110,
+            "tick": 105,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              10,
+              110
+            ],
+            "face": 3,
+            "question": 113,
+            "tick": 108,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              99
+            ],
+            "face": 4,
+            "question": 95,
+            "tick": 89,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              5,
+              100
+            ],
+            "face": 9,
+            "question": 107,
+            "tick": 101,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 13,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            14230,
+            12890
+          ],
+          "6": [
+            14170,
+            12549
+          ],
+          "11": [
+            13936,
+            12469
+          ],
+          "15": [
+            14268,
+            13442
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 5855,
+          "insufficient_reserve": 9312,
+          "odd": 2321,
+          "quiet": 46105,
+          "released": 4,
+          "stable": 17692,
+          "strict": 2,
+          "transferred": 3016,
+          "waiting": 18823
+        },
+        "question_records": 283369,
+        "ready_records": 262833,
+        "load_bills": {
+          "-1": 574,
+          "1": 580,
+          "3": 1
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              12942
+            ],
+            "face": 11,
+            "payee": 6,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              14184
+            ],
+            "face": 5,
+            "payee": 6,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              1810
+            ],
+            "face": 9,
+            "payee": 10,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              1857
+            ],
+            "face": 9,
+            "payee": 15,
+            "credit": 1
+          },
+          {
+            "event": [
+              6,
+              16
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                9
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              14169
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                -2
+              ]
+            },
+            "bill": 3,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              3
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            5,
+            -1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            5,
+            15,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              14185
+            ],
+            "face": 5,
+            "question": 14232,
+            "tick": 12892,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              14188
+            ],
+            "face": 0,
+            "question": 14236,
+            "tick": 12895,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              14185
+            ],
+            "face": 5,
+            "question": 14171,
+            "tick": 12550,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              14187
+            ],
+            "face": 11,
+            "question": 14172,
+            "tick": 12551,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              14140
+            ],
+            "face": 3,
+            "question": 13941,
+            "tick": 12474,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              14184
+            ],
+            "face": 4,
+            "question": 13955,
+            "tick": 12488,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              14235
+            ],
+            "face": 9,
+            "question": 14278,
+            "tick": 13452,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              6,
+              14184
+            ],
+            "face": 4,
+            "question": 14284,
+            "tick": 13458,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 14,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            948,
+            812
+          ],
+          "6": [
+            882,
+            768
+          ],
+          "11": [
+            882,
+            850
+          ],
+          "15": [
+            854,
+            747
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 344,
+          "insufficient_reserve": 576,
+          "odd": 133,
+          "quiet": 3149,
+          "released": 2,
+          "stable": 1261,
+          "strict": 2,
+          "transferred": 221,
+          "waiting": 882
+        },
+        "question_records": 18042,
+        "ready_records": 17102,
+        "load_bills": {
+          "-1": 28,
+          "1": 32,
+          "3": 1
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              23
+            ],
+            "face": 5,
+            "payee": 0,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              13
+            ],
+            "strict": [
+              5,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                8,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                9
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              877
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                6
+              ],
+              "electric": [
+                2
+              ]
+            },
+            "bill": 3,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              882
+            ],
+            "face": 4,
+            "payee": 11,
+            "credit": 1
+          }
+        ],
+        "edges": [
+          [
+            11,
+            16,
+            -1
+          ],
+          [
+            10,
+            11,
+            -1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            6,
+            16,
+            1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              902
+            ],
+            "face": 0,
+            "question": 950,
+            "tick": 814,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              911
+            ],
+            "face": 5,
+            "question": 955,
+            "tick": 818,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              908
+            ],
+            "face": 11,
+            "question": 893,
+            "tick": 778,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              911
+            ],
+            "face": 5,
+            "question": 897,
+            "tick": 782,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              869
+            ],
+            "face": 3,
+            "question": 883,
+            "tick": 851,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              6,
+              884
+            ],
+            "face": 4,
+            "question": 884,
+            "tick": 852,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              884
+            ],
+            "face": 4,
+            "question": 856,
+            "tick": 749,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              5,
+              901
+            ],
+            "face": 9,
+            "question": 859,
+            "tick": 752,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 0
+          }
+        ]
+      },
+      "products": {
+        "6": 4,
+        "15": 0
+      }
+    },
+    {
+      "n": 15,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            70,
+            68
+          ],
+          "6": [
+            59,
+            54
+          ],
+          "11": [
+            51,
+            51
+          ],
+          "15": [
+            69,
+            63
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 21,
+          "insufficient_reserve": 36,
+          "odd": 12,
+          "quiet": 208,
+          "stable": 75,
+          "strict": 2,
+          "transferred": 12,
+          "waiting": 48
+        },
+        "question_records": 1128,
+        "ready_records": 1077,
+        "load_bills": {
+          "-1": 3,
+          "1": 5
+        },
+        "events": [
+          {
+            "event": [
+              6,
+              7
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              56
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              4,
+              3
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              62
+            ],
+            "face": 5,
+            "question": 75,
+            "tick": 72,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              67
+            ],
+            "face": 0,
+            "question": 81,
+            "tick": 78,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              62
+            ],
+            "face": 5,
+            "question": 62,
+            "tick": 57,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              63
+            ],
+            "face": 11,
+            "question": 63,
+            "tick": 58,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              60
+            ],
+            "face": 4,
+            "question": 53,
+            "tick": 53,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              10,
+              63
+            ],
+            "face": 3,
+            "question": 59,
+            "tick": 59,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              60
+            ],
+            "face": 4,
+            "question": 70,
+            "tick": 63,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              5,
+              72
+            ],
+            "face": 9,
+            "question": 74,
+            "tick": 66,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 16,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            17,
+            16
+          ],
+          "6": [
+            9,
+            9
+          ],
+          "11": [
+            15,
+            15
+          ],
+          "15": [
+            16,
+            14
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 6,
+          "insufficient_reserve": 3,
+          "odd": 6,
+          "quiet": 42,
+          "released": 1,
+          "stable": 30,
+          "strict": 2,
+          "transferred": 3,
+          "waiting": 12
+        },
+        "question_records": 318,
+        "ready_records": 305,
+        "load_bills": {
+          "-1": 1,
+          "1": 4
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              10
+            ],
+            "face": 5,
+            "payee": 15,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              19
+            ],
+            "strict": [
+              5,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                11,
+                10
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "bill": -1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              2
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                6,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              0,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              16
+            ],
+            "face": 0,
+            "question": 18,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              22
+            ],
+            "face": 5,
+            "question": 24,
+            "tick": 23,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              21
+            ],
+            "face": 11,
+            "question": 14,
+            "tick": 14,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              22
+            ],
+            "face": 5,
+            "question": 15,
+            "tick": 15,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              19
+            ],
+            "face": 4,
+            "question": 19,
+            "tick": 19,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              10,
+              42
+            ],
+            "face": 3,
+            "question": 36,
+            "tick": 36,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              22
+            ],
+            "face": 9,
+            "question": 19,
+            "tick": 16,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              6,
+              19
+            ],
+            "face": 4,
+            "question": 25,
+            "tick": 21,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 17,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            10004,
+            8893
+          ],
+          "6": [
+            9834,
+            8802
+          ],
+          "11": [
+            9883,
+            9206
+          ],
+          "15": [
+            9851,
+            8717
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 4132,
+          "insufficient_reserve": 6676,
+          "odd": 1411,
+          "quiet": 32373,
+          "released": 2,
+          "stable": 12884,
+          "strict": 2,
+          "transferred": 1990,
+          "waiting": 11498
+        },
+        "question_records": 195570,
+        "ready_records": 183200,
+        "load_bills": {
+          "-1": 353,
+          "1": 360
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              7
+            ],
+            "face": 5,
+            "payee": 6,
+            "credit": 1
+          },
+          {
+            "event": [
+              1,
+              6
+            ],
+            "strict": [
+              1,
+              5
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                9,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                10
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              0
+            ]
+          },
+          {
+            "event": [
+              1,
+              10004
+            ],
+            "strict": [
+              1,
+              5
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "event": [
+              5,
+              4195
+            ],
+            "face": 9,
+            "payee": 10,
+            "credit": 1
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            5,
+            -1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            5,
+            15,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              9838
+            ],
+            "face": 5,
+            "question": 10007,
+            "tick": 8896,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              9840
+            ],
+            "face": 0,
+            "question": 10009,
+            "tick": 8898,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              9838
+            ],
+            "face": 5,
+            "question": 9836,
+            "tick": 8803,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              -1,
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              9847
+            ],
+            "face": 11,
+            "question": 9847,
+            "tick": 8813,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              9835
+            ],
+            "face": 4,
+            "question": 9885,
+            "tick": 9208,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              10,
+              9903
+            ],
+            "face": 3,
+            "question": 9890,
+            "tick": 9213,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              9835
+            ],
+            "face": 4,
+            "question": 9852,
+            "tick": 8717,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              5,
+              10035
+            ],
+            "face": 9,
+            "question": 9855,
+            "tick": 8719,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 18,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            144,
+            129
+          ],
+          "6": [
+            158,
+            145
+          ],
+          "11": [
+            170,
+            164
+          ],
+          "15": [
+            159,
+            148
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 78,
+          "insufficient_reserve": 79,
+          "odd": 38,
+          "quiet": 533,
+          "released": 1,
+          "stable": 228,
+          "strict": 2,
+          "transferred": 32,
+          "waiting": 147
+        },
+        "question_records": 3200,
+        "ready_records": 3047,
+        "load_bills": {
+          "-1": 7,
+          "1": 10,
+          "3": 1
+        },
+        "events": [
+          {
+            "event": [
+              6,
+              1
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              153
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                9
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                6
+              ],
+              "electric": [
+                2
+              ]
+            },
+            "bill": 3,
+            "answers": [
+              "ready",
+              "ready",
+              0,
+              0,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              158
+            ],
+            "face": 4,
+            "payee": 6,
+            "credit": 1
+          }
+        ],
+        "edges": [
+          [
+            11,
+            16,
+            -1
+          ],
+          [
+            10,
+            11,
+            -1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            6,
+            16,
+            1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              176
+            ],
+            "face": 0,
+            "question": 155,
+            "tick": 139,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              190
+            ],
+            "face": 5,
+            "question": 166,
+            "tick": 149,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              166
+            ],
+            "face": 11,
+            "question": 159,
+            "tick": 146,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -2
+          },
+          {
+            "event": [
+              0,
+              190
+            ],
+            "face": 5,
+            "question": 179,
+            "tick": 165,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              178
+            ],
+            "face": 3,
+            "question": 171,
+            "tick": 165,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              6,
+              164
+            ],
+            "face": 4,
+            "question": 178,
+            "tick": 172,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              144
+            ],
+            "face": 9,
+            "question": 161,
+            "tick": 150,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              164
+            ],
+            "face": 4,
+            "question": 164,
+            "tick": 153,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              -1,
+              -1,
+              1,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -2
+          }
+        ]
+      },
+      "products": {
+        "6": 4,
+        "15": 0
+      }
+    },
+    {
+      "n": 19,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            15,
+            15
+          ],
+          "6": [
+            4,
+            1
+          ],
+          "11": [
+            13,
+            12
+          ],
+          "15": [
+            12,
+            10
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 7,
+          "insufficient_reserve": 8,
+          "quiet": 40,
+          "stable": 14,
+          "strict": 2,
+          "transferred": 2,
+          "waiting": 11
+        },
+        "question_records": 225,
+        "ready_records": 214,
+        "load_bills": {
+          "1": 2
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              2
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                10,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                11
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              17
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                8
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                9,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              0,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              10
+            ],
+            "face": 0,
+            "question": 16,
+            "tick": 16,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              13
+            ],
+            "face": 5,
+            "question": 17,
+            "tick": 17,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              13
+            ],
+            "face": 5,
+            "question": 8,
+            "tick": 4,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              17
+            ],
+            "face": 11,
+            "question": 10,
+            "tick": 6,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              18
+            ],
+            "face": 3,
+            "question": 14,
+            "tick": 13,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              17
+            ],
+            "face": 4,
+            "question": 31,
+            "tick": 30,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              25
+            ],
+            "face": 9,
+            "question": 16,
+            "tick": 14,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              6,
+              17
+            ],
+            "face": 4,
+            "question": 23,
+            "tick": 21,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 20,
+      "s": 1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            61,
+            61
+          ],
+          "6": [
+            64,
+            58
+          ],
+          "11": [
+            50,
+            48
+          ],
+          "15": [
+            57,
+            54
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 27,
+          "insufficient_reserve": 33,
+          "odd": 24,
+          "quiet": 189,
+          "stable": 86,
+          "strict": 2,
+          "transferred": 13,
+          "waiting": 52
+        },
+        "question_records": 1161,
+        "ready_records": 1108,
+        "load_bills": {
+          "-1": 5,
+          "1": 7
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              85
+            ],
+            "strict": [
+              0,
+              6
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                8,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                9
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              6,
+              10
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                9,
+                9
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              87
+            ],
+            "face": 0,
+            "question": 63,
+            "tick": 63,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              104
+            ],
+            "face": 5,
+            "question": 89,
+            "tick": 88,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              88
+            ],
+            "face": 11,
+            "question": 66,
+            "tick": 60,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              104
+            ],
+            "face": 5,
+            "question": 83,
+            "tick": 77,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              58
+            ],
+            "face": 3,
+            "question": 51,
+            "tick": 49,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              68
+            ],
+            "face": 4,
+            "question": 57,
+            "tick": 55,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              68
+            ],
+            "face": 4,
+            "question": 63,
+            "tick": 59,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              5,
+              63
+            ],
+            "face": 9,
+            "question": 71,
+            "tick": 64,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": -1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    },
+    {
+      "n": 21,
+      "s": 1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            7347,
+            6584
+          ],
+          "6": [
+            7223,
+            6687
+          ],
+          "11": [
+            7387,
+            6684
+          ],
+          "15": [
+            7369,
+            6554
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 3025,
+          "insufficient_reserve": 4540,
+          "odd": 1410,
+          "quiet": 23489,
+          "released": 3,
+          "stable": 8965,
+          "strict": 2,
+          "transferred": 1549,
+          "waiting": 10340
+        },
+        "question_records": 146870,
+        "ready_records": 135510,
+        "load_bills": {
+          "-1": 358,
+          "1": 368
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              15
+            ],
+            "face": 5,
+            "payee": 1,
+            "credit": 3
+          },
+          {
+            "event": [
+              0,
+              6691
+            ],
+            "face": 0,
+            "payee": 3,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              6834
+            ],
+            "face": 11,
+            "payee": 7,
+            "credit": 1
+          },
+          {
+            "event": [
+              5,
+              13
+            ],
+            "strict": [
+              5,
+              15
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "event": [
+              11,
+              7387
+            ],
+            "strict": [
+              11,
+              16
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              0,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            11,
+            16,
+            1
+          ],
+          [
+            10,
+            11,
+            1
+          ],
+          [
+            6,
+            15,
+            -1
+          ],
+          [
+            6,
+            16,
+            -1
+          ],
+          [
+            0,
+            6,
+            -1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              7353
+            ],
+            "face": 5,
+            "question": 7349,
+            "tick": 6586,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              0,
+              7360
+            ],
+            "face": 0,
+            "question": 7352,
+            "tick": 6589,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              7351
+            ],
+            "face": 11,
+            "question": 7226,
+            "tick": 6690,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              0,
+              7353
+            ],
+            "face": 5,
+            "question": 7230,
+            "tick": 6694,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              7477
+            ],
+            "face": 3,
+            "question": 7389,
+            "tick": 6686,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              6,
+              7237
+            ],
+            "face": 4,
+            "question": 7395,
+            "tick": 6691,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              1,
+              1,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              7296
+            ],
+            "face": 9,
+            "question": 7372,
+            "tick": 6557,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              7237
+            ],
+            "face": 4,
+            "question": 7381,
+            "tick": 6565,
+            "answer": "wait",
+            "outcome": "waiting",
+            "electric": [
+              1,
+              1,
+              -1,
+              0,
+              -1
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ]
+      },
+      "products": {
+        "6": 4,
+        "15": 0
+      }
+    },
+    {
+      "n": 22,
+      "s": -1,
+      "t": 1,
+      "seal": {
+        "clocks": {
+          "1": [
+            1116,
+            1039
+          ],
+          "6": [
+            1052,
+            946
+          ],
+          "11": [
+            1084,
+            1047
+          ],
+          "15": [
+            1035,
+            889
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 476,
+          "insufficient_reserve": 679,
+          "odd": 224,
+          "quiet": 3615,
+          "stable": 1439,
+          "strict": 2,
+          "transferred": 225,
+          "waiting": 1225
+        },
+        "question_records": 21845,
+        "ready_records": 20530,
+        "load_bills": {
+          "-1": 57,
+          "1": 62
+        },
+        "events": [
+          {
+            "event": [
+              1,
+              1116
+            ],
+            "strict": [
+              1,
+              5
+            ],
+            "choice": 0,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              0,
+              4,
+              0
+            ]
+          },
+          {
+            "event": [
+              6,
+              2
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                0,
+                2
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              1,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            6,
+            15,
+            1
+          ],
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            5,
+            15,
+            1
+          ]
+        ],
+        "seam_cost": 5
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              1084
+            ],
+            "face": 0,
+            "question": 1123,
+            "tick": 1046,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              0,
+              1085
+            ],
+            "face": 5,
+            "question": 1124,
+            "tick": 1047,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              1080
+            ],
+            "face": 11,
+            "question": 1056,
+            "tick": 950,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              0,
+              1085
+            ],
+            "face": 5,
+            "question": 1063,
+            "tick": 956,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": 2
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              6,
+              1053
+            ],
+            "face": 4,
+            "question": 1085,
+            "tick": 1048,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              10,
+              1106
+            ],
+            "face": 3,
+            "question": 1094,
+            "tick": 1055,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              6,
+              1053
+            ],
+            "face": 4,
+            "question": 1036,
+            "tick": 890,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 2
+          },
+          {
+            "event": [
+              5,
+              1098
+            ],
+            "face": 9,
+            "question": 1040,
+            "tick": 892,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 2
+          }
+        ]
+      },
+      "products": {
+        "6": 0,
+        "15": 4
+      }
+    },
+    {
+      "n": 23,
+      "s": -1,
+      "t": -1,
+      "seal": {
+        "clocks": {
+          "1": [
+            90,
+            83
+          ],
+          "6": [
+            104,
+            92
+          ],
+          "11": [
+            105,
+            103
+          ],
+          "15": [
+            102,
+            95
+          ]
+        },
+        "outcomes": {
+          "empty_reserve": 57,
+          "insufficient_reserve": 53,
+          "odd": 27,
+          "quiet": 379,
+          "released": 2,
+          "stable": 136,
+          "strict": 2,
+          "transferred": 22,
+          "waiting": 92
+        },
+        "question_records": 2083,
+        "ready_records": 1982,
+        "load_bills": {
+          "-1": 4,
+          "1": 8
+        },
+        "events": [
+          {
+            "event": [
+              0,
+              76
+            ],
+            "face": 5,
+            "payee": 5,
+            "credit": 1
+          },
+          {
+            "event": [
+              0,
+              89
+            ],
+            "face": 5,
+            "payee": 15,
+            "credit": 1
+          },
+          {
+            "event": [
+              6,
+              1
+            ],
+            "strict": [
+              6,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                8,
+                8
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "event": [
+              10,
+              106
+            ],
+            "strict": [
+              10,
+              15
+            ],
+            "choice": 1,
+            "before": {
+              "load": [
+                2,
+                0
+              ],
+              "reserve2": [
+                6,
+                6
+              ],
+              "electric": [
+                0
+              ]
+            },
+            "after": {
+              "load": [
+                1,
+                1
+              ],
+              "reserve2": [
+                7,
+                7
+              ],
+              "electric": [
+                -1
+              ]
+            },
+            "bill": 1,
+            "answers": [
+              "ready",
+              "ready",
+              3,
+              3,
+              4,
+              0
+            ]
+          }
+        ],
+        "edges": [
+          [
+            10,
+            15,
+            -1
+          ],
+          [
+            0,
+            6,
+            1
+          ]
+        ],
+        "seam_cost": 2
+      },
+      "reports": {
+        "1": [
+          {
+            "event": [
+              0,
+              101
+            ],
+            "face": 5,
+            "question": 96,
+            "tick": 89,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              108
+            ],
+            "face": 0,
+            "question": 100,
+            "tick": 93,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          }
+        ],
+        "6": [
+          {
+            "event": [
+              0,
+              96
+            ],
+            "face": 11,
+            "question": 105,
+            "tick": 93,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "contrast": -1
+          },
+          {
+            "event": [
+              0,
+              101
+            ],
+            "face": 5,
+            "question": 112,
+            "tick": 98,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "orientation": [
+              1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "contrast": -1
+          }
+        ],
+        "11": [
+          {
+            "event": [
+              10,
+              110
+            ],
+            "face": 3,
+            "question": 108,
+            "tick": 106,
+            "answer": "ready",
+            "outcome": "waiting",
+            "electric": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "contrast": 0
+          },
+          {
+            "event": [
+              6,
+              129
+            ],
+            "face": 4,
+            "question": 126,
+            "tick": 123,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ],
+        "15": [
+          {
+            "event": [
+              5,
+              106
+            ],
+            "face": 9,
+            "question": 108,
+            "tick": 101,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "orientation": [
+              -1,
+              1,
+              -1,
+              1,
+              1
+            ],
+            "contrast": 1
+          },
+          {
+            "event": [
+              6,
+              129
+            ],
+            "face": 4,
+            "question": 132,
+            "tick": 125,
+            "answer": "ready",
+            "outcome": "stable",
+            "electric": [
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "orientation": [
+              1,
+              1,
+              1,
+              -1,
+              -1
+            ],
+            "contrast": 1
+          }
+        ]
+      },
+      "products": {
+        "6": 1,
+        "15": 1
+      }
+    }
+  ],
+  "native_checks": [
+    0,
+    2,
+    3,
+    5
+  ]
+}

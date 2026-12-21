@@ -464,3 +464,72 @@ def test_conditional_work_against_chime_projectors():
     offer = 0.65 / 60
     chance = (ready * offer / (67 / 240)) ** 12 * ready * offer / (5 / 24)
     assert result["forward"][12]["log10_per_opening"] == pytest.approx(log10(chance), abs=2e-12)
+
+def test_free_signal_phase_and_terminal_comparisons():
+    from .openwave import free_signal
+
+    report = free_signal.verify()
+    assert report["fields"] == 10 and report["rare"] == 4
+    assert report["ambiguous"] == 180
+    assert report["addresses"]["null_sd_units"] > 3
+    assert report["late"]["phase"] == pytest.approx(5 / 18, abs=0.10)
+    assert report["clean"]["probability"] > 0.00228
+
+
+def test_free_signal_independent_signs():
+    from .openwave.free_signal import blind
+
+    result = blind.verify()
+    assert result["addresses"]["null_tail_bound"] < 0.01
+    assert abs(result["without_addresses"]["null_sd_units"]) < 3
+    subset = result["delivered"]
+    assert abs(subset["perpendicular"]) < 3 * subset["perpendicular_se"]
+
+
+def test_free_signal_local_certificates():
+    from .openwave.free_signal import delivered
+
+    result = delivered.verify()["summary"]
+    assert result["complete"] == 96 and result["misses"] == 0
+    assert result["F5_different"] and result["F4_different"]
+    assert result["earlier_match_before_strict"] > 0
+
+
+def test_free_signal_active_and_passive_probes():
+    from .openwave.free_signal import active, passive
+
+    control = passive.verify()
+    result = active.verify()
+    assert control["padded_words"] * 4 == result["panels"]
+    assert result["counts"]["1"]["moved"] > 0
+    assert not result["counts"]["0"].get("moved")
+    assert result["probability"][0] > 0.068
+
+def test_free_signal_all_preparation_outcomes():
+    from .openwave.free_signal import unselected
+
+    comparison = unselected.verify()
+    assert comparison["minimum_any_hand"] > 0.0493
+    for row in comparison["panels"]:
+        predicted = (2 * row["arm"] - 1) == row["t"]
+        assert bool(row["counts"].get("arrived")) == predicted
+        assert set(row["preparation_tags"]) > {"4"}
+
+def test_free_signal_link_from_two_receipts():
+    import json
+    from collections import Counter
+    from .openwave.free_signal import late
+
+    recovered = Counter()
+    for run in json.loads(late.OUT.read_text())["runs"]:
+        for event in run["seal"]["events"]:
+            if "strict" not in event:
+                continue
+            before, after = event["before"], event["after"]
+            gain = after["load"][0] - before["load"][0]
+            debit2 = sum(before["reserve2"]) - sum(after["reserve2"])
+            assert abs(gain) == 1 and (debit2 + 2) % 4 == 0
+            predicted = gain * (debit2 + 2) // 4
+            assert [predicted] == before["electric"]
+            recovered[predicted] += 1
+    assert recovered == {-1: 2, 0: 42, 1: 4}
