@@ -1586,6 +1586,41 @@
    "status": "pass",
    "detail": "After a half payment, 2 answers ready with probability 0.865220 against 0.838600 when the reverse offer is blocked. The logarithmic ratio calibrates the triplet gap at one work unit.",
    "source": "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+  },
+  "transit_clock": {
+   "title": "A clock on a moving sign",
+   "why": "Can one recover both bills on a trip of zero net cost and predict a later transfer?",
+   "status": "pass",
+   "detail": "At every stop the moving sign has the same .0625 phase magnitude. The two orders of a local question and a crossing give each debit and refund. Single questions predict 1296 joint entries. A subsequent move and hold have equal admission.",
+   "source": "model/candidate_laws/duet/openwave/radar/TRANSIT.md"
+  },
+  "transmitted_phase": {
+   "title": "Two transfers after an unreported answer",
+   "why": "Does a stationary calibration predict a comparison across a moving sign?",
+   "status": "pass",
+   "detail": "An unreported question at 0 changes a reading two transfers later. Two contrasts predict 4 withheld contrasts per sign with the stationary calibration. Erasing the transmitted phase removes the effect.",
+   "source": "model/candidate_laws/duet/openwave/radar/THROUGH.md"
+  },
+  "quiet_admission": {
+   "title": "Remote preparation after departure",
+   "why": "Does a change in return probability survive the accepted hold control?",
+   "status": "pass",
+   "detail": "Two quiet turns after departure change the mean seam cost on 6's next tick by 0.00057487. Accepted holds track the change in return probability. The axial control is null.",
+   "source": "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
+  },
+  "neutral_front": {
+   "title": "First possible neutral return",
+   "why": "Can a clock fix the minimum cost to reach a separation?",
+   "status": "pass",
+   "detail": "The earliest round trip on successive holder clocks takes two ticks per contact. At home 18 the first possible count is 10 and the minimum separating work at that distance is 4.",
+   "source": "model/candidate_laws/duet/openwave/radar/FRONT.md"
+  },
+  "separation_offset": {
+   "title": "Holding out the opening direction",
+   "why": "Does the same first return fix the minimum cost to reach a named home?",
+   "status": "pass",
+   "detail": "At 12 the same 6 ticks as at 2 require 4 units of separating work against a prediction of 2. The shell minimum loses the opening direction.",
+   "source": "model/candidate_laws/duet/openwave/radar/OFFSET.md"
   }
  },
  "requirements": [
@@ -2051,7 +2086,9 @@
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
       "model/candidate_laws/duet/openwave/flight/RECORDS.md",
-      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md",
+      "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
+      "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -2129,16 +2166,18 @@
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
       "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
-      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md",
+      "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
+      "model/candidate_laws/duet/openwave/radar/THROUGH.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit. The same gap and phase magnitude are readable along a moving sign. Both bills of a retrace follow separately. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
      "row_review": {
-      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit.",
+      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. In a separate stationary triplet experiment, twelve path probabilities recover the same phase magnitude and log readiness ratio. Random payment directions on that visit calibrate the score gap at one work unit. The same gap and phase magnitude are readable along a moving sign. Both bills of a retrace follow separately.",
       "limit": "A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/SPENDING.md",
+      "source": "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2774,7 +2813,9 @@
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
       "model/candidate_laws/duet/openwave/flight/COMPASS.md",
-      "model/candidate_laws/duet/openwave/radar/PORT.md"
+      "model/candidate_laws/duet/openwave/radar/PORT.md",
+      "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
+      "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -2820,7 +2861,9 @@
       "model/candidate_laws/duet/openwave/radar/CONE.md",
       "model/candidate_laws/duet/openwave/radar/PORT.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
-      "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
+      "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
+      "model/candidate_laws/duet/openwave/radar/FRONT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -2849,16 +2892,18 @@
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
-      "model/candidate_laws/duet/openwave/radar/RESPONSE.md"
+      "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
+      "model/candidate_laws/duet/openwave/radar/FRONT.md",
+      "model/candidate_laws/duet/openwave/radar/OFFSET.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
      ],
-     "note": "Minimum separating work grows by one per additional contact. Two independent return clocks miss the held work under linear calibration. Colour charges, physical range and the Cornell slope remain open.",
+     "note": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units. Colour charges, physical range and the Cornell slope remain open.",
      "row_review": {
-      "reading": "Minimum separating work grows by one per additional contact. Two independent return clocks miss the held work under linear calibration.",
+      "reading": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units.",
       "limit": "Colour charges, physical range and the Cornell slope remain open.",
-      "source": "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
+      "source": "model/candidate_laws/duet/openwave/radar/OFFSET.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -3014,7 +3059,8 @@
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md",
+      "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -3217,16 +3263,18 @@
       "model/candidate_laws/duet/openwave/flight/OUTGOING.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
       "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
-      "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+      "model/candidate_laws/duet/openwave/radar/SPENDING.md",
+      "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
+      "model/candidate_laws/duet/openwave/radar/THROUGH.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
+     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly.",
+      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast.",
       "limit": "A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/flight/FREE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/THROUGH.md",
       "expected_mark": "🚧",
       "assessed": true
      }

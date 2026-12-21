@@ -6,6 +6,7 @@ def checks():
     from . import echo_phase, power, race
     from . import cone, endpoint, reciprocal
     from . import memory, one_tick, spending
+    from . import admission, front, offset, through, transit
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -26,6 +27,11 @@ def checks():
     repeated = memory.verify()
     tick = one_tick.verify()
     price = spending.verify()["visits"]["5"]
+    mobile = transit.verify()
+    phase_path = through.verify()["1"]
+    cost = admission.verify()["4"]["repeat_minus_reverse_cost"]
+    edge = front.verify()["rows"][-1]
+    direction = offset.verify()["rows"][1]
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -61,6 +67,26 @@ def checks():
         )
 
     return {
+        "transit_clock": checked(
+            "TRANSIT",
+            f"At every stop the moving sign has the same .0625 phase magnitude. The two orders of a local question and a crossing give each debit and refund. Single questions predict {mobile['held']} joint entries. A subsequent move and hold have equal admission.",
+        ),
+        "transmitted_phase": checked(
+            "THROUGH",
+            f"An unreported question at 0 changes a reading two transfers later. Two contrasts predict {len(phase_path['held'])} withheld contrasts per sign with the stationary calibration. Erasing the transmitted phase removes the effect.",
+        ),
+        "quiet_admission": checked(
+            "ADMISSION",
+            f"Two quiet turns after departure change the mean seam cost on 6's next tick by {cost:.8f}. Accepted holds track the change in return probability. The axial control is null.",
+        ),
+        "neutral_front": checked(
+            "FRONT",
+            f"The earliest round trip on successive holder clocks takes two ticks per contact. At home {edge['home']} the first possible count is {edge['ticks']} and the minimum separating work at that distance is {edge['work']}.",
+        ),
+        "separation_offset": checked(
+            "OFFSET",
+            f"At {direction['home']} the same {direction['ticks']} ticks as at 2 require {direction['minimum_work']} units of separating work against a prediction of {direction['predicted_work']}. The shell minimum loses the opening direction.",
+        ),
         "randomized_clock_price": checked(
             "SPENDING",
             f"After a half payment, 2 answers ready with probability {float(price['paid']):.6f} against {float(price['blocked']):.6f} when the reverse offer is blocked. The logarithmic ratio calibrates the triplet gap at one work unit.",
