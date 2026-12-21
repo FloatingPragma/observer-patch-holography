@@ -27,7 +27,24 @@ the 3,071 answers weakly favour disabling this phase.
 **Do clocks scale together?** During [shared face questions](PHASE_LAPSE.md)
 adding half a unit changes two mean ready rates by the same factor.
 The phase inferred from later motion changes by a different factor.
-The local filters predict the difference.
+The local filters predict the difference. [Three ready-count
+moments](FACE_MOMENTS.md) calibrate the two rates and their weights
+and let the sender predict a later refund with a separate phase reading.
+
+**How long was the traveller away?** [Two frequencies](DUAL_CLOCK.md)
+resolve an ambiguity of a whole period in a returning vacancy's
+clock. [Moving one ready answer](TRIP_TICKS.md) changes its reading
+from six ticks to seven at identical ready and wait totals by home
+and price. A common additive clock would put the traveller ahead of
+an inertial home in a flat return.
+
+**What energy can a moving sign deliver?** [Stopping it](STOP_ENERGY.md)
+returns two units after the edge bill even when its hand reading
+changes. A [reverse move](REVERSE_RATE.md) can look faster or slower
+at the same price. The new single's detector accounts for the change.
+Any [additive work](ADDITIVE_WORK.md) conserved in mean at each
+contact in the tested class reduces to the existing bill and
+opening offsets. A separate inertial energy remains unidentified.
 
 **Two signs can return far apart after using the same edges.**
 Their [combined work](COPY_WORK.md) can vanish or double relative
