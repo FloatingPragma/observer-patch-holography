@@ -12,7 +12,9 @@ tick probabilities on the same input agree exactly. Its coincidences
 give a different prediction. The final law remains open.
 
 [First contacts and flights](TRIALS.md) · [Rule](candidate.py) ·
-[Clock comparison](calibrate.py) · [Return limits](bounds.py)
+[Clock comparison](calibrate.py) · [Return limits](bounds.py) ·
+[Echo clocks](ECHO.md) · [Distances from return times](RANGES.md) ·
+[Predicting a missing face](OUTSIDE.md)
 
 ## 1 · What changes at a contact
 
