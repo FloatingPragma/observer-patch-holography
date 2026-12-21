@@ -514,6 +514,18 @@
    "title": "A question chosen at the free encounter",
    "why": "Does information survive free motion with no filtering of routes and no control of the last detector setting?"
   },
+  "five_clocks": {
+   "title": "A change outside five clocks",
+   "why": "Can the loss of a travelling sign predict which intervals the five observers complete?"
+  },
+  "clock_cycle": {
+   "title": "Three relative clock readings",
+   "why": "Can an independent draw distinguish equal exposure from a persistent 2.5% shortfall in the cycle?"
+  },
+  "loss_phase": {
+   "title": "Phase from competing exits",
+   "why": "Can cancellation readings recover the travelling clock without using its interior answers?"
+  },
   "visit_filter": {
    "title": "The same clock at two visits",
    "why": "Does a moving sign keep the same phase step when the probability of a tick changes?"
@@ -1067,6 +1079,8 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
+      "model/candidate_laws/duet/openwave/face_clocks/README.md",
       "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
       "model/candidate_laws/duet/openwave/second_visit/README.md",
       "model/candidate_laws/duet/openwave/second_visit/ECHO.md",
@@ -1116,11 +1130,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp launch starts the beat. On two visits by the same sign, ground readiness changes from .829029 to .803523. Both give .0625 radians per ready mark and zero per wait in the resolved comparison. A portable oscillator still fits. The phase inversion uses rare conditional records. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+     "note": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait. A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
      "row_review": {
-      "reading": "A sharp launch starts the beat. On two visits by the same sign, ground readiness changes from .829029 to .803523. Both give .0625 radians per ready mark and zero per wait in the resolved comparison.",
-      "limit": "A portable oscillator still fits. The phase inversion uses rare conditional records. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
-      "source": "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
+      "reading": "A sharp launch starts the beat. Two visits and an independent inversion of cancellation readings give .0625 radians per ready answer and zero per wait.",
+      "limit": "A portable oscillator still fits. The phase inversion uses rare calculated readings. Proper time and the frequency at independently calibrated inertial rest energy remain open.",
+      "source": "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1849,6 +1863,9 @@
      "upstream_number": 27,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_clocks/README.md",
+      "model/candidate_laws/duet/openwave/face_clocks/CYCLE.md",
+      "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
       "model/candidate_laws/duet/openwave/SPLIT_EXIT.md",
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md",
@@ -1862,9 +1879,9 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change. A universal lapse and a matched light deflection or delay remain open.",
+     "note": "Local prices predict the tick response at 13. At five other clocks, moving one opposing load changes the returning intervals even at fixed prices. Competing cancellation predicts the change. A universal lapse and a matched light deflection or delay remain open.",
      "row_review": {
-      "reading": "The tick probability at 13 decreases as more work reaches its face. The measured prices predict the whole change.",
+      "reading": "Local prices predict the tick response at 13. At five other clocks, moving one opposing load changes the returning intervals even at fixed prices. Competing cancellation predicts the change.",
       "limit": "A universal lapse and a matched light deflection or delay remain open.",
       "source": "model/candidate_laws/duet/openwave/GRAVITY.md",
       "expected_mark": "🚧",
@@ -1962,6 +1979,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
       "model/candidate_laws/duet/openwave/five_receivers/README.md",
       "model/candidate_laws/duet/openwave/collective_modes/README.md",
       "model/candidate_laws/duet/openwave/phase_control/README.md",

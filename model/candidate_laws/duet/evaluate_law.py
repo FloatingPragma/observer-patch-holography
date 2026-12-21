@@ -57,6 +57,7 @@ from .openwave import (
     calorimeter,
     free_age,
     second_visit,
+    face_clocks,
     impulse,
     writer,
     first_return,
@@ -210,6 +211,7 @@ def evaluate():
     age = free_age.verify()
     departures = impulse.verify()
     repeat_visit = second_visit.verify()
+    face = face_clocks.verify()
     three_readings = triplet.verify()
     coincidence = shared_launch.verify()["coincidence"]
     transport = five_receivers.verify()
@@ -647,6 +649,39 @@ def evaluate():
                 "zero extra spatial step, and distinguish a compensated control."
             ),
             source="model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
+        ),
+        "five_clocks": dict(
+            status="pass",
+            detail=(
+                "Moving an opposing load from 12 to 16 reduces completed intervals from "
+                "57,749 to 42,314 in 131,072 starts per placement. Keeping only returns "
+                "without a competing approval predicts 42,021. The largest difference "
+                f"among the tested readings is {face['counts']['max_filtered_residual']:.2f} "
+                "empirical standard errors after that selection."
+            ),
+            source="model/candidate_laws/duet/openwave/face_clocks/README.md",
+        ),
+        "clock_cycle": dict(
+            status="pass",
+            detail=(
+                "The first two cycle products miss one. Their pooled estimate is "
+                f"{face['repeat']['first']['pooled']:.5f}. A separate sampler gives "
+                f"{face['repeat']['second']['pooled']:.5f} [0.99192, 1.01554]. "
+                "It excludes a persistent 2.5% deficit at nominal 95%. The clock "
+                "comparison measures contact frequencies."
+            ),
+            source="model/candidate_laws/duet/openwave/face_clocks/CYCLE.md",
+        ),
+        "loss_phase": dict(
+            status="pass",
+            detail=(
+                "Three sets of terminal probabilities predict the fourth. Changing which "
+                "answers can end the interval isolates a phase of "
+                f"{face['phase']['inverse']['angle']:.4f} radians per ready answer. "
+                "A common detector and very precise probabilities are required. "
+                "Selective loss with a local oscillator fits."
+            ),
+            source="model/candidate_laws/duet/openwave/face_clocks/PHASE.md",
         ),
         "visit_filter": dict(
             status="pass",
