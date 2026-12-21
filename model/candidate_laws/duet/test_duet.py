@@ -1,10 +1,12 @@
 """Rebuild the candidate assessment and test that the evidence checks discriminate."""
 
+from copy import deepcopy
 import json
 from functools import cache
 from math import comb
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.duet import candidate
 from model.candidate_laws.duet import evaluate_law as evaluation
@@ -133,6 +135,16 @@ def test_face_calibration_without_supplied_populations():
     assert abs(result["phase_ratio"] - 0.9687223907) < 1e-9
     for arm in result["panels"]:
         assert arm["max_refund_error"] < 1e-11
+    for name in ("native", "unrestricted"):
+        changed = deepcopy(result)
+        weights = changed["panels"][0]["third_rate"][name]["weights"]
+        weights[0] += 1e-11
+        weights[1] -= 1e-11
+        with pytest.raises(ValueError, match="first moment"):
+            face_moments.comparison(changed)
+    changed = deepcopy(result)
+    changed["panels"][0]["native_refunds"][6] += 1e-8
+    assert not same(face_moments.comparison(changed), face_moments.comparison(result))
 
 
 def test_trip_ticks_at_matched_prices():
