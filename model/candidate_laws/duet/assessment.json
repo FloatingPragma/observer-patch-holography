@@ -1,6 +1,6 @@
 {
  "title": "Duet",
- "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
+ "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [A blank and a return](openwave/RETURN_CALIBRATION.md) separate a relative phase from the clock advance. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
  "checks": {
   "parameters": {
    "title": "Declared inputs",
@@ -181,6 +181,26 @@
   "split": {
    "title": "Unit transfer at two gates",
    "why": "Can one trial distinguish a whole passage on either route from a half-strength response on both?"
+  },
+  "return_link": {
+   "title": "Phase on repeated returns",
+   "why": "Keep all misses when testing the effect of signed work on a recurring pair."
+  },
+  "return_calibration": {
+   "title": "Calibration against the same port",
+   "why": "Separate the link phase from the receiver orientation and readiness clock."
+  },
+  "free_phase": {
+   "title": "Free motion in both archives",
+   "why": "Test how well signed payments predict unscripted detector answers."
+  },
+  "first_return": {
+   "title": "Clock at the next move",
+   "why": "Check whether the free beat stays fixed across signs and competing exits."
+  },
+  "circulation": {
+   "title": "Loop after cancellation",
+   "why": "Test whether an apparent transverse payment survives matching the clocks."
   }
  },
  "groups": [
@@ -397,7 +417,10 @@
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
-      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/RETURN_LINK.md",
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
      ],
      "note": "The persistent sign exposes ten linear components and eight ideal generator directions. Cancellation gives a separate rank-25 reading with twelve inferred generators. Realizing twelve faithful reversible ports and the proper turns remains open."
     },
@@ -494,7 +517,9 @@
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/CUT.md",
-      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/RETURN_LINK.md",
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -549,6 +574,7 @@
      "upstream_number": 3,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
@@ -557,16 +583,17 @@
       "model/candidate_laws/duet/openwave/TICKS.md",
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
-      "model/candidate_laws/duet/openwave/SELF_START.md"
+      "model/candidate_laws/duet/openwave/SELF_START.md",
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals. A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open.",
+     "note": "A transfer starts a damped beat. Matched intervals give 0.0625 radians per tick. Including earlier holds gives 0.06781 for one sign and 0.08190 for the other at the same price. A stationary hand also beats. A rigid frequency tied to independent rest mass remains open.",
      "row_review": {
-      "reading": "A transfer starts a damped beat from a sharp input. The release and neutral clock readings predict 0.0625 radians per tick on matched intervals.",
-      "limit": "A stationary hand reproduces the curve. A universal frequency tied to independent rest mass remains open.",
-      "source": "model/candidate_laws/duet/openwave/CYCLE.md",
+      "reading": "A transfer starts a damped beat. Matched intervals give 0.0625 radians per tick. Including earlier holds gives 0.06781 for one sign and 0.08190 for the other at the same price.",
+      "limit": "A stationary hand also beats. A rigid frequency tied to independent rest mass remains open.",
+      "source": "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -587,7 +614,9 @@
       "model/candidate_laws/duet/openwave/row_04/pulse.json",
       "model/candidate_laws/duet/openwave/row_04/pair.json",
       "model/candidate_laws/duet/openwave/row_04/persistence.py",
-      "model/candidate_laws/duet/openwave/row_04/DESIGN.md"
+      "model/candidate_laws/duet/openwave/row_04/DESIGN.md",
+      "model/candidate_laws/duet/openwave/RETURN_LINK.md",
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -691,7 +720,9 @@
       "model/candidate_laws/duet/openwave/OUTGOING.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
       "model/candidate_laws/duet/openwave/STRICT.md",
-      "model/candidate_laws/duet/openwave/CUT.md"
+      "model/candidate_laws/duet/openwave/CUT.md",
+      "model/candidate_laws/duet/openwave/CIRCULATION.md",
+      "model/candidate_laws/duet/openwave/FIRST_RETURN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -989,7 +1020,10 @@
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/RANGE_TEST.md",
-      "model/candidate_laws/duet/openwave/WORK_PHASE.md"
+      "model/candidate_laws/duet/openwave/WORK_PHASE.md",
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/RETURN_LINK.md",
+      "model/candidate_laws/duet/openwave/FREE_PHASE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1210,6 +1244,7 @@
      "upstream_number": 29,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md",
@@ -1218,11 +1253,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
      ],
-     "note": "The pulse has zero conditional mean loop increment and the settled edge reports freeze. A freely propagating transverse signal and speed calibration remain open.",
+     "note": "Once loads are single and faces stable, seam readings freeze. A payment loop can reverse sign with the choice of local clock. Matched ready comparisons account for the mean. A freely propagating transverse signal and speed calibration remain open.",
      "row_review": {
-      "reading": "The pulse has zero conditional mean loop increment and the settled edge reports freeze.",
+      "reading": "Once loads are single and faces stable, seam readings freeze. A payment loop can reverse sign with the choice of local clock. Matched ready comparisons account for the mean.",
       "limit": "A freely propagating transverse signal and speed calibration remain open.",
-      "source": "model/candidate_laws/duet/openwave/DISPERSION.md",
+      "source": "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1236,6 +1271,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
@@ -1251,11 +1287,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "A moving sign carries phase. The measured beat also occurs at a fixed home. No independent wavelength, inertial mass or massive dispersion has been established.",
+     "note": "The moving sign carries phase. Means of fixed detectors on its ready clock converge at fixed finite work. Damped motion and reconstruction from the turns remain possible. No independent wavelength, inertial mass or massive dispersion has been established.",
      "row_review": {
-      "reading": "A moving sign carries phase. The measured beat also occurs at a fixed home.",
+      "reading": "The moving sign carries phase. Means of fixed detectors on its ready clock converge at fixed finite work. Damped motion and reconstruction from the turns remain possible.",
       "limit": "No independent wavelength, inertial mass or massive dispersion has been established.",
-      "source": "model/candidate_laws/duet/openwave/CYCLE.md",
+      "source": "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "expected_mark": "🚧",
       "assessed": true
      }

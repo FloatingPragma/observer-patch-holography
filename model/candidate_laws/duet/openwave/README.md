@@ -12,6 +12,16 @@ One transfer starts an oscillation from a single sharp level. The
 receiver reads a damped beat. A [separate energy comparison](PAIR_ENERGY.md)
 predicts its rate in the declared units, yet a stationary hand gives
 the same curve. Identifying the beat with rest mass remains open.
+Including all the earlier holds changes the [first-return frequency](FIRST_RETURN.md).
+At equal price it depends on the sign and whether cancellation competes.
+
+**One payment predicts a phase on the single going the other way.**
+On the [recurring pair](RETURN_LINK.md), observers can repeat this
+measurement indefinitely. A [blank on the same contact](RETURN_CALIBRATION.md)
+separates the angle from the local clock advance. The [two archived
+releases](FREE_PHASE.md) give weak support for the predicted angle.
+After cancellation, [a payment loop](CIRCULATION.md) changes sign
+when read on different clocks.
 
 **A source leaves work that a second sign can measure.** A
 [face comparison](DEFLECTION.md) can change the direction of the

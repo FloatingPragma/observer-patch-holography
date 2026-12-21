@@ -128,6 +128,31 @@ source displacements. It restores the loads, signed edges and prices.
 The hands and recorded history can differ. No score conditions on
 that continuation.
 
+### Would receipts from separate departures pass?
+
+Repeat the positive one-source comparison at 4.5, giving **both** 19
+and 17 one extra half at the opening. An active arm now leaves
+reserve 19 at the outer gate, just like a quiet arm. Both gates have
+prices (4.5, 19) and ticks (5, 3) on the test. Withhold the common
+prefix and take the left and right receipts from independent trials
+with these same conditions. The measured work totals four exactly
+when the two departures used the same route. For left weight $p$
+the pass probability is $p^2+(1-p)^2$.
+
+| Selection | Left weight | Separate trials passing | Shared trial passing |
+| --- | ---: | ---: | ---: |
+| Both offers | .503628 | .500026 | 1 |
+| Through both return tags | .354130 | .542556 | 1 |
+
+In the last line, among passing pairs, two final phase zeros have
+probability .364139 across independent trials and .357771 within a
+single trial. Their supports overlap. Even restoring the route name
+leaves same-route substitutions possible. The common face comparison
+and both branches of its actual history establish the shared cut.
+Reproducing the same numbers on two independent copies establishes
+only compatibility. The receipt reports these conditional predictions
+under `separate_departures`.
+
 **OW-01.** This supports measured transfer in signed units. The
 integer alphabet remains supplied. A half-valued response passed to
 the detector does not produce a fractional excitation. The

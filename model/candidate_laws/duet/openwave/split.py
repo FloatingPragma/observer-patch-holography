@@ -65,7 +65,7 @@ def paid(row):
     return (sum(row["before"]["reserve2"]) - sum(row["after"]["reserve2"])) / 2
 
 
-def trial(graph, pattern, sign, q2):
+def trial(graph, pattern, sign, q2, match_prices=False):
     loads = np.ones(20, int)
     one = sum(pattern) == 1
     loads[[2, 3]] += 1
@@ -76,6 +76,8 @@ def trial(graph, pattern, sign, q2):
     sim = d.ExponentialRepair(loads, *graph)
     sim.hands[:] = np.eye(5)[4]
     sim.reserve2[[2, 3]] = q2 + 1
+    if match_prices:
+        sim.reserve2[[19, 17]] += 1
     sim.energy2 = sim.total()
     start = sim.reserve2.copy()
     ticks = np.zeros(20, int)
@@ -118,6 +120,8 @@ def trial(graph, pattern, sign, q2):
         ask(event(sim, (i, j), 0), (1, 1), "waiting")
         forward(r, i, 1)
         assert sim.reserve2[i] == q2 and sim.reserve2[j] >= 9
+        if match_prices:
+            assert sim.reserve2[j] == 38
         assert sim.load[k] == 1 + sign * active
         assert sim.load[i] == 2 and sim.load[j] == 1
         # Score BOTH answers. Select no terminal phase or work label for the admission test.
@@ -216,7 +220,30 @@ def collect():
     covariance = both_zero - prod(marginal)
     independent = -prod(probabilities) * prod(on - off)
     assert abs(covariance - independent) < 1e-12 and abs(covariance) > 1e-6
+    # Withhold the shared history. Take the left and right reports from
+    # separate positive one-route trials with the same price and clocks.
+    matched = [trial(graph, pattern, 1, 9, match_prices=True) for pattern in [(1, 0), (0, 1)]]
+    assert matched[0]["gates"][0]["ticks"] == matched[1]["gates"][1]["ticks"] == [5, 3]
+    np.testing.assert_allclose([r["phase_zero"] for r in matched], zero, atol=1e-12, rtol=0)
+    crossed = dict(prices=[4.5, 19], cases=matched)
+    for prefix in ("offered", "return"):
+        mass = np.array([10 ** row[f"log10_{prefix}"] for row in matched])
+        mass /= mass.sum()
+        totals = dict.fromkeys((2, 4, 6), 0.0)
+        passed_zero = 0.0
+        for a, b in product(range(2), repeat=2):
+            payment = int(matched[a]["gates"][0]["work"] + matched[b]["gates"][1]["work"])
+            assert (payment == 4) == (a == b)
+            totals[payment] += float(mass[a] * mass[b])
+            if payment == 4:
+                passed_zero += mass[a] * mass[b] * zero[a, 0] * zero[b, 1]
+        assert abs(totals[4] - mass @ mass) < 1e-12
+        crossed[prefix] = dict(left_weight=float(mass[0]), work_2_4_6=list(totals.values()))
+        if prefix == "return":
+            crossed[prefix]["both_zero_given_pass"] = float(passed_zero / totals[4])
+            crossed[prefix]["both_zero_shared"] = float(mass @ zero.prod(axis=1))
     return dict(
+        separate_departures=crossed,
         changed_half_moves=half_moves,
         changed_half_phase=half_phase,
         left_weight=float(probabilities[0]),
