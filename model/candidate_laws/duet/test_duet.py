@@ -1364,3 +1364,23 @@ def test_billed_phase_compares_each_leg_before_its_turn():
     assert result["free"]["tests"]["all"]["bands"][0][0] < -1 / 16
     assert result["guided"]["tests"]["all"]["bands"][0][0] > -1 / 32
     assert result["guided"]["tests"]["bill"]["bands"][0][0] < -1 / 16
+
+def test_a_returned_payment_changes_the_next_approval_by_its_local_tag():
+    from .openwave.free_age import next_pass
+    from .receipts import same
+
+    report = next_pass.run()
+    assert same(report, json.loads(next_pass.RECEIPT.read_text()))
+    for sign in (1, -1):
+        for ray in (0, 1):
+            via4, via6 = [report["branches"][f"{sign}/{p}"][ray] for p in (4, 6)]
+            assert via4["at_0"] == pytest.approx(via6["at_0"])
+            assert via4["move"][0] < via6["move"][1]
+            assert via6["move"][0] < via4["move"][1]
+            assert via6["move"][0] < via4["move"][0]
+    sample = report["guided"]
+    assert sum(map(sum, sample["ready_wait"])) == 4096
+    assert sample["log_gain"] > sample["log_gain_vs_fitted"] > np.log(100)
+    free = report["free"]
+    assert free["refunds"] - free["lost"] == 3780
+    assert free["log_gain"] > free["log_gain_vs_fitted"] > np.log(100)

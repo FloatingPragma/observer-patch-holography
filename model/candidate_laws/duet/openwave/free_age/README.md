@@ -158,6 +158,10 @@ have less resolving power. In the guided panel omitting the tick on
 every move loses 33.06 nats. Adding one on departure and removing it
 on return survives both panels.
 
+Even after all prices and links are restored, [the visited neighbour](NEXT_PASS.md)
+is less likely to accept a new transfer. Its last tag predicts the change.
+In the free sample this gives a separate check on 3,780 next answers.
+
 ## Which conclusions travel
 
 **02 and 03.** On its first subsequent question after a 1 or 2 tag,
