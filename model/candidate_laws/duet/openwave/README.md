@@ -16,6 +16,10 @@ Even without payments, [successive face answers](DISTANT_CLOCK.md)
 can distinguish a change beyond direct contact. These calculations
 use different preparations. None by itself fixes a distance scale.
 
+[Observer 18 counts returns before payment](RELAY_DEPTH.md). With
+similar mean delays, the distribution of those counts separates
+two pending releases from one slower release on prescribed routes.
+
 **A surviving load can start a clock.** At the usual reserve,
 opposite signs cancel until only the opening excess remains. With one
 excess, [two groups of receivers](row_04/MOBILE.md) identify its hand
