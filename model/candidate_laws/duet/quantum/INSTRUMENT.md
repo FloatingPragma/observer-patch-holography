@@ -8,7 +8,7 @@
 .venv/bin/python -m model.candidate_laws.duet.quantum.instrument
 ~~~
 
-The numerical controls evaluate finite detector probabilities on named settings and positive conditional branches. The algebra below gives normalization on the whole declared input space. The [original complete L0 receipt](../../../../../law-search/proposal_reciprocal_energy/exponential_settlement.json.gz) contains 7,659 offers, 21,081 readiness, 72 work and 72 phase records on the same exponential rule. Its delivered classical journal and the [settled repeated-offer receipt](../openwave/HISTORIES.md) distinguish comparison records from the order used to replay them.
+The numerical controls evaluate finite detector probabilities on named settings and positive conditional branches. The algebra below gives normalization on the whole declared input space. The [settled pulse history](../openwave/HISTORIES.md) distinguishes comparison records from the order used to replay them.
 
 ## Conservative writes and fair ties
 
