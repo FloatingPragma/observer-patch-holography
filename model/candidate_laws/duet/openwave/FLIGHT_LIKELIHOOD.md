@@ -10,6 +10,10 @@ the reversed-phase forecast by .70 nats. This finite archive supplies
 no positive discrimination of the native phase against all three
 alternatives.
 
+A [follow-up with a terminal phase answer](free_age/README.md) on
+6,144 new free releases distinguishes these forecasts. That comparison
+uses a second sign, a different reserve and cancellation as the stop.
+
 [Executable](flight_likelihood.py) · [Receipt](flight_likelihood.json)
 · [Original release](row_04/MOBILE.md). From the repository root run
 

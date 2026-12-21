@@ -1,0 +1,31 @@
+{
+  "controls": {
+    "arms": 48,
+    "stop_half_units_each": 1,
+    "stops": {
+      "7,6": 32,
+      "6,7": 3,
+      "6,6": 9,
+      "8,6": 4
+    },
+    "counts": {
+      "travelled": 18
+    },
+    "calibrating_excursions": {
+      "1": {
+        "7,7": 7
+      },
+      "-1": {
+        "7,7": 3
+      }
+    },
+    "exact_examples": {},
+    "sha256": "abea1626a9893d1d4691ffb8186311d8a4bd6e3d35d16ece96a18a1c68b4cd5f",
+    "questions": 5448
+  },
+  "ledger": {
+    "insufficient_reserve": 14,
+    "strict": 40,
+    "odd": 6
+  }
+}
