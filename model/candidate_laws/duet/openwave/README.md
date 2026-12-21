@@ -1,5 +1,11 @@
 # Duet particle and field tests
 
+**How early can the sender tell which way the half went?**
+The [time of return](radar/CONE.md) misses a [port difference
+at every deadline](radar/PORT.md). In 512 [complete returns](radar/ENDPOINT.md)
+the two-step control resolves a direction change. The effect
+at the opposite home remains a prediction.
+
 **What can a single listener learn?** At the [funded meeting](flight/FUNDED.md)
 the [controlled preparation](flight/RETRY.md) can keep every
 answer. With free offers thereafter, [home 4](flight/LOCAL.md)

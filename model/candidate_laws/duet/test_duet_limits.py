@@ -647,6 +647,25 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_return_ports():
+    from .openwave.radar import cone, endpoint
+
+    clocks = endpoint.verify()
+    assert len(clocks["rows"]) == len(clocks["near"]) == 512
+    assert sum(row[-2] for row in clocks["rows"]) == 291702
+    result = cone.verify(clocks)
+    assert result["static"]["per_launch"] == ["71/210", "34/105"]
+    assert result["archive"]["near"]["rows"] == [[76, 46, 1], [58, 18, 0], [62, 28, 0]]
+    assert result["archive"]["far"]["opposite"] == 55
+    assert result["archive"]["near"]["null_tail"] < 0.002
+    for key in ("ready", "questions"):
+        table = result["tests"][key]["5"]
+        assert 1e-17 < table["1"]["contrast"] < 2e-17
+        assert table["all"]["contrast"] == pytest.approx(1 / 70)
+        for row in table.values():
+            assert np.ptp(row["all_ports"]) < 2e-12 * max(row["all_ports"])
+
+
 def test_radar_forced_contacts():
     from .openwave.radar import bridge, forced
 

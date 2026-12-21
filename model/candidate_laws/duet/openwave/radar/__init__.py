@@ -4,6 +4,7 @@
 def checks():
     from . import bridge, forced, paired, phase, response, visits, volume, width
     from . import echo_phase, power, race
+    from . import cone, endpoint
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -18,6 +19,13 @@ def checks():
     charge = power.verify()
     moves = race.verify()
     echo = echo_phase.verify()
+    clocks = endpoint.verify()
+    returns = cone.verify(clocks, proof["neighbours"])
+    observed = returns["archive"]
+    assert observed["trials"] == t["count"] == len(clocks["rows"])
+    assert observed["far"]["visited"] == 157
+    assert returns["static"]["visit"] == "2/7"
+    assert min(returns["first_scaled_by_1e17"].values()) > 1
     assert echo["held"] == 16 and charge["split"]["residual"] > 7e-8
     assert moves["matched_controls"] == 8 and moves["blocked_arms"] == 4
     a = signs["cases"]["perpendicular+"]
@@ -86,5 +94,13 @@ def checks():
         "echo_phase": checked(
             "ECHO_PHASE",
             f"Three return probabilities and the probe sign predict the signed deposit. With an angle calibrated at 9–18 this predicts all {echo['held']} withheld phase contrasts at 0–1. A different preparation reverses the contrast at unchanged timing.",
+        ),
+        "directional_return": checked(
+            "CONE",
+            f"On {observed['trials']} returns the opposite direction test remains unresolved. Two steps away, 46/76 inward turns and 46/120 other turns lead to the selected port.",
+        ),
+        "first_mark_direction": checked(
+            "PORT",
+            f"Timing alone gives identical distributions. The opposite home's first direction shifts a particular return port by {returns['first_scaled_by_1e17']['ready']:.5f} times 10⁻¹⁷ at the next ready tick and 1/70 with no deadline.",
         ),
     }

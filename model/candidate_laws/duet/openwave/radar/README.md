@@ -1,5 +1,13 @@
 # What can a sender learn from a return?
 
+**The clock alone can miss a [directional signal](CONE.md).**
+The first outgoing payment at the opposite home changes which
+neighbour brings the half back. The difference is [strict at
+every positive deadline](PORT.md), even on the next ready tick.
+In the [512 reconstructed trips](ENDPOINT.md) a shorter route
+gives a measurable contrast. The opposite-home difference is
+below the resolution of these runs.
+
 **Home 5 can reconstruct the entire contact map from 30 unordered
 lists of visits.** A list says which other homes appeared between a
 departure and the first return. Each participant must be able to

@@ -841,6 +841,14 @@
   "one_home_orientation": {
    "title": "Orientation from one home",
    "why": "Can three local payment rates predict a fourth setting and two changes of the detector?"
+  },
+  "directional_return": {
+   "title": "Direction at a distant turn",
+   "why": "Is there a signal in the name on the returning payment, using only the sender's local record to score each trial?"
+  },
+  "first_mark_direction": {
+   "title": "A delay bound on the return",
+   "why": "Does the matching rate vanish before a positive local deadline, and what changes if the sender reads only the time?"
   }
  },
  "groups": [
@@ -1435,7 +1443,9 @@
       "model/candidate_laws/duet/openwave/frames/FREE.md",
       "model/candidate_laws/duet/openwave/flight/MATCHED.md",
       "model/candidate_laws/duet/openwave/flight/FREE.md",
-      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md"
+      "model/candidate_laws/duet/openwave/flight/POLARIZATION.md",
+      "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
+      "model/candidate_laws/duet/openwave/radar/CONE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -2010,7 +2020,8 @@
       "model/candidate_laws/duet/openwave/flight/FREE.md",
       "model/candidate_laws/duet/openwave/flight/BALANCE.md",
       "model/candidate_laws/duet/openwave/flight/TRIGGER.md",
-      "model/candidate_laws/duet/openwave/flight/COMPASS.md"
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md",
+      "model/candidate_laws/duet/openwave/radar/PORT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -2051,16 +2062,19 @@
       "model/candidate_laws/duet/openwave/radar/VOLUME.md",
       "model/candidate_laws/duet/openwave/radar/RACE.md",
       "model/candidate_laws/duet/openwave/flight/ORDER.md",
-      "model/candidate_laws/duet/openwave/flight/COMPASS.md"
+      "model/candidate_laws/duet/openwave/flight/COMPASS.md",
+      "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
+      "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "model/candidate_laws/duet/openwave/radar/PORT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
      ],
-     "note": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
+     "note": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged. A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
      "row_review": {
-      "reading": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances.",
+      "reading": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged.",
       "limit": "A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "source": "model/candidate_laws/duet/openwave/radar/CONE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2237,16 +2251,19 @@
       "model/candidate_laws/duet/openwave/radar/README.md",
       "model/candidate_laws/duet/openwave/radar/VOLUME.md",
       "model/candidate_laws/duet/openwave/radar/POWER.md",
-      "model/candidate_laws/duet/openwave/radar/RACE.md"
+      "model/candidate_laws/duet/openwave/radar/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
+      "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "model/candidate_laws/duet/openwave/radar/PORT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+     "note": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. On the 512 one-spare returns, a turn two contacts away changes the odds of return through a specified neighbour. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities.",
+      "reading": "Home 5 records 24.83 or 27.96 ticks on an uninterrupted repayment as remote reserves move. Competing payments predict the difference. Moving only stored edge energy leaves passive clocks unchanged. With whole stays assigned to local service, 512 separate one-spare returns bound extra registered sender ticks to 894 in 10,628 payments at 99% confidence. An active charge detects edge work even when a different launch reserve reproduces its first delay and movement probabilities. On the 512 one-spare returns, a turn two contacts away changes the odds of return through a specified neighbour.",
       "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/README.md",
+      "source": "model/candidate_laws/duet/openwave/radar/CONE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2349,7 +2366,10 @@
       "model/candidate_laws/duet/openwave/flight/RETRY.md",
       "model/candidate_laws/duet/openwave/flight/LOCAL.md",
       "model/candidate_laws/duet/openwave/flight/DECODE.md",
-      "model/candidate_laws/duet/openwave/flight/RACE.md"
+      "model/candidate_laws/duet/openwave/flight/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/ENDPOINT.md",
+      "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "model/candidate_laws/duet/openwave/radar/PORT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
