@@ -22,6 +22,12 @@ implication from these same local readings to a shared change in
 ranges or motion would establish that change even if the instrument
 could not directly resolve it.
 
+In the [two returns to 0](echo/README.md), moving a settled writing
+at fixed prices leaves all neutral return times unchanged with the
+energy analyser. A different preparation with the native detector
+does change the local clock. A blank with the same hand populations
+reproduces that change. The two controls isolate different effects.
+
 ## 2b · What the same readings must predict next
 
 The [fixed-volume argument](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2360)
