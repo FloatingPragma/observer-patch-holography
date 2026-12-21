@@ -1,0 +1,149 @@
+{
+  "source_sha256": "d701b25e7b42d9d9d0717b35c176479659b748cb989ecef9a085510759f2e5db",
+  "journal_sha256": "88d6150851dd5ac7c03c6b93323383335aac41c14c2a4d8ec6af88680297d163",
+  "delivery": {
+    "events": 27149,
+    "recipients": 20,
+    "versions": 4
+  },
+  "route": {
+    "outbound": {
+      "moves": 97,
+      "first": {
+        "sender": 0,
+        "sent_tick": 18,
+        "receiver": 6,
+        "received_tick": 26
+      },
+      "last": {
+        "sender": 14,
+        "sent_tick": 3463,
+        "receiver": 19,
+        "received_tick": 3510
+      }
+    },
+    "return": {
+      "moves": 6,
+      "first": {
+        "sender": 19,
+        "sent_tick": 3538,
+        "receiver": 5,
+        "received_tick": 3595
+      },
+      "last": {
+        "sender": 6,
+        "sent_tick": 3566,
+        "receiver": 0,
+        "received_tick": 3633
+      }
+    }
+  },
+  "visited_homes": 20,
+  "motion": [
+    {
+      "edges": 30,
+      "skipped_per_edge": 0,
+      "triples": 17682,
+      "counts": {
+        "-2": 4,
+        "-1": 41,
+        "0": 17595,
+        "1": 42,
+        "2": 0
+      },
+      "total": -7,
+      "mean": -0.000395882818685669,
+      "blind_sd": 0.000489939622
+    },
+    {
+      "edges": 30,
+      "skipped_per_edge": 128,
+      "triples": 13842,
+      "counts": {
+        "-2": 2,
+        "-1": 26,
+        "0": 13779,
+        "1": 35,
+        "2": 0
+      },
+      "total": 5,
+      "mean": 0.00036121947695419735,
+      "blind_sd": 0.000553743745
+    }
+  ],
+  "predicted": {
+    "empty_ready": 0.976409827281,
+    "holder_ready": 0.94636885507,
+    "empty_given_discordance": 0.701101736284,
+    "price_blind_given_discordance": 0.5
+  },
+  "empty_pairs": {
+    "questions": 15929,
+    "both_ready": 15148,
+    "both_wait": 11,
+    "lower_only": 395,
+    "higher_only": 375
+  },
+  "comparisons": {
+    "all": {
+      "questions": 1813,
+      "both_ready": 1663,
+      "both_wait": 3,
+      "empty_only": 108,
+      "holder_only": 39,
+      "blind_upper_tail": 5.523925611612042e-09,
+      "fixed_edge": {
+        "informative_edges": 17,
+        "expected_empty_only": 84.7460372960373,
+        "tail_numerator": 32180306009342400,
+        "tail_denominator": 21309383457024638976000,
+        "upper_tail": 1.5101472116376113e-06
+      }
+    },
+    "outbound": {
+      "questions": 1729,
+      "both_ready": 1588,
+      "both_wait": 3,
+      "empty_only": 101,
+      "holder_only": 37,
+      "blind_upper_tail": 2.3751324728406614e-08,
+      "fixed_edge": {
+        "informative_edges": 16,
+        "expected_empty_only": 79.20635475635476,
+        "tail_numerator": 2388761099613000,
+        "tail_denominator": 690581871292465152000,
+        "upper_tail": 3.4590556151471094e-06
+      }
+    },
+    "return": {
+      "questions": 84,
+      "both_ready": 75,
+      "both_wait": 0,
+      "empty_only": 7,
+      "holder_only": 2,
+      "blind_upper_tail": 0.08984375,
+      "fixed_edge": {
+        "informative_edges": 0,
+        "expected_empty_only": 7.0,
+        "tail_numerator": 1,
+        "tail_denominator": 1,
+        "upper_tail": 1.0
+      }
+    },
+    "away_from_0_and_19": {
+      "questions": 1541,
+      "both_ready": 1410,
+      "both_wait": 3,
+      "empty_only": 93,
+      "holder_only": 35,
+      "blind_upper_tail": 1.4916209710738623e-07,
+      "fixed_edge": {
+        "informative_edges": 14,
+        "expected_empty_only": 73.96825951825952,
+        "tail_numerator": 830883964579200,
+        "tail_denominator": 36995457390667776000,
+        "upper_tail": 2.245908074078287e-05
+      }
+    }
+  }
+}

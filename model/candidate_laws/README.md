@@ -70,6 +70,7 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 | Small experiment | [Unison Knot](unison_knot/README.md) | One joint sign lets two travelling hands retain a quantum correlation. A current measurement predicts its change on a selected route. |
 | Small experiment | [Unison Clasp](unison_clasp/README.md) | A powered comparison turns a hand and supplies a closing reading. The two readings resolve opposite changes in the probe on two routes. |
 | Small experiment | [Unison Latch](unison_latch/README.md) | One strict repair transfers a unit and correlates two hands. Both are read by the close. The measured impulse leaves a separate loop cost. |
+| Candidate | [Duet](duet/README.md) · [Scorecard](duet/SCORECARD.md) | A local work measurement sets the chance of a clock tick. Neighbours exchange a payment when both are ready. Can observers follow the resulting clock change after release? |
 
 ## What we have learned
 
