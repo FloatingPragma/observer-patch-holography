@@ -1,5 +1,14 @@
 # Duet particle and field tests
 
+**Can a second pair detect the first cancellation?** A
+[phase comparison at 6](free_signal/README.md) works with unsteered
+contacts after preparation. [Two local sums](free_signal/TWO.md)
+at 1 predict what 11 sees after settlement, even with
+[different local starts](free_signal/DELIVERED.md). Without known
+opening locations, [180 pairs of alternatives](free_signal/PASSIVE.md)
+can agree on all later prices and face sums.
+[An extra signed probe](free_signal/ACTIVE.md) distinguishes them.
+
 **Which listener hears a cancellation first?** At identical prices and
 the same meeting, the incoming path [reverses the order at 6 and 15](face_signal/README.md).
 The difference survives on ready counts when every preparation outcome

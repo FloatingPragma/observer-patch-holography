@@ -1,0 +1,71 @@
+{
+  "seed": 202612220330,
+  "openings_per_cell": 256,
+  "minimum_any_hand": 0.0493041946961193,
+  "panels": [
+    {
+      "t": -1,
+      "home": 0,
+      "arm": 0,
+      "counts": {
+        "refusals": 302,
+        "other": 234,
+        "wait": 2,
+        "arrived": 20
+      },
+      "preparation_tags": {
+        "0": 42,
+        "2": 2,
+        "3": 44,
+        "4": 1448
+      }
+    },
+    {
+      "t": -1,
+      "home": 0,
+      "arm": 1,
+      "counts": {
+        "refusals": 288,
+        "other": 239,
+        "blocked": 16,
+        "wait": 1
+      },
+      "preparation_tags": {
+        "0": 29,
+        "3": 28,
+        "4": 1479
+      }
+    },
+    {
+      "t": 1,
+      "home": 3,
+      "arm": 0,
+      "counts": {
+        "other": 237,
+        "refusals": 300,
+        "blocked": 19
+      },
+      "preparation_tags": {
+        "0": 48,
+        "3": 57,
+        "4": 1431
+      }
+    },
+    {
+      "t": 1,
+      "home": 3,
+      "arm": 1,
+      "counts": {
+        "refusals": 332,
+        "other": 232,
+        "arrived": 23,
+        "wait": 1
+      },
+      "preparation_tags": {
+        "0": 54,
+        "3": 47,
+        "4": 1435
+      }
+    }
+  ]
+}

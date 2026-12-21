@@ -1,0 +1,1586 @@
+{
+  "path": [
+    0,
+    1,
+    5,
+    19,
+    14,
+    10
+  ],
+  "shorter_walks_then_first_then_second": [
+    [
+      60,
+      0,
+      0
+    ],
+    [
+      180,
+      0,
+      0
+    ],
+    [
+      540,
+      120,
+      0
+    ],
+    [
+      1620,
+      360,
+      0
+    ]
+  ],
+  "panels": [
+    {
+      "s": 1,
+      "t": 1,
+      "representatives": [
+        {
+          "log10_probability_given_supplied_settings": -1.3576981467768285,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                3,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "log10_probability_given_supplied_settings": -20.89405939353405,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "calibration": {
+        "initial_doublets": {
+          "0": [
+            [
+              0.28688392825172276,
+              -0.4715234028580245
+            ],
+            [
+              0.8160464830319882,
+              -0.1715559086687848
+            ]
+          ],
+          "1": [
+            [
+              -0.18841557731448605,
+              0.17744539535595047
+            ],
+            [
+              0.9330127018922193,
+              0.24999999999999997
+            ]
+          ],
+          "5": [
+            [
+              0.03521730673205946,
+              -0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              0.037337297911990024
+            ]
+          ],
+          "19": [
+            [
+              -0.18841557731448605,
+              0.17744539535595047
+            ],
+            [
+              0.9330127018922193,
+              0.24999999999999997
+            ]
+          ],
+          "14": [
+            [
+              0.03521730673205946,
+              -0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              0.037337297911990024
+            ]
+          ],
+          "10": [
+            [
+              -0.21266270208801,
+              0.056982799284702706
+            ],
+            [
+              0.89779539516016,
+              -0.3814327780297834
+            ]
+          ]
+        },
+        "steps": [
+          {
+            "pair": [
+              0,
+              1
+            ],
+            "approval": 0.8154658357629749,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "approval": 0.8413515000891961,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              5,
+              19
+            ],
+            "approval": 0.868058863606508,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              14,
+              19
+            ],
+            "approval": 0.8956140098471773,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              10,
+              14
+            ],
+            "approval": 0.9533761508115255,
+            "work_combinations": 9
+          }
+        ]
+      },
+      "marker": {
+        "load": [
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        "reserve2": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ],
+        "electric": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrasts": [
+        -1,
+        2,
+        0,
+        -1,
+        0,
+        -2,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      "enabled_sequence": [
+        {
+          "face": 9,
+          "incoming": 3,
+          "homes": [
+            5,
+            10,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "face": 5,
+          "incoming": -3,
+          "homes": [
+            0,
+            1,
+            5,
+            6,
+            15
+          ]
+        }
+      ],
+      "conditional_final_edge": -1
+    },
+    {
+      "s": 1,
+      "t": -1,
+      "representatives": [
+        {
+          "log10_probability_given_supplied_settings": -1.3576981467768285,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                3,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "log10_probability_given_supplied_settings": -20.89405939353405,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "calibration": {
+        "initial_doublets": {
+          "0": [
+            [
+              0.28688392825172276,
+              -0.4715234028580245
+            ],
+            [
+              0.8160464830319882,
+              -0.1715559086687848
+            ]
+          ],
+          "1": [
+            [
+              -0.18841557731448605,
+              0.17744539535595047
+            ],
+            [
+              0.9330127018922193,
+              0.24999999999999997
+            ]
+          ],
+          "5": [
+            [
+              0.03521730673205946,
+              -0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              0.037337297911990024
+            ]
+          ],
+          "19": [
+            [
+              -0.18841557731448605,
+              0.17744539535595047
+            ],
+            [
+              0.9330127018922193,
+              0.24999999999999997
+            ]
+          ],
+          "14": [
+            [
+              0.03521730673205946,
+              -0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              0.037337297911990024
+            ]
+          ],
+          "10": [
+            [
+              -0.21266270208801,
+              0.056982799284702706
+            ],
+            [
+              0.89779539516016,
+              -0.3814327780297834
+            ]
+          ]
+        },
+        "steps": [
+          {
+            "pair": [
+              0,
+              1
+            ],
+            "approval": 0.8154658357629749,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "approval": 0.8413515000891961,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              5,
+              19
+            ],
+            "approval": 0.868058863606508,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              14,
+              19
+            ],
+            "approval": 0.8956140098471773,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              10,
+              14
+            ],
+            "approval": 0.9533761508115255,
+            "work_combinations": 9
+          }
+        ]
+      },
+      "marker": {
+        "load": [
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "reserve2": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ],
+        "electric": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrasts": [
+        -1,
+        2,
+        0,
+        -1,
+        0,
+        -2,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      "enabled_sequence": [
+        {
+          "face": 9,
+          "incoming": 3,
+          "homes": [
+            5,
+            10,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "face": 5,
+          "incoming": -3,
+          "homes": [
+            0,
+            1,
+            5,
+            6,
+            15
+          ]
+        }
+      ],
+      "conditional_final_edge": -1
+    },
+    {
+      "s": -1,
+      "t": 1,
+      "representatives": [
+        {
+          "log10_probability_given_supplied_settings": -1.2362087119495846,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                3,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "log10_probability_given_supplied_settings": -21.473756615750766,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "calibration": {
+        "initial_doublets": {
+          "0": [
+            [
+              -0.2722675187968387,
+              0.07780680263724313
+            ],
+            [
+              0.4959842852375769,
+              0.8208630144359972
+            ]
+          ],
+          "1": [
+            [
+              0.07444997874508068,
+              -0.24788000882006941
+            ],
+            [
+              0.9330127018922193,
+              -0.24999999999999997
+            ]
+          ],
+          "5": [
+            [
+              0.03521730673205946,
+              0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              -0.037337297911990024
+            ]
+          ],
+          "19": [
+            [
+              0.07444997874508068,
+              -0.24788000882006941
+            ],
+            [
+              0.9330127018922193,
+              -0.24999999999999997
+            ]
+          ],
+          "14": [
+            [
+              0.03521730673205946,
+              0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              -0.037337297911990024
+            ]
+          ],
+          "10": [
+            [
+              -0.21266270208801,
+              0.056982799284702706
+            ],
+            [
+              0.89779539516016,
+              -0.3814327780297834
+            ]
+          ]
+        },
+        "steps": [
+          {
+            "pair": [
+              0,
+              1
+            ],
+            "approval": 0.8154658357629749,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "approval": 0.8413515000891958,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              5,
+              19
+            ],
+            "approval": 0.8680588636065083,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              14,
+              19
+            ],
+            "approval": 0.895614009847178,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              10,
+              14
+            ],
+            "approval": 0.9533761508115254,
+            "work_combinations": 9
+          }
+        ]
+      },
+      "marker": {
+        "load": [
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        "reserve2": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ],
+        "electric": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrasts": [
+        1,
+        -2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        -1,
+        -3,
+        0,
+        0
+      ],
+      "enabled_sequence": [
+        {
+          "face": 9,
+          "incoming": -3,
+          "homes": [
+            5,
+            10,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "face": 5,
+          "incoming": 3,
+          "homes": [
+            0,
+            1,
+            5,
+            6,
+            15
+          ]
+        }
+      ],
+      "conditional_final_edge": 1
+    },
+    {
+      "s": -1,
+      "t": -1,
+      "representatives": [
+        {
+          "log10_probability_given_supplied_settings": -1.2362087119495846,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                4
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                3,
+                3,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "log10_probability_given_supplied_settings": -21.473756615750766,
+          "contacts": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                1,
+                5
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                5,
+                19
+              ],
+              "choice": 1,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                14,
+                19
+              ],
+              "choice": 0,
+              "outcome": "odd",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "waiting",
+              "answers": [
+                "wait",
+                "ready"
+              ]
+            },
+            {
+              "pair": [
+                10,
+                14
+              ],
+              "choice": 0,
+              "outcome": "strict",
+              "answers": [
+                "ready",
+                "ready",
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "calibration": {
+        "initial_doublets": {
+          "0": [
+            [
+              -0.2722675187968387,
+              0.07780680263724313
+            ],
+            [
+              0.4959842852375769,
+              0.8208630144359972
+            ]
+          ],
+          "1": [
+            [
+              0.07444997874508068,
+              -0.24788000882006941
+            ],
+            [
+              0.9330127018922193,
+              -0.24999999999999997
+            ]
+          ],
+          "5": [
+            [
+              0.03521730673205946,
+              0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              -0.037337297911990024
+            ]
+          ],
+          "19": [
+            [
+              0.07444997874508068,
+              -0.24788000882006941
+            ],
+            [
+              0.9330127018922193,
+              -0.24999999999999997
+            ]
+          ],
+          "14": [
+            [
+              0.03521730673205946,
+              0.13143277802978337
+            ],
+            [
+              0.989995501176922,
+              -0.037337297911990024
+            ]
+          ],
+          "10": [
+            [
+              -0.21266270208801,
+              0.056982799284702706
+            ],
+            [
+              0.89779539516016,
+              -0.3814327780297834
+            ]
+          ]
+        },
+        "steps": [
+          {
+            "pair": [
+              0,
+              1
+            ],
+            "approval": 0.8154658357629749,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "approval": 0.8413515000891958,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              5,
+              19
+            ],
+            "approval": 0.8680588636065083,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              14,
+              19
+            ],
+            "approval": 0.895614009847178,
+            "work_combinations": 3
+          },
+          {
+            "pair": [
+              10,
+              14
+            ],
+            "approval": 0.9533761508115254,
+            "work_combinations": 9
+          }
+        ]
+      },
+      "marker": {
+        "load": [
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "reserve2": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ],
+        "electric": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrasts": [
+        1,
+        -2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        -1,
+        -3,
+        0,
+        0
+      ],
+      "enabled_sequence": [
+        {
+          "face": 9,
+          "incoming": -3,
+          "homes": [
+            5,
+            10,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "face": 5,
+          "incoming": 3,
+          "homes": [
+            0,
+            1,
+            5,
+            6,
+            15
+          ]
+        }
+      ],
+      "conditional_final_edge": 1
+    }
+  ]
+}
