@@ -67,7 +67,7 @@ def by_radius(f, g, a, b):
     return a * (f + g + (f - g) * mag * mag) / (2 * f)
 
 
-def unpack(info, tape, name):
+def unpack(info, tape, name, *, axial=True):
     near = info["neighbors"]
     n = len(near)
     data = np.stack([rows_at(tape["lab"][:, i], "release") for i in range(n)], axis=1)
@@ -80,7 +80,9 @@ def unpack(info, tape, name):
     meet = {}
     counts = Counter(atlas.clocks(near, tape["lab"], data[:, :, 0]))
     calibrated = {}
-    for h in range(n):
+    # The pressure fit assumes only axial impulse passes between
+    # partners. It does not apply to a full recoil exchange.
+    for h in range(n if axial else 0):
         estimate(data[1:, h], Counter(), h, [], "release", calibrated)
         if h in calibrated:
             counts["axes"] += 1

@@ -12,7 +12,7 @@ from .travel import follow
 
 
 class Panel:
-    def __init__(self, info, tape, name):
+    def __init__(self, info, tape, name, *, axial=True):
         self.near = info["neighbors"]
         (
             self.data,
@@ -23,7 +23,7 @@ class Panel:
             self.meet,
             self.calibrated,
             self.counts,
-        ) = reader.unpack(info, tape, name)
+        ) = reader.unpack(info, tape, name, axial=axial)
 
     def prior(self, event):
         t, b = event
@@ -59,10 +59,10 @@ class Panel:
         return [int(h), int(self.data[s, h, 0])]
 
 
-def pilot(info, tape, name, arm):
+def pilot(info, tape, name, arm, *, axial=True):
     if (name, arm) != ("spindle", "blind"):
         return [], {}
-    p = Panel(info, tape, name)
+    p = Panel(info, tape, name, axial=axial)
     rows = []
     for a, b, eps in p.starts():
         rows.append(

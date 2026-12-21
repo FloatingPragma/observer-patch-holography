@@ -54,6 +54,53 @@ choice of steering identifies an electron. Spin,
 exchange, a common proper clock for independent devices
 and a laboratory scale remain open.
 
+### Which forecasts separated the rules?
+
+On four fresh bookings the learned comparisons cover all
+2,560 eligible two-bend taps and all 1,693 three-bend taps
+of the corner law. Of those, 1,196 pairs and 634 triples
+follow the pressure calibrations at the homes involved.
+The coherent rule's label comparison covers all its own
+eligible taps. The [counts and manifest digests](results.json)
+include both intersections and exclusions.
+
+| Corner hand and steering | Three bends | Eligible flights | Right landing, pressure, power and time | Also reweighed | All three homes calibrated beforehand and reweighed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Spindle on | 423 | 238 | 238 | 237 | 76 |
+| Loom on | 419 | 220 | 220 | 220 | 58 |
+| Spindle off | 432 | 227 | 227 | 226 | 122 |
+| Loom off | 419 | 191 | 191 | 191 | 73 |
+
+With steering on, 161 triples lacked two resolvable
+alternative impacts, 110 were crowded, 109 had active
+controls, three ended and one lacked a clock reading.
+Of 458 issued forecasts, 330 go to the far home. Matching
+port numbers misses 45 landings on each hand. Ignoring
+steering misses 54 with Spindle and 59 with Loom. In the
+disabled arm the ordinary pilot gets all 418. Applying
+steering anyway misses 81 and 56 respectively. The two
+missing second weights are unresolved at the precision
+cut. Counts describe overlapping observations.
+
+In the older coherent law, matching port numbers instead
+gets all 501 eligible landings with steering on. Applying
+the corner calibration to those reports misses 52 on
+Spindle and 58 on Loom. For the new law the finite memory
+reproduced all 16 releases, including the journals,
+record arrays and both receivers' receipts.
+
+For example, on Level 2 seed 127193 with Spindle and
+steering on, a negative carrier turns at 307, 306 and
+318 at their respective marks 1579, 1618 and 1570.
+All three have earlier pressure calibrations. The
+first phases give a weight of 0.432993 to 0.433036.
+The predicted third scalar is −0.719 to −0.689.
+Both rivals predict onward motion. The carrier returns
+to 318 at its mark 1572 as the calibration predicts.
+The measured pressure is 1.657908, power 1.713522
+and duration 0.563440. The second weighing gives
+0.432903 to 0.433085.
+
 ## 2b · Emergent consensus universe
 
 Home 0 and home 79 at Level 1 or home 319 at Level 2
@@ -76,6 +123,18 @@ pressure directions. The [separate check](contact.py)
 conditions on one contact at a time without pooling its
 neighbors. Neither inference fixes curvature away from
 the measured guides.
+
+With steering on, none of 193 repeatedly observed
+corner contacts excludes opposing normals. In the
+coherent law 118 of 298 exclude them. Requiring prior
+calibrations at both ends leaves zero of 84 and 54 of
+125 respectively. The disabled controls give zero of
+266 and 111 of 314 without that restriction. These are
+counts of contacts within runs. The two laws can expose
+different contacts. In just 30 of the 193 active corner
+cases the separate determinant bound by itself forces
+an obtuse angle. Most contacts leave more freedom than
+the pooled fit.
 
 ## Replay
 
