@@ -1,0 +1,129 @@
+"""Booked launches. Every question goes through the full comparison."""
+
+from concurrent.futures import ProcessPoolExecutor
+import gzip
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+import numpy as np
+
+from ..duet.openwave import loop
+from ..duet.openwave.calorimeter.flight import apparatus
+from ..duet.quantum.instrument import event
+from .candidate import Split, duet
+
+ARCHIVE = Path(__file__).with_name("releases.gz")
+SEED = 202612218
+DELAYS = (0, 24, 49, 74, 99)
+REPEATS = (1024, 1024, 64, 64)
+PROBES = 12
+EXTRA = Path(__file__).with_name("offset.gz")
+OFFSET = 11
+
+
+def extra_keys():
+    return ((0, i) for i in range(10000, 10512))
+
+
+def keys():
+    for arm, n in enumerate(REPEATS):
+        for i in range(len(DELAYS) * n):
+            yield arm, i
+
+
+def opening(key):
+    arm, i = key
+    sign = 1 - 2 * (i % 2)
+    graph, adj, bound = apparatus()
+    loads = np.ones(20, int)
+    loads[:2] = 1 + sign, 1 - sign
+    if arm == 3:
+        sim = duet.ExponentialRepair(loads, *graph)
+    else:
+        sim = Split(loads, *graph, pay=arm != 2)
+    sim.reserve2[:] = 6
+    sim.reserve2[[0, 6, 15]] = (10, 8, 8 if arm == 0 else 7)
+    sim.hands[:] = np.eye(5)[4]
+    sim.hands[0] = np.eye(5)[0]
+    sim.hands[4] = np.eye(5)[4 * ((i // 2) % 2)]
+    sim.energy2 = sim.total()
+    sim.check()
+    return sim, sign, adj, bound
+
+
+def one(key, delay=None):
+    arm, i = key
+    rng = np.random.default_rng([SEED, arm, i])
+    sim, sign, adj, bound = opening(key)
+    rows = []
+
+    def ask(op):
+        record, readings = sim.compare(op, rng)
+        mask = sum((a["answer"] == "ready") << j for j, a in enumerate(readings[:2]))
+        row = [op.kind, op.index, op.choice, mask, record["outcome"]]
+        if op.kind == "load":
+            row.extend([record["before"], record["after"], [a["answer"] for a in readings[2:]]])
+        rows.append(row)
+        if len(rows) > 10000:
+            raise RuntimeError(f"unfinished launch {key}")
+        return record["outcome"], mask
+
+    def booked(op, expected):
+        while True:
+            result, _ = ask(op)
+            if result != "waiting":
+                assert result == expected
+                return
+
+    def collect(sender, receiver):
+        pay = event(sim, [sender, receiver], 0, "reserve")
+        while ask(pay)[0] != "empty_reserve":
+            pass
+
+    booked(loop.move(sim, 0, 6, sign), "odd")
+    collect(0, 4)
+    probe = event(sim, [3, 4], 0, "reserve")
+    for _ in range(PROBES):
+        ask(probe)
+    empty = event(sim, [6, 16], 1, "reserve")
+    ticks = DELAYS[i // REPEATS[arm]] if delay is None else delay
+    while ticks:
+        ticks -= ask(empty)[1] & 1
+    result, _ = ask(loop.move(sim, 6, 15, sign))
+    if result == "odd":
+        collect(6, 16)
+        booked(loop.move(sim, 15, 6, sign), "odd")
+    booked(loop.move(sim, 6, 0, sign), "odd")
+    booked(event(sim, [0, 1], 0), "strict")
+    sim.budget_check()
+    assert np.all(sim.load == 1) and max(abs(sim.cycles.T @ sim.electric)) == 1
+    assert duet.sphere._consent(sim.load, np.array(adj).T, bound) == 0
+    bank = [1 << h for h in range(20)]
+    for _ in range(bound):
+        bank = [m | bank[a] | bank[b] | bank[c] for m, (a, b, c) in zip(bank, adj, strict=True)]
+    assert all(m == (1 << 20) - 1 for m in bank)
+    return rows
+
+
+def offset(key):
+    return one(key, delay=OFFSET)
+
+
+def generate(workers, followup=False):
+    if not __debug__:
+        raise RuntimeError("Enable the custody checks")
+    path, run, sample = (EXTRA, offset, extra_keys) if followup else (ARCHIVE, one, keys)
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        rows = list(pool.map(run, sample(), chunksize=8))
+    raw = json.dumps(rows, separators=(",", ":"), allow_nan=False).encode()
+    if not path.exists():
+        with path.open("xb") as f:
+            f.write(gzip.compress(raw, compresslevel=6, mtime=0))
+    assert gzip.decompress(path.read_bytes()) == raw
+    print(len(rows), sha256(raw).hexdigest())
+
+
+if __name__ == "__main__":
+    generate(int(sys.argv[1]) if len(sys.argv) > 1 else 3, "--offset" in sys.argv)
