@@ -8,7 +8,10 @@ to the [single travelling the other way](second_visit/ECHO.md).
 Fewer pairs of tags qualified for that comparison than predicted.
 On [25,929 returns](second_visit/BRACKET.md) the two homes count
 different numbers of questions. Selecting a return explains the
-observed excess of .801 questions at 0.
+observed excess of .801 questions at 0. A [forecast at launch](second_visit/SILENCE.md)
+predicts how often 6 ticks before 0 hears back. A separate survival
+measurement lets the observers infer the relative frequencies of
+their contacts.
 
 **Can one clock predict three exits?** On a [free visit at 6](collective_modes/README.md)
 the two signs give different damped beats. Early conditional readings

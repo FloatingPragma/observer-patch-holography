@@ -53,6 +53,18 @@ def tail(n, p, k):
 def audit(initial, subsequent, analytic):
     one, two = stage_counts(initial, subsequent)
     prob = np.array([prediction(x) for x in analytic["panels"]])
+    # Condition on the six equally likely load settings at approval.
+    # H holds before refund has probability 5 / 6**(H+1) given refund.
+    z = np.exp(1j * np.pi / 6)
+    tag = (1 + 1 / np.sqrt(5)) * (1 - (5 / (z * (6 - z))).real) / 4
+    np.testing.assert_allclose(prob[:, 0], 1 / 5, atol=1e-12, rtol=0)
+    np.testing.assert_allclose(prob[:, 1], tag, atol=1e-12, rtol=0)
+    streams = [
+        np.random.default_rng([seed, bit]).bit_generator.state["state"]
+        for seed in [sample.SEED, *confirm.SEEDS] for bit in (0, 1)
+    ]
+    for key in ("state", "inc"):
+        assert len({x[key] for x in streams}) == len(streams)
     results = {}
     for label, counts, seeds in (
         ("first", one, 1),
@@ -72,6 +84,8 @@ def audit(initial, subsequent, analytic):
             standardized=((draws - expected) / sd).tolist(),
             informative_expected=float(n * exposure.sum()),
             lower_tail=tail(n, exposure, int(draws[4])),
+            refund_tail=float(binom.cdf(draws[0], 2 * n, 1 / 5)),
+            first_tag_tail=float(binom.cdf(draws[1], draws[0], tag)),
         )
     return results
 

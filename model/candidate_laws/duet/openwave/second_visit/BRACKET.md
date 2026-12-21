@@ -96,3 +96,7 @@ on every bracket. A noisy clock model, a material process and
 additional elapsed intervals can all fit this comparison. It gives
 no unique conversion to proper time and no evidence for a
 gravitational lapse from the raw 1.25789 ratio.
+
+The [silent return test](SILENCE.md) recovers the relative
+frequencies of questions from a separate survival measurement.
+It also predicts how often 6 can tick before 0 hears back.
