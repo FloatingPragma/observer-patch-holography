@@ -49,12 +49,21 @@ jobs:
   law:
     name: Unison Spindle law and model tests
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 65
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
+      OPH_REPLAY_KERNEL: ${{ github.workspace }}/temp/replay-collider/docs/kernel
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Fetch the portable arithmetic for the sealed histories
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: muellerberndt/large-defect-collider
+          ref: 5e1371f8276a9b01989c3dbc855c178da660f31d
+          path: temp/replay-collider
+          sparse-checkout: docs/kernel
+          persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
@@ -65,7 +74,7 @@ jobs:
       # model/executable_model/test_spindle.py settles the eight stored Spindle runs again and compares home.json and
       # the integer receipts; the floating-point arrays depend on the BLAS build and are not compared here.
       - name: Tests of the model
-        run: python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model
+        run: python -B -m pytest -q -W error -n 4 --dist loadfile --durations=12 -o consider_namespace_packages=true model
 
   papers:
     name: Papers and book

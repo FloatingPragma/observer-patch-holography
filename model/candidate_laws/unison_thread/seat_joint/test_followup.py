@@ -7,9 +7,12 @@ from math import log
 from zipfile import ZipFile
 
 import numpy as np
+import pytest
 
 from ..reading_check import check_readings
 from . import local, extension, run, reach, test_phase as phase, test_joint
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def test_local_choices():

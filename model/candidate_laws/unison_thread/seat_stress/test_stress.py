@@ -4,10 +4,13 @@ from math import log, sqrt
 import json
 
 import numpy as np
+import pytest
 
 from . import cross, flow, innovation, matched, settle
 from ..reader import arrangements
 from .forecast import circuits
+
+pytestmark = pytest.mark.usefixtures("archive_arithmetic")
 
 
 def compare(actual, saved):

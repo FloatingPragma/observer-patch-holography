@@ -9,12 +9,12 @@ import zlib
 
 import numpy as np
 
-from ..chime import ports, sphere
+from ..chime import sphere
 from ..unison import versions
 from ..unison.candidate import appointments
 from ..unison_dwell.read import receive
 from ..unison_weave.law import Weave
-from .connection import Mesh, S, adj, central, channels
+from .connection import Mesh, S, adj, central, channels, turns
 
 HERE = Path(__file__).parent
 BOOKINGS = [(l, b+l+1) for l in (1, 2) for b in (6090, 7090, 8090, 9090)]
@@ -22,9 +22,7 @@ BOOKINGS = [(l, b+l+1) for l in (1, 2) for b in (6090, 7090, 8090, 9090)]
 
 class Loom(Weave):
     def turns(self, lo, hi):
-        z = np.sqrt(S)*(lo-hi)/2
-        c = np.expm1(1j*z)[:, None, None]
-        return np.eye(5) + c*ports.P[self.port] + c.conj()*ports.Q[self.port]
+        return turns(self.port, lo - hi)
 
     def tick(self):
         self.word[:, 3:] *= np.exp(-1j*versions.THETA)
