@@ -1,5 +1,8 @@
 # Can two receivers distinguish a whole passage from two halves?
 
+The [two payment comparison](CHARGE_UNIT.md) tests a fractional
+reading against a mixture of whole passages.
+
 ## Predictions fixed before running the comparison
 
 Follow one sign from 0 to 19 or 17. Use the five-home cut

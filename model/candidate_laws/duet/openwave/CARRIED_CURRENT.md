@@ -19,6 +19,8 @@ code. A [clock bound](PHASE_LIMIT.md) limits the sensitivity of late
 detectors per opening, including all waits and failed matches.
 
 [Calculation](carried_current.py) · [Record](carried_current.json).
+The [return time comparison](TIME_READER.md) reaches the same rank
+without local detector tags after launch.
 Run `python -m model.candidate_laws.duet.openwave.carried_current`
 from the repository root. Entries are calculated probabilities of
 observer records, with finite interval checks of rank.

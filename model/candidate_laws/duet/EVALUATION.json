@@ -47,6 +47,41 @@
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "All declared inputs pass the provenance and forbidden-input checks."
   },
+  "time_reader": {
+   "title": "Which inputs can return times distinguish?",
+   "why": "Can one clock predict a separate detector without using the traveller’s later phase tags?",
+   "status": "pass",
+   "detail": "Return deadlines recover 10 components including normalization. They predict work tag zero at 15 with probability 0.188839 in a separate cancellation test.",
+   "source": "model/candidate_laws/duet/openwave/TIME_READER.md"
+  },
+  "return_time": {
+   "title": "Two clocks on the same return",
+   "why": "Does the phase affect free motion after launch with all later answers included?",
+   "status": "pass",
+   "detail": "Observer 0 expects 15.21337 ticks for a double and 15.21817 for a vacancy. Observer 6 has one geometric law.",
+   "source": "model/candidate_laws/duet/openwave/RETURN_TIME.md"
+  },
+  "quiet_probe": {
+   "title": "A stationary receiver",
+   "why": "Can a second home detect a trail before it changes a load or price?",
+   "status": "pass",
+   "detail": "At 2 the payment probability changes by 0.00006765. The same comparison through 8 gives zero change.",
+   "source": "model/candidate_laws/duet/openwave/QUIET_PROBE.md"
+  },
+  "charge_unit": {
+   "title": "A unit from two work readings",
+   "why": "Can a fractional mean be distinguished from a fixed fractional signal?",
+   "status": "pass",
+   "detail": "Work fixes an integer in 10 comparisons. A mean of one half from whole passages requires a work excess of at least one quarter.",
+   "source": "model/candidate_laws/duet/openwave/CHARGE_UNIT.md"
+  },
+  "polarization": {
+   "title": "Polarization and another sign’s motion",
+   "why": "Can later motion distinguish a polarization when the original phase tags are hidden?",
+   "status": "pass",
+   "detail": "Two axes 0.878643 radians apart are inferred from motion of a third sign after cancellation.",
+   "source": "model/candidate_laws/duet/openwave/POLARIZATION.md"
+  },
   "loop": {
    "title": "Carried phase after a circuit",
    "why": "Does the same travelling sign reveal an interior crossing with matched endpoint records?",
@@ -667,7 +702,8 @@
       "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
       "model/candidate_laws/duet/openwave/FREE_PHASE.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -706,7 +742,9 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
-      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "model/candidate_laws/duet/openwave/TIME_READER.md",
+      "model/candidate_laws/duet/openwave/POLARIZATION.md"
      ],
      "note": "A mobile sign carries two distinguishable hand classes. The comparison does not identify particle species or establish exchange statistics."
     }
@@ -762,6 +800,7 @@
      "upstream_number": 1,
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/SPLIT.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -776,11 +815,11 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
      ],
-     "note": "Motion, work and return phase resolve a signed unit crossing one of two gates. A simultaneous half-strength response would change the readings. The load alphabet is declared. Electric charge and the impossibility of separated electric halves remain open.",
+     "note": "Two payments force a whole trail reading given equal sharing and the reserve lattice. A mean half has a different writing cost from a fixed half. Electric identity and the impossibility of separated electric halves remain open.",
      "row_review": {
-      "reading": "Motion, work and return phase resolve a signed unit crossing one of two gates. A simultaneous half-strength response would change the readings.",
-      "limit": "The load alphabet is declared. Electric charge and the impossibility of separated electric halves remain open.",
-      "source": "model/candidate_laws/duet/openwave/SPLIT.md",
+      "reading": "Two payments force a whole trail reading given equal sharing and the reserve lattice. A mean half has a different writing cost from a fixed half.",
+      "limit": "Electric identity and the impossibility of separated electric halves remain open.",
+      "source": "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -804,7 +843,9 @@
       "model/candidate_laws/duet/openwave/TICKS.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/SELF_START.md",
-      "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md"
+      "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md",
+      "model/candidate_laws/duet/openwave/TIME_READER.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -837,7 +878,9 @@
       "model/candidate_laws/duet/openwave/CLOCK_CONTROL.md",
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/SELF_START.md",
-      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md"
+      "model/candidate_laws/duet/openwave/RETURN_CALIBRATION.md",
+      "model/candidate_laws/duet/openwave/TIME_READER.md",
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -892,20 +935,22 @@
      "upstream_number": 5,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/BACKREACTION.md",
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "model/candidate_laws/duet/openwave/QUIET_PROBE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
      ],
-     "note": "A remote face repair removes a shift of 0.277778 radians on a travelling sign read at cancellation. This phase treats both doublet polarizations alike. A static dipole, Larmor precession and a common moment giving g near 2 remain open.",
+     "note": "A third sign’s motion reveals two polarization axes after the original pair cancels. Its travelling doublet polarization is invisible before cancellation. A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
      "row_review": {
-      "reading": "A remote face repair removes a shift of 0.277778 radians on a travelling sign read at cancellation.",
-      "limit": "This phase treats both doublet polarizations alike. A static dipole, Larmor precession and a common moment giving g near 2 remain open.",
-      "source": "model/candidate_laws/duet/openwave/LOOP.md",
+      "reading": "A third sign’s motion reveals two polarization axes after the original pair cancels. Its travelling doublet polarization is invisible before cancellation.",
+      "limit": "A stationary dipole and Larmor response with a shared moment giving g near two remain open.",
+      "source": "model/candidate_laws/duet/openwave/POLARIZATION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -921,7 +966,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/ROTATION.md",
       "model/candidate_laws/duet/openwave/README.md",
-      "model/candidate_laws/duet/openwave/TURN_WORDS.md"
+      "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "model/candidate_laws/duet/openwave/POLARIZATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -981,7 +1027,9 @@
       "model/candidate_laws/duet/openwave/CIRCULATION.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/LISTENERS.md"
+      "model/candidate_laws/duet/openwave/LISTENERS.md",
+      "model/candidate_laws/duet/openwave/TIME_READER.md",
+      "model/candidate_laws/duet/openwave/POLARIZATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -1081,7 +1129,8 @@
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
-      "model/candidate_laws/duet/openwave/LOOP.md"
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
@@ -1286,7 +1335,10 @@
       "model/candidate_laws/duet/openwave/RETURN_LINK.md",
       "model/candidate_laws/duet/openwave/FREE_PHASE.md",
       "model/candidate_laws/duet/openwave/LOOP.md",
-      "model/candidate_laws/duet/openwave/SEPARATION_WORK.md"
+      "model/candidate_laws/duet/openwave/SEPARATION_WORK.md",
+      "model/candidate_laws/duet/openwave/QUIET_PROBE.md",
+      "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
+      "model/candidate_laws/duet/openwave/POLARIZATION.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1310,7 +1362,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/DISPERSION.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -1461,7 +1514,8 @@
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/GRAVITY.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/QUIET_PROBE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -1537,6 +1591,7 @@
      "upstream_number": 30,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/TIME_READER.md",
       "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
       "model/candidate_laws/duet/openwave/CYCLE.md",
       "model/candidate_laws/duet/openwave/TRANSPORT_CLOCK.md",
@@ -1549,16 +1604,17 @@
       "model/candidate_laws/duet/openwave/PAIR_ENERGY.md",
       "model/candidate_laws/duet/openwave/SELF_START.md",
       "model/candidate_laws/duet/openwave/RECOIL.md",
-      "model/candidate_laws/duet/openwave/LOOP.md"
+      "model/candidate_laws/duet/openwave/LOOP.md",
+      "model/candidate_laws/duet/openwave/RETURN_TIME.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "The moving sign carries phase. Means of fixed detectors on its ready clock converge at fixed finite work. Damped motion and reconstruction from the turns remain possible. No independent wavelength, inertial mass or massive dispersion has been established.",
+     "note": "The sender’s return times reveal triplet phase and predict a separate work measurement. Holds and readiness account for the delay. An independent wavelength, inertial mass and massive dispersion remain open.",
      "row_review": {
-      "reading": "The moving sign carries phase. Means of fixed detectors on its ready clock converge at fixed finite work. Damped motion and reconstruction from the turns remain possible.",
-      "limit": "No independent wavelength, inertial mass or massive dispersion has been established.",
-      "source": "model/candidate_laws/duet/openwave/FIRST_RETURN.md",
+      "reading": "The sender’s return times reveal triplet phase and predict a separate work measurement. Holds and readiness account for the delay.",
+      "limit": "An independent wavelength, inertial mass and massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/TIME_READER.md",
       "expected_mark": "🚧",
       "assessed": true
      }

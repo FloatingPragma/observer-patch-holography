@@ -8,6 +8,7 @@ edge reading. Earlier directions remain in the observers' records.
 
 [Calculation](ring_gate.py) · [Receipt](ring_gate.json) ·
 [Closed trails](COPY_WORK.md) · [Two gates](SPLIT.md).
+The [stationary single](QUIET_PROBE.md) also responds on a hold.
 From the repository root run
 
 ~~~sh
