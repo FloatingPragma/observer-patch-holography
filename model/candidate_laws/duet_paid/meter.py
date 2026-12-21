@@ -164,8 +164,9 @@ def ticket(rng):
     return int(hits[0] // 2) + 1 if len(hits) else 0
 
 
-def cycle(sim, probs, rng):
-    n = ticket(rng)
+def cycle(sim, probs, rng, n=None):
+    if n is None:
+        n = ticket(rng)
     start = sim.reserve2.copy()
     assert start[5] > 6
     sim.reserve2[5] -= 1

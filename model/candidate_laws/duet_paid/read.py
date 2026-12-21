@@ -164,6 +164,10 @@ def compare(a, b):
         assert a.keys() == b.keys()
         for k in a:
             compare(a[k], b[k])
+    elif isinstance(b, list):
+        assert isinstance(a, list)
+        for item, expected in zip(a, b, strict=True):
+            compare(item, expected)
     elif isinstance(b, float):
         np.testing.assert_allclose(a, b, rtol=1e-8, atol=1e-8)
     else:

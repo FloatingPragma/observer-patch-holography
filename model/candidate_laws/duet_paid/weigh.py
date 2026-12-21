@@ -18,9 +18,13 @@ COUNT = 4096
 def cash_interval(paid):
     """Simultaneous two-sided Clopper-Pearson. Cover even the censored tail."""
     tail = 0.01 / (2 * 18)
+    if not 0 <= paid <= COUNT:
+        raise ValueError("Invalid payment count")
     lower = beta.ppf(tail, paid, COUNT - paid + 1) if paid else 0.0
     upper = beta.isf(tail, paid + 1, COUNT - paid) if paid < COUNT else 1.0
-    angles = (asin(max(0, 4 * lower / pi)), asin(min(1, 4 * (upper + 1 / 513) / pi)))
+    if lower > pi / 4:
+        raise ValueError("Payments incompatible with the lottery response")
+    angles = (asin(4 * lower / pi), asin(min(1, 4 * (upper + 1 / 513) / pi)))
     return (float(lower), float(upper)), angles
 
 
