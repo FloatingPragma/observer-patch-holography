@@ -1,5 +1,12 @@
 # Duet particle and field tests
 
+**What do the clocks weigh?** In [four preparations](energy_clock/README.md)
+the contact storing a unit and the destination of the spare reserve
+can be chosen separately. The clocks distinguish only the latter.
+[An incoming charge](energy_clock/WEIGH.md) locates the stored unit.
+[The same cancellation receipts](energy_clock/FIXED.md) can accompany
+different local energy readings.
+
 **Can a second pair detect the first cancellation?** A
 [phase comparison at 6](free_signal/README.md) works with unsteered
 contacts after preparation. [Two local sums](free_signal/TWO.md)

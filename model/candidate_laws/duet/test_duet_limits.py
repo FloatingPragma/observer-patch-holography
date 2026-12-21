@@ -533,3 +533,41 @@ def test_free_signal_link_from_two_receipts():
             assert [predicted] == before["electric"]
             recovered[predicted] += 1
     assert recovered == {-1: 2, 0: 42, 1: 4}
+
+def test_energy_clock_antipodal_preparation():
+    from .openwave.energy_clock import prepare, weigh, calibrate
+
+    preparations = prepare.verify()["cases"]
+    bills = weigh.verify()["cases"]
+    assert set(bills) == set(preparations) == {"AA", "AB", "BA", "BB"}
+    for name, record in bills.items():
+        assert record["original_work"][name[0]] == 1
+        assert record["active"][name[0]]["stored"] == 1
+    assert calibrate.verify()["branches"] == 6840
+
+
+def test_energy_clock_paid_reply():
+    from .openwave.energy_clock import bounds, draw, echo
+
+    theory = echo.verify()
+    upper = bounds.verify()["intervals"]
+    sample = draw.verify()
+    assert upper["A"]["ticks"][0][1] < upper["B"]["ticks"][0][0]
+    for arm, observed in sample["arms"].items():
+        assert observed["chi2"] < 16
+        for k, forecast in enumerate(theory["unmixed"][arm]["ticks"]):
+            assert abs(observed["ticks"]["mean"][k] - forecast) < 5 * observed["ticks"]["se"][k]
+        left, right = theory["all"][arm]["corrected"]
+        assert left == pytest.approx(right, abs=1e-8)
+
+
+def test_energy_clock_stress_and_larger_readers():
+    from .openwave.energy_clock import fixed, rim, stationary
+
+    rep = stationary.verify()
+    assert rep["excess_halves"]["AB"] == rep["excess_halves"]["BA"]
+    assert rep["min_slope_errors"]["direct"] == pytest.approx(np.log(3) / 2)
+    assert sum(rep["paths_by_length"].values()) == 6300
+    assert len(rim.verify()["regions"]) == 16
+    for cut, ratio in zip(fixed.verify()["cuts"], (3, 2), strict=True):
+        assert cut["readings"]["internal"]["entropy_slope"] == pytest.approx(np.log(ratio))
