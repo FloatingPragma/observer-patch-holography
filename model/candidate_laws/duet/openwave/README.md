@@ -78,6 +78,14 @@ travelling label to a loss of sensitivity to phase between blocks.
 After the last cancellation [two witnesses](LISTENERS.md) can agree
 on a common record without detecting an outgoing wave.
 
+**How much can a hand remember at one score?** On 0–1 two
+orientations give [opposite final answers](TURN_MEMORY.md) after
+the same return, ticks and work readings. A classical model with
+the same update on every hold needs 24 memory states for the two
+series of exact tag probabilities. On 5–19 [reversing two
+holds](UPPER_ORDER.md) changes the final answer even when all
+hands stay in the upper doublet until detection.
+
 **A source leaves work that a second sign can measure.** A
 [face comparison](DEFLECTION.md) can change the direction of the
 second sign. Averaging six matched source routes gives a

@@ -31,7 +31,7 @@ move arrives at 15 with reserve 3, and the opposite at 10 still has
 reserve 3. All other stores have returned to the floor.
 
 Between arrival at 6 and departure to 15, match one of four local
-words on the **same** 0–6 contact and holding setting:
+words on the **same** 0–6 contact and holding setting.
 
 * Empty word, so the next own question at 6 is the onward move.
 * Four R questions. Home 6 is ready and 0 waits.
@@ -49,7 +49,7 @@ and 5 questions. R and H give the same traveller counts while
 changing the admitted turn. W and the empty word have the same
 ready-count pace but different question counts. Home 15 and home
 10 have no earlier questions before their own prescribed events.
-The clock at 0 also belongs to the match; its mark count differs on
+The clock at 0 also belongs to the match. Its mark count differs on
 H because it answers ready there.
 
 Match the next question at 15 to the first at 10, a successful 10–15
@@ -69,7 +69,7 @@ list condition, without affecting the law. Every other history is
 a miss. The receipt includes the strict-match probability per opening,
 from about $4.1\times10^{-6}$ for the empty word down to about
 $4.2\times10^{-22}$ for the four-wait word. These are rare local
-records; the branch calculation makes no claim to empirical precision.
+records. The branch calculation makes no claim to empirical precision.
 
 ## 2 · A separate field-work calibration
 
@@ -79,8 +79,8 @@ Identify the edge contribution independently by a native *odd*
 move with the same signed edge change. For the blank stop, open an
 upper sign at 15, a single at 10, each with reserve 3.5, and match
 its move to 10. The paid work is one unit. For the live-edge control
-below, use the actual retrace immediately after the first move on
-that control; the odd move returning across the written edge refunds
+below, retrace the first move immediately. The odd move returning
+across the written edge refunds
 one unit. Both branches have positive probability. The executable
 checks that the before and after edge readings in the independent odd
 comparison exactly agree with those in the corresponding strict stop.
@@ -135,7 +135,7 @@ complete per-opening score. These long matches are very rare.
 
 At the final empty question the incoming reserve of each receiving
 home predicts its own ready probability independently of the
-stop tags: .94636886 after one half and .88903126 after three.
+stop tags. It predicts .94636886 after one half and .88903126 after three.
 The native executable verifies those probabilities. This is a
 spendable-payment check and a separate readiness reading of the
 amount actually received.
@@ -156,7 +156,7 @@ all strict work and phase branches, checks positive native branch
 weights, and calculates the post-stop payment-list probabilities
 for each possible pair of sharp phase outcomes. Both payees' amounts
 are unchanged under these branch choices. Selection on both successful
-payment lists can change the normalized work-tag probability; the
+payment lists can change the normalized work-tag probability. The
 receipt gives that conditional value as well as the unconditional
 strict-tag distribution.
 
@@ -193,8 +193,8 @@ across arriving clock and turn histories and an actual live-edge
 refund. For a relativistic energy interpretation a separately
 calibrated inertial velocity and a rest-energy reference on the same
 identified excitation are still needed. The paired release supplies
-a per-encounter work unit; it does not by itself fix an isolated
-sign's inertial mass. The native complementary store can vary its
+a work unit per encounter. The inertial mass of an isolated sign
+remains unknown. The native complementary store can vary its
 hand score at fixed paid price, and a different effective energy
 reader may contain other information. Neither the contact-count pace
 nor the noisy hand work tags establish a physical dispersion relation.

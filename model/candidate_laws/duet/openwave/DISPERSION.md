@@ -183,3 +183,10 @@ only the reserve current and these loops.
 The [clock and field join](../../../../Lean/Geometry/CommonWorldMaxwellClockJoin.lean#L176)
 requires the same measured event at each index. A clock response and
 a phase measured on a different preparation do not supply that premise.
+
+The [round trip on 0–1](TRIP_TICKS.md) compares two calibrated
+phase readings with home ticks on the same histories. Even allowing
+waits to count, one common additive conversion by price gives more
+time to the late traveller than to home. That rules out this
+conversion with a flat inertial home. The clock of the present
+occupancy test has no such independent calibration.

@@ -21,14 +21,14 @@ estimates from a new sampled history.
 Use the same tagged 0→6 launch, with the opposite sign at 13 and
 post-launch reserves 3 or 3.5 at both homes. Follow both signs of
 this preparation. Home 6 receives the ground input after the
-native mixing turn; home 0 receives phase tag 4. Require the next
+native mixing turn. Home 0 receives phase tag 4. Require the next
 k touching questions to be faces containing both homes. The
 record includes a failure whenever a specified question is absent
 or the required answer fails. Conditional on the address match,
 count the probability $A_k$ of all k answers at 6 being ready.
 Sum every other participant's answers. Keep $A_0=1$. The matched
-face probability, given a question touching either home, is $1/5$;
-the receipt retains the corresponding full yield per opening.
+face probability, given a question touching either home, is $1/5$.
+The receipt retains the corresponding full yield per opening.
 
 The native stable-face operations cannot change the price, load or
 edge ledger. Every outcome applies diagonal readiness filters,
@@ -81,7 +81,7 @@ The code evaluates each of the sixteen four-answer words and the
 seven-answer word WRRWWRR against the native detector. For the
 latter the two held probabilities are .002272192641 and
 .003062633993. The receipt records every word prediction. The
-comparisons keep the order in the actual word; diagonal filters
+comparisons keep the order in the actual word. Diagonal filters
 make the predicted result independent of that order. No phase is
 fitted to these word probabilities.
 
@@ -119,15 +119,16 @@ the real readout. The earlier PHASE_LAPSE receipt then provides
 all seven held values, including n=0 and n=6. The largest absolute
 prediction error across four panels is below $10^{-12}$, and the
 per-opening joint yields agree, retaining the launch and setting
-probabilities. The n=6 positive-sign examples are:
+probabilities. For a positive sign, the sixth question gives a
+visible contrast with the zero-phase prediction in both panels.
 
 | Price | Predicted phase per face | Held refund, n=6 | Prediction with phase zero |
 | --- | ---: | ---: | ---: |
 | 3 | .05361902323 | .65843929390 | .65805656139 |
 | 3.5 | .05194194837 | .58104106543 | .58071828052 |
 
-The ratio of the inferred face phase magnitudes is .9687223907;
-the real rate ratio is .9692332345. They differ by the earlier
+The ratio of the inferred face phase magnitudes is .9687223907
+and the real rate ratio is .9692332345. They differ by the earlier
 PHASE_LAPSE amount, now predicted without supplying either sharp
 rate or the opening ground population. The native ready/wait
 statistics alone allow the phase-zero formula, because changing
