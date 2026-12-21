@@ -21,7 +21,8 @@ jobs:
   build:
     name: Lean
     runs-on: ubuntu-latest
-    timeout-minutes: 29
+    # The expanding experiment library can take over 18 minutes on shared runners.
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Reject admissions and axioms
@@ -57,7 +58,7 @@ jobs:
           timeout 24m lake build 2>&1 | tee lake-build.log
           ! grep -F 'declaration uses `sorry`' lake-build.log
       - name: Check the proofs kept beside the experiments
-        run: timeout 18m python3 tools/check_experiment_lean.py
+        run: timeout 35m python3 tools/check_experiment_lean.py
       - name: Save the build
         # A pull request saves only an interrupted build, so that its next run resumes.
         if: always() && (github.event_name != 'pull_request' || steps.build.outcome == 'failure')

@@ -8,7 +8,8 @@ The model job allows 65 minutes for the full suite, including the complete archi
     law, and the tests of the laws under investigation.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
-  the whole library and checks the proofs kept beside the experiments, one Lean process per core.
+  the whole library and checks the proofs kept beside the experiments, one Lean process per core. The experiment
+  proof check allows 35 minutes within the 65-minute job budget.
 
 Prepare the [archive arithmetic](#replaying-the-original-numerical-operations)
 before running the model tests. Run the same checks before a push.
