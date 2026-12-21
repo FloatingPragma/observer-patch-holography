@@ -1,5 +1,13 @@
 # Duet particle and field tests
 
+**When does cancellation start a new payment?** On the 0–13
+preparation with stable faces, a [blank contact between homes at
+equal contact distance](flight/TRIGGER.md) gives one payment.
+The [free comparison](flight/RECORDS.md) separates five such
+meetings from the cases where a face could already pay.
+Using [three payment rates](flight/POLARIZATION.md), receivers
+can recover the incoming hand's polarization on selected histories.
+
 **How much work will other observers receive?** A [two-unit calibration
 and the prices recorded on 128 free releases](flight/BALANCE.md)
 predict the payments outside the cancellation's causal past.

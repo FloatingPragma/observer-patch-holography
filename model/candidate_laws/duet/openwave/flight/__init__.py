@@ -3,6 +3,7 @@
 
 def checks():
     from . import balance, bills, matched, order, outgoing, read, residue
+    from . import compass, polarization, trigger, trigger_records
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -14,6 +15,18 @@ def checks():
     paid = balance.verify()
     control = order.verify()
     turns = outgoing.verify()
+    census = trigger.verify()
+    actual = trigger_records.verify()
+    panel = polarization.verify()
+    placement = compass.verify()
+    assert placement["contacts"] == 30 and placement["errors"] == 0
+    assert placement["triggers"] == actual["triggers"]
+    assert actual["reported"] == paid["reported"]
+    assert actual["future"] == paid["totals"]["future"]
+    assert actual["stable_paid"] + actual["active_paid"] == actual["future"]
+    assert census["trigger_count"] == len(census["triggers"])
+    assert panel["singular"][-1] > 0.0042
+    assert panel["control_share"] > 0.54
     assert free["sha256"] == paid["launch"]
     assert settled["settled_work"] == balance.FLOOR
     assert free["angle"] == mirrored["unit_angle"]
@@ -63,5 +76,21 @@ def checks():
         "two_listener_work": tested(
             "OUTGOING",
             f"Both 7 and 16 see two releases on face 11 in each of {turns['closures']['forward']['orders']} productive orders after two forward circuits. Retracing pays zero with the same meeting refund.",
+        ),
+        "stable_meetings": tested(
+            "TRIGGER",
+            f"Of {census['stable_count']} reachable stable contact records, exactly {census['trigger_count']} activate one payment. The meeting edge is blank and its ends are equally far from 0 in contact steps. Moving the opening from 13 to 3 breaks this test.",
+        ),
+        "prior_releases": tested(
+            "RECORDS",
+            f"In {actual['stable']} of {actual['reported']} free trials no face could already pay. These produced {actual['stable_paid']} units after cancellation. The other trials produced {actual['active_paid']}. Holding the pair in place gives a total between {actual['without_strict'][0]} and {actual['without_strict'][1]}.",
+        ),
+        "payment_polarization": tested(
+            "POLARIZATION",
+            f"Three conditional payment probabilities recover the internal polarization and predict {len(panel['cases'])} held readings. At fixed exposure the share of fresh wins stays one half. Changing one spectator gives {panel['control_share']:.5f}.",
+        ),
+        "payment_map": tested(
+            "COMPASS",
+            f"The names on {placement['records']['payments']} payments reconstruct all {placement['contacts']} contacts. With the meeting refund and prior stability, the map predicts whether a face pays on all {placement['tested']} further eligible releases.",
         ),
     }

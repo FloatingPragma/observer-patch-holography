@@ -833,3 +833,41 @@ def test_flight_matched():
         assert release["closures"][mode]["orders"] == 19
     for row in release["panels"]:
         assert row["release"] == (20 if sum(row["turns"]) else 0)
+
+
+def test_flight_triggers():
+    from .openwave.flight import trigger, trigger_records
+
+    census = trigger.verify()
+    assert census["stable_count"] == sum(census["witness_moves"].values()) == 270
+    assert census["trigger_count"] == 12
+    for row in census["census"]:
+        assert row["released"] == int(row["same_distance"] and row["change"] == 1)
+    assert census["near"]["paid"] == 1
+    archive = trigger_records.verify()
+    assert archive["stable"] == 51
+    assert archive["triggers"] == [21, 33, 45, 101, 111]
+    assert archive["stable_paid"] == 5 and archive["active_paid"] == 260
+    assert archive["without_strict"] == [207, 228]
+
+
+def test_flight_polarization():
+    from .openwave.flight import polarization
+
+    trial = polarization.verify()
+    assert trial["exposure"] == pytest.approx(1 / 18)
+    assert trial["cases"]["oblique"]["inferred"] == pytest.approx([0, 0.6, 0.8])
+    assert trial["face_ratio"] == pytest.approx(1)
+    assert trial["control_share"] > 0.54
+    for panel in trial["cases"].values():
+        assert panel["predicted"] == pytest.approx(panel["held"], abs=2e-12)
+
+
+def test_flight_payment_map():
+    from .openwave.flight import compass
+
+    result = compass.verify()
+    assert result["tested"] == 49 and result["errors"] == 0
+    assert result["records"]["payments"] == 38 and result["contacts"] == 30
+    assert result["refund_only"] == 25 and result["distance_only"] == 3
+    assert {s for s, n in result["origin_errors"].items() if not n} == {"0", "13"}
