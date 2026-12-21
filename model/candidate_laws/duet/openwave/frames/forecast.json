@@ -1,0 +1,369 @@
+{
+  "prior": {
+    "free_sha256": "51a5341fe71fb5692364d3fcdd23fd356099f3ae38a589101501cf1bb7c910cc",
+    "flight_sha256": "2e11ab58e37bbd9ba11421fa0582d1fe26f2585b7e0d4ca46368a736b06e7c61",
+    "free_partner": {
+      "runs": 6144,
+      "tag4": 5751,
+      "expected": 5732.049420187161,
+      "tag_sd": 19.602828255905806,
+      "travelled": 2,
+      "visited": [
+        1,
+        2,
+        5
+      ],
+      "detectors": [
+        0
+      ],
+      "questions": 110690,
+      "ticks": 108058,
+      "moves": 4,
+      "holds": 2,
+      "scores": {
+        "ordered": {
+          "loss": 0.05990033982242008,
+          "excess": 0.0,
+          "predicted_excess": 0.0,
+          "conditional_sd": 0.0
+        },
+        "terminal_only": {
+          "loss": 0.05988247774438294,
+          "excess": -0.10974460746018504,
+          "predicted_excess": 0.0587511647627411,
+          "conditional_sd": 0.20659590629715033
+        },
+        "reverse_order": {
+          "loss": 0.05990033982242008,
+          "excess": 0.0,
+          "predicted_excess": 0.0,
+          "conditional_sd": 0.0
+        },
+        "reverse_on_descent": {
+          "loss": 0.05988621159499155,
+          "excess": -0.08680382932089495,
+          "predicted_excess": 0.054910140698805274,
+          "conditional_sd": 0.19838512334602193
+        }
+      }
+    },
+    "free_moved": {
+      "runs": 2,
+      "tag4": 2,
+      "expected": 1.5960269919424404,
+      "tag_sd": 0.558848375944932,
+      "travelled": 2,
+      "visited": [
+        1,
+        2,
+        5
+      ],
+      "detectors": [
+        0
+      ],
+      "questions": 59,
+      "ticks": 58,
+      "moves": 4,
+      "holds": 1,
+      "scores": {
+        "ordered": {
+          "loss": 0.04583075038063582,
+          "excess": 0.0,
+          "predicted_excess": 0.0,
+          "conditional_sd": 0.0
+        },
+        "terminal_only": {
+          "loss": 0.004487298107780516,
+          "excess": -0.0826869045457106,
+          "predicted_excess": 0.04651397634033637,
+          "conditional_sd": 0.18849989842764195
+        },
+        "reverse_order": {
+          "loss": 0.04583075038063582,
+          "excess": 0.0,
+          "predicted_excess": 0.0,
+          "conditional_sd": 0.0
+        },
+        "reverse_on_descent": {
+          "loss": 0.002428835720188338,
+          "excess": -0.08680382932089495,
+          "predicted_excess": 0.054910140698805274,
+          "conditional_sd": 0.19838512334602193
+        }
+      }
+    },
+    "free_log_likelihood": {
+      "all": {
+        "ordered": -1461.5788660203193,
+        "terminal_only": -1461.1321429974396,
+        "reverse_order": -1461.5788660203193,
+        "reverse_on_descent": -1461.208442231459
+      },
+      "moved": {
+        "ordered": -0.4591929364416157,
+        "terminal_only": -0.13867292839014525,
+        "reverse_order": -0.4591929364416157,
+        "reverse_on_descent": -0.08876914758133124
+      }
+    },
+    "guided_flights": {
+      "runs": 192,
+      "tag4": 115,
+      "expected": 116.61974489855413,
+      "tag_sd": 5.435484314529244,
+      "travelled": 192,
+      "visited": [
+        0,
+        1,
+        2
+      ],
+      "detectors": [
+        5
+      ],
+      "questions": 5161,
+      "ticks": 4955,
+      "moves": 2178,
+      "holds": 243,
+      "scores": {
+        "ordered": {
+          "loss": 0.15518270022069744,
+          "excess": 0.0,
+          "predicted_excess": 0.0,
+          "conditional_sd": 0.0
+        },
+        "terminal_only": {
+          "loss": 0.3865340261008141,
+          "excess": 44.41945456898245,
+          "predicted_excess": 43.11027699460932,
+          "conditional_sd": 5.485963223488994
+        },
+        "reverse_order": {
+          "loss": 0.4808028598603597,
+          "excess": 62.51907065081515,
+          "predicted_excess": 63.40708628444517,
+          "conditional_sd": 5.552914757533253
+        },
+        "reverse_on_descent": {
+          "loss": 0.32749833744074064,
+          "excess": 33.08460234624831,
+          "predicted_excess": 37.38075053200277,
+          "conditional_sd": 5.00272899175469
+        }
+      }
+    },
+    "max_flight_error": 4.971578704271451e-13
+  },
+  "sha256": "3e662e452abf572dac6dc70e327d92c79f240586d53d0a1ed287a11b2da2de09",
+  "max_native_error": 4.980460488468452e-13,
+  "opening_0": {
+    "runs": 96,
+    "tag4": 62,
+    "expected": 59.42017422122132,
+    "tag_sd": 3.9035196277482793,
+    "travelled": 95,
+    "visited": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detectors": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "questions": 14171,
+    "ticks": 11189,
+    "moves": 1696,
+    "holds": 1675,
+    "scores": {
+      "ordered": {
+        "loss": 0.1502315528294832,
+        "excess": 0.0,
+        "predicted_excess": 0.0,
+        "conditional_sd": 0.0
+      },
+      "terminal_only": {
+        "loss": 0.32426659224984716,
+        "excess": 16.70736378435494,
+        "predicted_excess": 18.286581030883166,
+        "conditional_sd": 3.5003818568321745
+      },
+      "reverse_order": {
+        "loss": 0.23288919937579125,
+        "excess": 7.935134068445574,
+        "predicted_excess": 9.108512246006901,
+        "conditional_sd": 2.203159542475466
+      },
+      "reverse_on_descent": {
+        "loss": 0.2483224416219001,
+        "excess": 9.416725324072024,
+        "predicted_excess": 12.150890494625807,
+        "conditional_sd": 2.576219201701074
+      }
+    }
+  },
+  "opening_13": {
+    "runs": 96,
+    "tag4": 62,
+    "expected": 57.58154570615276,
+    "tag_sd": 3.8966856444749616,
+    "travelled": 96,
+    "visited": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detectors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "questions": 14218,
+    "ticks": 11161,
+    "moves": 1661,
+    "holds": 1648,
+    "scores": {
+      "ordered": {
+        "loss": 0.1644339461606702,
+        "excess": 0.0,
+        "predicted_excess": 0.0,
+        "conditional_sd": 0.0
+      },
+      "terminal_only": {
+        "loss": 0.32637733574827105,
+        "excess": 15.546565400409682,
+        "predicted_excess": 20.126863244831426,
+        "conditional_sd": 3.620008959459638
+      },
+      "reverse_order": {
+        "loss": 0.23474356786627162,
+        "excess": 6.749723683737742,
+        "predicted_excess": 9.885148316420812,
+        "conditional_sd": 2.4256033360826583
+      },
+      "reverse_on_descent": {
+        "loss": 0.25043770873683885,
+        "excess": 8.256361207312196,
+        "predicted_excess": 12.199211836389729,
+        "conditional_sd": 2.491972141108592
+      }
+    }
+  },
+  "prefix_lengths": [
+    98,
+    4597
+  ],
+  "total_questions": 116310,
+  "first_from_0": {
+    "predicted": [
+      0.6376869861453336,
+      0.9515275357263056,
+      0.9566370767678448,
+      0.47897612497452213
+    ],
+    "tag": 4,
+    "detector": 12,
+    "slot": 0,
+    "questions": 71,
+    "ticks": 50,
+    "stop": 462,
+    "moves": 8,
+    "holds": 11,
+    "homes": [
+      0,
+      3,
+      4,
+      8,
+      17
+    ]
+  },
+  "first_from_13": {
+    "predicted": [
+      0.3563595286841731,
+      0.9515275357263072,
+      0.6037262457889527,
+      0.41700719265933806
+    ],
+    "tag": 4,
+    "detector": 17,
+    "slot": 1,
+    "questions": 62,
+    "ticks": 39,
+    "stop": 462,
+    "moves": 5,
+    "holds": 9,
+    "homes": [
+      11,
+      12,
+      13,
+      14
+    ]
+  }
+}

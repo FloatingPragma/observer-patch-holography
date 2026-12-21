@@ -1,5 +1,13 @@
 # Duet particle and field tests
 
+**Does a travelling hand measure a spatial direction?**
+Four [local measurements](frames/README.md) of polarization response
+predict the terminal probabilities of both signs on freely moving
+pairs. [Transport in the chart fitted to the angles](frames/CHART.md)
+changes the prediction. On [48 new releases](frames/FREE.md) that
+change increases the prediction error. A [phase comparison](frames/STAR.md)
+also distinguishes a ready tick from a step in space.
+
 **What do the clocks weigh?** In [four preparations](energy_clock/README.md)
 the contact storing a unit and the destination of the spare reserve
 can be chosen separately. The clocks distinguish only the latter.

@@ -721,6 +721,22 @@
   "energy_profile": {
    "title": "Electric work from the same visits",
    "why": "Can a neutral detector recover signed work without fitting its profile?"
+  },
+  "orientation": {
+   "title": "Three axes on a moving sign",
+   "why": "Can a detector follow the turn of a sign separately from its payments?"
+  },
+  "free_orientation": {
+   "title": "Predict a tag after free travel",
+   "why": "Check a local polarization calibration on paths and answers withheld from the fit."
+  },
+  "transported_frame": {
+   "title": "A transported direction",
+   "why": "Identify the geometric prediction of a local angle measurement on a different direction and a closed path."
+  },
+  "star_clock": {
+   "title": "Six ranges from the phase clock",
+   "why": "Test whether counts on outward and return paths give a single set of shortest distances."
   }
  },
  "groups": [
@@ -778,10 +794,11 @@
      "why": "Space is how observers read their records.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/frames/CHART.md",
       "model/candidate_laws/duet/geometry/CLOCK.md",
       "model/candidate_laws/duet/README.md"
      ],
-     "note": "Two bearings give five interior radii and a retained direction. The observer centre and independent frame shifts remain open."
+     "note": "Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open."
     },
     {
      "id": "W-FIELD",
@@ -792,7 +809,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md",
-      "model/candidate_laws/duet/openwave/DIPOLE.md"
+      "model/candidate_laws/duet/openwave/DIPOLE.md",
+      "model/candidate_laws/duet/openwave/frames/README.md"
      ],
      "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
@@ -814,11 +832,15 @@
      "why": "Einstein's equation compares regions of one shared geometry.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/frames/CHART.md",
       "model/candidate_laws/duet/openwave/energy_clock/ECHO.md",
       "model/candidate_laws/duet/geometry/CLOCK.md",
-      "model/candidate_laws/duet/README.md"
+      "model/candidate_laws/duet/README.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md",
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/frames/AXES.md"
      ],
-     "note": "Two local clocks time a paid return between 5 and 19. Competing transfers predict the delay. Observer 13’s clock agrees with the predicted motion. Two curvature assignments survive. Common rulers and frames remain open."
+     "note": "The measured turn angles fit a round rim at K=3/4. The transverse comparison on 0–1 and the closed return both disagree with the corresponding parallel transport. A calibration of physical ranges, clocks and frames remains open."
     },
     {
      "id": "G2",
@@ -962,7 +984,8 @@
       "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/frames/README.md"
      ],
      "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
     },
@@ -1004,6 +1027,7 @@
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/frames/FREE.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/TURN_WORDS.md",
@@ -1018,7 +1042,7 @@
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
       "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
      ],
-     "note": "A mobile sign carries two distinguishable hand classes. An arriving relative phase changes subsequent directional payments. Particle species and exchange statistics remain open."
+     "note": "Four local tables predict the polarization response at cancellation after unrestricted travel. A carried internal orientation fits. Species, angular momentum and exchange statistics remain open."
     }
    ]
   },
@@ -1219,7 +1243,8 @@
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/impulse/GRADIENT.md",
       "model/candidate_laws/duet/openwave/impulse/AXIAL.md",
-      "model/candidate_laws/duet/openwave/quiet_partner/README.md"
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1273,16 +1298,18 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/free_age/README.md",
       "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md",
-      "model/candidate_laws/duet/openwave/impulse/README.md"
+      "model/candidate_laws/duet/openwave/impulse/README.md",
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/frames/FREE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
      ],
-     "note": "One sign moves freely and two groups recover its label. With a surviving pair, refusals at 6 and 7 predict arrival at 8 above 94.6% or below 85.6% on its next qualifying contact. The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
+     "note": "A single sign moves freely with a readable label. In 96 free pair releases, four tables at 0 predict both signs’ terminal polarization probabilities across all 20 homes. The launch and transfer rule are specified. The label persists up to a possible cancellation. The free single and pair preparations are distinct.",
      "row_review": {
-      "reading": "One sign moves freely and two groups recover its label. With a surviving pair, refusals at 6 and 7 predict arrival at 8 above 94.6% or below 85.6% on its next qualifying contact.",
-      "limit": "The preparation and exchange rule are specified. The reading identifies an excitation on the contact graph.",
-      "source": "model/candidate_laws/duet/openwave/ARRIVAL_FORECAST.md",
+      "reading": "A single sign moves freely with a readable label. In 96 free pair releases, four tables at 0 predict both signs’ terminal polarization probabilities across all 20 homes.",
+      "limit": "The launch and transfer rule are specified. The label persists up to a possible cancellation. The free single and pair preparations are distinct.",
+      "source": "model/candidate_laws/duet/openwave/frames/FREE.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -1308,7 +1335,9 @@
       "model/candidate_laws/duet/openwave/CIRCUIT_CLOCK.md",
       "model/candidate_laws/duet/openwave/RELEASE_LINK.md",
       "model/candidate_laws/duet/openwave/RING_LOCALITY.md",
-      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md"
+      "model/candidate_laws/duet/openwave/CIRCUIT_RETURN.md",
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/frames/AXES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
@@ -1338,16 +1367,19 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/quiet_partner/README.md",
       "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
-      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md"
+      "model/candidate_laws/duet/openwave/quiet_partner/MIXED.md",
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/frames/AXES.md",
+      "model/candidate_laws/duet/openwave/frames/CHART.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "Three calibrated polarization settings resolve a half-angle response for internal rotations. The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified.",
+     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
      "row_review": {
-      "reading": "Three calibrated polarization settings resolve a half-angle response for internal rotations.",
-      "limit": "The full axial turn gives +1. Spatial axes, an electron and angular momentum remain unidentified.",
-      "source": "model/candidate_laws/duet/openwave/ROTATION.md",
+      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response.",
+      "limit": "The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
+      "source": "model/candidate_laws/duet/openwave/frames/CHART.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1366,7 +1398,9 @@
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/STRICT.md",
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
-      "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md"
+      "model/candidate_laws/duet/openwave/quiet_partner/TURNS.md",
+      "model/candidate_laws/duet/openwave/frames/README.md",
+      "model/candidate_laws/duet/openwave/frames/AXES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -1801,7 +1835,8 @@
       "model/candidate_laws/duet/openwave/impulse/WORD.md",
       "model/candidate_laws/duet/openwave/impulse/BIAS.md",
       "model/candidate_laws/duet/openwave/free_age/NEXT_PASS.md",
-      "model/candidate_laws/duet/openwave/five_receivers/README.md"
+      "model/candidate_laws/duet/openwave/five_receivers/README.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
@@ -1836,16 +1871,17 @@
       "model/candidate_laws/duet/openwave/PAIRED_EXITS.md",
       "model/candidate_laws/duet/openwave/free_age/README.md",
       "model/candidate_laws/duet/openwave/impulse/README.md",
-      "model/candidate_laws/duet/openwave/free_age/CROSSING.md"
+      "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
      ],
-     "note": "With two frequencies on each clock, three waits at home give four ticks away and three at home on the ideal calibration. This conflicts with a flat inertial return. Proper time, boosted frame comparisons, contraction and a limiting signal speed remain open.",
+     "note": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
      "row_review": {
-      "reading": "With two frequencies on each clock, three waits at home give four ticks away and three at home on the ideal calibration. This conflicts with a flat inertial return.",
-      "limit": "Proper time, boosted frame comparisons, contraction and a limiting signal speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/FOUR_PHASES.md",
+      "reading": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances.",
+      "limit": "A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
+      "source": "model/candidate_laws/duet/openwave/frames/STAR.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2013,7 +2049,8 @@
       "model/candidate_laws/duet/openwave/RELAY_DEPTH.md",
       "model/candidate_laws/duet/openwave/FIRST_LIGHT.md",
       "model/candidate_laws/duet/openwave/POLARIZED_RELEASE.md",
-      "model/candidate_laws/duet/openwave/quiet_partner/README.md"
+      "model/candidate_laws/duet/openwave/quiet_partner/README.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -2185,16 +2222,17 @@
       "model/candidate_laws/duet/openwave/impulse/README.md",
       "model/candidate_laws/duet/openwave/free_age/CROSSING.md",
       "model/candidate_laws/duet/openwave/second_visit/README.md",
-      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md"
+      "model/candidate_laws/duet/openwave/second_visit/FILTERS.md",
+      "model/candidate_laws/duet/openwave/frames/STAR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "On selected routes one-edge calibration and work predict phase at five receivers and the next tick. Three free exits share a damped oscillation. A supplied launch correlation alone can produce a fourfold signal. One carried oscillator still fits the free exits. No independent wavelength, inertial momentum or massive dispersion has been established.",
+     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "On selected routes one-edge calibration and work predict phase at five receivers and the next tick. Three free exits share a damped oscillation. A supplied launch correlation alone can produce a fourfold signal.",
-      "limit": "One carried oscillator still fits the free exits. No independent wavelength, inertial momentum or massive dispersion has been established.",
-      "source": "model/candidate_laws/duet/openwave/five_receivers/README.md",
+      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat.",
+      "limit": "A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
+      "source": "model/candidate_laws/duet/openwave/frames/STAR.md",
       "expected_mark": "🚧",
       "assessed": true
      }
