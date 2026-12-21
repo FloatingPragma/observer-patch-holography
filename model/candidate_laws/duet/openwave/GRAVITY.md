@@ -22,11 +22,23 @@ implication from these same local readings to a shared change in
 ranges or motion would establish that change even if the instrument
 could not directly resolve it.
 
+## 2a · What changes at fixed prices?
+
 In the [two returns to 0](echo/README.md), moving a settled writing
-at fixed prices leaves all neutral return times unchanged with the
+at fixed prices leaves the neutral return distributions unchanged with the
 energy analyser. A different preparation with the native detector
 does change the local clock. A blank with the same hand populations
 reproduces that change. The two controls isolate different effects.
+
+In a separate [five-clock test](face_clocks/README.md), one opposing
+load moves from 12 to 16 in the preparation. The price of every
+home stays fixed until the traveller leaves or the five meet again.
+The extra cancellation opportunity reduces how often they meet in
+time and changes the ticks counted on completed journeys. Discarding
+just the corresponding approvals in the 12 arm predicts the joint
+clock records in the 16 arm. This mechanism survives a price control.
+The [three relative rates](face_clocks/CYCLE.md) still leave a
+common time scale undetermined.
 
 ## 2b · What the same readings must predict next
 

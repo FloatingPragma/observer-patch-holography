@@ -11,6 +11,49 @@ from model.candidate_laws.duet.quantum import conservation, return_filter
 from model.candidate_laws.duet.quantum.instrument import Branch, event
 
 
+def test_face_clocks_observer_predictions():
+    from .openwave import face_clocks
+
+    data = face_clocks.verify()
+    assert [data["domain"][k]["terminal"] for k in (16, 12)] == [440, 438]
+    signs = data["counts"]["by_sign"].values()
+    assert [sum(p[key]["n"] for p in signs) for key in ("near", "far", "filtered")] == [
+        42314, 57749, 42021
+    ]
+    for panel in signs:
+        assert abs(panel["original_difference"][0]) > 40
+        assert max(map(abs, panel["filtered_difference"])) < 2.6
+    for panel in data["forecast"].values():
+        assert panel["double_6_16"]["relative"] == pytest.approx([165 / 195] * 4)
+        for cohort in ("all", "ready", "wait"):
+            assert panel["near"][cohort]["outcomes"][3] > 0
+            assert panel["far"][cohort]["outcomes"][3] == 0
+    assert data["repeat"]["first"]["extras"]["upper0"] < .001
+    assert data["repeat"]["second"]["extras"]["split_p"] > .7
+    detector = data["phase"]
+    assert detector["inverse"]["face"] == pytest.approx(5 / 33)
+    assert detector["inverse"]["competing"] == 6
+    assert detector["inverse"]["angle"] == detector["inverse"]["slope"] == .0625
+    assert detector["inverse"]["wait_angle"] == 0
+    assert detector["controls"]["erased"]["rank"] == 3
+    assert detector["controls"]["reversed"]["angle"] == -.0625
+    assert detector["controls"]["wait_phase"]["wait_angle"] == .03
+    assert detector["controls"]["shifted"]["contrast_mismatch"] > .0008
+
+
+def test_face_clocks_pair_energy_control():
+    from .openwave.face_clocks import pair
+
+    data = pair.verify()
+    for row in data["paths"].values():
+        work = row["work"]
+        assert (work["gain"], work["debit"], work["pair"]) == (1, -1, 2)
+        assert work["strict"]["after"]["electric"] == work["transfer"]["after"]["electric"]
+    assert data["steps"] == [.0625, .0625]
+    assert data["shifted"] == [.078125, .046875]
+    assert sum(data["steps"]) == sum(data["shifted"]) == pytest.approx(data["predicted_sum"])
+
+
 def test_second_visit_phase_and_price():
     from .openwave import second_visit
 
