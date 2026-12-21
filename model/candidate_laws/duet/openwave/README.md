@@ -32,6 +32,7 @@ Only the OpenWave maintainers can award credit.
 
 | Test | What changes the reading | What stays open |
 | --- | --- | --- |
+| [Integrated response](GREEN.md) · 20, 29, 30 | Summing visits recovers the real-flow profile on two clocks after a calculable correction. | Diffusion predicts the full profile. The binary price cannot provide two independent local fields. |
 | [Moving signs](CUT.md) · 01, 08 | Both signs cross a cut and cancel. The late flux remembers the opening. | Interpreting the load unit as electric charge needs an independent measurement. |
 | [Two phase detectors](STRICT.md) · 07, 08, 18, 24, 25 | The partner's block reverses the phase contrast at cancellation. | A joint sign in this operation does not identify a particular parent or its daughters. |
 | [Distant reception](OUTGOING.md) · 08, 09, 24, 25, 29 | Removing two load deviations changes both the payment count and the clock at a distant home. | Reserve transfer explains these readings without identifying radiation or a neutral daughter. |

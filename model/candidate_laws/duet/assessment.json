@@ -101,6 +101,10 @@
   "surface": {
    "title": "Recovery from a boundary",
    "why": "Predict a hidden journal and distinguish an incomplete cut."
+  },
+  "green": {
+   "title": "Integrated response",
+   "why": "Test whether a static field profile distinguishes a wave from diffusion."
   }
  },
  "groups": [
@@ -138,7 +142,8 @@
      "why": "The fields of physics are how observers read their histories.",
      "status": "open",
      "evidence": [
-      "model/candidate_laws/duet/openwave/DISPERSION.md"
+      "model/candidate_laws/duet/openwave/DISPERSION.md",
+      "model/candidate_laws/duet/openwave/GREEN.md"
      ],
      "note": "The measured reserve current gives zero mean circulation on each face. A field limit under refinement remains open."
     }
@@ -168,9 +173,10 @@
      "why": "Observers see three dimensions of space while their records lie on a two-dimensional sphere.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/DISPERSION.md"
      ],
-     "note": "The conditional pulse response decays on both clocks. Identifying a propagating field in the same geometry remains open."
+     "note": "The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open."
     },
     {
      "id": "W-ORDER",
@@ -870,17 +876,18 @@
      "upstream_number": 20,
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/GREEN.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
       "model/candidate_laws/duet/openwave/README.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L125"
      ],
-     "note": "The same outward step can cost or return one unit, depending on the previous edge reading. Far-field potential, range and an independent electric unit remain open.",
+     "note": "Reciprocal visit counts recover the graph’s real-flow profile across all 190 pairs. Diffusion suffices. Independent electric force, physical range and the far-field strength remain open.",
      "row_review": {
-      "reading": "The same outward step can cost or return one unit, depending on the previous edge reading.",
-      "limit": "Far-field potential, range and an independent electric unit remain open.",
-      "source": "model/candidate_laws/duet/openwave/FIELD.md",
+      "reading": "Reciprocal visit counts recover the graph’s real-flow profile across all 190 pairs. Diffusion suffices.",
+      "limit": "Independent electric force, physical range and the far-field strength remain open.",
+      "source": "model/candidate_laws/duet/openwave/GREEN.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1092,7 +1099,8 @@
      "evidence": [
       "model/candidate_laws/duet/openwave/DISPERSION.md",
       "model/candidate_laws/duet/openwave/FIELD.md",
-      "model/candidate_laws/duet/openwave/README.md"
+      "model/candidate_laws/duet/openwave/README.md",
+      "model/candidate_laws/duet/openwave/GREEN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
@@ -1119,7 +1127,8 @@
       "model/candidate_laws/duet/openwave/RETURN_CLOCK.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/RELEASE.md",
-      "model/candidate_laws/duet/openwave/TICKS.md"
+      "model/candidate_laws/duet/openwave/TICKS.md",
+      "model/candidate_laws/duet/openwave/GREEN.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"

@@ -146,6 +146,10 @@ leave all these readiness and payment probabilities unchanged.
 
 ## Is there a common field signal?
 
+The [sum over later marks](GREEN.md) recovers an inverse Laplacian
+from this same diffusive pulse. It also predicts the difference
+between two clocks at one receiver.
+
 **2b · Shared records and the missing comparisons.** At a payment,
 write the directed reserve crossing on the corresponding edge.
 With incidence matrix $D$ the expected next crossing given holder

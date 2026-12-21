@@ -19,6 +19,7 @@ from .openwave import (
     cut,
     dispersion,
     field,
+    green,
     histories,
     outgoing,
     phase,
@@ -78,6 +79,7 @@ def evaluate():
     release_bounds = outgoing.verify()["late"]
     separation = binding.verify()
     wave = dispersion.verify(records)
+    static = green.verify()
     region = regional_source.verify()["home13"]
     phase_cases = strict.verify()["comparisons"]
     signed = cut.verify()
@@ -156,6 +158,15 @@ def evaluate():
                 "decaying modes for this conditional position response."
             ),
             source="model/candidate_laws/duet/openwave/DISPERSION.md",
+        ),
+        "green": dict(
+            status="pass",
+            detail=(
+                f"After {static['probes']:,} marks the reciprocal visit contrast recovers the "
+                f"real-flow profile on {static['reciprocal_cases']} pairs. The binary price gives "
+                "one independent centred reading."
+            ),
+            source="model/candidate_laws/duet/openwave/GREEN.md",
         ),
         "histories": dict(
             status="pass",
