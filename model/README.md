@@ -1,10 +1,12 @@
 # The executable model
 
+**Before searching for a law, study the [OPH foundations](../docs/BASIS.md#the-three-premises), the [synthesis paper and its proof map](../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean theorem statements](../Lean/README.md#what-a-law-has-to-establish).** Start with what named observers can measure, compare and record as shared facts. Explain how one primitive repair realizes A1–A3 and which theorem turns its readings into a new prediction. Use the [one requirements list](candidate_laws/REQUIREMENTS.md) for every proposal.
+
 The model runs a sphere of observers. Each observer has an icosahedral cell with twelve ports and three neighbours on the sphere. The [carrier](executable_model/README.md) fixes which comparisons are possible. The smallest complete sphere has 20 cells.
 
 **The repair law is exchangeable.** It specifies how neighbours compare their loads, share an indivisible unit, update memory and write a record. On the reference law, comparisons continue until the loads agree as closely as the total permits. Observers then finish exchanging and sealing their records. A proposed physical description must predict measurements in those records.
 
-**The goal is for quantum mechanics and curved 3+1D spacetime to emerge together.** For example, Spindle uses the Born rule to generate a clock reading. Replaying the reading checks the implementation. A complete law must also explain why observers infer that probability rule from the repairs and how the same exchanges give rise to gravity.
+**The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, relativistic 3+1D geometry and Einstein gravity.** For example, Spindle uses the Born rule to generate a clock reading. Replaying the reading checks the implementation. A complete law must also explain why observers infer that probability rule from the repairs and how the same exchanges give rise to gravity.
 
 [**Repair laws, criteria and results →**](candidate_laws/README.md)
 

@@ -1,5 +1,7 @@
 # Unison Loom
 
+[OPH scorecard](SCORECARD.md) · [Requirements](../REQUIREMENTS.md)
+
 **A transfer changes what a nearby loop will report. The same link
 changes the probability of the next hand measurement.** In eight
 randomly initialized, fully settled spheres the recorded signs and

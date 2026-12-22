@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 from model.evaluation import evaluate as ev
+from model.evaluation.scorecard import section as oph_section
 
 from . import candidate as cand
 from .openwave import flight as travelling
@@ -1852,6 +1853,7 @@ def evaluate():
         "summary": data["summary"],
         "parameters": cand.PARAMETERS,
         "checks": checks,
+        "oph": data["oph"],
         "requirements": data["groups"],
     }
 
@@ -1861,6 +1863,15 @@ def scorecard(result: dict) -> str:
         f"# Scorecard of {result['title']}",
         "",
         "[The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)",
+        "",
+        oph_section(result["oph"]),
+        "",
+        "## Supporting evidence",
+        "",
+        "<details>",
+        "<summary>Duet measurements and assessments on their original domains</summary>",
+        "",
+        "## Duet evidence",
         "",
         result["summary"],
         "",
@@ -1910,7 +1921,9 @@ def scorecard(result: dict) -> str:
     out += [
         "",
         "`python -m model.candidate_laws.duet.evaluate_law --criterion ID` "
-        "prints the requirement and the evidence of one row.",
+        "prints the requirement and the evidence of one historical row.",
+        "",
+        "</details>",
     ]
     return "\n".join(out) + "\n"
 

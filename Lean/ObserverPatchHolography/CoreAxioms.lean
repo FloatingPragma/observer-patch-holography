@@ -8,7 +8,7 @@ open OPH.PortFrameGram (adj neighbors antipode)
 /-! # Typed shadow of the three-axiom basis
 
 Machine-checked structures shadowing the canonical basis in
-`claims/axiom_registry.yaml` and `docs/AXIOM_REFERENCE.md`. No global Lean
+`docs/BASIS.md` (The three premises). No global Lean
 axiom is introduced: every statement is a definition, a structure whose
 fields are ordinary theorem arguments, or a `decide`-checked fact about the
 concrete boundary template.

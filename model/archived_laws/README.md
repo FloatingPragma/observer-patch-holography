@@ -1,6 +1,6 @@
 # Repair law archive
 
-[Current laws](../candidate_laws/README.md) · [Source inventory](manifest.json)
+[Current laws](../candidate_laws/README.md) · [Source inventory](manifest.json) · [Historical evidence and six-law audit](EVIDENCE.md)
 
 These 38 earlier laws and one comparison audit preserve the experiments behind the current choices. Each page explains the update rule, the observer comparison, the result and the limitation. Archiving records a research decision. A failed test applies to its stated preparation and detector.
 

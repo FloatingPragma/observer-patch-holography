@@ -1,6 +1,44 @@
 {
  "title": "Duet",
  "summary": "A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [A blank and a return](openwave/RETURN_CALIBRATION.md) separate a relative phase from the clock advance. [At cancellation](openwave/LOOP.md) the traveller reveals a phase from its circuit. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).",
+ "oph": {
+  "A1": [
+   "Partial",
+   "[Port tests](openwave/CURRENT.md) cover selected responses. Establish a complete reversible current, inner turns and global transport."
+  ],
+  "A2": [
+   "Open",
+   "Verify meaning on overlaps and implement proper turns on the same service."
+  ],
+  "A3": [
+   "Open",
+   "Identify the actual constraints and reference and prove the weighted relative-entropy minimum."
+  ],
+  "OPH-01": [
+   "Partial",
+   "[Shared histories](openwave/HISTORIES.md) fix one causal order. Extend the comparison to the legal schedules and establish the entropy optimum."
+  ],
+  "OPH-02": [
+   "Conditional",
+   "[Duet’s instrument](quantum/INSTRUMENT.md) supplies the probability and update rules. Derive both from the available comparisons."
+  ],
+  "OPH-10": [
+   "Partial",
+   "[Two bearings and a clock](README.md#how-two-bearings-give-depth) still need an independent physical range and clock calibration."
+  ],
+  "OPH-13": [
+   "Open",
+   "[Regional readings](geometry/SOURCE.md) have yet to identify one conserved stress with the modular response and the curvature of equal-volume regions."
+  ],
+  "OPH-19": [
+   "Open",
+   "[A moving load](openwave/row_04/MOBILE.md) needs a common account of charge, work, physical motion and gravity on the same histories."
+  ],
+  "OPH-03": [
+   "Conditional",
+   "[The instrument](quantum/INSTRUMENT.md) specifies the branch update."
+  ]
+ },
  "checks": {
   "parameters": {
    "title": "Declared inputs",
@@ -1299,8 +1337,8 @@
     {
      "id": "G2",
      "title": "Regional entropy measures the matter stress",
-     "requires": "The entropy change of a ball is the flux of the stress of the matter that moves through it.",
-     "why": "Gravity follows from entropy when entropy measures matter.",
+     "requires": "For conformal matter the first entropy variation measures the radially weighted change of energy density in the ball. Other matter needs a justified modular kernel.",
+     "why": "The modular first law must identify the independently measured matter stress.",
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/energy_clock/NESTED.md",
@@ -1326,8 +1364,8 @@
     {
      "id": "G4",
      "title": "Stationary generalized entropy at fixed proper volume",
-     "requires": "At the bound, the first variation of entropy plus area vanishes at fixed proper volume.",
-     "why": "Stationary entropy at fixed volume gives Einstein's equation.",
+     "requires": "At the bound, the first variation of entropy plus η times area vanishes at fixed proper volume.",
+     "why": "Stationarity links entropy to area at fixed volume. The stress and curvature identities need independent evidence.",
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/openwave/energy_clock/FIXED.md",
@@ -1338,8 +1376,8 @@
     {
      "id": "G5",
      "title": "Ten timelike observers and shrinking-ball error control",
-     "requires": "Observers in ten states of motion read the same small balls with bounded errors.",
-     "why": "Ten frames fix all ten components of Einstein's equation.",
+     "requires": "At one event, ten timelike normals define their own orthogonal cuts. Match proper volume, source and calibration and bound the errors in each frame.",
+     "why": "Ten calibrated contractions bound the tensor residual on the same source and geometry.",
      "status": "open",
      "evidence": [
       "model/candidate_laws/duet/geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region"
@@ -1405,7 +1443,7 @@
      "id": "FT-BORN",
      "title": "Records obey the quantum rules",
      "requires": "Outcome weights follow traces against one state with Lueders update and Tsirelson bound.",
-     "why": "Measured frequencies follow the Born rule.",
+     "why": "Derive the Born probabilities from repair and check the update separately.",
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/quantum/INSTRUMENT.md",
@@ -1420,9 +1458,9 @@
     },
     {
      "id": "FT-CURRENT",
-     "title": "Twelve faithful port answers force su(3) + su(2) + u(1)",
+     "title": "Forcing su(3) + su(2) + u(1) from the complete port current",
      "requires": "The twelve port answers are faithful, reversible and closed, and every turn of the cell acts through them.",
-     "why": "The gauge algebra comes out of the twelve-port cell.",
+     "why": "Gauge forcing needs faithful reversible responses, commutator closure and inner turns on the full current service.",
      "status": "partial",
      "evidence": [
       "model/candidate_laws/duet/openwave/radar/RESTORE.md",
@@ -1584,7 +1622,7 @@
   {
    "id": "openwave",
    "title": "OpenWave empirical criteria",
-   "intro": "The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.",
+   "intro": "These earlier diagnostics use the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.",
    "criteria": [
     {
      "id": "OW-01",

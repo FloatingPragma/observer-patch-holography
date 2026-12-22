@@ -375,14 +375,15 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**We are looking for one repair law from which both quantum mechanics and
-curved 3+1D spacetime emerge.** On our reference law, Unison Spindle,
+**We are looking for one repair law from which quantum measurement, gauge
+symmetry, relativistic 3+1D geometry and Einstein gravity emerge together.** On our reference law, Unison Spindle,
 observers recover a consensus causal set and an effective 2+1D field at long
 wavelengths. Spindle supplies the Born probabilities for its clock readings.
 A local 3+1D description of the records assumes a source and Einstein’s
-equation. The [quantum](#quantum-theory-in-the-records) and [gravity](#gravity)
-proofs identify what remains to derive both from the same exchanges.
-No candidate has completed that chain and met all 31 OpenWave criteria.
+equation. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
+[default scorecard](model/candidate_laws/SCORECARD.md) track the four
+derivations on one construction. No law has closed all four. The next
+stage for a law that does is to check all 31 OpenWave criteria.
 
 [Explore the candidate laws and join the search](model/candidate_laws/README.md)
 

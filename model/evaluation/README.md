@@ -1,7 +1,26 @@
 # Shared evaluation checks
 
+## One scorecard for every law
+
+The [requirements](../candidate_laws/REQUIREMENTS.md#one-list-for-every-candidate) define the common tests. The [default scorecard](../candidate_laws/SCORECARD.md) repeats the exact wording and order of A1–A3, the 20 OPH consequences and all 31 OpenWave readings. Keep one assessment per law and version.
+
+From the repository root, replace `law_folder` with an existing directory name under `model/candidate_laws/`. The first command creates its scorecard with A1–A3 and the OPH consequences open and the 31 OpenWave rows deferred. It refuses to replace an existing file.
+
+```sh
+python -m model.evaluation.scorecard --new law_folder
+python -m model.evaluation.scorecard --check
+python -m pytest -q model/evaluation
+```
+
+For a manually maintained card, edit the status and evidence in each row. Put detailed records below the table or link them. Identify the first missing comparison and its control. Each of **Open**, **Conditional** and **Partial** keeps the OpenWave rows **Deferred**. When every OPH requirement including A1–A3 is **Closed** on one construction, change the decision to “Assess all 31 OpenWave readings on this same law.” and open the 31 comparisons. Older grades apply to their original tests.
+
+The checker compares the wording and order of the public table with the default and every current law. It checks the order of all 31 benchmark entries and the decision on each card. The tests also check evidence links in the common section. A reviewer still has to verify that the proof or record discharges each premise. When changing the common table, run `python -m model.evaluation.scorecard --sync` to copy the wording into every card. This rewrites the common section and the blank template, preserving the status and evidence columns and sections below the table. Review the meaning of every affected grade. A changed or missing ID needs explicit migration.
+
+## Generated results and earlier evidence
+
 [Duet's evaluator](../candidate_laws/duet/evaluate_law.py) uses the [shared checks](evaluate.py)
 to verify its evidence and generate `EVALUATION.json` and [the scorecard](../candidate_laws/duet/SCORECARD.md).
+Edit the `oph` section of [its assessment](../candidate_laws/duet/assessment.json) for assessments by checklist ID. Run `python -m model.candidate_laws.duet.evaluate_law --write` to regenerate both files.
 For [Unison Spindle](../candidate_laws/unison_spindle/README.md), `python -m model` settles its stored runs again
 and compares them with the records.
 
@@ -16,8 +35,8 @@ generator is Hermitian, couples only ports that share a seam, commutes with the 
 triplet as its first level above the ground level. One write per gateway covers the spheres of 20, 80 and 320 cells.
 Every declared parameter names its provenance and declares no mass, gauge group or space dimension.
 
-**The rows** (`check_row`, `check_source`). Every row names one property that OPH needs, why it needs it, its grade and
-its evidence. Demonstrated: a theorem or the records establish the property on the stated domain. Partial: a proved or
-recorded part and a named open link. Open: the material leaves it undecided. A grade above Open needs evidence in the
+**The detailed rows** (`check_row`, `check_source`). Every row names one property that OPH needs, why it needs it, its grade and
+its evidence. Demonstrated means a theorem or the records establish the property on the stated domain. Partial identifies a proved or
+recorded part and a named open link. Open leaves it undecided. A grade above Open needs evidence in the
 repository, and every evidence path, line range and Markdown heading must exist. An OpenWave row carries a `row_review`
 with the reading, the limit, the source and the expected mark. Only the OpenWave maintainers award marks.

@@ -2,6 +2,83 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Assessment](assessment.json)
 
+## Common scorecard
+
+[Requirements and evidence guide](../REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
+
+**Start with [A1–A3](../../../docs/BASIS.md#the-three-premises).** Read the [paper’s proof map](../../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean hypotheses](../../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. Identify the primitive repair, the observer’s reading and the first hypothesis that still needs proof or measurement.
+
+| ID | What the law must establish | Status | Evidence or first open premise |
+|---|---|---|---|
+| **1** | **The three OPH premises** | | |
+| A1 | **Screen and observers.** Realize the oriented spherical patch system, its twelve-port icosahedral cells, typed seams, coherent overlaps, refinement, local records, repair and checkpoints. Establish the complete injective real-linear port response by skew-Hermitian generators closed under commutators. | Partial | [Port tests](openwave/CURRENT.md) cover selected responses. Establish a complete reversible current, inner turns and global transport. |
+| A2 | **Agreement on meaning.** Preserve the meaning of readings under restriction, relabeling, seam transport and refinement. Implement every proper cell turn by the connected reversible response group up to a commuting factor. | Open | Verify meaning on overlaps and implement proper turns on the same service. |
+| A3 | **Maximum randomness.** Show that the law realizes the unique feasible minimum of weighted relative entropy to the compatible reference. Justify the separating observer cover, positive weights, reference and constraints independently. | Open | Identify the actual constraints and reference and prove the weighted relative-entropy minimum. |
+| **2** | **What follows for consensus and quantum mechanics** | | |
+| OPH-01 | **Consensus and locality.** Specify the executable transition law, memory, delivery, randomness, waits and stopping. Establish local progress, settlement, retained records and consistent shared causal order. Show which facts survive every allowed schedule and exclude signalling outside the causal reach of the repair. | Partial | [Shared histories](openwave/HISTORIES.md) fix one causal order. Extend the comparison to the legal schedules and establish the entropy optimum. |
+| OPH-02 | **Events and Born probabilities.** Derive the complex effect representation and normalized positive probabilities from complete records. Establish equal weights for equivalent questions and additivity on the required effect domain. Recover the Born rule. | Conditional | [Duet’s instrument](quantum/INSTRUMENT.md) supplies the probability and update rules. Derive both from the available comparisons. |
+| OPH-03 | **Conditioning.** Derive how each measurement changes the memory available to later observers. Recover Lüders conditioning for the relevant sharp measurements, including degenerate outcomes. Distinguish conditioning from reset. | Conditional | [The instrument](quantum/INSTRUMENT.md) specifies the branch update. |
+| OPH-04 | **Coherent dynamics.** Recover phase-sensitive interference and reversible free evolution on the relevant sectors. Account for memory, precision and loss through the actual repairs. Justify the time parameter. | Open |  |
+| OPH-05 | **Composites.** Derive compatible joint preparations, independent local settings, no signalling and genuinely quantum correlations. Explain what distinguishes them from commuting records. | Open |  |
+| **3** | **Gauge symmetry and its action on matter** | | |
+| OPH-06 | **Local algebra.** Apply the gauge theorem to the actual A1 response and A2 turns. Derive u(1) ⊕ su(2) ⊕ su(3). | Open |  |
+| OPH-07 | **Current and interaction.** Identify transported charge and a physical gauge response on the matter observers can follow. Predict a change of a probe under transport, including the noncommuting actions. | Open |  |
+| OPH-08 | **Global group and matter.** Establish the Standard Model global gauge form (quotient by ℤ₆), charge normalization and realized matter representations, including the selection, statistics and anomaly constraints. Distinguish globally inequivalent groups with the same local algebra. | Open |  |
+| **4** | **Relativistic 3+1D spacetime and fields** | | |
+| OPH-09 | **Time and signals.** Calibrate elapsed time on named observers’ own clocks using their repair records or modular flow. Match events across observers and distinguish propagation from local dwell, processing and readout delay. | Open |  |
+| OPH-10 | **Geometry and special relativity.** Recover three independent spatial directions, one time direction, a causal cone and a common Lorentzian metric. Predict independent ranges, proper times or bearings across relative motion and overlapping views. | Partial | [Two bearings and a clock](README.md#how-two-bearings-give-depth) still need an independent physical range and clock calibration. |
+| OPH-11 | **Expansion and continuum.** Establish expansion of separations between recurring targets independently of increasing visibility. Justify physical volume, a common field limit, locality, propagation and controlled errors across scales. | Open |  |
+| **5** | **Einstein gravity** | | |
+| OPH-12 | **Energy and entropy.** Connect independent measurements of energy, work, momentum and heat to the same moving matter. Specify the accessible regional records, reference, entropy and modular flow, including what the observer retains through reset. | Open |  |
+| OPH-13 | **Physical regions.** Match observer frames, source, reference, boundaries and proper volumes in the reconstructed metric. Calibrate physical area independently of the desired entropy balance. | Open | [Regional readings](geometry/SOURCE.md) have yet to identify one conserved stress with the modular response and the curvature of equal-volume regions. |
+| OPH-14 | **Source.** Establish the regional modular first law for the measured stress, with its actual kernel and trace terms. Establish energy and momentum conservation independently of the gravitational equation. | Open |  |
+| OPH-15 | **Stationarity.** Derive stationarity of generalized entropy at fixed proper volume, with a common positive entropy per area. Identify the allowed variations, the entropy register and the error bound. | Open |  |
+| OPH-16 | **Contraction and curvature.** Derive the signed area change and its relation to curvature. Resolve enough independent projections to recover the tensor response. Control errors in the small-region limit and distinguish first variations from finite changes. | Open |  |
+| OPH-17 | **Einstein equation.** Recover the equation with one universal positive Newton coupling and one consistent cosmological term. Predict the gravitational response to independently measured sources without fitting it to that response. | Open |  |
+| **6** | **One physical theory** | | |
+| OPH-18 | **Particles.** Identify localized excitations that persist, move freely, interact and produce independent detector readings. Connect their charge, spin, exchange, dispersion, rest energy and inertia on the same histories. | Open |  |
+| OPH-19 | **Joint prediction.** Connect the four derivations on one law, with the same observer interface, clocks, matter, source and units. Predict a further reading without changing the construction or fitting that reading. | Open | [A moving load](openwave/row_04/MOBILE.md) needs a common account of charge, work, physical motion and gravity on the same histories. |
+| OPH-20 | **Physical correspondence.** Match field and matter observables across scales. Justify units, couplings, horizon and capacity calibration. Predict independent low-energy and microwave-sky measurements with uncertainties, including source-to-detector transfer. | Open |  |
+| **7** | **OpenWave · evaluate after OPH closure** | | |
+| OW-01 | **Charge quantization.** Recover integer charge units and show that splitting one elementary charge into two independent half charges is impossible. | Deferred |  |
+| OW-02 | **Electron mass.** Dynamics selects a localized electron. One scale fixes 511 keV and correctly predicts a second measured quantity. | Deferred |  |
+| OW-03 | **Electron clock.** Derive a self-starting stable oscillation fixed at angular frequency mc²/ℏ. | Deferred |  |
+| OW-04 | **Stability.** The identified particle persists after release under free evolution. | Deferred |  |
+| OW-05 | **Magnetic moment.** A stationary electron produces a static dipole field, has g near 2 and shows the Larmor response. | Deferred |  |
+| OW-06 | **Electron spin.** The same electron carries angular momentum ℏ/2. | Deferred |  |
+| OW-07 | **Spinor sign.** Measure a relative sign of −1 after a full rotation or exchange of two identical excitations. | Deferred |  |
+| OW-08 | **Antimatter.** Recover pair annihilation into radiation and the two- and three-photon channels of positronium. | Deferred |  |
+| OW-09 | **Neutrinos.** Detect light, electrically neutral products released in decay. | Deferred |  |
+| OW-10 | **Mixing.** Distinguish three neutrino flavours, their oscillations and the PMNS mixing angles. | Deferred |  |
+| OW-11 | **Charged leptons.** Recover exactly three mass minima in the approximate ratios 1 to 207 to 3477. | Deferred |  |
+| OW-12 | **Quarks.** Resolve fractional electric charge on identified quark constituents. | Deferred |  |
+| OW-13 | **Baryons.** Recover stable binding of three quarks in the baryon sector. | Deferred |  |
+| OW-14 | **Mass ordering and charge profile.** The neutron is heavier than the proton. Resolve a positive core and a negative shell. | Deferred |  |
+| OW-15 | **Baryon masses.** Predict proton and neutron rest energies of 938.3 and 939.6 MeV respectively. | Deferred |  |
+| OW-16 | **Deuteron.** Its mass lies below the free proton–neutron sum. Recover its electric quadrupole moment. | Deferred |  |
+| OW-17 | **Nuclei.** Reproduce the binding curve, excitation levels and lifetimes of halo nuclei. | Deferred |  |
+| OW-18 | **Mesons.** Identify pions and kaons and recover strange decay such as Λ⁰ → p + π⁻. | Deferred |  |
+| OW-19 | **Dark matter reading.** Establish a stable massive neutral state or predict excess galactic gravity from the law’s own source without fitting the amount or profile. | Deferred |  |
+| OW-20 | **Electrostatics.** Recover the far-field 1/r potential at elementary charge and derive its strength α without fitting it. | Deferred |  |
+| OW-21 | **Lorentz covariance.** Recover frame-independent electromagnetic predictions, length contraction under boosts and a signal limit c, with no preferred frame. | Deferred |  |
+| OW-22 | **Confinement.** Recover a linear potential between colour charges with slope near 1 GeV/fm. | Deferred |  |
+| OW-23 | **Running coupling.** Predict how the measured coupling changes with scale and where the change sets in. | Deferred |  |
+| OW-24 | **Muon decay.** Identify the muon, its decay into an electron and the neutral products. | Deferred |  |
+| OW-25 | **Beta decay.** Recover neutron decay into a proton, an electron and an antineutrino, including parity violation. | Deferred |  |
+| OW-26 | **Newtonian gravity.** Predict inverse-square attraction between masses and derive its strength G without fitting it. | Deferred |  |
+| OW-27 | **Metric effects.** Predict light bending and gravitational time dilation or Shapiro delay. | Deferred |  |
+| OW-28 | **Cosmic acceleration.** Derive the effective Λ without a fit. Name remaining gaps and an observation that would falsify the account. | Deferred |  |
+| OW-29 | **Electromagnetic waves.** Recover Maxwell dynamics and transverse propagation at c. | Deferred |  |
+| OW-30 | **Matter waves.** Recover the Klein–Gordon dispersion ω² = k² + m² in units with c = ℏ = 1. | Deferred |  |
+| OW-31 | **Atomic structure.** Recover discrete hydrogen-like levels and their standing-wave signatures. | Deferred |  |
+
+## Supporting evidence
+
+<details>
+<summary>Duet measurements and assessments on their original domains</summary>
+
+## Duet evidence
+
 A signed load can move indefinitely and carry a readable label. A transfer starts a damped beat that a stationary hand can imitate. At minimum reserve, opposite signs meet and release work. Six matched source routes give a [signed potential](openwave/DIPOLE.md) on the graph. [A blank and a return](openwave/RETURN_CALIBRATION.md) separate a relative phase from the clock advance. [At cancellation](openwave/LOOP.md) the traveller reveals a phase from its circuit. [Law and geometry](README.md) · [Free motion](openwave/row_04/MOBILE.md) · [Clock](openwave/CYCLE.md) · [Pair](openwave/ENCOUNTER.md) · [All tests](openwave/README.md).
 
 ## Checks on the executable and records
@@ -323,10 +400,10 @@ Shared records constrain order. The contact graph has no calibrated radial or ti
 | W-FIELD | Surface channels decode into a 3+1D field | Observers see three dimensions of space while their records lie on a two-dimensional sphere. | **Open** The integrated response gives an inverse Laplacian. Centred powers of one local price have rank one. Two independent fields with the required spectra remain open. Two opposite-face listeners infer all three settled sectors. In an identified return, the relative phase changes the direction probabilities. In six short records ordinary payments fail positive flight times at fixed clock periods. [Evidence](openwave/GREEN.md) |
 | W-ORDER | Who read whose record is one causal order | Observers agree on which event came before which. | **Demonstrated** All 20 observers reconstruct the least causal order on the fixed 27,149 events. The controls reject a cycle and a reversed dependency. This order supplies no duration. [Evidence](openwave/HISTORIES.md) |
 | G1 | Common proper geometry and observer frames | Einstein's equation compares regions of one shared geometry. | **Open** The measured turn angles fit a round rim at K=3/4. The transverse comparison on 0–1 and the closed return both disagree with the corresponding parallel transport. A calibration of physical ranges, clocks and frames remains open. [Evidence](openwave/frames/CHART.md) |
-| G2 | Regional entropy measures the matter stress | Gravity follows from entropy when entropy measures matter. | **Open** Moving a stored unit gives a smaller entropy slope on a larger set of fresh reports, even with all witnessed faces. Face work predicts the local clock shift. A price on the face can come from outside the proposed ball. Localized stress is open. [Evidence](openwave/energy_clock/NESTED.md) |
+| G2 | Regional entropy measures the matter stress | The modular first law must identify the independently measured matter stress. | **Open** Moving a stored unit gives a smaller entropy slope on a larger set of fresh reports, even with all witnessed faces. Face work predicts the local clock shift. A price on the face can come from outside the proposed ball. Localized stress is open. [Evidence](openwave/energy_clock/NESTED.md) |
 | G3 | Independent conservation of the regional matter stress | Energy and momentum are conserved in our world. | **Open** Fresh crossing reports on sixteen boundaries can miss a change of stored work. A finite balance identity constrains pressure corrections if all forces are read from those reports. Three collectors recover the work crossing three nested sets of homes, even when it runs against the sign. A home set can differ from the proposed ball. Proper regions and conserved momentum remain open. [Evidence](openwave/energy_clock/RIM.md) |
-| G4 | Stationary generalized entropy at fixed proper volume | Stationary entropy at fixed volume gives Einstein's equation. | **Open** Keeping the cancellation participants fixed preserves the conflict between changing internal entropy and any area and volume inferred solely from later passive clocks. Opposite entropy shifts would require opposite area shifts at saturation. The fixed charts give zero. The ceiling and proper-volume premise remain open. [Evidence](openwave/energy_clock/FIXED.md) |
-| G5 | Ten timelike observers and shrinking-ball error control | Ten frames fix all ten components of Einstein's equation. | **Open** Rotating a face changes the region. Two radii give the same five answers. These tests supply neither ten velocities nor a shrinking sequence. [Evidence](geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region) |
+| G4 | Stationary generalized entropy at fixed proper volume | Stationarity links entropy to area at fixed volume. The stress and curvature identities need independent evidence. | **Open** Keeping the cancellation participants fixed preserves the conflict between changing internal entropy and any area and volume inferred solely from later passive clocks. Opposite entropy shifts would require opposite area shifts at saturation. The fixed charts give zero. The ceiling and proper-volume premise remain open. [Evidence](openwave/energy_clock/FIXED.md) |
+| G5 | Ten timelike observers and shrinking-ball error control | Ten calibrated contractions bound the tensor residual on the same source and geometry. | **Open** Rotating a face changes the region. Two radii give the same five answers. These tests supply neither ten velocities nor a shrinking sequence. [Evidence](geometry/SOURCE.md#what-does-the-ledger-conserve-in-the-region) |
 | G6 | Universal coupling and one positive Newton constant | One Newton constant holds for all matter. | **Open** If static clock gradients come from the passive survey alone, other source terms must offset a whole unit of measured work. No common positive gain reconciles the fixed charts with the two nonzero entropy slopes. Other area calibrations remain open. [Evidence](openwave/energy_clock/THEORY.md) |
 
 ## 3 · Layer 1 computes the laws
@@ -338,8 +415,8 @@ The active rule is the exponential comparison on L0. Its five-level hands requir
 | FT-SEAM | One fair repair rule | Every settled record and fair recorded tie must come from the same comparison. | **Demonstrated** The native comparison conserves work and load with complete detector effects. The same guard on both choices keeps each admitted odd tie fair. [Evidence](quantum/INSTRUMENT.md) |
 | FT-CONFLUENCE | Every order of service gives one history | Shared facts cannot depend on who repairs first. | **Partial** Compatible schedules agree on a fixed dependency graph. Thirteen events can straddle the return. Cutting there changes the stopped record. [Evidence](openwave/HISTORIES.md) |
 | FT-LOCAL | No signal without contact | An observer learns of a distant change only through contacts. | **Demonstrated** Native comparisons with the independent lottery and local deadlines preserve separate marginals. The whole-archive stop lies outside this claim. [Evidence](quantum/INSTRUMENT.md) |
-| FT-BORN | Records obey the quantum rules | Measured frequencies follow the Born rule. | **Partial** Complete native effects obey the trace rule and the correlation bound. Repeated payments require nine coordinates for a fixed linear predictor. A three-level quantum memory suffices on these records. The weights are supplied. Their independent derivation remains open. [Evidence](quantum/INSTRUMENT.md) |
-| FT-CURRENT | Twelve faithful port answers force su(3) + su(2) + u(1) | The gauge algebra comes out of the twelve-port cell. | **Partial** Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open. Separate readings at sixty contact ends recover the three local settings. [Evidence](openwave/radar/RESTORE.md) |
+| FT-BORN | Records obey the quantum rules | Derive the Born probabilities from repair and check the update separately. | **Partial** Complete native effects obey the trace rule and the correlation bound. Repeated payments require nine coordinates for a fixed linear predictor. A three-level quantum memory suffices on these records. The weights are supplied. Their independent derivation remains open. [Evidence](quantum/INSTRUMENT.md) |
+| FT-CURRENT | Forcing su(3) + su(2) + u(1) from the complete port current | Gauge forcing needs faithful reversible responses, commutator closure and inner turns on the full current service. | **Partial** Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open. Separate readings at sixty contact ends recover the three local settings. [Evidence](openwave/radar/RESTORE.md) |
 | FT-GLOBAL | Global gauge group | The global group decides which charges can occur. | **Open** A closed trip and a later cancellation expose the phase from signed crossing work. Common phase shifts still cancel. The observed relative transformations do not select an absolute charge or a unique global gauge group. [Evidence](openwave/LOOP.md) |
 | FT-PAIRS | Paired unlike charges stay distinguishable | Particles are differences that comparisons keep finding. | **Demonstrated** All 380 ordered openings at minimum reserve cancel with probability one. Reversing the signs reverses the crossing record. Like signs survive. This establishes the signed-load comparison. Electric identity remains open. [Evidence](openwave/ENCOUNTER.md) |
 | FT-MATTER | Which excitation is which particle | Quarks, leptons, gauge bosons and Higgs make up the matter of our world. | **Open** Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open. With settings hidden, two terminal records distinguish opposite turn responses from a common one on fresh moving pairs. With controlled holds, the timing of a neutral payment recovers all fifteen polarization moments at exact probability resolution. The unrestricted correlation fit to free samples overfits. [Evidence](openwave/radar/RETRACES.md) |
@@ -362,7 +439,7 @@ The present preparation has 20 homes.
 
 ## OpenWave empirical criteria
 
-The assessment uses the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.
+These earlier diagnostics use the [published criteria](https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L98) on Duet alone. A dash leaves the forecast unassessed. Interval Echo remains the OpenWave pin.
 
 1 demonstrated, 4 partial and 26 open of 31. Only the OpenWave maintainers award marks.
 
@@ -400,4 +477,6 @@ The assessment uses the [published criteria](https://github.com/openwave-labs/op
 | OW-30 | Quantum wave equation (Klein-Gordon) | **Open** A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. Using every face answer gives a damped mode at 0.031443 radians per question on the sharp probe path. Local turns and clocks predict 480 held return entries. An added relative phase reversed on the way home changes the two oblique responses. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open. [Evidence](openwave/radar/GRADIENT_ECHO.md) | 🚧 |
 | OW-31 | Orbital quantization (atomic structure) | **Open** A turn can change the lower block’s ready rate. A bound atomic preparation, calibrated energy levels and held transition predictions remain open. [Evidence](openwave/SECTORS.md) | 🚧 |
 
-`python -m model.candidate_laws.duet.evaluate_law --criterion ID` prints the requirement and the evidence of one row.
+`python -m model.candidate_laws.duet.evaluate_law --criterion ID` prints the requirement and the evidence of one historical row.
+
+</details>
