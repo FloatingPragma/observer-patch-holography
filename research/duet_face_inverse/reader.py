@@ -24,13 +24,15 @@ def predictions(prices):
     return clocks, paid(residual), paid(control)
 
 
-def validate(table):
+def validate(table, *, draws=DRAWS):
+    check(len(draws) == len(STOPS) and all(type(n) is int and n > 0 for n in draws),
+          "invalid exposures")
     check(set(table) == {"homes", "stops", "draws", "counts"}
           and table["homes"] == list(range(5)) and table["stops"] == list(STOPS)
-          and table["draws"] == list(DRAWS), "only public settings and counts")
+          and table["draws"] == list(draws), "only public settings and counts")
     counts = table["counts"]
     check(len(counts) == 5 and all(len(row) == len(STOPS)
-          and all(type(k) is int and 0 <= k <= n for k,n in zip(row, DRAWS))
+          and all(type(k) is int and 0 <= k <= n for k,n in zip(row, draws))
           for row in counts), "invalid report")
     return counts
 
@@ -51,22 +53,22 @@ def prefixes(lo, hi):
             yield face+outer
 
 
-def neutral_check(profile, counts):
+def neutral_check(profile, counts, *, draws=DRAWS):
     for bits in (256, 512, 1024):
         with ctx.workprec(bits):
             probs = exact_returns(profile)
             answers = [accepted(counts[h][j], n, probs[j][h])
-                       for j,n in enumerate(DRAWS) for h in range(5)]
+                       for j,n in enumerate(draws) for h in range(5)]
             if None not in answers or False in answers:
                 break
     return [[h, STOPS[j], a] for (j,h),a in zip(product(range(6), range(5)), answers)
             if a is not True]
 
 
-def infer(table):
-    counts = validate(table)
+def infer(table, *, draws=DRAWS):
+    counts = validate(table, draws=draws)
     intervals = np.array([[cp_outer(row[j], n) for row in counts]
-                          for j,n in enumerate(DRAWS)])
+                          for j,n in enumerate(draws)])
     lo, hi = intervals[:,:,0], intervals[:,:,1]
     result = dict(prefixes=0, examined=0, compatible=[], unresolved=[])
     with ctx.workprec(256):
@@ -79,7 +81,7 @@ def infer(table):
                 # Compare to widened dyadic endpoints (also exact binary64).
                 keep = ((p >= lo-RADIUS) & (p <= hi+RADIUS)).all(axis=(1, 2))
                 for profile in batch[keep].tolist():
-                    flags = neutral_check(profile, counts)
+                    flags = neutral_check(profile, counts, draws=draws)
                     if any(flag is False for _,_,flag in flags):
                         continue
                     if flags:

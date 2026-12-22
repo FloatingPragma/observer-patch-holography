@@ -8,6 +8,8 @@ used 1,165,885,440. The saving is a factor of **14.4634**. Each listener
 used six stops instead of four. The graph, price rule, stops, detector,
 randomness and interventions are supplied. The final law remains open.
 
+[Half-budget follow-up with exact binomial counts](HALF.md)
+
 [Plan](PLAN.md) · [Integer checks](exact.json) · [Separation](separation.json) ·
 [Sealed forecasts](sealed.json) · [Measurements](measurement.json)
 
@@ -127,8 +129,8 @@ for these targets. It does not cover every pair among $3^{20}$ profiles.
 
 These binary64 pilot comparisons include synthetic profiles whose
 preparability is unknown. The last three half-budget values fall below
-threshold. The smallest follow-up is to intersect exact binomial count
-acceptance ranges for rivals left open at half budget, before any draws.
+threshold. The [exact count comparison](HALF.md) resolves these cases
+and tests a reallocation at half the total budget.
 
 ### Numerical safeguards
 
