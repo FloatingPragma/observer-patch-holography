@@ -1,5 +1,18 @@
 # What can a sender learn from a return?
 
+**[A shared orientation from free pairs](REGISTRATION.md).** The
+terminal records mark [four homes](TETRAHEDRON.md). With one common
+sender they align two contact maps. [Three local tests](INCIDENCES.md)
+resolve two alternatives that fit the free observations better.
+The mark establishes relative orientation on the contact graph.
+
+**[A later detector can bias the apparent direction](DIRECTIONS.md).**
+Changing the upper polarization affects the next probe after
+cancellation. The original sign follows the same route law.
+A separate [test of the triplet](VECTOR.md) agrees with a pure
+rotation on the transverse plane and distinguishes it using
+a longitudinal reference.
+
 **[Keep the same route and the same clock totals](COINCIDENCE.md).**
 Moving a joint ready reply across a journey changes the phase at 1.
 Three readings predict ten more. The rarest matched windows have

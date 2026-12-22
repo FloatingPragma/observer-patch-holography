@@ -647,6 +647,44 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_orientation_from_free_pairs():
+    from .openwave.radar import registration, tetrahedron
+
+    face = tetrahedron.verify()
+    data = registration.verify()
+    assert data["minority"] == face["tetrahedron"] == [4, 9, 12, 15]
+    assert data["next"]["best_gap"] > 13 and data["mirror_gap"] > 24
+    assert data["blind"]["choices"] == 6 and data["blind"]["nearest"] == 15
+    assert data["blind"]["held"]["min_log_ratio"] > 9
+    assert data["ticks"] == [22350, 9209] and data["questions"] == [28389, 11735]
+    assert [v["edge"] for v in data["better"]] == [[9, 18], [14, 19]]
+    assert [data["compass"][str(k)] for k in (1, 4, 6)] == pytest.approx([-8/9, 8/9, 0])
+
+
+def test_radar_independent_turns():
+    from .openwave.radar import incidences
+
+    result = incidences.verify()
+    assert result["assigned"] == 60 and result["held"] == 20
+    assert result["detectable"] == 17
+    assert result["minimum_gap"] > .0308 and result["per_panel"] == 20873
+    assert all(record["max_shift"] > .25 for record in result["controls"])
+
+
+def test_radar_turn_and_direction():
+    from .openwave.radar import directions, vector
+
+    exposure = directions.verify()
+    assert len(exposure["routes"]) == 6
+    for row in exposure["panels"].values():
+        assert max(map(abs, row["dots"])) - min(map(abs, row["dots"])) > .07
+    charge = exposure["panels"]["-1"]
+    assert charge["selected"][1] > 1/3 > charge["opposite"][1]
+    phases = vector.verify()
+    assert phases["native_sum"] == pytest.approx(2 * phases["calibrated"])
+    assert abs(phases["vector_sum"]) < 1e-11 and phases["angle_error"] < .087
+
+
 def test_radar_clock_coincidence():
     from .openwave.radar import coincidence
 

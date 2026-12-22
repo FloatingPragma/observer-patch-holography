@@ -13,6 +13,7 @@ def checks():
     from . import forward, gradient_echo, reward
     from . import pair_lock
     from . import coincidence, cycle, interference, restore, retraces, split
+    from . import directions, incidences, registration, tetrahedron, vector
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -61,6 +62,12 @@ def checks():
     rotations = interference.verify()["panels"]
     paths = retraces.verify()["panels"]
     window = coincidence.verify()
+    faces = tetrahedron.verify()
+    free_map = registration.verify()
+    local = incidences.verify(free_map)
+    assert faces["tetrahedron"] == local["minority"] == free_map["minority"]
+    angular = directions.verify()["panels"]["-1"]
+    torque = vector.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -96,6 +103,26 @@ def checks():
         )
 
     return {
+        "free_registration": checked(
+            "REGISTRATION",
+            f"One of 60 assignments selected on 96 paired releases leads on the next 48 by {free_map['next']['best_gap']:.3f} log units. With new names, one common sender and the inferred mark recover all twenty matches. Two single-contact changes outside that family fit the combined tags better.",
+        ),
+        "incident_turns": checked(
+            "INCIDENCES",
+            f"Three controlled settings identify {local['assigned']} incident turns without assuming equality across an edge. Both ends agree on all thirty. The readings predict {local['held']} withheld probabilities, with a minimum decoding gap of {local['minimum_gap']:.5f}.",
+        ),
+        "orientation_mark": checked(
+            "TETRAHEDRON",
+            f"The marked homes {', '.join(map(str, faces['tetrahedron']))} distinguish the oriented contact graph from its reflection. The inferred local parity at 5 predicts all eighteen held responses to the contact with 15.",
+        ),
+        "directional_admission": checked(
+            "DIRECTIONS",
+            f"The vacancy's polarization leaves its route probabilities unchanged. Selecting a later probe movement changes the share through 4 from {angular['selected'][1]:.6f} to {angular['opposite'][1]:.6f} on reversing the polarization. A hold gives the same selection.",
+        ),
+        "triplet_rotation": checked(
+            "VECTOR",
+            f"A real rotation by {torque['calibrated']:.6f} radians reproduces the transverse comparison. With a longitudinal reference the two phase shifts sum to {torque['native_sum']:.6f} radians for the double against zero for every pure axial rotation.",
+        ),
         "clock_coincidence": checked(
             "COINCIDENCE",
             f"With 22 trips and both window tick counts fixed, three contrasts predict ten more at a step of {window['step']:.6f} radians per shifted coincidence. The shortest comparison changes the phase by {window['short_angle']:.6f} radians.",
