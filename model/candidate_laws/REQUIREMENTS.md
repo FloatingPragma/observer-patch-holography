@@ -1,5 +1,7 @@
 # What must one repair and memory law explain?
 
+**Both quantum mechanics and curved 3+1D spacetime with gravity must emerge from the same observer records.** For each prediction, distinguish the operations the law assumes from the rules that observers can infer. A candidate that presupposes quantum measurement rules remains incomplete even if it reconstructs the geometry. The converse also holds.
+
 **Start with one moving excitation and one encounter.** Can an observer infer what the encounter transferred from earlier measurements, then predict an independent reading at a second body? Use that same transfer in the clock, field, energy and entropy accounts. A law that explains those readings with fewer independent rules deserves the next test.
 
 [Candidate index](README.md) · [Three premises](../../docs/BASIS.md#the-three-premises) · [Proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) · [Reference evidence](unison_spindle/CHAIN.md) · [Observable definitions](../../docs/INTERPRETATION_AND_TERMS.md)
@@ -16,7 +18,7 @@ These are working hypotheses for the search. Propose corrections with an observe
 
 ## Ten criteria for comparing candidates
 
-**The goal is a predictive 3+1D account of the observations.** An observer can infer three spatial directions, distances and change on its clock directly. A 2+1D continuum, two holographic field channels and a holographic reconstruction are **optional**. Record an unused route as *unused*. It contributes neither a success nor a failure. When an argument uses a theorem, every hypothesis of that theorem still applies.
+**The ten historical checks are a starting point.** The full search also requires the [derivation of quantum probabilities and conditioning](#quantum-measurement-and-memory) and a [source prediction for gravity](#gravity). An observer can infer three spatial directions, distances and change on its clock directly. A 2+1D continuum, two holographic field channels and a holographic reconstruction are **optional**. Record an unused route as *unused*. It contributes neither a success nor a failure. When an argument uses a theorem, every hypothesis of that theorem still applies.
 
 The [original six-law audit](EVIDENCE.md#record-audit-of-the-candidates) gives dated, operation-specific grades. The following table maps those same ten questions to tests on a new law. The eight common questions assess the OPH candidate. The other two test possible intermediate descriptions. Even a positive answer to all eight leaves separate tests of [matter](#ports-current-and-matter), [energy](#energy-and-entropy), [gravity](#gravity) and [physical predictions](#from-a-finite-result-to-a-physical-prediction).
 
@@ -104,7 +106,11 @@ On L0 use an origin A, a hand that traverses at least one seam, the encounter at
 
 ## Quantum measurement and memory
 
-[Operational probabilities](../../Lean/EventAlgebra/FiniteBuschGleason.lean) · [Sharp selection](../../Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) · [Microphysics and checkpoints](../../paper/screen_microphysics_and_observer_synchronization.tex) · [Finite dynamics](../../Lean/Dynamics/PublicAutomorphism.lean)
+**Where do the probabilities come from?** Start with the complete records the repair can produce, including waits. Show independently why two procedures ask the same question. Defining them as equivalent because their observed frequencies agree would make the test circular. The [operational Born theorem](../../Lean/EventAlgebra/OperationalBornBridge.lean) requires a representation by effects, equal probabilities for equal effects and disjoint implementations of every compatible pair whose sum is an effect. Establish these hypotheses on the full domain of the theorem or prove a sufficient extension from the operations available. Classical counts also add over disjoint records.
+
+**What survives a measurement?** The same probabilities can accompany different memory updates. Derive the update separately. Check what a later observer can still distinguish, including through the work and clock records of the encounter. Explain any use of complex amplitudes, quantum instruments or a Hilbert space in the executable and identify which properties a theorem forces.
+
+[Born representation](../../Lean/EventAlgebra/FiniteBuschGleason.lean) · [Sharp selection](../../Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) · [Microphysics and checkpoints](../../paper/screen_microphysics_and_observer_synchronization.tex) · [Finite dynamics](../../Lean/Dynamics/PublicAutomorphism.lean)
 
 | ID | Required property | Smallest deciding test and control |
 |---|---|---|

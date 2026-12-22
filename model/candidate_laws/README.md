@@ -4,18 +4,22 @@
 
 ## Criteria for one law
 
-**Can an observer use its own recorded history to predict measurements in a growing 3+1D world with particles and gravity?** The same encounter should account for the phase a moving excitation carries, the gauge current and energy it exchanges, the time on an observer’s clock and the entropy and area response of the same source.
+**Quantum mechanics and curved 3+1D spacetime must both emerge from the same repair and memory law.** Each observer should be able to use the history it records on its own clock to predict the results of measurements and the motion of bodies under gravity. Observers must agree wherever they can compare those predictions.
+
+A law that uses the Born rule to choose an outcome or prescribes how a measurement changes memory leaves the origin of those quantum rules unexplained. Likewise, supplying a metric or Einstein’s equation leaves the origin of gravity open. Such candidates can make valuable predictions. **A complete law must explain why both descriptions work.**
 
 | Criterion | What the records or a proof from them must establish |
 |---|---|
 | [Fair repair](REQUIREMENTS.md#repair-and-agreed-records) | Every split conserves the total. Neither endpoint has an advantage on a tie. Repair reaches consent. |
 | [Consensus under legal service orders](REQUIREMENTS.md#repair-and-agreed-records) | With the same inputs and matched draws, every legal order yields the same agreed history. |
 | [Gauge forcing](REQUIREMENTS.md#ports-current-and-matter) | The visible responses meet the forcing theorem’s hypotheses. Identify the global group and show how the current acts on matter. |
-| [Sharp Lüders conditioning](REQUIREMENTS.md#quantum-measurement-and-memory) | A sharp outcome preserves every state certain to give it, including coherent superpositions, before reset. |
+| [Emergent quantum probabilities](REQUIREMENTS.md#quantum-measurement-and-memory) | Derive the Born rule for the measurements observers can make. Explain which questions are equivalent across different experiments and how their probabilities follow from repair. |
+| [Sharp Lüders conditioning](REQUIREMENTS.md#quantum-measurement-and-memory) | Derive how a sharp answer changes later predictions. Before reset, every input certain to give that answer must retain its observable distinctions. |
 | [Maximum randomness](REQUIREMENTS.md#repair-and-agreed-records) | The rule selects the required optimum under the actual constraints, weights and reference. |
 | [Effective 2+1D continuum](REQUIREMENTS.md#surface-records-and-three-dimensional-reconstruction) · **Optional** | A surface field predicts withheld readings on the observer’s clock within a stated error. |
 | [Two holographic field channels](REQUIREMENTS.md#surface-records-and-three-dimensional-reconstruction) · **Optional** | Independent readings distinguish the same surface value with different depth responses. |
 | [Calibrated 3+1D reconstruction](REQUIREMENTS.md#surface-records-and-three-dimensional-reconstruction) | Independent clocks, bearings and ranges predict motion and changing separations. More visible targets alone do not establish expansion. |
+| [Gravity from a measured source](REQUIREMENTS.md#gravity) | Use the source measured in one comparison to predict another observer’s clock, light return or relative acceleration. Establish the premises of any gravity theorem used. |
 | [Finite quantum memory](REQUIREMENTS.md#quantum-measurement-and-memory) | The stated memory suffices to predict future comparisons, with all additional storage and precision accounted for. |
 | [Shared causal set agreed by observers](REQUIREMENTS.md#repair-and-agreed-records) | Observers can match events and combine their witnessed dependencies into a consistent partial order. Elapsed time requires a clock. |
 
@@ -34,7 +38,7 @@ The links give the finite theorem, preparation, smallest comparison and control.
 |---|---|
 | [One encounter](REQUIREMENTS.md#one-encounter) | X1 carried phase, X2 oriented current, X3 paid work, X4 elapsed time, X5 entropy and area at fixed volume, X6 comparison with a simpler rule |
 | [Repair and agreement](REQUIREMENTS.md#repair-and-agreed-records) | R1 oriented interfaces, R2 consistent translation, R3 balanced fair split, R4 settlement, R5 legal orders, R6 coherent endpoints where claimed, R7 immutable delivery and consent, R8 shared order, R9 patch observer, R10 locality, R11 entropy optimum, R12 probabilities of histories |
-| [Quantum records](REQUIREMENTS.md#quantum-measurement-and-memory) | Q1 distinguishable records, Q2 Born probabilities, Q3 Lüders branch, Q4 moving phase, Q5 sufficient finite memory, Q6 common free evolution |
+| [Quantum records](REQUIREMENTS.md#quantum-measurement-and-memory) | Q1 distinguishable records, Q2 origin of Born probabilities, Q3 derivation of the sharp Lüders update, Q4 moving phase, Q5 sufficient finite memory, Q6 common free evolution |
 | [Gauge response](REQUIREMENTS.md#ports-current-and-matter) | J1 rank-three slow band, J2 complete current algebra, J3 transported current, J4 noncommuting matter response, J5 global group kernel, J6 representation and statistics |
 | [Particles](REQUIREMENTS.md#ports-current-and-matter) | P1 conjugate pairs, P2 persistence and free motion, P3 spin and exchange, P4 rest energy, inertia and dispersion, P5 species and decay |
 | [Energy and entropy](REQUIREMENTS.md#energy-and-entropy) | E1 actual work, E2 reset and apparatus costs, E3 regional balance of energy and momentum, E4 reciprocal response, E5 accessible entropy, E6 thermal reference |
@@ -76,6 +80,8 @@ The [repair law archive](../archived_laws/README.md) describes the mechanics, su
 
 ## What we have learned
 
+* **A quantum detector can work as specified while its origin remains open.** [Duet](duet/quantum/INSTRUMENT.md) gives the same readiness probability whether the partner’s answers are pooled or counted separately. Its [code](duet/candidate.py#L275) already uses squared amplitudes to choose the answer. The harder question is why that probability rule follows from repair itself.
+
 * **A journal can arrive later than an effect.** [Latch’s five-write chart](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/CONES.md) reproduces the order of all 100 commitments in three spatial dimensions. A detector choice changes the opposite home’s next reading five imports away. A physical chart must account for the intervening appointments.
 
 * **Agreement is measurable.** On [Spindle’s replayed spheres](EVIDENCE.md#what-observers-record-and-how-it-joins-the-theorems), the first and last homes recover the same active history. Two frequencies rule out some faster clocks. [Timing a shared meeting](unison_spindle/contact_phase/README.md) still leaves its precise time open.
@@ -83,7 +89,7 @@ The [repair law archive](../archived_laws/README.md) describes the mechanics, su
 * **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
 * **A meter can respond before a journal copy arrives.** In [Relay’s paired controls](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_relay/OPTICAL.md), two homes separated by two imports affected each other’s next recorded comparison. The timing constrains a static interior under a proposed field and clock calibration.
 * **A work measurement can predict a phase without identifying who pays.** At [one Knot crossing](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_knot/PAYMENT.md), any fixed energy readings of the two hands and loads before and after the exchange miss some of the field work.
-* **The missing comparison is physical.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
+* **Gravity needs an independent source measurement.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
 
 ### From consensus to spacetime
 
@@ -93,7 +99,7 @@ Spindle’s consensus causal set records which earlier journal entries each obse
 
 ## How we search
 
-Start with a measurement. Suppose two neighbours share three units. One keeps the spare. Can a third observer predict which neighbour it will encounter carrying that unit, using only what it has recorded so far?
+Start with one encounter. Two neighbours share three units. One keeps the spare. Can an observer predict how often each outcome occurs and how the first answer changes a later measurement? Can the same exchange predict a change in a third observer’s clock at a measured distance? A fair split alone leaves both the quantum and gravitational questions open.
 
 1. **Work backwards from the prediction.** Name the observer, its clock and the reading to withhold. Find the first premise in the [theorem chain](unison_spindle/CHAIN.md) that the law still needs to establish.
 2. **Describe one repair law in two parts.** The interaction says what neighbours compare and exchange. The [memory rule](REQUIREMENTS.md#what-the-memory-rule-must-specify) says what each can read, keep, share or reset, and how that changes later encounters. One operation can do both.

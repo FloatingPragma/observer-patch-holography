@@ -119,8 +119,8 @@ discharge some of those premises on its own records, as
 
 | Result | Paper | Lean |
 | --- | --- | --- |
-| Chances that add up over separate records follow the Born rule, Tr(ρE), for exactly one state ρ. | [Event-algebra paper](extra/machine_checked_finite_event_algebras.pdf), Theorems 2.2 and 2.4 | [FiniteBuschGleason](Lean/EventAlgebra/FiniteBuschGleason.lean), [OperationalBornBridge](Lean/EventAlgebra/OperationalBornBridge.lean) |
-| The only update that leaves every state certain of an outcome unchanged is Lüders' rule. | Event-algebra paper, Theorem 3.3 | [InstrumentSelectionByCertainStates](Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) |
+| A normalized probability assignment that gives equal effects equal weight and adds over all allowed effect sums on the full finite-dimensional effect algebra has the Born form Tr(ρE) for a unique state ρ. | [Event-algebra paper](extra/machine_checked_finite_event_algebras.pdf), Theorems 2.2 and 2.4 | [FiniteBuschGleason](Lean/EventAlgebra/FiniteBuschGleason.lean), [OperationalBornBridge](Lean/EventAlgebra/OperationalBornBridge.lean) |
+| Among Kraus operations with a given sharp effect, preserving every input certain of that outcome selects the Lüders update. | Event-algebra paper, Theorem 3.3 | [InstrumentSelectionByCertainStates](Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) |
 | Correlations between two rooms reach the quantum bound 2√2, notebooks of commuting records stop at 2, and no operation in one room changes what the other room sees. | Event-algebra paper, Theorems 6.1 to 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean) |
 | On a quiet screen with every contact enrolled, the readings of a patch converge to those of a field in two dimensions of space and one of time. | [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), Theorem 4.4; [screen paper](paper/screen_microphysics_and_observer_synchronization.pdf), Theorem 7.2 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
 
@@ -230,10 +230,10 @@ What their repairs leave standing are the laws of physics.
   [Proof](#one-history-from-many-observers)
 - **The forces of the Standard Model.** Their algebra, su(3) ⊕ su(2) ⊕ u(1), is
   that of the faithful answers of the twelve ports. [Proof](#forces-and-matter)
-- **One outcome, and nothing collapses.** A measurement has one outcome because
-  it writes a record. Before that an observer holds expectations, which obey the
-  rules that Gleason, Busch and Lüders found. The quantum state is a reader's
-  bookkeeping, and nothing physical jumps.
+- **One outcome and the next prediction.** A record tells the observer which
+  answer occurred. The open question is why the probabilities of those answers
+  and the changes in subsequent predictions obey quantum mechanics. The
+  reference law specifies those rules for its hand.
   [Proof](#quantum-theory-in-the-records)
 - **Particles are what repair cannot remove.** Repair cancels empty and full
   cells in pairs. Where one kind is in excess, the excess stays.
@@ -375,13 +375,14 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-With **Unison Spindle**, our reference repair law, observers reconstruct a
-consensus causal set and an effective 2+1D continuum field at long wavelengths.
-Their records also admit a local 3+1D continuum with gravity if we supply
-the source and Einstein’s equation. OPH’s conditional gravity proofs tell us
-what to measure to derive that equation, including the balance of entropy and
-area at fixed volume. No candidate has completed the whole chain and met
-all 31 OpenWave criteria.
+**We are looking for one repair law from which both quantum mechanics and
+curved 3+1D spacetime emerge.** On our reference law, Unison Spindle,
+observers recover a consensus causal set and an effective 2+1D field at long
+wavelengths. Spindle supplies the Born probabilities for its clock readings.
+A local 3+1D description of the records assumes a source and Einstein’s
+equation. The [quantum](#quantum-theory-in-the-records) and [gravity](#gravity)
+proofs identify what remains to derive both from the same exchanges.
+No candidate has completed that chain and met all 31 OpenWave criteria.
 
 [Explore the candidate laws and join the search](model/candidate_laws/README.md)
 

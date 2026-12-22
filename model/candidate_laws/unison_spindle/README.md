@@ -1,5 +1,7 @@
 # Unison Spindle
 
+**Spindle is the experimental reference.** Its [theorem and evidence table](CHAIN.md) distinguishes the Born probabilities supplied for the hand from the field predictions tested on settled histories. The [complete law we seek](../README.md#criteria-for-one-law) must explain how quantum mechanics and curved 3+1D spacetime both emerge from the same exchanges.
+
 **Can the observer follow a particle?** On L3-1804 a vacancy
 returns to 494 via 506 and 500 within three active writes.
 [Twenty-four complete settlements](three_station/README.md)

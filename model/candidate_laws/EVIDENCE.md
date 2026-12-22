@@ -157,6 +157,8 @@ The README of the law gives every result with its test design: prospective, stat
 
 ## Record audit of the candidates
 
+**How to read the checkmarks.** The [current search](README.md#criteria-for-one-law) requires both quantum mechanics and curved 3+1D spacetime to emerge. A checkmark for sharp conditioning below assesses how a specified instrument behaves. It leaves open whether repair forces that instrument or its probabilities. Similarly, a successful field prediction can depend on a supplied geometry.
+
 An audit of 18 December covers the candidates below on ten criteria. The [current requirements](REQUIREMENTS.md#ten-criteria-for-comparing-candidates) treat the 2+1D continuum and two holographic channels as optional. The original grades report the tests attempted. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated 3+1D description across independent clocks, ranges and bearings.
 
 ✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](../archived_laws/audit_20261218/README.md)

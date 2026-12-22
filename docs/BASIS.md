@@ -250,6 +250,8 @@ One split more or fewer changes the cosmological constant by a factor of four.
 
 ## Open premises
 
+**The same repair must explain why an observer can use both quantum mechanics and curved 3+1D spacetime to predict new measurements.** The unitary structure in A1 and A2 constrains the port response. It does not by itself choose the probabilities of records or the update after a measurement. The [search for a complete law](../model/candidate_laws/README.md#criteria-for-one-law) asks what forces those rules and how the same exchanges produce a measurable gravitational response.
+
 Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
 uses one says so where it is stated. The [chain on the reference law](../model/candidate_laws/unison_spindle/CHAIN.md)
 says which of them its records support. The final law, the

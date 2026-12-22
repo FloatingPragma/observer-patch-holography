@@ -46,4 +46,6 @@ Folio returns one record for each of the selected home's twelve accounts, called
 
 ## Share a result
 
+The [search](../candidate_laws/README.md#criteria-for-one-law) asks how both quantum mechanics and curved 3+1D spacetime emerge from the same records. Tell readers which probabilities, memory updates and geometry you supplied, which ones follow from repair, and what further reading your explanation predicts. A contribution can address just one of these questions.
+
 [Pull requests](https://github.com/FloatingPragma/observer-patch-holography/compare) adding interesting laws are welcome. Give the rule, what memory survives a contact, one command, the preparation, and a reading someone else can check. Include failures, controls and any assumptions the observer needs. A counterexample to a [proposed test](../candidate_laws/REQUIREMENTS.md) is useful research too. The runner assigns no grade.
