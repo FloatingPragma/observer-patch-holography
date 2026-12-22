@@ -63,7 +63,27 @@ E^2=\Delta^2+s+
 \frac{p^2}{4}\frac{1-\theta\cot\theta}{\theta^2}s^2+O(s^3).
 $$
 
-At zero price the last ratio is $1/3$. For $\theta>0$ it exceeds $1/3$, since the derivative of $(1-\theta^2/3)\sin\theta-\theta\cos\theta$ is $\theta(\sin\theta-\theta\cos\theta)/3>0$. Thus even at fixed background a common function of the twist cannot make $E^2-\Delta^2$ identical for the charged payment and zero payment on an interval. This exclusion concerns angular frequencies and this definition of the local clock. A finite difference frequency gives a different reading.
+At zero debit the last ratio is $1/3$. For $\theta>0$ it exceeds $1/3$, since the derivative of $(1-\theta^2/3)\sin\theta-\theta\cos\theta$ is $\theta(\sin\theta-\theta\cos\theta)/3>0$. Thus even at fixed background a common function of the twist cannot make $E^2-\Delta^2$ identical for the paid and unpaid signals on an interval. This exclusion concerns angular frequencies and this definition of the local clock. A finite difference frequency gives a different reading.
+
+### Can more slots give one exact change of clock rate?
+
+Consider two uniform preparations. At each preparation use any fixed finite memory and a fixed finite sequence of operations per exchange. Allow arbitrary constant local turns and products of the common circuit phase $z=e^{it}$ and its inverse. Let $\omega_1(t)$ and $\omega_2(t)$ be continuous branches of observable beat angles, each coming from an eigenphase or a difference of eigenphases. Suppose one is nonconstant on an interval. If
+
+$$
+\omega_2(t)=c+\rho\,\omega_1(t)
+$$
+
+throughout that interval, with the first branch nonconstant, **$\rho$ must be rational**. An offset allows the two resting beats to be subtracted first.
+
+To see this, put $u=e^{i\omega_1}$ and $v=e^{i\omega_2}$. The finite matrix entries are Laurent polynomials in $z$. Its characteristic equation shows that each eigenvalue is algebraic over the rational functions of $z$. Phase differences use ratios of nonzero eigenvalues and have the same property. Equivalently they are eigenphases of the unitary acting on density matrices. Work on a subinterval away from branch crossings where the first beat varies. Such a piece exists because after repeated factors are removed, the polynomial for each branch has only finitely many exceptional points on the circle.
+
+There must be a nonzero polynomial relation $F(u,v)=0$ with constant coefficients. Indeed clearing denominators in the first equation makes $z$ algebraic over the rational functions of $u$, since nonconstant $u$ cannot solve a nonzero constant-coefficient polynomial. Adjoining $z$ and then $v$ gives two finite extensions. Hence $v$ is algebraic over the rational functions of $u$. Clear denominators again.
+
+If $\rho$ were irrational, the monomials $u^m v^n$ would give exponentials in $\omega_1$ with distinct frequencies $m+n\rho$ and constant nonzero phase factors. The image of $\omega_1$ contains an interval. Differentiating a vanishing sum of those exponentials from order zero through one less than the number of terms at an interior point gives an invertible Vandermonde system. All coefficients would vanish, a contradiction.
+
+For the two supplied backgrounds the **law** gives $\rho=e^{-16/64}$. This is irrational, since otherwise $e$ would be rational. For completeness, if $e$ had denominator $q\ge2$, multiplying its series by $q!$ would leave a positive integer tail strictly below $\sum_{j\ge1}(q+1)^{-j}=1/q$. No finite sample establishes irrationality. The exact rule therefore excludes a single such rescaling of a varying beat at the **same turns** across these backgrounds, even after changing the finite memory. The direct calculation above gives a separate check on Cycle.
+
+This leaves an exact resting clock possible. It also leaves finite precision agreement, changing the comparison of turns between backgrounds, other dependencies on the control, and scaling limits open. In particular a gravitational clock comparison would have to establish what two experimenters mean by the same physical motion. Identical circuit settings alone cannot do that.
 
 ### How strongly does a local change act?
 

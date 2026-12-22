@@ -45,9 +45,13 @@ The spare then moves to 13. Its 101,376 probes each carry that half. Each receiv
 
 **A matching balance from another preparation ties exactly.** Changes in the local transmission rule account for all of the returns. The test measures a distance in contacts and work held at a site. It gives no independent measurement of physical range, free motion, proper time or gravitational attraction. It establishes no stability of a particle after the apparatus stops holding that payment.
 
+### When the repair sets the payment
+
+The [two cancellation trails](DRAIN.md) start with equal total work, 18 halves above the reserve floor. On both, the local ready rates agree at **every** home after redistribution. Even exact neutral returns from every home then agree. But when the homes offer everything they can spend, 5 collects 12 halves on A and 4 on B. The [sign reader](available.py) recovers both values from the subsequent release. It sees neither the transfers nor the route. The remaining six and fourteen halves respectively stay in the writing on the contacts. This is a way to distinguish available work from stored work. It also shows why the opening clock readings alone cannot weigh the available part.
+
 ## Replay
 
-The experiments use the OPH Python rule from the local [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72). The contact dynamics here run in Python. No Collider kernel supplies Cycle observations. From the OPH root, or with that root on PYTHONPATH, replay and compare the uncompressed records.
+The experiments ran from a local [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72) with the OPH repository on PYTHONPATH. The OPH Python implementation here executes the entire rule. The Collider kernel does not implement Cycle. From the OPH root, or with that root on PYTHONPATH, replay and compare the uncompressed records.
 
 ~~~sh
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.run 6
@@ -55,6 +59,7 @@ python -B -m model.candidate_laws.duet.experiments.duet_cycle.reader
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.echoes 6
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.locate
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.drain 6
+python -B -m model.candidate_laws.duet.experiments.duet_cycle.drain 6 --extra
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.available
 python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/duet/experiments/duet_cycle
 ~~~
@@ -63,5 +68,7 @@ Each generator accepts an optional second argument giving a new file to write or
 
 - [Uniform](packets.gz) — c09e027bff0491c4401227b2903aa2cdbe193e6bea1d7c77dac135033df29078
 - [Returns](echoes.gz) — cdb5a4477b1041db2ad4cecab0648f8621057beae743fc7f088853d8a26504cb
+- [Cancellation trails](drain.gz) — 8b45a8e0f80b433543d0d6bcd7f069fd679d5256ca72c8a7e937abe7d042a931
+- [Fresh stop](extra.gz) — ac65f877d96fda8097fef636bf490e6caf6ddb1041468f34a62018382fd49fad
 
 [Uniform pages](records.py) are in panel, angle, stop and home order with four-byte little-endian lengths. Each two-byte receipt holds twice the stop plus a detection bit. Home 0 appends the first face mask. The receiver appends its address plus 20 for a negative result, the second face mask, every two-person answer mask through joint approval and the payment bit. The lowest bit belongs to the first actor. The second archive uses JSON with byte sequences in hexadecimal. The local bits, joint outcomes and payment answers are separate. The [tests](test_echoes.py) check each local bit against its detector, the number of transfers against the required route and the independent spectral prediction against each address.

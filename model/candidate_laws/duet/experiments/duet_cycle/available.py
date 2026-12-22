@@ -8,12 +8,11 @@ from math import ceil, exp, floor, pi, sin, sqrt
 from scipy.stats import binom
 
 from ...openwave.energy_clock.prepare import graph
-from .drain import ARCHIVE, STOPS, TRIES
+from .drain import ARCHIVE, EXTRA, FOLLOWUP, STOPS, TRIES
 
 EDGE = graph()[0].pair.tolist().index([1, 5])
 P = exp((sqrt(5) - 3) / 32)
 LOW = P * exp(-2 / 64)
-TAIL = 0.01 / (2 * 4 * len(STOPS))
 
 
 def bounds(w, n):
@@ -25,14 +24,15 @@ def bounds(w, n):
     return max(0.0, min(possible) - 0.002), min(1.0, max(possible) + 0.002)
 
 
-def infer(counts):
+def infer(counts, stops=STOPS):
+    tail = 0.01 / (2 * 4 * len(stops))
     keep = set(range(19))
-    for k, n in zip(counts, STOPS, strict=True):
+    for k, n in zip(counts, stops, strict=True):
         if not 0 <= k <= TRIES:
             raise ValueError("Invalid count")
         for w in tuple(keep):
             lo, hi = bounds(w, n)
-            if binom.cdf(k, TRIES, lo) < TAIL or binom.sf(k - 1, TRIES, hi) < TAIL:
+            if binom.cdf(k, TRIES, lo) < tail or binom.sf(k - 1, TRIES, hi) < tail:
                 keep.remove(w)
     return sorted(keep)
 
@@ -57,23 +57,28 @@ def check(packets):
     return amounts
 
 
-def report(path=ARCHIVE):
+def report(path=ARCHIVE, extra=EXTRA):
     raw = gzip.decompress(path.read_bytes())
     records = json.loads(raw)
-    if len(records) != 4 * len(STOPS):
+    added = gzip.decompress(extra.read_bytes())
+    fresh = json.loads(added)
+    if len(records) != 4 * len(STOPS) or len(fresh) != 4:
         raise ValueError("Wrong number of panels")
     rows = []
     for i in range(0, len(records), len(STOPS)):
         panels = records[i : i + len(STOPS)]
         hits = [k for k, _ in panels]
         prediction = infer(hits)
+        panels.append(fresh[i // len(STOPS)])
+        hits.append(panels[-1][0])
+        refined = infer(hits, STOPS + FOLLOWUP)
         paid = set()
         for k, packets in panels:
             if k != sum(hit >= 20 for _, hit, _ in packets):
                 raise ValueError("Different sign tally")
             paid.update(check(packets))
-        rows.append((hits, prediction, sorted(paid)))
-    return sha256(raw).hexdigest(), rows
+        rows.append((hits, prediction, refined, sorted(paid)))
+    return sha256(raw).hexdigest(), sha256(added).hexdigest(), rows
 
 
 if __name__ == "__main__":

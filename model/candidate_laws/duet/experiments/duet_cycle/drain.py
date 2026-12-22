@@ -6,7 +6,6 @@ from hashlib import sha256
 from itertools import product
 import json
 from pathlib import Path
-import sys
 
 import numpy as np
 
@@ -18,6 +17,8 @@ MOVES = (((0, 7), (1, 17), (3, 12), (4, 13), (5, 14)), ((5, 0), (19, 1)))
 STOPS = (1, 2, 4, 8, 16, 24, 32, 48, 64)
 TRIES = 192
 ARCHIVE = Path(__file__).with_name("drain.gz")
+EXTRA = ARCHIVE.with_name("extra.gz")
+FOLLOWUP = (36,)
 
 
 def aim(sim, path, sign):
@@ -62,7 +63,8 @@ class Trail(available.Run):
                 i = a
                 while i != b:
                     j = inward(i, b)
-                    assert self.pay(i, j)
+                    if not self.pay(i, j):
+                        raise ValueError("Missing funds on the prescribed route")
                     i = j
         seal(s)
         assert np.max(abs(s.hands[:, :3])) < 1e-12
@@ -126,11 +128,11 @@ def panel(setting, trials=TRIES):
     return [sum(sum(b) for b in books.values()), packets]
 
 
-def save(workers, path=ARCHIVE):
+def save(workers, path=ARCHIVE, stops=STOPS):
     if not __debug__:
         raise RuntimeError("Enable accounting checks")
     with ProcessPoolExecutor(workers) as pool:
-        data = list(pool.map(panel, product(range(2), (-1, 1), STOPS)))
+        data = list(pool.map(panel, product(range(2), (-1, 1), stops)))
     raw = json.dumps(data, separators=(",", ":")).encode()
     if path.exists():
         if gzip.decompress(path.read_bytes()) != raw:
@@ -143,4 +145,14 @@ def save(workers, path=ARCHIVE):
 
 
 if __name__ == "__main__":
-    save(int(sys.argv[1]), *map(Path, sys.argv[2:]))
+    from argparse import ArgumentParser
+
+    parser = ArgumentParser()
+    parser.add_argument("workers", type=int)
+    parser.add_argument("path", nargs="?", type=Path)
+    parser.add_argument("--extra", action="store_true")
+    args = parser.parse_args()
+    if args.extra:
+        save(args.workers, args.path or EXTRA, FOLLOWUP)
+    else:
+        save(args.workers, args.path or ARCHIVE)
