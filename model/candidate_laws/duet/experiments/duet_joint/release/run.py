@@ -87,7 +87,7 @@ def sweep(sim, a, b, rng):
             return answers
 
 
-def opening(edges, rng):
+def collect(edges, rng):
     loads = np.ones(20, int)
     for a, b in edges:
         loads[a], loads[b] = 2, 0
@@ -109,6 +109,11 @@ def opening(edges, rng):
     measured = sweep(sim, 5, peer, rng)
     amount = len(measured) - 1
     undo = [run.transfer(sim, peer, 5, rng).hex() for _ in range(amount)]
+    return sim, amount, dict(strict=strict, payments=payments, measured=measured, undo=undo)
+
+
+def opening(edges, rng):
+    sim, amount, bills = collect(edges, rng)
     sim.debit(amount, 5)
     run.seal(sim)
     assert np.all(sim.reserve2 == 6) and np.max(abs(sim.hands[:, :4])) < 1e-12
@@ -117,7 +122,7 @@ def opening(edges, rng):
         end.deposit(i)
         run.seal(end)
         assert np.array_equal(end.reserve2 - sim.reserve2, amount * np.eye(20)[i])
-    return sim, dict(strict=strict, payments=payments, measured=measured, undo=undo)
+    return sim, bills
 
 
 def probabilities(sim, stops):
