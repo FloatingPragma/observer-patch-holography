@@ -12,6 +12,8 @@ In three preparations with an imposed imbalance, the clocks on tab 9 gain more t
 
 This is why Folio is a candidate. One interaction supplies the clock readings, the ordering constraints and the counts used to test a spatial description. A fixed network with changing waiting times also explains these measurements. The [round-trip test](GEOMETRY.md#four-directions) identifies a missing comparison for a physical spacetime interpretation. **The final OPH law remains open.**
 
+The [return experiment](return_clock/README.md) shows when a sender can gain a tick simply by going first. It compares the answers at both ends of a direct reply.
+
 ## Try one observer
 
 From the repository root, with the [model dependencies](../../../requirements.txt) installed, run
