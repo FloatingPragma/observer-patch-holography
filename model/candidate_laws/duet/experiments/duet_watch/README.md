@@ -2,7 +2,7 @@
 
 **The fraction of ready answers can fall below the rate of every stationary clock.** One extra bit per answer restores calibration for these two prices. Recording a stay also changes the chance of arrival.
 
-[Plan](PLAN.md) · [Rule](memory.py) · [Execution](run.py) · [Predictions](reader.py) · [Records](packets.gz)
+[Plan](PLAN.md) · [Rule](memory.py) · [Execution](run.py) · [Predictions](reader.py) · [Records](packets.gz) · [Clock and ruler](ruler/README.md)
 
 Duet Watch adds memory to [Duet Cycle](../duet_cycle/README.md). The bare control uses Cycle with a local launch. A [separate balance](balance/README.md) measures the payment and the local rate on that control. These tests concern a supplied instrument at level 0. The final law remains open.
 
