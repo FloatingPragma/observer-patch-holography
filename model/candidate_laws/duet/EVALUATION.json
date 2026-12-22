@@ -1349,6 +1349,41 @@
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   },
+  "free_registration": {
+   "title": "One shared sender",
+   "why": "Do detector records identify bearings across independently renamed contact graphs?",
+   "status": "pass",
+   "detail": "One of 60 assignments selected on 96 paired releases leads on the next 48 by 13.725 log units. With new names, one common sender and the inferred mark recover all twenty matches. Two single-contact changes outside that family fit the combined tags better.",
+   "source": "model/candidate_laws/duet/openwave/radar/REGISTRATION.md"
+  },
+  "incident_turns": {
+   "title": "The two ends of each contact",
+   "why": "Do the inferred types agree across contacts when each home can choose any of 27 triples?",
+   "status": "pass",
+   "detail": "Three controlled settings identify 60 incident turns without assuming equality across an edge. Both ends agree on all thirty. The readings predict 20 withheld probabilities, with a minimum decoding gap of 0.03081.",
+   "source": "model/candidate_laws/duet/openwave/radar/INCIDENCES.md"
+  },
+  "orientation_mark": {
+   "title": "Orientation on the contact sphere",
+   "why": "Does a local handedness test predict a missing turn at a different home?",
+   "status": "pass",
+   "detail": "The marked homes 4, 9, 12, 15 distinguish the oriented contact graph from its reflection. The inferred local parity at 5 predicts all eighteen held responses to the contact with 15.",
+   "source": "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md"
+  },
+  "directional_admission": {
+   "title": "A change of direction after a meeting",
+   "why": "Does polarization steer the source before cancellation or change the later probe acceptance?",
+   "status": "pass",
+   "detail": "The vacancy's polarization leaves its route probabilities unchanged. Selecting a later probe movement changes the share through 4 from 0.336339 to 0.330371 on reversing the polarization. A hold gives the same selection.",
+   "source": "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md"
+  },
+  "triplet_rotation": {
+   "title": "A longitudinal check of a transverse rotation",
+   "why": "Can the same real rotation predict both circular phases on a surviving sign?",
+   "status": "pass",
+   "detail": "A real rotation by 0.261799 radians reproduces the transverse comparison. With a longitudinal reference the two phase shifts sum to 0.523599 radians for the double against zero for every pure axial rotation.",
+   "source": "model/candidate_laws/duet/openwave/radar/VECTOR.md"
+  },
   "clock_coincidence": {
    "title": "Coincidence at fixed local counts",
    "why": "Do the route, clock totals and total number of approvals determine the phase at the receiver?",
@@ -1853,15 +1888,17 @@
      "why": "Space is how observers read their records.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
       "model/candidate_laws/duet/openwave/radar/VISITS.md",
       "model/candidate_laws/duet/openwave/frames/CHART.md",
       "model/candidate_laws/duet/geometry/CLOCK.md",
       "model/candidate_laws/duet/README.md",
       "model/candidate_laws/duet/openwave/radar/FORCED.md",
       "model/candidate_laws/duet/openwave/radar/WIDTH.md",
-      "model/candidate_laws/duet/openwave/radar/VOLUME.md"
+      "model/candidate_laws/duet/openwave/radar/VOLUME.md",
+      "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md"
      ],
-     "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open."
+     "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open. With the three-turn calibration, a four-home mark and a shared sender align all twenty homes across independently renamed free releases."
     },
     {
      "id": "W-FIELD",
@@ -2066,9 +2103,11 @@
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
       "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
       "model/candidate_laws/duet/openwave/radar/CYCLE.md",
-      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
+      "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md"
      ],
-     "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open."
+     "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open. Separate readings at sixty contact ends recover the three local settings."
     },
     {
      "id": "FT-GLOBAL",
@@ -2126,7 +2165,11 @@
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
       "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
       "model/candidate_laws/duet/openwave/radar/SPLIT.md",
-      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
+      "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md",
+      "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md"
      ],
      "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open."
     }
@@ -2438,7 +2481,9 @@
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md",
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
+      "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -2479,7 +2524,9 @@
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md",
+      "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md",
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
@@ -2526,16 +2573,21 @@
       "model/candidate_laws/duet/openwave/radar/SPLIT.md",
       "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
       "model/candidate_laws/duet/openwave/radar/RETRACES.md",
-      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
+      "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
+      "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
+      "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md",
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
+     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
      "row_review": {
-      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6.",
+      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6.",
       "limit": "The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/VECTOR.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2563,7 +2615,11 @@
       "model/candidate_laws/duet/openwave/radar/CYCLE.md",
       "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
       "model/candidate_laws/duet/openwave/radar/RETRACES.md",
-      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
+      "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
+      "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -3103,16 +3159,19 @@
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "model/candidate_laws/duet/openwave/radar/FRONT.md",
-      "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
+      "model/candidate_laws/duet/openwave/radar/CONCAVE.md",
+      "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
+      "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
+      "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
      ],
-     "note": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged. A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
+     "note": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged. Four marked homes and a single sender align two copies of the contact graph. The mark is internal and its role in a physical inertial frame is unknown. A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
      "row_review": {
-      "reading": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged.",
+      "reading": "Across six retraced paths the phase counts give 1, 1, 1, 2, 2, 2 after halving. No smooth metric realizes all six exactly as shortest distances. The opposite home's fresh direction changes a port probability even by the sender's next tick in the one-spare relay. The time distribution alone is unchanged. Four marked homes and a single sender align two copies of the contact graph. The mark is internal and its role in a physical inertial frame is unknown.",
       "limit": "A tick can accrue without motion. Proper time, boosted frames, contraction and a limiting speed remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/CONE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
       "expected_mark": "🚧",
       "assessed": true
      }
