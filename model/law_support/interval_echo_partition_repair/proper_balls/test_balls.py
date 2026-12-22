@@ -56,7 +56,7 @@ def test_frame_and_direct_pullback_volume_and_area(monkeypatch):
     repo = m.HERE.parents[3]
     monkeypatch.syspath_prepend(str(repo/"code"))
     from matched_einstein_limit import frame
-    from matched_einstein_limit.source_implication.full_geometry.station_balls.timelike_areas.measure import Slice
+    from matched_einstein_limit.source_implication.full_geometry.station_balls.timelike_areas.slice import Slice
 
     look = dict(((r["inverse_ell"], r["shape"]), r) for r in archived()["rows"])
     for label, native in zip(m.FRAMES, frame.FRAME, strict=True):
