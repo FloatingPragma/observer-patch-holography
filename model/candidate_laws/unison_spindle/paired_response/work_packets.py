@@ -35,7 +35,7 @@ def verify_contacts(info, slot, tape, codes):
             raise ValueError("Wrong recorded work choice")
 
 
-def unpack(inbox):
+def unpack(inbox, *, reactions=None):
     items = sorted(inbox, key=lambda p: p["home"])
     n = len(items)
 
@@ -74,7 +74,10 @@ def unpack(inbox):
         records=base64.b64encode(zlib.compress(raw)).decode(),
         records_sha256=sha256(raw).hexdigest(),
     )
-    sphere.verify(info)
+    if reactions is None:
+        sphere.verify(info)
+    else:
+        reactions.certify(info)
     edges, corners, slot, _ = memory.chart(info)
     tape = {name: np.full((T, len(edges)), np.nan) for name in ("lo", "hi", "close")}
     tape["rate"] = np.full((T, len(corners), 4), np.nan)
@@ -97,7 +100,10 @@ def unpack(inbox):
     signs = np.stack(column("hand"), axis=1)
     if signs.shape != (T, n):
         raise ValueError("Invalid read count")
-    verify_contacts(info, slot, tape, codes)
+    if reactions is None:
+        verify_contacts(info, slot, tape, codes)
+    else:
+        reactions.verify_choices(info, tape)
     replay = versions.Versions(info, flags[0], signs)
     for t, flag in enumerate(flags):
         loads = np.array(initial) if t == 0 else codes[:, 3 * t - 1] // 3 % 3
@@ -114,9 +120,9 @@ def unpack(inbox):
     return info, tape, signs, sha256(replay.root.tobytes()).hexdigest()
 
 
-def delivered(log, tape, book, who):
+def delivered(log, tape, book, who, *, reactions=None):
     inbox, routes = delivery.receive(log, list(observer.packets(log, tape, book)), who)
-    data, readings, signs, digest = unpack(inbox)
+    data, readings, signs, digest = unpack(inbox, reactions=reactions)
     T = data["passes"]
     arrives = T + routes[-1][1]
     if arrives + 1 != book["seal"][who]:
@@ -146,15 +152,19 @@ def delivered(log, tape, book, who):
     )
 
 
-def receive(folder):
+def receive(folder, *, reactions=None):
     log = json.loads((folder / "home.json").read_bytes())
     with np.load(folder / "pass.npz", allow_pickle=False) as t, np.load(
         folder / "versions.npz", allow_pickle=False
     ) as b:
         tape, book = dict(t), dict(b)
     versions.audit(log, tape, book)
-    info, readings, signs, a = delivered(log, tape, book, 0)
-    b = delivered(log, tape, book, len(info["faces"]) - 1)[3]
+    info, readings, signs, a = delivered(log, tape, book, 0, reactions=reactions)
+    b = delivered(log, tape, book, len(info["faces"]) - 1, reactions=reactions)[3]
+    if reactions is not None:
+        for key in ("strict_repairs", "created_pairs", "pair_price"):
+            if info[key] != log[key]:
+                raise ValueError("Wrong reaction metadata")
     if a["active_sha256"] != b["active_sha256"]:
         raise ValueError("Receivers disagree")
     return info, readings, signs, [a, b]

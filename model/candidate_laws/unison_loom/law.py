@@ -44,8 +44,10 @@ class Loom(Weave):
 
 
 def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None,
-             draws=None, mesh_type=Mesh, allocation=None):
+             draws=None, mesh_type=Mesh, allocation=None, reactions=None):
     """A supplied draw stream sets the preparation and meter inputs only."""
+    if reactions is not None and (allocation is not None or experiment is not None):
+        raise ValueError("conflicting contact rules")
     rng = np.random.default_rng(seed) if draws is None else draws
     faces = sphere.sphere(level).tolist()
     n = len(faces)
@@ -88,16 +90,17 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, expe
             hi += bias
         if np.any(lo == hi):
             raise ArithmeticError("unresolved comparator tie")
-        if allocation is None:
-            winner = (lo[ind] > hi[ind]).astype(np.uint8)
+        if reactions is not None:
+            previous = journal[-1][lower, position] if journal else None
+            codes = reactions.step(order, visits, layers, loads, check, lo[ind], hi[ind],
+                                   previous, collider)
         else:
-            # A different contact rule can see the reports and entering loads.
-            # It has no access to the field, hand, seed or future draws.
-            winner = allocation(loads.copy(), layers, lo[ind], hi[ind])
-        codes = (sphere._pass(loads, layers[0], winner) if collider is None else
-                 collider(order, visits, loads, winner))
-        if not np.array_equal(codes, sphere._pass(check, layers[1], winner)):
-            raise ValueError("order dependence")
+            winner = ((lo[ind] > hi[ind]).astype(np.uint8) if allocation is None else
+                      allocation(loads.copy(), layers, lo[ind], hi[ind]))
+            codes = (sphere._pass(loads, layers[0], winner) if collider is None else
+                     collider(order, visits, loads, winner))
+            if not np.array_equal(codes, sphere._pass(check, layers[1], winner)):
+                raise ValueError("order dependence")
         code = codes[lower, position].astype(int)
         flux = np.empty(edge_count)
         flux[ind] = code // 3 % 3 - code // 27
@@ -131,7 +134,10 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, expe
         flood=flood,
     )
     log["last_pass_gain"] = sphere.last_pass_gain(log).tolist()
-    sphere.verify(log)
+    if reactions is None:
+        sphere.verify(log)
+    else:
+        reactions.certify(log)
     tape = {
         k: np.asarray(v).reshape(
             (passes, len(area), 4)

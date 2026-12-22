@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {resolve, join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {strict as assert} from 'node:assert';
+import {verifyReturns} from './reaction/verify.mjs';
 
 const root = resolve(process.argv[3]);
 const load = name => import(pathToFileURL(resolve(process.argv[2], name)));
@@ -16,7 +17,8 @@ const {sha256Hex, hex} = await load('docs/kernel/sha256.js');
 
 for (const [key, row] of Object.entries(JSON.parse(readFileSync(join(root, 'manifest.json'))))) {
   const {log, codes, tape, book} = loadRecord(join(root, 'records', key));
-  verify(log, codes);
+  if (process.argv[4] === 'reaction') verifyReturns(log, codes, key);
+  else verify(log, codes);
   const local = packets(log, codes, tape, book);
   const n = local.length, T = log.passes;
   const replay = new Versions(log, log.stop_flags[0], {hand: book.hand}, seamChart(log.faces).slots);

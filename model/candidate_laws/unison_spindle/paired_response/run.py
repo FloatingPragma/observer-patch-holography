@@ -1,6 +1,7 @@
 """Settle the three comparisons with both hands and verify the delivered records."""
 
 import argparse
+from functools import partial
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
@@ -14,6 +15,7 @@ from ...unison_loom import law as loom
 from .. import law, trial_booking
 from ..electric_response.apparatus import Experiment
 from . import work, work_packets
+from .reaction import rule
 from .apparatus import Pair, Challenge
 
 PIN = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
@@ -51,7 +53,11 @@ def check_kernel(root):
 def settle(level, seed, hand, arm, service=None):
     exchange, stream = HANDS[hand]
     allocation = None
-    if arm in work.PULSES:
+    reactions = None
+    if arm in rule.PRICES:
+        reactions = rule.Reaction(rule.PRICES[arm])
+        experiment = None
+    elif arm in work.PULSES:
         allocation = work.advance if service is not None else work.replay
         pulse = work.PULSES[arm]
         experiment = Experiment(False, pulse) if pulse else None
@@ -74,12 +80,22 @@ def settle(level, seed, hand, arm, service=None):
         experiment=experiment,
         collider=service,
         allocation=allocation,
+        reactions=reactions,
     )
 
 
 def forward(collider, *args):
+    arm = args[-1]
+    command = ["node", law.HERE / "repair.mjs", collider]
+    if arm in rule.PRICES:
+        command = [
+            "node",
+            Path(__file__).parent / "reaction" / "repair.mjs",
+            collider,
+            str(rule.PRICES[arm]),
+        ]
     with subprocess.Popen(
-        ["node", law.HERE / "repair.mjs", collider],
+        command,
         stdin=subprocess.PIPE,
         stdout=subprocess.PIPE,
         text=True,
@@ -127,6 +143,10 @@ def trial(root, collider, level, seed, hand, arm):
     np.savez_compressed(path / "pass.npz", **tape)
     np.savez_compressed(path / "versions.npz", **book)
     receive = work_packets.receive if arm in work.PULSES else loom.receive
+    if arm in rule.PRICES:
+        receive = partial(
+            work_packets.receive, reactions=rule.Reaction(rule.PRICES[arm])
+        )
     receipts = receive(path)[3]
     files = {
         p: sha256((path / p).read_bytes()).hexdigest() for p in trial_booking.FILES
@@ -142,6 +162,7 @@ def cases(scope):
                 yield level, seed, arm
         return
     bookings, arms = {
+        "reaction": (rule.BOOKINGS, rule.PRICES),
         "challenge": (CHALLENGE, SOURCES),
         "boundary": (BOUNDARY, ARMS),
         "quiet": (BOOKINGS, ARMS),
@@ -166,10 +187,10 @@ def run(root, collider, workers, scope="quiet"):
     )
     audit = (
         Path(__file__).with_name("work_delivery.mjs")
-        if scope == "work"
+        if scope in ("work", "reaction")
         else law.HERE / "delivery.mjs"
     )
-    subprocess.run(["node", audit, collider, root], check=True)
+    subprocess.run(["node", audit, collider, root, scope], check=True)
 
 
 if __name__ == "__main__":
@@ -178,7 +199,7 @@ if __name__ == "__main__":
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
     group = parser.add_mutually_exclusive_group()
-    for scope in ("challenge", "boundary", "work"):
+    for scope in ("challenge", "boundary", "work", "reaction"):
         group.add_argument(
             "--" + scope, action="store_const", const=scope, dest="scope"
         )
