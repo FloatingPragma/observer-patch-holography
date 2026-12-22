@@ -8,6 +8,8 @@ used 1,165,885,440. The saving is a factor of **14.4634**. Each listener
 used six stops instead of four. The graph, price rule, stops, detector,
 randomness and interventions are supplied. The final law remains open.
 
+[Uniform separation and optimal allocation on the fixed grid](UNIFORM.md)
+
 [Half-budget follow-up with exact binomial counts](HALF.md)
 
 [Plan](PLAN.md) · [Integer checks](exact.json) · [Separation](separation.json) ·

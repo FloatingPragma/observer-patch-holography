@@ -26,14 +26,16 @@ def truncate(folder, index, rows, draws):
     return table, reports
 
 
-def replay(folder):
+def replay(folder, *, designs=None):
     source = json.loads((HERE/"measurement.json").read_bytes())
     original = json.loads((HERE/"sealed.json").read_bytes())
     check(sha256(encode(original)).hexdigest() == source["sealed_sha256"], "original seal")
     out = {}
     for i,run in enumerate(source["runs"]):
         verify_survey(folder, i, run["survey"])
-    for name,draws in DESIGNS.items():
+    if designs is None:
+        designs = DESIGNS
+    for name,draws in designs.items():
         runs = []
         for i,run in enumerate(source["runs"]):
             table, reports = truncate(folder, i, run["survey"], draws)
