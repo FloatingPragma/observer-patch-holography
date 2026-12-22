@@ -113,3 +113,23 @@ def test_all_panels():
         if r["scale"][0] > r["p"][1] ** 2:
             failures.append((d, w))
     assert failures == list(run.PANELS)[:6]
+
+
+def test_no_common_clock_factor():
+    """Same circuit turn, simultaneous bounds, all surviving frequency branches."""
+    _, panels = records.read()
+    rates = {0: [], 16: []}
+    unpaid = {}
+    for (d, w), (counts, _, _) in zip(run.PANELS, panels, strict=True):
+        fit = reader.estimate(*counts)
+        rates[d].append(fit["p"])
+        if w == 0:
+            unpaid[d] = fit["branches"][2]
+    # Debit removes the entire packet before the first question.
+    for intervals in rates.values():
+        assert max(x[0] for x in intervals) <= min(x[1] for x in intervals)
+    lower = max(x[0] for x in rates[16]) / min(x[1] for x in rates[0])
+    upper = max(x[1] for x in unpaid[16]) / min(x[0] for x in unpaid[0])
+    assert lower > 0.77113
+    assert upper < 0.77033
+    assert lower - upper > 0.00081

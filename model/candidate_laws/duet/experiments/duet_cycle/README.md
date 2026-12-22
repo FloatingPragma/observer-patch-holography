@@ -33,6 +33,19 @@ The zero case uses the continuous limit. Each interval includes the payment scal
 
 At the largest turn the difference of squared frequencies from rest divided by $2\lambda$ should equal the squared approval rate for exact quadratic dispersion in this variable. Six of eight intervals exceed it. The two unresolved cases are the larger payments at common spare 16. The exact calculation excludes a shared relabelling of the twist for all prices on a neighbourhood of zero. The agreement at rest survives. There is no independent momentum impulse in this comparison.
 
+### Can the same factor convert the two clocks?
+
+At a given background, removing the full payment leaves the same rate
+before collection for all four packet sizes. Intersect the four ready
+intervals from the uniform experiment. The slow-to-fast rate ratio is
+at least $0.75451951/0.97845462 > 0.77113$. At the same circuit turn
+$\pi/3$, the unpaid angular frequency ratio is at most
+$0.63149831/0.81978409 < 0.77033$, including every surviving branch.
+One factor cannot account for both within these simultaneous 99% bounds.
+This [comparison](test_cycle.py#L118) reuses the original intervals.
+It permits any dispersion curve and leaves open whether equal circuit
+turns represent equal physical momenta.
+
 ## 2b · Observer comparison
 
 For the [blind survey](echoes.py) home 5 launches once and the receiving home keeps the credit. Use each amount from 0 to 32 once. The receiver is random. The reader at 0 gets just 24 counts of positive returns to 0 from its own uncharged probes. It knows the law, the single-deposit preparation, its spare half and the supplied contacts. The [inference](locate.py) compares 193 possibilities. It uses no return address away from 0, hidden price, seed, supply order or detector at 13.
