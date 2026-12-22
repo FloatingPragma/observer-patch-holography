@@ -10,6 +10,7 @@ import pytest
 from ....chime import sphere
 from ..run import settle
 from . import forecast
+from .contrasts import contrasts
 from .report import equilibrium, score
 from .rule import Allocate, inventory, verify
 
@@ -131,6 +132,17 @@ def test_full_local_history_and_replay():
     codes = sphere._codes(info)
     verify(info, None, tape, codes)
     row = score(info, tape)
+    matrix = contrasts(info, tape, None)
+    for index, field in ((1, "first_moves"), (2, "later_moves")):
+        assert matrix[index, 0] + matrix[index, 2] == sum(
+            row[key][field] for key in ("vacancy", "double")
+        )
+    assert matrix[0, 1] == 0
+    assert matrix[1, 1] > 0 and matrix[2, 1] > 0
+    # A payment depending only on the gain is fixed by the later row.
+    # Check that every occupied class has a comparison there.
+    assert np.all(matrix[2] > 0)
+    assert np.all(matrix[0, [0, 2]] > 0)
     assert row["writes"] >= 1
     assert row["vacancy"]["first"] + row["double"]["first"] + row["unused"] == 80 - abs(
         row["excess"]

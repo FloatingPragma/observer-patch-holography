@@ -72,6 +72,30 @@ $$
 
 with a zero row after the last observation. This counts shared closes and corners before squaring. The [calculation](../work_read.py) gives gains **1.078** for vacancies and **0.952** for doubles. Simultaneous 99% intervals are 0.868 to 1.288 and 0.723 to 1.180, respectively. Both include one and exclude zero. The reverse measurement uses the same moves as the forecast. These are separate comparisons with their own error allowances.
 
+### Can the unit transfer pay for a pair?
+
+A [second count](contrasts.py) uses the complete delivered records of all 40 preparations, including the contacts after the forecast window. Group them by the gain of the lower address. Omit meetings of equal loads. This is a question about identification raised after the forecast.
+
+| Change | −1 | 0 | +1 |
+| --- | ---: | ---: | ---: |
+| Loss of a vacancy and double | 713 | 0 | 696 |
+| First use | 1,809 | 6,660 | 1,780 |
+| Later odd meeting | 21,354 | 43,291 | 21,492 |
+
+Every preparation contains every nonempty comparison in the table. In particular, a hold on first use spends the opportunity without moving any load. An ordinary later hold does neither. Both give zero transfer.
+
+Consider a proposed local balance with additive costs. Take a spent single as the reference. Give a fresh single excess cost $h$ and the two marks costs $m_-$ and $m_+$. Write $M=m_-+m_+$. After all other work is accounted for, the predicted payments to a receiver are
+
+$$
+Y_{\rm loss}=M-2h,\qquad Y_{\rm first}=h,\qquad Y_{\rm later}=0 .
+$$
+
+Indeed a loss creates two fresh singles, first use consumes one opportunity even on a hold, and a later exchange only permutes the labels. If the **signed unit transfer alone** determines the payment, the later row forces the payment to vanish at all three gains. The first and loss rows then force $h=M=0$. Hence a positive additive pair cost requires something beyond this transfer in such a balance. This argument allows the actual field work to depend on the entering field. It does not equate that work with a function of the transfer alone.
+
+**What would suffice?** Suppose an independent meter reads each payment plus the same unknown offset for a given signed gain. At zero gain subtract the later hold reading from the first hold reading to recover $h$. At either nonzero gain subtract the later move reading from the loss reading and add $2h$ to recover $M$. The other sign gives a check. Losses alone leave $(M+2t,h+t)$ indistinguishable for every $t$. Even both contrasts leave $(m_-+t,m_+-t)$ indistinguishable. These statements concern exact responses or conditional means after accounting for other work. Additional offsets specific to the type of event would invalidate the subtraction.
+
+The available meters resolve a field increment. They do not measure those residual payments. The [choice rule](rule.py) uses neither proposed cost. Assigning different costs on paper leaves the same records. The table identifies where to look for an independent reading and supplies no mass value.
+
 ## 2b · Shared evidence
 
 The recipients were 0 and 79 on level 1, and 0 and 319 on level 2. Both checked the whole active history and the seals. The 80 complete executions include both hands. The two hands gave the same ordinary packets in every matched booking. Count the resulting 40 ordinary histories once. A mark here is a vacancy or double in a transaction. The experiment establishes neither particle identity through a collision nor an independent clock.
@@ -88,6 +112,7 @@ python -B -m "$p.run" "$FIRST" "$COLLIDER" --first --workers 2
 python -B -m "$p.first_use.report" "$FIRST" first.json
 python -B -m "$p.run" "$SECOND" "$COLLIDER" --forecast --workers 2
 python -B -m "$p.first_use.forecast" "$SECOND" "$COLLIDER" forecast.json
+python -B -m "$p.first_use.contrasts" "$FIRST" "$SECOND"
 ~~~
 
 | Manifest | SHA-256 on this run |
