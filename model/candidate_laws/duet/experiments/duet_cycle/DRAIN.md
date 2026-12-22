@@ -13,3 +13,7 @@ Drain the sphere to 1 by asking each home to pay its parent until empty, deepest
 ## 2b · Observer comparison
 
 Withhold all records except the nine negative sign counts in each anonymous group. Compare all integer packets from zero to eighteen halves. Allow any fixed upper rate between the zero and two incident prices at every home after debit. Use the resulting interval of lowest frequencies and allow 0.002 absolute probability for all other modes together. Keep every packet consistent with exact two-sided binomial intervals at family error 1% over the 36 fractions. Compare with the transfers at 5. Check whether the sign readings recover the total stored work, the available part, or neither. Keep the two orientations tied if their probabilities coincide.
+
+## Follow-up after the nine counts
+
+The original sign reader retains 12 and 14 on both A preparations and only 4 on both B preparations. Keep this result. The endpoint bound in the original Duet work comparison already rules out 14 on energy grounds. To test the signals independently of that bound, add a fresh stop at 36 on every arm using the same seed convention. At 12 the predicted negative fraction lies between 0.0089 and 0.0937. At 14 it lies between 0.8453 and 0.9752. Use 192 new openings per arm. Recompute the simultaneous 99% intervals over all 40 fractions, allowing the same error on the new four as on each of the first 36. No further stops enter this comparison.
