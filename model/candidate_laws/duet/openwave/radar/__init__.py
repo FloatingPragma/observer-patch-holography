@@ -19,6 +19,7 @@ def checks():
     from . import emission, floor_pair, signal_bound, timed_pair, timing_bound
     from . import free_inputs, payment_rank, payment_reader
     from . import matched_order, order_clock
+    from . import outside_order, flight_legs, settled_words, far_face, far_ports, far_order
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -85,6 +86,12 @@ def checks():
     estimates = free_inputs.verify()
     matched = matched_order.verify()
     stopped = order_clock.verify()
+    outsider = outside_order.verify()["tests"]["5"]
+    legs = flight_legs.verify()
+    words = settled_words.verify()
+    distant_face = far_face.verify()
+    full_pile = far_ports.verify()
+    directional = far_order.verify()
     pair_response = joint_sign.verify()
     displacement = kick.verify()["new"]["horizons"]
     location = remote["location"]
@@ -122,6 +129,30 @@ def checks():
         )
 
     return {
+        "outside_order": checked(
+            "OUTSIDE_ORDER",
+            f"Home 8 sees a hit in five questions with probability below {outsider['grouped_upper']} or above {outsider['interchanged_lower']}. The 26 earlier copies tied.",
+        ),
+        "flight_legs": checked(
+            "FLIGHT_LEGS",
+            f"Of {legs['triples']} isolated three-transfer comparisons, {legs['excluded']} contradict positive travel times with constant periods. On indefinite continuation even uniformly bounded period changes cannot make each payment a flight.",
+        ),
+        "settled_words": checked(
+            "SETTLED_WORDS",
+            f"Each of {words['placements']} reserve placements has the same limiting frequency for all {words['patterns']} hidden patterns. Consecutive reports have a unique limiting law within each pattern.",
+        ),
+        "far_face": checked(
+            "FAR_FACE",
+            f"Across the opposite face, 12 and 13 can recover the three slow or fast labels from successive balance reports. Only {distant_face['archive']['3'][3]} eligible comparisons after the local start signal occurred at face 6 in the archive.",
+        ),
+        "far_ports": checked(
+            "FAR_PORTS",
+            f"Either 12 or 13 can identify all eight patterns from its own reserve offers and payments. The smallest certified gap between probability boxes at 12 is {full_pile['receivers']['12']['gap']:.3g}.",
+        ),
+        "far_order": checked(
+            "FAR_ORDER",
+            f"For a lone slow response at 3, the probability of 11 out and 13 back at 12 exceeds the reverse by {directional['native']['odd'][0]}. The calculated difference changes sign on reversing the ready phase.",
+        ),
         "matched_order": checked(
             "MATCHED_ORDER",
             f"Changing hold order at fixed prices and equal admission odds changes the phase miss at 3 from zero to {matched['arms']['1']['half']['zero']:.6f} on the positive opening with the undo setting. With the setting and every tag hidden, 1 can distinguish the orders with either error below {max(matched['errors']['first']):.4f} on 16,000 controlled copies.",

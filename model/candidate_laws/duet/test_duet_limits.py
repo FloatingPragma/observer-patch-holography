@@ -647,6 +647,68 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_outside_order():
+    from .openwave.radar import outside_order
+
+    r = outside_order.verify()
+    five = r["tests"]["5"]
+    assert five["archive_hits"] == [2, 2] and five["copies"] == 3000
+    assert five["grouped_upper"] < .038 < .055 < five["interchanged_lower"]
+    assert max(five["errors"]) < .01
+
+
+def test_radar_flight_legs():
+    from .openwave.radar import flight_legs
+
+    r = flight_legs.verify()
+    assert [r[k] for k in ("transfers", "returns", "triples", "excluded", "farther")] == [475, 103, 16, 6, 2]
+    assert r["best"]["ready"] == [58, 73, 23, 26]
+    assert r["best"]["questions"] == [60, 77, 23, 26]
+    for name in ("extension", "paid"):
+        assert r[name]["sender"] == 1 and r[name]["remote"] == 17
+        assert r[name]["block"] == 47 and r[name]["log10_floor"] > -144
+
+
+def test_radar_settled_words():
+    from .openwave.radar import settled_words
+
+    r = settled_words.verify()
+    assert r["patterns"] == 8 and r["placements"] == 8855
+    assert r["face_counts"] == [3060, 680, 120, 15, 1]
+    assert r["local_ranks"] == [8, 3]
+
+
+def test_radar_far_face():
+    from .openwave.radar import far_face
+
+    r = far_face.verify()
+    assert r["archive"]["3"] == [663, 133, 24, 9, 0]
+    assert max(r["error"], r["single_price_error"]) < 1 / 4096
+    for site in r["sites"].values():
+        assert site["stationary"][0][0] > .165 > .162 > site["stationary"][1][1]
+        assert site["min_gap"] > .0036 and len(site["twice_threshold"]) == 20
+        assert site["weighted"][0] > .1683 > .16814 > site["weighted"][1]
+
+
+def test_radar_far_ports():
+    from .openwave.radar import far_ports
+
+    r = far_ports.verify()
+    assert r["error"] < 1 / 4096
+    for home in ("12", "13"):
+        ports = r["receivers"][home]
+        assert ports["gap"] > 4.9e-7 and len(ports["intervals"]) == 8
+
+
+def test_radar_far_order():
+    from .openwave.radar import far_order
+
+    r = far_order.verify()
+    assert 4.94e-16 < float(r["native"]["odd"][0]) < 4.96e-16
+    assert float(r["reflected"]["odd"][0]) < -4.94e-16
+    assert all(float(x) == 0 for x in r["real"]["odd"])
+
+
 def test_radar_matched_order():
     from .openwave.radar import matched_order
 

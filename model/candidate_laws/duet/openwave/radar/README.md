@@ -1,5 +1,13 @@
 # What can a sender learn from a return?
 
+**[Does the record of a meeting reach the opposite side?](FAR_FACE.md)**
+The [nearest listener](OUTSIDE_ORDER.md) can hear the order in five
+questions per copy. A remote observer can use [its own payments](FAR_PORTS.md)
+to distinguish eight possible response patterns. [Single balance
+frequencies](SETTLED_WORDS.md) coincide. [The order of the ports](FAR_ORDER.md)
+tests the ready phase. [The same payments](FLIGHT_LEGS.md) fail a
+positive travel-time test for bounded clock periods on long records.
+
 **[Two orders at the same price](MATCHED_ORDER.md).** Observer 3
 distinguishes the orders from its [own clock after cancellation](ORDER_CLOCK.md).
 On 26 new releases the first payment alone gave equal counts.
