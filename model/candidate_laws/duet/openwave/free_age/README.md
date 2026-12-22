@@ -1,5 +1,12 @@
 # A phase clock that travels with a sign
 
+**Follow-ups.** The [free stop at 7](FREE_STOP.md) separates a clock
+counting approvals from a clock counting every question without
+scheduling a delay. The [stationary comparison](FREE_GAPS.md) recovers
+three separate phase gaps from terminal reports. A [restored
+payment](RETURNED.md) can leave a trace at a displaced single even
+when the traveller gives the same final reading.
+
 **Observer 1 can distinguish a travelling phase clock from one
 that freezes when the sign leaves its first home.** On 6,144 free
 releases, the best sampled phase step was 0.06135 radians per ready
