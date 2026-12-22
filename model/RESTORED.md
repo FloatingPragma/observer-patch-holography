@@ -23,7 +23,7 @@ not require a new experiment on a large sphere.
 
 The restore starts with the complete two package trees from
 [archive-2026-12-17](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws).
-Their top-level pages now link to the historical snapshot where a
+Their top-level pages link to the historical snapshot where a
 source has moved. The scores belong to the preparations and rubric
 identified in each record.
 
