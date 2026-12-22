@@ -11,7 +11,7 @@ from ...unison import versions, observer
 from ...unison_loom import balance
 from .. import clock
 from ..electric_response.records import Panel
-from . import challenge, native, phase, read, returns, run
+from . import boundary, challenge, native, phase, read, returns, run
 
 
 def deposited(hand):
@@ -23,7 +23,7 @@ def deposited(hand):
     ]
     assert records[0] == dict(collider=run.PIN, services=run.SERVICE, hand=hand)
     bookings = {r["booking"]: r for r in records if "booking" in r}
-    assert len(bookings) == sum("booking" in r for r in records) == 64
+    assert len(bookings) == sum("booking" in r for r in records) == 100
     return bookings
 
 
@@ -92,6 +92,38 @@ def test_complete_deposit(hand):
             assert f"L{level}-{seed}-{hand}-{arm}" in bookings
 
 
+def test_fresh_regional_controls():
+    spindle, loom = deposited("spindle"), deposited("loom")
+    for arm in run.ARMS:
+        rows = []
+        for level, seed in run.BOUNDARY:
+            a, b = (
+                store[f"L{level}-{seed}-{hand}-{arm}"]
+                for hand, store in (("spindle", spindle), ("loom", loom))
+            )
+            for name in ("home.json", "pass.npz"):
+                assert a["files"][name] == b["files"][name]
+            assert a["result"] == b["result"]
+            rows.append(a["result"])
+        for unit, width in (("home", 3), ("star", 6)):
+            total = Counter()
+            for row in rows:
+                total.update(row[unit])
+            assert total["edges"] == width * total["exposures"]
+            for key in ("opening", "closing", "following"):
+                log_e = boundary.log_e(total[key], total["variance"])
+                response = (key == "opening" and arm == "pair") or (
+                    key == "closing" and arm != "native"
+                )
+                if response:
+                    assert log_e > np.log(1000) and total[key] > 0
+                else:
+                    assert log_e < np.log(1000)
+        if arm == "pair":
+            for mark in ("vacancy", "double"):
+                assert sum(r[mark]["log_ratio"] for r in rows) > np.log(1000)
+
+
 def deliveries(arm):
     log, tape, book = run.settle(1, 231001, "spindle", arm)
     versions.audit(log, tape, book)
@@ -112,6 +144,69 @@ def test_balanced_assignments_excluded():
     assert table[0, 2] == table[2, 0] == 0
     with pytest.raises(ValueError):
         read.count(dict(info, final_loads=[0, 2] + [1] * (len(info["faces"]) - 2)))
+
+
+def test_boundary_response_by_explicit_appointment_sums():
+    info, tape, signs = deliveries("pair")
+    p = Panel(info, tape, signs)
+    m = p.mesh
+    result = boundary.observe(info, tape, signs, True)
+    change = p.words[:, :, -1] // 3 % 3 - p.words[:, :, 0] // 27
+    cumulative = change.cumsum(axis=1)
+    for label in ("home", "star"):
+        weights = np.zeros_like(p.flux[1:])
+        known = Counter()
+        for i in range(m.n):
+            ids = [i] if label == "home" else [i, *info["partners"][i]]
+            entry = np.isin(m.pair[:, 0], ids).astype(int) - np.isin(m.pair[:, 1], ids)
+            incoming = change[ids, 1:].sum(axis=0)
+            weights += incoming[:, None] * entry
+            known["edges"] += int(abs(entry).sum() * len(incoming))
+            for name, meter, charge in (
+                ("opening", p.opening[:-1], cumulative[:, :-1] - change[:, :-1]),
+                ("closing", p.close[:-1], cumulative[:, :-1]),
+                ("following", p.opening[1:], cumulative[:, :-1]),
+            ):
+                known[name] -= incoming @ (meter @ entry - charge[ids].sum(axis=0)) / 3
+        known["variance"] = np.sum(weights**2) / 3
+        known["exposures"] = weights.shape[0] * m.n
+        assert result[label] == pytest.approx(dict(known))
+
+
+def test_gaussian_response_identity_at_one_odd_contact():
+    from scipy.integrate import quad
+    from scipy.special import ndtr
+    from scipy.stats import norm
+
+    def win(report):
+        return ndtr(-np.tanh(report / 3 + 0.2) / np.sqrt(3))
+
+    def average(offset):
+        return quad(lambda x: norm.pdf(x, scale=np.sqrt(3)) * win(x + offset), -18, 18)[
+            0
+        ]
+
+    direct = (average(1e-4) - average(-1e-4)) / 2e-4
+    moment = quad(lambda x: x / 3 * norm.pdf(x, scale=np.sqrt(3)) * win(x), -18, 18)[0]
+    assert direct < 0
+    assert moment == pytest.approx(direct, abs=1e-9)
+    assert boundary.log_e(0, 0) == 0
+
+
+def test_closed_circulation_cannot_fix_the_local_gain():
+    info, tape, signs = deliveries("pair")
+    D = balance.design(info)[0]
+    loops = balance.loops(info, D)
+    home = D[0]
+    four = home + D[info["partners"][0]].sum(axis=0)
+    for cut in (home, four):
+        np.testing.assert_array_equal(cut @ loops, 0)
+        # A nonuniform response is visible. Adding a local scalar is invisible.
+        gain = np.arange(len(cut))
+        observed = (cut * gain) @ loops
+        assert np.any(observed)
+        np.testing.assert_array_equal((cut * (gain + 2)) @ loops, observed)
+        assert (cut * (gain + 2)) @ cut - (cut * gain) @ cut == 2 * (cut @ cut) > 0
 
 
 def test_one_turn_and_response_from_two_routes():

@@ -6,6 +6,8 @@
 
 The primary experiment changes how Unison Spindle uses reports. Repeat it with the Loom hand as a control. The separate [native Spindle](NATIVE.md) and [native Loom](../../unison_loom/paired_transport/README.md) experiments keep the original laws. Both native laws leave the next allocation independent of the field. The final law remains open.
 
+The [boundary experiment](BOUNDARY.md) uses 72 more settlements. The paired controller responds to both meters across whole regions. With the next opening difference the receivers can also tell whether the controller retained the previous transfer.
+
 ## 1 · Substrate
 
 **Which transfers actually survive?** At a meeting of a vacancy and a double, both become singles. Every other contact preserves each population in the pair. Across the original eight bookings of Spindle the two ends of the contacts give the following transition counts. Loom repeats the same loads.
@@ -85,7 +87,9 @@ python -B -m "$p.read" quiet
 python -B -m "$p.challenge" challenge
 python -B -m "$p.phase" quiet challenge
 python -B -m "$p.native" native --collider "$COLLIDER" --workers 3
-python -B -m "$p.deposit" receipts quiet challenge native
+python -B -m "$p.run" boundary "$COLLIDER" --workers 3 --boundary
+python -B -m "$p.boundary" boundary
+python -B -m "$p.deposit" receipts quiet challenge native boundary
 ~~~
 
-Compare the law-specific JSON lines with the deposited receipts. They separate native, quiet and challenge scopes. Each booking includes file hashes, receiver receipts and sufficient scores. The quiet and challenge summaries retain both hand variants and shared transfer statistics. The observed charge is in load units. The transfer response in these controllers cannot identify the inverse electric coupling in the [OPH area equation](../../../../extra/fine_structure_constant_derivation.tex#L131-L149). The calibration of a physical influence, current, area and time remains open.
+Compare the law-specific JSON lines with the deposited receipts. They separate native, quiet, challenge and boundary experiments. Each booking includes file hashes, receiver receipts and sufficient scores. The quiet and challenge summaries retain both hand variants and shared transfer statistics. The observed charge is in load units. The transfer response in these controllers cannot identify the inverse electric coupling in the [OPH area equation](../../../../extra/fine_structure_constant_derivation.tex#L131-L149). The calibration of a physical influence, current, area and time remains open.
