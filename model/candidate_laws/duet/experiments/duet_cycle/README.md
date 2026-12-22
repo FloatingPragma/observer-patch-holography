@@ -49,6 +49,10 @@ The spare then moves to 13. Its 101,376 probes each carry that half. Each receiv
 
 The [two cancellation trails](DRAIN.md) start with equal total work, 18 halves above the reserve floor. On both, the local ready rates agree at **every** home after redistribution. Even exact neutral returns from every home then agree. But when the homes offer everything they can spend, 5 collects 12 halves on A and 4 on B. The [sign reader](available.py) recovers both values from the subsequent release. It sees neither the transfers nor the route. The remaining six and fourteen halves respectively stay in the writing on the contacts. This is a way to distinguish available work from stored work. It also shows why the opening clock readings alone cannot weigh the available part.
 
+### Recovering all twenty clock rates
+
+The [five-listener experiment](face/README.md) removes the restriction to one deposit. On the specified price interval, four return probabilities at each home of one face determine every rate. At a uniform point, fewer than five listeners leave a direction invisible to first order at every count. The three finite surveys each recover a unique profile and predict ready answers throughout the graph and paid returns at the fifteen other homes. The known graph, the charged probe and the measured rates still admit a description using only local transmission.
+
 ## Replay
 
 The experiments ran from a local [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72) with the OPH repository on PYTHONPATH. The OPH Python implementation here executes the entire rule. The Collider kernel does not implement Cycle. From the OPH root, or with that root on PYTHONPATH, replay and compare the uncompressed records.
