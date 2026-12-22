@@ -1,6 +1,6 @@
 # Repair law archive
 
-[Current laws](../candidate_laws/README.md) · [Checksums and inventory](manifest.json) · [Verification and extraction](restore.py)
+[Current laws](../candidate_laws/README.md) · [Source inventory](manifest.json)
 
 These 38 earlier laws and one comparison audit preserve the experiments behind the current choices. Each page explains the update rule, the observer comparison, the result and the limitation. Archiving records a research decision. A failed test applies to its stated preparation and detector.
 
@@ -50,17 +50,13 @@ These 38 earlier laws and one comparison audit preserve the experiments behind t
 
 ## Recover the original files
 
-Run the first command at the repository root to verify every package. The second verifies and extracts one law. The last reconstructs the full set of archived folders. Choose fresh output directories.
+The [source revision](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws) contains the original code, tests, measurements and controls. The [inventory](manifest.json) gives the file count for each law. To replay an experiment with the original directory layout and dependencies, create a separate checkout from the repository root.
 
 ```sh
-python model/archived_laws/restore.py
-python model/archived_laws/restore.py unison_latch --into latch-replay
-python model/archived_laws/restore.py --into all-replays
+git worktree add --detach ../oph-law-replay 4d3146a12941fea80086e9f89e8f69ee3890fb17
 ```
 
-All 6,636 original files retain their paths under `model/candidate_laws/`, executable bits and contents. The packages include code, documentation, tests, measurements and controls as committed. The largest datasets use multiple independent tar files. The manifest identifies the source revision, compressed byte counts and SHA-256 digests. The per-law pages here are later summaries. Consult the original files to reproduce a result.
-
-Some runs import other laws, the common carrier, the Collider or external data. For comparisons that depend on the original layout, use a separate checkout of the source revision in the manifest, or put the extracted directories alongside the other laws in a separate copy of that version. The [support files](../law_support/README.md) let the current runners keep reading their historical controls.
+The per-law pages link to the source for each experiment. Current runners use the [retained support files](../law_support/README.md) for their historical controls.
 
 ## Earlier archives
 

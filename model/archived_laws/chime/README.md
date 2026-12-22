@@ -16,12 +16,4 @@ Sources include `README.md` and `FIELD.md`.
 
 ## Source and records
 
-[Complete package](chime.tgz)
-
-The 77 original files include the source material cited above. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py chime --into replay-chime
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/chime) contains all 77 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

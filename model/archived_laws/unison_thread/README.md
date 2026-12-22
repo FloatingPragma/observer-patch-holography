@@ -16,12 +16,4 @@ See `README.md` and `RESULTS.md`.
 
 ## Source and records
 
-[Code and documentation](unison_thread.tgz) · [Data 1](unison_thread.data-01.tgz) · [Data 2](unison_thread.data-02.tgz) · [Data 3](unison_thread.data-03.tgz) · [Data 4](unison_thread.data-04.tgz) · [Data 5](unison_thread.data-05.tgz) · [Data 6](unison_thread.data-06.tgz) · [Data 7](unison_thread.data-07.tgz)
-
-The 2565 original files include the source material cited above. Use all parts together. Each is a complete gzip tar file. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py unison_thread --into replay-unison_thread
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/unison_thread) contains all 2,565 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

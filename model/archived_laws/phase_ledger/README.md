@@ -16,12 +16,4 @@ Sources include `README.md` and `receipt.json`.
 
 ## Source and records
 
-[Complete package](phase_ledger.tgz)
-
-The 15 original files include the source material cited above. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py phase_ledger --into replay-phase_ledger
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/phase_ledger) contains all 15 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

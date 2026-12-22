@@ -16,12 +16,4 @@ See `latency/phase/README.md` and `latency/phase/WORK.md`.
 
 ## Source and records
 
-[Code and documentation](unison_relay.tgz) · [Data 1](unison_relay.data-01.tgz) · [Data 2](unison_relay.data-02.tgz) · [Data 3](unison_relay.data-03.tgz) · [Data 4](unison_relay.data-04.tgz) · [Data 5](unison_relay.data-05.tgz) · [Data 6](unison_relay.data-06.tgz)
-
-The 589 original files include the source material cited above. Use all parts together. Each is a complete gzip tar file. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py unison_relay --into replay-unison_relay
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/unison_relay) contains all 589 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

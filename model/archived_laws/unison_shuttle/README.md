@@ -16,12 +16,4 @@ See `relay/README.md` and `relays/HELD.md`.
 
 ## Source and records
 
-[Code and documentation](unison_shuttle.tgz) · [Data 1](unison_shuttle.data-01.tgz) · [Data 2](unison_shuttle.data-02.tgz) · [Data 3](unison_shuttle.data-03.tgz) · [Data 4](unison_shuttle.data-04.tgz) · [Data 5](unison_shuttle.data-05.tgz) · [Data 6](unison_shuttle.data-06.tgz) · [Data 7](unison_shuttle.data-07.tgz)
-
-The 1458 original files include the source material cited above. Use all parts together. Each is a complete gzip tar file. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py unison_shuttle --into replay-unison_shuttle
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/unison_shuttle) contains all 1,458 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

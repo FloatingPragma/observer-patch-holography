@@ -16,12 +16,4 @@ See `README.md` and `weigh.py`.
 
 ## Source and records
 
-[Complete package](unison_pair.tgz)
-
-The 12 original files include the source material cited above. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py unison_pair --into replay-unison_pair
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/unison_pair) contains all 12 source and record files. See the [replay instructions](../README.md#recover-the-original-files).

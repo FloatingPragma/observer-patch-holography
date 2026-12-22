@@ -16,12 +16,4 @@ Sources include `README.md` and `score.json`.
 
 ## Source and records
 
-[Complete package](unison_clasp.tgz)
-
-The 19 original files include the source material cited above. Run this from the repository root to verify the checksums and unpack into a new directory.
-
-```sh
-python model/archived_laws/restore.py unison_clasp --into replay-unison_clasp
-```
-
-[Archive and dependencies](../README.md) · [Checksums](../manifest.json)
+The [original checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws/unison_clasp) contains all 19 source and record files. See the [replay instructions](../README.md#recover-the-original-files).
