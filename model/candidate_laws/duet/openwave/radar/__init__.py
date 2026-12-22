@@ -16,6 +16,8 @@ def checks():
     from . import directions, incidences, registration, tetrahedron, vector
     from . import conjugate_check, joint_sign, kick
     from . import after_pair
+    from . import emission, floor_pair, signal_bound, timed_pair, timing_bound
+    from . import free_inputs, payment_rank, payment_reader
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -72,6 +74,14 @@ def checks():
     torque = vector.verify()
     hidden = conjugate_check.verify()
     retained = after_pair.verify()
+    floor = floor_pair.verify()
+    outgoing = emission.verify()
+    passive = signal_bound.verify()
+    timing = timed_pair.verify()["results"]
+    assert sum(timing_bound.verify().values()) == 631
+    inversion = payment_reader.verify()
+    reader_rank = payment_rank.verify()
+    estimates = free_inputs.verify()
     pair_response = joint_sign.verify()
     displacement = kick.verify()["new"]["horizons"]
     location = remote["location"]
@@ -109,6 +119,30 @@ def checks():
         )
 
     return {
+        "floor_pair": checked(
+            "FLOOR_PAIR",
+            f"On more than {100*floor['detour_lower']:.2f}% of free releases both units become available from a floor encounter. Observers 11 and 12 hold one unit each on a limiting fraction 1/{floor['placements']} of opposite-face questions.",
+        ),
+        "emission_angles": checked(
+            "EMISSION",
+            f"The first two funded sender-ready directions are crossed with probability {outgoing['opposite']:.2f}. Their interpretation as opposite depends on the angular chart.",
+        ),
+        "passive_decision": checked(
+            "SIGNAL_BOUND",
+            f"With equal priors and hidden signed trail the best passive success probability for the controlled two-route comparison is {passive['joint']['blind_success']:.6f}. Two price-corrected clocks approach the bound.",
+        ),
+        "payment_timing": checked(
+            "TIMED_PAIR",
+            f"Balancing equal instead of different upper inputs raises first payment probability by {timing['first']['delta']:.6f} and mean face ticks at 1 by {timing['ticks']['delta']:.6f}.",
+        ),
+        "payment_moments": checked(
+            "PAYMENT_READER",
+            f"At exact probability resolution the face readings determine {reader_rank['rank']} polarization moments. Three unused preparations give nine checks. Inverse error gain is about {inversion['gains']:.0f}.",
+        ),
+        "free_inputs": checked(
+            "FREE_INPUTS",
+            f"From 144 archived releases the unrestricted correlation fit has mean squared error {estimates['scores']['linear'][2]:.4f} on 192 later pairs, against {estimates['scores']['product'][2]:.4f} for the fitted product.",
+        ),
         "late_opposition": checked(
             "AFTER_PAIR",
             f"With both terminal tags hidden, the disagreement of two late clock classifications lies within .0008 of {retained['arms']['opposite']['late']['different']:.6f} or {retained['arms']['common']['late']['different']:.6f} on the two balanced preparations. Two neutral receipts also carry the comparison.",

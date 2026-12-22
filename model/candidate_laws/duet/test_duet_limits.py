@@ -647,6 +647,68 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_whole_pair():
+    from .openwave.radar import floor_pair
+
+    result = floor_pair.verify()
+    assert result["pre_counts"] == [1, 6, 18] and result["meetings"] == 5
+    assert result["routes"] == 20 and result["detour_lower"] > 0.04213
+    assert result["placements"] == 8855 and result["whole_face"] == 70
+    assert result["two_receivers"] == 10 and result["eleven_twelve"] == 1
+
+
+def test_radar_emission_angles():
+    from .openwave.radar import emission
+
+    d = emission.verify()
+    assert d["opposite"] == .5 and d["weighted"] == [[.25,.25],[.25,.25]]
+    assert d["directions"]["surface"]["cosines"][0][1] == pytest.approx(-1)
+    assert d["directions"]["rim"]["cosines"][0][1] > -.85
+    assert d["fresh"]["4"]["both_paid"][0][0] > d["fresh"]["0"]["both_paid"][0][0]
+    assert d["control"]["releases"] == 365
+
+
+def test_radar_passive_pair_bound():
+    from .openwave.radar import signal_bound
+
+    info = signal_bound.verify()
+    assert info["detour"]["blind_tv"] == pytest.approx(1 / 320)
+    assert info["prepared"]["trail_tv"] == pytest.approx(3 / 16)
+    assert info["joint"]["blind_success"] < .558 < info["joint"]["signed_success"]
+    assert info["success_loss"] < .000778
+
+
+def test_radar_payment_clock():
+    from .openwave.radar import timed_pair, timing_bound
+
+    data = timed_pair.verify()
+    assert data["prefix"]["probability"] == pytest.approx(.000184047305)
+    for key, lo in (("first",.00168),("ticks",.00285),("count",.00292),("race",.000055)):
+        assert data["results"][key]["delta"] > lo
+    assert timing_bound.verify() == {"race": 1, "first": 210, "count": 210, "ticks": 210}
+
+
+def test_radar_neutral_moments():
+    from .openwave.radar import payment_rank, payment_reader
+
+    rank = payment_rank.verify()
+    result = payment_reader.verify()
+    assert rank["rank"] == 15 and rank["without_extra"] == 14
+    assert result["error"] < 1e-9 and 35058 < result["gains"] < rank["gain_bound"]
+    assert result["quiet"] == pytest.approx(.77284327)
+    assert all(abs(a[0]-b[0]) > .00004 for a,b in zip(result["held"],result["shuffled"],strict=True))
+
+
+def test_radar_free_input_fit():
+    from .openwave.radar import free_inputs
+
+    result = free_inputs.verify()
+    assert result["max_error"] > .5 and result["max_contrast"] > 1
+    assert result["scores"]["product"][2] < .92 < result["scores"]["linear"][2]
+    assert max(result["bias"]) < 1e-5
+    assert max(x["gain"] for x in result["late"]) < 2.6
+
+
 def test_radar_late_free():
     from .openwave.radar import late_free
 
