@@ -6,6 +6,8 @@ These are native Unison Spindle records and matched Unison Loom controls. The fi
 
 [Plan](PLAN.md) · [Reader](measure.py) · [Boundary weights](cuts.py) · [Independent checks](test_cuts.py)
 
+The [confirmation on new preparations](CONFIRM.md) repeats the sign tests with 64 further pairs of complete settlements. The conditional charge and interaction premise remains open.
+
 ## 1 · Substrate
 
 Use two completed reports followed by another active opening. Include every separation of $1,2,4,8,\ldots$ reports. The [balance reader](../../unison_loom/balance.py) checks the contact gains from both ends. Subtract the earlier inventory from the later one. Take a home with change $Q\ne0$ and use a band of contact radii only if there are no other changes within the largest of those radii. Intervening visits, charges present at both endpoints and changes beyond the band are allowed. A source change can reflect several movements or a reaction. The count is of qualifying centers and intervals. These observations overlap.

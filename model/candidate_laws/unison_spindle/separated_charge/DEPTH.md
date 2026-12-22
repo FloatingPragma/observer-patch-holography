@@ -4,6 +4,8 @@
 
 Use the 192 [level 2 preparations](README.md#replay) and the deliveries to homes 0 and 319. These are retrospective comparisons. The [first plan](DEPTH_PLAN.md) followed the electric test. The [broader test](PASSIVE_PLAN.md) followed the first result and uses the same records. The tests share data and their risks refer to the specified sampling model, not to the full history of model selection.
 
+Both exclusions also hold on [64 fresh paired preparations](CONFIRM.md#results) with the tests fixed before generation.
+
 ## 1 · Substrate
 
 ### Compare a boundary reading with a sum
