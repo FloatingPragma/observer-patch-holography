@@ -68,6 +68,26 @@ For intuition take the formal small-payment limit of the coefficient of $t^2$. P
 
 The shift is a property of the prepared field on a known graph. An interpretation as gravity still needs independent ranging, motion of the sources or another geometric prediction that separates it from this contact response. No exchange index has been identified with proper time.
 
+### Can the beat weigh the packet without the addresses?
+
+This further use of the same counts withholds both the payment and the two deposit addresses. It keeps the rate histogram, the graph and the apparatus. Use the same ceiling 0.034 on every record. It suffices for **all 190 unordered pairs of homes** and every $0\le w\le32$.
+
+Here is the bound. Put $T=1/4$, $M=\max_i p_i^2$ and $V=\|(P^2-CI)f\|^2$. The [certificate](certificate.py) checks the raised matrix at $T$ for every pair with cutoff 0.373. For any smaller $t$, subtracting $(T-t)P^2$ lowers each eigenvalue by at most $(T-t)M$. Thus a lower bound on the separation of the second eigenvalue from the mean is
+
+$$
+d(t)=0.373-TM+t(M-C).
+$$
+
+The intercept is positive, so $t/d(t)$ increases. The higher weight is at most $t^2 V/d(t)^2$, bounded at $T$. Also the variance $t^2 V$ is at least $(R-\lambda)d(t)$ for the lowest eigenvalue $\lambda$. To see this, average $(x-\lambda)(x-R-d(t))$ over the spectrum with the launch weights. Every term is nonnegative. Expanding proves the inequality.
+
+Consequently $C-TV/d(T)\le\lambda/t\le C$ for $t>0$. Interval arithmetic encloses that range in $[0.830,0.852]$. At zero the lowest eigenvalue is zero. For measured angle bounds $[l,h]$ the payment therefore lies in
+
+$$
+[128\sin(l/2)/\sqrt{0.852},\ 128\sin(h/2)/\sqrt{0.830}].
+$$
+
+All ten intervals have width below 0.43 halves. Each contains just the actual integer payment. The reader uses only the sign counts and the common calibration. It does not choose between two offered amounts. This identifies the paid quantity in the model. The gap itself changes with placement.
+
 ## Replay
 
 The first long run exceeded the short detector's norm tolerance. Across the ten final states the largest drift in squared norm was below $3\,10^{-12}$. The execution checks norm error below $10^{-11}$ and normalizes a copy only at detection. It leaves the continuing evolution untouched. The full spectral prediction provides a separate numerical check.

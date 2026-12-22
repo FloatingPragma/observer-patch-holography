@@ -72,8 +72,18 @@ def ratios(bands):
     return bands[:, -1, :] / bands[:, 0, ::-1]
 
 
+def payment(reports):
+    """All pairs of distinct source addresses and any payment in [0,32]."""
+    angles = invert(reports, run.STOPS, 0.034)
+    ends = np.array([angles[0][0], angles[-1][1]])
+    return 128 * np.sin(ends / 2) / np.sqrt([0.852, 0.830])
+
+
 if __name__ == "__main__":
-    from .certificate import certify
+    from .certificate import all_pairs, certify
+
+    all_pairs()
+    print([payment(row["reports"]) for row in records()])
 
     for w in (16, 32):
         for h in run.SITES:

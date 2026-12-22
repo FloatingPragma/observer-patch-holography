@@ -48,3 +48,11 @@ def test_aliases_and_initial_reading():
     assert len(reader.invert([[[10000, 0]]], [6], 0.034)) == 4
     with pytest.raises(ValueError):
         reader.invert([[[10000, 1]]], [0], 0.002)
+
+
+def test_spectral_payment_no_address_or_class_label():
+    certificate.all_pairs()
+    for i, row in enumerate(reader.records()):
+        lo, hi = reader.payment(row["reports"])
+        assert np.ceil(lo) == np.floor(hi) == (16 if i < 5 else 32)
+        assert hi - lo < 0.43

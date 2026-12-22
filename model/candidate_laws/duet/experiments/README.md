@@ -18,8 +18,16 @@ a change of sign sets a local price that predicts a second signal.
 [Duet Cycle](duet_cycle/README.md) lets the payment set the resting
 beat. Home 0 measures a deposit by its returns and predicts the
 answers of home 13. Two cancellation trails separate work available
-for a signal from work that remains on the contacts. The final law
-remains open.
+for a signal from work that remains on the contacts.
+
+[Duet Watch](duet_watch/README.md) records clock answers on a journey.
+The [bare Cycle control](duet_watch/balance/README.md) measures the
+payment and the local rate separately. The [clock comparison](duet_watch/ruler/README.md)
+finds opposite rankings for the paid and unpaid beats.
+[Duet Joint](duet_joint/README.md) uses the approvals of both participants
+on each contact. A [probe beat](duet_joint/gap/README.md) distinguishes
+five separations of two deposits at fixed total work. The contact graph
+accounts for the shift. The final law remains open.
 
 ## Following a clock
 
