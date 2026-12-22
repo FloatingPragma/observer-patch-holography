@@ -72,7 +72,7 @@ $$
 
 This positive expression decreases with $x$ and extends to 1. Since $\tan(pm/2)>pm/2$, we have $1+a<2s$. For $0\le r\le z$, $1+a-sr<s(2-r)\le 2-r$. Thus $s G(a-sr)>G(1-r)$. Integration gives the strict sign above. The intermediate backgrounds are accessible since $(1-\cos(pk))/p^2$ decreases for $0<pk<\pi$.
 
-This excludes one operational clock and ruler pair for Cycle. The proof concerns angular beats in the uniform family. It leaves open other clocks and detectors. The comparison supplies no length in three dimensions or measured curvature.
+This excludes one operational clock and ruler pair for Cycle. A [separate bound](LIMIT.md) addresses adding more slots to the circuit. Both proofs concern angular beats in the uniform family. They leave open other clocks and detectors. The comparison supplies no length in three dimensions or measured curvature.
 
 ## Replay
 
