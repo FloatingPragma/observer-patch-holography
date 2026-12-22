@@ -647,6 +647,48 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_reversible_limit():
+    from .openwave.radar import cycle, restore
+
+    witness = restore.verify()
+    assert witness["completion"] == {"turns": 60, "half_turns": 15, "ordered_pairs": 30}
+    a, b = witness["banks"]
+    assert a["log_gain"] < 0 < b["log_gain"]
+    assert a["min_radius"] > 10 and b["min_radius"] > 14
+    assert [r["words"] for r in (a, b)] == [123, 120]
+    assert [r["phase_zero"] for r in witness["native"]] == pytest.approx(
+        [.07141706, .16295838], abs=1e-8
+    )
+    bound = cycle.verify()
+    assert bound["counts"][-1] == 93750
+    assert .05816 < bound["eta"] < .05818 and bound["bound"] < .992
+
+
+def test_radar_charge_split():
+    from .openwave.radar import split
+
+    s = split.verify()
+    assert .50825 < s["contrast"] < .50827
+    assert s["worst_axis_three"] > .72 and abs(s["compensated_contrast"]) < 1e-12
+    assert s["double"][0] > s["double"][1] and s["vacancy"][0] < s["vacancy"][1]
+
+
+def test_radar_rotation_sign():
+    from .openwave.radar import interference, retraces
+
+    mobile = retraces.verify()["panels"]
+    for a, b in (interference.verify()["panels"], mobile[:2]):
+        assert a["lift"] < -.99999 and b["lift"] > .99999
+        assert max(a["angle_error"], b["angle_error"]) < .004
+        assert abs(complex(*a["ba"]) / complex(*a["ab"]) + 1) < .002
+        assert abs(complex(*b["ba"]) / complex(*b["ab"]) - 1) < .004
+    a, b, hold, _ = mobile
+    assert a["trips"] == 25 and b["trips"] == 50 and hold["residual"] < 1e-12
+    assert 2.76e-5 < b["residual"] < 2.77e-5
+    for key in ("fixed", "cyclic"):
+        assert abs(complex(*b[key][1]) / complex(*b[key][0]) - complex(*b["quotient"])) < 1e-10
+
+
 def test_radar_separation_and_recombination():
     from .openwave.radar import pair_lock
 

@@ -12,6 +12,7 @@ def checks():
     from . import attenuation, pair_phase, partition, polarity, sharp
     from . import forward, gradient_echo, reward
     from . import pair_lock
+    from . import cycle, interference, restore, retraces, split
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -54,6 +55,11 @@ def checks():
     echo_test = gradient_echo.verify()
     earned = reward.verify()
     halves = pair_lock.verify()
+    banks = restore.verify()["banks"]
+    cycle_bound = cycle.verify()
+    split_test = split.verify()
+    rotations = interference.verify()["panels"]
+    paths = retraces.verify()["panels"]
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -89,6 +95,26 @@ def checks():
         )
 
     return {
+        "conditional_restoration": checked(
+            "RESTORE",
+            f"At price 3.5, {sum(row['words'] for row in banks)} words certify that selected histories approach every block unitary on the five levels. With only the axial port the filter imbalance grows.",
+        ),
+        "cycle_yield": checked(
+            "CYCLE",
+            f"The best projective overlap with the axis cycle through seven signed pulses is {cycle_bound['overlap'][-1]:.6f}. Success probability tends to zero at perfect full-hand fidelity, even after pooling histories.",
+        ),
+        "fixed_split": checked(
+            "SPLIT",
+            f"Reversing two blocks of paid retraces changes tag 4 by {split_test['contrast']:.6f} for the double and the opposite for the vacancy. Adding a hold before each leg erases the difference. A fixed conserved doublet split fails.",
+        ),
+        "internal_interference": checked(
+            "INTERFERENCE",
+            f"On repeated offers the phase at 1 differs from a sign reversal by {rotations[0]['phase_error']:.6f} radian, then from a return by {rotations[1]['phase_error']:.6f}. The rotations are internal.",
+        ),
+        "moving_interference": checked(
+            "RETRACES",
+            f"After {paths[0]['trips']} retraces the phase contrast changes from {paths[0]['ab'][1]:+.6f} to {paths[0]['ba'][1]:+.6f}. On repeating twice the fixed-reference prediction misses by {paths[1]['residual']:.6g}. Returning tags restore the prediction.",
+        ),
         "unlabelled_split": checked(
             "PAIR_LOCK",
             f"The joint wait probability is {halves['pooled']['table']['pooled']['rate']:.7f} against {halves['pooled']['table']['half']['rate']:.7f} for a fixed half split. Under common increasing costs the exact minimum forces whole routes. The conditional sample bounds the half fraction above by {halves['pooled']['upper']:.3f}.",
