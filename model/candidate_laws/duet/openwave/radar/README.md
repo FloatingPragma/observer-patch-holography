@@ -1,5 +1,10 @@
 # What can a sender learn from a return?
 
+**[Two probe gates predict which way to recombine a ring](PAIR_LOCK.md).**
+The test separates whole routes from a split that clears the same
+ring at equal total cost. In an enlarged class of repairs an
+adjacent pair of halves can form yet remain bound to its contact.
+
 **[Pooling all fresh directions](FORWARD.md) still distinguishes
 the two signs.** Their next-ready probabilities explain the entire
 difference in third movements. An [oblique return](GRADIENT_ECHO.md)
@@ -163,7 +168,10 @@ python -B -m model.candidate_laws.duet.openwave.radar.partition
 python -B -m model.candidate_laws.duet.openwave.radar.forward
 python -B -m model.candidate_laws.duet.openwave.radar.gradient_echo
 python -B -m model.candidate_laws.duet.openwave.radar.reward
+python -B -m model.candidate_laws.duet.openwave.radar.pair_lock
 cd Lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/PairLock.lean
+lake env lean ../model/candidate_laws/duet/openwave/radar/Pooled.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Offset.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Contrast.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Erasure.lean
