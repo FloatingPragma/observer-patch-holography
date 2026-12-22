@@ -14,6 +14,7 @@ def checks():
     from . import pair_lock
     from . import coincidence, cycle, interference, restore, retraces, split
     from . import directions, incidences, registration, tetrahedron, vector
+    from . import conjugate_check, joint_sign, kick
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -68,6 +69,9 @@ def checks():
     assert faces["tetrahedron"] == local["minority"] == free_map["minority"]
     angular = directions.verify()["panels"]["-1"]
     torque = vector.verify()
+    hidden = conjugate_check.verify()
+    pair_response = joint_sign.verify()
+    displacement = kick.verify()["new"]["horizons"]
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -103,6 +107,18 @@ def checks():
         )
 
     return {
+        "hidden_response": checked(
+            "CONJUGATES",
+            f"With all signs and settings hidden, the reader identifies {hidden['correct']} of {hidden['pairs']} fresh launch signs. The joint evidence factor against a shared turn convention is {hidden['factor']:.2f}.",
+        ),
+        "joint_detector": checked(
+            "JOINT_SIGN",
+            f"At identical individual detector rates the disagreement is {pair_response['different'][0][1]:.6f} for opposite responses and .271416 for the balanced common control. Independent choices with a shared bias reach at most {pair_response['independent_upper']:.6f} to six decimals.",
+        ),
+        "first_kick": checked(
+            "KICK",
+            f"After a randomized first move versus hold the mean displacement contrast in 192 later releases falls from {displacement['4']['response']:.3f} at four ready ticks to {displacement['64']['response']:.3f} at 64. All stopped trials remain in the count.",
+        ),
         "free_registration": checked(
             "REGISTRATION",
             f"One of 60 assignments selected on 96 paired releases leads on the next 48 by {free_map['next']['best_gap']:.3f} log units. With new names, one common sender and the inferred mark recover all twenty matches. Two single-contact changes outside that family fit the combined tags better.",

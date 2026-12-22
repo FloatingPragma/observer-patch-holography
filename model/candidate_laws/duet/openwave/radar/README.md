@@ -1,5 +1,12 @@
 # What can a sender learn from a return?
 
+**[Two detectors identify opposite responses](CONJUGATES.md).**
+On 192 fresh releases the terminal pair distinguishes opposite
+turn responses from a common response even with all settings
+hidden. A [matched control](JOINT_SIGN.md) leaves the separate
+detector rates unchanged. The [displacement comparison](KICK.md)
+keeps every release through four, sixteen and sixty-four ready ticks.
+
 **[A shared orientation from free pairs](REGISTRATION.md).** The
 terminal records mark [four homes](TETRAHEDRON.md). With one common
 sender they align two contact maps. [Three local tests](INCIDENCES.md)

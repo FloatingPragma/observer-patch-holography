@@ -647,6 +647,39 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_free_conjugate_readings():
+    from .openwave.radar import conjugate_check, conjugates
+
+    earlier = conjugates.verify()
+    assert [v["correct"] for v in earlier] == [63, 34]
+    fresh = conjugate_check.verify()
+    assert fresh["pairs"] == 192 and fresh["successes"] == [69, 59]
+    assert fresh["moves"] == 5625 and fresh["holds"] == 5582
+    assert 204 < fresh["factor"] < 205 and fresh["ties"] == 0
+
+
+def test_radar_joint_sign():
+    from .openwave.radar import joint_sign
+
+    result = joint_sign.verify()
+    assert result["different"][0][1] == pytest.approx(0.73145374)
+    assert result["different"][1][1] < 0.281
+    assert 0.5 < result["independent_upper"] < 0.502
+    assert result["minimum_opposite_at_one_percent"] > 0.977
+
+
+def test_radar_random_kick():
+    from .openwave.radar import kick
+
+    panels = kick.verify()
+    for name, stopped in (("pooled", 61), ("new", 93)):
+        rows = panels[name]["horizons"]
+        assert rows["64"]["cancelled"] == stopped
+        assert rows["4"]["response"] > rows["16"]["response"] > rows["64"]["response"]
+        for k in ("4", "16", "64"):
+            assert abs(rows[k]["residual"]) < rows[k]["residual_bound"]
+
+
 def test_radar_orientation_from_free_pairs():
     from .openwave.radar import registration, tetrahedron
 
