@@ -15,6 +15,7 @@ def checks():
     from . import coincidence, cycle, interference, restore, retraces, split
     from . import directions, incidences, registration, tetrahedron, vector
     from . import conjugate_check, joint_sign, kick
+    from . import after_pair
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -70,6 +71,7 @@ def checks():
     angular = directions.verify()["panels"]["-1"]
     torque = vector.verify()
     hidden = conjugate_check.verify()
+    retained = after_pair.verify()
     pair_response = joint_sign.verify()
     displacement = kick.verify()["new"]["horizons"]
     location = remote["location"]
@@ -107,6 +109,10 @@ def checks():
         )
 
     return {
+        "late_opposition": checked(
+            "AFTER_PAIR",
+            f"With both terminal tags hidden, the disagreement of two late clock classifications lies within .0008 of {retained['arms']['opposite']['late']['different']:.6f} or {retained['arms']['common']['late']['different']:.6f} on the two balanced preparations. Two neutral receipts also carry the comparison.",
+        ),
         "hidden_response": checked(
             "CONJUGATES",
             f"With all signs and settings hidden, the reader identifies {hidden['correct']} of {hidden['pairs']} fresh launch signs. The joint evidence factor against a shared turn convention is {hidden['factor']:.2f}.",

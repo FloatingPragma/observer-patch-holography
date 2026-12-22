@@ -4,7 +4,9 @@
 On 192 fresh releases the terminal pair distinguishes opposite
 turn responses from a common response even with all settings
 hidden. A [matched control](JOINT_SIGN.md) leaves the separate
-detector rates unchanged. The [displacement comparison](KICK.md)
+detector rates unchanged. After cancellation [two clocks and
+two neutral recipients](AFTER_PAIR.md) can still recover the joint
+comparison with both phase tags hidden. The [displacement comparison](KICK.md)
 keeps every release through four, sixteen and sixty-four ready ticks.
 
 **[A shared orientation from free pairs](REGISTRATION.md).** The
