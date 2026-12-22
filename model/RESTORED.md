@@ -34,6 +34,11 @@ also depend on the old cosmology and Einstein-limit programs.
 Use the original checkout when reproducing these comparisons or
 checking the exact bytes of a historical package.
 
+The [historical link inventory](../tools/historical_links.txt) records
+relative references in the restored material whose destinations are
+absent from this checkout. CI checks other links against the current
+layout. Use the original checkout to follow historical references.
+
 ```sh
 git worktree add --detach ../oph-december-17 archive-2026-12-17
 ```
