@@ -9,6 +9,10 @@ up to a fixed offset.
 [Native check](offset.py) · [Earliest returns](FRONT.md) ·
 [Earlier routes to 12](../FIELD.md) · Duet L0 · 1 and 2a
 
+[Recovering the excess with a returning probe](../face_signal/AVAILABLE.md)
+tests whether an observer can actually collect the difference between
+the cost of a stable path and its minimum.
+
 ## Hold out a new direction
 
 Keep the opposite sign at 6 and follow the sign that starts at 0.

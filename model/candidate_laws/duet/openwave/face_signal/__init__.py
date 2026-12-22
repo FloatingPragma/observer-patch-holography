@@ -1,6 +1,46 @@
 """Reading a sequence of free face releases after cancellation."""
 
 
+def checks():
+    """Read the transfers seen by two collectors on their own questions."""
+    from . import available
+
+    results = available.verify()
+    assert len(results) == 28
+    for seed, word, attempts, total in results:
+        assert len(word) <= attempts <= total
+        _, run, alternate, _, flag, condition, control = seed
+        if run == 17:
+            assert word == (
+                "1110" if (not alternate and condition) or control else "1000"
+            )
+        else:
+            assert run == 38
+            assert word == (
+                "111111110" if not alternate or (flag and not control) else "000000000"
+            )
+    source = "model/candidate_laws/duet/openwave/face_signal/AVAILABLE.md"
+    return {
+        "recoverable_work": dict(
+            status="pass",
+            source=source,
+            detail=(
+                "A returning probe unlocks the maximum four units on a stable seven-edge record. "
+                "Home 6 collects eight halves, then an empty request. Repayment and reversal "
+                "restore the ledger and travelling upper ray."
+            ),
+        ),
+        "outside_collection": dict(
+            status="pass",
+            source=source,
+            detail=(
+                "On a blank link home 19 receives three halves for either source sign and one "
+                "for an equal release elsewhere. A supplied unit reproduces its collection law."
+            ),
+        ),
+    }
+
+
 def verify():
     from . import (
         archive,

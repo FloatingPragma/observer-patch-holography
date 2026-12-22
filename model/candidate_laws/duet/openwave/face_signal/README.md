@@ -11,6 +11,8 @@ ready counts even if neither reads a route label.
 · [Depth from one question](DEPTH.md) · [A change of duration](MIRROR.md)
 · [Two disjoint receivers](FORK.md) · [Phase at a new detector](PROBE.md)
 · [What all twelve sums miss](SILENT.md)
+· [Recovering four units with a returning probe](AVAILABLE.md)
+· [An outside collector on a blank link](AVAILABLE.md#an-outside-collector)
 
 ## What the clocks and the field tell us
 
