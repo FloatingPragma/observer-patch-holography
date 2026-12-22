@@ -1,20 +1,16 @@
 # Repair laws
 
-[Research requirements](REQUIREMENTS.md) · [Evidence](EVIDENCE.md) · [Repair law archive](../archived_laws/README.md)
-
 ## Current laws
 
 ### Reference · Unison Spindle
 
 [Unison Spindle](unison_spindle/README.md) is the executable reference. Neighbours repair their loads while a five-level hand turns at two frequencies. The first and last homes recover the same active history on replayed spheres. [Unison Loom](unison_loom/README.md) changes the free turn and gives a matched control for the second frequency. The same shared records admit geometries with different tidal responses.
 
-[Run the reference](../executable_model/RUN.md) · [Theorems and open premises](unison_spindle/CHAIN.md)
-
 ### Leading research candidates
 
-**[Duet](duet/README.md).** Neighbours compare their work reserves, record ready or wait on local clocks, and can exchange a payment when both are ready. Observers can follow a released reserve disturbance and measure phase in separate transport experiments. The executable supplies the quantum probabilities and the update after each answer. Independent clocks and ranges must still select a physical geometry. [Scorecard](duet/SCORECARD.md) · [Measurements](duet/openwave/README.md)
+**[Duet](duet/README.md).** Neighbours compare their work reserves, record ready or wait on local clocks, and can exchange a payment when both are ready. Observers can follow a released reserve disturbance and measure phase in separate transport experiments. The executable supplies the quantum probabilities and the update after each answer. Independent clocks and ranges must still select a physical geometry. [Scorecard](duet/SCORECARD.md)
 
-**[Folio](folio/README.md).** Four yeses move one unit between accounts. One observer can use the delivered reports to bound how many more ticks one group of clocks gains than another over every alignment compatible with those reports. A fixed network with changing waiting times also fits the results. Independent round trips could distinguish that account from a changing geometry. [Scorecard](folio/SCORECARD.md) · [Geometry](folio/GEOMETRY.md)
+**[Folio](folio/README.md).** Four yeses move one unit between accounts. One observer can use the delivered reports to bound how many more ticks one group of clocks gains than another over every alignment compatible with those reports. A fixed network with changing waiting times also fits the results. Independent round trips could distinguish that account from a changing geometry. [Scorecard](folio/SCORECARD.md)
 
 ## What we have learned
 
@@ -32,8 +28,8 @@ The [archive](../archived_laws/README.md) keeps the wider record, including code
 
 ## Criteria for one law
 
-One repair and memory law must explain both quantum measurement and curved 3+1D spacetime with gravity from the same observers’ records. Name the observers, match the events they share, and specify what each measures on its own clock. A supplied Born sampler, projection update or metric makes the corresponding result conditional. No candidate has closed the full chain. [Research requirements](REQUIREMENTS.md)
+One repair and memory law must explain both quantum measurement and curved 3+1D spacetime with gravity from the same observers’ records. No candidate has closed the full chain. The [research requirements](REQUIREMENTS.md) are the canonical criteria for every candidate.
 
 ## How we search
 
-Start with one encounter. Work back from a reading one observer could predict and identify the first open premise of the finite theorem that implies it. Establish that premise on the same construction, then check what the chain predicts on a second instrument. A complete chain establishes its observable consequence on its proved domain, including when the final effect lies below detector resolution. Use a control that could give a different answer. [One-encounter test](REQUIREMENTS.md#one-encounter) · [How to report evidence](REQUIREMENTS.md#record-one-answer) · [Share a result](../executable_model/RUN.md#share-a-result)
+Start with one encounter and a reading a named observer could predict. Work backwards to the first open premise of the finite theorem that implies it. Establish that premise on the same construction and use a control that could give a different answer. A complete chain establishes its observable consequence on its proved domain, including when the final effect lies below detector resolution.
