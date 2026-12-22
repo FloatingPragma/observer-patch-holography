@@ -115,6 +115,29 @@ the likelihood at zero rate must reproduce the disabled-phase control.
 All filters, including their price dependence, remain calibrated
 when changing which answers advance the clock.
 
+For the alternative counts, keep the powers inserted **after the
+first mixing turn through the last mixing turn**, including the
+filter immediately before that last turn. The two axial ports
+1 and its opposite preserve the ground line and its orthogonal
+plane. Indeed the [two triplet projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/19a2353ac22c1925246c571cea4ad69502eebd5a/model/candidate_laws/chime/ports.py)
+sum to the projection perpendicular to their axis. Each kills the
+axis, which is the ground line of [Duet's score](../../candidate.py).
+Earlier shifts act on a pure ground input. Later shifts multiply
+the selected terminal component by a common phase or leave it
+alone. Neither changes its probability.
+
+The alternative reader counts a history as `varying` when this
+interval contains a counted shift. This gives a possible dependence
+on phase. Cancellations inside the interval are allowed. Of the
+6,144 free trials, 2,852 qualify for counting all questions or
+turns and 1,977 for ready marks at home. Trimming only exactly
+zero coefficients previously gave 3,581 and 3,504 on one build.
+Roundoff at the axial ports changed those counts across machines.
+Factoring the phases by the ports changes the numerical upper
+bounds and leaves the retained intervals unchanged. A
+[direct check](test_alternative.py) keeps all phases on the
+excited components and compares all three terminal probabilities.
+
 The [interval search](frequency.py) bounds the log likelihood over
 cells, including between grid points. For one amplitude written as
 $u(x)=\sum_k c_k e^{-ikx}$ set $a=|u|^2$ and $S_j=\sum_k|c_k||k|^j$

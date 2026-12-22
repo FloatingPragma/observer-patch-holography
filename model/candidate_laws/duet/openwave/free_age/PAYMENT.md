@@ -128,7 +128,10 @@ Either sign can start at 0. Thus each admissible signed vertex
 These two reference vertices also meet. There is precisely one
 free offset on the complete support. This statement assumes that
 M depends just on sign, age and excursion count. It does not rule
-out a path-dependent allocation outside this class.
+out a path-dependent allocation outside this class. Keeping the
+[complete motion and clock list](MOTION.md) still gives a constant
+share for each sign at a fixed opening. That comparison allows
+arbitrary functions of the successive addresses, ticks and waits.
 
 The offset cannot be removed by more such transitions. As in
 [ADDITIVE_WORK](../ADDITIVE_WORK.md),

@@ -115,3 +115,14 @@ loads. A [clock comparison](quantum/RETURNS.md)
 shows how a detector can keep a twelve-turn beat when observers select
 particular settings. It gives conditions under which the mean reading
 converges even after conditioning on the age at return.
+
+## What the payments reveal
+
+[Duet Contrast](experiments/duet_contrast/README.md) asks whether a
+clock can recover stored work. In [Duet Split](experiments/duet_split/README.md)
+a receiver reads a travelling phase in the payments it collects.
+[Duet Race](experiments/duet_race/README.md) uses two clock responses
+to predict a reversal when the source changes sides. The preference
+depends on which participant reads the stored record and which
+payments both sides can afford. Each experiment changes a different
+part of Duet.

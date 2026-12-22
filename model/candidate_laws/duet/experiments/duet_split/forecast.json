@@ -1,0 +1,41 @@
+{
+  "law": "duet_split",
+  "seeds": "[202612218,4,i]",
+  "route": [
+    0,
+    4,
+    7
+  ],
+  "first_collector": 6,
+  "clock_peer": 16,
+  "second_collector": 3,
+  "peer_halves": 7,
+  "ticks": [
+    7,
+    36,
+    68
+  ],
+  "starts_per_delay": 640,
+  "move_by_first_payment_then_delay": [
+    [
+      0.47176753984678543,
+      0.6823236136689259,
+      0.29608114419374043
+    ],
+    [
+      0.3255500818903428,
+      0.21791834090357362,
+      0.5920808026019845
+    ],
+    [
+      0.7016874505973868,
+      0.5913310261783997,
+      0.6109067730196365
+    ]
+  ],
+  "controls": [
+    "best fixed probability by first receipt and sign",
+    "unchanged port order"
+  ],
+  "score": "log likelihood of every binary outcome on the single proposal from 4 to 7, including all refusals and waits"
+}
