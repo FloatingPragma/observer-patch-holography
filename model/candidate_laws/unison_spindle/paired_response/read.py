@@ -11,6 +11,7 @@ from ...chime import sphere
 from ...unison_loom import balance, law as loom
 from .. import law, trial_booking
 from .run import ARMS, BOOKINGS, HANDS
+from .returns import tracks, summarise
 
 
 def count(info):
@@ -124,12 +125,15 @@ def read(root):
                         sizes["pass.npz"],
                         count(info),
                         scores(info, tape, signs),
+                        tracks(info, tape, signs),
                     )
                 )
             if records[0] != records[1]:
                 raise ValueError("Mismatched paired hand controls")
             key = f"L{l}-{seed}-{arm}"
-            rows[key] = dict(transfers=records[0][2], scores=records[0][3])
+            rows[key] = dict(
+                transfers=records[0][2], scores=records[0][3], returns=records[0][4]
+            )
             for tag, s in records[0][3].items():
                 totals[arm, tag].update(s)
     if len(ledger) != len(rows) * len(HANDS):
@@ -142,6 +146,7 @@ def read(root):
             s["moves"],
             {k: round(s[arm] - s[k], 3) for k in ("native", "sign", "single", "pair")},
         )
+    summarise(rows)
     return rows
 
 
