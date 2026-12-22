@@ -19,7 +19,7 @@ def checks():
     from . import emission, floor_pair, signal_bound, timed_pair, timing_bound
     from . import free_inputs, payment_rank, payment_reader
     from . import matched_order, order_clock
-    from . import two_bits, unused_ticks
+    from . import displaced, two_bits, unused_ticks
     from . import outside_order, flight_legs, settled_words, far_face, far_ports, far_order
 
     if not __debug__:
@@ -89,6 +89,7 @@ def checks():
     stopped = order_clock.verify()
     withheld = unused_ticks.verify()
     bits = two_bits.verify()
+    probe = displaced.verify()
     held = withheld["scores"][3]
     outsider = outside_order.verify()["tests"]["5"]
     legs = flight_legs.verify()
@@ -133,6 +134,10 @@ def checks():
         )
 
     return {
+        "displaced": checked(
+            "DISPLACED",
+            f"Home 8 reads the requested bit correctly on {probe['hits']} of {probe['trials']} free releases after a controlled preparation. Both meeting answers are hidden. The mean is bounded below by 77.37% including failures. Across the choice, three classical symbols with shared randomness suffice and two cannot exceed 75%.",
+        ),
         "two_bits": checked(
             "TWO_BITS",
             f"With equal contact counts, home 3 reads a bit chosen after transport correctly {bits['hits']} times in {bits['trials']} trials. The one-bit bound is 75%. With free shared randomness three symbols reproduce the raw probabilities and one bit suffices for all later passive reports.",

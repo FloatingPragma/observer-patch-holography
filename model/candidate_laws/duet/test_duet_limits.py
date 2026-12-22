@@ -647,6 +647,24 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_displaced():
+    from .openwave.radar import displaced, hold_return
+
+    r = displaced.verify()
+    assert (r["trials"], r["hits"], r["records"]) == (1024, 836, 314304)
+    assert (r["contacts"], r["timeouts"], r["questions"]) == (1021, 0, 18269)
+    assert r["tail"] == pytest.approx(2.44448290584e-7, abs=1e-15)
+    assert r["lower"] > r["initial"] > .765 and r["scrambled_max"] < .585
+    assert displaced.local_guess([(3, 4)]) == 1
+    assert displaced.local_guess([(17, 4)]) == displaced.local_guess([(3, 0)]) == 0
+    assert displaced.local_guess([(None, None)] * displaced.LIMIT) == 0
+    with pytest.raises(AssertionError):
+        displaced.local_guess([(None, None)])
+    h = hold_return.verify()
+    assert (h["tagged"], h["misses"], h["direct"]) == (508, 30, 357)
+    assert h["by_holds"][1] == [0, 83] and h["direct_misses"] == 12
+
+
 def test_radar_two_bits():
     from .openwave.radar import two_bits
 

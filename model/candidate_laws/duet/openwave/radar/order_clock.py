@@ -35,8 +35,9 @@ def generate(index):
     return release(setup.MATCH[mode], rng, lambda: 1, True)
 
 
-def release(word, rng, choose, follow):
-    sim = setup.opening(1, 4)
+def release(word, rng, choose, follow, *, sim=None, observe=None):
+    if sim is None:
+        sim = setup.opening(1, 4)
     rows = []
 
     def ask(op):
@@ -72,6 +73,8 @@ def release(word, rng, choose, follow):
     approved(event(sim, (0, 4), 0), "odd")
     approved(event(sim, (2, 3), 1), "odd")
     approved(event(sim, (3, 4), choose()), "strict")
+    if observe is not None:
+        observe(sim, rng, ask)
     total = 0.0
     while follow and abs(total) < math.log(BOUND):
         op = law.proposal(rng, sim)
@@ -137,10 +140,12 @@ def read(rows, arm):
     return read_word(rows, setup.MATCH[("long", "half")[arm]], 1, True)
 
 
-def read_word(rows, word, setting, follow):
+def read_word(rows, word, setting, follow, *, sim=None):
     # Check the preparation and each local register update independently
     # of the clock. No probability field is present in the archive.
-    sim = setup.opening(1, 4)
+    original = sim is None
+    if original:
+        sim = setup.opening(1, 4)
     plan = [event(sim, (0, 1 if a == "A" else 4), 1) for a in word]
     plan.extend(
         [
@@ -172,7 +177,9 @@ def read_word(rows, word, setting, follow):
         assert result == flight.OUT[outcome]
         assert len(extras) == (4 if result == "strict" else 2 * int(moved))
         if result == "strict":
-            assert start is None and np.all(sim.load == 1) and sim.reserve2[3] == 7
+            assert start is None
+            if original:
+                assert np.all(sim.load == 1) and sim.reserve2[3] == 7
             start = z + 1
     assert step == len(plan) and start
     if not follow:
