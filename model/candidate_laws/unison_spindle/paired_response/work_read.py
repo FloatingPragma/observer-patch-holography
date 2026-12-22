@@ -10,7 +10,7 @@ from statistics import NormalDist
 import numpy as np
 
 from ...unison_loom import balance
-from . import phase
+from . import phase, work_packets
 from .boundary import log_e
 from .read import delivery
 from .run import HANDS
@@ -148,7 +148,15 @@ def read(root):
             for hand in HANDS:
                 name = f"{tag}-{hand}-{arm}"
                 r = ledger[name]
-                incoming.append(delivery(root / "records" / name, r, level, seed))
+                incoming.append(
+                    delivery(
+                        root / "records" / name,
+                        r,
+                        level,
+                        seed,
+                        receive=work_packets.receive,
+                    )
+                )
                 identities.append((r["files"]["home.json"], r["files"]["pass.npz"]))
                 count += 1
             if identities[0] != identities[1]:

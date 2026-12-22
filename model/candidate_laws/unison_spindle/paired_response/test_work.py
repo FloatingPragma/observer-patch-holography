@@ -1,0 +1,90 @@
+"""Tests for noisy allocation, independently reversed and scored."""
+
+from itertools import product
+from math import exp, sqrt
+
+import numpy as np
+import pytest
+from scipy.integrate import quad
+from scipy.special import ndtr
+
+from ...chime import sphere
+from ...unison_loom import balance
+from ..electric_response.records import Panel
+from . import work, work_read, work_packets
+from .test_paired import deliveries
+
+
+def gaussian_rate(u, penalty=0.5):
+    """Integrate over the observed report, including both sides of saturation."""
+
+    def weighted(y):
+        return exp(-max(0, y + penalty) / 3 - (y - u) ** 2 / 6) / sqrt(6 * np.pi) / 2
+
+    return sum(
+        quad(weighted, a, b, epsabs=1e-14)[0]
+        for a, b in ((-np.inf, -penalty), (-penalty, np.inf))
+    )
+
+
+@pytest.mark.parametrize("u", [-8.0, -2.0, -0.5, 0.0, 0.5, 2.0, 8.0])
+def test_local_balance_and_derivative(u):
+    rate = gaussian_rate(u)
+    active = exp(-u / 3) * ndtr((u - 0.5) / sqrt(3)) / 2
+    assert rate == pytest.approx(active + ndtr((-u - 0.5) / sqrt(3)) / 2, abs=1.0e-12)
+    assert rate == pytest.approx(exp(-u / 3) * gaussian_rate(-u), abs=1e-12)
+    step = 1e-4
+    derivative = (gaussian_rate(u + step) - gaussian_rate(u - step)) / (2 * step)
+    assert -derivative == pytest.approx(active / 3, abs=1.0e-10)
+    if u:
+        assert abs(gaussian_rate(u, 0) - exp(-u / 3) * gaussian_rate(-u, 0)) > 1.0e-4
+
+
+def test_local_relabelling_and_order():
+    # A cycle with a spare load, walks in both directions and strict repairs.
+    pairs = [(0, 1), (2, 3), (1, 2), (0, 3)]
+    peers = [[1, 3], [0, 2], [3, 1], [2, 0]]
+    layers = [sphere._layers(pairs, peers, reverse=x) for x in (False, True)]
+    rng = np.random.default_rng(763)
+    for start in product(range(3), repeat=4):
+        lo, hi = rng.normal(size=(2, 4)) * 3
+        runs = []
+        for i, implementation in enumerate((work.advance, work.replay)):
+            loads = np.asarray(start, dtype=np.uint8)
+            check = loads.copy()
+            coins = implementation(check, layers, lo, hi)
+            words = sphere._pass(loads, layers[1 - i], coins)
+            np.testing.assert_array_equal(loads, check)
+            runs.append(words)
+        np.testing.assert_array_equal(*runs)
+    # Reverse endpoint names. The oriented mean changes sign as well as Z.
+    for a, b in ((0, 1), (1, 2), (1, 0), (2, 1)):
+        layer = [[np.array([[0], [0], [1], [0], [0]])]] * 2
+        for sign in (-1, 1):
+            o = np.array([0.7])
+            z = np.array([sign * 2.0])
+            coin = work.advance(np.array([a, b]), layer, o + z, o - z)
+            reverse = work.advance(np.array([b, a]), layer, -o - z, -o + z)
+            assert coin[0] + reverse[0] == 1
+
+
+def test_work_packets_and_matched_prediction():
+    quiet, positive, negative = (
+        work.WorkPanel(*deliveries(arm, work_packets.delivered)) for arm in work.PULSES
+    )
+    for p, direction in ((positive, 1), (negative, -1)):
+        assert work_read.pulse(quiet, p, direction)["contacts"] == 120
+    with pytest.raises(ValueError, match="incompatible contact records"):
+        Panel(quiet.info, quiet.tape, quiet.signs)
+    # A projected unit for each transfer recovers the source noiselessly.
+    p = quiet
+    *_, B = balance.observations(p.info, p.tape, p.signs)
+    g = p.flux * p.odd
+    force = np.linspace(-2.0, 2.0, p.flux.size).reshape(p.flux.shape)
+    close = np.cumsum(p.flux - force, axis=0)
+    stats = work_read.source(g, close, force, B)
+    assert stats["signal"] == pytest.approx(np.sum(g**2))
+    t = len(close)
+    diff = np.eye(t) - np.eye(t, k=-1)
+    exact = 3 * np.sum((diff.T @ g) ** 2) + 39 / 25 * np.trace((g @ B) @ (g @ B).T)
+    assert stats["noise"] == pytest.approx(exact)

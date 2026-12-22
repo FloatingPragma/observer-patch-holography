@@ -13,7 +13,7 @@ from ...unison import versions
 from ...unison_loom import law as loom
 from .. import law, trial_booking
 from ..electric_response.apparatus import Experiment
-from . import work
+from . import work, work_packets
 from .apparatus import Pair, Challenge
 
 PIN = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
@@ -126,7 +126,8 @@ def trial(root, collider, level, seed, hand, arm):
     )
     np.savez_compressed(path / "pass.npz", **tape)
     np.savez_compressed(path / "versions.npz", **book)
-    receipts = loom.receive(path)[3]
+    receive = work_packets.receive if arm in work.PULSES else loom.receive
+    receipts = receive(path)[3]
     files = {
         p: sha256((path / p).read_bytes()).hexdigest() for p in trial_booking.FILES
     }
@@ -163,7 +164,12 @@ def run(root, collider, workers, scope="quiet"):
     (root / "manifest.json").write_bytes(
         (json.dumps(manifest, indent=2) + "\n").encode()
     )
-    subprocess.run(["node", law.HERE / "delivery.mjs", collider, root], check=True)
+    audit = (
+        Path(__file__).with_name("work_delivery.mjs")
+        if scope == "work"
+        else law.HERE / "delivery.mjs"
+    )
+    subprocess.run(["node", audit, collider, root], check=True)
 
 
 if __name__ == "__main__":

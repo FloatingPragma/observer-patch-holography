@@ -124,11 +124,16 @@ def test_fresh_regional_controls():
                 assert sum(r[mark]["log_ratio"] for r in rows) > np.log(1000)
 
 
-def deliveries(arm):
+def deliveries(arm, receive=None):
     log, tape, book = run.settle(1, 231001, "spindle", arm)
     versions.audit(log, tape, book)
     first, second = [
-        observer.delivered(log, tape, book, who, corner_bundle=True) for who in (0, 79)
+        (
+            observer.delivered(log, tape, book, who, corner_bundle=True)
+            if receive is None
+            else receive(log, tape, book, who)
+        )
+        for who in (0, 79)
     ]
     assert first[3]["active_sha256"] == second[3]["active_sha256"]
     return first[:3]

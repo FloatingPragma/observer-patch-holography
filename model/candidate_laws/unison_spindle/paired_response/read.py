@@ -96,13 +96,13 @@ def controls():
     return answer
 
 
-def delivery(folder, row, level, seed):
+def delivery(folder, row, level, seed, *, receive=loom.receive):
     sizes = {
         f: sha256((folder / f).read_bytes()).hexdigest() for f in trial_booking.FILES
     }
     if sizes != row["files"]:
         raise ValueError("Record hash mismatch")
-    info, tape, signs, receipts = loom.receive(folder)
+    info, tape, signs, receipts = receive(folder)
     if (
         receipts != row["receipts"]
         or info["level"] != level
