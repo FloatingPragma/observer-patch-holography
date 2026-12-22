@@ -1,0 +1,223 @@
+{
+  "lead": "The mass-blind native screen and the independent scale are separate tests. A supplied charged family also permits an electron-free calibration and two held mass readings.",
+  "native": "None of the four returned sphere preparations passed the signed-charge and weak-partner screen. On a supplied common ruler and neutral-current Z field, their energies are tens to hundreds of GeV. The clock transfer and neutral-current vertex are specified apparatus.",
+  "Z_rows": [
+    [
+      "1",
+      "149.639",
+      "149.411–149.867"
+    ],
+    [
+      "2",
+      "88.737",
+      "88.575–88.900"
+    ],
+    [
+      "4",
+      "62.200",
+      "62.053–62.347"
+    ],
+    [
+      "10",
+      "92.387",
+      "92.209–92.565"
+    ]
+  ],
+  "Z_literal_one_port_GeV": [
+    2.33811023983965,
+    2.3368422854730384,
+    2.3393781668340767
+  ],
+  "calibration": "One level-12 middle-role recoil sets the muon unit for all rows and both held roles. The directed daughter graph is determined before energy conversion. Charge, spatial spin, coherent address return and the neutral-pair interaction are supplied. The 12% daughter threshold gives the light role a finite experimental meaning.",
+  "cyclic_rows": [
+    [
+      "Level 12, fixed addresses",
+      "0.50796 / 0.50805",
+      "105.65838 / 105.65838",
+      "1776.10254 / 1776.09844"
+    ],
+    [
+      "Level 13, fixed addresses",
+      "0.50472 / 0.50467",
+      "105.72187 / 105.72156",
+      "1776.03815 / 1776.03143"
+    ],
+    [
+      "Independent proper rotations",
+      "0.51078 / 0.51086",
+      "105.60776 / 105.60750",
+      "1776.14835 / 1776.14440"
+    ]
+  ],
+  "controls": "Direct service gives the same resting line on the three tags and no distinct daughter roles. The light line depends on the sphere address sampling. Persistently recording the intermediate address changes the experiment. The lowest role has measurable subthreshold emissions.",
+  "measured_benchmark_MeV_c2": {
+    "stable": [
+      0.51099895069,
+      1.6e-10
+    ],
+    "upper": [
+      1776.93,
+      0.09
+    ]
+  },
+  "physical_holdout_source": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "held_comparisons": [
+    {
+      "source": "L12",
+      "labs": [
+        {
+          "stable": {
+            "MeV_c2": 0.50796078041,
+            "counting_only": [
+              0.50736618808,
+              0.50855538265
+            ],
+            "difference_MeV_c2": -0.0030381702799999744,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          },
+          "upper": {
+            "MeV_c2": 1776.10253898159,
+            "counting_only": [
+              1776.07438217712,
+              1776.1306964413
+            ],
+            "difference_MeV_c2": -0.8274610184100766,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        },
+        {
+          "stable": {
+            "MeV_c2": 0.50805409248,
+            "counting_only": [
+              0.50745950058,
+              0.50864869428
+            ],
+            "difference_MeV_c2": -0.002944858210000012,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          },
+          "upper": {
+            "MeV_c2": 1776.09843830886,
+            "counting_only": [
+              1776.07028159201,
+              1776.12659567027
+            ],
+            "difference_MeV_c2": -0.8315616911399957,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        }
+      ]
+    },
+    {
+      "source": "L13",
+      "labs": [
+        {
+          "stable": {
+            "MeV_c2": 0.50472415495,
+            "counting_only": [
+              0.50412959029,
+              0.50531872952
+            ],
+            "difference_MeV_c2": -0.006274795740000005,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          },
+          "upper": {
+            "MeV_c2": 1776.03814636561,
+            "counting_only": [
+              1776.00999087682,
+              1776.06630252029
+            ],
+            "difference_MeV_c2": -0.8918536343901451,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        },
+        {
+          "stable": {
+            "MeV_c2": 0.50467091371,
+            "counting_only": [
+              0.50407635088,
+              0.50526548644
+            ],
+            "difference_MeV_c2": -0.006328036980000062,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          },
+          "upper": {
+            "MeV_c2": 1776.03143272828,
+            "counting_only": [
+              1776.00327737926,
+              1776.05958872181
+            ],
+            "difference_MeV_c2": -0.8985672717201396,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        }
+      ]
+    },
+    {
+      "source": "independent_charts",
+      "labs": [
+        {
+          "stable": {
+            "MeV_c2": 0.51077831453,
+            "counting_only": [
+              0.51018369697,
+              0.51137294047
+            ],
+            "difference_MeV_c2": -0.00022063616000000952,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": true
+          },
+          "upper": {
+            "MeV_c2": 1776.14834673378,
+            "counting_only": [
+              1776.12018903354,
+              1776.17650507861
+            ],
+            "difference_MeV_c2": -0.7816532662200188,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        },
+        {
+          "stable": {
+            "MeV_c2": 0.51085624296,
+            "counting_only": [
+              0.51026162751,
+              0.51145086831
+            ],
+            "difference_MeV_c2": -0.00014270773000002457,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": true
+          },
+          "upper": {
+            "MeV_c2": 1776.14439871505,
+            "counting_only": [
+              1776.11624109779,
+              1776.17255697689
+            ],
+            "difference_MeV_c2": -0.7856012849499621,
+            "compatible_with_reference_within_one_reported_standard_uncertainty": false
+          }
+        }
+      ]
+    }
+  ],
+  "daughter_edges": {
+    "smallest_selected": 0.4100503921508789,
+    "largest_excluded": 0.04305076599121094,
+    "per_mean_bound": 0.00261212039,
+    "low_role_offdiagonal_pair_range": [
+      0.045169830322265625,
+      0.045647621154785156
+    ]
+  },
+  "raw_identity_ports_and_counted_panels": [
+    [
+      1,
+      2,
+      4,
+      10
+    ],
+    16
+  ],
+  "direct_roles": [
+    null,
+    null
+  ]
+}

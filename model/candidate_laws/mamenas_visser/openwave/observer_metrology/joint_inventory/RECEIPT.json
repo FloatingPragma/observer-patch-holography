@@ -1,0 +1,143 @@
+{
+  "spin_component_error": 2.8898357e-05,
+  "spin_labs": {
+    "419117": [
+      {
+        "all_angle_radians": [
+          0.8803751223,
+          0.8804972322
+        ],
+        "min_neighbour_cross_lower": 0.2658631427,
+        "all_one_end_trace_colour_fidelities": [
+          0.5743293767,
+          0.5744245143
+        ],
+        "edge_01_z_read_from_plus_z": 0.6560039497
+      },
+      {
+        "all_angle_radians": [
+          0.3361586534,
+          0.3364350834
+        ],
+        "min_neighbour_cross_lower": 0.0921440311,
+        "all_one_end_trace_colour_fidelities": [
+          0.9266469242,
+          0.9267640089
+        ],
+        "edge_01_z_read_from_plus_z": 0.98690326
+      }
+    ],
+    "419137": [
+      {
+        "all_angle_radians": [
+          0.8803756988,
+          0.8805002162
+        ],
+        "min_neighbour_cross_lower": 0.2658632926,
+        "all_one_end_trace_colour_fidelities": [
+          0.5743270518,
+          0.5744240651
+        ],
+        "edge_01_z_read_from_plus_z": 0.6560034871
+      },
+      {
+        "all_angle_radians": [
+          0.3361587515,
+          0.3364318016
+        ],
+        "min_neighbour_cross_lower": 0.0921443015,
+        "all_one_end_trace_colour_fidelities": [
+          0.9266483147,
+          0.9267639674
+        ],
+        "edge_01_z_read_from_plus_z": 0.986902816
+      }
+    ]
+  },
+  "moving_tag_99pct": {
+    "retained": [
+      0.4999992121,
+      0.5000007611
+    ],
+    "separate_delivery": [
+      0,
+      5.294e-07
+    ]
+  },
+  "cell_orbits_inventory_size": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      2,
+      66
+    ],
+    [
+      3,
+      220
+    ],
+    [
+      4,
+      495
+    ],
+    [
+      5,
+      792
+    ],
+    [
+      6,
+      924
+    ],
+    [
+      7,
+      792
+    ],
+    [
+      8,
+      495
+    ],
+    [
+      9,
+      220
+    ],
+    [
+      10,
+      66
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      1
+    ]
+  ],
+  "boards": {
+    "1": {
+      "ports": 12,
+      "distinct_inventory_readings": 13,
+      "ordinary_only_address_dimension": "2^12"
+    },
+    "20": {
+      "ports": 240,
+      "distinct_inventory_readings": 241,
+      "ordinary_only_address_dimension": "2^240"
+    },
+    "80": {
+      "ports": 960,
+      "distinct_inventory_readings": 961,
+      "ordinary_only_address_dimension": "2^960"
+    },
+    "320": {
+      "ports": 3840,
+      "distinct_inventory_readings": 3841,
+      "ordinary_only_address_dimension": "2^3840"
+    }
+  }
+}

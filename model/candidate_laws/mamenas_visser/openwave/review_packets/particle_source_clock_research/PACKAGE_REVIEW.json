@@ -1,0 +1,220 @@
+{
+  "schema": "oph.mv.particle_source_clock_package_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "assembly_or_headline_author": false,
+    "component_reviewer": true,
+    "provided_prior_design_feedback": true,
+    "independence": "Independent final assembly/custody/extraction/adversarial audit; all prior component involvement disclosed; no independent design origin or physical acquisition claimed."
+  },
+  "audit_completed": true,
+  "payload_manifest_sha256": "677cb247af198e96adcb50ba9087409e54565428e2dc48fe44bd5be64a0bb5ba",
+  "payload_file_count": 89,
+  "binding_excludes": [
+    "MANIFEST.sha256",
+    "PACKAGE_REVIEW.md",
+    "PACKAGE_REVIEW.json"
+  ],
+  "source_hashes": {
+    "ASSEMBLY_CHANGES.md": "f087f61501892ff7d228a8cc5942a89deb32ae4d23d023e923fa3333c8ba27ec",
+    "BOUND_COMPONENTS.json": "77d944f78ad007ff6b42e57d8840c2416a84da6ae03e624a895a5bd19a59b405",
+    "CHECKLIST.md": "f4df6e2323f4a0e27234d2b98b2c12178b9e73729b5013057830018cd3bd89ac",
+    "ENVIRONMENT.json": "1ccedb3d53fb252d531138994dfe0ca5d3b67e95997dac0673a9ef279489d977",
+    "METHOD_NOTE.md": "93c42ca37407a6a5f59718faf1d639d9a653c07f850640a5fc75ea319ae74e98",
+    "README.md": "de556fcc60f690068dcdba5127b0e76ca0a683e0b2209ca5b5eb70706cd5bac3",
+    "SOURCE_MAP.json": "fa2aefacf58c7180fdad1c13ff6c5337c2d8649ebb43208b459d4739dfa4a3bc",
+    "STATUS.json": "df834fac3c1f2963cbea08236bdf9e289b4010f9c546adbd1164cc89bbc29285",
+    "THEOREM_CHAIN.md": "4c44d315b5ed4656e2923fcbabb206ed0b2e4688ff302441eee1d93252438b6a",
+    "UPSTREAM.json": "40486fe53a9fb91592c8b52c73f18ecc4aea3da1426d47cc43839e1be4170d9e",
+    "VALIDATION.json": "ddbd1eb5d2151c4db8d988ce21ea445e58264d5e4736f775029ecea11d0216e5",
+    "dependencies/Lean/Dynamics/StoneConverse.lean": "12894f7096df29168643cc6afb87aaafc1f2ccdee968e9de5738f09ab2305849",
+    "dependencies/Lean/Geometry/InternalClockRestFrequency.lean": "360bc5881d10d6a8974a068ba75248a889069dbed3a3b3900178b42397909ef6",
+    "dependencies/Lean/Geometry/MassShellKinematics.lean": "fc5014a35da01b0ae3a9ac64c43e9669ff7716471aa622d6df3b32944b2919cd",
+    "dependencies/Lean/Time/ClockReadout.lean": "bbe0b9d99047a4de4e2bbc5cf01ec026bfa26e6fb63212702a5be8080053266d",
+    "dependencies/Lean/Time/ObserverHistory.lean": "b475c006acb7c88a850f549cbe7c49adb6884e152ba6eb0fe19f9936d0f32374",
+    "dependencies/docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "dependencies/model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "dependencies/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/REVIEW.json": "af05fce6ccc0513c334c6200726d9214c5b75a59aba163fcddaa3daaf8ebdab6",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py": "6eaa680d8da4420dde2af0624bfa5965868fb5f0548d06e43a9b5d7f162b7734",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/attachment.py": "e1bfba032ff0a64465d3f4ef3e158b3da688c27bd236397496cefa7ae605eafe",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/PROTOCOL.md": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/__main__.py": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/__main__.py": "821c8ac36634c98aceaf10e1b6d0b206b845b97e74decf92ae31f0dfc13b42b1",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/__main__.py": "a6a80fb7a2875028432de42f2bd8d50da1a644bfcca75f1ad022a1151510c864",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/source.py": "06d80763bbc78ea8326ac70f41a0dcf5ee57698307b48beac63a596b23e514bf",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/results.json": "7df341096d660160ef3946b7f68c27551938226e30c5d21da4126c265a541e60",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/DESIGN.md": "03386c0f2a64cc49387481029f3726ca739f80763db3c732b974438de5cd3350",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/__main__.py": "17d2c61140e5bff0fb0b09f44cc195b1eac387ae2dd1d99173b990ad80960245",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py": "4411778dd58cdba3d40bdbd6ad38e92e9b9e09357a6aa11b6c648bfac67256a4",
+    "dependencies/model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "dependencies/model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "dependencies/model/experiments/mamenas_visser_formation/reference.py": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+    "evidence/row_08/matched_clock_wire/MatchedWire.lean": "e15b088480984fd6e430462e6ee3f4bb8256c32026e12050a4cfd93f4a1b769c",
+    "evidence/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "evidence/row_08/matched_clock_wire/README.md": "a2864f6af44ca0b90df606a47f058ea0342a32edc71009a6ed757dcd7e066e39",
+    "evidence/row_08/matched_clock_wire/REVIEW.json": "7dd0c88e05e948005459ea8fa0260bfd72bbcc956d81d4a6149edf703b3d8db0",
+    "evidence/row_08/matched_clock_wire/REVIEW.md": "56e95a14f46e3f68f196827102208b0d278461823a9d9d8cd4fdea1e0ac33956",
+    "evidence/row_08/matched_clock_wire/__init__.py": "b47004c393bdaa2197da4b0de99fc001005dfc29b5f0fc41cf4af894d2792d19",
+    "evidence/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "evidence/row_08/matched_clock_wire/results.json": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe",
+    "evidence/row_08/matched_clock_wire/test_wire.py": "5c57a50df194aa9d8cdccd1943cfc61f6ce5bc3e3180d0f7a415b6ce4c1bbb77",
+    "evidence/row_08/observer_time/DESIGN.md": "8abff34414023d7bd1bc1f8d8210e8185d579dfc5691d523bb45ad32b32ca46d",
+    "evidence/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "evidence/row_08/observer_time/PROOF.md": "1605fed06c893533b7e762c60c54811b5e1e6c390384d3fbc7a41b521baf634f",
+    "evidence/row_08/observer_time/README.md": "1bf3e513529abbe85f951af5171273dac5294d0446d37dc55e708257b9b8695e",
+    "evidence/row_08/observer_time/REVIEW.json": "03535ce4d119aa0776fe6905aa35b8f009351f8abbade60c2b53fe42ad5f46a2",
+    "evidence/row_08/observer_time/REVIEW.md": "790a6545b4af7059ec1e25567d30d8c128898457b71b6a08e1f53830f2b15633",
+    "evidence/row_08/observer_time/__init__.py": "44861b46637cc10ebd433773713b58dca4f2d5d5283365fb2cf6cd7146ddfd49",
+    "evidence/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "evidence/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "evidence/row_08/observer_time/test_time.py": "8a6284f79b353b177aaabbccc4e594d70b6a68d18c6cca3ca32930c6fed34e34",
+    "evidence/row_08/recipient_chronometry/ClockContext.lean": "218b03c787b028f7811631026873502dd7a740fc054572ba140744f4f88b00fe",
+    "evidence/row_08/recipient_chronometry/PROTOCOL.md": "eac10f4666d2944358b9d84bfaf2ee38251610334528f82228afddddc763e092",
+    "evidence/row_08/recipient_chronometry/README.md": "cb7d177d98ff53e3c2b02ae990bd572f1f5d69f72a54bcec23dcf19e862b2a0f",
+    "evidence/row_08/recipient_chronometry/REVIEW.json": "a644912c0de461f0a6266fca1497e5a946cd3740152126711f1e16ac54b9516f",
+    "evidence/row_08/recipient_chronometry/REVIEW.md": "ee3eed38b4034b8238333ac50573581a4f9979723674d61d6a2bd3e88bccee50",
+    "evidence/row_08/recipient_chronometry/__init__.py": "2d2b7c2a9ff7659c3c36b81dce5d19803727eba052277c47d8ef64a64bde4b61",
+    "evidence/row_08/recipient_chronometry/__main__.py": "0f30fb629b982a56d3c90b3dc4bd3f06ab2883a341abc21086d9fa5e55c084e5",
+    "evidence/row_08/recipient_chronometry/results.json": "d003792f75bd996efeccfc3497627b575a071da45b5ef40da7c46590d1c5396a",
+    "evidence/row_08/recipient_chronometry/test_context.py": "8a954fea94542af301d81ef25572d72f2658d7b670501caebb2edcde39737735",
+    "evidence/row_09/positive_branch/DESIGN.md": "03386c0f2a64cc49387481029f3726ca739f80763db3c732b974438de5cd3350",
+    "evidence/row_09/positive_branch/README.md": "da2ddf5feebe2876865b18847a216bf81e7f514f7ec56f374d99387ecffb086a",
+    "evidence/row_09/positive_branch/REVIEW.json": "f4fcc4fc84fd80f748e81df6301673d6209d189f84b1b287d3647078fbdbb021",
+    "evidence/row_09/positive_branch/REVIEW.md": "d17a6041b857091dedfd1fef92ca47839f6b555cd2f0e78034d39598a9e6e466",
+    "evidence/row_09/positive_branch/SourceBranch.lean": "95808678c32c3f19f5e9e59a0f232ced8f1d4daf95ca4719afadb51dc500c485",
+    "evidence/row_09/positive_branch/__init__.py": "45125a75ac2b7e44a2c51cb1201dd89874debc717220ea1449b156106324e4d2",
+    "evidence/row_09/positive_branch/__main__.py": "17d2c61140e5bff0fb0b09f44cc195b1eac387ae2dd1d99173b990ad80960245",
+    "evidence/row_09/positive_branch/results.json": "63940277bae5b29fb1a3e7a5b72446a2c425976af0c7467cb69e1bea9e1a6ff5",
+    "evidence/row_09/positive_branch/test_branch.py": "ce86c3daea7179f56a56357bba94d960a3e043c4ef8a60b167aedfc2cc63967e",
+    "headline.py": "b12ce904c46d75c8b452d6488dc44ad85cba3a9b5394b517190e3a8d8cb9704e",
+    "test_headline.py": "bdf6002f33d4e79995105160b912efa6eed1f17d7bfc550a99553ae534bce3d6",
+    "verify_manifest.py": "89c7031bfce659e25c9626ca64c02be9a7153bfa68d64a45b6c2fe57db132384"
+  },
+  "review_markdown_sha256": "24a224400428447230e24927406c1b1bd9f59133238e41c11ef4f7d7da23297f",
+  "assembly_verdict": "PASS",
+  "filing_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "platform_award_claimed": false,
+  "row_verdicts": {
+    "OW-08": {
+      "literal_primary_scientific_verdict": "PASS on specified finite-Coulomb-source retained observer construction",
+      "local_assessment": "Demonstrated",
+      "broader_SM_CPT_photon_claim": false,
+      "filing_verdict": "HOLD",
+      "actual_filing_obligations": [
+        "Exact tested candidate/source/preparation/instrument is local and unpublished; no public immutable eligible nominated pin.",
+        "Public retrieval/release gates cannot be completed under current no-push/no-PR instructions."
+      ]
+    },
+    "OW-09": {
+      "scientific_verdict": "Partial",
+      "native_finite_Coulomb_neutrality": "Established for calibrated q0P0+q1P1 families",
+      "filing_verdict": "HOLD",
+      "actual_scientific_obligations": [
+        "Physical electromagnetic-current family assignment beyond native finite dictionary remains conditional.",
+        "Same-packet future-causal physical energy/translation and mass implication remains unproved.",
+        "An independently identified light reference in the same units remains unestablished."
+      ],
+      "architecture_obligation": "Declared guide target-aware ancestry remains a separate filing question."
+    }
+  },
+  "checks": {
+    "unique_complete_manifest": true,
+    "manifest_digests": true,
+    "source_map_originals_and_dependency_snapshots": true,
+    "bound_component_reviews": 4,
+    "packet_theorem_relative_links": true,
+    "isolated_standard_library_replay_exit": 0,
+    "isolated_require_full_exit": 1,
+    "focused_reader_tests_passed": 4,
+    "final_unmodified_extracted_replay_exit": 0
+  },
+  "recount": {
+    "source_clock_banks": 2380,
+    "actual_source_branch_banks": 226,
+    "recipient_context_banks": 960,
+    "matched_wire_banks": 38,
+    "process_probability_residual_max": 5.246e-13,
+    "qualified_charged_collection_draws": 4973097,
+    "recipient_clock_order_gap_lower_min": 0.03540039085790346,
+    "actual_axial_positive_frequency_union": [
+      0.8795828771086979,
+      0.8811936158672391
+    ]
+  },
+  "mutation_tests": [
+    {
+      "mutation": "Unrebound result corruption",
+      "exit": 1,
+      "gate": "Manifest mismatch"
+    },
+    {
+      "mutation": "Rebound balanced negative process probability",
+      "exit": 1,
+      "gate": "Invalid probability"
+    },
+    {
+      "mutation": "Rebound wrong-sector counts preserving process yes count",
+      "exit": 1,
+      "gate": "Process forecast failed"
+    },
+    {
+      "mutation": "Rebound balanced negative wire count",
+      "exit": 1,
+      "gate": "Invalid wire count"
+    },
+    {
+      "mutation": "Rebound remote energy label",
+      "exit": 1,
+      "gate": "Record mismatch"
+    },
+    {
+      "mutation": "Rebound actual-source quadrature",
+      "exit": 1,
+      "gate": "Record mismatch"
+    },
+    {
+      "mutation": "Denominator-preserving recipient conditional-outcome change",
+      "gate": "Record mismatch",
+      "method": "Direct isolated reader-function mutation"
+    }
+  ],
+  "findings": [
+    {
+      "id": "P1",
+      "status": "Verified resolved",
+      "issue": "Incomplete complement-probability/count guards",
+      "resolution": "All three process probabilities and frequency gates, finite/nonnegative probabilities, and wire count-domain guards independently exercised."
+    },
+    {
+      "id": "P2",
+      "status": "Verified resolved",
+      "issue": "Stale generic radiation-interface checksheet wording",
+      "resolution": "Final version distinguishes finite OW08 closure and remaining OW09/current/mass/follow-up scopes."
+    }
+  ],
+  "unresolved_local_assembly_findings": [],
+  "A6_scoped_findings": {
+    "retained_source_primitive": "PASS: SPEC mandatory sharpSWAP and L\u00fcders postcomparison delivery; readout follows actual AB stock.",
+    "matched_clock_collection": "PASS on recorded independent wholeM3-wire ancestry and geometry-defined matched endpoint; no universal apparatus-implies-Partial rule."
+  },
+  "release_authorization": "No PR/push/publication authorized or requested.",
+  "upstream_actions": []
+}

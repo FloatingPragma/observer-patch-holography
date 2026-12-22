@@ -1,0 +1,4186 @@
+{
+  "comparisons": {
+    "L0.deep.native.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            102,
+            41
+          ],
+          [
+            39,
+            58
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0980530186315,
+        "same_port_covariance": 0.0749479166667,
+        "distinct_port_counts": [
+          [
+            432,
+            283
+          ],
+          [
+            273,
+            212
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00231349206349
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            50,
+            34
+          ],
+          [
+            31,
+            125
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.118017948763,
+        "same_port_covariance": 0.0902083333333,
+        "distinct_port_counts": [
+          [
+            132,
+            288
+          ],
+          [
+            273,
+            507
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00173214285714
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            40,
+            32
+          ],
+          [
+            38,
+            130
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0904895126773,
+        "same_port_covariance": 0.0691666666667,
+        "distinct_port_counts": [
+          [
+            114,
+            246
+          ],
+          [
+            276,
+            564
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00395535714286
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            59,
+            21
+          ],
+          [
+            31,
+            129
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.158084088412,
+        "same_port_covariance": 0.120833333333,
+        "distinct_port_counts": [
+          [
+            156,
+            244
+          ],
+          [
+            294,
+            506
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00790079365079
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            57,
+            42
+          ],
+          [
+            26,
+            115
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.124082381465,
+        "same_port_covariance": 0.09484375,
+        "distinct_port_counts": [
+          [
+            160,
+            335
+          ],
+          [
+            255,
+            450
+          ]
+        ],
+        "distinct_conditional_covariance": -0.0102222222222
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            60,
+            21
+          ],
+          [
+            37,
+            122
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.148612671046,
+        "same_port_covariance": 0.11359375,
+        "distinct_port_counts": [
+          [
+            165,
+            240
+          ],
+          [
+            320,
+            475
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00223214285714
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            43,
+            34
+          ],
+          [
+            32,
+            131
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.103231635321,
+        "same_port_covariance": 0.07890625,
+        "distinct_port_counts": [
+          [
+            129,
+            256
+          ],
+          [
+            246,
+            569
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00710912698413
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            60,
+            34
+          ],
+          [
+            31,
+            115
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.132781548974,
+        "same_port_covariance": 0.101493055556,
+        "distinct_port_counts": [
+          [
+            184,
+            286
+          ],
+          [
+            271,
+            459
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00471031746032
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            51,
+            28
+          ],
+          [
+            38,
+            123
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.118313220767,
+        "same_port_covariance": 0.0904340277778,
+        "distinct_port_counts": [
+          [
+            136,
+            259
+          ],
+          [
+            309,
+            496
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00116170634921
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            81,
+            28
+          ],
+          [
+            34,
+            97
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.156834860702,
+        "same_port_covariance": 0.119878472222,
+        "distinct_port_counts": [
+          [
+            251,
+            294
+          ],
+          [
+            324,
+            331
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00609821428571
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            79,
+            37
+          ],
+          [
+            29,
+            95
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.146091502395,
+        "same_port_covariance": 0.111666666667,
+        "distinct_port_counts": [
+          [
+            256,
+            324
+          ],
+          [
+            284,
+            336
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000761904761905
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            66,
+            26
+          ],
+          [
+            35,
+            113
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.148726237202,
+        "same_port_covariance": 0.113680555556,
+        "distinct_port_counts": [
+          [
+            196,
+            264
+          ],
+          [
+            309,
+            431
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000775793650794
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            56,
+            26
+          ],
+          [
+            36,
+            122
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.133917210528,
+        "same_port_covariance": 0.102361111111,
+        "distinct_port_counts": [
+          [
+            157,
+            253
+          ],
+          [
+            303,
+            487
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00350694444444
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            61,
+            27
+          ],
+          [
+            29,
+            123
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.15263291295,
+        "same_port_covariance": 0.116666666667,
+        "distinct_port_counts": [
+          [
+            171,
+            269
+          ],
+          [
+            279,
+            481
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0118492063492
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            50,
+            32
+          ],
+          [
+            31,
+            127
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.1216974922,
+        "same_port_covariance": 0.0930208333333,
+        "distinct_port_counts": [
+          [
+            144,
+            266
+          ],
+          [
+            261,
+            529
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00141567460317
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            57,
+            38
+          ],
+          [
+            28,
+            117
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.12730766028,
+        "same_port_covariance": 0.0973090277778,
+        "distinct_port_counts": [
+          [
+            174,
+            301
+          ],
+          [
+            251,
+            474
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00440277777778
+      }
+    ],
+    "L0.deep.pinch.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ],
+    "L0.deep.blank.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ],
+    "L2.deep.native.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            1803,
+            519
+          ],
+          [
+            532,
+            986
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.133231732312,
+        "same_port_covariance": 0.101837158203,
+        "distinct_port_counts": [
+          [
+            7294,
+            4316
+          ],
+          [
+            4381,
+            3209
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00150505365609
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            917,
+            543
+          ],
+          [
+            523,
+            1857
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.125888083337,
+        "same_port_covariance": 0.0962239583333,
+        "distinct_port_counts": [
+          [
+            2762,
+            4538
+          ],
+          [
+            4438,
+            7462
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000313214336605
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            789,
+            454
+          ],
+          [
+            479,
+            2118
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.128971759352,
+        "same_port_covariance": 0.098581000434,
+        "distinct_port_counts": [
+          [
+            2018,
+            4197
+          ],
+          [
+            4322,
+            8663
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000321729493139
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            884,
+            509
+          ],
+          [
+            483,
+            1964
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.132227292901,
+        "same_port_covariance": 0.101069403754,
+        "distinct_port_counts": [
+          [
+            2493,
+            4472
+          ],
+          [
+            4342,
+            7893
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00193756363426
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            1001,
+            518
+          ],
+          [
+            534,
+            1787
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.13416554777,
+        "same_port_covariance": 0.102550930447,
+        "distinct_port_counts": [
+          [
+            2991,
+            4604
+          ],
+          [
+            4684,
+            6921
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00148163340819
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            924,
+            537
+          ],
+          [
+            491,
+            1888
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.131385838668,
+        "same_port_covariance": 0.100426228841,
+        "distinct_port_counts": [
+          [
+            2644,
+            4661
+          ],
+          [
+            4431,
+            7464
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000919605921084
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            776,
+            468
+          ],
+          [
+            525,
+            2071
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.120787898274,
+        "same_port_covariance": 0.0923255750868,
+        "distinct_port_counts": [
+          [
+            2138,
+            4082
+          ],
+          [
+            4367,
+            8613
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00165857891609
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            895,
+            543
+          ],
+          [
+            516,
+            1886
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.124903429279,
+        "same_port_covariance": 0.0954713270399,
+        "distinct_port_counts": [
+          [
+            2677,
+            4513
+          ],
+          [
+            4378,
+            7632
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00228550734894
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            1023,
+            525
+          ],
+          [
+            535,
+            1757
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.134552471211,
+        "same_port_covariance": 0.102846679687,
+        "distinct_port_counts": [
+          [
+            3047,
+            4693
+          ],
+          [
+            4743,
+            6717
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000341876135318
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            1228,
+            575
+          ],
+          [
+            526,
+            1511
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.137792833031,
+        "same_port_covariance": 0.105323486328,
+        "distinct_port_counts": [
+          [
+            4057,
+            4958
+          ],
+          [
+            4713,
+            5472
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000951739541817
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            1167,
+            553
+          ],
+          [
+            589,
+            1531
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.129621570698,
+        "same_port_covariance": 0.0990776909722,
+        "distinct_port_counts": [
+          [
+            3939,
+            4661
+          ],
+          [
+            4841,
+            5759
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00104161439031
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            1014,
+            566
+          ],
+          [
+            539,
+            1721
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.127763699373,
+        "same_port_covariance": 0.0976576063368,
+        "distinct_port_counts": [
+          [
+            3259,
+            4641
+          ],
+          [
+            4506,
+            6794
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00183620820266
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            865,
+            504
+          ],
+          [
+            542,
+            1929
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.123806362473,
+        "same_port_covariance": 0.0946327718099,
+        "distinct_port_counts": [
+          [
+            2493,
+            4352
+          ],
+          [
+            4542,
+            7813
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00129749233538
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            802,
+            533
+          ],
+          [
+            484,
+            2021
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.120918676799,
+        "same_port_covariance": 0.0924255371094,
+        "distinct_port_counts": [
+          [
+            2241,
+            4434
+          ],
+          [
+            4189,
+            8336
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000271480974203
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            799,
+            543
+          ],
+          [
+            509,
+            1989
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.116478417568,
+        "same_port_covariance": 0.0890315755208,
+        "distinct_port_counts": [
+          [
+            2326,
+            4384
+          ],
+          [
+            4214,
+            8276
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0013053231097
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            831,
+            512
+          ],
+          [
+            567,
+            1930
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.116540701506,
+        "same_port_covariance": 0.0890791829427,
+        "distinct_port_counts": [
+          [
+            2480,
+            4235
+          ],
+          [
+            4510,
+            7975
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00195784244654
+      }
+    ],
+    "L2.deep.pinch.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ],
+    "L2.deep.blank.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ],
+    "L0.haar.native.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            77,
+            44
+          ],
+          [
+            39,
+            80
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0986074821298,
+        "same_port_covariance": 0.0771527777778,
+        "distinct_port_counts": [
+          [
+            280,
+            325
+          ],
+          [
+            300,
+            295
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00203523328523
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            49,
+            48
+          ],
+          [
+            42,
+            101
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0650800506496,
+        "same_port_covariance": 0.0509201388889,
+        "distinct_port_counts": [
+          [
+            187,
+            298
+          ],
+          [
+            268,
+            447
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00565067340067
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            36,
+            32
+          ],
+          [
+            45,
+            127
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0694956422211,
+        "same_port_covariance": 0.054375,
+        "distinct_port_counts": [
+          [
+            101,
+            239
+          ],
+          [
+            304,
+            556
+          ]
+        ],
+        "distinct_conditional_covariance": -0.0114840668591
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            36,
+            32
+          ],
+          [
+            41,
+            131
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0755310236656,
+        "same_port_covariance": 0.0590972222222,
+        "distinct_port_counts": [
+          [
+            116,
+            224
+          ],
+          [
+            269,
+            591
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00657888407888
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            44,
+            45
+          ],
+          [
+            36,
+            115
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0763298241509,
+        "same_port_covariance": 0.0597222222222,
+        "distinct_port_counts": [
+          [
+            147,
+            298
+          ],
+          [
+            253,
+            502
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00231388287638
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            48,
+            27
+          ],
+          [
+            51,
+            114
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0908635552029,
+        "same_port_covariance": 0.07109375,
+        "distinct_port_counts": [
+          [
+            150,
+            225
+          ],
+          [
+            345,
+            480
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00168795093795
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            39,
+            46
+          ],
+          [
+            42,
+            113
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0549175333644,
+        "same_port_covariance": 0.04296875,
+        "distinct_port_counts": [
+          [
+            152,
+            273
+          ],
+          [
+            253,
+            522
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00574708393458
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            66,
+            41
+          ],
+          [
+            40,
+            93
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0998056828577,
+        "same_port_covariance": 0.0780902777778,
+        "distinct_port_counts": [
+          [
+            229,
+            306
+          ],
+          [
+            301,
+            364
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000163900913901
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            73,
+            31
+          ],
+          [
+            40,
+            96
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.127985588867,
+        "same_port_covariance": 0.100138888889,
+        "distinct_port_counts": [
+          [
+            245,
+            275
+          ],
+          [
+            320,
+            360
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00221834415584
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            82,
+            30
+          ],
+          [
+            48,
+            80
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.113607180132,
+        "same_port_covariance": 0.0888888888889,
+        "distinct_port_counts": [
+          [
+            289,
+            271
+          ],
+          [
+            361,
+            279
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00234746272246
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            57,
+            45
+          ],
+          [
+            37,
+            101
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0907969884957,
+        "same_port_covariance": 0.0710416666667,
+        "distinct_port_counts": [
+          [
+            198,
+            312
+          ],
+          [
+            272,
+            418
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00153667628668
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            54,
+            26
+          ],
+          [
+            44,
+            116
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.113607180132,
+        "same_port_covariance": 0.0888888888889,
+        "distinct_port_counts": [
+          [
+            167,
+            233
+          ],
+          [
+            323,
+            477
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00293996512747
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            47,
+            33
+          ],
+          [
+            37,
+            123
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.101181394805,
+        "same_port_covariance": 0.0791666666667,
+        "distinct_port_counts": [
+          [
+            131,
+            269
+          ],
+          [
+            289,
+            511
+          ]
+        ],
+        "distinct_conditional_covariance": -0.0106514249639
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            46,
+            34
+          ],
+          [
+            35,
+            125
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.101181394805,
+        "same_port_covariance": 0.0791666666667,
+        "distinct_port_counts": [
+          [
+            128,
+            272
+          ],
+          [
+            277,
+            523
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00281343193843
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            41,
+            37
+          ],
+          [
+            42,
+            120
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0746878453755,
+        "same_port_covariance": 0.0584375,
+        "distinct_port_counts": [
+          [
+            137,
+            253
+          ],
+          [
+            278,
+            532
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00171732202982
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            59,
+            29
+          ],
+          [
+            38,
+            114
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.124790386926,
+        "same_port_covariance": 0.0976388888889,
+        "distinct_port_counts": [
+          [
+            178,
+            262
+          ],
+          [
+            307,
+            453
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000213534151034
+      }
+    ],
+    "L0.haar.pinch.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            240,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            1200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ],
+    "L2.haar.native.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            1298,
+            660
+          ],
+          [
+            600,
+            1282
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.109907527363,
+        "same_port_covariance": 0.0859941948785,
+        "distinct_port_counts": [
+          [
+            4842,
+            4948
+          ],
+          [
+            4648,
+            4762
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00121925569949
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            928,
+            695
+          ],
+          [
+            667,
+            1550
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0844942134426,
+        "same_port_covariance": 0.0661102294922,
+        "distinct_port_counts": [
+          [
+            3259,
+            4856
+          ],
+          [
+            4716,
+            6369
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00469381794827
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            559,
+            563
+          ],
+          [
+            639,
+            2079
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0695486875658,
+        "same_port_covariance": 0.0544165039063,
+        "distinct_port_counts": [
+          [
+            1719,
+            3891
+          ],
+          [
+            4271,
+            9319
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00172320262949
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            638,
+            562
+          ],
+          [
+            544,
+            2096
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0894074084849,
+        "same_port_covariance": 0.0699544270833,
+        "distinct_port_counts": [
+          [
+            1844,
+            4156
+          ],
+          [
+            4066,
+            9134
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000209428147449
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            777,
+            614
+          ],
+          [
+            596,
+            1853
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0930752513816,
+        "same_port_covariance": 0.0728242323134,
+        "distinct_port_counts": [
+          [
+            2477,
+            4478
+          ],
+          [
+            4388,
+            7857
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000496012228482
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            760,
+            619
+          ],
+          [
+            604,
+            1857
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0899208735537,
+        "same_port_covariance": 0.0703561740451,
+        "distinct_port_counts": [
+          [
+            2418,
+            4477
+          ],
+          [
+            4402,
+            7903
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00147042840323
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            720,
+            603
+          ],
+          [
+            658,
+            1859
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.08162274412,
+        "same_port_covariance": 0.0638635253906,
+        "distinct_port_counts": [
+          [
+            2391,
+            4224
+          ],
+          [
+            4499,
+            8086
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0018665983562
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            1191,
+            634
+          ],
+          [
+            651,
+            1364
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.105032382821,
+        "same_port_covariance": 0.0821797688802,
+        "distinct_port_counts": [
+          [
+            4373,
+            4752
+          ],
+          [
+            4837,
+            5238
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00205905903764
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            1230,
+            611
+          ],
+          [
+            594,
+            1405
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.118330642723,
+        "same_port_covariance": 0.0925846354167,
+        "distinct_port_counts": [
+          [
+            4262,
+            4943
+          ],
+          [
+            4858,
+            5137
+          ]
+        ],
+        "distinct_conditional_covariance": -0.00062495899009
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            1416,
+            592
+          ],
+          [
+            568,
+            1264
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.125988587654,
+        "same_port_covariance": 0.0985763888889,
+        "distinct_port_counts": [
+          [
+            5192,
+            4848
+          ],
+          [
+            4728,
+            4432
+          ]
+        ],
+        "distinct_conditional_covariance": -7.7374707743e-05
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            1078,
+            620
+          ],
+          [
+            650,
+            1492
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.104476446807,
+        "same_port_covariance": 0.0817447916667,
+        "distinct_port_counts": [
+          [
+            3800,
+            4690
+          ],
+          [
+            4840,
+            5870
+          ]
+        ],
+        "distinct_conditional_covariance": -0.0024085988038
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            874,
+            631
+          ],
+          [
+            599,
+            1736
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.098748849707,
+        "same_port_covariance": 0.0772633870443,
+        "distinct_port_counts": [
+          [
+            2931,
+            4594
+          ],
+          [
+            4434,
+            7241
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00124822143911
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            742,
+            604
+          ],
+          [
+            610,
+            1884
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0892312840723,
+        "same_port_covariance": 0.0698166232639,
+        "distinct_port_counts": [
+          [
+            2409,
+            4321
+          ],
+          [
+            4351,
+            8119
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00216550880675
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            713,
+            625
+          ],
+          [
+            575,
+            1927
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0879387805093,
+        "same_port_covariance": 0.0688053385417,
+        "distinct_port_counts": [
+          [
+            2229,
+            4461
+          ],
+          [
+            4211,
+            8299
+          ]
+        ],
+        "distinct_conditional_covariance": -0.000636532701224
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            685,
+            613
+          ],
+          [
+            581,
+            1961
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.085560060835,
+        "same_port_covariance": 0.0669441731771,
+        "distinct_port_counts": [
+          [
+            2162,
+            4328
+          ],
+          [
+            4168,
+            8542
+          ]
+        ],
+        "distinct_conditional_covariance": 0.00129437154679
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            826,
+            585
+          ],
+          [
+            621,
+            1808
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0979538629393,
+        "same_port_covariance": 0.0766413709852,
+        "distinct_port_counts": [
+          [
+            2676,
+            4379
+          ],
+          [
+            4559,
+            7586
+          ]
+        ],
+        "distinct_conditional_covariance": 0.000989933461498
+      }
+    ],
+    "L2.haar.pinch.npz": [
+      {
+        "sweep": 1,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 2,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 3,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 4,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 5,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 6,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 7,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 8,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 9,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 10,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 11,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 12,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 13,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 14,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 15,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      },
+      {
+        "sweep": 16,
+        "same_port_counts": [
+          [
+            3840,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independent_minus_common_at_reference": 0.0,
+        "same_port_covariance": 0.0,
+        "distinct_port_counts": [
+          [
+            19200,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "distinct_conditional_covariance": 0.0
+      }
+    ]
+  },
+  "reference": "First aligned or Haar native cut at L0, held within each preparation family.",
+  "distinct_pairing": "Every ordered internal seam, stratified by port labels and both heralded sectors. Independent pairing uses all pairs across cells within that stratum. Values are descriptive finite-archive statistics."
+}

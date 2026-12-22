@@ -1,0 +1,74 @@
+{
+  "inputs_sha256": {
+    "native-predictions.json": "abdeccf2563f47a6ac856b6f3caf1933bd134c2e864385227be8038149e64d35",
+    "detector-records.json": "02c4724bf86298dd3fdc34dbe920c149d43beba6542195e385b8cb6d80747971",
+    "environment-predictions.json": "e7d179c0812e92a03b106721dd5e10e0f26caa6c7b64517255d7dd9198b8bd64",
+    "environment-detectors.json": "83d8d0c038c33d1e462a315a31bea3c6b727dbc94f7a5f2202fc7506cf564009",
+    "tagged-records.json": "3f4b0ce80848d914adf33a2a77e4ddfe9971a4c9c8f79c1a4a959a4e9797acfb",
+    "shared-lines.json": "2f62bf56bf8f464c973890988c6d7288297029bd3ed70e68558bf9a1ccbef687",
+    "whole-period.json": "d735316491596788746990058355c855bed0d314d4d3ce72f8cd8466915717c1",
+    "cmb-reweight.json": "c95d3259d91a0173c7dd589f990f20a4da28703dda61378447f3128223bc963b"
+  },
+  "b_best": 0.985793544,
+  "b95": [
+    0.980034331,
+    0.991561939
+  ],
+  "Q_at_s1": 0.99020116,
+  "Q_range_over_held_s_and_sky_b": [
+    0.98616180909,
+    0.99418680689
+  ],
+  "held_99": {
+    "visible": true,
+    "s": 1.0025707277,
+    "s_99": [
+      0.99558143091,
+      1.0096078658
+    ],
+    "Q": 1.1592116312,
+    "Q_99": [
+      1.0622904407,
+      1.2742785167
+    ]
+  },
+  "full_period_held_Q": {
+    "ticks": 1.1604321552,
+    "limits": [
+      1.1527054857,
+      1.1682097533
+    ]
+  },
+  "Q_range_over_full_period_and_sky_b": [
+    0.98621983605,
+    0.99416220081
+  ],
+  "compressed_CMB_and_six_angular_BAO_lower_envelope": {
+    "redshifts": [
+      0.51,
+      0.706,
+      0.934,
+      1.321,
+      1.484,
+      2.33
+    ],
+    "relaxed_angular_residual": [
+      0.0,
+      2.2203063728,
+      2.9183689992,
+      1.6469179134,
+      0.0,
+      0.45012111458
+    ],
+    "compressed_CMB_residual": [
+      -0.17343851938,
+      -0.57691038383,
+      -0.0040450113139
+    ],
+    "wb_wbc": [
+      0.022142079831,
+      0.14245590252
+    ],
+    "numerical_minimum_chi2": 16.724508509
+  }
+}

@@ -1,0 +1,26 @@
+# Two collective transverse cold arrivals at one clock gap
+
+Three coherent copies of a certified 10M route produce two independent polarization responses perpendicular to the same gateway chord. Both carry one excitation at the same positive gap on a fixed receiver clock. Opposite circular launches give opposite phase readings on the same cold arrivals. Copying the occupied route removes this distinction. The launch preparations and coherent Cartesian receiver are supplied. [Replay](__main__.py) · [Observer records](receipt.json.gz) · [Finite implications](CollectiveTransverse.lean)
+
+## Keep one gateway and one clock for both launches
+
+Use gateway 7,961,444/8 to 7,961,449/10. The three source seams are 1–8, 3–8 and 6–8. Their receiver copies collect at ports 0, 2 and 11. The native receiver clock references are 11–2, 11–0 and 11–5. The three uses of the gateway have independent material registers. The original bookings fix the geometry, clear sectors and the material used in the preparation heralds. The replay checks 29,760 original comparison bits and 2,880 terminal bits at the enrolled addresses. It uses all sixteen held openings. [Certified enrollment and original byte ranges](../closed_return/README.md) · [Held openings](../photon_routes_held_design.json)
+
+Prepare exactly one lower-line excitation coherently shared between the three source copies. Take the native retained plus outcomes on the local emission, gateway and pickup comparison on each copy. The vacuum on every unoccupied copy passes this word. On the occupied copy the three retained comparisons and final cold checks carry the one excitation to the pickup with amplitude 1/8. Thus the complete all-plus cold-arrival branch multiplies all three logical amplitudes by the same scalar. Its probability is 1/64 on an admitted one-excitation preparation. The overall all-plus probability is 11/32. The receipt keeps preparation, signed-word, cold-collection and decoder refusals. A cold source passes the vacuum path and supplies zero positive-line clicks. [Retained energy and cold-arrival instrument](../retained_optical_arrival/README.md)
+
+The full receiver turn is fixed across all launches and applies the three native turns together. Separate source and receiver Ramsey banks commission the gap near 0.88044 radians per reference turn, within [0.87640, 0.88429] at simultaneous 99% coverage. The replay checks the common vacuum and every occupied basis line against the tensor product. They give the same positive vacuum-relative phase on each one-excitation basis vector, and hence on every coherent launch in that span. Reading one occupied line versus cold leaves the copy label unresolved. The cold-source control registers zero occupied-line hits in 27,127,587 admitted preparations. [Common-clock identity](CollectiveTransverse.lean)
+
+## Compare the two polarization directions on the cold arrival
+
+Fix the Cartesian decoder from the three calibrated native orbital rays before choosing the launch directions. The singular values of their common receiver-frame matrix are approximately 1.28636, 0.99379 and 0.59804. A single common normalization gives a passive contraction, with a separate rejection outcome. Independently reconstruct the gateway chord from the certified addresses. Its longitudinal analyzer is the row along that chord in the fixed decoder. The two-dimensional null of that row supplies the two coherent input combinations. Choose orthogonal combinations that also give orthogonal Cartesian responses. A separate axial launch tests the same longitudinal analyzer. [Certified chord read](../../../../row_29/emitted_plane/measure.py)
+
+The two transverse launches give 114,407 and 187,782 matching Cartesian detections with zero cross or longitudinal detections. The simultaneous 99% upper bound on longitudinal probability is 0.01064. The axial control gives 102,319 axial detections with zero transverse detections. The opposite circular launches give 125,898 and 169,017 matching detections with zero mismatches. The signed circular read joins the positive-line and cold-source event. Copying the occupied route leaves the one-excitation arrival probability at 1/64 and removes its circular sign contrast. The received rank and phase are checked through this supplied common decoder. [Complete joint counts](receipt.json.gz) · [Independent direction implication](CollectiveTransverse.lean)
+
+This establishes a degenerate transverse pair for the declared collective receiver at one geometric direction. The three-copy preparation and decoder identify its effective polarization chart. Applying this result to a native free field requires that same mode's physical momentum, frequency and field coupling. [Finite light-signal premises](../../../../../../../../Lean/Screen/LightSignalMaxwellComposition.lean)
+
+Run from the research root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_11.large_slice.boson_search.collective_transverse_receiver
+(cd Lean && lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/collective_transverse_receiver/CollectiveTransverse.lean)
+```

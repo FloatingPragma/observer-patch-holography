@@ -1,0 +1,746 @@
+{
+  "schema": "mv-formation-accessible-boundary-v1",
+  "formation_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "protocol_original_base64": "ewogICJzY2hlbWEiOiAib3BoLm1hbWVuYXNfdmlzc2VyLnNjcmVlbl9mb3JtYXRpb24udjEiLAogICJzaG90c19wZXJfc3dhcF9iYW5rIjogMSwKICAiZmlyc3RfcHJlcGFyYXRpb24iOiAiaW5kZXBlbmRlbnQgaWRlbnRpY2FsICh8MCx4Pit8MSx4Pikvc3FydCgyKSBhdCBlYWNoIGxhYmVsbGVkIHBvcnQsIHg9KDEsMCwwKSIsCiAgImZpcnN0X2hlcmFsZCI6ICJhIHplcm8tY29udHJhc3Qgc2VydmljZSBvbiBlYWNoIG9mICgwLDEpLCgyLDMpLCg0LDUpLCg2LDcpLCg4LDkpLCgxMCwxMSksIHRoZW4gYSBwcm9qZWN0aXZlIHNlY3RvciByZWFkaW5nIGF0IGVhY2ggZW5kcG9pbnQiLAogICJwcmltYXJ5X3N3ZWVwcyI6IFsKICAgICJhbGwgMzAgaW50ZXJuYWwgc2VhbXMgaW4gbGlzdGVkIG9yZGVyLCBmb3VyIHZpc2l0cyB0byBldmVyeSBleHRlcm5hbCBzZWFtIiwKICAgICJhbGwgMzAgaW50ZXJuYWwgc2VhbXMgaW4gcmV2ZXJzZSBvcmRlciwgZm91ciB2aXNpdHMgdG8gZXZlcnkgZXh0ZXJuYWwgc2VhbSIKICBdLAogICJwcmltYXJ5X3JlYWRlciI6ICJ0d28gaW5kZXBlbmRlbnQgQmVybm91bGxpIGRyYXdzIG9uIGxvY2FsbHkgcmUtcHJlcGFyZWQgc3RvY2tzIGF0IHRoZSBzYW1lIG1lYXN1cmVkIGhpc3Rvcnk7IGNsaWNrIG9ydGhvZ29uYWwgdG8geCBpbiB0aGUgcmVjb3JkZWQgc2VjdG9yIiwKICAiYWRkaXRpb25hbF9wcmVwYXJhdGlvbnMiOiAidGhlIHNlcGFyYXRlIEwwIGFuZCBMMiBlaWdodC1zaG90IGZpbGVzIGluY2x1ZGUgaW5kZXBlbmRlbnQgY29tcGxleCBIYWFyLXB1cmUgc3RvY2tzIGFuZCBtYXRjaGVkIHBpbmNoaW5nIGNvbnRyb2xzIiwKICAiZXh0ZXJuYWxfdmlzaXRzIjogNCwKICAic2VlZF9ydWxlIjogIjIwMjYxMTI5MDAgKyBzdWJkaXZpc2lvbiBkZXB0aCIsCiAgInJuZyI6ICJTcGxpdE1peDY0KHNlZWQgWE9SICg1MTIqY2VsbCt0YWcpKSwgdG9wIDUzIGJpdHM7IHNlZSBleGVjdXRlLmNwcCIsCiAgImludGVybmFsX3NlYW1zIjogWwogICAgWwogICAgICAwLAogICAgICAxCiAgICBdLAogICAgWwogICAgICAwLAogICAgICA1CiAgICBdLAogICAgWwogICAgICAwLAogICAgICA3CiAgICBdLAogICAgWwogICAgICAwLAogICAgICAxMAogICAgXSwKICAgIFsKICAgICAgMCwKICAgICAgMTEKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDUKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDcKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDgKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDkKICAgIF0sCiAgICBbCiAgICAgIDIsCiAgICAgIDMKICAgIF0sCiAgICBbCiAgICAgIDIsCiAgICAgIDQKICAgIF0sCiAgICBbCiAgICAgIDIsCiAgICAgIDYKICAgIF0sCiAgICBbCiAgICAgIDIsCiAgICAgIDEwCiAgICBdLAogICAgWwogICAgICAyLAogICAgICAxMQogICAgXSwKICAgIFsKICAgICAgMywKICAgICAgNAogICAgXSwKICAgIFsKICAgICAgMywKICAgICAgNgogICAgXSwKICAgIFsKICAgICAgMywKICAgICAgOAogICAgXSwKICAgIFsKICAgICAgMywKICAgICAgOQogICAgXSwKICAgIFsKICAgICAgNCwKICAgICAgNQogICAgXSwKICAgIFsKICAgICAgNCwKICAgICAgOQogICAgXSwKICAgIFsKICAgICAgNCwKICAgICAgMTEKICAgIF0sCiAgICBbCiAgICAgIDUsCiAgICAgIDkKICAgIF0sCiAgICBbCiAgICAgIDUsCiAgICAgIDExCiAgICBdLAogICAgWwogICAgICA2LAogICAgICA3CiAgICBdLAogICAgWwogICAgICA2LAogICAgICA4CiAgICBdLAogICAgWwogICAgICA2LAogICAgICAxMAogICAgXSwKICAgIFsKICAgICAgNywKICAgICAgOAogICAgXSwKICAgIFsKICAgICAgNywKICAgICAgMTAKICAgIF0sCiAgICBbCiAgICAgIDgsCiAgICAgIDkKICAgIF0sCiAgICBbCiAgICAgIDEwLAogICAgICAxMQogICAgXQogIF0sCiAgImluY2lkZW50IjogWwogICAgWwogICAgICAwLAogICAgICAxLAogICAgICAyLAogICAgICAzLAogICAgICA0CiAgICBdLAogICAgWwogICAgICAwLAogICAgICA1LAogICAgICA2LAogICAgICA3LAogICAgICA4CiAgICBdLAogICAgWwogICAgICA5LAogICAgICAxMCwKICAgICAgMTEsCiAgICAgIDEyLAogICAgICAxMwogICAgXSwKICAgIFsKICAgICAgOSwKICAgICAgMTQsCiAgICAgIDE1LAogICAgICAxNiwKICAgICAgMTcKICAgIF0sCiAgICBbCiAgICAgIDEwLAogICAgICAxNCwKICAgICAgMTgsCiAgICAgIDE5LAogICAgICAyMAogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgNSwKICAgICAgMTgsCiAgICAgIDIxLAogICAgICAyMgogICAgXSwKICAgIFsKICAgICAgMTEsCiAgICAgIDE1LAogICAgICAyMywKICAgICAgMjQsCiAgICAgIDI1CiAgICBdLAogICAgWwogICAgICAyLAogICAgICA2LAogICAgICAyMywKICAgICAgMjYsCiAgICAgIDI3CiAgICBdLAogICAgWwogICAgICA3LAogICAgICAxNiwKICAgICAgMjQsCiAgICAgIDI2LAogICAgICAyOAogICAgXSwKICAgIFsKICAgICAgOCwKICAgICAgMTcsCiAgICAgIDE5LAogICAgICAyMSwKICAgICAgMjgKICAgIF0sCiAgICBbCiAgICAgIDMsCiAgICAgIDEyLAogICAgICAyNSwKICAgICAgMjcsCiAgICAgIDI5CiAgICBdLAogICAgWwogICAgICA0LAogICAgICAxMywKICAgICAgMjAsCiAgICAgIDIyLAogICAgICAyOQogICAgXQogIF0sCiAgInJvb3RfbmVpZ2hib3IiOiBbCiAgICBbCiAgICAgIDQsCiAgICAgIDYsCiAgICAgIDEKICAgIF0sCiAgICBbCiAgICAgIDAsCiAgICAgIDUsCiAgICAgIDIKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDksCiAgICAgIDMKICAgIF0sCiAgICBbCiAgICAgIDIsCiAgICAgIDgsCiAgICAgIDQKICAgIF0sCiAgICBbCiAgICAgIDMsCiAgICAgIDcsCiAgICAgIDAKICAgIF0sCiAgICBbCiAgICAgIDEsCiAgICAgIDE1LAogICAgICAxOQogICAgXSwKICAgIFsKICAgICAgMCwKICAgICAgMTYsCiAgICAgIDE1CiAgICBdLAogICAgWwogICAgICA0LAogICAgICAxNywKICAgICAgMTYKICAgIF0sCiAgICBbCiAgICAgIDMsCiAgICAgIDE4LAogICAgICAxNwogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMTksCiAgICAgIDE4CiAgICBdLAogICAgWwogICAgICAxNCwKICAgICAgMTUsCiAgICAgIDExCiAgICBdLAogICAgWwogICAgICAxMCwKICAgICAgMTYsCiAgICAgIDEyCiAgICBdLAogICAgWwogICAgICAxMSwKICAgICAgMTcsCiAgICAgIDEzCiAgICBdLAogICAgWwogICAgICAxMiwKICAgICAgMTgsCiAgICAgIDE0CiAgICBdLAogICAgWwogICAgICAxMywKICAgICAgMTksCiAgICAgIDEwCiAgICBdLAogICAgWwogICAgICAxMCwKICAgICAgNSwKICAgICAgNgogICAgXSwKICAgIFsKICAgICAgMTEsCiAgICAgIDYsCiAgICAgIDcKICAgIF0sCiAgICBbCiAgICAgIDEyLAogICAgICA3LAogICAgICA4CiAgICBdLAogICAgWwogICAgICAxMywKICAgICAgOCwKICAgICAgOQogICAgXSwKICAgIFsKICAgICAgMTQsCiAgICAgIDksCiAgICAgIDUKICAgIF0KICBdLAogICJyb290X3JlY2lwcm9jYWxfc2xvdCI6IFsKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMiwKICAgICAgMCwKICAgICAgMAogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXSwKICAgIFsKICAgICAgMSwKICAgICAgMSwKICAgICAgMgogICAgXQogIF0sCiAgImNhbmRpZGF0ZV9zaGEyNTYiOiAiMWY0MGNlNjUyOWU5M2M1ZTk0NjI0M2JkMDE3MGVhNDc0YTRiYTE1YzUwODE2ZGRhMDk5NDJiMjU4MzJkMmJjOSIsCiAgInRhYmxlc19zaGEyNTYiOiAiN2RjOWNhZTliMmE2NDliMGJlNGFjMzk5ODRhMmYyZjI3MzhmNjgwYWZhM2I4ODljNDdjNWYwYmFiZTE1NmM2YiIsCiAgIm9yaWVudGF0aW9uIjogImxvd2VyIGdsb2JhbCBwb3J0IGFkZHJlc3MgZmlyc3QsIGluY2x1ZGluZyBiZXR3ZWVuIGNlbGxzIiwKICAiZXh0ZXJuYWxfZm9sbG93dXBzIjogIm9uZSBjb21tb24gbG9jYWwgdHJpcGxldCBmcmFtZSBmb3IgdGhlIHR3byBnYXRld2F5IGxhYmVscyIsCiAgIm51bWVyaWNhbF9kb21haW4iOiAicHVyZSByZWFsIHRyaXBsZXQgb24gZWFjaCBoZXJhbGRlZCBicmFuY2g7IDUzLWJpdCBkZXRlY3RvciBncmlkIgp9Cg==",
+  "geometry": {
+    "golden_frame": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        -1,
+        -2,
+        0
+      ],
+      [
+        0,
+        -1,
+        -2
+      ],
+      [
+        1,
+        -2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        -2,
+        0,
+        -1
+      ],
+      [
+        -1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        -2
+      ],
+      [
+        2,
+        0,
+        -1
+      ],
+      [
+        -2,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        2
+      ]
+    ],
+    "antipodes": [
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5,
+      4,
+      11,
+      10,
+      9,
+      8
+    ],
+    "ordered_pairs_audited": 144,
+    "max_inert_service_error": 0.0,
+    "ordered_maximal_turn_blank_orthogonal_probabilities": [
+      [
+        0.5595467234347472,
+        0.5728493852061702,
+        0.3634446599540203,
+        0.0,
+        0.051872909583248576,
+        0.41964285405373847,
+        0.17364844153124206,
+        0.31974637536645045,
+        0.18098202454254755,
+        0.359451557166309,
+        0.5696642240416326,
+        0.4256234662671283
+      ],
+      [
+        0.31974637536645034,
+        0.4275158519739183,
+        0.0,
+        0.3634446599540203,
+        0.2332575583310728,
+        0.07058530918175757,
+        0.270024809766521,
+        0.5944672962372081,
+        0.5728493852061702,
+        0.5279728111472142,
+        0.3803036165074527,
+        0.051872909583248576
+      ],
+      [
+        0.051872909583248576,
+        0.0,
+        0.4275158519739183,
+        0.5728493852061702,
+        0.5944672962372081,
+        0.3803036165074527,
+        0.5279728111472142,
+        0.2332575583310728,
+        0.3634446599540203,
+        0.270024809766521,
+        0.07058530918175757,
+        0.31974637536645034
+      ],
+      [
+        0.0,
+        0.051872909583248576,
+        0.31974637536645045,
+        0.5595467234347472,
+        0.5728493852061702,
+        0.359451557166309,
+        0.5696642240416326,
+        0.3634446599540203,
+        0.4256234662671283,
+        0.41964285405373847,
+        0.17364844153124206,
+        0.18098202454254755
+      ],
+      [
+        0.3634446599540203,
+        0.2332575583310728,
+        0.5944672962372081,
+        0.31974637536645034,
+        0.4275158519739183,
+        0.5279728111472142,
+        0.3803036165074527,
+        0.0,
+        0.051872909583248576,
+        0.07058530918175757,
+        0.270024809766521,
+        0.5728493852061702
+      ],
+      [
+        0.5696642240416323,
+        0.5279728111472141,
+        0.2700248097665211,
+        0.1736484415312421,
+        0.07058530918175764,
+        0.17727894993644439,
+        0.0,
+        0.3803036165074527,
+        0.359451557166309,
+        0.22746770085472573,
+        0.390609895588035,
+        0.4196428540537383
+      ],
+      [
+        0.359451557166309,
+        0.3803036165074527,
+        0.07058530918175764,
+        0.4196428540537383,
+        0.2700248097665211,
+        0.0,
+        0.17727894993644439,
+        0.5279728111472141,
+        0.5696642240416323,
+        0.390609895588035,
+        0.22746770085472573,
+        0.1736484415312421
+      ],
+      [
+        0.5728493852061702,
+        0.5944672962372081,
+        0.2332575583310728,
+        0.051872909583248576,
+        0.0,
+        0.270024809766521,
+        0.07058530918175757,
+        0.4275158519739183,
+        0.31974637536645034,
+        0.3803036165074527,
+        0.5279728111472142,
+        0.3634446599540203
+      ],
+      [
+        0.18098202454254755,
+        0.31974637536645045,
+        0.051872909583248576,
+        0.4256234662671283,
+        0.3634446599540203,
+        0.17364844153124206,
+        0.41964285405373847,
+        0.5728493852061702,
+        0.5595467234347472,
+        0.5696642240416326,
+        0.359451557166309,
+        0.0
+      ],
+      [
+        0.1736484415312421,
+        0.07058530918175764,
+        0.3803036165074527,
+        0.5696642240416323,
+        0.5279728111472141,
+        0.22746770085472573,
+        0.390609895588035,
+        0.2700248097665211,
+        0.4196428540537383,
+        0.17727894993644439,
+        0.0,
+        0.359451557166309
+      ],
+      [
+        0.4196428540537383,
+        0.2700248097665211,
+        0.5279728111472141,
+        0.359451557166309,
+        0.3803036165074527,
+        0.390609895588035,
+        0.22746770085472573,
+        0.07058530918175764,
+        0.1736484415312421,
+        0.0,
+        0.17727894993644439,
+        0.5696642240416323
+      ],
+      [
+        0.4256234662671283,
+        0.3634446599540203,
+        0.5728493852061702,
+        0.18098202454254755,
+        0.31974637536645045,
+        0.5696642240416326,
+        0.359451557166309,
+        0.051872909583248576,
+        0.0,
+        0.17364844153124206,
+        0.41964285405373847,
+        0.5595467234347472
+      ]
+    ]
+  },
+  "levels": {
+    "6": {
+      "rows": {
+        "0": {
+          "gates": "03218a",
+          "external": "048003"
+        },
+        "3": {
+          "gates": "a83012",
+          "external": "c00000"
+        },
+        "4096": {
+          "gates": "a83002",
+          "external": "c30c43"
+        },
+        "4099": {
+          "gates": "211203",
+          "external": "12806c"
+        },
+        "8192": {
+          "gates": "2012a8",
+          "external": "730590"
+        },
+        "8195": {
+          "gates": "300321",
+          "external": "010185"
+        },
+        "12288": {
+          "gates": "8a0321",
+          "external": "b00001"
+        },
+        "12291": {
+          "gates": "12a830",
+          "external": "00f0c0"
+        },
+        "16384": {
+          "gates": "12a830",
+          "external": "018604"
+        }
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "owners": [
+            0,
+            4096,
+            8192,
+            12288
+          ],
+          "frontier": [],
+          "active_undirected_links": [
+            [
+              0,
+              10,
+              4096,
+              8
+            ],
+            [
+              4096,
+              2,
+              8192,
+              0
+            ],
+            [
+              8192,
+              8,
+              12288,
+              10
+            ]
+          ],
+          "all_inert_outgoing_slots": [
+            [
+              0,
+              0,
+              16384,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              4096,
+              1,
+              4099,
+              2
+            ],
+            [
+              8192,
+              1,
+              8195,
+              2
+            ],
+            [
+              12288,
+              1,
+              12291,
+              2
+            ],
+            [
+              12288,
+              2,
+              16384,
+              0
+            ]
+          ],
+          "source_port": 1,
+          "accessible_port_shells": {
+            "0": 1,
+            "1": 5,
+            "2": 5,
+            "3": 2,
+            "4": 5,
+            "5": 5,
+            "6": 2,
+            "7": 5,
+            "8": 5,
+            "9": 2,
+            "10": 5,
+            "11": 5,
+            "12": 1
+          }
+        }
+      ]
+    },
+    "12": {
+      "rows": {
+        "0": {
+          "gates": "03218a",
+          "external": "90a400"
+        },
+        "3": {
+          "gates": "a83012",
+          "external": "cf0944"
+        },
+        "16777216": {
+          "gates": "a83002",
+          "external": "000ef0"
+        },
+        "16777219": {
+          "gates": "211203",
+          "external": "8f17be"
+        },
+        "33554432": {
+          "gates": "2012a8",
+          "external": "f0f700"
+        },
+        "33554435": {
+          "gates": "300321",
+          "external": "fc0207"
+        },
+        "50331648": {
+          "gates": "8a0321",
+          "external": "00000a"
+        },
+        "50331651": {
+          "gates": "12a830",
+          "external": "00f000"
+        },
+        "67108864": {
+          "gates": "12a830",
+          "external": "2a0000"
+        }
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "owners": [
+            0,
+            16777216,
+            33554432,
+            50331648
+          ],
+          "frontier": [],
+          "active_undirected_links": [
+            [
+              0,
+              10,
+              16777216,
+              8
+            ],
+            [
+              16777216,
+              2,
+              33554432,
+              0
+            ],
+            [
+              33554432,
+              8,
+              50331648,
+              10
+            ]
+          ],
+          "all_inert_outgoing_slots": [
+            [
+              0,
+              0,
+              67108864,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              16777216,
+              1,
+              16777219,
+              2
+            ],
+            [
+              33554432,
+              1,
+              33554435,
+              2
+            ],
+            [
+              50331648,
+              1,
+              50331651,
+              2
+            ],
+            [
+              50331648,
+              2,
+              67108864,
+              0
+            ]
+          ],
+          "source_port": 1,
+          "accessible_port_shells": {
+            "0": 1,
+            "1": 5,
+            "2": 5,
+            "3": 2,
+            "4": 5,
+            "5": 5,
+            "6": 2,
+            "7": 5,
+            "8": 5,
+            "9": 2,
+            "10": 5,
+            "11": 5,
+            "12": 1
+          }
+        }
+      ]
+    },
+    "13": {
+      "rows": {
+        "0": {
+          "gates": "03218a",
+          "external": "f65000"
+        },
+        "3": {
+          "gates": "a83012",
+          "external": "000600"
+        },
+        "31797": {
+          "gates": "3012a8",
+          "external": "f000c0"
+        },
+        "31802": {
+          "gates": "a83012",
+          "external": "000564"
+        },
+        "31804": {
+          "gates": "03218a",
+          "external": "0900e4"
+        },
+        "31805": {
+          "gates": "218a03",
+          "external": "a45ff0"
+        },
+        "31806": {
+          "gates": "8a0321",
+          "external": "8800e0"
+        },
+        "31807": {
+          "gates": "a83012",
+          "external": "cf0000"
+        },
+        "67108864": {
+          "gates": "a83002",
+          "external": "0002f9"
+        },
+        "67108867": {
+          "gates": "211203",
+          "external": "000102"
+        },
+        "134217728": {
+          "gates": "2012a8",
+          "external": "892f02"
+        },
+        "134217731": {
+          "gates": "300321",
+          "external": "00130f"
+        },
+        "201326592": {
+          "gates": "8a0321",
+          "external": "028200"
+        },
+        "201326595": {
+          "gates": "12a830",
+          "external": "6c0002"
+        },
+        "268435456": {
+          "gates": "12a830",
+          "external": "20cc46"
+        }
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "owners": [
+            0,
+            67108864,
+            134217728,
+            201326592
+          ],
+          "frontier": [],
+          "active_undirected_links": [
+            [
+              0,
+              10,
+              67108864,
+              8
+            ],
+            [
+              67108864,
+              2,
+              134217728,
+              0
+            ],
+            [
+              134217728,
+              8,
+              201326592,
+              10
+            ]
+          ],
+          "all_inert_outgoing_slots": [
+            [
+              0,
+              0,
+              268435456,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              67108864,
+              1,
+              67108867,
+              2
+            ],
+            [
+              134217728,
+              1,
+              134217731,
+              2
+            ],
+            [
+              201326592,
+              1,
+              201326595,
+              2
+            ],
+            [
+              201326592,
+              2,
+              268435456,
+              0
+            ]
+          ],
+          "source_port": 1,
+          "accessible_port_shells": {
+            "0": 1,
+            "1": 5,
+            "2": 5,
+            "3": 2,
+            "4": 5,
+            "5": 5,
+            "6": 2,
+            "7": 5,
+            "8": 5,
+            "9": 2,
+            "10": 5,
+            "11": 5,
+            "12": 1
+          }
+        },
+        {
+          "seed": 31807,
+          "owners": [
+            31805,
+            31807
+          ],
+          "frontier": [],
+          "active_undirected_links": [
+            [
+              31805,
+              10,
+              31807,
+              8
+            ]
+          ],
+          "all_inert_outgoing_slots": [
+            [
+              31805,
+              0,
+              31802,
+              2
+            ],
+            [
+              31805,
+              2,
+              31797,
+              0
+            ],
+            [
+              31807,
+              1,
+              31806,
+              1
+            ],
+            [
+              31807,
+              2,
+              31804,
+              1
+            ]
+          ],
+          "source_port": 8,
+          "accessible_port_shells": {
+            "0": 1,
+            "1": 6,
+            "2": 10,
+            "3": 6,
+            "4": 1
+          }
+        }
+      ]
+    }
+  },
+  "data_files": {
+    "L6.gates": {
+      "bytes": 245760,
+      "sha256": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4"
+    },
+    "L6.external": {
+      "bytes": 245760,
+      "sha256": "7f139df9ad0a8f490271d993a333d6232b62ab3ef8984ccf63e47b97d81a51ef"
+    },
+    "L12.gates": {
+      "bytes": 1006632960,
+      "sha256": "9cb4c5c7e1bf139767d667995d3bb1cc49585c1132b91dbaaab512af236cbffb"
+    },
+    "L12.external": {
+      "bytes": 1006632960,
+      "sha256": "3c6defbf09f4f8bcd497cbe581c852abe869d63080e7e893d1c97f52b8cb076b"
+    },
+    "L13.gates": {
+      "bytes": 4026531840,
+      "sha256": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07"
+    },
+    "L13.external": {
+      "bytes": 4026531840,
+      "sha256": "9515b0bf1347efd3c75dca427424acd17d9bed747f71a704472324b413911d3d"
+    }
+  },
+  "local_sources": {
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/DESIGN.md": "4876feb053c30a4dadbf2176dd7cdaf3d11ada551233109dd48dcb5c2348e5de",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/common.py": "9a4286dd0562701b6c1e30c17e6eed4bc1d6d93db1b430033b6d1efb7ee46622",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/archive_components/components.py": "b73f1371e06543ce722ee9bf0fb768b3762c7d03886e14ba4ef161ed6bf90d0e",
+    "model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/experiments/mamenas_visser_formation/reference.py": "ec981d923a89ce56a1bea04d4a86fc155d2363a60ea85a5ee389bc8efc6954a6",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/polarized_front/front.py": "f556927262a42e003ba6ba781de06cc48661555459f897ac9dbe0af740eda63c",
+    "model/experiments/mamenas_visser_formation/execute.cpp": "2a376f2afede4726d211bcb88383f6c48e41d1de016496a46eeeeb29c214ecbe",
+    "model/experiments/mamenas_visser_formation/README.md": "4dd143d353fd407125666f61c621c4bddd3d8f2a2a81a2539e6faf05eed9bcfe"
+  }
+}

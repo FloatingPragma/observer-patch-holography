@@ -1,0 +1,80 @@
+{
+  "schema": "oph.mv.original_reviewer_retraction.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "date": "2026-11-29",
+    "role": "Original filing reviewer, fresh hostile re-audit",
+    "provided_prior_design_advice": true,
+    "prior_census_approval_withdrawn": true
+  },
+  "supersedes": "OW09 A6 PASS, full-credit expectation, complete acceptance clearance and release-only HOLD in the original root filing review; leaves exact calculated component findings intact.",
+  "old_bindings": {
+    "OW-08": {
+      "files": 117,
+      "packet_path": "openwave/mamenas_visser/row_08_submission",
+      "sha256": {
+        "MANIFEST.sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+        "REVIEW.md": "24092f8bf632482cc4fbb8167cc442a226adb3b4eb17f91c1c14c3ebf31d361d",
+        "REVIEW.json": "4c8988c7aab8b170de8714ad6d8a4cbfab6ecf63a1af3c8b05f28d147d6069b7"
+      }
+    },
+    "OW-09": {
+      "files": 121,
+      "packet_path": "openwave/mamenas_visser/row_09_submission",
+      "sha256": {
+        "MANIFEST.sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+        "REVIEW.md": "e5386bc7e2a9bf5931ed73f8b1b9cb660b743e8f52e9518dd699b9da8a5b4a30",
+        "REVIEW.json": "69b43680cc5e59541eb62fd5da0e3cc3b6863701cb848f6abaccdf7149b54467"
+      }
+    }
+  },
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "publication_commit": "bcd3564c261ef2f91d6ae72d279a8872cbc87ab6",
+  "assessed_input_sha256": {
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "openwave/mamenas_visser/row_09_submission/CENSUS.md": "546ec4636af398a3cf5cc980f529b4354ee0f65d6c44a40786cb9be28b38d505",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.md": "9f6e642ebda168610a6207d740332eb2a9dc241c605a472527a9c1a6677360a8",
+    "openwave/mamenas_visser/row_09_submission/CHOICES.md": "4d5afd75ae476f4de7e3d4054b5f9ae19d04205760a39c2bc7f707d3058fef51"
+  },
+  "corrected_A6": "OPEN",
+  "full_credit_expected": false,
+  "full_G8_acceptance_clearance": false,
+  "filing_verdict": "HOLD_UNRESOLVED_A6_AND_RELEASE",
+  "submittable": false,
+  "scientific_result_scope": "The declared native source/current and finite operational-inertia theorem chains and measured bounds remain valid. This is an acceptance/provenance finding, not a physical contradiction.",
+  "finding": {
+    "id": "A6-SOURCE-TASK-SELECTOR",
+    "status": "OPEN",
+    "issue": "Prior origin of2/N within a source task does not establish independent origin of selecting that task/complete compatible menu for OW09.",
+    "target_aware_origin_present": true,
+    "paper_evidence": [
+      "CENSUS.md:3 target-aware search after strong-source attempts",
+      "CENSUS.md:7 menu presentation after scientific search",
+      "CENSUS.md:20 choosing prior weak-source task for small phase",
+      "ANCESTRY.md:5-9 prior within-task setting, not independent task selector",
+      "Guidelines:187-190 require choice among source tasks",
+      "Guidelines:174-177 reject post-result selection task",
+      "Guidelines:194-197 require independent fixing or admitted-domain insensitivity"
+    ],
+    "conditional_FAIL": "If selection for lightness is established as decisive, record A6 FAIL and expect partial credit for the otherwise demonstrated property.",
+    "original_review_error": "Treated complete accounting within a post-result selected menu as sufficient evidence that the menu was independently fixed."
+  },
+  "closure_routes": [
+    "Existing independent task-selection/input rule with original requirements recovering the exact tested menu without destination lightness score",
+    "Independently fixed source-native enrollment/selection mechanism whose outputs are tested without selecting winners",
+    "Theorem and matched records establishing the literal conclusion throughout the actual admitted alternative domain"
+  ],
+  "not_a_repair": [
+    "New independent-looking task around known winning menu",
+    "Post-result broader census without independent selection provenance",
+    "Additional SM/Lorentz/eV or direct-effect detector requirements"
+  ],
+  "OW08_disposition": "No new ruling in this retraction; parallel hostile audit controls any updated OW08 finding.",
+  "preserved_immutable": [
+    "Both frozen packets and root reviews",
+    "SourceA and publicationB",
+    "Both submission archives"
+  ],
+  "upstream_actions": [],
+  "retraction_markdown_sha256": "13172591312d12fc35d7f13d1571fb0ff0641cef1b8191d81db43dc7b979ce07"
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Required E5 commands after adding explicit OW04 filingHOLD to the active assessment/scorecard. Shared checkout with concurrent changes; this is not a clean-tree or new-source-receipt claim. Numerical sources and sealed archives preserved.",
+  "checks": [
+    {
+      "name": "evaluation",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit": 0,
+      "seconds": 1.218,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    },
+    {
+      "name": "private_links",
+      "command": [
+        "python",
+        "-B",
+        "tools/check_private_links.py"
+      ],
+      "exit": 0,
+      "seconds": 2.982,
+      "stdout": "private links: 0 file(s)\n",
+      "stderr": ""
+    },
+    {
+      "name": "docs_policy",
+      "command": [
+        "python",
+        "-B",
+        "tools/check_docs_policy.py"
+      ],
+      "exit": 0,
+      "seconds": 0.038,
+      "stdout": "docs policy OK: 19 files, 0 known violation(s) exempted\n",
+      "stderr": ""
+    },
+    {
+      "name": "particle_and_packet_tests",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/candidate_laws/mamenas_visser/openwave",
+        "openwave/mamenas_visser"
+      ],
+      "exit": 0,
+      "seconds": 16.204,
+      "stdout": "........................................................................ [ 12%]\n........................................................................ [ 24%]\n........................................................................ [ 36%]\n........................................................................ [ 48%]\n........................................................................ [ 60%]\n........................................................................ [ 72%]\n........................................................................ [ 84%]\n........................................................................ [ 96%]\n......................                                                   [100%]\n598 passed in 15.84s\n",
+      "stderr": ""
+    }
+  ]
+}

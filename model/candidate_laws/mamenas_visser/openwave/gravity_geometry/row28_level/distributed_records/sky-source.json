@@ -1,0 +1,35 @@
+{
+  "release": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params",
+  "manifest_sha256": "ec6614202355892f0d8b4c70934e73e215527d100faebc0ca0e5995d0b444910",
+  "members": {
+    "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml": "4462dbd723b1616e683e0304b14846efc3dcd254d5f7aa0be378cfb89283fd89",
+    "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt": "00f3766f7a7b6370d21323886cd72869087b2b1346a04d729c8f3bc9e65ef698",
+    "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt": "33b154eebdf4e9dca3b8f02ed2680120879d35c10b32fef42261a490104e1dc1",
+    "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt": "d4717e7e5a13de851c86f24c87213faccef2b5f8747900274ab509d9dfa40aa2",
+    "cobaya/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt": "c827cd767a4864ca28aa15c902bda32004e803050d4be330e25aefddd78b5c36",
+    "cobaya/base_mnu/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml": "2a2d5f07afce6b83b86dc5b13d8022afec07a65bf724227a63f6b4e29c623cbc",
+    "cobaya/base_mnu/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt": "36054b534914531b3baee465aec6c6814009f610053f4180bf105e2521dc6b0a",
+    "cobaya/base_mnu/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt": "c0d680ff5a2a4bcbd272e65ed4c9e1331a6ccaec58bd29af7415889c3df224bc",
+    "cobaya/base_mnu/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt": "beee0ff402b1b8df848eb8898b1c87ff8b945555e6e1246845634080a863ee3b",
+    "cobaya/base_mnu/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt": "1e1e3da882ac356bcada3bd2b48361dad68cdbc0962cf26651047b2fc9f7c0f4",
+    "cobaya/base_mnu059/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml": "517787dc78eca11e85e3a65f00fc28303a78053ad1894de8c2d964170a92f702",
+    "cobaya/base_mnu059/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt": "1d3e7b0114b56167a3ee89a8ec637db3e97b7224ed1064f87a01924b6f2d5a81",
+    "cobaya/base_mnu059/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt": "744d06404a2fcc82cf2e63779a37583664e50eec0bd82ef15eb573d8692e49f0",
+    "cobaya/base_mnu059/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt": "b7baa592d7a028ab244e386cb1d9dcccac6f38cc8950537a9748376e21754a3c",
+    "cobaya/base_mnu059/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt": "8418eed3dff304da9ae52ddb1d5cd9281520926535074a7b0bfde11cd7d70377"
+  },
+  "projections": {
+    "base": {
+      "rows": 59891,
+      "raw_sha256": "079e294ab6b47efb900b01bba2c21edaf32d4fab9d7b759000a08585c3def024"
+    },
+    "base_mnu": {
+      "rows": 88675,
+      "raw_sha256": "3f649cc013910d0e69b38c4b61ac83c6542a6ed743ef249d8f34ac3848be76ba"
+    },
+    "base_mnu059": {
+      "rows": 75801,
+      "raw_sha256": "eede7bf81c4547eecc3a7da7b0e458416a0ef3b903850e26b62bc8792d244989"
+    }
+  }
+}

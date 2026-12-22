@@ -1,0 +1,600 @@
+{
+ "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+ "level": 13,
+ "start": 671088640,
+ "screened_addresses": 21675,
+ "singletons_screened": 73,
+ "archive_manifest_file_sha256": {
+  "L13.gates": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07",
+  "L13.internal": "e93b2fdab4f99412a773b5965841c22ce534dcd09cf11493928ec952f243b021",
+  "L13.external": "9515b0bf1347efd3c75dca427424acd17d9bed747f71a704472324b413911d3d",
+  "L13.internal2": "901316a15b594147b2aa9b4d80a1f6a5cf0103113e4c98dd5547d97b74360a6a",
+  "L13.external2": "3f46e3315febe7524329bc14c0da0c729055a45333c532f96298fbefbfe34117"
+ },
+ "samples": [
+  {
+   "source": {
+    "cell": 671089691,
+    "peers": [
+     {
+      "port": 0,
+      "peer_cell": 671089689,
+      "peer_port": 3,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 2,
+      "peer_cell": 671089690,
+      "peer_port": 1,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 8,
+      "peer_cell": 671089688,
+      "peer_port": 10,
+      "peer_slot": 1,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "3012a8",
+     "internal": "040000040000100001",
+     "external": "028b00",
+     "internal2": "14200000011801",
+     "external2": "640904"
+    }
+   },
+   "receiver": {
+    "cell": 671089690,
+    "peers": [
+     {
+      "port": 3,
+      "peer_cell": 671089713,
+      "peer_port": 0,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 1,
+      "peer_cell": 671089691,
+      "peer_port": 2,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 10,
+      "peer_cell": 671089693,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "03218a",
+     "internal": "290fa1a31200444020",
+     "external": "458b42",
+     "internal2": "00f98c0ad4c608",
+     "external2": "64093d"
+    }
+   },
+   "gateway_ports": [
+    2,
+    1
+   ],
+   "reference_port": 7
+  },
+  {
+   "source": {
+    "cell": 671092308,
+    "peers": [
+     {
+      "port": 2,
+      "peer_cell": 671092340,
+      "peer_port": 1,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 8,
+      "peer_cell": 671092311,
+      "peer_port": 10,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 0,
+      "peer_cell": 671092440,
+      "peer_port": 3,
+      "peer_slot": 0,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "12a830",
+     "internal": "010002006000010002",
+     "external": "0bcc03",
+     "internal2": "0d01091432b538",
+     "external2": "0ab50c"
+    }
+   },
+   "receiver": {
+    "cell": 671092440,
+    "peers": [
+     {
+      "port": 3,
+      "peer_cell": 671092308,
+      "peer_port": 0,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 1,
+      "peer_cell": 671092443,
+      "peer_port": 2,
+      "peer_slot": 2,
+      "peer_sector": 0
+     },
+     {
+      "port": 10,
+      "peer_cell": 671092464,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "03218a",
+     "internal": "b3021040902f880dd4",
+     "external": "f305b0",
+     "internal2": "08c8d314088814",
+     "external2": "7c02d3"
+    }
+   },
+   "gateway_ports": [
+    0,
+    3
+   ],
+   "reference_port": 2
+  },
+  {
+   "source": {
+    "cell": 671096470,
+    "peers": [
+     {
+      "port": 8,
+      "peer_cell": 671096553,
+      "peer_port": 10,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 0,
+      "peer_cell": 671096471,
+      "peer_port": 3,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 2,
+      "peer_cell": 671096476,
+      "peer_port": 1,
+      "peer_slot": 0,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "a83012",
+     "internal": "01006e104004802848",
+     "external": "d8c609",
+     "internal2": "4422d215eff33c",
+     "external2": "299afb"
+    }
+   },
+   "receiver": {
+    "cell": 671096471,
+    "peers": [
+     {
+      "port": 10,
+      "peer_cell": 671096469,
+      "peer_port": 8,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 3,
+      "peer_cell": 671096470,
+      "peer_port": 0,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 1,
+      "peer_cell": 671096468,
+      "peer_port": 2,
+      "peer_slot": 1,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "8a0321",
+     "internal": "80075c1163390329a4",
+     "external": "20f6fc",
+     "internal2": "c42c08315ec005",
+     "external2": "00fa85"
+    }
+   },
+   "gateway_ports": [
+    0,
+    3
+   ],
+   "reference_port": 2
+  },
+  {
+   "source": {
+    "cell": 671098907,
+    "peers": [
+     {
+      "port": 0,
+      "peer_cell": 671098905,
+      "peer_port": 3,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 2,
+      "peer_cell": 671098906,
+      "peer_port": 1,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 8,
+      "peer_cell": 671098904,
+      "peer_port": 10,
+      "peer_slot": 1,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "3012a8",
+     "internal": "01005b117a0abba889",
+     "external": "980f00",
+     "internal2": "144010002bb008",
+     "external2": "5e0c0c"
+    }
+   },
+   "receiver": {
+    "cell": 671098905,
+    "peers": [
+     {
+      "port": 10,
+      "peer_cell": 671098910,
+      "peer_port": 8,
+      "peer_slot": 2,
+      "peer_sector": 0
+     },
+     {
+      "port": 3,
+      "peer_cell": 671098907,
+      "peer_port": 0,
+      "peer_slot": 0,
+      "peer_sector": 1
+     },
+     {
+      "port": 1,
+      "peer_cell": 671147046,
+      "peer_port": 2,
+      "peer_slot": 0,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "8a0321",
+     "internal": "000180000014802320",
+     "external": "0008ef",
+     "internal2": "0582890182f028",
+     "external2": "8aeefa"
+    }
+   },
+   "gateway_ports": [
+    0,
+    3
+   ],
+   "reference_port": 2
+  },
+  {
+   "source": {
+    "cell": 671105239,
+    "peers": [
+     {
+      "port": 1,
+      "peer_cell": 671105237,
+      "peer_port": 2,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 10,
+      "peer_cell": 671105238,
+      "peer_port": 8,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 3,
+      "peer_cell": 671105236,
+      "peer_port": 0,
+      "peer_slot": 1,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "218a03",
+     "internal": "0800006a08225c4c45",
+     "external": "0037a8",
+     "internal2": "1d4ef708dfd65f",
+     "external2": "a0f175"
+    }
+   },
+   "receiver": {
+    "cell": 671105236,
+    "peers": [
+     {
+      "port": 8,
+      "peer_cell": 671105268,
+      "peer_port": 10,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 0,
+      "peer_cell": 671105239,
+      "peer_port": 3,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 2,
+      "peer_cell": 671105192,
+      "peer_port": 1,
+      "peer_slot": 0,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "a83012",
+     "internal": "ac0e7c8c9811123b31",
+     "external": "fdb821",
+     "internal2": "d60e8507460027",
+     "external2": "4c058a"
+    }
+   },
+   "gateway_ports": [
+    3,
+    0
+   ],
+   "reference_port": 1
+  },
+  {
+   "source": {
+    "cell": 671109205,
+    "peers": [
+     {
+      "port": 3,
+      "peer_cell": 671109213,
+      "peer_port": 0,
+      "peer_slot": 2,
+      "peer_sector": 0
+     },
+     {
+      "port": 1,
+      "peer_cell": 671109207,
+      "peer_port": 2,
+      "peer_slot": 0,
+      "peer_sector": 0
+     },
+     {
+      "port": 10,
+      "peer_cell": 671109238,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "03218a",
+     "internal": "0200e1008012c0337c",
+     "external": "00bb87",
+     "internal2": "e4080800837570",
+     "external2": "087add"
+    }
+   },
+   "receiver": {
+    "cell": 671109207,
+    "peers": [
+     {
+      "port": 2,
+      "peer_cell": 671109205,
+      "peer_port": 1,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 8,
+      "peer_cell": 671109206,
+      "peer_port": 10,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 0,
+      "peer_cell": 671109204,
+      "peer_port": 3,
+      "peer_slot": 1,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "12a830",
+     "internal": "ba0812a1332e49837c",
+     "external": "4bf852",
+     "internal2": "98b20a0f85dbf4",
+     "external2": "eac6fe"
+    }
+   },
+   "gateway_ports": [
+    1,
+    2
+   ],
+   "reference_port": 6
+  },
+  {
+   "source": {
+    "cell": 671109864,
+    "peers": [
+     {
+      "port": 2,
+      "peer_cell": 671109780,
+      "peer_port": 1,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 8,
+      "peer_cell": 671109867,
+      "peer_port": 10,
+      "peer_slot": 2,
+      "peer_sector": 0
+     },
+     {
+      "port": 0,
+      "peer_cell": 671109876,
+      "peer_port": 3,
+      "peer_slot": 0,
+      "peer_sector": 0
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "12a830",
+     "internal": "000100000010000220",
+     "external": "09a104",
+     "internal2": "04800005c9802c",
+     "external2": "07fb55"
+    }
+   },
+   "receiver": {
+    "cell": 671109867,
+    "peers": [
+     {
+      "port": 3,
+      "peer_cell": 671109865,
+      "peer_port": 0,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 1,
+      "peer_cell": 671109866,
+      "peer_port": 2,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 10,
+      "peer_cell": 671109864,
+      "peer_port": 8,
+      "peer_slot": 1,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "03218a",
+     "internal": "4d038a646c000004a1",
+     "external": "00fad1",
+     "internal2": "a1404808193c41",
+     "external2": "018dfb"
+    }
+   },
+   "gateway_ports": [
+    8,
+    10
+   ],
+   "reference_port": 7
+  },
+  {
+   "source": {
+    "cell": 671110314,
+    "peers": [
+     {
+      "port": 10,
+      "peer_cell": 671110325,
+      "peer_port": 8,
+      "peer_slot": 2,
+      "peer_sector": 1
+     },
+     {
+      "port": 3,
+      "peer_cell": 671110315,
+      "peer_port": 0,
+      "peer_slot": 1,
+      "peer_sector": 0
+     },
+     {
+      "port": 1,
+      "peer_cell": 671110317,
+      "peer_port": 2,
+      "peer_slot": 0,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "8a0321",
+     "internal": "080000c08004c8800d",
+     "external": "002f03",
+     "internal2": "60ca0b0b54e511",
+     "external2": "fed810"
+    }
+   },
+   "receiver": {
+    "cell": 671110315,
+    "peers": [
+     {
+      "port": 8,
+      "peer_cell": 671110313,
+      "peer_port": 10,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 0,
+      "peer_cell": 671110314,
+      "peer_port": 3,
+      "peer_slot": 1,
+      "peer_sector": 1
+     },
+     {
+      "port": 2,
+      "peer_cell": 671110312,
+      "peer_port": 1,
+      "peer_slot": 1,
+      "peer_sector": 1
+     }
+    ],
+    "cell_bytes_hex": {
+     "gates": "a83012",
+     "internal": "a00320008801400024",
+     "external": "000f0f",
+     "internal2": "f6026302ebf984",
+     "external2": "80f8c4"
+    }
+   },
+   "gateway_ports": [
+    3,
+    0
+   ],
+   "reference_port": 1
+  }
+ ]
+}

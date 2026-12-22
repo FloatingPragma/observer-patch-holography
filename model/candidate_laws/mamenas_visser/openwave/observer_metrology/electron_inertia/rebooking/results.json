@@ -1,0 +1,878 @@
+{
+  "schema": "mv.electron.booking-repeatability.v1",
+  "mesh": 64,
+  "terminal_middle_tags": [
+    1,
+    2
+  ],
+  "muon_standard": {
+    "middle_role_mass_MeV_c2": 105.6583755,
+    "standard_uncertainty": 2.3e-06
+  },
+  "external_electron_MeV_c2": 0.51099895069,
+  "seeds": [
+    807487,
+    807491
+  ],
+  "replicates_per_lab": 4096,
+  "all_stock_draws_per_replication": 7,
+  "nominal_selector_phases": {
+    "L12": 0.222323591554,
+    "L13": 0.22245409623,
+    "independent_charts": 0.222222222222
+  },
+  "stock_contrasts": {
+    "service": 0.0220970869121,
+    "separate_service": 0.0220970869121,
+    "L12": 0.427698702057,
+    "L13": 0.427939234954,
+    "independent_charts": 0.427511856889,
+    "other_L12": 0.427698702057,
+    "other_independent_charts": 0.427511856889
+  },
+  "simultaneous_count_bounds": {
+    "service": [
+      33535963,
+      33572904
+    ],
+    "separate_service": [
+      33535963,
+      33572904
+    ],
+    "L12": [
+      12570242100,
+      12570940609
+    ],
+    "L13": [
+      12584385004,
+      12585083888
+    ],
+    "independent_charts": [
+      12559261425,
+      12559959644
+    ],
+    "other_L12": [
+      12570242100,
+      12570940609
+    ],
+    "other_independent_charts": [
+      12559261425,
+      12559959644
+    ]
+  },
+  "cases": {
+    "uniform_on_L12": {
+      "infinite_stock_mesh64": 0.510751144689,
+      "refined_both_infinite_stock": 0.510752877101,
+      "refined_target_mesh64_anchor": 0.510730705811,
+      "original_booked_model_gap": 0.51073656047,
+      "original_motion_counts_MeV_c2": {
+        "A": {
+          "MeV_c2": 0.510734064222,
+          "counting_interval": [
+            0.510703663151,
+            0.510764467223
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510703652034,
+            0.510764478341
+          ]
+        },
+        "B": {
+          "MeV_c2": 0.51073745849,
+          "counting_interval": [
+            0.510707057166,
+            0.510767861741
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510707046049,
+            0.510767872859
+          ]
+        }
+      },
+      "rebooked": {
+        "shared_service": {
+          "model_gap_interval_99": [
+            0.510658649225,
+            0.51084358295
+          ],
+          "with_one_muon_uncertainty": [
+            0.510658638109,
+            0.510843594071
+          ],
+          "pooled_empirical_005_median_995": [
+            0.510682976577,
+            0.510751276165,
+            0.510818640637
+          ],
+          "pooled_sd": 2.63892062188e-05,
+          "above_reference_per_lab": [
+            0,
+            0
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.0,
+            0.000865113468372
+          ]
+        },
+        "separate_preparations": {
+          "model_gap_interval_99": [
+            0.510377672671,
+            0.511124883699
+          ],
+          "with_one_muon_uncertainty": [
+            0.510377661561,
+            0.511124894825
+          ],
+          "pooled_empirical_005_median_995": [
+            0.510575985546,
+            0.510751157785,
+            0.51092535917
+          ],
+          "pooled_sd": 6.7578063307e-05,
+          "above_reference_per_lab": [
+            0,
+            0
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.0,
+            0.000865113468372
+          ]
+        }
+      }
+    },
+    "uniform_on_uniform": {
+      "infinite_stock_mesh64": 0.51099219337,
+      "refined_both_infinite_stock": 0.510993925811,
+      "refined_target_mesh64_anchor": 0.510971744846,
+      "original_booked_model_gap": 0.510981502653,
+      "original_motion_counts_MeV_c2": {
+        "A": {
+          "MeV_c2": 0.510978155576,
+          "counting_interval": [
+            0.510947741311,
+            0.511008571775
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510947730188,
+            0.511008582898
+          ]
+        },
+        "B": {
+          "MeV_c2": 0.510981931639,
+          "counting_interval": [
+            0.510951517098,
+            0.511012348107
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510951505976,
+            0.511012359231
+          ]
+        }
+      },
+      "rebooked": {
+        "shared_service": {
+          "model_gap_interval_99": [
+            0.510899653001,
+            0.511084676579
+          ],
+          "with_one_muon_uncertainty": [
+            0.51089964188,
+            0.511084687704
+          ],
+          "pooled_empirical_005_median_995": [
+            0.510918410819,
+            0.510992000488,
+            0.511066244581
+          ],
+          "pooled_sd": 2.86920023793e-05,
+          "above_reference_per_lab": [
+            1657,
+            1664
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.388365933338,
+            0.422585731424
+          ]
+        },
+        "separate_preparations": {
+          "model_gap_interval_99": [
+            0.510618543778,
+            0.511366110088
+          ],
+          "with_one_muon_uncertainty": [
+            0.510618532663,
+            0.511366121219
+          ],
+          "pooled_empirical_005_median_995": [
+            0.51081757801,
+            0.510992208772,
+            0.511167624803
+          ],
+          "pooled_sd": 6.76227631754e-05,
+          "above_reference_per_lab": [
+            1843,
+            1918
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.441775894762,
+            0.476506432666
+          ]
+        }
+      }
+    },
+    "L13_on_L12": {
+      "infinite_stock_mesh64": 0.504672182384,
+      "refined_both_infinite_stock": 0.50467389428,
+      "refined_target_mesh64_anchor": 0.504651986872,
+      "original_booked_model_gap": 0.504662359746,
+      "original_motion_counts_MeV_c2": {
+        "A": {
+          "MeV_c2": 0.504662298585,
+          "counting_interval": [
+            0.504632334939,
+            0.504692264122
+          ],
+          "with_one_anchor_uncertainty": [
+            0.504632323954,
+            0.504692275108
+          ]
+        },
+        "B": {
+          "MeV_c2": 0.504663673495,
+          "counting_interval": [
+            0.504633709745,
+            0.504693639137
+          ],
+          "with_one_anchor_uncertainty": [
+            0.50463369876,
+            0.504693650123
+          ]
+        }
+      },
+      "rebooked": {
+        "shared_service": {
+          "model_gap_interval_99": [
+            0.50458029654,
+            0.504764011883
+          ],
+          "with_one_muon_uncertainty": [
+            0.504580285556,
+            0.504764022871
+          ],
+          "pooled_empirical_005_median_995": [
+            0.504605466674,
+            0.504672214824,
+            0.504743504286
+          ],
+          "pooled_sd": 2.63679085606e-05,
+          "above_reference_per_lab": [
+            0,
+            0
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.0,
+            0.000865113468372
+          ]
+        },
+        "separate_preparations": {
+          "model_gap_interval_99": [
+            0.504302664441,
+            0.505041964859
+          ],
+          "with_one_muon_uncertainty": [
+            0.504302653463,
+            0.505041975853
+          ],
+          "pooled_empirical_005_median_995": [
+            0.504503023392,
+            0.504671792622,
+            0.504839337716
+          ],
+          "pooled_sd": 6.66503102124e-05,
+          "above_reference_per_lab": [
+            0,
+            0
+          ],
+          "probability_above_reference_MC_interval_99": [
+            0.0,
+            0.000865113468372
+          ]
+        }
+      }
+    }
+  },
+  "level12_anchor_orientation": {
+    "L12_counts": [
+      81913,
+      81799,
+      82183,
+      82299,
+      81997,
+      81797,
+      81565,
+      81579,
+      81621,
+      81133,
+      82022,
+      81650
+    ],
+    "total": 981558,
+    "records": [
+      {
+        "tip": 5,
+        "seam": [
+          0,
+          1
+        ],
+        "muon_selector_phase": 0.222323591554,
+        "mass_MeV_c2": 0.510751144689
+      },
+      {
+        "tip": 11,
+        "seam": [
+          0,
+          5
+        ],
+        "muon_selector_phase": 0.222222088005,
+        "mass_MeV_c2": 0.510992512636
+      },
+      {
+        "tip": 1,
+        "seam": [
+          0,
+          7
+        ],
+        "muon_selector_phase": 0.222138172695,
+        "mass_MeV_c2": 0.511192180512
+      },
+      {
+        "tip": 7,
+        "seam": [
+          0,
+          10
+        ],
+        "muon_selector_phase": 0.222365007025,
+        "mass_MeV_c2": 0.510652708692
+      },
+      {
+        "tip": 10,
+        "seam": [
+          0,
+          11
+        ],
+        "muon_selector_phase": 0.222349924424,
+        "mass_MeV_c2": 0.510688553763
+      },
+      {
+        "tip": 7,
+        "seam": [
+          1,
+          0
+        ],
+        "muon_selector_phase": 0.222175581478,
+        "mass_MeV_c2": 0.511103156339
+      },
+      {
+        "tip": 0,
+        "seam": [
+          1,
+          5
+        ],
+        "muon_selector_phase": 0.222303894375,
+        "mass_MeV_c2": 0.510797970348
+      },
+      {
+        "tip": 8,
+        "seam": [
+          1,
+          7
+        ],
+        "muon_selector_phase": 0.221920412702,
+        "mass_MeV_c2": 0.511710839953
+      },
+      {
+        "tip": 9,
+        "seam": [
+          1,
+          8
+        ],
+        "muon_selector_phase": 0.22162446449,
+        "mass_MeV_c2": 0.512416937435
+      },
+      {
+        "tip": 5,
+        "seam": [
+          1,
+          9
+        ],
+        "muon_selector_phase": 0.22166137984,
+        "mass_MeV_c2": 0.51232878557
+      },
+      {
+        "tip": 6,
+        "seam": [
+          2,
+          3
+        ],
+        "muon_selector_phase": 0.222820168895,
+        "mass_MeV_c2": 0.509572672403
+      },
+      {
+        "tip": 3,
+        "seam": [
+          2,
+          4
+        ],
+        "muon_selector_phase": 0.223061261431,
+        "mass_MeV_c2": 0.509001919088
+      },
+      {
+        "tip": 10,
+        "seam": [
+          2,
+          6
+        ],
+        "muon_selector_phase": 0.222506901051,
+        "mass_MeV_c2": 0.510315662065
+      },
+      {
+        "tip": 11,
+        "seam": [
+          2,
+          10
+        ],
+        "muon_selector_phase": 0.222642488797,
+        "mass_MeV_c2": 0.509993892822
+      },
+      {
+        "tip": 4,
+        "seam": [
+          2,
+          11
+        ],
+        "muon_selector_phase": 0.222562058094,
+        "mass_MeV_c2": 0.510184731363
+      },
+      {
+        "tip": 4,
+        "seam": [
+          3,
+          2
+        ],
+        "muon_selector_phase": 0.223112782753,
+        "mass_MeV_c2": 0.508880068301
+      },
+      {
+        "tip": 9,
+        "seam": [
+          3,
+          4
+        ],
+        "muon_selector_phase": 0.222369386637,
+        "mass_MeV_c2": 0.510642300851
+      },
+      {
+        "tip": 2,
+        "seam": [
+          3,
+          6
+        ],
+        "muon_selector_phase": 0.222714589032,
+        "mass_MeV_c2": 0.509822907
+      },
+      {
+        "tip": 6,
+        "seam": [
+          3,
+          8
+        ],
+        "muon_selector_phase": 0.222342766207,
+        "mass_MeV_c2": 0.51070556713
+      },
+      {
+        "tip": 8,
+        "seam": [
+          3,
+          9
+        ],
+        "muon_selector_phase": 0.221966277857,
+        "mass_MeV_c2": 0.511601535926
+      },
+      {
+        "tip": 11,
+        "seam": [
+          4,
+          2
+        ],
+        "muon_selector_phase": 0.222621256434,
+        "mass_MeV_c2": 0.510044261071
+      },
+      {
+        "tip": 2,
+        "seam": [
+          4,
+          3
+        ],
+        "muon_selector_phase": 0.223081006289,
+        "mass_MeV_c2": 0.50895521646
+      },
+      {
+        "tip": 9,
+        "seam": [
+          4,
+          5
+        ],
+        "muon_selector_phase": 0.221942502027,
+        "mass_MeV_c2": 0.511658193366
+      },
+      {
+        "tip": 3,
+        "seam": [
+          4,
+          9
+        ],
+        "muon_selector_phase": 0.222170916771,
+        "mass_MeV_c2": 0.511114256039
+      },
+      {
+        "tip": 5,
+        "seam": [
+          4,
+          11
+        ],
+        "muon_selector_phase": 0.222268407245,
+        "mass_MeV_c2": 0.510882348629
+      },
+      {
+        "tip": 1,
+        "seam": [
+          5,
+          0
+        ],
+        "muon_selector_phase": 0.222323251474,
+        "mass_MeV_c2": 0.5107519531
+      },
+      {
+        "tip": 9,
+        "seam": [
+          5,
+          1
+        ],
+        "muon_selector_phase": 0.221774129213,
+        "mass_MeV_c2": 0.512059680676
+      },
+      {
+        "tip": 11,
+        "seam": [
+          5,
+          4
+        ],
+        "muon_selector_phase": 0.222293428746,
+        "mass_MeV_c2": 0.510822852554
+      },
+      {
+        "tip": 4,
+        "seam": [
+          5,
+          9
+        ],
+        "muon_selector_phase": 0.221795795587,
+        "mass_MeV_c2": 0.512007991601
+      },
+      {
+        "tip": 0,
+        "seam": [
+          5,
+          11
+        ],
+        "muon_selector_phase": 0.222177430837,
+        "mass_MeV_c2": 0.511098755873
+      },
+      {
+        "tip": 3,
+        "seam": [
+          6,
+          2
+        ],
+        "muon_selector_phase": 0.2226949482,
+        "mass_MeV_c2": 0.509869477122
+      },
+      {
+        "tip": 8,
+        "seam": [
+          6,
+          3
+        ],
+        "muon_selector_phase": 0.222333199099,
+        "mass_MeV_c2": 0.510728307121
+      },
+      {
+        "tip": 10,
+        "seam": [
+          6,
+          7
+        ],
+        "muon_selector_phase": 0.221994393577,
+        "mass_MeV_c2": 0.511534548195
+      },
+      {
+        "tip": 7,
+        "seam": [
+          6,
+          8
+        ],
+        "muon_selector_phase": 0.221728775031,
+        "mass_MeV_c2": 0.512167905543
+      },
+      {
+        "tip": 2,
+        "seam": [
+          6,
+          10
+        ],
+        "muon_selector_phase": 0.22247964093,
+        "mass_MeV_c2": 0.510380389386
+      },
+      {
+        "tip": 10,
+        "seam": [
+          7,
+          0
+        ],
+        "muon_selector_phase": 0.22228967934,
+        "mass_MeV_c2": 0.510831767251
+      },
+      {
+        "tip": 0,
+        "seam": [
+          7,
+          1
+        ],
+        "muon_selector_phase": 0.222118867185,
+        "mass_MeV_c2": 0.511238131816
+      },
+      {
+        "tip": 8,
+        "seam": [
+          7,
+          6
+        ],
+        "muon_selector_phase": 0.221721663695,
+        "mass_MeV_c2": 0.512184877698
+      },
+      {
+        "tip": 1,
+        "seam": [
+          7,
+          8
+        ],
+        "muon_selector_phase": 0.22189026901,
+        "mass_MeV_c2": 0.511782695437
+      },
+      {
+        "tip": 6,
+        "seam": [
+          7,
+          10
+        ],
+        "muon_selector_phase": 0.222071784965,
+        "mass_MeV_c2": 0.511350222541
+      },
+      {
+        "tip": 7,
+        "seam": [
+          8,
+          1
+        ],
+        "muon_selector_phase": 0.221927544439,
+        "mass_MeV_c2": 0.511693841681
+      },
+      {
+        "tip": 9,
+        "seam": [
+          8,
+          3
+        ],
+        "muon_selector_phase": 0.222049648364,
+        "mass_MeV_c2": 0.511402936303
+      },
+      {
+        "tip": 3,
+        "seam": [
+          8,
+          6
+        ],
+        "muon_selector_phase": 0.22221840182,
+        "mass_MeV_c2": 0.511001281189
+      },
+      {
+        "tip": 6,
+        "seam": [
+          8,
+          7
+        ],
+        "muon_selector_phase": 0.221731147104,
+        "mass_MeV_c2": 0.512162244453
+      },
+      {
+        "tip": 1,
+        "seam": [
+          8,
+          9
+        ],
+        "muon_selector_phase": 0.221511621599,
+        "mass_MeV_c2": 0.512686534988
+      },
+      {
+        "tip": 8,
+        "seam": [
+          9,
+          1
+        ],
+        "muon_selector_phase": 0.221541600493,
+        "mass_MeV_c2": 0.512614891366
+      },
+      {
+        "tip": 4,
+        "seam": [
+          9,
+          3
+        ],
+        "muon_selector_phase": 0.222221779838,
+        "mass_MeV_c2": 0.510993245685
+      },
+      {
+        "tip": 5,
+        "seam": [
+          9,
+          4
+        ],
+        "muon_selector_phase": 0.221829479737,
+        "mass_MeV_c2": 0.511927646783
+      },
+      {
+        "tip": 1,
+        "seam": [
+          9,
+          5
+        ],
+        "muon_selector_phase": 0.221661042999,
+        "mass_MeV_c2": 0.512329589831
+      },
+      {
+        "tip": 3,
+        "seam": [
+          9,
+          8
+        ],
+        "muon_selector_phase": 0.221852088588,
+        "mass_MeV_c2": 0.511873729357
+      },
+      {
+        "tip": 11,
+        "seam": [
+          10,
+          0
+        ],
+        "muon_selector_phase": 0.222413179274,
+        "mass_MeV_c2": 0.510538247435
+      },
+      {
+        "tip": 6,
+        "seam": [
+          10,
+          2
+        ],
+        "muon_selector_phase": 0.222584865435,
+        "mass_MeV_c2": 0.510130605816
+      },
+      {
+        "tip": 7,
+        "seam": [
+          10,
+          6
+        ],
+        "muon_selector_phase": 0.222069401239,
+        "mass_MeV_c2": 0.511355898522
+      },
+      {
+        "tip": 0,
+        "seam": [
+          10,
+          7
+        ],
+        "muon_selector_phase": 0.222308138117,
+        "mass_MeV_c2": 0.510787881274
+      },
+      {
+        "tip": 2,
+        "seam": [
+          10,
+          11
+        ],
+        "muon_selector_phase": 0.222551736918,
+        "mass_MeV_c2": 0.510209227905
+      },
+      {
+        "tip": 5,
+        "seam": [
+          11,
+          0
+        ],
+        "muon_selector_phase": 0.222197092137,
+        "mass_MeV_c2": 0.511051976051
+      },
+      {
+        "tip": 10,
+        "seam": [
+          11,
+          2
+        ],
+        "muon_selector_phase": 0.222579025447,
+        "mass_MeV_c2": 0.510144464278
+      },
+      {
+        "tip": 2,
+        "seam": [
+          11,
+          4
+        ],
+        "muon_selector_phase": 0.222530532216,
+        "mass_MeV_c2": 0.510259560976
+      },
+      {
+        "tip": 4,
+        "seam": [
+          11,
+          5
+        ],
+        "muon_selector_phase": 0.222234508451,
+        "mass_MeV_c2": 0.510962968956
+      },
+      {
+        "tip": 0,
+        "seam": [
+          11,
+          10
+        ],
+        "muon_selector_phase": 0.222368399266,
+        "mass_MeV_c2": 0.510644647241
+      }
+    ],
+    "range": [
+      0.508880068301,
+      0.512686534988
+    ],
+    "orientations_below_electron": 32,
+    "orientations_above_electron": 28
+  },
+  "uncompressed_counts_sha256": "84f938461ea83a6168a08f82e67b7768c44319d7124f4eb866268ac58828d4a2",
+  "inputs_sha256": {
+    "protocol": "46d21e560178d2642454e3fff160258f8b217be7c11a5de69c2610282fd9e92d",
+    "motion": "5fbed8cef1191dfd0e3705c6e8037b78f0f5799d4a4306c926452e7f3b335d18",
+    "source": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b",
+    "sphere_census": "b26a640e67ec4ec53953fb6af729672935477c1b1468d1f12ab18841fd3087b7",
+    "roles": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "oph.mv.positive_branch_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "producer_author": false,
+    "prior_component_reviewer": true,
+    "provided_prior_interface_feedback": true,
+    "independence": "Independent native-gap and q0 bank/interval calculation; shares route compiler; imports no positivebranch/flightcoin/evolve/emission producer; no independent acquisition or design origin claimed."
+  },
+  "source_manifest_sha256": "428bb7ee5b5d1dd4999aed6d65deec7812c52ec409e0f193f95a2c515ea98197",
+  "source_hashes": {
+    "DESIGN.md": "03386c0f2a64cc49387481029f3726ca739f80763db3c732b974438de5cd3350",
+    "README.md": "da2ddf5feebe2876865b18847a216bf81e7f514f7ec56f374d99387ecffb086a",
+    "__main__.py": "17d2c61140e5bff0fb0b09f44cc195b1eac387ae2dd1d99173b990ad80960245",
+    "__init__.py": "45125a75ac2b7e44a2c51cb1201dd89874debc717220ea1449b156106324e4d2",
+    "SourceBranch.lean": "95808678c32c3f19f5e9e59a0f232ced8f1d4daf95ca4719afadb51dc500c485",
+    "test_branch.py": "ce86c3daea7179f56a56357bba94d960a3e043c4ef8a60b167aedfc2cc63967e",
+    "results.json": "63940277bae5b29fb1a3e7a5b72446a2c425976af0c7467cb69e1bea9e1a6ff5"
+  },
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/__main__.py": "a6a80fb7a2875028432de42f2bd8d50da1a644bfcca75f1ad022a1151510c864",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/source.py": "06d80763bbc78ea8326ac70f41a0dcf5ee57698307b48beac63a596b23e514bf",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/__main__.py": "821c8ac36634c98aceaf10e1b6d0b206b845b97e74decf92ae31f0dfc13b42b1",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/__main__.py": "97b81c4a3f71e7e34ebffae00e1c3ee8a2e30fd671d7f41ab13572e9fd08f5a2",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/envelope_echo/results.json": "7df341096d660160ef3946b7f68c27551938226e30c5d21da4126c265a541e60",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/receiver.py": "4411778dd58cdba3d40bdbd6ad38e92e9b9e09357a6aa11b6c648bfac67256a4",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+  },
+  "review_markdown_sha256": "d17a6041b857091dedfd1fef92ca47839f6b555cd2f0e78034d39598a9e6e466",
+  "scoped_verdict": "PASS",
+  "full_credit_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "checks": {
+    "producer_check_exit": 0,
+    "pytest_passed": 2,
+    "lean_exit": 0,
+    "independent_q0_banks": 216,
+    "independent_bank_probability_residual_max": 5.474e-13,
+    "independent_raw_interval_residual_max": 5.91e-13,
+    "axial_determinant_exact_probability_residual": 0,
+    "source_digests_current": true
+  },
+  "positive_axial_frequency_union": [
+    0.8795828771088534,
+    0.8811936158674077
+  ],
+  "claim_verdicts": [
+    {
+      "claim": "Actual f/e emission gives positive signed q0 character in matched axial guide",
+      "verdict": "PASS; no absolute-value substitution"
+    },
+    {
+      "claim": "Same source generator excess and finite charge dictionary",
+      "verdict": "PASS within stated native source and meter"
+    },
+    {
+      "claim": "Nonzeroq pure positive branch",
+      "verdict": "Not established or claimed"
+    },
+    {
+      "claim": "Intrinsic light physical mass and full OW09",
+      "verdict": "Conditional/not cleared"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B1",
+      "issue": "Stale g-host DESIGN phrases for axial e source",
+      "status": "Verified resolved",
+      "resolution": "Actual g/e host language and regenerated current source digest verified."
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "upstream_actions": []
+}

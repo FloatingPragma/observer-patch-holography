@@ -1,0 +1,27 @@
+{
+  "verified": "2026-11-29 Asia/Bangkok",
+  "base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "official_candidate": "Interval Echo M10.4",
+  "official_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "official_cell": "🚧",
+  "last_M10_closeout": "2026-11-25",
+  "open_M10_PRs": [],
+  "criterion": "linear inter-charge potential, ~1 GeV/fm (Cornell)",
+  "scope": "static",
+  "sources": {
+    "criterion": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L126",
+    "official_cell": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L458",
+    "canonical": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/m10_theory_canonical.md",
+    "filing": "https://github.com/openwave-labs/openwave/pull/749",
+    "maintainer_closeout": "https://github.com/openwave-labs/openwave/pull/754",
+    "method_form": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/dev_docs/METHOD_NOTE.md"
+  },
+  "peer_lines": [
+    81,
+    188,
+    368,
+    458
+  ],
+  "local_repository_default_head": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "default_heads_checked_again": "2026-11-29 (Asia/Bangkok)"
+}

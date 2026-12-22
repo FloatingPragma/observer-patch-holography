@@ -1,0 +1,81 @@
+{
+  "scope": "Center visibility on the fixed independent-stock formation schedule and archived sector words. Within-sector polarization changes beyond the adjacent owners are invisible to the enrolled center records. This is an extension of the existing center replay, which imports the formation operators and addressed draws.",
+  "run": {
+    "schema": "oph.mamenas-visser.lss202.records.v1",
+    "level": 202,
+    "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "radius": 2582,
+    "halo_radius": 3582,
+    "arm": "native",
+    "sweeps": 1000,
+    "draw_scheme": "oph/mamenas-visser/aligned-eight-shot/v1",
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "records_sha256": {
+      "click_words": "df1f7ebba8127da8f0ef4468270fa6f9dd031ec91eb5f90e5cfbf03d4df4a558",
+      "owner_bytes": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+      "sign_banks": "114142e8117792208a4c5a784c0faa4004c76eddeae169f7fee14ddccdf9e3f2",
+      "words": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533"
+    }
+  },
+  "registered_protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "center_records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+  "center_clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+  "sweeps_checked": 1000,
+  "gateway_conditions": [
+    {
+      "center_port": 10,
+      "peer_port": 8,
+      "center_sector": 1,
+      "peer_sector": 0,
+      "antipodal": false,
+      "neighbor_component_ports": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "center_port": 3,
+      "peer_port": 0,
+      "center_sector": 0,
+      "peer_sector": 0,
+      "antipodal": true,
+      "neighbor_component_ports": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "center_port": 1,
+      "peer_port": 2,
+      "center_sector": 0,
+      "peer_sector": 0,
+      "antipodal": true,
+      "neighbor_component_ports": [
+        2,
+        6,
+        10
+      ]
+    }
+  ],
+  "antipodal_sign_bank_overrides": [
+    0,
+    255
+  ],
+  "per_override": {
+    "internal_banks_matched": 30000,
+    "opposite_sector_gateway_banks_matched": 1000,
+    "detector_bits_matched": 24000,
+    "clock_port_reference_visits": 3599.93901066
+  },
+  "source_checks": "Archived center and clock SHA-256 match. Recomputed center and neighboring geometry from the registered protocol and checked the reported port pairs. Neighbor labels derive from the addressed preparation rule. Replayed both extreme sign-bank interventions against all center detector words."
+}

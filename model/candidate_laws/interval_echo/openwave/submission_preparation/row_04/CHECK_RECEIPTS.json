@@ -1,0 +1,150 @@
+{
+  "checks_classification": "local checks on clean frozen source copies",
+  "RER_commit": "d1108910a827557d95858d0decd79e579af49b34",
+  "OpenWave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "existing_entry_points": {
+    "bundle_replay_complete_seconds": 5.967,
+    "public_source_check_platform_complete_seconds": 10.482,
+    "standalone_offline_headline_output_sha256": [
+      "ac18df502f16965c4333fdbd64512d15ab38b068668ec63c978e0fcab8cbe779",
+      "ac18df502f16965c4333fdbd64512d15ab38b068668ec63c978e0fcab8cbe779"
+    ],
+    "full_clean_platform_rehearsal": "RECEIPT.json",
+    "independent_window_data": "WINDOW.json"
+  },
+  "local_RER_checks": {
+    "model_evaluation": {
+      "command": "python -B -m model evaluate --check",
+      "exit_code": 0,
+      "stdout": "evaluation files are current"
+    },
+    "private_links": {
+      "command": "python -B tools/check_private_links.py",
+      "exit_code": 0,
+      "stdout": "private links: 0 file(s)"
+    },
+    "docs_policy": {
+      "command": "python -B tools/check_docs_policy.py",
+      "exit_code": 0,
+      "stdout": "docs policy OK: 20 files, 0 known violation(s) exempted"
+    },
+    "focused_row_4_tests": {
+      "command": "python -B -m pytest -q -p no:cacheprovider model/candidate_laws/interval_echo/openwave/row_04_spectral openwave/interval_echo/row_04",
+      "exit_code": 0,
+      "stdout": "..................                                                       [100%]\n18 passed in 5.48s"
+    },
+    "full_interval_echo_tests": {
+      "command": "python -B -m pytest -q -p no:cacheprovider model/candidate_laws/interval_echo/openwave openwave/interval_echo",
+      "exit_code": 0,
+      "stdout": "........................................................................ [  6%]\n........................................................................ [ 13%]\n........................................................................ [ 19%]\n........................................................................ [ 26%]\n........................................................................ [ 32%]\n........................................................................ [ 39%]\n........................................................................ [ 45%]\n........................................................................ [ 52%]\n........................................................................ [ 58%]\n........................................................................ [ 65%]\n........................................................................ [ 71%]\n........................................................................ [ 78%]\n........................................................................ [ 84%]\n........................................................................ [ 91%]\n........................................................................ [ 97%]\n...........................                                              [100%]\n1107 passed in 549.06s (0:09:09)"
+    },
+    "native_exact_columns": {
+      "command": "python -B -W error -m model.candidate_laws.interval_echo.openwave.row_04_spectral.raw_verify",
+      "exit_code": 0,
+      "commissioning_budget_control_rows": 240,
+      "stdout_sha256": "aed2e9390643b19bacae7cbbfbcddc3d2b619624fd53d3770b8bf26fad94fd7a"
+    }
+  },
+  "mutations": [
+    {
+      "case": "science: omit only source phase operations",
+      "exit_code": 1,
+      "diagnostic": "ArithmeticError: A signed-return, clock or spatial-control gate failed"
+    },
+    {
+      "case": "integrity: change one bound clock record",
+      "exit_code": 1,
+      "diagnostic": "ValueError: Input digest mismatch for model/candidate_laws/interval_echo/openwave/row_04_spectral/clock.json"
+    },
+    {
+      "case": "format: rebind malformed clock input to exercise decoder",
+      "exit_code": 1,
+      "diagnostic": "ValueError: Malformed clock record"
+    }
+  ],
+  "public_RER_custody": {
+    "access": "anonymous public GitHub at the exact commit",
+    "verified_files": 46,
+    "verified_bytes": 1532596,
+    "source_hash_inventory_sha256": "3dd44bc27ea01abeff26e18b00cea7e9e4eca3f0e6d3c86a80f5610feae23cc8"
+  },
+  "draft_cell_prose_words": 63,
+  "no_official_score_diff": true,
+  "single_run_record_example": {
+    "classification": "deterministic enumeration of complete single-copy recorded alternatives",
+    "strength_in_simulator": 0.5,
+    "archived_word": 14,
+    "first_read_exposures": [
+      0,
+      150
+    ],
+    "commissioning_bin": "Source exhausts the retry cap before terminal read",
+    "signed_hit_example": {
+      "prefix_head_matches": true,
+      "first_five_queries": [
+        "center vacant",
+        "tip-9 echo quiet",
+        "center vacant",
+        "tip-11 echo quiet",
+        "tip-9 echo hit"
+      ],
+      "last_parent_read": "occupied"
+    },
+    "complement_rule": "The first refused query selects its own bin. Prefix mismatch and final parent vacancy are separate.",
+    "complete_record_labels": [
+      "wrong_prefix",
+      "reverse_query_refusal_1",
+      "reverse_query_refusal_2",
+      "reverse_query_refusal_3",
+      "reverse_query_refusal_4",
+      "reverse_query_refusal_5",
+      "final_parent_vacant",
+      "signed_ray_hit",
+      "commissioning_exhaustion"
+    ],
+    "calculated_native_probabilities_at_the_two_appointments": [
+      [
+        1.9499815894869038e-09,
+        8.158854817281023e-10,
+        0.2499938128597581,
+        0.12499690642987905,
+        0.250006183576764,
+        0.12500309620153247,
+        0.12499999908310365,
+        0.12499999908310365,
+        7.964339699111335e-27
+      ],
+      [
+        2.1506462191941966e-09,
+        7.096246975429875e-10,
+        0.2500006911035563,
+        0.12500034555177816,
+        0.24999930523082703,
+        0.12499965708737912,
+        0.12499999908310545,
+        0.12499999908310545,
+        7.964339699111335e-27
+      ]
+    ],
+    "pinned_record_bank_path": "model/candidate_laws/interval_echo/openwave/row_04_spectral/provenance/terminal.json",
+    "pinned_record_bank_sha256": "01eb81c89af1958e50cc2a16ee497e398b80736b42735b9291b3e07cf36a6d4c",
+    "new_trials_drawn": false
+  },
+  "simulated_launch_check": {
+    "distribution": "multinomial draws from the calculated, rounded and normalized branch law",
+    "simultaneous_coverage": 0.99,
+    "count_comparisons_budgeted": 34,
+    "resolved_launch_banks": 32,
+    "sample_size_per_bank": 16777216,
+    "raw_Hoeffding_half_width": 0.0005128312543908012,
+    "recorded_minimum_signed_lower_bound": 0.9941931338
+  },
+  "simulator_scope": {
+    "url": "https://floatingpragma.ai/oph/simulation/openwave/row-4/",
+    "fresh_public_access": "public HTML manually compared to the standing pair",
+    "object": "M10.4 two-load ancestor with eleven written seams and clear-memory comparison",
+    "read": "joint launch-cell pair occupancy",
+    "spectroscopy_replacement_visual_demo": null
+  },
+  "local_markdown_targets_checked": 168
+}

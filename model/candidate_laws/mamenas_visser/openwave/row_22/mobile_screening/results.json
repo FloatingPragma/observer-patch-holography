@@ -1,0 +1,816 @@
+{
+  "starts_per_station": 16384,
+  "seed_by_station": [
+    221911,
+    221929
+  ],
+  "stops": [
+    0,
+    8,
+    32,
+    128
+  ],
+  "pins_by_distance": {
+    "0": [
+      0,
+      0
+    ],
+    "1": [
+      0,
+      1
+    ],
+    "2": [
+      0,
+      2
+    ],
+    "3": [
+      0,
+      8
+    ],
+    "4": [
+      0,
+      12
+    ],
+    "5": [
+      0,
+      13
+    ]
+  },
+  "calibration_sha256": "0effbae4739847719c57a30bad57b4f1f5e8a998d24baccb734df40f71fab135",
+  "frequency_radius": 0.018710981105156958,
+  "per_operation_error_bound": 4.737885647702501e-10,
+  "stations": {
+    "221911": {
+      "0": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 1.0,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.026232385427027452,
+            0.037958297308328164
+          ],
+          "parked_writer_excess": 0.9365234375,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 520,
+          "exact_screen_probability": 0.03333333333333333,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 1.9365234375,
+          "paired_excess": 0.9365234375,
+          "exact_excess": 0.9333333333333346,
+          "marginal": 0.9365234375,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 1.87353515625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 2.87353515625,
+          "paired_excess": 1.87353515625,
+          "exact_excess": 1.8666666666666691,
+          "marginal": 0.93701171875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 2.799560546875,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 3.799560546875,
+          "paired_excess": 2.799560546875,
+          "exact_excess": 2.800000000000004,
+          "marginal": 0.926025390625,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 3.732666015625,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 4.732666015625,
+          "paired_excess": 3.732666015625,
+          "exact_excess": 3.7333333333333383,
+          "marginal": 0.93310546875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 4.6719970703125,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 5.6719970703125,
+          "paired_excess": 4.6719970703125,
+          "exact_excess": 4.666666666666673,
+          "marginal": 0.9393310546875,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "8": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 4.32965087890625,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.0039459579428375606,
+            0.009263921055744449
+          ],
+          "parked_writer_excess": 0.9365234375,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 102,
+          "exact_screen_probability": 0.005908652136361326,
+          "screened_with_receiver_still_positive": 51,
+          "full_work_mean": 5.03558349609375,
+          "paired_excess": 0.7059326171875,
+          "exact_excess": 0.7126149469085001,
+          "marginal": 0.7059326171875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.003705252304912219,
+            0.008894979132834704
+          ],
+          "parked_writer_excess": 1.87353515625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 97,
+          "exact_screen_probability": 0.005608901082152111,
+          "screened_with_receiver_still_positive": 72,
+          "full_work_mean": 5.74932861328125,
+          "paired_excess": 1.419677734375,
+          "exact_excess": 1.4252298938169998,
+          "marginal": 0.7137451171875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.0032290609014001843,
+            0.00815192752092144
+          ],
+          "parked_writer_excess": 2.799560546875,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 87,
+          "exact_screen_probability": 0.005075445816186557,
+          "screened_with_receiver_still_positive": 64,
+          "full_work_mean": 6.45928955078125,
+          "paired_excess": 2.129638671875,
+          "exact_excess": 2.1378448407254993,
+          "marginal": 0.7099609375,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.002530215847372005,
+            0.007022075104736225
+          ],
+          "parked_writer_excess": 3.732666015625,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 72,
+          "exact_screen_probability": 0.004541990550221003,
+          "screened_with_receiver_still_positive": 64,
+          "full_work_mean": 7.17401123046875,
+          "paired_excess": 2.8443603515625,
+          "exact_excess": 2.8504597876339988,
+          "marginal": 0.7147216796875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.0032290609014001843,
+            0.00815192752092144
+          ],
+          "parked_writer_excess": 4.6719970703125,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 87,
+          "exact_screen_probability": 0.004541990550221003,
+          "screened_with_receiver_still_positive": 77,
+          "full_work_mean": 7.87518310546875,
+          "paired_excess": 3.5455322265625,
+          "exact_excess": 3.5630747345424982,
+          "marginal": 0.701171875,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "32": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 9.79193115234375,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.0031347364803266282,
+            0.00800241285691743
+          ],
+          "parked_writer_excess": 0.9365234375,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 85,
+          "exact_screen_probability": 0.005263343361217337,
+          "screened_with_receiver_still_positive": 79,
+          "full_work_mean": 10.13458251953125,
+          "paired_excess": 0.3426513671875,
+          "exact_excess": 0.35036628513784285,
+          "marginal": 0.3426513671875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.002853786035407907,
+            0.007551868118955466
+          ],
+          "parked_writer_excess": 1.87353515625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 79,
+          "exact_screen_probability": 0.005263257268174211,
+          "screened_with_receiver_still_positive": 79,
+          "full_work_mean": 10.48883056640625,
+          "paired_excess": 0.6968994140625,
+          "exact_excess": 0.7007325702756859,
+          "marginal": 0.354248046875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.0036573103039932763,
+            0.008820993563296124
+          ],
+          "parked_writer_excess": 2.799560546875,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 96,
+          "exact_screen_probability": 0.005263103955714255,
+          "screened_with_receiver_still_positive": 92,
+          "full_work_mean": 10.83013916015625,
+          "paired_excess": 1.0382080078125,
+          "exact_excess": 1.051098855413529,
+          "marginal": 0.34130859375,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.0029938706912364544,
+            0.007777526736295727
+          ],
+          "parked_writer_excess": 3.732666015625,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 82,
+          "exact_screen_probability": 0.005262950643254299,
+          "screened_with_receiver_still_positive": 80,
+          "full_work_mean": 11.16790771484375,
+          "paired_excess": 1.3759765625,
+          "exact_excess": 1.4014651405513727,
+          "marginal": 0.3377685546875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.0029003914859216597,
+            0.007627176090684478
+          ],
+          "parked_writer_excess": 4.6719970703125,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 80,
+          "exact_screen_probability": 0.005262950643254299,
+          "screened_with_receiver_still_positive": 79,
+          "full_work_mean": 11.51934814453125,
+          "paired_excess": 1.7274169921875,
+          "exact_excess": 1.7518314256892156,
+          "marginal": 0.3514404296875,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "128": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 14.67724609375,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.0029003914859216597,
+            0.007627176090684478
+          ],
+          "parked_writer_excess": 0.9365234375,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 80,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 80,
+          "full_work_mean": 14.696044921875,
+          "paired_excess": 0.018798828125,
+          "exact_excess": 0.020483944488905795,
+          "marginal": 0.018798828125,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.0035139011263075294,
+            0.008598624184097771
+          ],
+          "parked_writer_excess": 1.87353515625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 93,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 92,
+          "full_work_mean": 14.713134765625,
+          "paired_excess": 0.035888671875,
+          "exact_excess": 0.04096788897781157,
+          "marginal": 0.01708984375,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.003181858253884379,
+            0.008077210193029335
+          ],
+          "parked_writer_excess": 2.799560546875,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 86,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 86,
+          "full_work_mean": 14.7244873046875,
+          "paired_excess": 0.0472412109375,
+          "exact_excess": 0.0614518334667174,
+          "marginal": 0.0113525390625,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.002807272248740705,
+            0.007476469521809327
+          ],
+          "parked_writer_excess": 3.732666015625,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 78,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 78,
+          "full_work_mean": 14.752685546875,
+          "paired_excess": 0.075439453125,
+          "exact_excess": 0.08193577795562318,
+          "marginal": 0.0281982421875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.0032290609014001843,
+            0.00815192752092144
+          ],
+          "parked_writer_excess": 4.6719970703125,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 87,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 87,
+          "full_work_mean": 14.7747802734375,
+          "paired_excess": 0.0975341796875,
+          "exact_excess": 0.10241972244452897,
+          "marginal": 0.0220947265625,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      }
+    },
+    "221929": {
+      "0": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 1.0,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.02901794496542912,
+            0.04127139250032036
+          ],
+          "parked_writer_excess": 0.930419921875,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 570,
+          "exact_screen_probability": 0.03333333333333333,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 1.930419921875,
+          "paired_excess": 0.930419921875,
+          "exact_excess": 0.9333333333333346,
+          "marginal": 0.930419921875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 1.867431640625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 2.867431640625,
+          "paired_excess": 1.867431640625,
+          "exact_excess": 1.8666666666666691,
+          "marginal": 0.93701171875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 2.794677734375,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 3.794677734375,
+          "paired_excess": 2.794677734375,
+          "exact_excess": 2.800000000000004,
+          "marginal": 0.92724609375,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 3.7230224609375,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 4.7230224609375,
+          "paired_excess": 3.7230224609375,
+          "exact_excess": 3.7333333333333383,
+          "marginal": 0.9283447265625,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 4.6649169921875,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0.0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 5.6649169921875,
+          "paired_excess": 4.6649169921875,
+          "exact_excess": 4.666666666666673,
+          "marginal": 0.94189453125,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "8": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 4.3065185546875,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.004042686852954482,
+            0.009411055442667042
+          ],
+          "parked_writer_excess": 0.930419921875,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 104,
+          "exact_screen_probability": 0.005908652136361326,
+          "screened_with_receiver_still_positive": 57,
+          "full_work_mean": 5.0164794921875,
+          "paired_excess": 0.7099609375,
+          "exact_excess": 0.7126149469085001,
+          "marginal": 0.7099609375,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.0035616336291930764,
+            0.008672817158388751
+          ],
+          "parked_writer_excess": 1.867431640625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 94,
+          "exact_screen_probability": 0.005608901082152111,
+          "screened_with_receiver_still_positive": 62,
+          "full_work_mean": 5.731201171875,
+          "paired_excess": 1.4246826171875,
+          "exact_excess": 1.4252298938169998,
+          "marginal": 0.7147216796875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.0032763430548214075,
+            0.008226566187322858
+          ],
+          "parked_writer_excess": 2.794677734375,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 88,
+          "exact_screen_probability": 0.005075445816186557,
+          "screened_with_receiver_still_positive": 58,
+          "full_work_mean": 6.4349365234375,
+          "paired_excess": 2.12841796875,
+          "exact_excess": 2.1378448407254993,
+          "marginal": 0.7037353515625,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.002807272248740705,
+            0.007476469521809327
+          ],
+          "parked_writer_excess": 3.7230224609375,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 78,
+          "exact_screen_probability": 0.004541990550221003,
+          "screened_with_receiver_still_positive": 72,
+          "full_work_mean": 7.137451171875,
+          "paired_excess": 2.8309326171875,
+          "exact_excess": 2.8504597876339988,
+          "marginal": 0.7025146484375,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.0017676253802614542,
+            0.005712501380174291
+          ],
+          "parked_writer_excess": 4.6649169921875,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 55,
+          "exact_screen_probability": 0.004541990550221003,
+          "screened_with_receiver_still_positive": 49,
+          "full_work_mean": 7.8824462890625,
+          "paired_excess": 3.575927734375,
+          "exact_excess": 3.5630747345424982,
+          "marginal": 0.7449951171875,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "32": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 9.73114013671875,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.0030876969886042857,
+            0.007927534126793217
+          ],
+          "parked_writer_excess": 0.930419921875,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 84,
+          "exact_screen_probability": 0.005263343361217337,
+          "screened_with_receiver_still_positive": 80,
+          "full_work_mean": 10.07196044921875,
+          "paired_excess": 0.3408203125,
+          "exact_excess": 0.35036628513784285,
+          "marginal": 0.3408203125,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.003181858253884379,
+            0.008077210193029335
+          ],
+          "parked_writer_excess": 1.867431640625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 86,
+          "exact_screen_probability": 0.005263257268174211,
+          "screened_with_receiver_still_positive": 86,
+          "full_work_mean": 10.41156005859375,
+          "paired_excess": 0.680419921875,
+          "exact_excess": 0.7007325702756859,
+          "marginal": 0.339599609375,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.0036573103039932763,
+            0.008820993563296124
+          ],
+          "parked_writer_excess": 2.794677734375,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 96,
+          "exact_screen_probability": 0.005263103955714255,
+          "screened_with_receiver_still_positive": 91,
+          "full_work_mean": 10.77008056640625,
+          "paired_excess": 1.0389404296875,
+          "exact_excess": 1.051098855413529,
+          "marginal": 0.3585205078125,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.003609437054959602,
+            0.008746939923681996
+          ],
+          "parked_writer_excess": 3.7230224609375,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 95,
+          "exact_screen_probability": 0.005262950643254299,
+          "screened_with_receiver_still_positive": 94,
+          "full_work_mean": 11.11846923828125,
+          "paired_excess": 1.3873291015625,
+          "exact_excess": 1.4014651405513727,
+          "marginal": 0.348388671875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.0036573103039932763,
+            0.008820993563296124
+          ],
+          "parked_writer_excess": 4.6649169921875,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 96,
+          "exact_screen_probability": 0.005262950643254299,
+          "screened_with_receiver_still_positive": 95,
+          "full_work_mean": 11.47479248046875,
+          "paired_excess": 1.74365234375,
+          "exact_excess": 1.7518314256892156,
+          "marginal": 0.3563232421875,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      },
+      "128": {
+        "0": {
+          "screen_interval": [
+            0,
+            0.0006999565438812608
+          ],
+          "parked_writer_excess": 0.0,
+          "no_auxiliary_charge_work": 0,
+          "both_pins_screened": 0,
+          "exact_screen_probability": 0,
+          "screened_with_receiver_still_positive": 0,
+          "full_work_mean": 14.6727294921875,
+          "paired_excess": 0.0,
+          "exact_excess": 0
+        },
+        "1": {
+          "screen_interval": [
+            0.002853786035407907,
+            0.007551868118955466
+          ],
+          "parked_writer_excess": 0.930419921875,
+          "no_auxiliary_charge_work": 1,
+          "both_pins_screened": 79,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 79,
+          "full_work_mean": 14.6939697265625,
+          "paired_excess": 0.021240234375,
+          "exact_excess": 0.020483944488905795,
+          "marginal": 0.021240234375,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "2": {
+          "screen_interval": [
+            0.0030876969886042857,
+            0.007927534126793217
+          ],
+          "parked_writer_excess": 1.867431640625,
+          "no_auxiliary_charge_work": 2,
+          "both_pins_screened": 84,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 84,
+          "full_work_mean": 14.72900390625,
+          "paired_excess": 0.0562744140625,
+          "exact_excess": 0.04096788897781157,
+          "marginal": 0.0350341796875,
+          "marginal_halfwidth": 0.037421962210313915
+        },
+        "3": {
+          "screen_interval": [
+            0.0029003914859216597,
+            0.007627176090684478
+          ],
+          "parked_writer_excess": 2.794677734375,
+          "no_auxiliary_charge_work": 3,
+          "both_pins_screened": 80,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 80,
+          "full_work_mean": 14.75244140625,
+          "paired_excess": 0.0797119140625,
+          "exact_excess": 0.0614518334667174,
+          "marginal": 0.0234375,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "4": {
+          "screen_interval": [
+            0.002622169352183752,
+            0.007173933854635016
+          ],
+          "parked_writer_excess": 3.7230224609375,
+          "no_auxiliary_charge_work": 4,
+          "both_pins_screened": 74,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 74,
+          "full_work_mean": 14.743896484375,
+          "paired_excess": 0.0711669921875,
+          "exact_excess": 0.08193577795562318,
+          "marginal": -0.008544921875,
+          "marginal_halfwidth": 0.18710981105156957
+        },
+        "5": {
+          "screen_interval": [
+            0.003418653435160384,
+            0.00845002313043949
+          ],
+          "parked_writer_excess": 4.6649169921875,
+          "no_auxiliary_charge_work": 5,
+          "both_pins_screened": 91,
+          "exact_screen_probability": 0.005263157894736843,
+          "screened_with_receiver_still_positive": 90,
+          "full_work_mean": 14.7734375,
+          "paired_excess": 0.1007080078125,
+          "exact_excess": 0.10241972244452897,
+          "marginal": 0.029541015625,
+          "marginal_halfwidth": 0.33679765989282523
+        }
+      }
+    }
+  }
+}

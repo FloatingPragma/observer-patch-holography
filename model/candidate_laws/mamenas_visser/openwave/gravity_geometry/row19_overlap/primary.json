@@ -1,0 +1,994 @@
+{
+  "seed": 19006530,
+  "conditional_single_cell_information": 0.215761554339,
+  "extra_reads_per_cell": 16,
+  "signed_estimator": "native first booking minus forcing the first turn quiet on every cell; ordinary later rebooking",
+  "rows": [
+    {
+      "level": 0,
+      "addresses": 20,
+      "address_blocks": [
+        [
+          0,
+          20
+        ]
+      ],
+      "read_block_sha256": "d386b209bc9c59aa25efe00c763eccc73c15a346d46ed4e180fdaa6b8fb1bf19",
+      "file_archive_sha256": "d386b209bc9c59aa25efe00c763eccc73c15a346d46ed4e180fdaa6b8fb1bf19",
+      "sector_0_1_5_then_active_counts": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        9,
+        6,
+        5
+      ],
+      "observed_conditional_information_log_score": 0.181104195311,
+      "log_score_99": [
+        -0.335759478392,
+        0.697967869014
+      ],
+      "archived_port5_A_B_both": [
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.1,
+        0.0,
+        0.05
+      ],
+      "archived_individual_polarization_99": [
+        [
+          -0.840939181246,
+          1.04093918125
+        ],
+        [
+          -0.940939181246,
+          0.940939181246
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": -0.0172905074399,
+      "extra_spectral_lines": [
+        [
+          [
+            31,
+            12,
+            21
+          ],
+          [
+            40,
+            14,
+            26
+          ]
+        ],
+        [
+          [
+            18,
+            33,
+            13
+          ],
+          [
+            11,
+            8,
+            13
+          ]
+        ],
+        [
+          [
+            18,
+            12,
+            18
+          ],
+          [
+            10,
+            8,
+            14
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": 0.0137568235317,
+      "abs_line_99": [
+        -0.81468056978,
+        0.842194216844
+      ],
+      "word_predicted_absolute_line_effect": 0.0130735762239,
+      "native_signed_mean_effect": 0.0158586791365,
+      "signed_mean_effect_exact": 0
+    },
+    {
+      "level": 1,
+      "addresses": 80,
+      "address_blocks": [
+        [
+          0,
+          80
+        ]
+      ],
+      "read_block_sha256": "9bf3642f802aa527c9424e67356f7ba9502b157082f8f01e06897ab8eade9d09",
+      "file_archive_sha256": "9bf3642f802aa527c9424e67356f7ba9502b157082f8f01e06897ab8eade9d09",
+      "sector_0_1_5_then_active_counts": [
+        [
+          13,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        37,
+        21,
+        22
+      ],
+      "observed_conditional_information_log_score": 0.217233842285,
+      "log_score_99": [
+        -0.041197994567,
+        0.475665679136
+      ],
+      "archived_port5_A_B_both": [
+        [
+          7,
+          4,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          8,
+          7,
+          4
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.075,
+        0.05,
+        0.025
+      ],
+      "archived_individual_polarization_99": [
+        [
+          -0.395469590623,
+          0.545469590623
+        ],
+        [
+          -0.420469590623,
+          0.520469590623
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": 0.056708050185,
+      "extra_spectral_lines": [
+        [
+          [
+            109,
+            91,
+            136
+          ],
+          [
+            101,
+            51,
+            104
+          ]
+        ],
+        [
+          [
+            58,
+            28,
+            58
+          ],
+          [
+            66,
+            47,
+            79
+          ]
+        ],
+        [
+          [
+            65,
+            47,
+            64
+          ],
+          [
+            78,
+            20,
+            78
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": 0.0118319867522,
+      "abs_line_99": [
+        -0.402386709904,
+        0.426050683408
+      ],
+      "word_predicted_absolute_line_effect": 0.0137535991273,
+      "native_signed_mean_effect": -0.00410335653431,
+      "signed_mean_effect_exact": 0
+    },
+    {
+      "level": 2,
+      "addresses": 320,
+      "address_blocks": [
+        [
+          0,
+          320
+        ]
+      ],
+      "read_block_sha256": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e",
+      "file_archive_sha256": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e",
+      "sector_0_1_5_then_active_counts": [
+        [
+          47,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          43,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        166,
+        88,
+        66
+      ],
+      "observed_conditional_information_log_score": 0.180693776345,
+      "log_score_99": [
+        0.0514778579193,
+        0.309909694771
+      ],
+      "archived_port5_A_B_both": [
+        [
+          48,
+          44,
+          25
+        ],
+        [
+          16,
+          21,
+          8
+        ],
+        [
+          21,
+          17,
+          11
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.015625,
+        -0.0125,
+        0.009375
+      ],
+      "archived_individual_polarization_99": [
+        [
+          -0.219609795311,
+          0.250859795311
+        ],
+        [
+          -0.247734795311,
+          0.222734795311
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": -0.00666945636151,
+      "extra_spectral_lines": [
+        [
+          [
+            573,
+            308,
+            527
+          ],
+          [
+            515,
+            248,
+            485
+          ]
+        ],
+        [
+          [
+            275,
+            130,
+            267
+          ],
+          [
+            271,
+            195,
+            270
+          ]
+        ],
+        [
+          [
+            206,
+            130,
+            240
+          ],
+          [
+            193,
+            106,
+            181
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": -0.0274772471754,
+      "abs_line_99": [
+        -0.234586595503,
+        0.179632101153
+      ],
+      "word_predicted_absolute_line_effect": -0.0247842804264,
+      "native_signed_mean_effect": 0.00649981949003,
+      "signed_mean_effect_exact": 0
+    },
+    {
+      "level": 6,
+      "addresses": 81920,
+      "address_blocks": [
+        [
+          0,
+          81920
+        ]
+      ],
+      "read_block_sha256": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56",
+      "file_archive_sha256": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56",
+      "sector_0_1_5_then_active_counts": [
+        [
+          10234,
+          0
+        ],
+        [
+          10326,
+          0
+        ],
+        [
+          5153,
+          5123
+        ],
+        [
+          5088,
+          5112
+        ],
+        [
+          5138,
+          5128
+        ],
+        [
+          5049,
+          5054
+        ],
+        [
+          10254,
+          0
+        ],
+        [
+          10261,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        41075,
+        20428,
+        20417
+      ],
+      "observed_conditional_information_log_score": 0.215889720252,
+      "log_score_99": [
+        0.20781372535,
+        0.223965715153
+      ],
+      "archived_port5_A_B_both": [
+        [
+          9480,
+          9378,
+          4450
+        ],
+        [
+          4872,
+          4875,
+          2276
+        ],
+        [
+          5218,
+          5149,
+          2438
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.0042236328125,
+        0.0033447265625,
+        0.0019775390625
+      ],
+      "archived_individual_polarization_99": [
+        [
+          -0.0104785418945,
+          0.0189258075195
+        ],
+        [
+          -0.0113574481445,
+          0.0180469012695
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": 0.00262757373297,
+      "extra_spectral_lines": [
+        [
+          [
+            126634,
+            74435,
+            126739
+          ],
+          [
+            132316,
+            65162,
+            131914
+          ]
+        ],
+        [
+          [
+            61530,
+            41334,
+            61792
+          ],
+          [
+            63901,
+            34122,
+            64169
+          ]
+        ],
+        [
+          [
+            59890,
+            44021,
+            60105
+          ],
+          [
+            64817,
+            33124,
+            64715
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": -0.00185970066673,
+      "abs_line_99": [
+        -0.0148040349372,
+        0.0110846336038
+      ],
+      "word_predicted_absolute_line_effect": -0.00224539740012,
+      "native_signed_mean_effect": -0.000126503278339,
+      "signed_mean_effect_exact": 0
+    },
+    {
+      "level": 12,
+      "addresses": 5242880,
+      "address_blocks": [
+        [
+          8257536,
+          8519680
+        ],
+        [
+          25034752,
+          25296896
+        ],
+        [
+          41811968,
+          42074112
+        ],
+        [
+          58589184,
+          58851328
+        ],
+        [
+          75366400,
+          75628544
+        ],
+        [
+          92143616,
+          92405760
+        ],
+        [
+          108920832,
+          109182976
+        ],
+        [
+          125698048,
+          125960192
+        ],
+        [
+          142475264,
+          142737408
+        ],
+        [
+          159252480,
+          159514624
+        ],
+        [
+          176029696,
+          176291840
+        ],
+        [
+          192806912,
+          193069056
+        ],
+        [
+          209584128,
+          209846272
+        ],
+        [
+          226361344,
+          226623488
+        ],
+        [
+          243138560,
+          243400704
+        ],
+        [
+          259915776,
+          260177920
+        ],
+        [
+          276692992,
+          276955136
+        ],
+        [
+          293470208,
+          293732352
+        ],
+        [
+          310247424,
+          310509568
+        ],
+        [
+          327024640,
+          327286784
+        ]
+      ],
+      "read_block_sha256": "232830c6ae27b0795d7772bda49b6f5e1655b65a083f68fa1f8243b11d0c1552",
+      "file_archive_sha256": "86a95634e4414fe92f095c1a4c6599045bd5ecc3754072db77c7dae16e1d761e",
+      "sector_0_1_5_then_active_counts": [
+        [
+          656063,
+          0
+        ],
+        [
+          656240,
+          0
+        ],
+        [
+          328096,
+          327147
+        ],
+        [
+          327077,
+          328064
+        ],
+        [
+          328935,
+          327353
+        ],
+        [
+          326767,
+          327344
+        ],
+        [
+          654290,
+          0
+        ],
+        [
+          655504,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        2622097,
+        1310875,
+        1309908
+      ],
+      "observed_conditional_information_log_score": 0.215678265101,
+      "log_score_99": [
+        0.214668765738,
+        0.216687764463
+      ],
+      "archived_port5_A_B_both": [
+        [
+          607378,
+          607337,
+          294632
+        ],
+        [
+          310034,
+          310499,
+          143518
+        ],
+        [
+          324238,
+          324498,
+          151468
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.00270919799805,
+        0.00267009735107,
+        0.00151634216309
+      ],
+      "archived_individual_polarization_99": [
+        [
+          0.000871426159676,
+          0.00454696983642
+        ],
+        [
+          0.000832325512703,
+          0.00450786918945
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": 0.00274328098642,
+      "extra_spectral_lines": [
+        [
+          [
+            8096249,
+            4766531,
+            8102868
+          ],
+          [
+            8420199,
+            4146414,
+            8421291
+          ]
+        ],
+        [
+          [
+            3963876,
+            2581372,
+            3967248
+          ],
+          [
+            4147807,
+            2163826,
+            4149871
+          ]
+        ],
+        [
+          [
+            3826031,
+            2820588,
+            3825381
+          ],
+          [
+            4179470,
+            2126472,
+            4180586
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": -0.00268568019976,
+      "abs_line_99": [
+        -0.00430372198357,
+        -0.00106763841594
+      ],
+      "word_predicted_absolute_line_effect": -0.00266224845847,
+      "native_signed_mean_effect": -4.6013902304e-05,
+      "signed_mean_effect_exact": 0
+    },
+    {
+      "level": 13,
+      "addresses": 5242880,
+      "address_blocks": [
+        [
+          33423360,
+          33685504
+        ],
+        [
+          100532224,
+          100794368
+        ],
+        [
+          167641088,
+          167903232
+        ],
+        [
+          234749952,
+          235012096
+        ],
+        [
+          301858816,
+          302120960
+        ],
+        [
+          368967680,
+          369229824
+        ],
+        [
+          436076544,
+          436338688
+        ],
+        [
+          503185408,
+          503447552
+        ],
+        [
+          570294272,
+          570556416
+        ],
+        [
+          637403136,
+          637665280
+        ],
+        [
+          704512000,
+          704774144
+        ],
+        [
+          771620864,
+          771883008
+        ],
+        [
+          838729728,
+          838991872
+        ],
+        [
+          905838592,
+          906100736
+        ],
+        [
+          972947456,
+          973209600
+        ],
+        [
+          1040056320,
+          1040318464
+        ],
+        [
+          1107165184,
+          1107427328
+        ],
+        [
+          1174274048,
+          1174536192
+        ],
+        [
+          1241382912,
+          1241645056
+        ],
+        [
+          1308491776,
+          1308753920
+        ]
+      ],
+      "read_block_sha256": "7a9e0cc34649293559be7198395ba8cb49565ce9f7f48f318c713b825d4198de",
+      "file_archive_sha256": "e93b2fdab4f99412a773b5965841c22ce534dcd09cf11493928ec952f243b021",
+      "sector_0_1_5_then_active_counts": [
+        [
+          654124,
+          0
+        ],
+        [
+          656889,
+          0
+        ],
+        [
+          328379,
+          327541
+        ],
+        [
+          327582,
+          326943
+        ],
+        [
+          329013,
+          327431
+        ],
+        [
+          327230,
+          328257
+        ],
+        [
+          654501,
+          0
+        ],
+        [
+          654990,
+          0
+        ]
+      ],
+      "initial_frequency_counts": [
+        2620504,
+        1312204,
+        1310172
+      ],
+      "observed_conditional_information_log_score": 0.215522978347,
+      "log_score_99": [
+        0.214513478984,
+        0.21653247771
+      ],
+      "archived_port5_A_B_both": [
+        [
+          605588,
+          605059,
+          293334
+        ],
+        [
+          310608,
+          311232,
+          144052
+        ],
+        [
+          325864,
+          325801,
+          153155
+        ]
+      ],
+      "archived_polarization_causal_effect": [
+        0.00290985107422,
+        0.00277881622314,
+        0.00173625946045
+      ],
+      "archived_individual_polarization_99": [
+        [
+          0.00107207923585,
+          0.00474762291259
+        ],
+        [
+          0.000941044384774,
+          0.00461658806152
+        ]
+      ],
+      "word_predicted_polarization_causal_effect": 0.0028673065394,
+      "extra_spectral_lines": [
+        [
+          [
+            8091848,
+            4756620,
+            8089532
+          ],
+          [
+            8417173,
+            4152505,
+            8420386
+          ]
+        ],
+        [
+          [
+            3967056,
+            2581099,
+            3970117
+          ],
+          [
+            4155149,
+            2164323,
+            4157520
+          ]
+        ],
+        [
+          [
+            3827987,
+            2818577,
+            3832988
+          ],
+          [
+            4180677,
+            2121573,
+            4180950
+          ]
+        ]
+      ],
+      "spectral_radians": [
+        0.880436706031,
+        0.336296896761
+      ],
+      "native_absolute_line_causal_effect": -0.00270259897543,
+      "abs_line_99": [
+        -0.00432064075924,
+        -0.00108455719162
+      ],
+      "word_predicted_absolute_line_effect": -0.00270740542708,
+      "native_signed_mean_effect": 1.1950687412e-05,
+      "signed_mean_effect_exact": 0
+    }
+  ]
+}

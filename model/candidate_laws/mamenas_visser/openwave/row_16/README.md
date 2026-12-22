@@ -1,0 +1,35 @@
+# Nuclear rows 13–17 on the two archived face preparations
+
+Two simulated laboratories measured the six-site return, the two separate three-site returns, the material quadrupole and escape from the prepared region. All **36 held complex returns** agreed with the prediction made from the two fragment measurements. The neighbourhood and colour correlations alone therefore do not establish a binding energy. The six-site charge reader does resolve an axial quadrupole on the same preparation. [Design and declared apparatus](DESIGN.md) · [Raw bookings, clock counts, shape and exit records](results.json) · [Finite implications](FragmentRecords.lean)
+
+## Row 13
+
+**Partial.** The first one-mark and two-mark level-13 faces are \((0,1,5)\) and \((0,10,11)\) of cell 0. Observers can protect and identify a prepared three-colour determinant on either face. Its measured fidelity is at least 0.996831 after undoing the recorded local rotations. On the archived product launch the same upper bound is 0.003541. A second assay starting from independent colours heralds a determinant with fidelity above 0.99992 when its sector-preserving colour comparator retains and reuses the three stocks. Its acceptance is about 4.45% and 0.352% on the two respective words. The fresh comparison stocks and the retained-colour measurement have different effects on the delivered material. The supplied determinant also survives at separated ports. Neither that persistence nor the herald identifies three quark constituents held together by binding. [Face correlation measurements and product bound](../../../../experiments/mamenas_visser_family_measurements/nucleons/README.md) · [Distributed herald, refusals and changed instruments](../../../../experiments/mamenas_visser_family_measurements/assignments/colour_matter/README.md)
+
+## Row 14
+
+**Partial.** With the same one-mark reference the faces read 0 and +1. Two tested costs order the neutral face above the charged face on the chosen word. The squared-mismatch ratio is 1.05257–1.05259 across lab estimates and the angular-work ratio is 1.16289–1.16291. The independent form-factor experiment resolved an extended neutral source. Weighting its centre by repair effort and calibrating on the proton radius gives positive held neutral mean-square radii of +0.03587 and +0.03599 fm². The measured neutron electric radius is negative. A common rest-energy and electric-current interpretation would have to reproduce both the ordering and the sign. [Mass ordering and exact word-complement control](../../../../experiments/mamenas_visser_family_measurements/nucleons/mass/README.md) · [Signed profile, reference and uncertainty](../observer_metrology/charge_radius/README.md)
+
+## Row 15
+
+**Open.** A single physical proton anchor on the two-mark face predicts neutron energies of 987.60 and 1091.11 MeV from the two selected costs. Their respective 99% envelopes are 986.00–989.21 and 1088.05–1094.37 MeV, both excluding the held 939.565 MeV. A reversible splitting meter found zero connected work on the native product service. Adding an independent constant to both compact and fragment energies of either material word preserves every breakup count. These readings exclude the two proposed absolute-mass rules and leave a vacuum-referenced formation-energy measurement open. [Cost predictions, battery thresholds and offset freedom](../../../../experiments/mamenas_visser_family_measurements/nucleons/mass/README.md)
+
+## Row 16
+
+**Partial.** Place a copy of each face on disjoint addresses, choosing both nearest and farthest permissible face centres by proper rotations. The labels *n* and *p* denote the preparations from row 14. Each laboratory measured the compound and each separate fragment on matched native bookings, including idle services and dark readouts. There are six arrangements (nn, pn and pp at both separations) and three held nonzero stops. Each of the 36 complex compound returns agrees with the product forecast using independent detector draws. On the specified coherent implementation, conditional on any tape, the native sharp-sector rotation is a product over the sites. Its connected amplitude vanishes for the joined source against identically serviced fragments. A phase applied once per sweep across a contacting pair gives a resolved difference on 13 of the 18 held near returns and has no effect at the separated control. A comparator used in superposition must specify its reference-arm phase. The sector-only service statistics allow an additional scalar phase that this reference fixes. [Measurement implementation](__main__.py) · [Tensor and escape cross-checks](test_fragments.py) · [Single-face product-branch proof](../../../../experiments/mamenas_visser_family_measurements/nucleons/ProductBranch.lean)
+
+An independent reader measures all six tags and computes the second axial moment \(\sum_i (b_i-1/3)(3z_i^2-r_i^2)\) about the midpoint of the two face centres. On the near pn source its 99% interval is **[0.59016, 0.59964]**. On the far source it is **[0.80267, 0.81536]**, rounded outwards. The units are the calibrated material impulse times the squared native edge. The orientation, centre and constituent charge ruler are given in the design. Spatially separated preparations also have a quadrupole. A bound deuteron and a below-threshold energy for that same electrically calibrated object remain open. [All six configurations and transverse readings](results.json) · [Independent impulse ruler](../observer_metrology/charge/README.md)
+
+## Row 17
+
+**Partial on the mobile release.** The two- and three-mark releases exceed their independent fragmentation thresholds on the alternating cycle. The observer also distinguishes the first material exit from the first negative comparison. [Mobile inventories and first exit](../row_17/README.md)
+
+On the fixed face preparations, all native terminal censuses found zero marked material outside its enrolled ports, with \(2^{22}\) attempts per bank. Every sharp tag survives every native endpoint service, so the measured conservation premise implies zero first-exit probability for every finite booking tape. At nine sweeps the changed quarter-exchange gives a near-pn terminal outside probability in [0.90763, 0.91036], whereas the separately monitored probability of *ever* being outside exceeds 0.99868 in each lab. These instruments distinguish a return from continuous retention. Conservation of any installed word also protects separated sources. These records give neither a species-specific nuclear binding spectrum nor a finite halo lifetime. [Escape and full-word records](results.json) · [All-time word implication](FragmentRecords.lean)
+
+From the repository root, replay the two laboratories and the independent checks.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_16 --check
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_16
+(cd Lean && lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_16/FragmentRecords.lean)
+~~~

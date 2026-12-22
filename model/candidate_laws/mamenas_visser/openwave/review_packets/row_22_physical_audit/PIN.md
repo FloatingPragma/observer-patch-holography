@@ -1,0 +1,3 @@
+# Candidate and custody
+
+Zero-charge Mamenas–Visser, ordinary six-level service at 6bf94c39e82f255cdcab6e01a8593a3ba70c69d3, candidate file SHA-256 1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9. Preparation, interaction order, controller, records, scheduler, comparisons and terminal readings are local additions with digest-bound source. The preceding archive supplies continuity of the original qualification and earliest receipts. Official base 88bc21747808ac6acca23d35e8f2c2372a4906e5 has Interval Echo 09f062f77f7f540f2783f128ae6314c5d8b818ea in M10. The upstream head was rechecked during this study. [File-by-file custody](SOURCE_MAP.json) · [Decision and peer lines](UPSTREAM.json)

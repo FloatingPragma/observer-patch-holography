@@ -1,0 +1,317 @@
+{
+  "fine_pair_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "t": 0.125,
+  "analytic": [
+    {
+      "register_sources": [
+        0,
+        1,
+        3,
+        3,
+        3,
+        2
+      ],
+      "minimax_TV": 0.0555555555556,
+      "entropy_slope": 0.366204096223,
+      "information_loss_at_minus_plus": [
+        0.0136597540013,
+        0.0144479361978
+      ]
+    },
+    {
+      "register_sources": [
+        0,
+        1,
+        4,
+        3,
+        3,
+        2
+      ],
+      "minimax_TV": 0.0,
+      "entropy_slope": 0.462098120373,
+      "information_loss_at_minus_plus": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "register_sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minimax_TV": 0.0,
+      "entropy_slope": 0.0,
+      "information_loss_at_minus_plus": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "fine_held_counts": [
+    [
+      232338,
+      232508,
+      233030,
+      233117,
+      233642,
+      233802
+    ],
+    [
+      145923,
+      87573,
+      87362,
+      145623,
+      145194,
+      87176
+    ],
+    [
+      87314,
+      145382,
+      146180,
+      87450,
+      87712,
+      145671
+    ]
+  ],
+  "empirical": [
+    [
+      {
+        "frequencies": [
+          0.166141199067,
+          0.166262763357,
+          0.167188082123,
+          0.500407955453
+        ],
+        "fine_recovery_tv": 0.000271016856676,
+        "relative_entropy_lost": 3.35972373184e-07,
+        "negative_log_reference_mean": 1.24200514002
+      },
+      {
+        "frequencies": [
+          0.166141199067,
+          0.166262763357,
+          0.167188082123,
+          0.33377191822,
+          0.166636037233
+        ],
+        "fine_recovery_tv": 0.000187709564321,
+        "relative_entropy_lost": 2.11131530469e-07,
+        "negative_log_reference_mean": 1.56040640516
+      },
+      {
+        "frequencies": [
+          0.166141199067,
+          0.166262763357,
+          0.166636037233,
+          0.166698249546,
+          0.167073668674,
+          0.167188082123
+        ],
+        "fine_recovery_tv": 0.0,
+        "relative_entropy_lost": 0.0,
+        "negative_log_reference_mean": 1.79175946923
+      }
+    ],
+    [
+      {
+        "frequencies": [
+          0.208804165695,
+          0.125309973084,
+          0.124741897772,
+          0.541143963449
+        ],
+        "fine_recovery_tv": 0.0553732722235,
+        "relative_entropy_lost": 0.0135813820621,
+        "negative_log_reference_mean": 1.19725206104
+      },
+      {
+        "frequencies": [
+          0.208804165695,
+          0.125309973084,
+          0.124741897772,
+          0.416135914523,
+          0.125008048926
+        ],
+        "fine_recovery_tv": 0.000306932379005,
+        "relative_entropy_lost": 4.52772837729e-07,
+        "negative_log_reference_mean": 1.50331603335
+      },
+      {
+        "frequencies": [
+          0.208804165695,
+          0.125309973084,
+          0.125008048926,
+          0.20837488964,
+          0.207761024882,
+          0.124741897772
+        ],
+        "fine_recovery_tv": 0.0,
+        "relative_entropy_lost": 0.0,
+        "negative_log_reference_mean": 1.79175946923
+      }
+    ],
+    [
+      {
+        "frequencies": [
+          0.124786161104,
+          0.207774946442,
+          0.208187975287,
+          0.459250917167
+        ],
+        "fine_recovery_tv": 0.0558317814977,
+        "relative_entropy_lost": 0.0145615486667,
+        "negative_log_reference_mean": 1.28722076805
+      },
+      {
+        "frequencies": [
+          0.124786161104,
+          0.207774946442,
+          0.208187975287,
+          0.250335496614,
+          0.208915420553
+        ],
+        "fine_recovery_tv": 0.000187220687457,
+        "relative_entropy_lost": 2.80036985233e-07,
+        "negative_log_reference_mean": 1.61824012556
+      },
+      {
+        "frequencies": [
+          0.124786161104,
+          0.207774946442,
+          0.208915420553,
+          0.124980527619,
+          0.125354968994,
+          0.208187975287
+        ],
+        "fine_recovery_tv": 0.0,
+        "relative_entropy_lost": 0.0,
+        "negative_log_reference_mean": 1.79175946923
+      }
+    ]
+  ],
+  "simultaneous_99_TV_halfwidth": [
+    0.00388543263285,
+    0.00549627609994,
+    0.00549290523331
+  ],
+  "native_spectrometer": {
+    "conditional": [
+      {
+        "line": -1,
+        "probability": 0.770081068763,
+        "law_reverse_excess": 0.000136876339484,
+        "estimated_reverse_excess": 0.000137117055727,
+        "excess_99": [
+          0.000133024712288,
+          0.000141209399165
+        ],
+        "born_modular_contrast": 5.0124676195e-05,
+        "held_modular_contrast": 5.06792348973e-05,
+        "modular_99": [
+          4.78426385811e-05,
+          5.35158312135e-05
+        ]
+      },
+      {
+        "line": 0,
+        "probability": 0.187877839646,
+        "law_reverse_excess": -0.000271801631726,
+        "estimated_reverse_excess": -0.000271074403947,
+        "excess_99": [
+          -0.000279359621093,
+          -0.000262789186801
+        ],
+        "born_modular_contrast": -9.9534870898e-05,
+        "held_modular_contrast": -0.000100067965176,
+        "modular_99": [
+          -0.000105810840081,
+          -9.43250902707e-05
+        ]
+      },
+      {
+        "line": 1,
+        "probability": 0.0420410915905,
+        "law_reverse_excess": -0.00129255384105,
+        "estimated_reverse_excess": -0.00129224874441,
+        "excess_99": [
+          -0.00130976346835,
+          -0.00127473402048
+        ],
+        "born_modular_contrast": -0.000473338511181,
+        "held_modular_contrast": -0.000474065903529,
+        "modular_99": [
+          -0.000486206185042,
+          -0.000461925622015
+        ]
+      }
+    ],
+    "word_integrated_mean": 1.46164005378e-17,
+    "held_pair_orientation": [
+      [
+        105810237368,
+        105868286840
+      ],
+      [
+        25835599781,
+        25807601481
+      ],
+      [
+        5793024198,
+        5763157276
+      ]
+    ],
+    "held_coarse_cells": [
+      [
+        35270023678,
+        35289536374,
+        35289525675,
+        105829438481
+      ],
+      [
+        8611834928,
+        8602450562,
+        8602492806,
+        25826422966
+      ],
+      [
+        1930959296,
+        1921062135,
+        1920984197,
+        5783175846
+      ]
+    ],
+    "mutual_information_nats": 1.0951294331e-07,
+    "fine_vs_coarse_information_loss_nats": 8.7577449935e-08,
+    "enrollment": "All three outcomes of the third-port spectrometer from the same unbiased native-heralded source."
+  },
+  "signed_held_trials": 274877906944
+}

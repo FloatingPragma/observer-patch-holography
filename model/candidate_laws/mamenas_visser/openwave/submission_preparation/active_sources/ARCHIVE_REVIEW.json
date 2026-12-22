@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-29",
+  "status": "PASS",
+  "reviewer": "Independent Codex scientific reviewer of the signed active-source dossiers.",
+  "frozen_sha256": "99ed20613a581a45f5cb411e09b99db89c45d5615d6309c4cf246ea6aaaf6b77",
+  "review_sha256": "ec7b094ba23ac17abbe0f214d995c1d4e751ace6ca49ebd7b3a47c879b380e27",
+  "delivery_sha256": "a4ba4e7fb6e976ce87d891a9de918a840f64ea458d9a146f21c8a1239372283a",
+  "source_git": "f3ab345f9e918d24bd7195aa3224c17e4d42fa83",
+  "procedure_sha256": "dd4cf3b2983a362283a121b05a2c3b5538d7dd6125f1636fbe32bbe5e479b53a",
+  "reproduce": "In active_sources/review, use TMPDIR=/private/tmp python3 -B delivered_archives.py on macOS. A canonical (symlink-resolved) temporary path is required by the independent containment assertion. On other systems use an existing canonical temporary directory.",
+  "checks": [
+    "Every compressed container agrees with the issued delivery digest.",
+    "Every unique safe member is covered by the per-ZIP hash manifest; all included scientific-source and signed-review bytes match the reviewed versions.",
+    "All five bundled Git increments have the independently restored source fingerprints.",
+    "Local links from the archive front page, result filings, scientific decision and restoration instructions resolve inside fresh extraction roots.",
+    "Executed all five offline entrypoints afresh in each of four archives with isolated Python."
+  ],
+  "row_verdicts": {
+    "19": "HOLD",
+    "26": "HOLD",
+    "27": "HOLD",
+    "28": "HOLD"
+  },
+  "total_offline_entrypoint_executions": 20,
+  "archives": [
+    {
+      "row": "19",
+      "sha256": "8c4aa11ced67c5be654728c8065dd870866528c57d69890fa7ea23d93d118018",
+      "contents": 827,
+      "local_references": 77,
+      "entrypoints": {
+        "current.py": "6212ab390bc3a33bc5df2589c4c4be5a070821132b7df35b943633f9b46cc10c",
+        "physical_observables.py": "894292ce34fe1ad17556f17a6b3252d128a1aa990c8977559f1770314285a4f8",
+        "observer_records.py": "986052a13fa4efe918fbef54cb9a587c90036c21c23eef7eeb276046c32c4ee2",
+        "premises.py": "3b2df77fe42128366cfe480ff67eb73cfe4305fb9f6e63be2773463edffca1d7",
+        "headline.py": "cc27c8afa1d03c6a0df07a2908e1d0974581cf713982fd0b602d1c854458b6c5"
+      }
+    },
+    {
+      "row": "26",
+      "sha256": "cca453b68408a8fa571a6478dc1d2bbb41a83217e4c0640434fa18b5dd70c0dc",
+      "contents": 826,
+      "local_references": 77,
+      "entrypoints": {
+        "current.py": "1ec691a735780802508f8ea642da1de0874069757de4be22518a0d725181f5e6",
+        "physical_observables.py": "a1c8ddbd8d253b22c24f9aeb572fe0fe3fc579e3c81f4450b92f13d1c3070fbc",
+        "observer_records.py": "9dae80a8c51b4e7b010fb8cefa6822d0daf36527f55641adb54ec32d14d5f03a",
+        "premises.py": "302b6a10ce57ef75a026b863299581986c0b1103b0c2650fbf6369cb7d08243d",
+        "headline.py": "e8e27794feff5d5f3d5843523fb221181afa9f8034a60f8fcc6ac3e8f8872556"
+      }
+    },
+    {
+      "row": "27",
+      "sha256": "5a314cdb5b751dd2c3e9f8f24e4eb0e6aebbb69db88261cf6fe2fcaaa03b3a3a",
+      "contents": 826,
+      "local_references": 77,
+      "entrypoints": {
+        "current.py": "ee1e20889311aecedc5f562c0e3b98241e2eb5630fe2f43c68beea2313b1c75a",
+        "physical_observables.py": "4fd924a0dd07635d81b16a021d2478273b00e42d4be6dabf2caf48d7a65153db",
+        "observer_records.py": "8cdfdd345d2b854b8b245c83c3574d517ccadada530a0f09fe54601c51a1b058",
+        "premises.py": "1fc002db9bc4c1f14a4061285db60e61343c1c311434a5c2b0cc61ed287b2d0f",
+        "headline.py": "d132500e021fb43b7f0448e435dedde8a8e81f3eba0ade0ed32e726ebd4fc58d"
+      }
+    },
+    {
+      "row": "28",
+      "sha256": "f34c78b12e57d02679fa22f1dfda2b641d08e72328c58cd6156abc3e6a7eb035",
+      "contents": 827,
+      "local_references": 77,
+      "entrypoints": {
+        "current.py": "5addc93a9ff4f480edc5c6a459be57fc5d04d3ca3a2910409f1b78a6e5b66ab6",
+        "physical_observables.py": "dcc712cdaa41a443c5ed51df1693bbb861a469aa429708fe26d252ad40566659",
+        "observer_records.py": "59fd3cc1782bca6b1abce4d462db1d291effbc0b63d8dfd2393a901da191690f",
+        "premises.py": "81519519e97666dd19ed974ea06db7e58808cd3d5805a5dd3e7b195de00ca6be",
+        "headline.py": "6018da28292b1f5a327973c782cea5549f6e3108b52b4a06c9fe7051bd808a85"
+      }
+    }
+  ]
+}

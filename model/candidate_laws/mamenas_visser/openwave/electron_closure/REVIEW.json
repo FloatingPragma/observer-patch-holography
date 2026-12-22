@@ -1,0 +1,103 @@
+{
+  "candidate": "Mamenas–Visser",
+  "date": "2026-11-29",
+  "payload_sha256": "ac885b49a6a1e0192b5574e67ce75636bd94729d736dfd437e6a84b219c95b9b",
+  "report_sha256": {
+    "reviews/charge_stability.md": "358c780a32bdad25e4531af965c20fdd5281dbb22ff8c9737bf9dbbe62a726d6",
+    "reviews/check_charge_stability.py": "dbdfe8af996d111ffb29eb8beaea187fa9343fdeb408de0a58ac6970209ed304",
+    "reviews/check_filing.py": "6e7f090ffcb71ef15997de7eb410a73e8dd2bb36ca0775d03423c3050181df2b",
+    "reviews/energy_clock.md": "f3173b0701409d7b428cc740c9955c3a5a19db812c8fff9a2c5ef3db60d0400b",
+    "reviews/energy_clock.py": "951180d6e2274e55e3044f7da791108d0bb371dceadd13e7395243845c4a04df",
+    "reviews/field.md": "bb3f3591a95bb25e47b26b02dcb00b63e47afee044b5cefbbe33c5108f7100b8",
+    "reviews/field_check.py": "e76927f96a6b600d6d7559b46e4c45b390e34e3e388cbeb2137249a007e24ff9",
+    "reviews/filing.md": "a746ace6aa68d9c1a29570c3116c0afeb4fc2b59fa3285adbfad29ad1257be6e"
+  },
+  "rows": {
+    "OW-01": {
+      "finding": "The directly observed integer changes under native continuation. The protected class and split obstruction remain open.",
+      "grade": "partial",
+      "packet_sha256": "1af8dd508ebddabb24413edeac1427bb90a30af92c61a36f2e3786e2d5ab42b2",
+      "reports": [
+        "reviews/charge_stability.md",
+        "reviews/check_charge_stability.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-02": {
+      "finding": "The simulated timing match survives an independent calibration and the lower-gap attachment fails the bare two-meter check. Rest calorimetry and one-anchor cross-validation remain open.",
+      "grade": "partial",
+      "packet_sha256": "bc3668fd1d8f973cdcb92bdbce5c290817c5246a0f8cce0e5f4aba64b0f89315",
+      "reports": [
+        "reviews/energy_clock.md",
+        "reviews/energy_clock.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-03": {
+      "finding": "The sign records resolve four transitions. Autonomy, between-booking phase lift and equality with the independently determined source rest energy remain open.",
+      "grade": "partial",
+      "packet_sha256": "fc948627bfa87c29b31952078af4daea9dbd82aea1c76c645bead0decba0afca",
+      "reports": [
+        "reviews/energy_clock.md",
+        "reviews/energy_clock.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-04": {
+      "finding": "Two zero-leakage challenge effects imply single-mark persistence on the registered pair service. Symmetric alternatives and the documented chronology leave the historical application choice open.",
+      "grade": "demonstrated",
+      "packet_sha256": "e585349e0005bb5b7afd5cfcfbc3539a4c86198ca353f0bd25f1451427aafaa7",
+      "reports": [
+        "reviews/charge_stability.md",
+        "reviews/check_charge_stability.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-05": {
+      "finding": "The exterior pickup distinguishes the prepared polarizations before the sharp comparison. A stationary dipole and Larmor response on that charged source remain open.",
+      "grade": "open",
+      "packet_sha256": "b03e01e624ae5aede90f0686e2923c08eb91f4a9f4dcb9de3d235692d2096a38",
+      "reports": [
+        "reviews/field.md",
+        "reviews/field_check.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-06": {
+      "finding": "The relative constituent spin is measurable in calibrated angular units. The total spatial action and freely retained records do not establish an electron field carrying a half-unit.",
+      "grade": "open",
+      "packet_sha256": "ecd85bd99d914f0077dc8030ff878c3a1222f66d2c25045a29c64d1ede16f490",
+      "reports": [
+        "reviews/field.md",
+        "reviews/field_check.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-07": {
+      "finding": "The addressed full turn gives a negative fringe. Whole spatial turns give a positive fringe. The whole-core full or partial OpenWave signatures remain open.",
+      "grade": "open",
+      "packet_sha256": "2ec9cf6e816d8236a9ef6ef33df5a29ce422abb8ad3a6e0d3832248a6efbe257",
+      "reports": [
+        "reviews/field.md",
+        "reviews/field_check.py",
+        "reviews/filing.md",
+        "reviews/check_filing.py"
+      ],
+      "verdict": "HOLD"
+    }
+  },
+  "scientific_zip_sha256": "958df817dfb5f718934e07d6b8a97fe74b97293e15ed8407a3ad16b7348c4633",
+  "scope": "Independent local scientific HOLD review. No upstream filing or award."
+}

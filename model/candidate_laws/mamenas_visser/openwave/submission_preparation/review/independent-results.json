@@ -1,0 +1,175 @@
+{
+  "OW-19": {
+    "local_charge_nats": 0.05770186825989237,
+    "local_charge_independent_99": [
+      0.05734689024980028,
+      0.05805790701047778
+    ],
+    "action_probabilities_native_and_fair": {
+      "-1/24": [
+        "29/144",
+        "55/72",
+        "5/144"
+      ],
+      "1/24": [
+        "35/144",
+        "49/72",
+        "11/144"
+      ]
+    },
+    "collar_under_same_action_controls": {
+      "native": 0.0577622650466621,
+      "fair": 0.0
+    },
+    "active_sources_for_same_density": [
+      1,
+      -2
+    ],
+    "middle_radius_accelerations_for_same_total": [
+      -0.4444444444444444,
+      -1.3333333333333333
+    ],
+    "theory_nats": 0.057762265046662105,
+    "remote_counts": [
+      512,
+      512,
+      0,
+      512,
+      3029,
+      3331
+    ],
+    "arrival_medians": [
+      43.0,
+      43.0
+    ],
+    "training": 35,
+    "held": 39,
+    "speed_medians": [
+      22.05564906173823,
+      7.480782521157053
+    ],
+    "two_radius_pairs": 19,
+    "two_radius_speed_medians": [
+      6.531358223179907,
+      24.012873397334964
+    ],
+    "lens_band_intersections": {
+      "All": 2,
+      "LTG": 4
+    }
+  },
+  "OW-26": {
+    "weak_full_cell_modular_secant": 0.2559859457677195,
+    "cal_normalization": 12511.476016570867,
+    "three_source_determinant": -0.057108188190119535,
+    "determinant_independent_99": [
+      -0.06127699660483305,
+      -0.05293959131050985
+    ]
+  },
+  "OW-27": {
+    "probe": {
+      "first_internal": {
+        "hits": [
+          [
+            1024,
+            1024
+          ],
+          [
+            1024,
+            1024
+          ],
+          [
+            0,
+            1024
+          ],
+          [
+            1024,
+            1024
+          ],
+          [
+            3023,
+            4096
+          ],
+          [
+            3356,
+            4096
+          ]
+        ],
+        "interaction": -0.081298828125,
+        "joint_99": [
+          -0.12887186133739592,
+          -0.033379496463521674
+        ],
+        "pure_prediction": -0.08333333333333333
+      },
+      "first_polarimeter": {
+        "hits": [
+          [
+            1024,
+            1024
+          ],
+          [
+            1024,
+            1024
+          ],
+          [
+            0,
+            1024
+          ],
+          [
+            1024,
+            1024
+          ],
+          [
+            3023,
+            4096
+          ],
+          [
+            3356,
+            4096
+          ]
+        ],
+        "interaction": -0.081298828125,
+        "joint_99": [
+          -0.12887186133739592,
+          -0.033379496463521674
+        ],
+        "pure_prediction": -0.08333333333333333
+      }
+    },
+    "area": {
+      "area_slopes_from_edge_counts": [
+        -0.025684079935230197,
+        0.025720249093186293
+      ],
+      "reference_differentials_from_30_responses": [
+        -0.02568482198536623,
+        0.02568482198536623
+      ]
+    }
+  },
+  "OW-28": {
+    "screen": {
+      "202": {
+        "nats": 3.369254034015016e+122,
+        "lambda_m2": 1.0708227949228358e-52,
+        "H_lambda_kms_Mpc": 55.26744968982198
+      },
+      "212": {
+        "nats": 3.532918917971329e+128,
+        "lambda_m2": 1.0212161969402655e-58,
+        "H_lambda_kms_Mpc": 0.05397211883771678
+      }
+    },
+    "posterior": {
+      "rows": 59891,
+      "weight": 169444.0,
+      "mean": 2.9677036022648546,
+      "sd": 0.03977658418420325,
+      "level202_offset_sd": -4.2842892137934605,
+      "below_202_weight": 20.0
+    },
+    "tested_gateway_ever_stop_upper_bound": 5.740745469541127e-09
+  }
+}

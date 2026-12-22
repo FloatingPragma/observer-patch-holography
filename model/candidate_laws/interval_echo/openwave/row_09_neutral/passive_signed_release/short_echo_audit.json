@@ -1,0 +1,78 @@
+{
+  "scope": "Independent native small receiver verification, on unopened balanced arms",
+  "physical_rails": [
+    1,
+    38,
+    39,
+    42,
+    44,
+    22
+  ],
+  "prepared_reference_pins": [
+    0,
+    12
+  ],
+  "quantum_clock": {
+    "labels_per_register": 2048,
+    "registers": 4,
+    "distinct_delays": 8189
+  },
+  "vacuum_witness_leakage": 7.0025840751407e-18,
+  "cold_preparation_leakage": 7.643426110211991e-18,
+  "parity_commutator_error": 2.1668067279874265e-15,
+  "vacuum_parity": 1.0000000000000955,
+  "cold_preparation_parity": 1.000000000000152,
+  "complete_parent_bank": [
+    {
+      "preparation": "sham",
+      "parent_record": 1,
+      "direct": 1.986597489951818e-30,
+      "covariance": 0.0,
+      "absolute_error": 1.986597489951818e-30
+    },
+    {
+      "preparation": "sham",
+      "parent_record": -1,
+      "direct": 6.49244436610288e-30,
+      "covariance": 0.0,
+      "absolute_error": 6.49244436610288e-30
+    },
+    {
+      "preparation": "sham",
+      "parent_record": null,
+      "direct": 1.6945926561454097e-30,
+      "covariance": 0.0,
+      "absolute_error": 1.6945926561454097e-30
+    },
+    {
+      "preparation": "parent",
+      "parent_record": 1,
+      "direct": 0.13267136426366527,
+      "covariance": 0.13267136426226098,
+      "absolute_error": 1.4042933482727449e-12
+    },
+    {
+      "preparation": "parent",
+      "parent_record": -1,
+      "direct": 0.08923813209532558,
+      "covariance": 0.0892381320943824,
+      "absolute_error": 9.43176092782494e-13
+    },
+    {
+      "preparation": "parent",
+      "parent_record": null,
+      "direct": 0.16382958893925312,
+      "covariance": 0.16382958893751923,
+      "absolute_error": 1.7338908087083382e-12
+    }
+  ],
+  "source_sha256": {
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/short_echo_audit.py": "f44af7b3b9d2b1e96a1d2079a94952b815b05c2985b81d995c076bf004c68c46",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/calendar.py": "a6b9e830ff9af4a572a4afd2797f8c1faf94ee5bd2ead13c243bd9984eb39ac1",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parity.py": "5fb75355727de7a109d65801866f4bd87fc42d0432b421e2728f69e288c7629f",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/validate.py": "e7dfcac35dfa693371a6aac0178f64e0723071a4e9f81a50eb4e8f4659f02ced",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/verify.py": "e8c087a0e4d6e4967c70fef7a94871d77338d0bfd7935a6bc6f6144a2aa362ac",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/emitter.py": "9234e5f85db47afd14ab01ab97986c4255df7b37a2fcb0cb40e189f55241656b",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/apparatus.py": "91c602f401af661514406d9fea4a09a22bf2bba716f259d4d344b675a3c6f427"
+  }
+}

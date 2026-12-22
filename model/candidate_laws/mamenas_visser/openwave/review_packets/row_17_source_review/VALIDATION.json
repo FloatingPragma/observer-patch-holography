@@ -1,0 +1,95 @@
+{
+  "source_sha256": "4f41339ab35216008d3d525f61bf3585f23a41f6320169e251ac836cfeb8b975",
+  "previous_sha256": "b2e36b7afdd719d1b6c545f7008a61ff88cc482b525440929733af0606108493",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.019,
+      "output": "east: 231449/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998915; 38928/77588 upper neutral transfers; spin-one <= 0.000305.\nwest: 232243/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998918; 38423/77194 upper neutral transfers; spin-one <= 0.000305."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.material_daughters"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.051,
+      "output": "material daughter receipt e3ffca178a78d7acb14eadff506a325892b285f678bd606a08efac68214de935"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.material_daughters.resource",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.604,
+      "output": "two-catalogue-face source receipt 651629db5a52a161bddc363b09d435acbf5c58dbf929cbd9c5603ee5459be08b"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.material_daughters",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.983,
+      "output": "material daughter rejected by the native clock, constituent, or outgoing-receiver gate"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.material_daughters.resource",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 1.388,
+      "output": "commissioned resource fails its trace-pair comparison"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.23,
+      "output": "PASS independent six-face source, native crossed maps, resource, clocks, spin and neutral receiver"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.021,
+      "output": "Verified 34 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.08,
+      "output": "east: 231449/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998915; 38928/77588 upper neutral transfers; spin-one <= 0.000305.\nwest: 232243/2097152 intact-source charge exits at eight ready opportunities; target fidelity >= 0.998918; 38423/77194 upper neutral transfers; spin-one <= 0.000305."
+    }
+  ]
+}

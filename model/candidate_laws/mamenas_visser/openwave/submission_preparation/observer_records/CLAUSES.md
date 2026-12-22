@@ -1,0 +1,29 @@
+# Official criteria and local cell wording
+
+OpenWave scores Interval Echo at its adopted M10 pin. These local findings concern Mamenas–Visser at zero port charge. Each scientific decision below is HOLD. The public matrix, roadmap, names of marked comparison cells and the two row-4 review decisions are bound to the earlier dossier. [Official criteria and precedents](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+## 19 · Dark matter candidate
+
+The literal static test is a stable neutral massive state. The proposed particle-free interpretation must independently reproduce the observations attributed to that state. The ordinary clocks and transmitted heat identify a preserved overlap correlation on the prepared seam. Energy, pressure and the metric at the ordinary coupling must link that same source to orbital and lensing records. The section's finite work discriminator is $3E(2V)<4E(V)$ on a closed isotropic doubling when the finite work gives the pressure entering active stress. For an instantaneous gravitational sign this requires constant pressure through the step or independently controlled pressure variation. Two endpoint energies alone do not determine that derivative. The two optical clocks in the actual experiment can disagree on that doubling. The native astronomical distribution and the literal state have separate open clauses.
+
+**Cell wording.** Five calibrated contact directions reconstructed a conserved overlap charge from energy delivered to cold receivers. The held difference after 128 services was +0.06047 nats. Always-connected sinks had zero expected energy contrast. Switching them on different joint records gave transfers of opposite signs. Regional pressure, ordinary gravitational coupling, a galactic source distribution and the literal stable neutral massive state remain open.
+
+## 26 · Newtonian limit
+
+OpenWave asks for attractive inverse-square acceleration between masses through the stated gravitoelectromagnetic route, with gravitational strength derived from the model. On the prepared cube of sector odds, a saturated ceiling on independently measured bulk entropy and reference information gives an exact finite stationarity statement. Correctable challenge information can depend on which addresses the same boundary instruments interrogate. A local disturbance propagates, while the ordinary sector score stays in place. The area of a proper ball, independently conserved mass and stress, their coupling and two-body force have no complete joint measurement here. The paper's weak-field proposition applies once those premises hold.
+
+**Cell wording.** On a fixed reconstructed clock-volume family, material entropy rose 0.135957 nats while independently decoded reference information fell 0.135972 nats. A finite information ceiling explains the cancellation. Changing addresses with the same three gateways and service budget changes the boundary reading. Its proper-area calibration, conserved moving mass and the inverse-square force at model-derived strength remain open.
+
+## 27 · Local metric phenomena
+
+The official tests are light bending and gravitational clock dilation or Shapiro delay on a common mass-generated geometry. The private launch and sham on the same native chamber give a receiver-only arrival, including in the reverse direction. Pooling intermediate signs across a sector cut can produce a plausible route without any causal signal at its destination. The source herald independently assures a causal origin but selects nearly the same material in the two charge mixtures. Neither a photon's null path nor clock or radar-delay differences on a mass-sourced metric follow from this selection.
+
+**Cell wording.** Two source observers selected a quiet material preparation using forty native comparison marks. The remote observer registered 7,330 of 7,346 launches and zero of 7,136 shams in the two directions by sweep 64. Time-ordered marks pooled across a closed bridge can coexist with exact receiver isolation. A common gravitational light path, bending and proper-clock or Shapiro delay remain open.
+
+## 28 · Cosmological constant and acceleration
+
+The official test requires the model mechanism to derive the cosmological constant without a fit, with a falsification and declared gaps. Under the additional level-202 horizon identification the conditional value is $1.070822795\times10^{-52}\,\mathrm{m}^{-2}$. Permitting spatial curvature on the same measured data leaves the level below the central 95% posterior interval. An observable refutation of the proposed binary capacity would be a within-sector polarization message read across the native closed cut. The single-receiver upper bound excludes this code's area identification under its specified ensemble. A distributed correctable record code, a physical horizon and its native selection need independent derivations. Changing the future equation of state illustrates a nonunique inference from past clocks and supplies no parameter-free repair of the amplitude.
+
+**Cell wording.** At most 151 of 81,920 cells could relay fixed-sector polarization messages to one receiver, even granting perfect internal relay. An independent branch bound excludes this one-bit-per-cell interpretation of horizon capacity on the fair-sector preparation at level 202 with overwhelming probability. The conditional vacuum is 4.28 posterior standard deviations below flat DESI BAO+CMB and 4.19 below with spatial curvature free. Horizon selection remains open.
+
+The local prospective protocols specify the control for every claimed precursor. The signed review is the G6 disposition for this extension. G8, support for every clause of each official criterion, is open in all four cases. The full original checklists retain their scope, including public registration, pin nomination and owner authorization.

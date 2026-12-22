@@ -1,0 +1,43 @@
+{
+  "scorecard": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model evaluate --check",
+    "code": 0,
+    "observed": "evaluation files are current"
+  },
+  "private_links": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_private_links.py",
+    "code": 0,
+    "observed": "private links: 0 file(s)"
+  },
+  "documentation": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_docs_policy.py",
+    "code": 0,
+    "observed": "docs policy OK: 19 files, 0 known violation(s) exempted"
+  },
+  "registry": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_observables.py",
+    "code": 0,
+    "observed": "observables: 179 (Demonstrated 8, Conditional 52, Partial 75, Open 44)\npremises: 177 (Demonstrated 46, Conditional 0, Partial 67, Open 64)\ncompletion: 32.8%"
+  },
+  "research_and_stage_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "code": 0,
+    "observed": "........................................................................ [ 17%]\n........................................................................ [ 35%]\n........................................................................ [ 53%]\n........................................................................ [ 70%]\n........................................................................ [ 88%]\n...............................................                          [100%]\n407 passed in 44.58s"
+  },
+  "evaluation_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/evaluation",
+    "code": 0,
+    "observed": "...................................................                      [100%]\n51 passed in 22.84s"
+  },
+  "finite_lean": [
+    {
+      "working_directory": "Lean",
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/IndependentBanks.lean",
+      "sha256": "fd9522cfd386bfc70e5a0393a3a9a811a14e81329359586e8466bf6f9f52cadf",
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "previous_package_intact": true,
+  "test_context": "The full-stage collector resolves package-relative imports in source-mapped staged tests and verifies every mapped Python file against its original bytes. The evaluator checks that both the current demonstrated reading and the separately documented OW-04 full-credit experiment occur in its evidence."
+}

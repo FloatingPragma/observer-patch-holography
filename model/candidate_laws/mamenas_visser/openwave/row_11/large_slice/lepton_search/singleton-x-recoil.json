@@ -1,0 +1,110 @@
+{
+  "archive_capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "rows_ports_A_B_C": [
+    [
+      6396870,
+      8
+    ],
+    [
+      6396871,
+      10
+    ],
+    [
+      6396871,
+      0
+    ]
+  ],
+  "material_marks_A_B_C": [
+    1,
+    1,
+    0
+  ],
+  "one_turn_phase_gap_rad": 0.22738553251363558,
+  "native_X": [
+    {
+      "sweep": 1,
+      "shared_negative_count": 2,
+      "original_source_reader_bits": [
+        1,
+        0
+      ],
+      "original_peer_reader_bits": [
+        0,
+        0
+      ],
+      "two_calibrated_oriented_recoil_probabilities": [
+        0.0,
+        0.0
+      ],
+      "one_turn_rung_probabilities_on_original_X_before_after": [
+        [
+          0.43258856342597507,
+          0.13482287314805014,
+          0.4325885634259757
+        ],
+        [
+          0.422990642617535,
+          0.15401871476492987,
+          0.4229906426175354
+        ]
+      ],
+      "two_candidate_marked_energy_means_relative_to_empty": [
+        0.22738553251363572,
+        0.4547710650272714
+      ],
+      "two_candidate_mean_increments_across_the_posted_turn": [
+        -1.942890293094024e-16,
+        -3.3306690738754696e-16
+      ]
+    },
+    {
+      "sweep": 2,
+      "shared_negative_count": 6,
+      "original_source_reader_bits": [
+        1,
+        1
+      ],
+      "original_peer_reader_bits": [
+        0,
+        0
+      ],
+      "two_calibrated_oriented_recoil_probabilities": [
+        0.0,
+        0.0
+      ],
+      "one_turn_rung_probabilities_on_original_X_before_after": [
+        [
+          0.4970232870720097,
+          0.0059534258559791895,
+          0.4970232870720099
+        ],
+        [
+          0.490790409841972,
+          0.018419180316055647,
+          0.49079040984197186
+        ]
+      ],
+      "two_candidate_marked_energy_means_relative_to_empty": [
+        0.2273855325136354,
+        0.4547710650272709
+      ],
+      "two_candidate_mean_increments_across_the_posted_turn": [
+        8.326672684688674e-17,
+        2.7755575615628914e-16
+      ]
+    }
+  ],
+  "largest_recoil_probability_for_either_sign_after_retaining_both_SWAPS": 0.0,
+  "one_mark_reference_probabilities_plus_minus": [
+    [
+      0.9999999999999998,
+      0.0
+    ],
+    [
+      0.0,
+      0.9999999999999998
+    ]
+  ],
+  "energy_ledgers_shift_per_mark": 0.22738553251363558,
+  "scope": "Original 10M X source. The increment is for the calibrated internal rung dial. The two rival empty-reference energies illustrate nonidentifiability at fixed total mark count, in radians per reference turn, without an SI calibration."
+}

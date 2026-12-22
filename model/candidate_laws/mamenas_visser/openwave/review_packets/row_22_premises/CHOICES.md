@@ -1,0 +1,5 @@
+# Choices that can change OW-22
+
+The enrolled preparation, conditional like-stock copies, retained path, first-arrival stopping rule, and cold store are supplied. Dephasing only the source or skipping its joint encounter removes the heat difference. The slow phase-return relocation and retraced route test reversibility. The spatial router, two endpoint clocks and positive centre-field control are separate supplied apparatus. The latter was chosen to yield an area law and cannot supply a native tension. The 64-hop trajectory and the 67-hop maximum of the separate all-pairs study refer to different tests.
+
+For the shared meter classification the selector uses the earlier cell cycle and counts. Aligning its ordinary axes or bypassing transport changes the invariant readings. The unconditioned, arbitrary-offer premise is required. A fixed material-plus-clock cycle determines a different question. [Controls](CONTROLS.md) · [Method](METHOD_NOTE.md) · [Original designs and alternatives](source.tar.gz)

@@ -1,0 +1,114 @@
+{
+  "source_sha256": "816fcc2c23bdb31f0c9fa13251d2778e8d9c6f5cfb7cf607e31dd83526ab0170",
+  "previous_sha256": "dec6380758c4b76f61aa0c96df71cb0c90bb3a67956b12805ee5cc64a371fc50",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/headline.py",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.121,
+      "output": "Stationary source, temporal signs and conditional screening passed count replay."
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.094,
+      "output": "{\n  \"175321\": {\n    \"balanced\": [\n      -1.002256921539096,\n      -0.9977430784609042\n    ],\n    \"conjugate\": [\n      0.9977434050182136,\n      1.0022565949817865\n    ],\n    \"equal_stock\": [\n      -0.002159743458164632,\n      0.0023531956775027945\n    ],\n    \"dephased\": [\n      -0.002220660757095505,\n      0.002293674738593762\n    ],\n    \"short_clock\": [\n      -0.8682815918621839,\n      -0.8637677407379974\n    ],\n    \"weak_exchange\": [\n      -0.24726279068724555,\n      -0.2446239383373366\n    ],\n    \"fine_clock\": [\n      -3.769208936561249e-05,\n      -2.59379476309039e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012796917263295052,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0020475067678744816,\n      \"gate_phase_error_per_bond\": 1.9600155786125122e-09\n    },\n    \"odd_energy_read\": [\n      -0.002098983254229288,\n      0.002414328500416674\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3208824559450596\n    ]\n  },\n  \"175327\": {\n    \"balanced\": [\n      -1.0022558954198764,\n      -0.9977441045801235\n    ],\n    \"conjugate\": [\n      0.9977435156899312,\n      1.0022564843100688\n    ],\n    \"equal_stock\": [\n      -0.0017966673891295257,\n      0.0027170848872473553\n    ],\n    \"dephased\": [\n      -0.002052488516282012,\n      0.002461675285592868\n    ],\n    \"short_clock\": [\n      -0.8677621951171497,\n      -0.8632475982106713\n    ],\n    \"weak_exchange\": [\n      -0.24710673821737986,\n      -0.24446721515608058\n    ],\n    \"fine_clock\": [\n      -3.765238307136065e-05,\n      -2.5898231539959333e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012406381482047793,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0019850210423738896,\n      \"gate_phase_error_per_bond\": 1.8646772178067656e-09\n    },\n    \"odd_energy_read\": [\n      -0.0022788480618393366,\n      0.0022367147718172133\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3207955072875057\n    ]\n  }\n}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.bulk_response.measure",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 11.845,
+      "output": "SOURCES.json 42a0108d95d2023121a69b8fc08c140d8ce975ea1f667eba357c9b0781158d65\nRECORDS.json e4edbdb7e639d99e388bc4edd489b04bc62a2fdfdf09176e4280c3ca72e5bb67"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 11.803,
+      "output": "Two live signed comparisons, shuttles, stationary work and three complete ring spectra reproduced."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.115,
+      "output": "Readout rejected: stationary source does not pass the registered bulk sign, face and colour comparison"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 2.394,
+      "output": "Balanced exchange rejected by the delivered parity clock, Y=-0.000164 +/- 0.002258."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.092,
+      "output": "native exchange parity and hand"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.661,
+      "output": "{\n  \"stationary_compared_edges_and_faces\": 2700,\n  \"sibling_strengths\": [\n    {\n      \"distance\": 1,\n      \"interior_minmax\": [\n        0.03387522957898478,\n        0.0395655754645371\n      ]\n    },\n    {\n      \"distance\": 2,\n      \"interior_minmax\": [\n        0.036084526366349935,\n        0.0460226888639306\n      ]\n    },\n    {\n      \"distance\": 3,\n      \"interior_minmax\": [\n        0.038616510331041284,\n        0.0428714179802048\n      ]\n    }\n  ],\n  \"routed_bonds\": 0,\n  \"live_word_matrix_verified\": true,\n  \"twist_meter_gates\": 34,\n  \"perfect_cloud_bridge\": [\n    0.44444444444444514,\n    0.22222222222222204,\n    0.11111111111111124,\n    0.2222222222222223\n  ],\n  \"independent_opposite_pin_bounds\": {\n    \"5\": {\n      \"1\": [\n        0.5384615384615384,\n        0.7928932188134524,\n        0.759402847953992\n      ],\n      \"2\": [\n        0.15555555555555556,\n        0.8749999999999998,\n        0.7928932188134523\n      ]\n    },\n    \"10\": {\n      \"1\": [\n        0.5151515151515151,\n        0.635691603231706,\n        0.621119140198438\n      ],\n      \"2\": [\n        0.11724137931034484,\n        0.6522409349774265,\n        0.6378559019292782\n      ],\n      \"3\": [\n        0.07555555555555556,\n        0.5483044811707664,\n        0.4435377159960854\n      ],\n      \"4\": [\n        0.06227106227106227,\n        0.49385511313679437,\n        0.4386936007058714\n      ],\n      \"5\": [\n        0.058823529411764705,\n        0.47745751406263137,\n        0.39821952183419485\n      ]\n    },\n    \"20\": {\n      \"1\": [\n        0.5068493150684932,\n        0.5647838088370689,\n        null\n      ],\n      \"2\": [\n        0.10724637681159421,\n        0.5683651114450639,\n        null\n      ],\n      \"3\": [\n        0.06324786324786325,\n        0.4473643263434173,\n        null\n      ],\n      \"4\": [\n        0.046658259773013876,\n        0.3697520972005307,\n        null\n      ],\n      \"5\": [\n        0.038183694530443756,\n        0.32067525427954435,\n        null\n      ],\n      \"6\": [\n        0.03324348607367475,\n        0.28871420168695927,\n        null\n      ],\n      \"7\": [\n        0.030204081632653063,\n        0.26774357453609743,\n        null\n      ],\n      \"8\": [\n        0.02835249042145594,\n        0.2544634561102216,\n        null\n      ],\n      \"9\": [\n        0.027346637102734665,\n        0.24708592579183827,\n        null\n      ],\n      \"10\": [\n        0.02702702702702703,\n        0.24471741852423234,\n        null\n      ]\n    }\n  }\n}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.086,
+      "output": "Verified 32 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.584,
+      "output": "Stationary source, temporal signs and conditional screening passed count replay.\n{\n  \"175321\": {\n    \"balanced\": [\n      -1.002256921539096,\n      -0.9977430784609042\n    ],\n    \"conjugate\": [\n      0.9977434050182136,\n      1.0022565949817865\n    ],\n    \"equal_stock\": [\n      -0.002159743458164632,\n      0.0023531956775027945\n    ],\n    \"dephased\": [\n      -0.002220660757095505,\n      0.002293674738593762\n    ],\n    \"short_clock\": [\n      -0.8682815918621839,\n      -0.8637677407379974\n    ],\n    \"weak_exchange\": [\n      -0.24726279068724555,\n      -0.2446239383373366\n    ],\n    \"fine_clock\": [\n      -3.769208936561249e-05,\n      -2.59379476309039e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012796917263295052,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0020475067678744816,\n      \"gate_phase_error_per_bond\": 1.9600155786125122e-09\n    },\n    \"odd_energy_read\": [\n      -0.002098983254229288,\n      0.002414328500416674\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3208824559450596\n    ]\n  },\n  \"175327\": {\n    \"balanced\": [\n      -1.0022558954198764,\n      -0.9977441045801235\n    ],\n    \"conjugate\": [\n      0.9977435156899312,\n      1.0022564843100688\n    ],\n    \"equal_stock\": [\n      -0.0017966673891295257,\n      0.0027170848872473553\n    ],\n    \"dephased\": [\n      -0.002052488516282012,\n      0.002461675285592868\n    ],\n    \"short_clock\": [\n      -0.8677621951171497,\n      -0.8632475982106713\n    ],\n    \"weak_exchange\": [\n      -0.24710673821737986,\n      -0.24446721515608058\n    ],\n    \"fine_clock\": [\n      -3.765238307136065e-05,\n      -2.5898231539959333e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012406381482047793,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0019850210423738896,\n      \"gate_phase_error_per_bond\": 1.8646772178067656e-09\n    },\n    \"odd_energy_read\": [\n      -0.0022788480618393366,\n      0.0022367147718172133\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3207955072875057\n    ]\n  }\n}"
+    }
+  ]
+}

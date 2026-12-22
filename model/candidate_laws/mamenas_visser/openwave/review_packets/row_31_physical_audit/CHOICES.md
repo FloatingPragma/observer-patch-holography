@@ -1,0 +1,3 @@
+# Choices and causal contribution
+
+The Green source, matching timetable, two waiting holes, input orientation masking and unmasking, admitted domain, terminal frame and completed-motion clocks are supplied. Independent pilot and uniform-control acquisitions feed the native seam service. A data stock conditioned on a fixed known pure orientation has zero self-minus rate. The pooled and renewed source variants implement different clock operations. The deep-level reference is fixed before the held ratios. The long Ramsey read was added after inspecting the calculated poles. [Deciding interventions](CONTROLS.md) · [Complete protocol and alternatives](source.tar.gz) · [Independent challenge](SCIENCE.json)

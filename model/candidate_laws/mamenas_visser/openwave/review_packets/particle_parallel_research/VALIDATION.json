@@ -1,0 +1,30 @@
+{
+  "schema": "oph.mv.parallel_particle_validation.v1",
+  "focused_pytest": {
+    "result": "PASS",
+    "tests": 28
+  },
+  "lean_components": {
+    "particle_hole": "PASS",
+    "modal_attachment": "PASS",
+    "phase_transport": "PASS",
+    "coulomb_source": "PASS",
+    "full_sign_shell": "PASS"
+  },
+  "independent_component_reviews": "PASS at their stated scope, independence limits in each review",
+  "visual_browser_check": false,
+  "browser_verification": "HTTP source checks and dynamic JavaScript function rendering; no visual-browser claim",
+  "source_of_counts": "Seeded simulated draws from calculated finite laws; no physical-laboratory acquisition",
+  "offline_reader": {
+    "result": "PASS",
+    "bound_reviews": 6,
+    "phase_banks": 84,
+    "coulomb_banks": 32,
+    "full_sign_binary_banks": 420,
+    "particle_hole_fates": 78192,
+    "count_preserving_mutation": "REJECTED",
+    "fidelity_summary_mutation": "REJECTED"
+  },
+  "atlas_dynamic_render_combinations": 52,
+  "atlas_source_links_checked": 53
+}

@@ -1,0 +1,43 @@
+{
+  "checked": "2026-11-29 Asia/Bangkok",
+  "environment": "repository .venv; OPENBLAS_NUM_THREADS=1",
+  "commands": [
+    {
+      "command": "python -m model evaluate --check",
+      "exit_status": 0,
+      "output": "evaluation files are current"
+    },
+    {
+      "command": "python tools/check_private_links.py",
+      "exit_status": 0,
+      "output": "private links: 0 file(s)"
+    },
+    {
+      "command": "python tools/check_docs_policy.py",
+      "exit_status": 0,
+      "output": "docs policy OK: 19 files, 0 known violation(s) exempted"
+    },
+    {
+      "command": "python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+      "exit_status": 0,
+      "output": "........................................................................ [ 24%]\n........................................................................ [ 48%]\n........................................................................ [ 72%]\n........................................................................ [ 97%]\n........                                                                 [100%]\n296 passed in 19.95s"
+    }
+  ],
+  "grade": "open",
+  "filing": {
+    "official_status": "🚧 M10 Interval Echo",
+    "decision": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L458",
+    "stage_label": "Mamenas–Visser full-credit submission",
+    "resubmission": "HOLD",
+    "review": "openwave/mamenas_visser/row_22/README.md"
+  },
+  "registry": "model/evaluation/openwave_criteria.json",
+  "registry_sha256": "c8ff8ed2d32a209dd912dcc7549a43dcffb078c0c4d6a3051068e01b6dfed185",
+  "registered_source": "model/candidate_laws/mamenas_visser/openwave/assessments.json",
+  "scientific_output": {
+    "label": "Minimum colour comparison work with unrestricted interiors at every separation",
+    "source": "model/candidate_laws/mamenas_visser/openwave/row_22/free_interior/README.md",
+    "kind": "mixed"
+  },
+  "earlier_checks": "An early currentness check detected stale generated outputs while the local source assessments were being updated. Regenerated the evaluation and reran the check. Earlier partial archive attempts are recorded in REVIEW.md where applicable."
+}

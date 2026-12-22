@@ -1,0 +1,736 @@
+{
+  "schema": "mv.openwave.29.maxwell_modes.v1",
+  "ring_tape_sha256": "b0ffc85b5ecfccdfdf7986dc93d171b0171218e376d8becb4b4b4e707a4fb101",
+  "live_tape_sha256": "8817be8ea3820f38ea7875bd7aa4fef2095a8e355dd95a74071c975fe682eadc",
+  "joint_count_failure_upper": 0.005065917969,
+  "summary": [
+    {
+      "level": 12,
+      "root": 0,
+      "cell": 1354180,
+      "ports": [
+        1,
+        5,
+        4,
+        3,
+        8
+      ],
+      "ring_seed": 114817,
+      "live_seed": 225071,
+      "arms": {
+        "native": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.527617057073,
+              0.54673438037
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.005078788024
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170365667326,
+              1.181052575945
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.527221659108,
+              0.546338982405
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.004824237481
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.17015200184,
+              1.180838910459
+            ]
+          }
+        },
+        "native_clock_corrected": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018626479869
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007255771429
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170365667326,
+              1.181052575945
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018205254838
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007058622763
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.17015200184,
+              1.180838910459
+            ]
+          }
+        },
+        "compensated_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.010299975987
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170814700322,
+              1.180373361981
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170429749402,
+              1.181116658021
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.010013014358
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170651005571,
+              1.180209667229
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170296242873,
+              1.180983151492
+            ]
+          }
+        },
+        "gapped_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.037241395696,
+              0.056358718993
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139709769818,
+              1.149268431477
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170324646192,
+              1.181011554811
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.037438391298,
+              0.056555714596
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139883547068,
+              1.149442208726
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170238053328,
+              1.180924961947
+            ]
+          }
+        }
+      },
+      "far_tilt_determinant_99": [
+        0.003635744436,
+        0.003653896836
+      ],
+      "phase_contrasts": {
+        "near": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "native_far": {
+          "XX_99": [
+            -1.2254805e-05,
+            1.0041975e-05
+          ],
+          "XY_99": [
+            -1.0431923e-05,
+            1.1864857e-05
+          ]
+        },
+        "coherent_far": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "measured_then_exchanged": {
+          "XX_99": [
+            -1.0677224e-05,
+            1.1619555e-05
+          ],
+          "XY_99": [
+            -1.1735563e-05,
+            1.0561216e-05
+          ]
+        }
+      }
+    },
+    {
+      "level": 12,
+      "root": 0,
+      "cell": 1354180,
+      "ports": [
+        1,
+        5,
+        4,
+        3,
+        8
+      ],
+      "ring_seed": 114833,
+      "live_seed": 225079,
+      "arms": {
+        "native": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.527278558594,
+              0.546395881892
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.005203998263
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170317306056,
+              1.181004214674
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.527605284957,
+              0.546722608255
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.00518608914
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170289623024,
+              1.180976531643
+            ]
+          }
+        },
+        "native_clock_corrected": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018901962733
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007375771615
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170317306056,
+              1.181004214674
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.01844177994
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007186580264
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170289623024,
+              1.180976531643
+            ]
+          }
+        },
+        "compensated_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.00991745515
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170723068022,
+              1.180281729681
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170059036506,
+              1.180745945125
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.009911279696
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170591208104,
+              1.180149869762
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.17019280784,
+              1.180879716459
+            ]
+          }
+        },
+        "gapped_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.037253385303,
+              0.056370708601
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139843956171,
+              1.14940261783
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170239007568,
+              1.180925916187
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.038094349437,
+              0.057211672734
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139787812045,
+              1.149346473704
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170165877446,
+              1.180852786064
+            ]
+          }
+        }
+      },
+      "far_tilt_determinant_99": [
+        0.00363545103,
+        0.003653602685
+      ],
+      "phase_contrasts": {
+        "near": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "native_far": {
+          "XX_99": [
+            -1.118971e-05,
+            1.110707e-05
+          ],
+          "XY_99": [
+            -1.1019638e-05,
+            1.1277141e-05
+          ]
+        },
+        "coherent_far": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "measured_then_exchanged": {
+          "XX_99": [
+            -1.0781714e-05,
+            1.1515065e-05
+          ],
+          "XY_99": [
+            -1.2565182e-05,
+            9.731597e-06
+          ]
+        }
+      }
+    },
+    {
+      "level": 13,
+      "root": 0,
+      "cell": 7651098,
+      "ports": [
+        2,
+        3,
+        8,
+        7,
+        10
+      ],
+      "ring_seed": 114817,
+      "live_seed": 225071,
+      "arms": {
+        "native": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.808919331482,
+              0.828036654779
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.004894300289
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170045745325,
+              1.180732653944
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.80840623081,
+              0.827523554108
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.005046076973
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170141933627,
+              1.180828842246
+            ]
+          }
+        },
+        "native_clock_corrected": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018216287505
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007038127174
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170045745325,
+              1.180732653944
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018467493091
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.00740668403
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170141933627,
+              1.180828842246
+            ]
+          }
+        },
+        "compensated_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.009926874391
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170941038764,
+              1.180499700422
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.17013134776,
+              1.180818256379
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.010010648232
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170679082204,
+              1.180237743863
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170298982432,
+              1.180985891051
+            ]
+          }
+        },
+        "gapped_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.037634103834,
+              0.056751427131
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139908800626,
+              1.149467462284
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.169892918825,
+              1.180579827444
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.037980759827,
+              0.057098083124
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139923411065,
+              1.149482072724
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.16992393239,
+              1.180610841009
+            ]
+          }
+        }
+      },
+      "far_tilt_determinant_99": [
+        9.5167712e-05,
+        0.00010213117
+      ],
+      "phase_contrasts": {
+        "near": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "native_far": {
+          "XX_99": [
+            -8.262538e-06,
+            1.4034242e-05
+          ],
+          "XY_99": [
+            -1.0704618e-05,
+            1.1592161e-05
+          ]
+        },
+        "coherent_far": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "measured_then_exchanged": {
+          "XX_99": [
+            -1.4559268e-05,
+            7.737512e-06
+          ],
+          "XY_99": [
+            -8.967327e-06,
+            1.3329453e-05
+          ]
+        }
+      }
+    },
+    {
+      "level": 13,
+      "root": 0,
+      "cell": 7651098,
+      "ports": [
+        2,
+        3,
+        8,
+        7,
+        10
+      ],
+      "ring_seed": 114833,
+      "live_seed": 225079,
+      "arms": {
+        "native": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.808653647576,
+              0.827770970873
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.005078318088
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170330391825,
+              1.181017300444
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.80858777213,
+              0.827705095427
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.00499531831
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170037111052,
+              1.180724019671
+            ]
+          }
+        },
+        "native_clock_corrected": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018326499541
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007125648242
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170330391825,
+              1.181017300444
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.018625316956
+            ],
+            "winding_1_minus_0_one_word_99": [
+              0.0,
+              0.007156955321
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170037111052,
+              1.180724019671
+            ]
+          }
+        },
+        "compensated_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.010010258779
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170506206399,
+              1.180064868058
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170189682035,
+              1.180876590654
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.0,
+              0.010157200347
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.170906474653,
+              1.180465136312
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170171709415,
+              1.180858618034
+            ]
+          }
+        },
+        "gapped_guide": {
+          "1": {
+            "homogeneous_second_difference_99": [
+              0.037865227033,
+              0.056982550331
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.139745760031,
+              1.14930442169
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170189078108,
+              1.180875986727
+            ]
+          },
+          "-1": {
+            "homogeneous_second_difference_99": [
+              0.037556399616,
+              0.056673722914
+            ],
+            "winding_1_minus_0_one_word_99": [
+              1.13975861175,
+              1.149317273408
+            ],
+            "initial_spatial_tag_difference_99": [
+              1.170086914289,
+              1.180773822908
+            ]
+          }
+        }
+      },
+      "far_tilt_determinant_99": [
+        9.5168269e-05,
+        0.000102131607
+      ],
+      "phase_contrasts": {
+        "near": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "native_far": {
+          "XX_99": [
+            -9.357555e-06,
+            1.2939225e-05
+          ],
+          "XY_99": [
+            -1.0638014e-05,
+            1.1658765e-05
+          ]
+        },
+        "coherent_far": {
+          "XX_99": [
+            0.99998885161,
+            1.00001114839
+          ],
+          "XY_99": [
+            -1.00001114839,
+            -0.99998885161
+          ]
+        },
+        "measured_then_exchanged": {
+          "XX_99": [
+            -1.2206867e-05,
+            1.0089913e-05
+          ],
+          "XY_99": [
+            -1.3751178e-05,
+            8.545601e-06
+          ]
+        }
+      }
+    }
+  ]
+}

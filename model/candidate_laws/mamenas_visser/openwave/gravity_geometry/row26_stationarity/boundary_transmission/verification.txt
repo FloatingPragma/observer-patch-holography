@@ -1,0 +1,14 @@
+ordinary [('same_admixture', np.float64(-0.11682807), np.float64(-1.2402631), [-1.3921, -1.09718]), ('opposite_admixtures', np.float64(0.0), np.float64(0.0), [-0.1462, 0.14787])]
+six_uniform [('same_admixture', np.float64(-0.17361111), np.float64(-1.93529378), [-2.08555, -1.7783]), ('opposite_admixtures', np.float64(0.0), np.float64(0.0), [-0.16221, 0.14365])]
+reversed_sectors [('same_admixture', np.float64(-0.22113618), np.float64(-2.17973253), [-2.33642, -2.05857]), ('opposite_admixtures', np.float64(-0.0076863), np.float64(-0.07576366), [-0.21518, 0.06121])]
+Matter [('same_admixture', np.float64(4.2791630642470295), [np.float64(4.261250276149713), np.float64(4.297073668740165)]), ('opposite_admixtures', np.float64(0.2583624185386597), [np.float64(0.24031165424598555), np.float64(0.276412858086168)])]
+ordinary_modular price 3.45825943728549
+0_same_admixture 4.275346 [np.float64(4.240065), np.float64(4.310628)]
+0_opposite_admixtures 0.251852 [np.float64(0.21657), np.float64(0.287134)]
+1_same_admixture 0.000102 [np.float64(-0.03518), np.float64(0.035384)]
+uniform_sharp price None
+0_same_admixture -7.3e-05 [np.float64(-0.035047), np.float64(0.034902)]
+0_opposite_admixtures 0.000514 [np.float64(-0.034461), np.float64(0.035489)]
+1_same_admixture 0.001914 [np.float64(-0.033061), np.float64(0.036889)]
+Verified complete raw and activation joints, terminal marginals, exact signed slopes and independent ordinary pricing.
+Verified the native setting, ordinary control and sharp boundary detector.

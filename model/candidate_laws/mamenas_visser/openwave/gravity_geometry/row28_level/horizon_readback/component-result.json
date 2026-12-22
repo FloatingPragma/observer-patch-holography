@@ -1,0 +1,26 @@
+{
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "core_sector_words_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "core_owner_bytes_sha256": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+  "core_owners": 10003960,
+  "core_radius": 2582,
+  "sectors": {
+    "0": {
+      "matched_gateways_in_core": 3750472,
+      "maximum_gateways_in_one_component": 32,
+      "owners_in_replayed_largest_gateway_component": 33,
+      "ports_in_replayed_largest_gateway_component": 228,
+      "independently_reconstructed_cycle_count": 659
+    },
+    "1": {
+      "matched_gateways_in_core": 3747059,
+      "maximum_gateways_in_one_component": 32,
+      "owners_in_replayed_largest_gateway_component": 33,
+      "ports_in_replayed_largest_gateway_component": 235,
+      "independently_reconstructed_cycle_count": 697
+    }
+  },
+  "single_owner_signal_maximum_gateway_distance": 34,
+  "certified_start_radius": 2548,
+  "certified_start_owners": 9742279
+}

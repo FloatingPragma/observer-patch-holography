@@ -1,0 +1,553 @@
+{
+  "source_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+  "source_contrast": 0.022081729585890518,
+  "shots_per_setting": 262144,
+  "stations": [
+    {
+      "seed": 270031,
+      "calibration": {
+        "optical": {
+          "positive_x_y": [
+            246149,
+            193705
+          ],
+          "interval": [
+            0.4875310473726428,
+            0.5093361794994065
+          ]
+        },
+        "0_to_1": {
+          "positive_x_y": [
+            258065,
+            163484
+          ],
+          "interval": [
+            0.23899308733984057,
+            0.2607905055578212
+          ]
+        },
+        "1_to_2": {
+          "positive_x_y": [
+            258139,
+            163523
+          ],
+          "interval": [
+            0.239148450227673,
+            0.26093234727420783
+          ]
+        },
+        "known_load": {
+          "photons_before": 1,
+          "store_before": 0,
+          "counts_by_photons_and_store_after": [
+            [
+              0,
+              0,
+              130904
+            ],
+            [
+              131240,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "ports": {
+        "1": {
+          "clear_neighbor": 0,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131048
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131096
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 131370
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 130774
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "2": {
+          "clear_neighbor": 3,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131249
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 130895
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 130988
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 131156
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "4": {
+          "clear_neighbor": 3,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131078
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131066
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 131427
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 130717
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "10": {
+          "clear_neighbor": 0,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 130849
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131295
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 130990
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 131154
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 270041,
+      "calibration": {
+        "optical": {
+          "positive_x_y": [
+            246201,
+            194085
+          ],
+          "interval": [
+            0.489903632173294,
+            0.5116709333310269
+          ]
+        },
+        "0_to_1": {
+          "positive_x_y": [
+            257976,
+            163525
+          ],
+          "interval": [
+            0.2394580685920797,
+            0.26126814792119685
+          ]
+        },
+        "1_to_2": {
+          "positive_x_y": [
+            258007,
+            162936
+          ],
+          "interval": [
+            0.23502959517441382,
+            0.25685877620908387
+          ]
+        },
+        "known_load": {
+          "photons_before": 1,
+          "store_before": 0,
+          "counts_by_photons_and_store_after": [
+            [
+              0,
+              0,
+              131128
+            ],
+            [
+              131016,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "ports": {
+        "1": {
+          "clear_neighbor": 0,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131135
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131009
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 130913
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 131231
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "2": {
+          "clear_neighbor": 3,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131276
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 130868
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 131233
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 130911
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "4": {
+          "clear_neighbor": 3,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 130900
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131244
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 131510
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 130634
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        },
+        "10": {
+          "clear_neighbor": 0,
+          "records": {
+            "one_rung": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 1,
+                "after": 0,
+                "count": 131037
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 131107
+              }
+            ],
+            "two_rungs": [
+              {
+                "material": 0,
+                "photons": 1,
+                "before": 2,
+                "after": 0,
+                "count": 130925
+              },
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 2,
+                "after": 2,
+                "count": 131219
+              }
+            ],
+            "empty_store": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 0,
+                "after": 0,
+                "count": 262144
+              }
+            ],
+            "pulse_off": [
+              {
+                "material": 1,
+                "photons": 0,
+                "before": 1,
+                "after": 1,
+                "count": 262144
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "headline": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/headline.py"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe.field"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+    ]
+  ],
+  "mutations": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/headline.py",
+      "--mutate"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/review/audit_check.py"
+    ]
+  ]
+}

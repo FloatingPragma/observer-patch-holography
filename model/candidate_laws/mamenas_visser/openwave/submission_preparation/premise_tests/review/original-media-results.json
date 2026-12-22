@@ -1,0 +1,53 @@
+{
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "source_19": {
+    "L0.deep.native.npz": {
+      "archive_sha256": "80fe983d4252aaa146abace5b7d398acb4e9f1bf50d64241c21d4d2624ed4734",
+      "original_marker_mean": 1.0,
+      "original_marker_variance": 0.0,
+      "coaddressed_correlation": -0.021354704873039514,
+      "permuted_correlation": -1.3575781864604577e-05,
+      "sites": 240
+    },
+    "L0.haar.native.npz": {
+      "archive_sha256": "a112cce56409c158022456a23b70025435207c074d35cb2cea278e1d3cd98d92",
+      "original_marker_mean": 0.4891026737805244,
+      "original_marker_variance": 0.08281066646202616,
+      "coaddressed_correlation": 0.9264321852712827,
+      "permuted_correlation": 0.03604163171130588,
+      "sites": 240
+    },
+    "L2.deep.native.npz": {
+      "archive_sha256": "9ae77af6367ea0a0a96a67b6a3fe356e0b82bb0090ba88c8ac27276212f30fc5",
+      "original_marker_mean": 1.0,
+      "original_marker_variance": 0.0,
+      "coaddressed_correlation": 0.0072654022990786896,
+      "permuted_correlation": 0.010631352111800685,
+      "sites": 3840
+    },
+    "L2.haar.native.npz": {
+      "archive_sha256": "d96a3a115fd1487b79e62075bfe26dfe808078154b1f1864eead7164eaf6414d",
+      "original_marker_mean": 0.4960105293622444,
+      "original_marker_variance": 0.08147567942226888,
+      "coaddressed_correlation": 0.9193428366782794,
+      "permuted_correlation": 0.005345715532039743,
+      "sites": 3840
+    }
+  },
+  "stars_28": {
+    "12": {
+      "strata": 80,
+      "central_children": 10240,
+      "isolated": 1233,
+      "original_bytes_read": 737280,
+      "all_exported_fields_verified": true
+    },
+    "13": {
+      "strata": 80,
+      "central_children": 10240,
+      "isolated": 1296,
+      "original_bytes_read": 737280,
+      "all_exported_fields_verified": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "scalar-neutral-mixing-v1",
+  "matched_appointments": "../scalar_material_probe/design.json",
+  "collective_trace_clock": "../collective_scalar_clock/design.json",
+  "weak_frame": "use the fixed count-four gateway rotation as the third axis and the first nonparallel archived central triplet axis to orient the remaining axes",
+  "charge_phase": "multiply the mean of the two unit mark readings by one half, so the candidate phase generator is 1/2 on the marked pair and zero on the clear blank",
+  "neutral_comparison": "compare the held gateway rotation with positive and negative central phases of half its third-axis angle, on separate copies of every clock-matched preparation",
+  "prepared_doublet": "use the declared equal-coupling control g=g'=1 in the finite electroweak form, with normalized lower doublet vacuum and independent spin-half generators",
+  "shots_per_bank": 1048576,
+  "lab_seeds": [5730023, 5730029]
+}

@@ -1,0 +1,98 @@
+{
+  "design_sha256": "49e6386eab00310fba508c454c5a95bc5fc57cc9f1ae68fa3bd782a3a1dc2072",
+  "ordered_quiet_port_pairs": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      11,
+      8
+    ]
+  ],
+  "silent_word_information": 0.6841403241983034,
+  "screens": {
+    "0": {
+      "sha256": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+      "bytes": 60,
+      "gateways": 30,
+      "silent": 8,
+      "complete_record_floor": 0.27365612967932135
+    },
+    "1": {
+      "sha256": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+      "bytes": 240,
+      "gateways": 120,
+      "silent": 64,
+      "complete_record_floor": 0.5473122593586427
+    },
+    "2": {
+      "sha256": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+      "bytes": 960,
+      "gateways": 480,
+      "silent": 308,
+      "complete_record_floor": 0.658485062040867
+    },
+    "6": {
+      "sha256": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+      "bytes": 245760,
+      "gateways": 122880,
+      "silent": 96332,
+      "complete_record_floor": 0.804499581429089
+    },
+    "12": {
+      "sha256": "9cb4c5c7e1bf139767d667995d3bb1cc49585c1132b91dbaaab512af236cbffb",
+      "bytes": 1006632960,
+      "gateways": 503316480,
+      "silent": 399274788,
+      "complete_record_floor": 0.8140801873997713
+    },
+    "13": {
+      "sha256": "fc9303d5488b34aea2faf88ecaf02db0797c3b40474e468b4cccb4b1bf1f8e07",
+      "bytes": 4026531840,
+      "gateways": 2013265920,
+      "silent": 1597247424,
+      "complete_record_floor": 0.8141557652356215
+    }
+  }
+}

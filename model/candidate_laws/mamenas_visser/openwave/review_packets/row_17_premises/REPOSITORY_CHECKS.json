@@ -1,0 +1,49 @@
+{
+  "evaluation": {
+    "command": "python -m model evaluate --check",
+    "exit_code": 0,
+    "output": "evaluation files are current"
+  },
+  "private_links": {
+    "command": "python tools/check_private_links.py",
+    "exit_code": 0,
+    "output": "private links: 0 file(s)"
+  },
+  "docs_policy": {
+    "command": "python tools/check_docs_policy.py",
+    "exit_code": 0,
+    "output": "docs policy OK: 19 files, 0 known violation(s) exempted"
+  },
+  "observable_register": {
+    "command": "python tools/check_observables.py",
+    "exit_code": 0,
+    "output": "observables: 179 (Demonstrated 8, Conditional 52, Partial 75, Open 44)\npremises: 177 (Demonstrated 46, Conditional 0, Partial 67, Open 64)\ncompletion: 32.8%"
+  },
+  "row_suites": {
+    "command": "python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "exit_code": 0,
+    "output": "........................................................................ [ 20%]\n........................................................................ [ 40%]\n........................................................................ [ 60%]\n........................................................................ [ 80%]\n......................................................................   [100%]\n358 passed in 70.52s (0:01:10)"
+  },
+  "evaluation_tests": {
+    "command": "python -B -m pytest -q model/evaluation",
+    "exit_code": 0,
+    "output": "...................................................                      [100%]\n51 passed in 62.17s (0:01:02)"
+  },
+  "lean": [
+    {
+      "cwd": "Lean",
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/JointMeters.lean",
+      "exit_code": 0
+    },
+    {
+      "cwd": "Lean",
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/LocalCharge.lean",
+      "exit_code": 0
+    },
+    {
+      "cwd": "Lean",
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/DaughterRecords.lean",
+      "exit_code": 0
+    }
+  ]
+}

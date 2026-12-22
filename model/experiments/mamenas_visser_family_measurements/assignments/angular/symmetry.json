@@ -1,0 +1,31 @@
+{
+  "key": "angular",
+  "group": "Icosahedral geometry",
+  "label": "Angular multiplets on a common chart",
+  "sym": "A₅ · 3 and 3′",
+  "lead": "On the same twelve physical directions, a circular probe gives a dipole on one material and the sampled 3′ cubic on the other.",
+  "rows": [
+    [
+      "Held measurements",
+      "Three fitted addresses predicted nine other ports and eight supplied analyzer directions in each lab."
+    ],
+    [
+      "Dipole rejection",
+      "In the second material, the closest dipole missed by at least 0.55924 and 0.55932 RMS in the two labs."
+    ],
+    [
+      "Invisible harmonic",
+      "Four of seven cubic directions are invisible on the twelve ports, including xyz. The off-grid response uses an explicit cubic analyzer."
+    ],
+    [
+      "Aligned real source",
+      "Every exact signed mean is zero. The largest observed signed port reading was 0.00672 in magnitude, rounded up."
+    ]
+  ],
+  "finding": "The measured odd angular patterns distinguish two triplet representations on this level-13 tape. Both the source polarization and the off-grid detector enter the test. The port counts leave the missing cubic directions, continuum extension and spacetime particle spin undetermined.",
+  "sources": [
+    "wired_angular",
+    "wired_angular_data",
+    "angular_multiplets"
+  ]
+}

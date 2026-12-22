@@ -1,0 +1,217 @@
+{
+  "source_row_port": [
+    6396870,
+    8
+  ],
+  "peer_row_port": [
+    6396871,
+    10
+  ],
+  "original_capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "original_distinct_signed_bits_checked": 1464,
+  "original_terminal_bits_checked": 240,
+  "first_sweep": {
+    "dates": 1,
+    "complete_orders_terminal_first": {
+      "XYZ": 1
+    },
+    "terminal_labels": {
+      "X": 1
+    },
+    "equal_date_mean_out_by_in": [
+      [
+        0.013772617741,
+        0.019319407121,
+        0.027659184406
+      ],
+      [
+        0.009102780494,
+        0.050757300194,
+        0.003490620811
+      ],
+      [
+        0.011243348586,
+        0.002619128158,
+        0.039058287639
+      ]
+    ],
+    "equal_date_mean_order": "XYZ",
+    "equal_date_mean_minimum_directed_excess": 0.0008714926523865907
+  },
+  "sweeps_2_to_500": {
+    "dates": 499,
+    "complete_orders_terminal_first": {
+      "XYZ": 82,
+      "XZY": 41,
+      "YXZ": 2,
+      "YZX": 10,
+      "ZXY": 26,
+      "ZYX": 36,
+      "unresolved": 302
+    },
+    "terminal_labels": {
+      "X": 123,
+      "Y": 12,
+      "Z": 62,
+      "unresolved": 302
+    },
+    "equal_date_mean_out_by_in": [
+      [
+        0.212098663955,
+        0.177618121151,
+        0.269490965575
+      ],
+      [
+        0.194011134517,
+        0.437650221287,
+        0.034866695725
+      ],
+      [
+        0.222711771825,
+        0.065818193957,
+        0.38511658711
+      ]
+    ],
+    "equal_date_mean_order": null,
+    "equal_date_mean_minimum_directed_excess": -0.0163930133652212
+  },
+  "held_sweeps_501_to_1000": {
+    "dates": 500,
+    "complete_orders_terminal_first": {
+      "XYZ": 75,
+      "XZY": 39,
+      "YXZ": 10,
+      "YZX": 15,
+      "ZXY": 27,
+      "ZYX": 21,
+      "unresolved": 313
+    },
+    "terminal_labels": {
+      "X": 114,
+      "Y": 25,
+      "Z": 48,
+      "unresolved": 313
+    },
+    "equal_date_mean_out_by_in": [
+      [
+        0.203723221857,
+        0.168376046578,
+        0.262480744611
+      ],
+      [
+        0.186583981426,
+        0.417238242436,
+        0.034328996647
+      ],
+      [
+        0.212665090616,
+        0.063917927995,
+        0.369026399443
+      ]
+    ],
+    "equal_date_mean_order": null,
+    "equal_date_mean_minimum_directed_excess": -0.018207934847556617
+  },
+  "held_donor_only": {
+    "dates": 500,
+    "complete_orders_terminal_first": {
+      "XYZ": 65,
+      "XZY": 2,
+      "YXZ": 12,
+      "YZX": 21,
+      "ZXY": 30,
+      "ZYX": 44,
+      "unresolved": 326
+    },
+    "terminal_labels": {
+      "X": 67,
+      "Y": 33,
+      "Z": 74,
+      "unresolved": 326
+    },
+    "equal_date_mean_out_by_in": [
+      [
+        0.348235750206,
+        0.26197475198,
+        0.395263126525
+      ],
+      [
+        0.306827747819,
+        0.641033317807,
+        0.051349400444
+      ],
+      [
+        0.344936501975,
+        0.096991930213,
+        0.553387473031
+      ]
+    ],
+    "equal_date_mean_order": null,
+    "equal_date_mean_minimum_directed_excess": -0.0448529958394242
+  },
+  "first_held_witness_per_terminal_label": {
+    "X": {
+      "first_held_sweep": 502,
+      "minimum_directed_excess": 0.003859450270414456,
+      "out_by_in_per_launch": [
+        [
+          0.04577198231,
+          0.039182970601,
+          0.096121081218
+        ],
+        [
+          0.026838311856,
+          0.179810083864,
+          0.007222799604
+        ],
+        [
+          0.085826562346,
+          0.011082249875,
+          0.1178415151
+        ]
+      ]
+    },
+    "Z": {
+      "first_held_sweep": 507,
+      "minimum_directed_excess": 0.003192711803777115,
+      "out_by_in_per_launch": [
+        [
+          0.288923103037,
+          0.194490353136,
+          0.361256941742
+        ],
+        [
+          0.276413930827,
+          0.632240575763,
+          0.010974416879
+        ],
+        [
+          0.364449653545,
+          0.10778870401,
+          0.563482829834
+        ]
+      ]
+    },
+    "Y": {
+      "first_held_sweep": 548,
+      "minimum_directed_excess": 0.005544407886001024,
+      "out_by_in_per_launch": [
+        [
+          0.151529668189,
+          0.126771827001,
+          0.331091086236
+        ],
+        [
+          0.132316234887,
+          0.453066117476,
+          0.072207219832
+        ],
+        [
+          0.349536091456,
+          0.035934479283,
+          0.238040414838
+        ]
+      ]
+    }
+  }
+}

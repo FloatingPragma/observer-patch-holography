@@ -1,0 +1,248 @@
+{
+  "schema": "oph.mv.gauge.five_seam_spectrum.v1",
+  "fixed_squared_contrast": 2,
+  "shots": 268435456,
+  "PDG_electron_MeV": 0.5109989507,
+  "PDG_muon_over_electron": 206.7682827085,
+  "PDG_tau_over_electron": 3477.3652619063,
+  "arms": [
+    {
+      "setting": "registered",
+      "positive_addressed_transitions": 2232,
+      "zero_below_1e_9": 0,
+      "distinct_positive_to_1e_9": 272,
+      "ordered_extrema": [
+        {
+          "port_mask_sector_eigenpair": [
+            7,
+            31,
+            0,
+            0,
+            2
+          ],
+          "radians_per_word": 0.0347567399
+        },
+        {
+          "port_mask_sector_eigenpair": [
+            7,
+            31,
+            0,
+            0,
+            1
+          ],
+          "radians_per_word": 3.1242142836
+        }
+      ],
+      "global_span": 89.8880127782,
+      "greatest_span_one_common_word": 89.8880127782,
+      "max_MeV_with_lightest_as_electron": 45.9326802093,
+      "independent_labs": [
+        {
+          "low_coarse": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              268354299,
+              129562492
+            ],
+            "principal_radians": 0.0346912726,
+            "interval": [
+              0.0343298928,
+              0.0350526524
+            ]
+          },
+          "low": {
+            "ticks_of_five_appointments": 8,
+            "plus_in_phase_quadrature": [
+              263278262,
+              97376933
+            ],
+            "principal_radians": 0.0347573297,
+            "interval": [
+              0.0347121567,
+              0.0348025027
+            ]
+          },
+          "high": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              20401,
+              136549140
+            ],
+            "principal_radians": 3.1242213874,
+            "interval": [
+              3.1238600083,
+              3.1245827665
+            ]
+          },
+          "span": 89.8866918403,
+          "span_interval": [
+            89.759636859,
+            90.0140775101
+          ]
+        },
+        {
+          "low_coarse": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              268354736,
+              129553939
+            ],
+            "principal_radians": 0.034754846,
+            "interval": [
+              0.0343934682,
+              0.0351162238
+            ]
+          },
+          "low": {
+            "ticks_of_five_appointments": 8,
+            "plus_in_phase_quadrature": [
+              263279640,
+              97369480
+            ],
+            "principal_radians": 0.0347636519,
+            "interval": [
+              0.0347184801,
+              0.0348088238
+            ]
+          },
+          "high": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              20149,
+              136539193
+            ],
+            "principal_radians": 3.1242955198,
+            "interval": [
+              3.1239341409,
+              3.1246568987
+            ]
+          },
+          "span": 89.8724772922,
+          "span_interval": [
+            89.7454667656,
+            89.9998183231
+          ]
+        }
+      ]
+    },
+    {
+      "setting": "paper",
+      "positive_addressed_transitions": 2232,
+      "zero_below_1e_9": 0,
+      "distinct_positive_to_1e_9": 343,
+      "ordered_extrema": [
+        {
+          "port_mask_sector_eigenpair": [
+            1,
+            9,
+            1,
+            0,
+            1
+          ],
+          "radians_per_word": 0.3240351028
+        },
+        {
+          "port_mask_sector_eigenpair": [
+            4,
+            30,
+            0,
+            1,
+            2
+          ],
+          "radians_per_word": 3.1102504468
+        }
+      ],
+      "global_span": 9.5984984947,
+      "greatest_span_one_common_word": 8.7298436403,
+      "max_MeV_with_lightest_as_electron": 4.904822659,
+      "independent_labs": [
+        {
+          "low_coarse": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              261451998,
+              176933808
+            ],
+            "principal_radians": 0.3239040132,
+            "interval": [
+              0.3235426227,
+              0.3242654037
+            ]
+          },
+          "low": {
+            "ticks_of_five_appointments": 8,
+            "plus_in_phase_quadrature": [
+              19746252,
+              204293938
+            ],
+            "principal_radians": 0.324033917,
+            "interval": [
+              0.3239887446,
+              0.3240790893
+            ]
+          },
+          "high": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              65680,
+              130000247
+            ],
+            "principal_radians": 3.1101649383,
+            "interval": [
+              3.1098035612,
+              3.1105263154
+            ]
+          },
+          "span": 9.5982697352,
+          "span_interval": [
+            9.5958167739,
+            9.6007233805
+          ]
+        },
+        {
+          "low_coarse": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              261450906,
+              176941734
+            ],
+            "principal_radians": 0.3239625864,
+            "interval": [
+              0.3236011999,
+              0.3243239729
+            ]
+          },
+          "low": {
+            "ticks_of_five_appointments": 8,
+            "plus_in_phase_quadrature": [
+              19746063,
+              204293770
+            ],
+            "principal_radians": 0.3240341423,
+            "interval": [
+              0.32398897,
+              0.3240793146
+            ]
+          },
+          "high": {
+            "ticks_of_five_appointments": 1,
+            "plus_in_phase_quadrature": [
+              65892,
+              130008121
+            ],
+            "principal_radians": 3.1102235255,
+            "interval": [
+              3.1098621472,
+              3.1105849038
+            ]
+          },
+          "span": 9.5984438659,
+          "span_interval": [
+            9.595990879,
+            9.6008975369
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schema": "oph.n4_register.modular_clock.v1",
+  "seed": 74293,
+  "native_phase_per_accepted_tick": {
+    "interval_echo": 0.1963495408493614,
+    "mamenas_visser": 0.44829642777838224
+  },
+  "reference_shots": 50000000,
+  "detector_shots": 2000000,
+  "independent_reference_observations": {
+    "interval_echo": {
+      "higher_generator_eigenmode": {
+        "born_probability": 0.8333333333333333,
+        "yes": 41670960,
+        "no": 8329040
+      },
+      "log_ratio": 1.6100562798869653,
+      "log_ratio_interval": [
+        1.6082942107753633,
+        1.611820421893036
+      ]
+    },
+    "mamenas_visser": {
+      "higher_generator_eigenmode": {
+        "born_probability": 0.975267560927965,
+        "yes": 48764462,
+        "no": 1235538
+      },
+      "log_ratio": 3.6754953071081182,
+      "log_ratio_interval": [
+        3.6653874468298473,
+        3.6857012299453644
+      ]
+    }
+  },
+  "modular_time_per_accepted_tick": 0.12195197354414605,
+  "modular_time_interval_joint_99pct": [
+    0.12181849676451834,
+    0.12208558579260241
+  ],
+  "product_reference_in_joint_energy_basis": [
+    [
+      0.004122073178672505,
+      0.02061036589336252
+    ],
+    [
+      0.1625445934879942,
+      0.8127229674399707
+    ]
+  ],
+  "correlated_reference_with_same_marginals": [
+    [
+      0.006183109768008758,
+      0.01854932930402627
+    ],
+    [
+      0.16048355689865793,
+      0.814784004029307
+    ]
+  ],
+  "held": [
+    {
+      "interval_echo_seed": 31,
+      "accepted_bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "published_ticks": 11,
+      "native": {
+        "interval_echo": [
+          {
+            "born_probability": 0.2222148834902,
+            "yes": 442938,
+            "no": 1557062
+          },
+          {
+            "born_probability": 0.91573480615127,
+            "yes": 1831785,
+            "no": 168215
+          }
+        ],
+        "mamenas_visser": [
+          {
+            "born_probability": 0.60856420194474,
+            "yes": 1216997,
+            "no": 783003
+          },
+          {
+            "born_probability": 0.01192847444652,
+            "yes": 23700,
+            "no": 1976300
+          }
+        ]
+      },
+      "mamenas_visser_modular_prediction": [
+        0.6082285126374832,
+        0.011853926521703806
+      ],
+      "probability_allowance_from_reference": 0.00955397993172058,
+      "tracial_mamenas_visser_reference": [
+        {
+          "born_probability": 1.0,
+          "yes": 2000000,
+          "no": 0
+        },
+        {
+          "born_probability": 0.5,
+          "yes": 1000094,
+          "no": 999906
+        }
+      ],
+      "same_five_to_one_mamenas_visser_reference": [
+        {
+          "born_probability": 0.2222148834902,
+          "yes": 444715,
+          "no": 1555285
+        },
+        {
+          "born_probability": 0.91573480615127,
+          "yes": 1830656,
+          "no": 169344
+        }
+      ],
+      "correlated_reference_by_interval_echo_eigenmode": [
+        [
+          {
+            "born_probability": 0.33213401882697,
+            "yes": 665175,
+            "no": 1334825
+          },
+          {
+            "born_probability": 0.02902121877433,
+            "yes": 58131,
+            "no": 1941869
+          }
+        ],
+        [
+          {
+            "born_probability": 0.67785007472834,
+            "yes": 1354873,
+            "no": 645127
+          },
+          {
+            "born_probability": 0.03269993481798,
+            "yes": 65628,
+            "no": 1934372
+          }
+        ]
+      ]
+    },
+    {
+      "interval_echo_seed": 2026112301,
+      "accepted_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "published_ticks": 15,
+      "native": {
+        "interval_echo": [
+          {
+            "born_probability": 0.00960735979838,
+            "yes": 18989,
+            "no": 1981011
+          },
+          {
+            "born_probability": 0.59754516100806,
+            "yes": 1196271,
+            "no": 803729
+          }
+        ],
+        "mamenas_visser": [
+          {
+            "born_probability": 0.9521068938005,
+            "yes": 1903958,
+            "no": 96042
+          },
+          {
+            "born_probability": 0.71354005848563,
+            "yes": 1426865,
+            "no": 573135
+          }
+        ]
+      },
+      "mamenas_visser_modular_prediction": [
+        0.9523069570645005,
+        0.7131159698170273
+      ],
+      "probability_allowance_from_reference": 0.013028154452345841,
+      "tracial_mamenas_visser_reference": [
+        {
+          "born_probability": 1.0,
+          "yes": 2000000,
+          "no": 0
+        },
+        {
+          "born_probability": 0.5,
+          "yes": 1000032,
+          "no": 999968
+        }
+      ],
+      "same_five_to_one_mamenas_visser_reference": [
+        {
+          "born_probability": 0.00960735979839,
+          "yes": 19445,
+          "no": 1980555
+        },
+        {
+          "born_probability": 0.59754516100807,
+          "yes": 1195739,
+          "no": 804261
+        }
+      ],
+      "correlated_reference_by_interval_echo_eigenmode": [
+        [
+          {
+            "born_probability": 0.97397122705894,
+            "yes": 1947939,
+            "no": 52061
+          },
+          {
+            "born_probability": 0.34077915990598,
+            "yes": 682968,
+            "no": 1317032
+          }
+        ],
+        [
+          {
+            "born_probability": 0.90143455487981,
+            "yes": 1804045,
+            "no": 195955
+          },
+          {
+            "born_probability": 0.79807767133492,
+            "yes": 1595250,
+            "no": 404750
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2815 @@
+{
+  "schema": "oph.mv.ow06.exterior-absorption.v1",
+  "protocol_sha256": "1319278032a3dc8975ffce927573e11748de971da25abf714c3031c9578c8c5b",
+  "source_charged_daughter_sha256": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6",
+  "source_sphere_bookings_sha256": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b",
+  "tag": 1,
+  "source_clock_opportunities": [
+    163,
+    131
+  ],
+  "source_accepted_ticks": 64,
+  "source_survival": 0.9999978350292427,
+  "exterior_ports": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "route_orders": {
+    "forward": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "reverse": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        7,
+        6
+      ]
+    ]
+  },
+  "starts_per_bank": 1073741824,
+  "seeds": [
+    652601,
+    652619
+  ],
+  "simultaneous_confidence": 0.99,
+  "look_budget": 3072,
+  "count_order": "binary contact word; core retained/other; increasing 2J mod 10; final refusal",
+  "raw_uncompressed_sha256": "c59376c4e83c4e46ab92517052ecadde37f25d884e61fcf4b4a3c702cf287de4",
+  "labs": [
+    {
+      "native/forward/5/plus": {
+        "all": {
+          "angular_counts": [
+            780454234,
+            0,
+            71003828,
+            0,
+            75624532,
+            0,
+            75641572,
+            0,
+            71015321,
+            0
+          ],
+          "n": 1073739487,
+          "principal_mean": -4.24432560707233e-05,
+          "mean_radius": 0.0003545170169866622,
+          "principal_second_moment": 0.6957773035686077,
+          "second_moment_radius": 0.0004923847458148086,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068104006891e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            658937436,
+            0,
+            54271106,
+            0,
+            62622068,
+            0,
+            62633530,
+            0,
+            54274051,
+            0
+          ],
+          "n": 892738191,
+          "principal_mean": -2.8977140510866306e-05,
+          "mean_radius": 0.0003887984202398386,
+          "principal_second_moment": 0.6828066225297177,
+          "second_moment_radius": 0.0005399978058886647,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.492979856321664e-08
+          ]
+        }
+      },
+      "native/forward/5/minus": {
+        "all": {
+          "angular_counts": [
+            780470876,
+            0,
+            70995932,
+            0,
+            75638210,
+            0,
+            75637869,
+            0,
+            70996600,
+            0
+          ],
+          "n": 1073739487,
+          "principal_mean": 1.3038544410814978e-08,
+          "mean_radius": 0.0003545170169866622,
+          "principal_second_moment": 0.6957896743532912,
+          "second_moment_radius": 0.0004923847458148086,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068104006891e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            658946640,
+            0,
+            54260680,
+            0,
+            62630936,
+            0,
+            62632778,
+            0,
+            54267001,
+            0
+          ],
+          "n": 892738035,
+          "principal_mean": -1.1207095035437042e-05,
+          "mean_radius": 0.00038879845420979867,
+          "principal_second_moment": 0.682823530645247,
+          "second_moment_radius": 0.0005399978530691647,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4929801172099054e-08
+          ]
+        }
+      },
+      "native/forward/5/off": {
+        "all": {
+          "angular_counts": [
+            753397411,
+            0,
+            82953345,
+            0,
+            77216296,
+            0,
+            77224966,
+            0,
+            82947558,
+            0
+          ],
+          "n": 1073739576,
+          "principal_mean": -1.075959223097167e-05,
+          "mean_radius": 0.0003545170022940794,
+          "principal_second_moment": 0.7298473191417506,
+          "second_moment_radius": 0.0004923847254084436,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067075113963e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            461719270,
+            0,
+            41214892,
+            0,
+            47170962,
+            0,
+            47173951,
+            0,
+            41205669,
+            0
+          ],
+          "n": 638484744,
+          "principal_mean": 5.08234539743635e-06,
+          "mean_radius": 0.0004597389359923631,
+          "principal_second_moment": 0.7201428339844562,
+          "second_moment_radius": 0.0006385262999893932,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.087505057395713e-08
+          ]
+        }
+      },
+      "native/forward/10/plus": {
+        "all": {
+          "angular_counts": [
+            421917279,
+            0,
+            162256514,
+            0,
+            163651773,
+            0,
+            163630295,
+            0,
+            162283650,
+            0
+          ],
+          "n": 1073739511,
+          "principal_mean": 1.4733554868695542e-05,
+          "mean_radius": 0.00035451701302461724,
+          "principal_second_moment": 1.5214755713688177,
+          "second_moment_radius": 0.0004923847403119683,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067826552602e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            355784992,
+            0,
+            132986348,
+            0,
+            135478361,
+            0,
+            135461763,
+            0,
+            133015327,
+            0
+          ],
+          "n": 892726791,
+          "principal_mean": 4.723729636585405e-06,
+          "mean_radius": 0.0003888009026834515,
+          "principal_second_moment": 1.5119543679069447,
+          "second_moment_radius": 0.000540001253727016,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4929989214717262e-08
+          ]
+        }
+      },
+      "native/forward/10/minus": {
+        "all": {
+          "angular_counts": [
+            421946829,
+            0,
+            162254114,
+            0,
+            163637862,
+            0,
+            163627179,
+            0,
+            162273539,
+            0
+          ],
+          "n": 1073739523,
+          "principal_mean": 1.8077009911743325e-06,
+          "mean_radius": 0.0003545170110435948,
+          "principal_second_moment": 1.5214004719094243,
+          "second_moment_radius": 0.0004923847375605483,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067687825462e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            355822452,
+            0,
+            132983242,
+            0,
+            135464983,
+            0,
+            135461293,
+            0,
+            132997455,
+            0
+          ],
+          "n": 892729425,
+          "principal_mean": -7.654054866607085e-06,
+          "mean_radius": 0.00038880032910409794,
+          "principal_second_moment": 1.511864360245547,
+          "second_moment_radius": 0.0005400004570890248,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4929945163753784e-08
+          ]
+        }
+      },
+      "native/forward/10/off": {
+        "all": {
+          "angular_counts": [
+            410594794,
+            0,
+            166611691,
+            0,
+            164928984,
+            0,
+            164949758,
+            0,
+            166654322,
+            0
+          ],
+          "n": 1073739549,
+          "principal_mean": -7.839796911490726e-05,
+          "mean_radius": 0.0003545170067513796,
+          "principal_second_moment": 1.5392754998540155,
+          "second_moment_radius": 0.0004923847315991384,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067387250002e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            251614427,
+            0,
+            95829359,
+            0,
+            97587685,
+            0,
+            97594677,
+            0,
+            95853356,
+            0
+          ],
+          "n": 638479504,
+          "principal_mean": -5.9486639370609495e-05,
+          "mean_radius": 0.0004597408225267521,
+          "principal_second_moment": 1.5230123393279669,
+          "second_moment_radius": 0.0006385289201760446,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.087522189545325e-08
+          ]
+        }
+      },
+      "native/reverse/5/plus": {
+        "all": {
+          "angular_counts": [
+            779741673,
+            0,
+            73584156,
+            0,
+            73413143,
+            0,
+            73400584,
+            0,
+            73599936,
+            0
+          ],
+          "n": 1073739492,
+          "principal_mean": 8.69670908965059e-06,
+          "mean_radius": 0.0003545170161612362,
+          "principal_second_moment": 0.6840011059218822,
+          "second_moment_radius": 0.0004923847446683836,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068046203912e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            602894462,
+            0,
+            49373194,
+            0,
+            54290354,
+            0,
+            54281133,
+            0,
+            49383479,
+            0
+          ],
+          "n": 810222622,
+          "principal_mean": 1.0067603370370048e-05,
+          "mean_radius": 0.0004081166999639325,
+          "principal_second_moment": 0.6578964923050494,
+          "second_moment_radius": 0.0005668287499499062,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.6450295251306288e-08
+          ]
+        }
+      },
+      "native/reverse/5/minus": {
+        "all": {
+          "angular_counts": [
+            779737762,
+            0,
+            73602817,
+            0,
+            73401804,
+            0,
+            73404498,
+            0,
+            73592587,
+            0
+          ],
+          "n": 1073739468,
+          "principal_mean": 4.509473800970443e-06,
+          "mean_radius": 0.00035451702012328124,
+          "principal_second_moment": 0.6839839960134537,
+          "second_moment_radius": 0.0004923847501712239,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068323658211e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            602891463,
+            0,
+            49390331,
+            0,
+            54276728,
+            0,
+            54283454,
+            0,
+            49387758,
+            0
+          ],
+          "n": 810229734,
+          "principal_mean": -1.34270559860733e-05,
+          "mean_radius": 0.0004081149087853212,
+          "principal_second_moment": 0.6578613381275884,
+          "second_moment_radius": 0.000566826262201835,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.645015085460748e-08
+          ]
+        }
+      },
+      "native/reverse/5/off": {
+        "all": {
+          "angular_counts": [
+            755229789,
+            0,
+            84204843,
+            0,
+            75032239,
+            0,
+            75044521,
+            0,
+            84228162,
+            0
+          ],
+          "n": 1073739554,
+          "principal_mean": -4.4594613117898696e-05,
+          "mean_radius": 0.0003545170059259537,
+          "principal_second_moment": 0.7159464715034611,
+          "second_moment_radius": 0.0004923847304527135,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067329447031e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            362228211,
+            0,
+            27579205,
+            0,
+            36216981,
+            0,
+            36234378,
+            0,
+            27583631,
+            0
+          ],
+          "n": 489842406,
+          "principal_mean": -8.00665673685863e-05,
+          "mean_radius": 0.0005248779866950636,
+          "principal_second_moment": 0.7042433806761924,
+          "second_moment_radius": 0.000728997203743144,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.7209570090764175e-08
+          ]
+        }
+      },
+      "native/reverse/10/plus": {
+        "all": {
+          "angular_counts": [
+            423295704,
+            0,
+            162607531,
+            0,
+            162618673,
+            0,
+            162602687,
+            0,
+            162614912,
+            0
+          ],
+          "n": 1073739507,
+          "principal_mean": 2.2902202852448372e-05,
+          "mean_radius": 0.00035451701368495805,
+          "principal_second_moment": 1.514434248156988,
+          "second_moment_radius": 0.0004923847412291085,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067872794981e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            327491591,
+            0,
+            119927495,
+            0,
+            121445735,
+            0,
+            121441252,
+            0,
+            119937728,
+            0
+          ],
+          "n": 810243801,
+          "principal_mean": -1.5637268664658865e-06,
+          "mean_radius": 0.00040811136603847585,
+          "principal_second_moment": 1.4951218009997462,
+          "second_moment_radius": 0.0005668213417201054,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.6449865256285242e-08
+          ]
+        }
+      },
+      "native/reverse/10/minus": {
+        "all": {
+          "angular_counts": [
+            423308563,
+            0,
+            162605436,
+            0,
+            162611445,
+            0,
+            162598618,
+            0,
+            162615556,
+            0
+          ],
+          "n": 1073739618,
+          "principal_mean": 1.4467194596884392e-05,
+          "mean_radius": 0.0003545169953605017,
+          "principal_second_moment": 1.5143906555564945,
+          "second_moment_radius": 0.0004923847157784746,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413066589569047e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            327500732,
+            0,
+            119930210,
+            0,
+            121433998,
+            0,
+            121435114,
+            0,
+            119938910,
+            0
+          ],
+          "n": 810238964,
+          "principal_mean": -1.3492315829949364e-05,
+          "mean_radius": 0.0004081125842171978,
+          "principal_second_moment": 1.4950472907644565,
+          "second_moment_radius": 0.000566823033634997,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.6449963459409415e-08
+          ]
+        }
+      },
+      "native/reverse/10/off": {
+        "all": {
+          "angular_counts": [
+            407397342,
+            0,
+            168007223,
+            0,
+            165163188,
+            0,
+            165149026,
+            0,
+            168022751,
+            0
+          ],
+          "n": 1073739530,
+          "principal_mean": 1.1917229125413265e-05,
+          "mean_radius": 0.0003545170098879984,
+          "principal_second_moment": 1.543464484352178,
+          "second_moment_radius": 0.0004923847359555533,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067606901297e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            196370677,
+            0,
+            72119223,
+            0,
+            74631003,
+            0,
+            74620798,
+            0,
+            72115805,
+            0
+          ],
+          "n": 489857506,
+          "principal_mean": 4.864271692919808e-05,
+          "mean_radius": 0.0005248698968744723,
+          "principal_second_moment": 1.5131792876926946,
+          "second_moment_radius": 0.0007289859678812115,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.720873134786905e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/plus": {
+        "all": {
+          "angular_counts": [
+            337526657,
+            0,
+            187485252,
+            0,
+            184204712,
+            0,
+            184632980,
+            0,
+            179889938,
+            0
+          ],
+          "n": 1073739539,
+          "principal_mean": 0.006275989432480061,
+          "mean_radius": 0.0003545170084022316,
+          "principal_second_moment": 1.7161759356614326,
+          "second_moment_radius": 0.0004923847338919883,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067502855945e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            107977829,
+            0,
+            57704804,
+            0,
+            56662198,
+            0,
+            60205184,
+            0,
+            58488638,
+            0
+          ],
+          "n": 341038653,
+          "principal_mean": -0.023075994262738292,
+          "mean_radius": 0.0006290493914502218,
+          "principal_second_moment": 1.7114276193203237,
+          "second_moment_radius": 0.0008736797103475303,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.908179053348155e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/minus": {
+        "all": {
+          "angular_counts": [
+            337499151,
+            0,
+            179898088,
+            0,
+            184623422,
+            0,
+            184222447,
+            0,
+            187496454,
+            0
+          ],
+          "n": 1073739562,
+          "principal_mean": -0.006329668981685521,
+          "mean_radius": 0.0003545170046052721,
+          "principal_second_moment": 1.716224383655522,
+          "second_moment_radius": 0.0004923847286184335,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067236962278e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            107964151,
+            0,
+            58493342,
+            0,
+            60203418,
+            0,
+            56667592,
+            0,
+            57723798,
+            0
+          ],
+          "n": 341052301,
+          "principal_mean": 0.022991183396238096,
+          "mean_radius": 0.0006290368048880422,
+          "principal_second_moment": 1.7114711681713592,
+          "second_moment_radius": 0.0008736622290111697,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.908022658488712e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/off": {
+        "all": {
+          "angular_counts": [
+            354427113,
+            0,
+            183581757,
+            0,
+            176076149,
+            0,
+            176076270,
+            0,
+            183578181,
+            0
+          ],
+          "n": 1073739470,
+          "principal_mean": 3.1050362710449697e-06,
+          "mean_radius": 0.00035451701979311083,
+          "principal_second_moment": 1.6538179545546556,
+          "second_moment_radius": 0.0004923847497126539,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306830053702e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            156069618,
+            0,
+            78204949,
+            0,
+            70598385,
+            0,
+            70592720,
+            0,
+            78193637,
+            0
+          ],
+          "n": 453659309,
+          "principal_mean": 4.9909699968264665e-05,
+          "mean_radius": 0.0005454081649948904,
+          "principal_second_moment": 1.5896576829640234,
+          "second_moment_radius": 0.0007575113402706812,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.937975921711547e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/plus": {
+        "all": {
+          "angular_counts": [
+            292023941,
+            0,
+            199587838,
+            0,
+            197254254,
+            0,
+            193083181,
+            0,
+            191790266,
+            0
+          ],
+          "n": 1073739480,
+          "principal_mean": 0.015031316534994121,
+          "mean_radius": 0.0003545170181422587,
+          "principal_second_moment": 1.81862349328908,
+          "second_moment_radius": 0.0004923847474198038,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306818493106e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            92701820,
+            0,
+            62692500,
+            0,
+            61993135,
+            0,
+            62122077,
+            0,
+            61551328,
+            0
+          ],
+          "n": 341060860,
+          "principal_mean": 0.0025898251707920927,
+          "mean_radius": 0.0006290289119275436,
+          "principal_second_moment": 1.819923505734431,
+          "second_moment_radius": 0.0008736512665660328,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.907924585771483e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/minus": {
+        "all": {
+          "angular_counts": [
+            292021419,
+            0,
+            191823895,
+            0,
+            193081127,
+            0,
+            197213935,
+            0,
+            199599115,
+            0
+          ],
+          "n": 1073739491,
+          "principal_mean": -0.014939225142088008,
+          "mean_radius": 0.0003545170163263213,
+          "principal_second_moment": 1.818507444651675,
+          "second_moment_radius": 0.0004923847448976685,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068057764507e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            92666033,
+            0,
+            61569322,
+            0,
+            62116567,
+            0,
+            61982297,
+            0,
+            62696391,
+            0
+          ],
+          "n": 341030610,
+          "principal_mean": -0.00251745437161785,
+          "mean_radius": 0.0006290568092805813,
+          "principal_second_moment": 1.8199573610122564,
+          "second_moment_radius": 0.0008736900128896961,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.90827122537785e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/off": {
+        "all": {
+          "angular_counts": [
+            289752428,
+            0,
+            195696211,
+            0,
+            196296457,
+            0,
+            196282095,
+            0,
+            195712279,
+            0
+          ],
+          "n": 1073739470,
+          "principal_mean": 1.1786844345024194e-05,
+          "mean_radius": 0.00035451701979311083,
+          "principal_second_moment": 1.8270006391773976,
+          "second_moment_radius": 0.0004923847497126539,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306830053702e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            125082255,
+            0,
+            82535033,
+            0,
+            81752975,
+            0,
+            81756781,
+            0,
+            82541196,
+            0
+          ],
+          "n": 453668240,
+          "principal_mean": -3.036359785729692e-05,
+          "mean_radius": 0.0005454027964635879,
+          "principal_second_moment": 1.80553801385788,
+          "second_moment_radius": 0.0007575038839772053,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.9379180841548087e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/plus": {
+        "all": {
+          "angular_counts": [
+            343265604,
+            0,
+            184100074,
+            0,
+            193332362,
+            0,
+            177740132,
+            0,
+            175301390,
+            0
+          ],
+          "n": 1073739562,
+          "principal_mean": 0.037237283057285714,
+          "mean_radius": 0.0003545170046052721,
+          "principal_second_moment": 1.7170750759763846,
+          "second_moment_radius": 0.0004923847286184335,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067236962278e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            89827723,
+            0,
+            49186343,
+            0,
+            51712429,
+            0,
+            46110129,
+            0,
+            44888054,
+            0
+          ],
+          "n": 281724678,
+          "principal_mean": 0.05502850907509069,
+          "mean_radius": 0.0006921083727174848,
+          "principal_second_moment": 1.722833201711921,
+          "second_moment_radius": 0.0009612616287742844,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.731002353131486e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/minus": {
+        "all": {
+          "angular_counts": [
+            343224772,
+            0,
+            175318739,
+            0,
+            177757170,
+            0,
+            193344092,
+            0,
+            184094708,
+            0
+          ],
+          "n": 1073739481,
+          "principal_mean": -0.03720624388589472,
+          "mean_radius": 0.00035451701797717345,
+          "principal_second_moment": 1.7171935349558036,
+          "second_moment_radius": 0.0004923847471905187,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068173370464e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            89818512,
+            0,
+            44892665,
+            0,
+            46109117,
+            0,
+            51718233,
+            0,
+            49187411,
+            0
+          ],
+          "n": 281725938,
+          "principal_mean": -0.05506407436293634,
+          "mean_radius": 0.0006921068250120608,
+          "principal_second_moment": 1.7229136921002994,
+          "second_moment_radius": 0.0009612594791834177,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.730981194047356e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/off": {
+        "all": {
+          "angular_counts": [
+            428658225,
+            0,
+            157398840,
+            0,
+            165121914,
+            0,
+            165139377,
+            0,
+            157421097,
+            0
+          ],
+          "n": 1073739453,
+          "principal_mean": -5.32559363821683e-05,
+          "mean_radius": 0.0003545170225995595,
+          "principal_second_moment": 1.5235214617749544,
+          "second_moment_radius": 0.0004923847536104993,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068497067155e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            164348845,
+            0,
+            60386000,
+            0,
+            67021692,
+            0,
+            67023971,
+            0,
+            60403162,
+            0
+          ],
+          "n": 419183670,
+          "principal_mean": -5.1814995560311994e-05,
+          "mean_radius": 0.000567393519107015,
+          "principal_second_moment": 1.5672648078108578,
+          "second_moment_radius": 0.0007880465543152986,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.179608892903695e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/plus": {
+        "all": {
+          "angular_counts": [
+            301273465,
+            0,
+            192760353,
+            0,
+            198082903,
+            0,
+            191880550,
+            0,
+            189742187,
+            0
+          ],
+          "n": 1073739458,
+          "principal_mean": 0.01436370050955138,
+          "mean_radius": 0.0003545170217741334,
+          "principal_second_moment": 1.8089643046348773,
+          "second_moment_radius": 0.0004923847524640741,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068439264173e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            78847184,
+            0,
+            51148404,
+            0,
+            52567337,
+            0,
+            49961864,
+            0,
+            49166524,
+            0
+          ],
+          "n": 281691313,
+          "principal_mean": 0.02553442604742301,
+          "mean_radius": 0.0006921493599809187,
+          "principal_second_moment": 1.8120251084917198,
+          "second_moment_radius": 0.0009613185555290538,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.731562717908436e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/minus": {
+        "all": {
+          "angular_counts": [
+            301287601,
+            0,
+            189718985,
+            0,
+            191873485,
+            0,
+            198071133,
+            0,
+            192788261,
+            0
+          ],
+          "n": 1073739465,
+          "principal_mean": -0.014402536652594777,
+          "mean_radius": 0.0003545170206185369,
+          "principal_second_moment": 1.8088985096584858,
+          "second_moment_radius": 0.0004923847508590789,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306835834e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            78884608,
+            0,
+            49155952,
+            0,
+            49960502,
+            0,
+            52570797,
+            0,
+            51147906,
+            0
+          ],
+          "n": 281719765,
+          "principal_mean": -0.02560183876342506,
+          "mean_radius": 0.0006921144076394762,
+          "principal_second_moment": 1.8118325989658552,
+          "second_moment_radius": 0.0009612700106103836,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.7310848585744793e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/off": {
+        "all": {
+          "angular_counts": [
+            324339344,
+            0,
+            185534956,
+            0,
+            189148059,
+            0,
+            189156896,
+            0,
+            185560296,
+            0
+          ],
+          "n": 1073739551,
+          "principal_mean": -4.005999402736937e-05,
+          "mean_radius": 0.00035451700642120926,
+          "principal_second_moment": 1.7549088792017498,
+          "second_moment_radius": 0.0004923847311405685,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067364128813e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            125388298,
+            0,
+            71828712,
+            0,
+            75060013,
+            0,
+            75061433,
+            0,
+            71817761,
+            0
+          ],
+          "n": 419156217,
+          "principal_mean": 1.9350780618376806e-05,
+          "mean_radius": 0.0005674120997681206,
+          "principal_second_moment": 1.7753100796784793,
+          "second_moment_radius": 0.0007880723607890564,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.179817144142753e-08
+          ]
+        }
+      },
+      "control/blank_second_absorber": {
+        "angular_counts": [
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/circulation_plus": {
+        "angular_counts": [
+          0,
+          0,
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 1.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 1.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/circulation_minus": {
+        "angular_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1073741824,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": -1.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 1.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/half_mean": {
+        "angular_counts": [
+          536883909,
+          0,
+          536857915,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.4999878956004977,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.4999878956004977,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/half_spin_plus": {
+        "angular_counts": [
+          0,
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.5,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.25,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 1073741824,
+        "half_integer_interval": [
+          0.999999987586959,
+          1
+        ]
+      },
+      "control/half_spin_minus": {
+        "angular_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1073741824
+        ],
+        "n": 1073741824,
+        "principal_mean": -0.5,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.25,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 1073741824,
+        "half_integer_interval": [
+          0.999999987586959,
+          1
+        ]
+      }
+    },
+    {
+      "native/forward/5/plus": {
+        "all": {
+          "angular_counts": [
+            780477968,
+            0,
+            71004572,
+            0,
+            75627406,
+            0,
+            75626301,
+            0,
+            71003306,
+            0
+          ],
+          "n": 1073739553,
+          "principal_mean": 3.2372841163447186e-06,
+          "mean_radius": 0.00035451700609103885,
+          "principal_second_moment": 0.6957205813205244,
+          "second_moment_radius": 0.0004923847306819984,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067341007624e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            658937138,
+            0,
+            54266833,
+            0,
+            62623077,
+            0,
+            62621608,
+            0,
+            54267632,
+            0
+          ],
+          "n": 892716288,
+          "principal_mean": 2.3960579959708683e-06,
+          "mean_radius": 0.0003888031898400346,
+          "principal_second_moment": 0.6827625004642013,
+          "second_moment_radius": 0.0005400044303333814,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4930164869264695e-08
+          ]
+        }
+      },
+      "native/forward/5/minus": {
+        "all": {
+          "angular_counts": [
+            780480866,
+            0,
+            71002797,
+            0,
+            75627348,
+            0,
+            75632601,
+            0,
+            70995858,
+            0
+          ],
+          "n": 1073739470,
+          "principal_mean": -3.3220349066609423e-06,
+          "mean_radius": 0.00035451701979311083,
+          "principal_second_moment": 0.6957352988057708,
+          "second_moment_radius": 0.0004923847497126539,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306830053702e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            658941425,
+            0,
+            54267767,
+            0,
+            62619389,
+            0,
+            62617884,
+            0,
+            54269572,
+            0
+          ],
+          "n": 892716037,
+          "principal_mean": 1.3498133225736675e-06,
+          "mean_radius": 0.0003888032444988454,
+          "principal_second_moment": 0.6827327008129014,
+          "second_moment_radius": 0.0005400045062483964,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.493016906709603e-08
+          ]
+        }
+      },
+      "native/forward/5/off": {
+        "all": {
+          "angular_counts": [
+            753378372,
+            0,
+            82952121,
+            0,
+            77218493,
+            0,
+            77227524,
+            0,
+            82962998,
+            0
+          ],
+          "n": 1073739508,
+          "principal_mean": -2.6951602119865137e-05,
+          "mean_radius": 0.0003545170135198728,
+          "principal_second_moment": 0.7298783188668885,
+          "second_moment_radius": 0.0004923847409998234,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067861234386e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            461697861,
+            0,
+            41212562,
+            0,
+            47173786,
+            0,
+            47160768,
+            0,
+            41210952,
+            0
+          ],
+          "n": 638455929,
+          "principal_mean": 4.330134429683663e-05,
+          "mean_radius": 0.0004597493104186712,
+          "principal_second_moment": 0.7201150605964535,
+          "second_moment_radius": 0.0006385407089148211,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.0875992713498304e-08
+          ]
+        }
+      },
+      "native/forward/10/plus": {
+        "all": {
+          "angular_counts": [
+            421914458,
+            0,
+            162297338,
+            0,
+            163627943,
+            0,
+            163644764,
+            0,
+            162255002,
+            0
+          ],
+          "n": 1073739505,
+          "principal_mean": 8.096935950940853e-06,
+          "mean_radius": 0.00035451701401512846,
+          "principal_second_moment": 1.5214520471611035,
+          "second_moment_radius": 0.0004923847416876784,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067895916171e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            355787009,
+            0,
+            133018758,
+            0,
+            135468671,
+            0,
+            135475761,
+            0,
+            132985978,
+            0
+          ],
+          "n": 892736177,
+          "principal_mean": 2.0834822738485803e-05,
+          "mean_radius": 0.00038879885880141864,
+          "principal_second_moment": 1.511961202844813,
+          "second_moment_radius": 0.0005399984150019703,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4929832244627633e-08
+          ]
+        }
+      },
+      "native/forward/10/minus": {
+        "all": {
+          "angular_counts": [
+            421941575,
+            0,
+            162258896,
+            0,
+            163646601,
+            0,
+            163635734,
+            0,
+            162256753,
+            0
+          ],
+          "n": 1073739559,
+          "principal_mean": 2.2237236022293327e-05,
+          "mean_radius": 0.0003545170051005277,
+          "principal_second_moment": 1.5214536665869456,
+          "second_moment_radius": 0.0004923847293062884,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306727164406e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            355811874,
+            0,
+            132992422,
+            0,
+            135478197,
+            0,
+            135467720,
+            0,
+            132991745,
+            0
+          ],
+          "n": 892741958,
+          "principal_mean": 2.422984582073351e-05,
+          "mean_radius": 0.00038879759995510743,
+          "principal_second_moment": 1.5119350254623072,
+          "second_moment_radius": 0.0005399966666043159,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.4929735565672657e-08
+          ]
+        }
+      },
+      "native/forward/10/off": {
+        "all": {
+          "angular_counts": [
+            410569487,
+            0,
+            166620362,
+            0,
+            164951051,
+            0,
+            164974525,
+            0,
+            166624066,
+            0
+          ],
+          "n": 1073739491,
+          "principal_mean": -4.7173453546767163e-05,
+          "mean_radius": 0.0003545170163263213,
+          "principal_second_moment": 1.5394299509842653,
+          "second_moment_radius": 0.0004923847448976685,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068057764507e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            251599816,
+            0,
+            95833828,
+            0,
+            97597693,
+            0,
+            97617797,
+            0,
+            95825056,
+            0
+          ],
+          "n": 638474190,
+          "principal_mean": -4.9236132787150444e-05,
+          "mean_radius": 0.0004597427357267575,
+          "principal_second_moment": 1.5231952351903215,
+          "second_moment_radius": 0.0006385315773982743,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.0875395639247017e-08
+          ]
+        }
+      },
+      "native/reverse/5/plus": {
+        "all": {
+          "angular_counts": [
+            779730939,
+            0,
+            73592680,
+            0,
+            73406804,
+            0,
+            73411159,
+            0,
+            73597851,
+            0
+          ],
+          "n": 1073739433,
+          "principal_mean": -1.2927717445584963e-05,
+          "mean_radius": 0.0003545170259012639,
+          "principal_second_moment": 0.684022920670736,
+          "second_moment_radius": 0.0004923847581961998,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068728279085e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            602896404,
+            0,
+            49382810,
+            0,
+            54285971,
+            0,
+            54285651,
+            0,
+            49384915,
+            0
+          ],
+          "n": 810235751,
+          "principal_mean": -1.8081157221183641e-06,
+          "mean_radius": 0.00040811339340417305,
+          "principal_second_moment": 0.6579001387461609,
+          "second_moment_radius": 0.0005668241575057959,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.645002869194463e-08
+          ]
+        }
+      },
+      "native/reverse/5/minus": {
+        "all": {
+          "angular_counts": [
+            779757062,
+            0,
+            73588165,
+            0,
+            73402765,
+            0,
+            73411336,
+            0,
+            73580259,
+            0
+          ],
+          "n": 1073739587,
+          "principal_mean": -8.60171321970249e-06,
+          "mean_radius": 0.00035451700047814237,
+          "principal_second_moment": 0.683987846673292,
+          "second_moment_radius": 0.0004923847228863089,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413066947947433e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            602915122,
+            0,
+            49370688,
+            0,
+            54289897,
+            0,
+            54282956,
+            0,
+            49374757,
+            0
+          ],
+          "n": 810233420,
+          "principal_mean": 1.2111324660016298e-05,
+          "mean_radius": 0.00040811398046440307,
+          "principal_second_moment": 0.6578806105035756,
+          "second_moment_radius": 0.0005668249728672265,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.645007601783322e-08
+          ]
+        }
+      },
+      "native/reverse/5/off": {
+        "all": {
+          "angular_counts": [
+            755228267,
+            0,
+            84209324,
+            0,
+            75032024,
+            0,
+            75055824,
+            0,
+            84214034,
+            0
+          ],
+          "n": 1073739473,
+          "principal_mean": -4.871759054721203e-05,
+          "mean_radius": 0.0003545170192978552,
+          "principal_second_moment": 0.7159788471332469,
+          "second_moment_radius": 0.0004923847490247989,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306826585523e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            362207153,
+            0,
+            27577129,
+            0,
+            36218862,
+            0,
+            36231921,
+            0,
+            27586389,
+            0
+          ],
+          "n": 489821454,
+          "principal_mean": -7.222631779621458e-05,
+          "mean_radius": 0.0005248892123425815,
+          "principal_second_moment": 0.7042701931140811,
+          "second_moment_radius": 0.000729012794920252,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.7210733973848773e-08
+          ]
+        }
+      },
+      "native/reverse/10/plus": {
+        "all": {
+          "angular_counts": [
+            423311430,
+            0,
+            162621835,
+            0,
+            162591199,
+            0,
+            162587964,
+            0,
+            162627169,
+            0
+          ],
+          "n": 1073739597,
+          "principal_mean": 1.0579846390912362e-06,
+          "mean_radius": 0.0003545169988272905,
+          "principal_second_moment": 1.5143016617277643,
+          "second_moment_radius": 0.000492384720593459,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.24130668323415e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            327498665,
+            0,
+            119946975,
+            0,
+            121414597,
+            0,
+            121417033,
+            0,
+            119948249,
+            0
+          ],
+          "n": 810225519,
+          "principal_mean": -7.5855423655180054e-06,
+          "mean_radius": 0.00040811597034291406,
+          "principal_second_moment": 1.494919273210401,
+          "second_moment_radius": 0.0005668277365873806,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.6450236432491235e-08
+          ]
+        }
+      },
+      "native/reverse/10/minus": {
+        "all": {
+          "angular_counts": [
+            423325845,
+            0,
+            162578507,
+            0,
+            162613050,
+            0,
+            162600626,
+            0,
+            162621399,
+            0
+          ],
+          "n": 1073739427,
+          "principal_mean": -1.6804822051075252e-05,
+          "mean_radius": 0.0003545170268917752,
+          "principal_second_moment": 1.5143847465331084,
+          "second_moment_radius": 0.0004923847595719099,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068797642666e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            327509553,
+            0,
+            119903040,
+            0,
+            121445860,
+            0,
+            121427545,
+            0,
+            119945417,
+            0
+          ],
+          "n": 810231415,
+          "principal_mean": -7.093035265720582e-06,
+          "mean_radius": 0.0004081144854238563,
+          "principal_second_moment": 1.4950569116108636,
+          "second_moment_radius": 0.0005668256741998004,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.6450116725218213e-08
+          ]
+        }
+      },
+      "native/reverse/10/off": {
+        "all": {
+          "angular_counts": [
+            407388403,
+            0,
+            168018108,
+            0,
+            165161188,
+            0,
+            165157113,
+            0,
+            168014740,
+            0
+          ],
+          "n": 1073739552,
+          "principal_mean": 1.0726996112403464e-05,
+          "mean_radius": 0.00035451700625612403,
+          "principal_second_moment": 1.5434898052446893,
+          "second_moment_radius": 0.0004923847309112834,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306735256822e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            196361251,
+            0,
+            72106185,
+            0,
+            74633362,
+            0,
+            74613932,
+            0,
+            72117090,
+            0
+          ],
+          "n": 489831820,
+          "principal_mean": 5.707060843859746e-05,
+          "mean_radius": 0.0005248836583645227,
+          "principal_second_moment": 1.5131978379844742,
+          "second_moment_radius": 0.0007290050810618371,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.7210158130359195e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/plus": {
+        "all": {
+          "angular_counts": [
+            337504544,
+            0,
+            187490976,
+            0,
+            184212369,
+            0,
+            184635239,
+            0,
+            179896321,
+            0
+          ],
+          "n": 1073739449,
+          "principal_mean": 0.00628543079634955,
+          "mean_radius": 0.00035451702325990035,
+          "principal_second_moment": 1.7162242951176139,
+          "second_moment_radius": 0.0004923847545276394,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306854330954e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            107972573,
+            0,
+            57712379,
+            0,
+            56658185,
+            0,
+            60214530,
+            0,
+            58497392,
+            0
+          ],
+          "n": 341055059,
+          "principal_mean": -0.023156680399806062,
+          "mean_radius": 0.0006290342614761069,
+          "principal_second_moment": 1.711455718356607,
+          "second_moment_radius": 0.0008736586964945929,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.9079910555964595e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/minus": {
+        "all": {
+          "angular_counts": [
+            337522280,
+            0,
+            179883435,
+            0,
+            184628142,
+            0,
+            184210610,
+            0,
+            187495059,
+            0
+          ],
+          "n": 1073739526,
+          "principal_mean": -0.006311176813286079,
+          "mean_radius": 0.00035451701054833916,
+          "principal_second_moment": 1.7161829823520904,
+          "second_moment_radius": 0.0004923847368726933,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067653143676e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            107961455,
+            0,
+            58495977,
+            0,
+            60203945,
+            0,
+            56655170,
+            0,
+            57722659,
+            0
+          ],
+          "n": 341039206,
+          "principal_mean": 0.023079070856152573,
+          "mean_radius": 0.0006290488814436765,
+          "principal_second_moment": 1.7114017559611607,
+          "second_moment_radius": 0.0008736790020051062,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.908172716179477e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/5/off": {
+        "all": {
+          "angular_counts": [
+            354443297,
+            0,
+            183584652,
+            0,
+            176086406,
+            0,
+            176061510,
+            0,
+            183563641,
+            0
+          ],
+          "n": 1073739506,
+          "principal_mean": 6.594057460340697e-05,
+          "mean_radius": 0.00035451701385004323,
+          "principal_second_moment": 1.6537902788127459,
+          "second_moment_radius": 0.0004923847414583934,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413067884355576e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            156110820,
+            0,
+            78188765,
+            0,
+            70594594,
+            0,
+            70589328,
+            0,
+            78186251,
+            0
+          ],
+          "n": 453669758,
+          "principal_mean": 2.8756600522622522e-05,
+          "mean_radius": 0.0005454018839913291,
+          "principal_second_moment": 1.5895057831913053,
+          "second_moment_radius": 0.0007575026166546238,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.937908253745116e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/plus": {
+        "all": {
+          "angular_counts": [
+            292016457,
+            0,
+            199611008,
+            0,
+            197224876,
+            0,
+            193089937,
+            0,
+            191797192,
+            0
+          ],
+          "n": 1073739470,
+          "principal_mean": 0.014979140144675884,
+          "mean_radius": 0.00035451701979311083,
+          "principal_second_moment": 1.818567265670135,
+          "second_moment_radius": 0.0004923847497126539,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306830053702e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            92672724,
+            0,
+            62704541,
+            0,
+            61982509,
+            0,
+            62119475,
+            0,
+            61560813,
+            0
+          ],
+          "n": 341040062,
+          "principal_mean": 0.002550421774202033,
+          "mean_radius": 0.0006290480919965698,
+          "principal_second_moment": 1.8199424617744764,
+          "second_moment_radius": 0.0008736779055507914,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.908162906787114e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/minus": {
+        "all": {
+          "angular_counts": [
+            292020026,
+            0,
+            191808041,
+            0,
+            193074854,
+            0,
+            197231540,
+            0,
+            199604880,
+            0
+          ],
+          "n": 1073739341,
+          "principal_mean": -0.015003837882102883,
+          "mean_radius": 0.00035451704108910526,
+          "principal_second_moment": 1.8185405176469174,
+          "second_moment_radius": 0.000492384779290424,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413069791854082e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            92682430,
+            0,
+            61563565,
+            0,
+            62116779,
+            0,
+            61982570,
+            0,
+            62695881,
+            0
+          ],
+          "n": 341041225,
+          "principal_mean": -0.0025331189799708,
+          "mean_radius": 0.0006290470194230786,
+          "principal_second_moment": 1.819888026733425,
+          "second_moment_radius": 0.0008736764158653869,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.908149579385502e-08
+          ]
+        }
+      },
+      "endpoint_exchange/forward/10/off": {
+        "all": {
+          "angular_counts": [
+            289747892,
+            0,
+            195695344,
+            0,
+            196307920,
+            0,
+            196292175,
+            0,
+            195696109,
+            0
+          ],
+          "n": 1073739440,
+          "principal_mean": 2.8614949638045006e-05,
+          "mean_radius": 0.0003545170247456673,
+          "principal_second_moment": 1.827065077352472,
+          "second_moment_radius": 0.0004923847565912046,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306864735491e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            125082349,
+            0,
+            82554848,
+            0,
+            81762165,
+            0,
+            81758963,
+            0,
+            82531064,
+            0
+          ],
+          "n": 453689389,
+          "principal_mean": 6.653891568089709e-05,
+          "mean_radius": 0.0005453900841779915,
+          "principal_second_moment": 1.8055754528568002,
+          "second_moment_radius": 0.0007574862280249881,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            2.9377811313625337e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/plus": {
+        "all": {
+          "angular_counts": [
+            343237147,
+            0,
+            184094462,
+            0,
+            193361957,
+            0,
+            177745564,
+            0,
+            175300317,
+            0
+          ],
+          "n": 1073739447,
+          "principal_mean": 0.037278066957337014,
+          "mean_radius": 0.00035451702359007075,
+          "principal_second_moment": 1.7171995200060857,
+          "second_moment_radius": 0.0004923847549862094,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068566430733e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            89828972,
+            0,
+            49168887,
+            0,
+            51718729,
+            0,
+            46111073,
+            0,
+            44891502,
+            0
+          ],
+          "n": 281719163,
+          "principal_mean": 0.054993408453368114,
+          "mean_radius": 0.0006921151471217437,
+          "principal_second_moment": 1.7229200592222405,
+          "second_moment_radius": 0.0009612710376690884,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.7310949683340964e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/minus": {
+        "all": {
+          "angular_counts": [
+            343262672,
+            0,
+            175309961,
+            0,
+            177715881,
+            0,
+            193348637,
+            0,
+            184102272,
+            0
+          ],
+          "n": 1073739423,
+          "principal_mean": -0.037306838271877474,
+          "mean_radius": 0.00035451702755211613,
+          "principal_second_moment": 1.7170556147122111,
+          "second_moment_radius": 0.0004923847604890501,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068843885055e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            89824316,
+            0,
+            44887581,
+            0,
+            46102257,
+            0,
+            51715887,
+            0,
+            49185260,
+            0
+          ],
+          "n": 281715301,
+          "principal_mean": -0.055108611228752546,
+          "mean_radius": 0.0006921198911656915,
+          "principal_second_moment": 1.7228223503557585,
+          "second_moment_radius": 0.000961277626619016,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.7311598263246655e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/5/off": {
+        "all": {
+          "angular_counts": [
+            428656589,
+            0,
+            157421684,
+            0,
+            165118404,
+            0,
+            165114662,
+            0,
+            157428110,
+            0
+          ],
+          "n": 1073739449,
+          "principal_mean": 9.853414633942403e-07,
+          "mean_radius": 0.00035451702325990035,
+          "principal_second_moment": 1.5234441274588952,
+          "second_moment_radius": 0.0004923847545276394,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.241306854330954e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            164338444,
+            0,
+            60389546,
+            0,
+            67018907,
+            0,
+            67028167,
+            0,
+            60400234,
+            0
+          ],
+          "n": 419175298,
+          "principal_mean": -6.96796785005227e-05,
+          "mean_radius": 0.0005673991852267105,
+          "principal_second_moment": 1.5673110489444921,
+          "second_moment_radius": 0.0007880544239259867,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.179672397803328e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/plus": {
+        "all": {
+          "angular_counts": [
+            301266768,
+            0,
+            192789000,
+            0,
+            198090844,
+            0,
+            191868123,
+            0,
+            189724724,
+            0
+          ],
+          "n": 1073739459,
+          "principal_mean": 0.01444458231463766,
+          "mean_radius": 0.00035451702160904815,
+          "principal_second_moment": 1.808958007195673,
+          "second_moment_radius": 0.0004923847522347891,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068427703576e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            78870995,
+            0,
+            51151570,
+            0,
+            52580145,
+            0,
+            49961885,
+            0,
+            49167276,
+            0
+          ],
+          "n": 281731871,
+          "principal_mean": 0.02563009280551007,
+          "mean_radius": 0.0006920995374244034,
+          "principal_second_moment": 1.8119603017863748,
+          "second_moment_radius": 0.0009612493575338936,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.73088156417353e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/minus": {
+        "all": {
+          "angular_counts": [
+            301305070,
+            0,
+            189751159,
+            0,
+            191851920,
+            0,
+            198069925,
+            0,
+            192761389,
+            0
+          ],
+          "n": 1073739463,
+          "principal_mean": -0.014385463636442747,
+          "mean_radius": 0.00035451702094870734,
+          "principal_second_moment": 1.8088186146884684,
+          "second_moment_radius": 0.000492384751317649,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413068381461192e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            78866152,
+            0,
+            49159726,
+            0,
+            49956144,
+            0,
+            52555017,
+            0,
+            51143218,
+            0
+          ],
+          "n": 281680257,
+          "principal_mean": -0.025494289434704637,
+          "mean_radius": 0.0006921629433401455,
+          "principal_second_moment": 1.8117975091168708,
+          "second_moment_radius": 0.0009613374213057578,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            4.7317484325791366e-08
+          ]
+        }
+      },
+      "endpoint_exchange/reverse/10/off": {
+        "all": {
+          "angular_counts": [
+            324339226,
+            0,
+            185565055,
+            0,
+            189161409,
+            0,
+            189139972,
+            0,
+            185533725,
+            0
+          ],
+          "n": 1073739387,
+          "principal_mean": 6.910801717657789e-05,
+          "mean_radius": 0.0003545170334951843,
+          "principal_second_moment": 1.7548991187374596,
+          "second_moment_radius": 0.0004923847687433116,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            1.2413069260066561e-08
+          ]
+        },
+        "core_retained": {
+          "angular_counts": [
+            125407531,
+            0,
+            71834234,
+            0,
+            75072126,
+            0,
+            75065729,
+            0,
+            71820777,
+            0
+          ],
+          "n": 419200397,
+          "principal_mean": 6.262160100001246e-05,
+          "mean_radius": 0.000567382198881486,
+          "principal_second_moment": 1.7752999193843797,
+          "second_moment_radius": 0.0007880308317798417,
+          "half_integer_count": 0,
+          "half_integer_interval": [
+            0,
+            3.1794820196528905e-08
+          ]
+        }
+      },
+      "control/blank_second_absorber": {
+        "angular_counts": [
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/circulation_plus": {
+        "angular_counts": [
+          0,
+          0,
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 1.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 1.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/circulation_minus": {
+        "angular_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1073741824,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": -1.0,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 1.0,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/half_mean": {
+        "angular_counts": [
+          536858149,
+          0,
+          536883675,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.5000118864700198,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.5000118864700198,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 0,
+        "half_integer_interval": [
+          0,
+          1.2413041086953692e-08
+        ]
+      },
+      "control/half_spin_plus": {
+        "angular_counts": [
+          0,
+          1073741824,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1073741824,
+        "principal_mean": 0.5,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.25,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 1073741824,
+        "half_integer_interval": [
+          0.999999987586959,
+          1
+        ]
+      },
+      "control/half_spin_minus": {
+        "angular_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1073741824
+        ],
+        "n": 1073741824,
+        "principal_mean": -0.5,
+        "mean_radius": 0.00035451663118315666,
+        "principal_second_moment": 0.25,
+        "second_moment_radius": 0.0004923842099766064,
+        "half_integer_count": 1073741824,
+        "half_integer_interval": [
+          0.999999987586959,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3162 @@
+{
+  "schema": "oph.mv.gravity.same_formed_source.v1",
+  "level": 13,
+  "cell": 0,
+  "source_file_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+  "archived_seam_entries": 84,
+  "ports": [
+    1,
+    2,
+    4,
+    10
+  ],
+  "anchor_port": 1,
+  "shots_per_new_clock_bank": 8388608,
+  "shots_per_archived_phase_quadrature": 536870912,
+  "simultaneous_coverage": 0.99,
+  "new_clock_banks": 128,
+  "new_radar_banks": 32,
+  "reused_phase_banks": 32,
+  "max_bounds": 512,
+  "interpretation": "Local SWAP comparisons on identically enrolled copies following the source word",
+  "labs": [
+    {
+      "seed": 460133,
+      "meshes": {
+        "1": {
+          "frozen_contrast": 1.4142135623730951,
+          "archived_accepted_ticks": 2,
+          "ports": {
+            "1": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  0,
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  5,
+                  [
+                    1,
+                    5
+                  ]
+                ],
+                [
+                  8,
+                  [
+                    1,
+                    9
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    1,
+                    8
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.38743316754698753,
+              "standing_from_archived_counts": [
+                0.7985127955526522,
+                0.798420647321489,
+                0.7986049437838154
+              ],
+              "archived_quadrature_yes": [
+                261395383,
+                536779180
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3849574,
+                      "interval": [
+                        0.4581703010999925,
+                        0.4596397845119511
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2269933,
+                      "interval": [
+                        0.26994237418653005,
+                        0.27125250952690005
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.18830788135528564,
+                    -0.18969741032542103,
+                    -0.18691779157309246
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.510483512385433,
+                    1.4827182036594988,
+                    1.5388782185643133
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3723880,
+                      "interval": [
+                        0.44318858814615,
+                        0.4446537572079946
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2333063,
+                      "interval": [
+                        0.2774624341541709,
+                        0.2787837920445442
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.16579830646514893,
+                    -0.16719132305382373,
+                    -0.1644047961016058
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    -0.59659787229753,
+                    -0.604336652461761,
+                    -0.588928577157446
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195578,
+                      "interval": [
+                        0.4994146366317683,
+                        0.5008891081857153
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5001518726348877,
+                    0.4994132613578184,
+                    0.5008891081857153
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4195872,
+                      "interval": [
+                        0.49944968412822677,
+                        0.5009241556471389
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4190818,
+                      "interval": [
+                        0.49884720147906725,
+                        0.5003216725917898
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.0006024837493896484,
+                    -0.002076954168071632,
+                    0.000871988463563067
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 523826,
+                  "distance": 0.9991188049316406,
+                  "distance_interval": [
+                    0.9908187637640873,
+                    1.0074902830397066
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 525696,
+                  "distance": 1.002685546875,
+                  "distance_interval": [
+                    0.994363281549052,
+                    1.0110794190742127
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                1.0372756157685423,
+                1.037031779954719,
+                1.0375195099644436
+              ]
+            },
+            "2": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ],
+                [
+                  60,
+                  [
+                    2,
+                    6
+                  ]
+                ],
+                [
+                  62,
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.2848734185099602,
+              "standing_from_archived_counts": [
+                0.49916892451819495,
+                0.4990767644738988,
+                0.4992610845624911
+              ],
+              "archived_quadrature_yes": [
+                413846143,
+                494073391
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 4189591,
+                      "interval": [
+                        0.4987009321093711,
+                        0.5001754028005286
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2100343,
+                      "interval": [
+                        0.249741972091841,
+                        0.25101956500277167
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.24905776977539062,
+                    -0.2504334307086876,
+                    -0.24768136710659944
+                  ],
+                  "signed_ratio_to_first": [
+                    1.3226093777003762,
+                    1.3056655158428805,
+                    1.3398052084879142
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    1.997779658342776,
+                    1.9647229331436837,
+                    2.0315857293824617
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 4095505,
+                      "interval": [
+                        0.48748522767239655,
+                        0.48895929020644185
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2145198,
+                      "interval": [
+                        0.25508461881565786,
+                        0.25637116771922697
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.23249471187591553,
+                    -0.233874671390784,
+                    -0.23111405995316958
+                  ],
+                  "signed_ratio_to_first": [
+                    1.4022743466609913,
+                    1.3823328611304024,
+                    1.4225538240760585
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.8365938915953565,
+                    -0.8453730338529569,
+                    -0.8278935755936343
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4191404,
+                      "interval": [
+                        0.49891705794031876,
+                        0.5003915292098458
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49965429306030273,
+                    0.4989156826663688,
+                    0.5003915292098458
+                  ],
+                  "signed_ratio_to_first": [
+                    0.9990051430339276,
+                    0.9960601548584387,
+                    1.0019588343516703
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4195658,
+                      "interval": [
+                        0.49942417336513384,
+                        0.5008986449102706
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4196218,
+                      "interval": [
+                        0.49949093050623344,
+                        0.5009654019746704
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    6.67572021484375e-05,
+                    -0.0014077144040371414,
+                    0.0015412286095365935
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 523447,
+                  "distance": 0.9983959197998047,
+                  "distance_interval": [
+                    0.9901003836948873,
+                    1.0067628584043038
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 523586,
+                  "distance": 0.9986610412597656,
+                  "distance_interval": [
+                    0.9903638528706098,
+                    1.007029644779879
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.6251232632693371,
+                0.6249357311880106,
+                0.625310838637995
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.6484251178389422,
+                0.6482278071498961,
+                0.6486224757704663
+              ]
+            },
+            "4": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  14,
+                  [
+                    3,
+                    4
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.459527088329196,
+              "standing_from_archived_counts": [
+                0.3648362266559789,
+                0.36474405760246764,
+                0.3649283957094902
+              ],
+              "archived_quadrature_yes": [
+                468515431,
+                447372546
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 1445525,
+                      "interval": [
+                        0.17176363502626324,
+                        0.17287735743456778
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3469401,
+                      "interval": [
+                        0.4128588145527292,
+                        0.4143110995553586
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.24126482009887695,
+                    0.23998145711816143,
+                    0.24254746452909537
+                  ],
+                  "signed_ratio_to_first": [
+                    -1.2812252910629693,
+                    -1.2976157191235027,
+                    -1.2650750303152765
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -1.9352696778018426,
+                    -1.9676125756884224,
+                    -1.9036436928513962
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3146627,
+                      "interval": [
+                        0.3743934869364253,
+                        0.37582122331249557
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2624741,
+                      "interval": [
+                        0.3122101138069752,
+                        0.313577463151927
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.06221365928649902,
+                    -0.06361110950552035,
+                    -0.060816023784498296
+                  ],
+                  "signed_ratio_to_first": [
+                    0.3752370009857515,
+                    0.36375107675246915,
+                    0.38691760224687893
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.22386559639540554,
+                    -0.2299313401902377,
+                    -0.21785431571985717
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194262,
+                      "interval": [
+                        0.49925775740635564,
+                        0.5007322290282338
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49999499320983887,
+                    0.4992563821324057,
+                    0.5007322290282338
+                  ],
+                  "signed_ratio_to_first": [
+                    0.99968633642373,
+                    0.9967403442665712,
+                    1.0026410345348646
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193722,
+                      "interval": [
+                        0.49919338449291906,
+                        0.5006678561006748
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195247,
+                      "interval": [
+                        0.4993751784003219,
+                        0.5008496499849981
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.0001817941665649414,
+                    -0.0012926777003528511,
+                    0.0016562654920790898
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 525207,
+                  "distance": 1.0017528533935547,
+                  "distance_interval": [
+                    0.9934363989869903,
+                    1.0101408702364145
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524347,
+                  "distance": 1.000112533569336,
+                  "distance_interval": [
+                    0.9918062998718805,
+                    1.0084902515521936
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.45689465301989945,
+                0.456726520968301,
+                0.45706282388079267
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.4739256825525706,
+                0.47374924552907816,
+                0.47410216182071924
+              ]
+            },
+            "10": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  3,
+                  [
+                    0,
+                    10
+                  ]
+                ],
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.34205801971256733,
+              "standing_from_archived_counts": [
+                0.5692153935215492,
+                0.5691232356708261,
+                0.5693075513722722
+              ],
+              "archived_quadrature_yes": [
+                380914817,
+                512167793
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 553285,
+                      "interval": [
+                        0.0655913545312959,
+                        0.06632336179092485
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3915885,
+                      "interval": [
+                        0.4660743083399851,
+                        0.46754552812910266
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.40085315704345703,
+                    0.39975094654906024,
+                    0.4019541735978068
+                  ],
+                  "signed_ratio_to_first": [
+                    -2.128711523694308,
+                    -2.1504329267694473,
+                    -2.107308401645008
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -3.215383659165125,
+                    -3.260764190452375,
+                    -3.1710090323137057
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 2499676,
+                      "interval": [
+                        0.2973105127128172,
+                        0.2986592890526039
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2943471,
+                      "interval": [
+                        0.3501856169601631,
+                        0.35159300055802317
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.052904486656188965,
+                    0.05152632790755918,
+                    0.05428248784520595
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.31908942729345413,
+                    -0.33017581683966307,
+                    -0.3081878112237401
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    0.19036807339591214,
+                    0.1845768961751745,
+                    0.19621171955859903
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193126,
+                      "interval": [
+                        0.49912233588412697,
+                        0.5005968074479221
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.4998595714569092,
+                    0.499120960610177,
+                    0.5005968074479221
+                  ],
+                  "signed_ratio_to_first": [
+                    0.9994155751603235,
+                    0.9964699819847496,
+                    1.0023698731725423
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193356,
+                      "interval": [
+                        0.4991497539696404,
+                        0.500624225553929
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4198334,
+                      "interval": [
+                        0.49974317725083167,
+                        0.5012176481922165
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.0005934238433837891,
+                    -0.0008810483030973759,
+                    0.0020678942225760832
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524435,
+                  "distance": 1.0002803802490234,
+                  "distance_interval": [
+                    0.9919731006472676,
+                    1.0086591521330375
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524872,
+                  "distance": 1.0011138916015625,
+                  "distance_interval": [
+                    0.9928014183513567,
+                    1.0094978968455819
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.7128444236483326,
+                0.7126467724758906,
+                0.713042120443858
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.7394161384869957,
+                0.7392079401770013,
+                0.7396243866463122
+              ]
+            }
+          }
+        },
+        "64": {
+          "frozen_contrast": 0.022081729585890518,
+          "archived_accepted_ticks": 128,
+          "ports": {
+            "1": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  0,
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  5,
+                  [
+                    1,
+                    5
+                  ]
+                ],
+                [
+                  8,
+                  [
+                    1,
+                    9
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    1,
+                    8
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.34729383885860443,
+              "standing_from_archived_counts": [
+                0.7698173787311244,
+                0.7697252303344002,
+                0.7699095271278487
+              ],
+              "archived_quadrature_yes": [
+                276798989,
+                536741125
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3493664,
+                      "interval": [
+                        0.41575044985900433,
+                        0.4172042056199609
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2447879,
+                      "interval": [
+                        0.29113993318318876,
+                        0.2924805198301044
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.12466728687286377,
+                    -0.12606427243677215,
+                    -0.12326993002889991
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "single_mesh64_agrees": true
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 1244298,
+                      "interval": [
+                        0.14780831740065192,
+                        0.1488564910955858
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3575545,
+                      "interval": [
+                        0.42550911901873273,
+                        0.4269674590662351
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.27790629863739014,
+                    0.27665262792314693,
+                    0.2791591416655832
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "single_mesh64_agrees": true
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193013,
+                      "interval": [
+                        0.4991088652602945,
+                        0.5005833368124121
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49984610080718994,
+                    0.4991074899863446,
+                    0.5005833368124121
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4195286,
+                      "interval": [
+                        0.4993798275572521,
+                        0.5008542991387824
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4192455,
+                      "interval": [
+                        0.49904234661248936,
+                        0.500516818091183
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.0003374814987182617,
+                    -0.0018119525262930702,
+                    0.0011369905339309039
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 522420,
+                  "distance": 0.9964370727539062,
+                  "distance_interval": [
+                    0.9881537456743159,
+                    1.0047917090064091
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524302,
+                  "distance": 1.0000267028808594,
+                  "distance_interval": [
+                    0.9917210040265205,
+                    1.0084038819313292
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "2": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ],
+                [
+                  60,
+                  [
+                    2,
+                    6
+                  ]
+                ],
+                [
+                  62,
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.15765677206218243,
+              "standing_from_archived_counts": [
+                0.4564504404493619,
+                0.45635828026388037,
+                0.4565426006348434
+              ],
+              "archived_quadrature_yes": [
+                432570613,
+                480842656
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3792389,
+                      "interval": [
+                        0.45135422619049115,
+                        0.45282191327730265
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2300146,
+                      "interval": [
+                        0.2735413242948616,
+                        0.2748568892222665
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.17788922786712646,
+                    -0.17928058898244104,
+                    -0.17649733696822467
+                  ],
+                  "signed_ratio_to_first": [
+                    1.426911841344062,
+                    1.400058347671402,
+                    1.4543740630047388
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    1.426911841344062,
+                    1.400058347671402,
+                    1.4543740630047388
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3553393,
+                      "interval": [
+                        0.42286899011956913,
+                        0.4243261474655456
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2418553,
+                      "interval": [
+                        0.28764639129722425,
+                        0.28898220887702336
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.1352834701538086,
+                    -0.13667975616832134,
+                    -0.13388678124254577
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.4867952645086514,
+                    -0.49404828428483416,
+                    -0.4796073681976517
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.4867952645086514,
+                    -0.49404828428483416,
+                    -0.4796073681976517
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195570,
+                      "interval": [
+                        0.4994136829584537,
+                        0.500888154513236
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5001509189605713,
+                    0.49941230768450373,
+                    0.500888154513236
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0006098240096084,
+                    0.9976606709776534,
+                    1.0035676974652097
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193519,
+                      "interval": [
+                        0.4991691850489824,
+                        0.5006436566451122
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4191695,
+                      "interval": [
+                        0.49895174775832585,
+                        0.5004262190950336
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.000217437744140625,
+                    -0.0016919088867863863,
+                    0.0012570340460512086
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524231,
+                  "distance": 0.9998912811279297,
+                  "distance_interval": [
+                    0.9915864261449501,
+                    1.0082676098550196
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524622,
+                  "distance": 1.0006370544433594,
+                  "distance_interval": [
+                    0.9923275523436489,
+                    1.0090180658185826
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.5929334061043421,
+                0.5927427368853678,
+                0.5931241209756144
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.5929334061043421,
+                0.5927427368853678,
+                0.5931241209756144
+              ]
+            },
+            "4": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  14,
+                  [
+                    3,
+                    4
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.188193554058671,
+              "standing_from_archived_counts": [
+                0.32006312641282414,
+                0.31997097008402836,
+                0.3201552827416199
+              ],
+              "archived_quadrature_yes": [
+                483729891,
+                428773851
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 1523047,
+                      "interval": [
+                        0.1809934281178174,
+                        0.18213022190631684
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3432489,
+                      "interval": [
+                        0.40845973610293856,
+                        0.40990968451787774
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.22762322425842285,
+                    0.22632951419662173,
+                    0.22891625640006033
+                  ],
+                  "signed_ratio_to_first": [
+                    -1.8258456566120187,
+                    -1.8570324193937018,
+                    -1.7953501798865166
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -1.8258456566120187,
+                    -1.8570324193937018,
+                    -1.7953501798865166
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3176795,
+                      "interval": [
+                        0.37798844061639875,
+                        0.3794188706165367
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2603792,
+                      "interval": [
+                        0.30971429944890644,
+                        0.31107865413389857
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.06830728054046631,
+                    -0.06970457116763024,
+                    -0.06690978648250018
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.24579248788309432,
+                    -0.25195701805151083,
+                    -0.2396833078196461
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.24579248788309432,
+                    -0.25195701805151083,
+                    -0.2396833078196461
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195150,
+                      "interval": [
+                        0.4993636151128166,
+                        0.5008380867047633
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.50010085105896,
+                    0.49936223983886663,
+                    0.5008380867047633
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0005096573752574,
+                    0.9975606519759106,
+                    1.0034673827845502
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4192840,
+                      "interval": [
+                        0.49908824209391073,
+                        0.5005627136260478
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193696,
+                      "interval": [
+                        0.4991902850566556,
+                        0.5006647566630993
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.00010204315185546875,
+                    -0.0013724285693921812,
+                    0.0015765145691885585
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524463,
+                  "distance": 1.0003337860107422,
+                  "distance_interval": [
+                    0.9920261736243264,
+                    1.008712893223858
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 522924,
+                  "distance": 0.9973983764648438,
+                  "distance_interval": [
+                    0.9891090575576568,
+                    1.0057590503449858
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.41576500512417397,
+                0.4155955457229912,
+                0.4159345050993474
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.41576500512417397,
+                0.4155955457229912,
+                0.4159345050993474
+              ]
+            },
+            "10": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  3,
+                  [
+                    0,
+                    10
+                  ]
+                ],
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.45508106611669064,
+              "standing_from_archived_counts": [
+                0.47530707126220223,
+                0.4752149142119198,
+                0.47539922831248466
+              ],
+              "archived_quadrature_yes": [
+                424447667,
+                486883634
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 2579351,
+                      "interval": [
+                        0.3068024858120447,
+                        0.3081632879562258
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2904099,
+                      "interval": [
+                        0.3454943153053828,
+                        0.3468972998944758
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.03871297836303711,
+                    0.03733102734915705,
+                    0.040094814082431096
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.31053036714047344,
+                    -0.32526029724387046,
+                    -0.29612694086566455
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.31053036714047344,
+                    -0.32526029724387046,
+                    -0.29612694086566455
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 2981829,
+                      "interval": [
+                        0.3547561690664408,
+                        0.35616769469089515
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2701798,
+                      "interval": [
+                        0.3213906999868883,
+                        0.32276867006440046
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.033382296562194824,
+                    -0.03477699470400686,
+                    -0.03198749900204034
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.1201206907719345,
+                    -0.12570635950607265,
+                    -0.11458517464693867
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.1201206907719345,
+                    -0.12570635950607265,
+                    -0.11458517464693867
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194877,
+                      "interval": [
+                        0.49933107101710655,
+                        0.5008055426253002
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5000683069229126,
+                    0.4993296957431566,
+                    0.5008055426253002
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0004445490629292,
+                    0.9974956396326767,
+                    1.0034021782341958
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4195083,
+                      "interval": [
+                        0.4993556281000156,
+                        0.5008300996965427
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195097,
+                      "interval": [
+                        0.4993572970280417,
+                        0.5008317686236472
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    1.6689300537109375e-06,
+                    -0.001472802668500972,
+                    0.0014761405236315972
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 522973,
+                  "distance": 0.9974918365478516,
+                  "distance_interval": [
+                    0.9892019351277291,
+                    1.0058530973937074
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 525074,
+                  "distance": 1.0014991760253906,
+                  "distance_interval": [
+                    0.9931843021719422,
+                    1.0098856002290248
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.6174283465068585,
+                0.6172347496266365,
+                0.6176219897403541
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.6174283465068585,
+                0.6172347496266365,
+                0.6176219897403541
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 460139,
+      "meshes": {
+        "1": {
+          "frozen_contrast": 1.4142135623730951,
+          "archived_accepted_ticks": 2,
+          "ports": {
+            "1": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  0,
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  5,
+                  [
+                    1,
+                    5
+                  ]
+                ],
+                [
+                  8,
+                  [
+                    1,
+                    9
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    1,
+                    8
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.38744470104575157,
+              "standing_from_archived_counts": [
+                0.7985108023230345,
+                0.7984186536126395,
+                0.7986029510334295
+              ],
+              "archived_quadrature_yes": [
+                261396471,
+                536778512
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3847511,
+                      "interval": [
+                        0.4579244026940206,
+                        0.45939382612164353
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2270096,
+                      "interval": [
+                        0.26996179047972263,
+                        0.2712719554042288
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.1880425214767456,
+                    -0.1894320356419209,
+                    -0.1866524472897918
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.51065174608191,
+                    1.4828437026921468,
+                    1.5390910945627108
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3725528,
+                      "interval": [
+                        0.443385012128378,
+                        0.4448502464590513
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2332690,
+                      "interval": [
+                        0.27741800162199576,
+                        0.2787392945791459
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.16603922843933105,
+                    -0.16743224483705554,
+                    -0.16464571754923207
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    -0.5967334788852596,
+                    -0.604462679320648,
+                    -0.5890735757747372
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194479,
+                      "interval": [
+                        0.4992836257842768,
+                        0.5007580974049457
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5000208616256714,
+                    0.4992822505103269,
+                    0.5007580974049457
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193815,
+                      "interval": [
+                        0.4992044709382397,
+                        0.5006789425501712
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193919,
+                      "interval": [
+                        0.49921686868399134,
+                        0.500691340299729
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    1.239776611328125e-05,
+                    -0.0014620738661798582,
+                    0.0014868693614892292
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 522737,
+                  "distance": 0.9970417022705078,
+                  "distance_interval": [
+                    0.9887546064649761,
+                    1.0054001360557168
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524656,
+                  "distance": 1.000701904296875,
+                  "distance_interval": [
+                    0.9923919981137498,
+                    1.00908332284521
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                1.0373157886564768,
+                1.0370719375000146,
+                1.0375596982010322
+              ]
+            },
+            "2": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ],
+                [
+                  60,
+                  [
+                    2,
+                    6
+                  ]
+                ],
+                [
+                  62,
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.2848946135491133,
+              "standing_from_archived_counts": [
+                0.49920826195261436,
+                0.49911609751615077,
+                0.49930042638907796
+              ],
+              "archived_quadrature_yes": [
+                413824925,
+                494079452
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 4189927,
+                      "interval": [
+                        0.49874098630702096,
+                        0.5002154571261599
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2097443,
+                      "interval": [
+                        0.24939655961310006,
+                        0.2506735646317448
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.24944353103637695,
+                    -0.25081889751305986,
+                    -0.24806742167527618
+                  ],
+                  "signed_ratio_to_first": [
+                    1.32652726137383,
+                    1.3095325763388428,
+                    1.343775027624711
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    2.0039207236196304,
+                    1.970749483413703,
+                    2.0378450255377993
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 4097338,
+                      "interval": [
+                        0.48770373045442533,
+                        0.4891778080291548
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2144022,
+                      "interval": [
+                        0.2549445446714848,
+                        0.2562308620318983
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.23285341262817383,
+                    -0.23423326335766997,
+                    -0.231472868422527
+                  ],
+                  "signed_ratio_to_first": [
+                    1.402399991958864,
+                    1.3824868002444546,
+                    1.422650202168969
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.836859025990273,
+                    -0.8456272332308894,
+                    -0.8281694314686365
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195582,
+                      "interval": [
+                        0.4994151134684501,
+                        0.5008895850219361
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5001523494720459,
+                    0.49941373819450013,
+                    0.5008895850219361
+                  ],
+                  "signed_ratio_to_first": [
+                    1.000262964721006,
+                    0.9973153520284297,
+                    1.0032192903111745
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4196115,
+                      "interval": [
+                        0.49947865195964514,
+                        0.5009531234441704
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195846,
+                      "interval": [
+                        0.4994465846896206,
+                        0.5009210562119112
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -3.2067298889160156e-05,
+                    -0.0015065387545498132,
+                    0.0014424042522660496
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 523787,
+                  "distance": 0.9990444183349609,
+                  "distance_interval": [
+                    0.9907448407364396,
+                    1.0074154293299324
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 522050,
+                  "distance": 0.9957313537597656,
+                  "distance_interval": [
+                    0.9874524257515194,
+                    1.0040815573178548
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.6251740871886935,
+                0.6249865429000372,
+                0.6253616747678322
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.6485029512997325,
+                0.6483056175434105,
+                0.6487003323059506
+              ]
+            },
+            "4": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  14,
+                  [
+                    3,
+                    4
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.45956241339445114,
+              "standing_from_archived_counts": [
+                0.36476724640796876,
+                0.36467508069217275,
+                0.36485941212376477
+              ],
+              "archived_quadrature_yes": [
+                468543739,
+                447348181
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 1446463,
+                      "interval": [
+                        0.17187531017370677,
+                        0.1729893185812619
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3470856,
+                      "interval": [
+                        0.4130322189847609,
+                        0.4144845936393595
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.2413264513015747,
+                    0.240042900403499,
+                    0.24260928346565275
+                  ],
+                  "signed_ratio_to_first": [
+                    -1.2833610685837271,
+                    -1.2997916019230318,
+                    -1.2671716248525495
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -1.9387116391095534,
+                    -1.9711438267287158,
+                    -1.9069993906195821
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3144210,
+                      "interval": [
+                        0.3741054682308872,
+                        0.3755329851704368
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2625340,
+                      "interval": [
+                        0.31228147759137775,
+                        0.3136489118837334
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.06185412406921387,
+                    -0.06325150757905906,
+                    -0.0604565563471538
+                  ],
+                  "signed_ratio_to_first": [
+                    0.3725271711426598,
+                    0.3610807249582654,
+                    0.38416734137130354
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.2222994348152439,
+                    -0.22835013518164737,
+                    -0.21630298289292418
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4192848,
+                      "interval": [
+                        0.49908919576630995,
+                        0.5005636672994243
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49982643127441406,
+                    0.49908782049236,
+                    0.5005636672994243
+                  ],
+                  "signed_ratio_to_first": [
+                    0.9996111555213413,
+                    0.9966645034374052,
+                    1.002566517811894
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4192721,
+                      "interval": [
+                        0.49907405621717293,
+                        0.5005485277341146
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193911,
+                      "interval": [
+                        0.49921591501123413,
+                        0.5006903866267018
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.0001418590545654297,
+                    -0.0013326127228804885,
+                    0.00161633040952891
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524118,
+                  "distance": 0.9996757507324219,
+                  "distance_interval": [
+                    0.9913722388320709,
+                    1.0080507261082434
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 524280,
+                  "distance": 0.9999847412109375,
+                  "distance_interval": [
+                    0.9916793038368444,
+                    1.0083616567819413
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.45680940739534737,
+                0.4566412886657458,
+                0.4569775649314674
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.4738556106980025,
+                0.4736791791877276,
+                0.47403208445330774
+              ]
+            },
+            "10": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  3,
+                  [
+                    0,
+                    10
+                  ]
+                ],
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.3420149814337492,
+              "standing_from_archived_counts": [
+                0.5692052393300446,
+                0.5691130862228739,
+                0.5692973924372153
+              ],
+              "archived_quadrature_yes": [
+                380922662,
+                512171782
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 553605,
+                      "interval": [
+                        0.06562940311316985,
+                        0.06636160704066357
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3916035,
+                      "interval": [
+                        0.4660921879533862,
+                        0.46756341124931877
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.4008328914642334,
+                    0.3997305809127226,
+                    0.40193400813614893
+                  ],
+                  "signed_ratio_to_first": [
+                    -2.131607725297401,
+                    -2.1533819351005694,
+                    -2.110153013761222
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -3.2201169321822074,
+                    -3.2656200437691183,
+                    -3.175623911105942
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 2502985,
+                      "interval": [
+                        0.29770471908894985,
+                        0.29905400857992503
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2945500,
+                      "interval": [
+                        0.3504273809289177,
+                        0.3518349871659199
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.052751898765563965,
+                    0.05137337234899264,
+                    0.05413026807697002
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.317707443363837,
+                    -0.32876815068563253,
+                    -0.3068308162444398
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    0.18958666794624404,
+                    0.1838049394766615,
+                    0.19542070230255204
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193456,
+                      "interval": [
+                        0.49916167487709107,
+                        0.5006361464688991
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49989891052246094,
+                    0.4991602996031411,
+                    0.5006361464688991
+                  ],
+                  "signed_ratio_to_first": [
+                    0.9997561079695476,
+                    0.9968092422067966,
+                    1.0027116845375303
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4195493,
+                      "interval": [
+                        0.4994045038528528,
+                        0.5008789754155716
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4192093,
+                      "interval": [
+                        0.49899919294472495,
+                        0.500473664361822
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.00040531158447265625,
+                    -0.001879782470846636,
+                    0.001069160508969158
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 523612,
+                  "distance": 0.9987106323242188,
+                  "distance_interval": [
+                    0.9904131348787711,
+                    1.0070795472633152
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 522912,
+                  "distance": 0.99737548828125,
+                  "distance_interval": [
+                    0.9890863120309809,
+                    1.005736018413989
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.7128334866279928,
+                0.712635841736391,
+                0.7130311771415795
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.7394334303622624,
+                0.7392252276612206,
+                0.739641682915677
+              ]
+            }
+          }
+        },
+        "64": {
+          "frozen_contrast": 0.022081729585890518,
+          "archived_accepted_ticks": 128,
+          "ports": {
+            "1": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  0,
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  5,
+                  [
+                    1,
+                    5
+                  ]
+                ],
+                [
+                  8,
+                  [
+                    1,
+                    9
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    1,
+                    8
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    1,
+                    5
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.34725090488791466,
+              "standing_from_archived_counts": [
+                0.769785643923592,
+                0.7696934956302594,
+                0.7698777922169245
+              ],
+              "archived_quadrature_yes": [
+                276816023,
+                536740746
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3491872,
+                      "interval": [
+                        0.4155368805621283,
+                        0.41699052945928744
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2447677,
+                      "interval": [
+                        0.29111586920283644,
+                        0.29245642332919064
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.12447774410247803,
+                    -0.125874660256451,
+                    -0.12308045723293765
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "single_mesh64_agrees": true
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 1242371,
+                      "interval": [
+                        0.14757893675820602,
+                        0.14862643982087545
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3576475,
+                      "interval": [
+                        0.42561995913166506,
+                        0.42707834790170107
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.2782468795776367,
+                    0.27699351931078964,
+                    0.2794994111434951
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true,
+                  "single_mesh64_clock_ratio": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "single_mesh64_agrees": true
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4190169,
+                      "interval": [
+                        0.49876983486897986,
+                        0.5002443057744452
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.4995070695877075,
+                    0.4987684595950299,
+                    0.5002443057744452
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "agrees_with_standing_ratio": true,
+                  "absolute_ratio_agrees": true
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4194512,
+                      "interval": [
+                        0.4992875596852424,
+                        0.5007620313053776
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195524,
+                      "interval": [
+                        0.49940819933690483,
+                        0.5008826708964687
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.00012063980102539062,
+                    -0.0013538319684727185,
+                    0.0015951112112262411
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524565,
+                  "distance": 1.000528335571289,
+                  "distance_interval": [
+                    0.9922195109104542,
+                    1.0089086643278669
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 522593,
+                  "distance": 0.9967670440673828,
+                  "distance_interval": [
+                    0.9884816602145172,
+                    1.0051237528142067
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "2": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ],
+                [
+                  60,
+                  [
+                    2,
+                    6
+                  ]
+                ],
+                [
+                  62,
+                  [
+                    2,
+                    3
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.15767917782068253,
+              "standing_from_archived_counts": [
+                0.4564835366005655,
+                0.45639137720499023,
+                0.4565756959961408
+              ],
+              "archived_quadrature_yes": [
+                432557256,
+                480854430
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 3794501,
+                      "interval": [
+                        0.45160596019580423,
+                        0.4530737185612434
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2295611,
+                      "interval": [
+                        0.2730011150134393,
+                        0.2743158718575474
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.1786816120147705,
+                    -0.18007260354780408,
+                    -0.17729008833825682
+                  ],
+                  "signed_ratio_to_first": [
+                    1.435450275092296,
+                    1.4084652778967148,
+                    1.463047892379902
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    1.435450275092296,
+                    1.4084652778967148,
+                    1.463047892379902
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3553768,
+                      "interval": [
+                        0.4229136833487792,
+                        0.4243708610703615
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2417165,
+                      "interval": [
+                        0.2874810431068615,
+                        0.28881663257238355
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.13549363613128662,
+                    -0.13688981796349997,
+                    -0.13409705077639567
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.4869547372353588,
+                    -0.4941986307264762,
+                    -0.4797757899659767
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.4869547372353588,
+                    -0.4941986307264762,
+                    -0.4797757899659767
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194668,
+                      "interval": [
+                        0.4993061563085857,
+                        0.5007806279249741
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5000433921813965,
+                    0.49930478103463577,
+                    0.5007806279249741
+                  ],
+                  "signed_ratio_to_first": [
+                    1.0010737037098025,
+                    0.9981218681972702,
+                    1.0040342734012853
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193905,
+                      "interval": [
+                        0.49921519975665807,
+                        0.5006896713719405
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194348,
+                      "interval": [
+                        0.49926800938999355,
+                        0.500742481011869
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    5.2809715270996094e-05,
+                    -0.0014216619819469867,
+                    0.001527281255210955
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 524594,
+                  "distance": 1.0005836486816406,
+                  "distance_interval": [
+                    0.9922744793581464,
+                    1.008964324736203
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 523771,
+                  "distance": 0.9990139007568359,
+                  "distance_interval": [
+                    0.9907145133413267,
+                    1.0073847201148314
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.5930008440711783,
+                0.5928101600265346,
+                0.593191573773501
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.5930008440711783,
+                0.5928101600265346,
+                0.593191573773501
+              ]
+            },
+            "4": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  14,
+                  [
+                    3,
+                    4
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 3,
+              "archived_enrollment_plus_fraction": 0.1882129479199648,
+              "standing_from_archived_counts": [
+                0.32004098647623647,
+                0.3199488195000226,
+                0.32013315345245036
+              ],
+              "archived_quadrature_yes": [
+                483724552,
+                428755055
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 1523761,
+                      "interval": [
+                        0.18107843978254645,
+                        0.18221544085355176
+                      ]
+                    },
+                    "circular": {
+                      "minus": 3433955,
+                      "interval": [
+                        0.4086344491181582,
+                        0.4100844926191619
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.22771286964416504,
+                    0.22641900826460645,
+                    0.22900605283661546
+                  ],
+                  "signed_ratio_to_first": [
+                    -1.829346051264371,
+                    -1.860620751539839,
+                    -1.7987655958976272
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -1.829346051264371,
+                    -1.860620751539839,
+                    -1.7987655958976272
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 3173276,
+                      "interval": [
+                        0.3775690986959494,
+                        0.37899921880643717
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2603187,
+                      "interval": [
+                        0.3096422215226359,
+                        0.3110064890346046
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.06795990467071533,
+                    -0.06935699728380129,
+                    -0.06656260966134481
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.24424318710734397,
+                    -0.2503921299544269,
+                    -0.2381493735139626
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.24424318710734397,
+                    -0.2503921299544269,
+                    -0.2381493735139626
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4193338,
+                      "interval": [
+                        0.49914760820634296,
+                        0.5006220797891887
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.49988484382629395,
+                    0.499146232932393,
+                    0.5006220797891887
+                  ],
+                  "signed_ratio_to_first": [
+                    1.000756294077876,
+                    0.9978049268539854,
+                    1.0037163941674736
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4194978,
+                      "interval": [
+                        0.49934311114005525,
+                        0.500817582742964
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194434,
+                      "interval": [
+                        0.4992782613739573,
+                        0.5007527329951846
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -6.4849853515625e-05,
+                    -0.001539321369006641,
+                    0.0014096218551293838
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 525111,
+                  "distance": 1.0015697479248047,
+                  "distance_interval": [
+                    0.9932544343652432,
+                    1.0099566151968418
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 523241,
+                  "distance": 0.9980030059814453,
+                  "distance_interval": [
+                    0.9897099186532062,
+                    1.0063674770894184
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.4157533840784427,
+                0.4155839053087951,
+                0.4159229034283459
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.4157533840784427,
+                0.4155839053087951,
+                0.4159229034283459
+              ]
+            },
+            "10": {
+              "sector": 1,
+              "fired_word": [
+                [
+                  3,
+                  [
+                    0,
+                    10
+                  ]
+                ],
+                [
+                  59,
+                  [
+                    2,
+                    10
+                  ]
+                ]
+              ],
+              "first_opposite_sector_neighbour": 0,
+              "archived_enrollment_plus_fraction": 0.45508168637752533,
+              "standing_from_archived_counts": [
+                0.47526309115894405,
+                0.47517093580869546,
+                0.47535524650919264
+              ],
+              "archived_quadrature_yes": [
+                424468321,
+                486871926
+              ],
+              "clocks": {
+                "xy": {
+                  "banks": {
+                    "host": {
+                      "minus": 2580530,
+                      "interval": [
+                        0.30694294694131263,
+                        0.3083039219131324
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2905201,
+                      "interval": [
+                        0.3456256211616012,
+                        0.3470287309211807
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.0387037992477417,
+                    0.03732169924846884,
+                    0.04008578397986806
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.31092947198559656,
+                    -0.3256876427100295,
+                    -0.29649890750395197
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.31092947198559656,
+                    -0.3256876427100295,
+                    -0.29649890750395197
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "xz": {
+                  "banks": {
+                    "host": {
+                      "minus": 2983555,
+                      "interval": [
+                        0.35496183246103274,
+                        0.3563735411510611
+                      ]
+                    },
+                    "circular": {
+                      "minus": 2703548,
+                      "interval": [
+                        0.3215991988987194,
+                        0.32297740304469136
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    -0.033379435539245605,
+                    -0.03477434225234172,
+                    -0.03198442941634139
+                  ],
+                  "signed_ratio_to_first": [
+                    -0.11996337781007187,
+                    -0.12554207888641805,
+                    -0.11443469338803211
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false,
+                  "single_mesh64_clock_ratio": [
+                    -0.11996337781007187,
+                    -0.12554207888641805,
+                    -0.11443469338803211
+                  ],
+                  "single_mesh64_agrees": false
+                },
+                "axial_matched": {
+                  "banks": {
+                    "host": {
+                      "minus": 0,
+                      "interval": [
+                        0.0,
+                        1.3752739499287755e-06
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4194736,
+                      "interval": [
+                        0.49931426252933353,
+                        0.5007887341434639
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.5000514984130859,
+                    0.4993128872553836,
+                    0.5007887341434639
+                  ],
+                  "signed_ratio_to_first": [
+                    1.001089932172187,
+                    0.9981380727210484,
+                    1.004050525869407
+                  ],
+                  "agrees_with_standing_ratio": false,
+                  "absolute_ratio_agrees": false
+                },
+                "opposite_sector": {
+                  "banks": {
+                    "host": {
+                      "minus": 4193360,
+                      "interval": [
+                        0.4991502308059302,
+                        0.5006247023905344
+                      ]
+                    },
+                    "circular": {
+                      "minus": 4195602,
+                      "interval": [
+                        0.4994174976517692,
+                        0.5008919692031066
+                      ]
+                    }
+                  },
+                  "excess_minus_rate": [
+                    0.00026726722717285156,
+                    -0.0012072047387651774,
+                    0.001741738397176451
+                  ]
+                }
+              },
+              "opposite_sector_two_mark_radar": {
+                "host": {
+                  "trials": 262144,
+                  "reference_ticks": 525803,
+                  "distance": 1.002889633178711,
+                  "distance_interval": [
+                    0.9945660964029399,
+                    1.0112847865511774
+                  ]
+                },
+                "circular": {
+                  "trials": 262144,
+                  "reference_ticks": 525347,
+                  "distance": 1.0020198822021484,
+                  "distance_interval": [
+                    0.9937017640915958,
+                    1.010409575471248
+                  ]
+                }
+              },
+              "rest_energy_ratio": [
+                0.6173966673846131,
+                0.6172030686070354,
+                0.6175903125177777
+              ],
+              "ratio_to_single_mesh64_rest_reference": [
+                0.6173966673846131,
+                0.6172030686070354,
+                0.6175903125177777
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

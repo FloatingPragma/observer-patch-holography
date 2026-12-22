@@ -1,0 +1,5651 @@
+{
+  "schema": "oph.mamenas_visser.rest_energy.v1",
+  "seed": 2026112902,
+  "enrollments_per_bank": 1048576,
+  "candidate_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "clock_schedule": [
+    8,
+    1,
+    2,
+    4,
+    16,
+    2
+  ],
+  "phase_signed_means": 120,
+  "simultaneous_hoeffding_bank_budget": 256,
+  "standard_swap_booking": {
+    "swap_records": {
+      "aa": {
+        "born_probability": 1.0,
+        "yes": 1048576,
+        "no": 0
+      },
+      "bb": {
+        "born_probability": 0.66666666667,
+        "yes": 698897,
+        "no": 349679
+      },
+      "ab": {
+        "born_probability": 0.5,
+        "yes": 525008,
+        "no": 523568
+      }
+    },
+    "raw_phi": 1.3302936554,
+    "phi_estimate": 1.3302936554,
+    "phi_interval": [
+      1.32201314392,
+      1.33857416687
+    ],
+    "alpha": 0.005
+  },
+  "detuned_swap_booking": {
+    "swap_records": {
+      "aa": {
+        "born_probability": 1.0,
+        "yes": 1048576,
+        "no": 0
+      },
+      "bb": {
+        "born_probability": 1.0,
+        "yes": 1048576,
+        "no": 0
+      },
+      "ab": {
+        "born_probability": 0.5,
+        "yes": 525268,
+        "no": 523308
+      }
+    },
+    "raw_phi": 1.99626159668,
+    "phi_estimate": 1.99626159668,
+    "phi_interval": [
+      1.98798108521,
+      2.0
+    ],
+    "alpha": 0.005
+  },
+  "return": {
+    "cover": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "source_regions": [
+      [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9
+      ],
+      [
+        3,
+        2,
+        7,
+        6,
+        11,
+        10
+      ]
+    ],
+    "source_tables": {
+      "one_excess": {
+        "initial_cover_bookings": [
+          {
+            "edge": [
+              0,
+              1
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674423,
+                  "no": 374153
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675436,
+                  "no": 373140
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674766,
+                  "no": 373810
+                }
+              },
+              "raw_phi": 0.000623703,
+              "phi_estimate": 0.000623703,
+              "phi_interval": [
+                0.0,
+                0.00890421448
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              2,
+              3
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674581,
+                  "no": 373995
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675459,
+                  "no": 373117
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674059,
+                  "no": 374517
+                }
+              },
+              "raw_phi": 0.00366592407,
+              "phi_estimate": 0.00366592407,
+              "phi_interval": [
+                0.0,
+                0.01194643555
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              4,
+              5
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674583,
+                  "no": 373993
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675534,
+                  "no": 373042
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674973,
+                  "no": 373603
+                }
+              },
+              "raw_phi": 0.00032615662,
+              "phi_estimate": 0.00032615662,
+              "phi_interval": [
+                0.0,
+                0.00860666809
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              6,
+              7
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674857,
+                  "no": 373719
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674767,
+                  "no": 373809
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674538,
+                  "no": 374038
+                }
+              },
+              "raw_phi": 0.00104522705,
+              "phi_estimate": 0.00104522705,
+              "phi_interval": [
+                0.0,
+                0.00932573853
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              8,
+              9
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674677,
+                  "no": 373899
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675676,
+                  "no": 372900
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675834,
+                  "no": 372742
+                }
+              },
+              "raw_phi": -0.00250816345,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              10,
+              11
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674217,
+                  "no": 374359
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674845,
+                  "no": 373731
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675051,
+                  "no": 373525
+                }
+              },
+              "raw_phi": -0.00198364258,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          }
+        ],
+        "equiprobable_words": 12,
+        "words": [
+          {
+            "sector_word": "100000000000",
+            "draws": 87051,
+            "repeat_word": "100000000000"
+          },
+          {
+            "sector_word": "010000000000",
+            "draws": 87325,
+            "repeat_word": "010000000000"
+          },
+          {
+            "sector_word": "001000000000",
+            "draws": 87157,
+            "repeat_word": "001000000000"
+          },
+          {
+            "sector_word": "000100000000",
+            "draws": 87203,
+            "repeat_word": "000100000000"
+          },
+          {
+            "sector_word": "000010000000",
+            "draws": 87677,
+            "repeat_word": "000010000000"
+          },
+          {
+            "sector_word": "000001000000",
+            "draws": 86957,
+            "repeat_word": "000001000000"
+          },
+          {
+            "sector_word": "000000100000",
+            "draws": 87781,
+            "repeat_word": "000000100000"
+          },
+          {
+            "sector_word": "000000010000",
+            "draws": 87269,
+            "repeat_word": "000000010000"
+          },
+          {
+            "sector_word": "000000001000",
+            "draws": 87521,
+            "repeat_word": "000000001000"
+          },
+          {
+            "sector_word": "000000000100",
+            "draws": 87608,
+            "repeat_word": "000000000100"
+          },
+          {
+            "sector_word": "000000000010",
+            "draws": 87787,
+            "repeat_word": "000000000010"
+          },
+          {
+            "sector_word": "000000000001",
+            "draws": 87240,
+            "repeat_word": "000000000001"
+          }
+        ],
+        "all_other_words_probability": 0
+      },
+      "one_vacancy": {
+        "initial_cover_bookings": [
+          {
+            "edge": [
+              0,
+              1
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 673989,
+                  "no": 374587
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 673681,
+                  "no": 374895
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675139,
+                  "no": 373437
+                }
+              },
+              "raw_phi": -0.00497436523,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              2,
+              3
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675137,
+                  "no": 373439
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674848,
+                  "no": 373728
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675262,
+                  "no": 373314
+                }
+              },
+              "raw_phi": -0.00102806091,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              4,
+              5
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674992,
+                  "no": 373584
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675011,
+                  "no": 373565
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674646,
+                  "no": 373930
+                }
+              },
+              "raw_phi": 0.00135612488,
+              "phi_estimate": 0.00135612488,
+              "phi_interval": [
+                0.0,
+                0.00963663635
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              6,
+              7
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674610,
+                  "no": 373966
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675625,
+                  "no": 372951
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675245,
+                  "no": 373331
+                }
+              },
+              "raw_phi": -0.0004863739,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              8,
+              9
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675564,
+                  "no": 373012
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675085,
+                  "no": 373491
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 675112,
+                  "no": 373464
+                }
+              },
+              "raw_phi": 0.00081062317,
+              "phi_estimate": 0.00081062317,
+              "phi_interval": [
+                0.0,
+                0.00909113464
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              10,
+              11
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674385,
+                  "no": 374191
+                },
+                "bb": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674365,
+                  "no": 374211
+                },
+                "ab": {
+                  "born_probability": 0.64351851852,
+                  "yes": 674889,
+                  "no": 373687
+                }
+              },
+              "raw_phi": -0.00196075439,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          }
+        ],
+        "equiprobable_words": 12,
+        "words": [
+          {
+            "sector_word": "011111111111",
+            "draws": 87769,
+            "repeat_word": "011111111111"
+          },
+          {
+            "sector_word": "101111111111",
+            "draws": 87556,
+            "repeat_word": "101111111111"
+          },
+          {
+            "sector_word": "110111111111",
+            "draws": 86958,
+            "repeat_word": "110111111111"
+          },
+          {
+            "sector_word": "111011111111",
+            "draws": 87492,
+            "repeat_word": "111011111111"
+          },
+          {
+            "sector_word": "111101111111",
+            "draws": 87166,
+            "repeat_word": "111101111111"
+          },
+          {
+            "sector_word": "111110111111",
+            "draws": 87279,
+            "repeat_word": "111110111111"
+          },
+          {
+            "sector_word": "111111011111",
+            "draws": 87363,
+            "repeat_word": "111111011111"
+          },
+          {
+            "sector_word": "111111101111",
+            "draws": 87216,
+            "repeat_word": "111111101111"
+          },
+          {
+            "sector_word": "111111110111",
+            "draws": 87533,
+            "repeat_word": "111111110111"
+          },
+          {
+            "sector_word": "111111111011",
+            "draws": 87401,
+            "repeat_word": "111111111011"
+          },
+          {
+            "sector_word": "111111111101",
+            "draws": 87156,
+            "repeat_word": "111111111101"
+          },
+          {
+            "sector_word": "111111111110",
+            "draws": 87687,
+            "repeat_word": "111111111110"
+          }
+        ],
+        "all_other_words_probability": 0
+      },
+      "two_independent_excesses": {
+        "initial_cover_bookings": [
+          {
+            "edge": [
+              0,
+              1
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659041,
+                  "no": 389535
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659692,
+                  "no": 388884
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 661428,
+                  "no": 387148
+                }
+              },
+              "raw_phi": -0.00786399841,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              2,
+              3
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 661125,
+                  "no": 387451
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660249,
+                  "no": 388327
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660628,
+                  "no": 387948
+                }
+              },
+              "raw_phi": 0.00022506714,
+              "phi_estimate": 0.00022506714,
+              "phi_interval": [
+                0.0,
+                0.00850557861
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              4,
+              5
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660221,
+                  "no": 388355
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659788,
+                  "no": 388788
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659175,
+                  "no": 389401
+                }
+              },
+              "raw_phi": 0.00316429138,
+              "phi_estimate": 0.00316429138,
+              "phi_interval": [
+                0.0,
+                0.01144480286
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              6,
+              7
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660109,
+                  "no": 388467
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660778,
+                  "no": 387798
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660383,
+                  "no": 388193
+                }
+              },
+              "raw_phi": 0.00023078918,
+              "phi_estimate": 0.00023078918,
+              "phi_interval": [
+                0.0,
+                0.00851130066
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              8,
+              9
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660528,
+                  "no": 388048
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659603,
+                  "no": 388973
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 661390,
+                  "no": 387186
+                }
+              },
+              "raw_phi": -0.00505256653,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              10,
+              11
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660999,
+                  "no": 387577
+                },
+                "bb": {
+                  "born_probability": 0.62962962963,
+                  "yes": 660750,
+                  "no": 387826
+                },
+                "ab": {
+                  "born_probability": 0.62962962963,
+                  "yes": 659144,
+                  "no": 389432
+                }
+              },
+              "raw_phi": 0.00660133362,
+              "phi_estimate": 0.00660133362,
+              "phi_interval": [
+                0.0,
+                0.01488184509
+              ],
+              "alpha": 0.005
+            }
+          }
+        ],
+        "equiprobable_words": 36,
+        "words": [
+          {
+            "sector_word": "100100000000",
+            "draws": 29331,
+            "repeat_word": "100100000000"
+          },
+          {
+            "sector_word": "101000000000",
+            "draws": 28866,
+            "repeat_word": "101000000000"
+          },
+          {
+            "sector_word": "100000010000",
+            "draws": 29155,
+            "repeat_word": "100000010000"
+          },
+          {
+            "sector_word": "100000100000",
+            "draws": 28836,
+            "repeat_word": "100000100000"
+          },
+          {
+            "sector_word": "100000000001",
+            "draws": 29295,
+            "repeat_word": "100000000001"
+          },
+          {
+            "sector_word": "100000000010",
+            "draws": 29092,
+            "repeat_word": "100000000010"
+          },
+          {
+            "sector_word": "010100000000",
+            "draws": 29155,
+            "repeat_word": "010100000000"
+          },
+          {
+            "sector_word": "011000000000",
+            "draws": 29110,
+            "repeat_word": "011000000000"
+          },
+          {
+            "sector_word": "010000010000",
+            "draws": 29048,
+            "repeat_word": "010000010000"
+          },
+          {
+            "sector_word": "010000100000",
+            "draws": 29318,
+            "repeat_word": "010000100000"
+          },
+          {
+            "sector_word": "010000000001",
+            "draws": 29348,
+            "repeat_word": "010000000001"
+          },
+          {
+            "sector_word": "010000000010",
+            "draws": 29512,
+            "repeat_word": "010000000010"
+          },
+          {
+            "sector_word": "000110000000",
+            "draws": 29272,
+            "repeat_word": "000110000000"
+          },
+          {
+            "sector_word": "001010000000",
+            "draws": 28998,
+            "repeat_word": "001010000000"
+          },
+          {
+            "sector_word": "000010010000",
+            "draws": 29229,
+            "repeat_word": "000010010000"
+          },
+          {
+            "sector_word": "000010100000",
+            "draws": 29156,
+            "repeat_word": "000010100000"
+          },
+          {
+            "sector_word": "000010000001",
+            "draws": 28744,
+            "repeat_word": "000010000001"
+          },
+          {
+            "sector_word": "000010000010",
+            "draws": 29311,
+            "repeat_word": "000010000010"
+          },
+          {
+            "sector_word": "000101000000",
+            "draws": 28981,
+            "repeat_word": "000101000000"
+          },
+          {
+            "sector_word": "001001000000",
+            "draws": 28734,
+            "repeat_word": "001001000000"
+          },
+          {
+            "sector_word": "000001010000",
+            "draws": 28996,
+            "repeat_word": "000001010000"
+          },
+          {
+            "sector_word": "000001100000",
+            "draws": 28942,
+            "repeat_word": "000001100000"
+          },
+          {
+            "sector_word": "000001000001",
+            "draws": 29046,
+            "repeat_word": "000001000001"
+          },
+          {
+            "sector_word": "000001000010",
+            "draws": 29066,
+            "repeat_word": "000001000010"
+          },
+          {
+            "sector_word": "000100001000",
+            "draws": 29244,
+            "repeat_word": "000100001000"
+          },
+          {
+            "sector_word": "001000001000",
+            "draws": 29379,
+            "repeat_word": "001000001000"
+          },
+          {
+            "sector_word": "000000011000",
+            "draws": 29271,
+            "repeat_word": "000000011000"
+          },
+          {
+            "sector_word": "000000101000",
+            "draws": 29090,
+            "repeat_word": "000000101000"
+          },
+          {
+            "sector_word": "000000001001",
+            "draws": 29084,
+            "repeat_word": "000000001001"
+          },
+          {
+            "sector_word": "000000001010",
+            "draws": 29282,
+            "repeat_word": "000000001010"
+          },
+          {
+            "sector_word": "000100000100",
+            "draws": 29264,
+            "repeat_word": "000100000100"
+          },
+          {
+            "sector_word": "001000000100",
+            "draws": 28883,
+            "repeat_word": "001000000100"
+          },
+          {
+            "sector_word": "000000010100",
+            "draws": 29209,
+            "repeat_word": "000000010100"
+          },
+          {
+            "sector_word": "000000100100",
+            "draws": 29220,
+            "repeat_word": "000000100100"
+          },
+          {
+            "sector_word": "000000000101",
+            "draws": 28888,
+            "repeat_word": "000000000101"
+          },
+          {
+            "sector_word": "000000000110",
+            "draws": 29221,
+            "repeat_word": "000000000110"
+          }
+        ],
+        "all_other_words_probability": 0
+      },
+      "bulk": {
+        "initial_cover_bookings": [
+          {
+            "edge": [
+              0,
+              1
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699074,
+                  "no": 349502
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698200,
+                  "no": 350376
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698828,
+                  "no": 349748
+                }
+              },
+              "raw_phi": -0.00072860718,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              2,
+              3
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699156,
+                  "no": 349420
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699251,
+                  "no": 349325
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699491,
+                  "no": 349085
+                }
+              },
+              "raw_phi": -0.00109672546,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              4,
+              5
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699004,
+                  "no": 349572
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699848,
+                  "no": 348728
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698985,
+                  "no": 349591
+                }
+              },
+              "raw_phi": 0.00168228149,
+              "phi_estimate": 0.00168228149,
+              "phi_interval": [
+                0.0,
+                0.00996279297
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              6,
+              7
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698886,
+                  "no": 349690
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699382,
+                  "no": 349194
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699235,
+                  "no": 349341
+                }
+              },
+              "raw_phi": -0.00038528442,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              8,
+              9
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698303,
+                  "no": 350273
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698395,
+                  "no": 350181
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699335,
+                  "no": 349241
+                }
+              },
+              "raw_phi": -0.0037612915,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          },
+          {
+            "edge": [
+              10,
+              11
+            ],
+            "swap_bank": {
+              "swap_records": {
+                "aa": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699078,
+                  "no": 349498
+                },
+                "bb": {
+                  "born_probability": 0.66666666667,
+                  "yes": 698774,
+                  "no": 349802
+                },
+                "ab": {
+                  "born_probability": 0.66666666667,
+                  "yes": 699114,
+                  "no": 349462
+                }
+              },
+              "raw_phi": -0.00071716309,
+              "phi_estimate": 0.0,
+              "phi_interval": [
+                0.0,
+                0.00828051147
+              ],
+              "alpha": 0.005
+            }
+          }
+        ],
+        "equiprobable_words": 1,
+        "words": [
+          {
+            "sector_word": "000000000000",
+            "draws": 1048576,
+            "repeat_word": "000000000000"
+          }
+        ],
+        "all_other_words_probability": 0
+      }
+    },
+    "two_source_placements_by_distance_1_2_3": [
+      12,
+      18,
+      6
+    ],
+    "native_full_word_repeat": 1,
+    "two_port_effect_and_support_tolerance": 1e-12,
+    "unsharp_match_then_sharp": {
+      "probability": [
+        0.03167635202,
+        0.96832364798
+      ],
+      "draws": [
+        33144,
+        1015432
+      ]
+    }
+  },
+  "labs": [
+    {
+      "clock_seed": 31,
+      "traveller_bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reunion": {
+        "traveller": 11,
+        "home": 18
+      },
+      "phase_banks": {
+        "excess": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.9833856568,
+                    0.0166143432,
+                    0.0
+                  ],
+                  "draws": [
+                    1031339,
+                    17237,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.62782138633,
+                    0.37217861367,
+                    0.0
+                  ],
+                  "draws": [
+                    658250,
+                    390326,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.25829646457,
+                "radius": 0.00642960804,
+                "computed_angle": 0.25851251008,
+                "observed_visibility": 1.00030668388
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.75567126838,
+                    0.24432873162,
+                    0.0
+                  ],
+                  "draws": [
+                    792432,
+                    256144,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.92968849475,
+                    0.07031150525,
+                    0.0
+                  ],
+                  "draws": [
+                    974840,
+                    73736,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.03395395003,
+                "radius": 0.00643134125,
+                "computed_angle": 1.0340500403,
+                "observed_visibility": 1.00003711124
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.02203059132,
+                    0.97796940868,
+                    0.0
+                  ],
+                  "draws": [
+                    22952,
+                    1025624,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.64678298392,
+                    0.35321701608,
+                    0.0
+                  ],
+                  "draws": [
+                    678181,
+                    370395,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.84375754356,
+                "radius": 0.00642990838,
+                "computed_angle": 2.84363761083,
+                "observed_visibility": 1.00025996055
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.25829646457,
+              "interval": [
+                0.25186685652,
+                0.26472607261
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.25848848751,
+              "interval": [
+                0.25688065219,
+                0.26009632282
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.25852341305,
+              "interval": [
+                0.25793887592,
+                0.25910795018
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            }
+          }
+        },
+        "vacancy": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.88979214637,
+                    0.11020785363,
+                    0.0
+                  ],
+                  "draws": [
+                    933071,
+                    115505,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.81314865899,
+                    0.18685134101,
+                    0.0
+                  ],
+                  "draws": [
+                    852153,
+                    196423,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.67599057835,
+                "radius": 0.00643484539,
+                "computed_angle": 0.6767945379,
+                "observed_visibility": 0.99949254122
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.04644168911,
+                    0.95355831089,
+                    0.0
+                  ],
+                  "draws": [
+                    48522,
+                    1000054,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.71043967929,
+                    0.28956032071,
+                    0.0
+                  ],
+                  "draws": [
+                    745154,
+                    303422,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.70696628534,
+                "radius": 0.00642857337,
+                "computed_angle": 2.70717815158,
+                "observed_visibility": 1.00046767972
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.69895688822,
+                    0.30104311178,
+                    0.0
+                  ],
+                  "draws": [
+                    732901,
+                    315675,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.95871140887,
+                    0.04128859113,
+                    0.0
+                  ],
+                  "draws": [
+                    1005364,
+                    43212,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.16163173536,
+                "radius": 0.00643069572,
+                "computed_angle": 1.16155460967,
+                "observed_visibility": 1.00013749633
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.67599057835,
+              "interval": [
+                0.66955573296,
+                0.68242542374
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.67674157134,
+              "interval": [
+                0.67513442799,
+                0.67834871468
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.67680154932,
+              "interval": [
+                0.67621694062,
+                0.67738615802
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 1
+            }
+          }
+        },
+        "reverse_helicity": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.9833856568,
+                    0.0166143432,
+                    0.0
+                  ],
+                  "draws": [
+                    1031094,
+                    17482,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.37217861367,
+                    0.62782138633,
+                    0.0
+                  ],
+                  "draws": [
+                    391105,
+                    657471,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -0.25697860367,
+                "radius": 0.00643495045,
+                "computed_angle": -0.25851251008,
+                "observed_visibility": 0.9994762234
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.75567126838,
+                    0.24432873162,
+                    0.0
+                  ],
+                  "draws": [
+                    792277,
+                    256299,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.07031150525,
+                    0.92968849475,
+                    0.0
+                  ],
+                  "draws": [
+                    74057,
+                    974519,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -1.03389483846,
+                "radius": 0.00643570022,
+                "computed_angle": -1.0340500403,
+                "observed_visibility": 0.99935978462
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.02203059132,
+                    0.97796940868,
+                    0.0
+                  ],
+                  "draws": [
+                    23051,
+                    1025525,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.35321701608,
+                    0.64678298392,
+                    0.0
+                  ],
+                  "draws": [
+                    370590,
+                    677986,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -2.84405769905,
+                "radius": 0.00643177065,
+                "computed_angle": -2.84363761083,
+                "observed_visibility": 0.99997034718
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": -0.25697860367,
+              "interval": [
+                -0.26341355412,
+                -0.25054365322
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": -0.25847370961,
+              "interval": [
+                -0.26008263467,
+                -0.25686478456
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": -0.25855069991,
+              "interval": [
+                -0.25913540634,
+                -0.25796599349
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            }
+          }
+        },
+        "twice_second_triplet": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.93464677279,
+                    0.06535322721,
+                    0.0
+                  ],
+                  "draws": [
+                    980080,
+                    68496,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.74714809913,
+                    0.25285190087,
+                    0.0
+                  ],
+                  "draws": [
+                    783213,
+                    265363,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.51661597704,
+                "radius": 0.00643262613,
+                "computed_angle": 0.51702502015,
+                "observed_visibility": 0.99983736175
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.26147118991,
+                    0.73852881009,
+                    0.0
+                  ],
+                  "draws": [
+                    275231,
+                    773345,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.93943600985,
+                    0.06056399015,
+                    0.0
+                  ],
+                  "draws": [
+                    985238,
+                    63338,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.06617142791,
+                "radius": 0.00643595536,
+                "computed_angle": 2.06810008061,
+                "observed_visibility": 0.99932016683
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.91381902253,
+                    0.08618097747,
+                    0.0
+                  ],
+                  "draws": [
+                    958196,
+                    90380,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.21936889589,
+                    0.78063110411,
+                    0.0
+                  ],
+                  "draws": [
+                    230070,
+                    818506,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -0.59585257139,
+                "radius": 0.00643201896,
+                "computed_angle": -0.59591008551,
+                "observed_visibility": 0.99993174381
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.51661597704,
+              "interval": [
+                0.51018335091,
+                0.52304860317
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.51654285698,
+              "interval": [
+                0.51493386814,
+                0.51815184582
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.51703024871,
+              "interval": [
+                0.51644551971,
+                0.5176149777
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 1
+            }
+          }
+        },
+        "matched_gap_control": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.88979214637,
+                    0.11020785363,
+                    0.0
+                  ],
+                  "draws": [
+                    933233,
+                    115343,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.81314865899,
+                    0.18685134101,
+                    0.0
+                  ],
+                  "draws": [
+                    852235,
+                    196341,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.67591924785,
+                "radius": 0.00643266423,
+                "computed_angle": 0.6767945379,
+                "observed_visibility": 0.99983143985
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.04644168911,
+                    0.95355831089,
+                    0.0
+                  ],
+                  "draws": [
+                    48780,
+                    999796,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.71043967929,
+                    0.28956032071,
+                    0.0
+                  ],
+                  "draws": [
+                    744754,
+                    303822,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.70745123016,
+                "radius": 0.00643350872,
+                "computed_angle": 2.70717815158,
+                "observed_visibility": 0.99970020066
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.69895688822,
+                    0.30104311178,
+                    0.0
+                  ],
+                  "draws": [
+                    733299,
+                    315277,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.95871140887,
+                    0.04128859113,
+                    0.0
+                  ],
+                  "draws": [
+                    1005237,
+                    43339,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.16083907527,
+                "radius": 0.0064301808,
+                "computed_angle": 1.16155460967,
+                "observed_visibility": 1.00021758526
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.67591924785,
+              "interval": [
+                0.66948658362,
+                0.68235191209
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.67686280754,
+              "interval": [
+                0.67525443036,
+                0.67847118472
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.67672948931,
+              "interval": [
+                0.67614492742,
+                0.6773140512
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 1
+            }
+          }
+        },
+        "changed_stock": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.97206068267,
+                    0.02793931733,
+                    0.0
+                  ],
+                  "draws": [
+                    1019329,
+                    29247,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.66479900448,
+                    0.33520099552,
+                    0.0
+                  ],
+                  "draws": [
+                    697452,
+                    351124,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.33649421957,
+                "radius": 0.00642955161,
+                "computed_angle": 0.33587776026,
+                "observed_visibility": 1.0003154642
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.61266673035,
+                    0.38733326965,
+                    0.0
+                  ],
+                  "draws": [
+                    642511,
+                    406065,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.98714085014,
+                    0.01285914986,
+                    0.0
+                  ],
+                  "draws": [
+                    1035000,
+                    13576,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.34331645925,
+                "radius": 0.00643245148,
+                "computed_angle": 1.34351104103,
+                "observed_visibility": 0.99986450836
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.07454015643,
+                    0.92545984357,
+                    0.0
+                  ],
+                  "draws": [
+                    78152,
+                    970424,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.23735209594,
+                    0.76264790406,
+                    0.0
+                  ],
+                  "draws": [
+                    248950,
+                    799626,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -2.58864981972,
+                "radius": 0.00643192581,
+                "computed_angle": -2.58852994435,
+                "observed_visibility": 0.99994622522
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.33649421957,
+              "interval": [
+                0.33006466796,
+                0.34292377118
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.33582911481,
+              "interval": [
+                0.33422100194,
+                0.33743722768
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.3358668625,
+              "interval": [
+                0.33528214197,
+                0.33645158302
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 1
+            }
+          }
+        },
+        "separated": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.96704734999,
+                      0.0163383068,
+                      0.0
+                    ],
+                    [
+                      0.0163383068,
+                      0.0002760364,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      169181,
+                      2826,
+                      0
+                    ],
+                    [
+                      2767,
+                      60,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349336,
+                    524406
+                  ],
+                  "admitted": 174834
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.61739054635,
+                      0.36599511045,
+                      0.0
+                    ],
+                    [
+                      0.01043083998,
+                      0.00618350322,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      107193,
+                      63791,
+                      0
+                    ],
+                    [
+                      1863,
+                      1042,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350285,
+                    524402
+                  ],
+                  "admitted": 173889
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.61739054635,
+                      0.01043083998,
+                      0.0
+                    ],
+                    [
+                      0.36599511045,
+                      0.00618350322,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      107929,
+                      1872,
+                      0
+                    ],
+                    [
+                      63865,
+                      1093,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349954,
+                    523863
+                  ],
+                  "admitted": 174759
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.39415969313,
+                      0.2336616932,
+                      0.0
+                    ],
+                    [
+                      0.2336616932,
+                      0.13851692047,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      69095,
+                      41078,
+                      0
+                    ],
+                    [
+                      40695,
+                      24172,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349982,
+                    523554
+                  ],
+                  "admitted": 175040
+                }
+              },
+              "phase": {
+                "angle": 0.51499029525,
+                "radius": 0.0315231322,
+                "computed_angle": 0.51702502015,
+                "observed_visibility": 1.00006528423
+              }
+            },
+            "4": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.57103906586,
+                      0.18463220252,
+                      0.0
+                    ],
+                    [
+                      0.18463220252,
+                      0.05969652909,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      99317,
+                      32476,
+                      0
+                    ],
+                    [
+                      32568,
+                      10322,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349857,
+                    524036
+                  ],
+                  "admitted": 174683
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.70253888403,
+                      0.05313238435,
+                      0.0
+                    ],
+                    [
+                      0.22714961072,
+                      0.0171791209,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      123784,
+                      9364,
+                      0
+                    ],
+                    [
+                      39455,
+                      2987,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349648,
+                    523338
+                  ],
+                  "admitted": 175590
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.70253888403,
+                      0.22714961072,
+                      0.0
+                    ],
+                    [
+                      0.05313238435,
+                      0.0171791209,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      123263,
+                      39938,
+                      0
+                    ],
+                    [
+                      9259,
+                      2897,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349543,
+                    523676
+                  ],
+                  "admitted": 175357
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.86432069728,
+                      0.06536779748,
+                      0.0
+                    ],
+                    [
+                      0.06536779748,
+                      0.00494370777,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      151845,
+                      11376,
+                      0
+                    ],
+                    [
+                      11461,
+                      869,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349460,
+                    523565
+                  ],
+                  "admitted": 175551
+                }
+              },
+              "phase": {
+                "angle": 2.07274667259,
+                "radius": 0.03124459336,
+                "computed_angle": 2.06810008061,
+                "observed_visibility": 1.00706175522
+              }
+            },
+            "11": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.00048534695,
+                      0.02154524437,
+                      0.0
+                    ],
+                    [
+                      0.02154524437,
+                      0.95642416431,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      91,
+                      3673,
+                      0
+                    ],
+                    [
+                      3765,
+                      167030,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349903,
+                    524114
+                  ],
+                  "admitted": 174559
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.01424901159,
+                      0.00778157973,
+                      0.0
+                    ],
+                    [
+                      0.63253397233,
+                      0.34543543635,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      2487,
+                      1358,
+                      0
+                    ],
+                    [
+                      110575,
+                      60330,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349245,
+                    524581
+                  ],
+                  "admitted": 174750
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.01424901159,
+                      0.63253397233,
+                      0.0
+                    ],
+                    [
+                      0.00778157973,
+                      0.34543543635,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      2503,
+                      110667,
+                      0
+                    ],
+                    [
+                      1417,
+                      60342,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349442,
+                    524205
+                  ],
+                  "admitted": 174929
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.41832822829,
+                      0.22845475563,
+                      0.0
+                    ],
+                    [
+                      0.22845475563,
+                      0.12476226045,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      73399,
+                      39838,
+                      0
+                    ],
+                    [
+                      39679,
+                      21737,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350600,
+                    523323
+                  ],
+                  "admitted": 174653
+                }
+              },
+              "phase": {
+                "angle": -0.59825769468,
+                "radius": 0.03155373816,
+                "computed_angle": -0.59591008551,
+                "observed_visibility": 0.99882930783
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.51499029525,
+              "interval": [
+                0.48346716305,
+                0.54651342745
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.51818666815,
+              "interval": [
+                0.51037551981,
+                0.52599781649
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.51681160114,
+              "interval": [
+                0.51394307949,
+                0.51968012279
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 1
+            }
+          }
+        },
+        "one_stock_detuned": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.95591053288,
+                      0.02747512392,
+                      0.0
+                    ],
+                    [
+                      0.0161501498,
+                      0.00046419341,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      166452,
+                      4714,
+                      0
+                    ],
+                    [
+                      2884,
+                      74,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349347,
+                    525105
+                  ],
+                  "admitted": 174124
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.65375380565,
+                      0.32963185114,
+                      0.0
+                    ],
+                    [
+                      0.01104519882,
+                      0.00556914438,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      114331,
+                      57647,
+                      0
+                    ],
+                    [
+                      1969,
+                      993,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349097,
+                    524539
+                  ],
+                  "admitted": 174940
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.61028048539,
+                      0.01754090094,
+                      0.0
+                    ],
+                    [
+                      0.36178019728,
+                      0.01039841639,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      106392,
+                      3062,
+                      0
+                    ],
+                    [
+                      63354,
+                      1771,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349881,
+                    524116
+                  ],
+                  "admitted": 174579
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.41737503262,
+                      0.21044635371,
+                      0.0
+                    ],
+                    [
+                      0.24742397186,
+                      0.12475464182,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      72853,
+                      36587,
+                      0
+                    ],
+                    [
+                      43012,
+                      21635,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349911,
+                    524578
+                  ],
+                  "admitted": 174087
+                }
+              },
+              "phase": {
+                "angle": 0.59309193407,
+                "radius": 0.03161987523,
+                "computed_angle": 0.59439027033,
+                "observed_visibility": 0.99757141724
+              }
+            },
+            "4": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.46297464522,
+                      0.29269662316,
+                      0.0
+                    ],
+                    [
+                      0.14969208513,
+                      0.09463664649,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      81238,
+                      50988,
+                      0
+                    ],
+                    [
+                      26150,
+                      16494,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349659,
+                    524047
+                  ],
+                  "admitted": 174870
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.7459539783,
+                      0.00971729009,
+                      0.0
+                    ],
+                    [
+                      0.24118687184,
+                      0.00314185978,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      130045,
+                      1706,
+                      0
+                    ],
+                    [
+                      42034,
+                      539,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350118,
+                    524134
+                  ],
+                  "admitted": 174324
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.56958921033,
+                      0.36009928443,
+                      0.0
+                    ],
+                    [
+                      0.04307752003,
+                      0.02723398522,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      99483,
+                      63291,
+                      0
+                    ],
+                    [
+                      7616,
+                      4693,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    348758,
+                    524735
+                  ],
+                  "admitted": 175083
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.91773349107,
+                      0.01195500368,
+                      0.0
+                    ],
+                    [
+                      0.06940735906,
+                      0.00090414618,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      160189,
+                      2175,
+                      0
+                    ],
+                    [
+                      12022,
+                      166,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350427,
+                    523597
+                  ],
+                  "admitted": 174552
+                }
+              },
+              "phase": {
+                "angle": 2.37847473076,
+                "radius": 0.03165490814,
+                "computed_angle": 2.37756108133,
+                "observed_visibility": 0.99568299879
+              }
+            },
+            "11": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.00164216372,
+                      0.0203884276,
+                      0.0
+                    ],
+                    [
+                      0.07289799271,
+                      0.90507141597,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      294,
+                      3563,
+                      0
+                    ],
+                    [
+                      12733,
+                      157904,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349468,
+                    524614
+                  ],
+                  "admitted": 174494
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.00522900703,
+                      0.0168015843,
+                      0.0
+                    ],
+                    [
+                      0.23212308891,
+                      0.74584631977,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      930,
+                      3033,
+                      0
+                    ],
+                    [
+                      40618,
+                      130104,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349261,
+                    524630
+                  ],
+                  "admitted": 174685
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.0482113048,
+                      0.59857167912,
+                      0.0
+                    ],
+                    [
+                      0.02632885163,
+                      0.32688816445,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      8337,
+                      104538,
+                      0
+                    ],
+                    [
+                      4642,
+                      57073,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349663,
+                    524323
+                  ],
+                  "admitted": 174590
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.15351529685,
+                      0.49326768707,
+                      0.0
+                    ],
+                    [
+                      0.08383679909,
+                      0.26938021699,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      26801,
+                      85842,
+                      0
+                    ],
+                    [
+                      14765,
+                      47030,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350064,
+                    524074
+                  ],
+                  "admitted": 174438
+                }
+              },
+              "phase": {
+                "angle": 0.25260706677,
+                "radius": 0.03158264911,
+                "computed_angle": 0.25510766648,
+                "observed_visibility": 0.99840381573
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.59309193407,
+              "interval": [
+                0.56147205884,
+                0.6247118093
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.59461868269,
+              "interval": [
+                0.58670495565,
+                0.60253240973
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.59416294309,
+              "interval": [
+                0.59129179317,
+                0.59703409301
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 1
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "separated": {
+          "energy_at_511_anchor_keV": 1024.3914147889,
+          "interval_keV": [
+            1002.71271733053,
+            1046.34148944132
+          ],
+          "computed_energy_keV": 1021.99999999999
+        },
+        "one_stock_detuned": {
+          "energy_at_511_anchor_keV": 1175.4881224529,
+          "interval_keV": [
+            1152.67385978502,
+            1198.58797749083
+          ],
+          "computed_energy_keV": 1174.92738765718
+        },
+        "vacancy": {
+          "energy_at_511_anchor_keV": 1337.83498943481,
+          "interval_keV": [
+            1326.40742077815,
+            1349.40561011398
+          ],
+          "computed_energy_keV": 1337.81536825129,
+          "compatible_with_one_percent_conjugate_mass_band": false
+        },
+        "vacancy_with_doubled_second_triplet": {
+          "energy_at_511_anchor_keV": 669.47967294719,
+          "interval_keV": [
+            665.81581343059,
+            673.16642903144
+          ],
+          "computed_energy_keV": 668.90768412562,
+          "compatible_with_one_percent_conjugate_mass_band": false
+        },
+        "vacancy_with_equal_gap_control": {
+          "energy_at_511_anchor_keV": 510.90847229279,
+          "interval_keV": [
+            508.48687530724,
+            513.34160520066
+          ],
+          "computed_energy_keV": 511.0,
+          "compatible_with_one_percent_conjugate_mass_band": true
+        }
+      }
+    },
+    {
+      "clock_seed": 2026112301,
+      "traveller_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reunion": {
+        "traveller": 15,
+        "home": 10
+      },
+      "phase_banks": {
+        "excess": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.9833856568,
+                    0.0166143432,
+                    0.0
+                  ],
+                  "draws": [
+                    1031091,
+                    17485,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.62782138633,
+                    0.37217861367,
+                    0.0
+                  ],
+                  "draws": [
+                    658374,
+                    390202,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.25864598739,
+                "radius": 0.00643215994,
+                "computed_angle": 0.25851251008,
+                "observed_visibility": 0.99990982729
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.75567126838,
+                    0.24432873162,
+                    0.0
+                  ],
+                  "draws": [
+                    792157,
+                    256419,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.92968849475,
+                    0.07031150525,
+                    0.0
+                  ],
+                  "draws": [
+                    975432,
+                    73144,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.03498140147,
+                "radius": 0.00642682596,
+                "computed_angle": 1.0340500403,
+                "observed_visibility": 1.00073969669
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.02203059132,
+                    0.97796940868,
+                    0.0
+                  ],
+                  "draws": [
+                    23091,
+                    1025485,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.64678298392,
+                    0.35321701608,
+                    0.0
+                  ],
+                  "draws": [
+                    678239,
+                    370337,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.84357399468,
+                "radius": 0.00643132916,
+                "computed_angle": 2.84363761083,
+                "observed_visibility": 1.00003899158
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.25864598739,
+              "interval": [
+                0.25221382745,
+                0.26507814733
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.25874535037,
+              "interval": [
+                0.25713864388,
+                0.26035205686
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.25850672679,
+              "interval": [
+                0.2579220605,
+                0.25909139308
+              ],
+              "computed_radians_per_tick": 0.25851251008,
+              "winding": 0
+            }
+          }
+        },
+        "vacancy": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.88979214637,
+                    0.11020785363,
+                    0.0
+                  ],
+                  "draws": [
+                    932998,
+                    115578,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.81314865899,
+                    0.18685134101,
+                    0.0
+                  ],
+                  "draws": [
+                    852709,
+                    195867,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.67690492265,
+                "radius": 0.00643127214,
+                "computed_angle": 0.6767945379,
+                "observed_visibility": 1.00004785719
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.04644168911,
+                    0.95355831089,
+                    0.0
+                  ],
+                  "draws": [
+                    48542,
+                    1000034,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.71043967929,
+                    0.28956032071,
+                    0.0
+                  ],
+                  "draws": [
+                    745157,
+                    303419,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.70694504194,
+                "radius": 0.00642878023,
+                "computed_angle": 2.70717815158,
+                "observed_visibility": 1.00043548899
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.69895688822,
+                    0.30104311178,
+                    0.0
+                  ],
+                  "draws": [
+                    732364,
+                    316212,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.95871140887,
+                    0.04128859113,
+                    0.0
+                  ],
+                  "draws": [
+                    1005342,
+                    43234,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.16255502405,
+                "radius": 0.00643356191,
+                "computed_angle": 1.16155460967,
+                "observed_visibility": 0.99969193534
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.67690492265,
+              "interval": [
+                0.67047365051,
+                0.68333619479
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.67673626048,
+              "interval": [
+                0.67512906543,
+                0.67834345554
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.67688548466,
+              "interval": [
+                0.67630061539,
+                0.67747035392
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 1
+            }
+          }
+        },
+        "reverse_helicity": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.9833856568,
+                    0.0166143432,
+                    0.0
+                  ],
+                  "draws": [
+                    1031479,
+                    17097,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.37217861367,
+                    0.62782138633,
+                    0.0
+                  ],
+                  "draws": [
+                    390419,
+                    658157,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -0.25805688184,
+                "radius": 0.00642823994,
+                "computed_angle": -0.25851251008,
+                "observed_visibility": 1.00051957339
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.75567126838,
+                    0.24432873162,
+                    0.0
+                  ],
+                  "draws": [
+                    792426,
+                    256150,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.07031150525,
+                    0.92968849475,
+                    0.0
+                  ],
+                  "draws": [
+                    73833,
+                    974743,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -1.03386915322,
+                "radius": 0.00643240151,
+                "computed_angle": -1.0340500403,
+                "observed_visibility": 0.99987227537
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.02203059132,
+                    0.97796940868,
+                    0.0
+                  ],
+                  "draws": [
+                    23162,
+                    1025414,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.35321701608,
+                    0.64678298392,
+                    0.0
+                  ],
+                  "draws": [
+                    370093,
+                    678483,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -2.84308937504,
+                "radius": 0.0064312821,
+                "computed_angle": -2.84363761083,
+                "observed_visibility": 1.0000463085
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": -0.25805688184,
+              "interval": [
+                -0.26448512177,
+                -0.2516286419
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": -0.25846728831,
+              "interval": [
+                -0.26007538868,
+                -0.25685918793
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": -0.25846267046,
+              "interval": [
+                -0.25904733247,
+                -0.25787800845
+              ],
+              "computed_radians_per_tick": -0.25851251008,
+              "winding": 0
+            }
+          }
+        },
+        "twice_second_triplet": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.93464677279,
+                    0.06535322721,
+                    0.0
+                  ],
+                  "draws": [
+                    980256,
+                    68320,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.74714809913,
+                    0.25285190087,
+                    0.0
+                  ],
+                  "draws": [
+                    783703,
+                    264873,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.51726241378,
+                "radius": 0.00642778047,
+                "computed_angle": 0.51702502015,
+                "observed_visibility": 1.000591092
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.26147118991,
+                    0.73852881009,
+                    0.0
+                  ],
+                  "draws": [
+                    274107,
+                    774469,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.93943600985,
+                    0.06056399015,
+                    0.0
+                  ],
+                  "draws": [
+                    984531,
+                    64045,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.0687007357,
+                "radius": 0.00643701234,
+                "computed_angle": 2.06810008061,
+                "observed_visibility": 0.99915607822
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.91381902253,
+                    0.08618097747,
+                    0.0
+                  ],
+                  "draws": [
+                    957790,
+                    90786,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.21936889589,
+                    0.78063110411,
+                    0.0
+                  ],
+                  "draws": [
+                    229122,
+                    819454,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -0.59778314016,
+                "radius": 0.00642960316,
+                "computed_angle": -0.59591008551,
+                "observed_visibility": 1.0003074431
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.51726241378,
+              "interval": [
+                0.51083463331,
+                0.52369019424
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.51717518393,
+              "interval": [
+                0.51556593084,
+                0.51878443701
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.51685474246,
+              "interval": [
+                0.51627023308,
+                0.51743925183
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 1
+            }
+          }
+        },
+        "matched_gap_control": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.88979214637,
+                    0.11020785363,
+                    0.0
+                  ],
+                  "draws": [
+                    932812,
+                    115764,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.81314865899,
+                    0.18685134101,
+                    0.0
+                  ],
+                  "draws": [
+                    852845,
+                    195731,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.67732937655,
+                "radius": 0.00643200519,
+                "computed_angle": 0.6767945379,
+                "observed_visibility": 0.99993388461
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.04644168911,
+                    0.95355831089,
+                    0.0
+                  ],
+                  "draws": [
+                    48389,
+                    1000187,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.71043967929,
+                    0.28956032071,
+                    0.0
+                  ],
+                  "draws": [
+                    744850,
+                    303726,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 2.70759874001,
+                "radius": 0.00642866243,
+                "computed_angle": 2.70717815158,
+                "observed_visibility": 1.00045382056
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.69895688822,
+                    0.30104311178,
+                    0.0
+                  ],
+                  "draws": [
+                    732496,
+                    316080,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.95871140887,
+                    0.04128859113,
+                    0.0
+                  ],
+                  "draws": [
+                    1005151,
+                    43425,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.16217911349,
+                "radius": 0.00643507041,
+                "computed_angle": 1.16155460967,
+                "observed_visibility": 0.99945759231
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.67732937655,
+              "interval": [
+                0.67089737136,
+                0.68376138174
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.676899685,
+              "interval": [
+                0.6752925194,
+                0.67850685061
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.67685131097,
+              "interval": [
+                0.67626630457,
+                0.67743631737
+              ],
+              "computed_radians_per_tick": 0.6767945379,
+              "winding": 1
+            }
+          }
+        },
+        "changed_stock": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.97206068267,
+                    0.02793931733,
+                    0.0
+                  ],
+                  "draws": [
+                    1019397,
+                    29179,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.66479900448,
+                    0.33520099552,
+                    0.0
+                  ],
+                  "draws": [
+                    697181,
+                    351395,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 0.33596363399,
+                "radius": 0.00642986079,
+                "computed_angle": 0.33587776026,
+                "observed_visibility": 1.00026736368
+              }
+            },
+            "4": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.61266673035,
+                    0.38733326965,
+                    0.0
+                  ],
+                  "draws": [
+                    643261,
+                    405315,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.98714085014,
+                    0.01285914986,
+                    0.0
+                  ],
+                  "draws": [
+                    1035031,
+                    13545,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": 1.34193647412,
+                "radius": 0.00643000019,
+                "computed_angle": 1.34351104103,
+                "observed_visibility": 1.00024567861
+              }
+            },
+            "11": {
+              "banks": {
+                "X": {
+                  "probability": [
+                    0.07454015643,
+                    0.92545984357,
+                    0.0
+                  ],
+                  "draws": [
+                    78153,
+                    970423,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                },
+                "Y": {
+                  "probability": [
+                    0.23735209594,
+                    0.76264790406,
+                    0.0
+                  ],
+                  "draws": [
+                    248787,
+                    799789,
+                    0
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [],
+                  "admitted": 1048576
+                }
+              },
+              "phase": {
+                "angle": -2.58838427799,
+                "radius": 0.0064308859,
+                "computed_angle": -2.58852994435,
+                "observed_visibility": 1.00010791897
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.33596363399,
+              "interval": [
+                0.3295337732,
+                0.34239349478
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.33548411853,
+              "interval": [
+                0.33387661848,
+                0.33709161858
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.33589100265,
+              "interval": [
+                0.33530637666,
+                0.33647562864
+              ],
+              "computed_radians_per_tick": 0.33587776026,
+              "winding": 1
+            }
+          }
+        },
+        "separated": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.96704734999,
+                      0.0163383068,
+                      0.0
+                    ],
+                    [
+                      0.0163383068,
+                      0.0002760364,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      168581,
+                      2896,
+                      0
+                    ],
+                    [
+                      2840,
+                      54,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349193,
+                    525012
+                  ],
+                  "admitted": 174371
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.61739054635,
+                      0.36599511045,
+                      0.0
+                    ],
+                    [
+                      0.01043083998,
+                      0.00618350322,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      108097,
+                      63990,
+                      0
+                    ],
+                    [
+                      1880,
+                      1109,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349450,
+                    524050
+                  ],
+                  "admitted": 175076
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.61739054635,
+                      0.01043083998,
+                      0.0
+                    ],
+                    [
+                      0.36599511045,
+                      0.00618350322,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      107578,
+                      1854,
+                      0
+                    ],
+                    [
+                      64118,
+                      1072,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350002,
+                    523952
+                  ],
+                  "admitted": 174622
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.39415969313,
+                      0.2336616932,
+                      0.0
+                    ],
+                    [
+                      0.2336616932,
+                      0.13851692047,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      69032,
+                      40774,
+                      0
+                    ],
+                    [
+                      40573,
+                      24199,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349309,
+                    524689
+                  ],
+                  "admitted": 174578
+                }
+              },
+              "phase": {
+                "angle": 0.51652576672,
+                "radius": 0.03164622823,
+                "computed_angle": 0.51702502015,
+                "observed_visibility": 0.99608563621
+              }
+            },
+            "4": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.57103906586,
+                      0.18463220252,
+                      0.0
+                    ],
+                    [
+                      0.18463220252,
+                      0.05969652909,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      99578,
+                      32478,
+                      0
+                    ],
+                    [
+                      32116,
+                      10651,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349352,
+                    524401
+                  ],
+                  "admitted": 174823
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.70253888403,
+                      0.05313238435,
+                      0.0
+                    ],
+                    [
+                      0.22714961072,
+                      0.0171791209,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      122572,
+                      9223,
+                      0
+                    ],
+                    [
+                      39730,
+                      2969,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350071,
+                    524011
+                  ],
+                  "admitted": 174494
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.70253888403,
+                      0.22714961072,
+                      0.0
+                    ],
+                    [
+                      0.05313238435,
+                      0.0171791209,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      122683,
+                      39848,
+                      0
+                    ],
+                    [
+                      9391,
+                      3030,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350181,
+                    523443
+                  ],
+                  "admitted": 174952
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.86432069728,
+                      0.06536779748,
+                      0.0
+                    ],
+                    [
+                      0.06536779748,
+                      0.00494370777,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      150652,
+                      11278,
+                      0
+                    ],
+                    [
+                      11371,
+                      857,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349808,
+                    524610
+                  ],
+                  "admitted": 174158
+                }
+              },
+              "phase": {
+                "angle": 2.07105175474,
+                "radius": 0.03157880703,
+                "computed_angle": 2.06810008061,
+                "observed_visibility": 0.99836905445
+              }
+            },
+            "11": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.00048534695,
+                      0.02154524437,
+                      0.0
+                    ],
+                    [
+                      0.02154524437,
+                      0.95642416431,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      81,
+                      3661,
+                      0
+                    ],
+                    [
+                      3853,
+                      167241,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    348577,
+                    525163
+                  ],
+                  "admitted": 174836
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.01424901159,
+                      0.00778157973,
+                      0.0
+                    ],
+                    [
+                      0.63253397233,
+                      0.34543543635,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      2477,
+                      1364,
+                      0
+                    ],
+                    [
+                      110783,
+                      60537,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350275,
+                    523140
+                  ],
+                  "admitted": 175161
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.01424901159,
+                      0.63253397233,
+                      0.0
+                    ],
+                    [
+                      0.00778157973,
+                      0.34543543635,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      2493,
+                      111058,
+                      0
+                    ],
+                    [
+                      1385,
+                      60180,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    348731,
+                    524729
+                  ],
+                  "admitted": 175116
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.41832822829,
+                      0.22845475563,
+                      0.0
+                    ],
+                    [
+                      0.22845475563,
+                      0.12476226045,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      73384,
+                      39965,
+                      0
+                    ],
+                    [
+                      39912,
+                      21633,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    348662,
+                    525020
+                  ],
+                  "admitted": 174894
+                }
+              },
+              "phase": {
+                "angle": -0.59885080708,
+                "radius": 0.03143475054,
+                "computed_angle": -0.59591008551,
+                "observed_visibility": 1.00180934386
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.51652576672,
+              "interval": [
+                0.4848795385,
+                0.54817199495
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.51776293868,
+              "interval": [
+                0.50986823693,
+                0.52565764044
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.51675768183,
+              "interval": [
+                0.51389997723,
+                0.51961538642
+              ],
+              "computed_radians_per_tick": 0.51702502015,
+              "winding": 1
+            }
+          }
+        },
+        "one_stock_detuned": {
+          "appointments": {
+            "1": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.95591053288,
+                      0.02747512392,
+                      0.0
+                    ],
+                    [
+                      0.0161501498,
+                      0.00046419341,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      167529,
+                      4745,
+                      0
+                    ],
+                    [
+                      2826,
+                      88,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349097,
+                    524291
+                  ],
+                  "admitted": 175188
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.65375380565,
+                      0.32963185114,
+                      0.0
+                    ],
+                    [
+                      0.01104519882,
+                      0.00556914438,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      113793,
+                      58014,
+                      0
+                    ],
+                    [
+                      1913,
+                      994,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    348947,
+                    524915
+                  ],
+                  "admitted": 174714
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.61028048539,
+                      0.01754090094,
+                      0.0
+                    ],
+                    [
+                      0.36178019728,
+                      0.01039841639,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      106900,
+                      3074,
+                      0
+                    ],
+                    [
+                      63041,
+                      1863,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349344,
+                    524354
+                  ],
+                  "admitted": 174878
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.41737503262,
+                      0.21044635371,
+                      0.0
+                    ],
+                    [
+                      0.24742397186,
+                      0.12475464182,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      72856,
+                      36683,
+                      0
+                    ],
+                    [
+                      43267,
+                      22006,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349177,
+                    524587
+                  ],
+                  "admitted": 174812
+                }
+              },
+              "phase": {
+                "angle": 0.5927482803,
+                "radius": 0.03154453162,
+                "computed_angle": 0.59439027033,
+                "observed_visibility": 0.99862017805
+              }
+            },
+            "4": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.46297464522,
+                      0.29269662316,
+                      0.0
+                    ],
+                    [
+                      0.14969208513,
+                      0.09463664649,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      80802,
+                      51172,
+                      0
+                    ],
+                    [
+                      26310,
+                      16621,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349328,
+                    524343
+                  ],
+                  "admitted": 174905
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.7459539783,
+                      0.00971729009,
+                      0.0
+                    ],
+                    [
+                      0.24118687184,
+                      0.00314185978,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      131008,
+                      1659,
+                      0
+                    ],
+                    [
+                      41856,
+                      566,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349430,
+                    524057
+                  ],
+                  "admitted": 175089
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.56958921033,
+                      0.36009928443,
+                      0.0
+                    ],
+                    [
+                      0.04307752003,
+                      0.02723398522,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      99116,
+                      63181,
+                      0
+                    ],
+                    [
+                      7542,
+                      4665,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349738,
+                    524334
+                  ],
+                  "admitted": 174504
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.91773349107,
+                      0.01195500368,
+                      0.0
+                    ],
+                    [
+                      0.06940735906,
+                      0.00090414618,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      160391,
+                      2038,
+                      0
+                    ],
+                    [
+                      12196,
+                      152,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350577,
+                    523222
+                  ],
+                  "admitted": 174777
+                }
+              },
+              "phase": {
+                "angle": 2.37790051797,
+                "radius": 0.03147238621,
+                "computed_angle": 2.37756108133,
+                "observed_visibility": 1.00113557107
+              }
+            },
+            "11": {
+              "banks": {
+                "XX": {
+                  "probability": [
+                    [
+                      0.00164216372,
+                      0.0203884276,
+                      0.0
+                    ],
+                    [
+                      0.07289799271,
+                      0.90507141597,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      288,
+                      3583,
+                      0
+                    ],
+                    [
+                      12846,
+                      157462,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350306,
+                    524091
+                  ],
+                  "admitted": 174179
+                },
+                "XY": {
+                  "probability": [
+                    [
+                      0.00522900703,
+                      0.0168015843,
+                      0.0
+                    ],
+                    [
+                      0.23212308891,
+                      0.74584631977,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      927,
+                      2886,
+                      0
+                    ],
+                    [
+                      40858,
+                      130225,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    349650,
+                    524030
+                  ],
+                  "admitted": 174896
+                },
+                "YX": {
+                  "probability": [
+                    [
+                      0.0482113048,
+                      0.59857167912,
+                      0.0
+                    ],
+                    [
+                      0.02632885163,
+                      0.32688816445,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      8475,
+                      104506,
+                      0
+                    ],
+                    [
+                      4553,
+                      57174,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350064,
+                    523804
+                  ],
+                  "admitted": 174708
+                },
+                "YY": {
+                  "probability": [
+                    [
+                      0.15351529685,
+                      0.49326768707,
+                      0.0
+                    ],
+                    [
+                      0.08383679909,
+                      0.26938021699,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "draws": [
+                    [
+                      27185,
+                      86003,
+                      0
+                    ],
+                    [
+                      14560,
+                      47006,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "draws_at_distances_1_and_2_outside_antipodal_bank": [
+                    350008,
+                    523814
+                  ],
+                  "admitted": 174754
+                }
+              },
+              "phase": {
+                "angle": 0.25544906836,
+                "radius": 0.03169801874,
+                "computed_angle": 0.25510766648,
+                "observed_visibility": 0.99453706833
+              }
+            }
+          },
+          "rate": {
+            "1": {
+              "radians_per_tick": 0.5927482803,
+              "interval": [
+                0.56120374868,
+                0.62429281192
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 0
+            },
+            "4": {
+              "radians_per_tick": 0.59447512949,
+              "interval": [
+                0.58660703294,
+                0.60234322605
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 0
+            },
+            "11": {
+              "radians_per_tick": 0.59442130687,
+              "interval": [
+                0.5915396688,
+                0.59730294493
+              ],
+              "computed_radians_per_tick": 0.59439027033,
+              "winding": 1
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "separated": {
+          "energy_at_511_anchor_keV": 1022.53764673748,
+          "interval_keV": [
+            1000.73213254282,
+            1044.61566031727
+          ],
+          "computed_energy_keV": 1021.99999999999
+        },
+        "one_stock_detuned": {
+          "energy_at_511_anchor_keV": 1174.03768122068,
+          "interval_keV": [
+            1151.34943603621,
+            1197.00945711245
+          ],
+          "computed_energy_keV": 1174.92738765718
+        },
+        "vacancy": {
+          "energy_at_511_anchor_keV": 1336.49639932754,
+          "interval_keV": [
+            1325.09401538494,
+            1348.04127670486
+          ],
+          "computed_energy_keV": 1337.81536825129,
+          "compatible_with_one_percent_conjugate_mass_band": false
+        },
+        "vacancy_with_doubled_second_triplet": {
+          "energy_at_511_anchor_keV": 668.65588267873,
+          "interval_keV": [
+            664.99865420378,
+            672.33594201139
+          ],
+          "computed_energy_keV": 668.90768412562,
+          "compatible_with_one_percent_conjugate_mass_band": false
+        },
+        "vacancy_with_equal_gap_control": {
+          "energy_at_511_anchor_keV": 510.87662879595,
+          "interval_keV": [
+            508.4561078836,
+            513.30867116856
+          ],
+          "computed_energy_keV": 511.0,
+          "compatible_with_one_percent_conjugate_mass_band": true
+        }
+      }
+    }
+  ],
+  "axial_source_control": {
+    "X": {
+      "probability": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "draws": [
+        523566,
+        525010,
+        0
+      ]
+    },
+    "Y": {
+      "probability": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "draws": [
+        524197,
+        524379,
+        0
+      ]
+    }
+  },
+  "formation": {
+    "registered_zero": {
+      "X": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            262806,
+            261769,
+            0
+          ],
+          [
+            261801,
+            262200,
+            0
+          ]
+        ]
+      },
+      "Y": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            261901,
+            261886,
+            0
+          ],
+          [
+            263171,
+            261618,
+            0
+          ]
+        ]
+      }
+    },
+    "registered_quarter_turn": {
+      "X": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            261445,
+            262885,
+            0
+          ],
+          [
+            261816,
+            262430,
+            0
+          ]
+        ]
+      },
+      "Y": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            262210,
+            262233,
+            0
+          ],
+          [
+            261906,
+            262227,
+            0
+          ]
+        ]
+      }
+    },
+    "unsharp_zero": {
+      "X": {
+        "probability": [
+          [
+            0.46650635095,
+            0.03349364905,
+            0.0
+          ],
+          [
+            0.46650635095,
+            0.03349364905,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            489020,
+            35051,
+            0
+          ],
+          [
+            489501,
+            35004,
+            0
+          ]
+        ]
+      },
+      "Y": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            262010,
+            262489,
+            0
+          ],
+          [
+            262673,
+            261404,
+            0
+          ]
+        ]
+      }
+    },
+    "unsharp_quarter_turn": {
+      "X": {
+        "probability": [
+          [
+            0.25,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            261863,
+            262565,
+            0
+          ],
+          [
+            261671,
+            262477,
+            0
+          ]
+        ]
+      },
+      "Y": {
+        "probability": [
+          [
+            0.46650635095,
+            0.03349364905,
+            0.0
+          ],
+          [
+            0.46650635095,
+            0.03349364905,
+            0.0
+          ]
+        ],
+        "draws": [
+          [
+            488034,
+            35195,
+            0
+          ],
+          [
+            490120,
+            35227,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "sector_gap_ratios_large_over_small_all_nonzero_transitions": [
+    1.30901699437,
+    2.61803398875,
+    5.2360679775
+  ]
+}

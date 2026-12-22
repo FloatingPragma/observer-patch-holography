@@ -1,0 +1,43 @@
+{
+  "scorecard": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model evaluate --check",
+    "code": 0,
+    "observed": "evaluation files are current"
+  },
+  "private_links": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_private_links.py",
+    "code": 0,
+    "observed": "private links: 0 file(s)"
+  },
+  "documentation": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_docs_policy.py",
+    "code": 0,
+    "observed": "docs policy OK: 19 files, 0 known violation(s) exempted"
+  },
+  "registry": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_observables.py",
+    "code": 0,
+    "observed": "observables: 179 (Demonstrated 8, Conditional 52, Partial 75, Open 44)\npremises: 177 (Demonstrated 46, Conditional 0, Partial 67, Open 64)\ncompletion: 32.8%"
+  },
+  "research_and_stage_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "code": 0,
+    "observed": "........................................................................ [ 16%]\n........................................................................ [ 32%]\n........................................................................ [ 48%]\n........................................................................ [ 64%]\n........................................................................ [ 80%]\n........................................................................ [ 96%]\n.................                                                        [100%]\n449 passed in 142.03s (0:02:22)"
+  },
+  "evaluation_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/evaluation",
+    "code": 0,
+    "observed": "...................................................                      [100%]\n51 passed in 27.96s"
+  },
+  "finite_lean": [
+    {
+      "working_directory": "Lean",
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean",
+      "sha256": "2851f91f3e4b2d3c1f44f3591b83b51164260f3158f4f4cfc982347c994b74d1",
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "previous_package_intact": true,
+  "test_context": "The full-stage collector resolves package-relative imports in source-mapped staged tests and verifies every mapped Python file against its original bytes. The evaluator checks that both the current demonstrated reading and the separately documented OW-04 full-credit experiment occur in its evidence."
+}

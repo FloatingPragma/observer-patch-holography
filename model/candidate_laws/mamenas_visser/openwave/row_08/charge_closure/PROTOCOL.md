@@ -1,0 +1,11 @@
+# Charge of the conjugate-pair source
+
+**Scope**: the same-triplet circular pair in the retained-comparison experiment, the registered Qp=0 service, and universally conserved additive one-port meters. No claim classifies collective field-carried charge or every possible excitation encoding.
+
+The [full-menu charge measurement](../../observer_metrology/conserved_charge/README.md) and its two-axis argument give Q=q₀P₀+q₁P₁. Test the actual circular inputs of the [pair instrument](../../observer_metrology/antimatter/README.md). Complex conjugation preserves their sector. Their Q readings are consequently equal for every q₀,q₁. If they also had opposite readings, each reading would be zero. This is a finite source-identification obstruction under that charge family, independently of the measured entanglement witness.
+
+Retained cross-SWAP signs and subsequent native product services preserve the sum of the two marked-sector counts. Check the operator commutator of every sign branch and total sector meter at all sixty oriented seams at contrasts 0, 1/2 and √2. A per-port mark may move on retained outputs, so the individual-port persistence theorem is not applied to that member. A sector-swapping integrity mutation must violate the total-inventory identity.
+
+The alternative meter that assigns −1,0,+1 to the seam's minus, axial and plus modes gives opposite readings on the circular inputs. Test its complete level-outcome probabilities after every service incident at source port 0, including both seam orientations at the same three contrasts. The source and detector frames stay fixed. Record every setting and the largest drift of this proposed charge. A conserved charge on the full native menu cannot have a nonzero drift. The exact sector-meter family is the matched conserved comparison. These are matrix-calculated observer probability laws, with no additional sampled or physical-laboratory measurement.
+
+Keep source/conjugate preparations, sector readout and empty-reference convention fixed. Do not change the definition of charge to select a passing interpretation. The previously known one-port classification is an input; the experiment tests its attachment to this pair source. Both results and controls are research evidence, with no full-row submission claim.

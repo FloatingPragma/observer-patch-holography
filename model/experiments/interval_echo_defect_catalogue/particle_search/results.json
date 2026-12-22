@@ -1,0 +1,754 @@
+{
+  "scope": "Elementary-particle comparison on named preparations. Fractional-source counts, conditional current classes and charged-lepton energy tests each retain their own apparatus and calibration.",
+  "inputs_sha256": {
+    "model/experiments/interval_echo_defect_catalogue/catalogue.json": "3d9484ae60332776311bd99669bbdb3d4304b7dee4e75911d582e946e4fcabe0",
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/anchor_spectrum.json": "c123e168aa967b551f401d0432ce1ec4e5bed38d96e05edf43e9fb9789237fe1",
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/results.json": "87564d7160937f0395809d22d2023d53c7ba6a0800a905352e4d29cde19772cb",
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/measure.py": "5d2fdc458f41a4ffd86c737892994d654e83bc9c4efb0a0df5a17b82fc7c94c8",
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json": "0c4a586672ce4aaba568f48499596b2a37c70accc1fb07f99b1d6f8d66e405b5",
+    "code/defect_particle_classes/results.json": "5ac78f566db823f11ebba3aa7d00cb9ce5eac041061eca72bd5991d854dc3737",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/elementary_candidates.json": "93e0f0ddba6e0c87f1d6fcb030cdf1238e28634902a7c531efca8d8c4c559a73",
+    "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/multiplicity.json": "d991cffde685a33b77d2ae3a736fe9da5840be3fc2356878104a3ea32c7ac09c",
+    "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/intact.json": "20ab5e01582cfb553d48970c3862904df2835651b4db64bf6c81f1837706236f",
+    "model/candidate_laws/interval_echo/openwave/quark_winding/belt_walls/multiplets.json": "e3f80791b9a2ff579bc17575fae3aac74d9bba3db5e27e9630ccb4c9af2c4c4c",
+    "openwave/interval_echo/row_09/full_band/results.json": "5c5dd6d917b2d48203a2099f290b856124ac74a0a9be8a03fad22f04c0f74728",
+    "model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/results.json": "cb084ccea0726983b013629ef0e698ad91a20f11165b660e56018177fae12680",
+    "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/results.json": "9933068115306da464538dd05c94708cf33af7132ff57d336141f01a0c58dde5",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/shared_recoil.json": "bdefd83f61bca8e3e54b299aec3579ffd81d79582453e7b01d277f79b5281158",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/port_resolution.json": "7141b84b91d10fd3b6d589ed14ff801ed4b802a5d8d32e7505e044f426bb7361",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/guide_coincidences.json": "947385605dd09c65bbf9705d952456f924f24f3ad40c5d30e9fb62e463767dd5",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/results.json": "d799ba27eebaa01975987ddd366af4b00ac36ed7b8568b42e7a2f402899c9879",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/quarks/coherence.json": "2ec1b001f52aad50b6f923931e7ca755a91eb889b5cbebeaa318c77a97e3f8c3",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/results.json": "2855ccb0a967b356d64c638e86cfe659320f9824901b143ad9d3b2c65fa0db61",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/results.json": "ea1e4d50a1e40c51d59a8e45464cc69ecc3fd0c6d3ba3d0cf330e150cd3eb89c",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/spatial.json": "d23c715a45091a6d40e755cc1f9ff3eac60ca000fa9b5b7131894cac446c0664",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/charged_leptons/extra_pairs/time_read.json": "cd05f48219418fdcd82d0b0c24fe8f8001d8046fce10f1d5dcadf25d98b1f793",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/active_neutrinos/results.json": "fd02225bda53044a661fa1ce9148741d42bdc32fbdcbc90d3b9fb96f1fbb197e",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/results.json": "e21ea685d199ee491b9285a8ff08fdacaf61b62ac93cf48e38eeb3be390a3344",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/gauge_bosons/detector_audit.json": "ef14b8ef85875ead236bdc1ca7820c646e9ee37d24c0c90b4495a12ede558e93",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/results.json": "e60c0213897e827c157302058ebcdecf7bb0986ffbbd032066e1bdc912cb1098",
+    "model/experiments/interval_echo_defect_catalogue/particle_search/higgs/source_read.json": "bd1cd63173e7d625ccbf0b9dcb1c5a1f5c912c4616dface330052a4e237af6e9"
+  },
+  "signed_endpoints": {
+    "shots_per_quadrature": 262144,
+    "simultaneous_coverage_at_least": 0.99,
+    "endpoints": {
+      "negative": {
+        "per_probe_sign": [
+          [
+            -0.34371612977334026,
+            -0.32497681182842936
+          ],
+          [
+            -0.3428644261423849,
+            -0.3240314727715745
+          ]
+        ],
+        "common_interval": [
+          -0.3428644261423849,
+          -0.32497681182842936
+        ],
+        "compatible_particle_targets": [
+          "d",
+          "s",
+          "b"
+        ]
+      },
+      "positive": {
+        "per_probe_sign": [
+          [
+            0.6553536094734631,
+            0.6789585514970679
+          ],
+          [
+            0.6530812121117121,
+            0.6764367952400288
+          ]
+        ],
+        "common_interval": [
+          0.6553536094734631,
+          0.6764367952400288
+        ],
+        "compatible_particle_targets": [
+          "u",
+          "c",
+          "t"
+        ]
+      }
+    },
+    "scope": "Signed material field response in units of an independently transported whole load. Opposite endpoints reverse the sign. Identifying this unit with electric charge remains a premise."
+  },
+  "current_dictionary": {
+    "fermion_masks": {
+      "u": {
+        "particle": [
+          9,
+          10,
+          12,
+          25,
+          26,
+          28
+        ],
+        "conjugate": [
+          3,
+          5,
+          6,
+          19,
+          21,
+          22
+        ]
+      },
+      "d": {
+        "particle": [
+          1,
+          2,
+          4,
+          17,
+          18,
+          20
+        ],
+        "conjugate": [
+          11,
+          13,
+          14,
+          27,
+          29,
+          30
+        ]
+      },
+      "c": {
+        "particle": [
+          9,
+          10,
+          12,
+          25,
+          26,
+          28
+        ],
+        "conjugate": [
+          3,
+          5,
+          6,
+          19,
+          21,
+          22
+        ]
+      },
+      "s": {
+        "particle": [
+          1,
+          2,
+          4,
+          17,
+          18,
+          20
+        ],
+        "conjugate": [
+          11,
+          13,
+          14,
+          27,
+          29,
+          30
+        ]
+      },
+      "t": {
+        "particle": [
+          9,
+          10,
+          12,
+          25,
+          26,
+          28
+        ],
+        "conjugate": [
+          3,
+          5,
+          6,
+          19,
+          21,
+          22
+        ]
+      },
+      "b": {
+        "particle": [
+          1,
+          2,
+          4,
+          17,
+          18,
+          20
+        ],
+        "conjugate": [
+          11,
+          13,
+          14,
+          27,
+          29,
+          30
+        ]
+      },
+      "e": {
+        "particle": [
+          7,
+          23
+        ],
+        "conjugate": [
+          8,
+          24
+        ]
+      },
+      "mu": {
+        "particle": [
+          7,
+          23
+        ],
+        "conjugate": [
+          8,
+          24
+        ]
+      },
+      "tau": {
+        "particle": [
+          7,
+          23
+        ],
+        "conjugate": [
+          8,
+          24
+        ]
+      },
+      "nue": {
+        "particle": [
+          15
+        ],
+        "conjugate": [
+          16
+        ]
+      },
+      "numu": {
+        "particle": [
+          15
+        ],
+        "conjugate": [
+          16
+        ]
+      },
+      "nutau": {
+        "particle": [
+          15
+        ],
+        "conjugate": [
+          16
+        ]
+      }
+    },
+    "neutral_weak_singlet_masks": [
+      0,
+      31
+    ],
+    "bosons_by_centre_class": {
+      "0": [
+        "B",
+        "G",
+        "W"
+      ],
+      "3": [
+        "H",
+        "anti-H"
+      ]
+    },
+    "scope": "Conditional five-mode occupation dictionary for one generation. These charge and current measurements preserve the three-way generation ties. The two remaining neutral singlets have no active charged-current tag."
+  },
+  "photon_two_pointer_counts": [
+    {
+      "wait": 0.0,
+      "separation": 0.0,
+      "enrollments_per_sign": 562949953421312,
+      "source_clicks": [
+        91880598663,
+        91881521318
+      ],
+      "positive_minus_negative": -4.5015039701457126e-08,
+      "standard_error": 8.429763326599457e-08
+    },
+    {
+      "wait": 4.0,
+      "separation": 1.7971839004943098,
+      "enrollments_per_sign": 562949953421312,
+      "source_clicks": [
+        91880872544,
+        91881095405
+      ],
+      "positive_minus_negative": 1.838911484070751e-06,
+      "standard_error": 8.442342713812888e-08
+    },
+    {
+      "wait": 7.25,
+      "separation": 1.7971839004943098,
+      "enrollments_per_sign": 562949953421312,
+      "source_clicks": [
+        91880847291,
+        91880613178
+      ],
+      "positive_minus_negative": -2.8636798713950517e-06,
+      "standard_error": 8.451712186958129e-08
+    }
+  ],
+  "colour_spectrum_at_fixed_inventory": {
+    "native": {
+      "certified_simple_blocks": 6,
+      "largest_dimension": 562
+    },
+    "extension": {
+      "certified_simple_blocks": 6,
+      "largest_dimension": 1478
+    }
+  },
+  "wall_rotations_and_internal_colour": {
+    "intact_cell": {
+      "3": {
+        "spatial_copies": 60,
+        "certified_distinct_energies": 60,
+        "maximum_same_energy_spatial_multiplicity": 1
+      },
+      "4": {
+        "spatial_copies": 132,
+        "certified_distinct_energies": 131,
+        "maximum_same_energy_spatial_multiplicity": 2
+      }
+    },
+    "single_exchange_pulses_per_full_turn": 40,
+    "ideal_return_bright": 1,
+    "spinor_comparison_bright": 0
+  },
+  "neutral_guide_with_and_without_parent": {
+    "comparisons": 16,
+    "minimum_excess_per_original_launch": 1.4344213599576763e-08,
+    "largest_lower_excess_without_parent": -5.921191529692593e-07,
+    "mode_energies": {
+      "23": 0.01601851952371221,
+      "45": 0.008272384467279032
+    },
+    "flavour_tags": [],
+    "simultaneous_count_confidence": 0.99
+  },
+  "scalar_held_counts": {
+    "shots_per_setting": 262144,
+    "reference_clicks": 32716,
+    "measured": [
+      -0.3959224844112973,
+      0.2992075742755838
+    ],
+    "fair_gain_control": [
+      -0.001982974691282553,
+      -0.00024070791050250645
+    ],
+    "supplied_interaction": [
+      -0.4,
+      0.3
+    ]
+  },
+  "common_recoil_energy_zero": {
+    "8": {
+      "1/3": {
+        "offset_by_mode": {
+          "1": [
+            -15.97432724,
+            -15.97432691
+          ],
+          "2": [
+            -16.09666199,
+            -16.0966619
+          ],
+          "3": [
+            -16.27690653,
+            -16.27690648
+          ]
+        },
+        "first_two_overlap": false,
+        "all_three_overlap": false
+      },
+      "1/5": {
+        "offset_by_mode": {
+          "1": [
+            -16.04308514,
+            -16.0430845
+          ],
+          "2": [
+            -16.16529245,
+            -16.16529227
+          ],
+          "3": [
+            -16.34534941,
+            -16.34534932
+          ]
+        },
+        "first_two_overlap": false,
+        "all_three_overlap": false
+      },
+      "3/5": {
+        "offset_by_mode": {
+          "1": [
+            -81.97899608,
+            -81.97869325
+          ],
+          "2": [
+            -81.97900365,
+            -81.97892451
+          ],
+          "3": [
+            -81.97917083,
+            -81.97913293
+          ]
+        },
+        "first_two_overlap": true,
+        "all_three_overlap": false
+      }
+    },
+    "4": {
+      "1/3": {
+        "offset_by_mode": {
+          "1": [
+            -7.88979738,
+            -7.88979719
+          ],
+          "2": [
+            -8.01255294,
+            -8.01255288
+          ],
+          "3": [
+            -8.19341744,
+            -8.1934174
+          ]
+        },
+        "first_two_overlap": false,
+        "all_three_overlap": false
+      },
+      "1/5": {
+        "offset_by_mode": {
+          "1": [
+            -8.04187743,
+            -8.04187708
+          ],
+          "2": [
+            -8.16408718,
+            -8.16408708
+          ],
+          "3": [
+            -8.34414759,
+            -8.34414754
+          ]
+        },
+        "first_two_overlap": false,
+        "all_three_overlap": false
+      },
+      "3/5": {
+        "offset_by_mode": {
+          "1": [
+            -41.9443651,
+            -41.94432757
+          ],
+          "2": [
+            -41.9449006,
+            -41.94489078
+          ],
+          "3": [
+            -41.9457099,
+            -41.9457052
+          ]
+        },
+        "first_two_overlap": false,
+        "all_three_overlap": false
+      }
+    }
+  },
+  "recoil_positive_control": {
+    "scope": "Separate compiled Dirac field, three supplied family lines at one held axial momentum.",
+    "axial_mode": "pi/256",
+    "period": 512,
+    "common_offset_enclosure": [
+      -5e-12,
+      4e-12
+    ]
+  },
+  "port_readout_classes": {
+    "all": [
+      91,
+      3688,
+      8985,
+      9099
+    ],
+    "net_minus_one": [
+      6,
+      437,
+      1158,
+      1162
+    ]
+  },
+  "guide_coincidences": [
+    {
+      "exceptions": 1,
+      "opposite_rate_99_given_admission": [
+        0.0,
+        0.0
+      ],
+      "permuted_words_given_admission": "0",
+      "independent_neighbour_dipoles_given_admission": "0"
+    },
+    {
+      "exceptions": 3,
+      "opposite_rate_99_given_admission": [
+        0.132960181,
+        0.133333334
+      ],
+      "permuted_words_given_admission": "2/105",
+      "independent_neighbour_dipoles_given_admission": "14/195"
+    },
+    {
+      "exceptions": 5,
+      "opposite_rate_99_given_admission": [
+        0.265889333,
+        0.266666667
+      ],
+      "permuted_words_given_admission": "2/35",
+      "independent_neighbour_dipoles_given_admission": "3/20"
+    }
+  ],
+  "PDG_source": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "rest_energy_ratio": {
+    "native": 1.984284474220188,
+    "native_error_box": [
+      1.9842844742139634,
+      1.9842844742264125
+    ],
+    "PDG": 16.894563224943983,
+    "PDG_reported_mass_error_box": [
+      16.89370691391632,
+      16.895419536009108
+    ]
+  },
+  "each_mass_withheld": {
+    "tau": {
+      "anchors": [
+        "electron",
+        "muon"
+      ],
+      "native_prediction_MeV": 209.1533057424697,
+      "propagated_interval_MeV": [
+        209.15330117780343,
+        209.153310307136
+      ],
+      "measured_MeV": 1776.93,
+      "reported_measurement_interval_MeV": [
+        1776.84,
+        1777.02
+      ]
+    },
+    "muon": {
+      "anchors": [
+        "electron",
+        "tau"
+      ],
+      "native_prediction_MeV": 895.7551154715493,
+      "propagated_interval_MeV": [
+        895.7097590688263,
+        895.8004718742726
+      ],
+      "measured_MeV": 105.6583755,
+      "reported_measurement_interval_MeV": [
+        105.6583732,
+        105.6583778
+      ]
+    },
+    "electron": {
+      "anchors": [
+        "muon",
+        "tau"
+      ],
+      "native_prediction_MeV": -1592.2975186271387,
+      "propagated_interval_MeV": [
+        -1592.38896025482,
+        -1592.206076999459
+      ],
+      "measured_MeV": 0.51099895069,
+      "reported_measurement_interval_MeV": [
+        0.51099895053,
+        0.51099895085
+      ]
+    }
+  },
+  "entire_negative_guide": {
+    "8": {
+      "units": "guide exchange energy relative to unit filling",
+      "all_words": 1704510,
+      "any_eigenvalue": [
+        16,
+        462
+      ],
+      "max_heavy_light_ratio": 28.875,
+      "inventories": {
+        "1 holes, 0 excesses": {
+          "words": 15,
+          "energy_enclosure": [
+            16,
+            18
+          ]
+        },
+        "2 holes, 1 excesses": {
+          "words": 1365,
+          "energy_enclosure": [
+            32,
+            84
+          ]
+        },
+        "3 holes, 2 excesses": {
+          "words": 30030,
+          "energy_enclosure": [
+            32,
+            150
+          ]
+        },
+        "4 holes, 3 excesses": {
+          "words": 225225,
+          "energy_enclosure": [
+            32,
+            216
+          ]
+        },
+        "5 holes, 4 excesses": {
+          "words": 630630,
+          "energy_enclosure": [
+            32,
+            282
+          ]
+        },
+        "6 holes, 5 excesses": {
+          "words": 630630,
+          "energy_enclosure": [
+            32,
+            348
+          ]
+        },
+        "7 holes, 6 excesses": {
+          "words": 180180,
+          "energy_enclosure": [
+            32,
+            414
+          ]
+        },
+        "8 holes, 7 excesses": {
+          "words": 6435,
+          "energy_enclosure": [
+            64,
+            462
+          ]
+        }
+      }
+    },
+    "4": {
+      "units": "guide exchange energy relative to unit filling",
+      "all_words": 1704510,
+      "any_eigenvalue": [
+        8,
+        238
+      ],
+      "max_heavy_light_ratio": 29.75,
+      "inventories": {
+        "1 holes, 0 excesses": {
+          "words": 15,
+          "energy_enclosure": [
+            8,
+            10
+          ]
+        },
+        "2 holes, 1 excesses": {
+          "words": 1365,
+          "energy_enclosure": [
+            16,
+            44
+          ]
+        },
+        "3 holes, 2 excesses": {
+          "words": 30030,
+          "energy_enclosure": [
+            16,
+            78
+          ]
+        },
+        "4 holes, 3 excesses": {
+          "words": 225225,
+          "energy_enclosure": [
+            16,
+            112
+          ]
+        },
+        "5 holes, 4 excesses": {
+          "words": 630630,
+          "energy_enclosure": [
+            16,
+            146
+          ]
+        },
+        "6 holes, 5 excesses": {
+          "words": 630630,
+          "energy_enclosure": [
+            16,
+            180
+          ]
+        },
+        "7 holes, 6 excesses": {
+          "words": 180180,
+          "energy_enclosure": [
+            16,
+            214
+          ]
+        },
+        "8 holes, 7 excesses": {
+          "words": 6435,
+          "energy_enclosure": [
+            32,
+            238
+          ]
+        }
+      }
+    }
+  },
+  "sharp_word_selection_control": {
+    "distinct_levels": 452,
+    "possible_distinct_energy_triples": 15288900,
+    "matches": {
+      "one_percent_relative": 14914,
+      "reported_mass_error_box": 93
+    },
+    "best_energies": [
+      148.5,
+      167.5,
+      469.5
+    ],
+    "best_relative_spacing_error": 1.0276510790443208e-05,
+    "same_inventory": {
+      "inventories": 91,
+      "possible_distinct_energy_triples": 86622,
+      "matches": {
+        "one_percent_relative": 80,
+        "reported_mass_error_box": 0
+      }
+    },
+    "exchange_protected_only": {
+      "distinct_levels": 9,
+      "possible_distinct_energy_triples": 84,
+      "matches": {
+        "one_percent_relative": 0,
+        "reported_mass_error_box": 0
+      },
+      "best_energies": [
+        96.0,
+        130.5,
+        514.5
+      ],
+      "best_relative_spacing_error": 0.2819918087791277
+    },
+    "counts_scope": "Unweighted counts of distinct energy triples, with the same-inventory tally summed separately within each conserved triple. These are selection multiplicities under an explicit enumeration."
+  }
+}

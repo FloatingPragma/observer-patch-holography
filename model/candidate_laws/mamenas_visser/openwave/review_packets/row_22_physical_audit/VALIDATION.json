@@ -1,0 +1,137 @@
+{
+  "source_sha256": "b9de5834bb8e8a55ae680c57dd45b06b53e2c7098bc3f4798ef55411ae1553aa",
+  "previous_sha256": "9c78d17c6b05fb6a2ec8ee97fca35251abfd6c4612882c0d5eda61bee57e3efd",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.026,
+      "output": "17 of 21 old contours violate the moment test. The reflected ground has no length slope in either uniform sign bath."
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+        "22"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.022,
+      "output": "{\n  \"1\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 0.0006025291634\n  },\n  \"8\": {\n    \"common_exponent\": 0.0012099522102,\n    \"least_abs_coefficient\": 3.7434516e-05\n  },\n  \"64\": {\n    \"common_exponent\": 0.0002049077066,\n    \"least_abs_coefficient\": 0.0010526786945\n  },\n  \"mean\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 1.0\n  }\n}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.extract"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.024,
+      "output": "All 21 contour selections reproduce from the complete original record."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.measure"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.171,
+      "output": "The ordered native turns, recorded SWAP controls and reflected colour returns reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+        "22"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.766,
+      "output": "OW-22: native observer records and counting gates reproduced.\n{\n  \"1\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 0.0006025291634\n  },\n  \"8\": {\n    \"common_exponent\": 0.0012099522102,\n    \"least_abs_coefficient\": 3.7434516e-05\n  },\n  \"64\": {\n    \"common_exponent\": 0.0002049077066,\n    \"least_abs_coefficient\": 0.0010526786945\n  },\n  \"mean\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 1.0\n  }\n}"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.static_force_audit.measure",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.166,
+      "output": "FAIL: three serviced spatial slots change the held four-visit pair return"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.booking_calibration.measure",
+        "22",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.954,
+      "output": "single-axis clock in place of renewed calibrated banks"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py",
+        "22",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.046,
+      "output": "renewed slow clock return"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.046,
+      "output": "FAIL: native held endpoints reject three inserted clock turns per visit"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.209,
+      "output": "{\n  \"old_negative_routes\": 17,\n  \"new_static_return_banks\": 720,\n  \"exact_ground_rates\": [\n    0.10643653292879836,\n    0.05180284245605411,\n    -0.0\n  ],\n  \"fixed_ground_rate_ceiling\": 0.15487841913626912,\n  \"all_source_ceiling\": 0.20328574694020365,\n  \"added_clock_slope\": 0.07444378602718979,\n  \"independent_booking\": {\n    \"1\": {\n      \"max_singular\": 1.0,\n      \"shared_asymptotic_exponent\": 1.1102230246251565e-16,\n      \"minimum_absolute_overlap\": 0.000602529163353769,\n      \"negative_coefficients\": 0\n    },\n    \"8\": {\n      \"max_singular\": 0.9995081577396,\n      \"shared_asymptotic_exponent\": 0.0012099522101630907,\n      \"minimum_absolute_overlap\": 3.743451602626291e-05,\n      \"negative_coefficients\": 1\n    },\n    \"64\": {\n      \"max_singular\": 0.9999181212219,\n      \"shared_asymptotic_exponent\": 0.000204907706628101,\n      \"minimum_absolute_overlap\": 0.0010526786945185748,\n      \"negative_coefficients\": 0\n    },\n    \"mean\": {\n      \"max_singular\": 1.0,\n      \"shared_asymptotic_exponent\": 0.0,\n      \"minimum_absolute_overlap\": 1.0,\n      \"negative_coefficients\": 0\n    }\n  }\n}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.036,
+      "output": "Verified 29 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.172,
+      "output": "17 of 21 old contours violate the moment test. The reflected ground has no length slope in either uniform sign bath.\n{\n  \"1\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 0.0006025291634\n  },\n  \"8\": {\n    \"common_exponent\": 0.0012099522102,\n    \"least_abs_coefficient\": 3.7434516e-05\n  },\n  \"64\": {\n    \"common_exponent\": 0.0002049077066,\n    \"least_abs_coefficient\": 0.0010526786945\n  },\n  \"mean\": {\n    \"common_exponent\": 0.0,\n    \"least_abs_coefficient\": 1.0\n  }\n}"
+    }
+  ]
+}

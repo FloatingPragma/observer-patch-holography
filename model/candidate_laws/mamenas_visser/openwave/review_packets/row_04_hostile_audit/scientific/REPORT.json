@@ -1,0 +1,63 @@
+{
+  "schema": "oph.mv.ow04.hostile_scientific_audit.v1",
+  "auditor": "Codex /root/hostile_ow04",
+  "producer_author": false,
+  "source_head_at_audit": "5678affbc58c4e9fae036ffa48caae817c6e42ff",
+  "input_sha256": {
+    "AGENTS.md": "f0e2d72aff011cef3e0e88af425d1cfd2e080a163e688fcca5f8572eea47c9d5",
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/README.md": "dc1cae50ca9bd8c1a2e3a65c5d5b7ce982d4575f7c10b845e270d54ddfdc0ae8",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/DESIGN.md": "2e7f315cae10b1dfb677edeffed9c85c4d95fb9c8672b85e8fa18c47bd24ebd1",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/flight.py": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/channel.py": "eea66eb704e869b1002ead3ded9256a1695f1ca40d0f44f92e5633e0ec7a6a60",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean": "1848f408451deae6a0205f8ee21cc7e62202c6721f0be7affa5f68d63d701d8c",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/README.md": "54d494d2d56aa103e5bf70bc9790fd36e28469499a9cef51e109f5f53adadcb0",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/check.py": "f13fdfafa2224acecb43b753b359eee88eff02e5c00b3def258e7c4c9a4a3fd7",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/two_readings/README.md": "ffba473b030e11e10f96435b55579a540605eef21cb40ae02e83477b228596f1",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/README.md": "f6bacf70c880253abf26245d860c3302c61e461a20eb72dd99650295ae19f8e3",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/README.md": "f2997883d7e9d44ab1b5b2c2e6c31cce4fe289bfb9082a5f2d5b7ed638534a26",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/README.md": "577df238f2f843a7950db90050136cdb5bf74aa5a4ebde3efcb5a9f74886bded",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity/RetainedParity.lean": "6d0221390185f5c6fefa59bd3461efdebdda479e2dfe9a3bf427941a74197236",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness/README.md": "57a1570dd6c2a24d955836c1fbb4fb4d7e259a035790ba1c718c2733c3d61420",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/archival_histories/README.md": "60519463beea8aec15c6af7496c46121206ed925d1ac402c5c4a156cf95e2caa",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/INDEPENDENT_REVIEW.md": "ee6542491defd68ae492e678737490aada82005f6d5fb8e1d1a8932f120be845",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/CHECKLIST.md": "8a7f5e8a9563e9d40251acc882538802a9a3e187e0f5357dcefe71bae1d8388c",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/submission/CLAUSES.md": "8077f2af757ed47a92508892912fad1bf37ff1657be21a1ad00adcff17323555"
+  },
+  "native_receipt_law_digest_matches": true,
+  "finite_observation": "PASS on declared shared-history12port product-service construction",
+  "full_filing": "HOLD",
+  "A6": "OPEN",
+  "C7": "OPEN, depends on deciding rule ancestry",
+  "D6": "OPEN, replacement deciding piece provenance unresolved",
+  "D3_G1": "Historical timing unfulfilled; no prospective standing claimed",
+  "fresh_mathematical_blocker": false,
+  "findings": [
+    {
+      "id": "HS4-01",
+      "priority": "high for full-credit filing",
+      "status": "OPEN",
+      "finding": "Independent historical origin of two-endpoint completion is unestablished. Original donor spectroscopy and its full output tests do not force the chosen joint mixed-input behavior.",
+      "new_discovery": false,
+      "corroborated_by_new_independent_computation": true,
+      "resolution": "An original independent addressed-output requirement sufficient to determine the mixed-input rule, or a justified argument eliminating relevant deciding dependence; retrospective calibration alone cannot date the original choice."
+    }
+  ],
+  "scope_boundaries": [
+    "Home retention differs from survival of a moving polarization.",
+    "Two-copy matched-history purity is not unrelated-history overlap.",
+    "Retained-parity extension depends on seam/environment/retained-order hypotheses; known counterexamples remain.",
+    "No species identity, laboratory lifetime, continuumDerrick theorem orbindingenergy inferred."
+  ],
+  "scientific_tests_passed": 15,
+  "no_future_held_streams_executed": true,
+  "new_categorical_draws": false,
+  "source_or_frozen_review_mutations": [],
+  "upstream_actions": [],
+  "report_sha256": "b198ed98677c576f4f6605dd577e72b30e441f7b5fb41e3715daa005c64e1644",
+  "checks_sha256": "30ff56a4e73a5d4518e80e584a646d0612c30b82d64f6c52dc8fb02d9e24af4f",
+  "matched_controls_sha256": "a922fb264686ad9bbdb0b3ec0576e783286562858e703cd6e9d4418693450fc8"
+}

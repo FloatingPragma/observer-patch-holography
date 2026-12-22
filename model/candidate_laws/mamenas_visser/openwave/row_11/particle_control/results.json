@@ -1,0 +1,1406 @@
+{
+  "summary": {
+    "enrolled_rings": 3,
+    "refused_rings": 1,
+    "retained_hot_transfers": 2096137,
+    "retained_hot_admitted": 4191927,
+    "retained_hot_starts": 50331648,
+    "control_transfers": 0,
+    "hot_banks_with_resolved_transfer_per_admission": 6,
+    "min_transfer_rate_per_start_lower_99": 0.0
+  },
+  "wide_trajectory_sha256": "19a1ac5c7a914243a9b74bc2aba32f3e28ba248132e4acc65bebc87d9032ccd7",
+  "design_sha256": "5496bcd07f7f8f36eccc3afb56c9ffdb0f10ded6a501509d6f2bafa3bc8d1522",
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "seeds": [
+    2026131729,
+    2026131779
+  ],
+  "starts_per_bank": 8388608,
+  "rows": [
+    {
+      "source_owner_distance": 0,
+      "refusal": "no active sector-zero gate in the ring"
+    },
+    {
+      "source_owner_distance": 4,
+      "source": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548622976",
+        10
+      ],
+      "receiver": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548644416",
+        8
+      ],
+      "gate": [
+        10,
+        8,
+        1
+      ],
+      "shared_sweep48_mask": 1,
+      "first_gap_radians_per_booked_tick": 0.2559245433060817,
+      "stations": [
+        {
+          "clock": {
+            "gap": 0.2559245433060817,
+            "interval_99": [
+              0.25496170005141966,
+              0.25676340521403623
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.983714835174,
+                  0.016285164826,
+                  0.0
+                ],
+                "draws": [
+                  66017445,
+                  1091419,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.3734300263389,
+                  0.6265699736611,
+                  0.0
+                ],
+                "draws": [
+                  25062233,
+                  42046631,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.0032993225918819496,
+              "refusals": 8361000,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    6878,
+                    0,
+                    0
+                  ],
+                  [
+                    6902,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    6881,
+                    0,
+                    0
+                  ],
+                  [
+                    6947,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 13759,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.4834874991877321
+            },
+            "retained_ground": {
+              "admission_probability": 0.2253129135022309,
+              "refusals": 6496164,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    1892444,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.0032993225918819496,
+              "refusals": 8361019,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    13992,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    13597,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        },
+        {
+          "clock": {
+            "gap": 0.2559245433060817,
+            "interval_99": [
+              0.2549176264036458,
+              0.25671935077872043
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.983714835174,
+                  0.016285164826,
+                  0.0
+                ],
+                "draws": [
+                  66017473,
+                  1091391,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.3734300263389,
+                  0.6265699736611,
+                  0.0
+                ],
+                "draws": [
+                  25063754,
+                  42045110,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.0032993225918819496,
+              "refusals": 8361007,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    6819,
+                    0,
+                    0
+                  ],
+                  [
+                    6824,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    6965,
+                    0,
+                    0
+                  ],
+                  [
+                    6993,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 13784,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.48451776999970275
+            },
+            "retained_ground": {
+              "admission_probability": 0.2253129135022309,
+              "refusals": 6500582,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    1888026,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.0032993225918819496,
+              "refusals": 8360727,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    13964,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    13917,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source_owner_distance": 8,
+      "source": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623789",
+        10
+      ],
+      "receiver": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623781",
+        8
+      ],
+      "gate": [
+        8,
+        10,
+        6
+      ],
+      "shared_sweep48_mask": 245,
+      "first_gap_radians_per_booked_tick": 0.6751160535770588,
+      "stations": [
+        {
+          "clock": {
+            "gap": 0.6751160535770588,
+            "interval_99": [
+              0.6742905855884346,
+              0.6760922670286066
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.8903172121531,
+                  0.1096827878469,
+                  0.0
+                ],
+                "draws": [
+                  59747694,
+                  7361170,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.1875060418232,
+                  0.8124939581768,
+                  0.0
+                ],
+                "draws": [
+                  12580464,
+                  54528400,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.0011551443726974205,
+              "refusals": 8378940,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    2564,
+                    0,
+                    0
+                  ],
+                  [
+                    2418,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2370,
+                    0,
+                    0
+                  ],
+                  [
+                    2316,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 4934,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.4851940855661606
+            },
+            "retained_ground": {
+              "admission_probability": 0.03286790149277836,
+              "refusals": 8111944,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    276664,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.0011551443726974205,
+              "refusals": 8378889,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    4831,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    4888,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        },
+        {
+          "clock": {
+            "gap": 0.6751160535770588,
+            "interval_99": [
+              0.6742869952408855,
+              0.6760886292077123
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.8903172121531,
+                  0.1096827878469,
+                  0.0
+                ],
+                "draws": [
+                  59748460,
+                  7360404,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.1875060418232,
+                  0.8124939581768,
+                  0.0
+                ],
+                "draws": [
+                  12580006,
+                  54528858,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.0011551443726974205,
+              "refusals": 8378990,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    2305,
+                    0,
+                    0
+                  ],
+                  [
+                    2382,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2537,
+                    0,
+                    0
+                  ],
+                  [
+                    2394,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 4842,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.4782164657049955
+            },
+            "retained_ground": {
+              "admission_probability": 0.03286790149277836,
+              "refusals": 8112850,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    275758,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.0011551443726974205,
+              "refusals": 8378929,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    4930,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    4749,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source_owner_distance": 12,
+      "source": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623002",
+        10
+      ],
+      "receiver": [
+        "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623003",
+        8
+      ],
+      "gate": [
+        10,
+        8,
+        3
+      ],
+      "shared_sweep48_mask": 38,
+      "first_gap_radians_per_booked_tick": 0.5416532237189745,
+      "stations": [
+        {
+          "clock": {
+            "gap": 0.5416532237189745,
+            "interval_99": [
+              0.5407531630010773,
+              0.5425548429669957
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.9284287639062,
+                  0.0715712360938,
+                  0.0
+                ],
+                "draws": [
+                  62307015,
+                  4801849,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.2422233636309,
+                  0.7577766363691,
+                  0.0
+                ],
+                "draws": [
+                  16254573,
+                  50854291,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.24546910126667143,
+              "refusals": 6330395,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    513803,
+                    0,
+                    0
+                  ],
+                  [
+                    514970,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    514851,
+                    0,
+                    0
+                  ],
+                  [
+                    514589,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 1028654,
+              "rate_per_start_lower_99": 0.12091753853601167,
+              "rate_per_admission_lower_99": 0.4980564981174698
+            },
+            "retained_ground": {
+              "admission_probability": 0.10028938566818187,
+              "refusals": 7548373,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    840235,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.24546910126667143,
+              "refusals": 6329734,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1029334,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1029540,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        },
+        {
+          "clock": {
+            "gap": 0.5416532237189745,
+            "interval_99": [
+              0.5406603699056951,
+              0.5424623125668138
+            ],
+            "quadratures": {
+              "X": {
+                "probability": [
+                  0.9284287639062,
+                  0.0715712360938,
+                  0.0
+                ],
+                "draws": [
+                  62304426,
+                  4804438,
+                  0
+                ]
+              },
+              "Y": {
+                "probability": [
+                  0.2422233636309,
+                  0.7577766363691,
+                  0.0
+                ],
+                "draws": [
+                  16259759,
+                  50849105,
+                  0
+                ]
+              }
+            }
+          },
+          "arms": {
+            "retained_hot": {
+              "admission_probability": 0.24546910126667143,
+              "refusals": 6329389,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    514810,
+                    0,
+                    0
+                  ],
+                  [
+                    514788,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    515354,
+                    0,
+                    0
+                  ],
+                  [
+                    514267,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 1030164,
+              "rate_per_start_lower_99": 0.12109754456323335,
+              "rate_per_admission_lower_99": 0.4985460469572823
+            },
+            "retained_ground": {
+              "admission_probability": 0.10028938566818187,
+              "refusals": 7548285,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    840323,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            },
+            "separate_delivery_hot": {
+              "admission_probability": 0.24546910126667143,
+              "refusals": 6328432,
+              "terminal_sign_source_rung_receiver_rung": [
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1030226,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1029950,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "source_ground_receiver_one": 0,
+              "rate_per_start_lower_99": 0.0,
+              "rate_per_admission_lower_99": 0.0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

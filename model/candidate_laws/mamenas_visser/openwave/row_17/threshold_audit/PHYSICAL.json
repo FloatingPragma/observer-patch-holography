@@ -1,0 +1,25 @@
+{
+  "helium6": {
+    "channel": "6He -> 4He + n + n",
+    "two_neutron_separation_keV_AME2020": 975.4569,
+    "standard_uncertainty_keV": 0.0532,
+    "evaluation": "https://doi.org/10.1088/1674-1137/abddaf",
+    "reaction_table": "https://www-nds.iaea.org/amdc/ame2020/rct1.mas20.txt",
+    "reaction_table_sha256": "e6ba1d2256f90053464c48e24d44691828dc49820ce64054aa418d834cc18e90",
+    "independent_direct_mass_paper": "https://doi.org/10.1103/PhysRevLett.108.052504",
+    "direct_paper_two_neutron_separation_keV": 975.46,
+    "direct_paper_standard_uncertainty_keV": 0.23,
+    "dominant_beta_channel": "6He -> 6Li ground state + electron + electron antineutrino",
+    "measured_half_life_ms": 806.89,
+    "statistical_uncertainty_ms": 0.11,
+    "systematic_lower_upper_ms": [0.19, 0.23],
+    "primary_lifetime_and_daughter": "https://doi.org/10.1103/PhysRevC.86.035506"
+  },
+  "deuterium": {
+    "channel": "2H -> 1H + n",
+    "separation_keV_AME2020": 2224.5662,
+    "standard_uncertainty_keV": 0.0004,
+    "reaction_table": "https://www-nds.iaea.org/amdc/ame2020/rct2_1.mas20.txt",
+    "reaction_table_sha256": "78765c7b3f3c991ce2b6ff3b5c086a135aad1807d07819f806ab9a9150a4c2c7"
+  }
+}

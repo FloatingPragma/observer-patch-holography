@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-11-29T19:41:36+07:00",
+  "tag": "mamenas-visser-openwave-09-22-30-measured-20261129",
+  "commit": "e752f526b42b588e5ec6a6f10749146b05f4af9f",
+  "tree": "5d736c7045310c8d3d4584cb23065724a61d9640",
+  "parent_and_sole_bundle_prerequisite": "8d1df138756d47900d6cc66e2c1111ff4b66c3f2",
+  "bundle": {
+    "file": "source.bundle",
+    "bytes": 3198534,
+    "sha256": "56b06d95829ad711719c0ea9813a127d087925a9abf493b62900c3e8df397472"
+  },
+  "restoration": "Independent shallow repository imported the single prerequisite with no shared object alternates. The release commit was absent before bundle import. After restore, the commit/tree matched, the checkout was clean, the full acquisitions and 15 study tests replayed, and the generated evaluation and both documentation checks passed.",
+  "isolated_python_results": {
+    "acquisition_suite": "411 passed in 46.49s",
+    "pinned_suite": "411 passed in 46.98s",
+    "ready_replay": "411 passed in 61.62s (0:01:01)",
+    "import_replay": "15 passed in 2.77s"
+  },
+  "platform": {
+    "patch_sha256": "2f50576464761542875f5bfa966bc2e57d962e1ce01d0b20cfc8a78d065b3c59",
+    "tree": "d337f94a557fd72299d8cb8386c0c71045e94e35",
+    "complete_stdout_sha256": "391a9c8214f7463321ab656cd8e03d0f134b85cc32dcbdd548a92414167b2672"
+  },
+  "checks": {
+    "local_science_hashes": 66,
+    "local_relative_targets_tested": 170,
+    "broken_local_targets": 0,
+    "whitespace": "New scientific and dossier files pass strict diff checking. The applied platform diff also passes. Two preserved historical row-31 Python inputs have extra blank lines at EOF, and the literal patch contains its required blank context lines."
+  },
+  "inner_release_receipt_sha256": "98f705723178fdd278fa82d345346d6a4222f8c92b9dfbc01e57b3616097167e",
+  "scope": "Three local Partial assessments and three full-credit filing holds. No upstream write."
+}

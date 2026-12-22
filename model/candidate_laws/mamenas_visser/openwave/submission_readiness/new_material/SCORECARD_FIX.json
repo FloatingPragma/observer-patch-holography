@@ -1,0 +1,56 @@
+{
+  "scope": "Proposed author-publication metadata correction, not an OpenWave award or new frozen package. Requires successor manifest and affected exact-version audit.",
+  "base_commit": "18c43b8349d428b1fbf92f04b80a3526fb55060b",
+  "base_packet_manifest_sha256": "b1b832d7ff603f5abeaff8a267f31463700bbd2ca563bc34870d58b63a502a35",
+  "patch_sha256": "69788e58b13199cc507101fe1cd928a89ed1738f1b5892af5e00e1b3b12f2e3e",
+  "changed_paths": [
+    "model/candidate_laws/mamenas_visser/SCORECARD.md",
+    "model/candidate_laws/mamenas_visser/scorecard.json",
+    "model/evaluation/test_evaluation.py"
+  ],
+  "all_criterion_records_unchanged": true,
+  "evaluation_receipt_unchanged": true,
+  "scientific_sources_unchanged": true,
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.02879337500780821,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.2858426669845358,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/evaluation/test_evaluation.py"
+      ],
+      "exit_code": 0,
+      "seconds": 5.229176291992189,
+      "stdout": "...............................................                          [100%]\n47 passed in 5.04s\n",
+      "stderr": ""
+    }
+  ],
+  "sealed_packet_modified": false
+}

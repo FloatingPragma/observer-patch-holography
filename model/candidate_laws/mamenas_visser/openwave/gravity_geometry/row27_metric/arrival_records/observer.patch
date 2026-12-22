@@ -1,0 +1,109 @@
+--- propagation.cpp
++++ observed.cpp
+@@ -13,6 +13,8 @@
+ #include <thread>
+ #include <vector>
+ 
++#include "observer.hpp"
++
+ using Vector = std::array<double, 6>;
+ struct Contact {
+   int32_t a, b, kind;
+@@ -110,6 +112,7 @@
+   uint64_t seed;
+ };
+ struct Records {
++  Readout observed;
+   uint16_t source_pair = 65535, precursor_minus = 65535;
+   std::array<std::vector<uint16_t>, 8> cells;
+ };
+@@ -129,7 +132,19 @@
+     sector[m.incumbent] = 1;
+     touched[m.incumbent] = 1;
+   }
++  if (m.shots != 1 || j.env != 5 || j.age != 0)
++    throw std::runtime_error("unexpected prepared experiment");
++  if (observation.changed_port >= 0) {
++    sector[observation.changed_port] ^= 1;
++    touched[observation.changed_port] = 1;
++  }
+   Records rec;
++  rec.observed.start(j.horizon, m.count, number < 8);
++  std::vector<uint8_t> reachable(nport, 0);
++  reachable[12 * observation.sender] = 1;
++  Random booked{j.seed + 0xd1342543de82ef95ULL * (number + 1) +
++                0xd1b54a32d192ed03ULL};
++  int local_clock = 0;
+   int channels = m.shots == 1 ? 8 : 4;
+   for (int k = 0; k < channels; ++k)
+     rec.cells[k].assign(m.cells, k == 2 || k == 3 ? 0 : j.horizon + 1);
+@@ -176,13 +191,18 @@
+     for (const int idx : m.order[n % 2]) {
+       const auto &contact = m.edges[idx];
+       int a = contact.a, b = contact.b;
++      const double choice = booked.unit();
++      if (a / 12 == observation.receiver || b / 12 == observation.receiver)
++        ++local_clock;
+       if (!(touched[a] || touched[b]))
+         continue;
+       double prob =
+           sector[a] != sector[b] ? .5 : minus_prob(v[a], v[b], complex);
+-      int count = m.shots == 8 ? rng.eight(prob) : (rng.unit() < prob);
++      int count = m.shots == 8 ? rng.eight(prob) : (choice < prob);
+       if (!count)
+         continue;
++      rec.observed.mark(a, b, observation.receiver, local_clock, t - 1, idx,
++                        m.cells, m.count, reachable);
+       if (t > 0) {
+         int ca = a / 12, cb = b / 12;
+         if (ca == cb) {
+@@ -203,7 +223,7 @@
+           rec.cells[1][cb] = std::min<uint16_t>(rec.cells[1][cb], t);
+         }
+       }
+-      if (j.mode != 3) {
++      if (j.mode != 3 && !observation.identity) {
+         rotate(v[a], m.turn[contact.kind][m.shots == 1 ? 8 : count][sector[a]],
+                complex);
+         rotate(v[b], m.turn[contact.kind][m.shots == 1 ? 8 : count][sector[b]],
+@@ -222,8 +242,11 @@
+         if (prob <= 4e-13)
+           prob = 0;
+         for (int k = 4; k < 6; ++k)
+-          if (photometer.unit() < prob)
++          if (photometer.unit() < prob) {
++            if (c == observation.receiver)
++              rec.observed.polar(t - 1, k - 4);
+             rec.cells[k][c] = std::min<uint16_t>(rec.cells[k][c], t);
++          }
+       }
+     }
+   }
+@@ -234,6 +257,8 @@
+     std::cerr << "board jobs output_dir threads\n";
+     return 2;
+   }
++  observation = {setting("MV_WATCH_SENDER"), setting("MV_WATCH_RECEIVER"),
++                 setting("MV_WATCH_PORT"), bool(setting("MV_WATCH_IDENTITY"))};
+   Input m;
+   load(m, argv[1]);
+   if (argc >= 7) {
+@@ -275,7 +300,17 @@
+       for (const auto &a : r.cells)
+         f.write(reinterpret_cast<const char *>(a.data()), a.size() * 2);
+     }
+-    if (!f)
++    std::ofstream watches(std::string(argv[3]) + "/" + j.tag + ".watch", std::ios::binary);
++    std::ofstream signs(std::string(argv[3]) + "/" + j.tag + ".signs", std::ios::binary);
++    for (const auto &r : data) {
++      const auto &w = r.observed;
++      watches.write(reinterpret_cast<const char *>(&w.first), 2);
++      watches.write(reinterpret_cast<const char *>(&w.connected), 2);
++      watches.write(reinterpret_cast<const char *>(w.local.data()), w.local.size());
++      if (!w.shared.empty())
++        signs.write(reinterpret_cast<const char *>(w.shared.data()), w.shared.size());
++    }
++    if (!f || !watches || !signs)
+       throw std::runtime_error("cannot save receipts");
+     std::cout << j.tag << " " << j.reps << "\n" << std::flush;
+   }

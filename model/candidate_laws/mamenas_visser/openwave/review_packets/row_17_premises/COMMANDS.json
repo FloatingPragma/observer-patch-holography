@@ -1,0 +1,39 @@
+{
+  "headline": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_17.daughter_spectroscopy.measure",
+      "--check"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+    ]
+  ],
+  "mutations": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_17.daughter_spectroscopy.measure",
+      "--check",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/review/audit_check.py"
+    ]
+  ]
+}

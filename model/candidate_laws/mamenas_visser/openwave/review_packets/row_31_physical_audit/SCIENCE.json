@@ -1,0 +1,305 @@
+{
+  "row": "OW-31",
+  "reviewer": "Codex nuclear reviewer, independent of both orbital acquisitions",
+  "scope": "Local Partial; full orbital-quantization filing HOLD",
+  "version_binding_sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/results.json": "d827df86c6b5a3e134d89db5237ae9c1d4e2da8df11d28f21aff02880a64318a",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW31.json": "b1f70fd39a44b9db9b2fee6c86b64cd7e3040127502e70b40bc2309e2e42952c",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/review/audit_check.py": "87b4c8f6290141b50a0e0da7d47e10926fb617564a934fc077a85b8e1adf4b29",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/source_check.py": "bc292b3b3adf601b1f55047b797e8bc732bd6c03aed7cbda3714ae3d51747fe5"
+  },
+  "independence": "Directly read the three pinned federation NPZ archives, using the first intact cell for canonical 12-port labels. The review program imports NumPy and SciPy and uses both deposited count receipts. It imports no acquisition or headline module.",
+  "independent_checks": [
+    "Derived the 12-element proper-rotation twirl on all nine complex matrix units. Both measured signs and the two sector outcomes give a scalar identity or transported identity on arbitrary payload amplitudes. A shared orientation key gives tracial single-site marginals to an unkeyed calibration observer. Separate orientation keys on the calibration copies preserve statistical independence. The pure key-conditioned blank gives zero self-minus readiness. The tracked frame, shutters, holes, matched approvals and single completed-motion clock are supplied.",
+    "Accumulated the actual finite Green tag probability at every offer through 131072 on 3840 ports. Both protocols and every site agree with this direct calculation. The finite mixed-source estimate independently gives s=sqrt(2)h in the ideal bank and gives the posted setting stored at each finite station.",
+    "Reconstructed the complete stopped-site matrices, mobile impulses, all finite pole radii and phases, and the late read of the independently calibrated longest-lived mode against the uniform source. On 80 and 320 cells one attractive mode clears its own isolated width in both posted finite settings. The long original-denominator X/Y banks independently resolve this statement. At 20 cells the mean-transfer prediction barely clears its width; both actual posted spectra lie below their widths. The first station’s late counts exclude clearance. The second station’s count-only interval straddles equality.",
+    "The mean 80-cell resolved attraction is about 5.37% away from a quarter of the deeper unresolved attraction. The comparisons at the two finite stations differ by about 5.11% and 4.98%. A further ninth-strength resolved mode is absent. The broad deepest pole cannot serve as a measured narrow ground member of a three-line family.",
+    "Replayed every six-move transposition on the actual addresses. Both unitarily transported rails form complete cycles. Direct diagonalization and the full circuit establish the same source-minus-uniform eigenphase for every winding. The parked clocks, one-step frequencies, three circuit waits, two standing-fringe address quadratures, actual stopping records, conditional activation counts, and pointer-change spectra agree. The smallest held discrepancy from the quarter or ninth is over 91 simultaneous half-widths on these boards. A localized, replenished single-path activation count cannot phase-correct an arbitrary spatial superposition without recording every contributing time/address history.",
+    "The changed coherent pointer at the offered comparison produces one below-reference finite level on each federation and none on the single cell. This is a different physical instrument. The source receipt’s finite full spectrum, rather than an intensity plot, determines the count."
+  ],
+  "physical_target": {
+    "source": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable5.htm",
+    "source_cm_inverse": {
+      "limit": 109678.7717,
+      "2s": 82258.9544,
+      "3s": 97492.2217
+    },
+    "relative_binding_from_reported_levels": [
+      0.25000113399337054,
+      0.11111129173960291
+    ]
+  },
+  "unresolved_premises": [
+    "A material electron/nucleus identification, a calibrated physical energy and continuum, and a common central interaction and kinetic propagation yielding a resolved three-level hydrogen-like family remain open.",
+    "Completed-motion cycles condition on successful moves in a supplied orientation and scheduling protocol. The underlying public appointment count fluctuates. The finite uniform field comparison and a conditional pole measurement do not identify an ordinary atomic clock."
+  ],
+  "execution": {
+    "independent_check": "OPENBLAS_NUM_THREADS=1 python -B model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/review/audit_check.py .",
+    "independent_exit": 0,
+    "hostile_flag": "--uniform-source",
+    "hostile_exit": 1,
+    "hostile_result": "The measured late travelling mode rejects uniform-source replacement.",
+    "author_replays": "The sign-resolved byte replay, its two pytest checks and the separate 31 booking reconstruction passed. The changed parked-source and three-bank acquisitions both failed their corresponding gates."
+  },
+  "observations": {
+    "twirl": {
+      "global_orientation_group": 12,
+      "encoded_tracial_primitive_move_chance": 0.05555555555555555,
+      "pure_blank_key_conditioned_ready_chance": 0
+    },
+    "boards": {
+      "1": {
+        "stopped": {
+          "mean": {
+            "resolved_count": 0,
+            "deepest": 0.0014103684882024597,
+            "deepest_width": 1.6961138471033261,
+            "longest_detuning": 0.002351311145373583,
+            "longest_width": 5.456014491695497e-06,
+            "quarter_relative_error_of_nearest_resolved": null
+          },
+          "312657": {
+            "resolved_count": 0,
+            "deepest": 0.0014104340852076694,
+            "deepest_width": 1.6961138463298444,
+            "longest_detuning": 0.0023513525683437272,
+            "longest_width": 5.456423784641119e-06,
+            "quarter_relative_error_of_nearest_resolved": null,
+            "held_measured_detuning_interval": [
+              0.0023512363850635917,
+              0.002351456479837465
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              -0.0023569696904654925,
+              -0.0023566394714208067
+            ]
+          },
+          "312671": {
+            "resolved_count": 0,
+            "deepest": 0.0014104933359008962,
+            "deepest_width": 1.696113847140097,
+            "longest_detuning": 0.0023514443913863273,
+            "longest_width": 5.455995035485949e-06,
+            "quarter_relative_error_of_nearest_resolved": null,
+            "held_measured_detuning_interval": [
+              0.0023513408352542407,
+              0.002351560930090752
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              -0.0023570763627049703,
+              -0.002356746143535007
+            ]
+          }
+        },
+        "completed": {
+          "311510": {
+            "common_signed_offset": 0.0023513237828290284,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              40090.13648769456,
+              53453.45644624466
+            ],
+            "selected_pointer_control_below_uniform": 0
+          },
+          "311509": {
+            "common_signed_offset": 0.002351299567425094,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              40089.66751620352,
+              53452.83645938542
+            ],
+            "selected_pointer_control_below_uniform": 0
+          }
+        }
+      },
+      "20": {
+        "stopped": {
+          "mean": {
+            "resolved_count": 1,
+            "deepest": -8.83147996805049e-05,
+            "deepest_width": 0.05079352154584285,
+            "longest_detuning": -1.432960206900532e-06,
+            "longest_width": 1.396512851818385e-06,
+            "quarter_relative_error_of_nearest_resolved": 0.9350976184247927
+          },
+          "312657": {
+            "resolved_count": 0,
+            "deepest": -8.82457163357297e-05,
+            "deepest_width": 0.05079352005215561,
+            "longest_detuning": -1.3352720749006813e-06,
+            "longest_width": 1.3983177839908084e-06,
+            "quarter_relative_error_of_nearest_resolved": null,
+            "held_measured_detuning_interval": [
+              -1.3416675719085206e-06,
+              -1.3278817797691054e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              -7.390039718174416e-08,
+              -5.320196934907077e-08
+            ]
+          },
+          "312671": {
+            "resolved_count": 0,
+            "deepest": -8.82580923077061e-05,
+            "deepest_width": 0.05079352172885739,
+            "longest_detuning": -1.3943626050150724e-06,
+            "longest_width": 1.3961879208377385e-06,
+            "quarter_relative_error_of_nearest_resolved": null,
+            "held_measured_detuning_interval": [
+              -1.4021016220089316e-06,
+              -1.3883158896470921e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              -1.135505149128812e-08,
+              9.34325681913365e-09
+            ]
+          }
+        },
+        "completed": {
+          "311510": {
+            "common_signed_offset": -1.1927229424657775e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              91.96793888355593,
+              122.62591567876947
+            ],
+            "selected_pointer_control_below_uniform": 1
+          },
+          "311509": {
+            "common_signed_offset": -1.2502175866332767e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              96.23358477457717,
+              128.67271677181213
+            ],
+            "selected_pointer_control_below_uniform": 1
+          }
+        }
+      },
+      "80": {
+        "stopped": {
+          "mean": {
+            "resolved_count": 1,
+            "deepest": -3.689564518353399e-05,
+            "deepest_width": 0.009653414953604984,
+            "longest_detuning": -8.728911268562076e-06,
+            "longest_width": 7.341270385131642e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.05366487289858622
+          },
+          "312657": {
+            "resolved_count": 1,
+            "deepest": -3.689543603749041e-05,
+            "deepest_width": 0.009653415928493366,
+            "longest_detuning": -8.75216246600842e-06,
+            "longest_width": 7.325042694031227e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.051138741700721864,
+            "held_measured_detuning_interval": [
+              -8.758734721509698e-06,
+              -8.744967755889427e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              8.009018430492129e-06,
+              8.029679205245271e-06
+            ]
+          },
+          "312671": {
+            "resolved_count": 1,
+            "deepest": -3.694969421259376e-05,
+            "deepest_width": 0.009653416021680373,
+            "longest_detuning": -8.777022313963137e-06,
+            "longest_width": 7.332446927799156e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.04984087137894428,
+            "held_measured_detuning_interval": [
+              -8.784190254140137e-06,
+              -8.770423266889664e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              8.033708283835305e-06,
+              8.054369101873293e-06
+            ]
+          }
+        },
+        "completed": {
+          "311510": {
+            "common_signed_offset": -8.615707262574168e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              1509.9950592564678,
+              2013.5418527764748
+            ],
+            "selected_pointer_control_below_uniform": 1
+          },
+          "311509": {
+            "common_signed_offset": -8.583284937089611e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              1504.2733421123303,
+              2005.770367515101
+            ],
+            "selected_pointer_control_below_uniform": 1
+          }
+        }
+      },
+      "320": {
+        "stopped": {
+          "mean": {
+            "resolved_count": 1,
+            "deepest": -1.2447535238036466e-05,
+            "deepest_width": 0.002410398257574252,
+            "longest_detuning": -4.803718104103092e-06,
+            "longest_width": 2.2936673537480423e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.5436688508176832
+          },
+          "312657": {
+            "resolved_count": 1,
+            "deepest": -1.2525239662675522e-05,
+            "deepest_width": 0.0024103973514289397,
+            "longest_detuning": -4.9796831032461225e-06,
+            "longest_width": 2.3089727608814715e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.5902875273789085,
+            "held_measured_detuning_interval": [
+              -4.9865593328486e-06,
+              -4.972806517063272e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              4.73849199458265e-06,
+              4.759124469577679e-06
+            ]
+          },
+          "312671": {
+            "resolved_count": 1,
+            "deepest": -1.2559014828200042e-05,
+            "deepest_width": 0.0024103955141857856,
+            "longest_detuning": -4.743156170839558e-06,
+            "longest_width": 2.3304058877972055e-07,
+            "quarter_relative_error_of_nearest_resolved": 0.5106777834800429,
+            "held_measured_detuning_interval": [
+              -4.749108057244154e-06,
+              -4.735355179837203e-06
+            ],
+            "held_measured_attraction_minus_width_interval": [
+              4.498857861453854e-06,
+              4.519490459591893e-06
+            ]
+          }
+        },
+        "completed": {
+          "311510": {
+            "common_signed_offset": -4.79311903024188e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              1676.886210815718,
+              2235.9823844178204
+            ],
+            "selected_pointer_control_below_uniform": 1
+          },
+          "311509": {
+            "common_signed_offset": -4.494577666497634e-06,
+            "separation_from_quarter_ninth_in_simultaneous_halfwidths": [
+              1572.5110016051888,
+              2096.6641942534056
+            ],
+            "selected_pointer_control_below_uniform": 1
+          }
+        }
+      }
+    }
+  },
+  "verified_finding": {
+    "claim": "At zero booking the six-level unitary is the identity. The full native channel still dephases the different sector words of a coherent crossed-sign output.",
+    "recheck": "The revised proof states the sector dephasing. In the full four-Kraus instrument, each subsequent observed sector disposition selects exactly one scalar identity or exchanged register on every one of nine input columns. The independent negative coherence check, the revised producer native-source test and all directed transfer calculations pass."
+  }
+}

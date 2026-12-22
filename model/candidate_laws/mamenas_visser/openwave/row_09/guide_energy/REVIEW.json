@@ -1,0 +1,86 @@
+{
+  "schema": "oph.mv.scoped_guide_energy_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T17:16:54.863017+07:00",
+  "source_hashes": {
+    "DESIGN.md": "dd673044e2b89e39fd3f11b79af29c2b76046352db9ffd31c7850ba943da0d32",
+    "README.md": "056f3a1fd364f377d2ce20d479a411f0c8f92b245d13f4b679ceb4ee91f2ce67",
+    "__main__.py": "06617cdc117bd6b1e831d51467b645ebe1bde6ec0ee09788d338b0d86a326098",
+    "__init__.py": "27c6120996bb271862da792caaec436fb44d9a99ec40add368f1993c3ebc4922",
+    "GuideEnergy.lean": "be11e66c31295610e9742886b63324e1b59cfcd0ced3e4514d75a95ade4f013b",
+    "test_guide_energy.py": "a09f9fef1eb0f829fbf863ceec35a73bed3c32e87ca0de3cb4633b28d4efc24e",
+    "results.json": "d72e7aa3e837d6eb6bc9fe3d6273c4a035aee455616aeff639cb446b1fd64e63"
+  },
+  "source_digest_line_manifest_sha256": "bb8a55c9983d7e8ac83cb97815297280e0e5bf622929bfbad01b8a01cba2d23d",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/DESIGN.md": "dd673044e2b89e39fd3f11b79af29c2b76046352db9ffd31c7850ba943da0d32",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/__main__.py": "06617cdc117bd6b1e831d51467b645ebe1bde6ec0ee09788d338b0d86a326098",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/__main__.py": "a6a80fb7a2875028432de42f2bd8d50da1a644bfcca75f1ad022a1151510c864",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/emission_flight/source.py": "06d80763bbc78ea8326ac70f41a0dcf5ee57698307b48beac63a596b23e514bf",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/routing.py": "22761f88c248698cd1ee38d9bec8ec929067cf5b833262c77bc3cd536ca9a3ed",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9"
+  },
+  "review_markdown_sha256": "d99aa8cef264a9be3290d1a575f8b069f1d4e5b3ef20831a6b52011c8c87fc18",
+  "actual_independence": "Reviewer discussed energy-clock interfaces and conceptual scope; separate author produced this construction. Independent native/Fourier/port-array reconstruction imported route compiler but not evolve/flight_coin/system/candidate. Raw bank checks used no producer imports.",
+  "scoped_component_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "full_row_G6_clearance": false,
+  "submittable": false,
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.guide_energy --check",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy",
+      "exit_code": 0,
+      "result": "2 passed in 2.56s"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/guide_energy/GuideEnergy.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "native_source_port_map_and_spectral_max_residual": 6.538510829458064e-15,
+    "complete_banks": 36,
+    "all_original_counts_and_four_source_paths_retained": true,
+    "max_conditional_mean_archive_rounding_residual": 2.8605333435294256e-08,
+    "max_probability_total_rounding_residual": 1.9999779610202495e-11,
+    "internal_change_operator_norm_equals_gamma": true,
+    "complete_generator_spectral_range": [
+      -1.38071924152744,
+      4.02202935962097
+    ]
+  },
+  "claim_verdicts": [
+    {
+      "claim": "Full admitted native routing equals the stated Fourier period",
+      "verdict": "PASS",
+      "scope": "Normalized admitted code with declared wire completion and both divider filters."
+    },
+    {
+      "claim": "Complete spectral generator distribution is conserved",
+      "verdict": "PASS",
+      "scope": "The stated logarithm branch on N8/16/32, not a physical-energy identification."
+    },
+    {
+      "claim": "Internal-dial drift alone proves net physical apparatus work",
+      "verdict": "REJECTED",
+      "scope": "The complete generator can include propagation/mixing contributions omitted by Q."
+    },
+    {
+      "claim": "Spectral conservation proves zero physical work or an intrinsic mass",
+      "verdict": "NOT_CLAIMED",
+      "scope": "Same-source physical-time/energy and source/guide attachment remain premises."
+    }
+  ],
+  "resolved_findings": [],
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": [],
+  "wire_member_scope": "Payload retains comparison outputs with tag retries; ordinary product service is on separate tracial witnesses. Native standing coin acts on moving code. Individual wire tapes are analytically marginalized, not newly acquired."
+}

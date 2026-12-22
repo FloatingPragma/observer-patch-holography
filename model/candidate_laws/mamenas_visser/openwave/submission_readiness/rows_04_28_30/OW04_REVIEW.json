@@ -1,0 +1,65 @@
+{
+  "reviewer": "Codex /root/ow04_fresh_readiness",
+  "date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "scope": "Independent focused readiness reassessment, not outgoing full-G6 release clearance.",
+  "rer_head_observed": "2e7c327a5010d59e459f403bac60438c32e874d4",
+  "upstream_head": "6112a1137702854cfc87213d30f25e3d95df664d",
+  "candidate": "mamenas_visser",
+  "row": "OW-04",
+  "scientific_verdict": "PASS_DECLARED_FINITE_PERSISTENCE",
+  "filing_verdict": "HOLD",
+  "A6": "OPEN",
+  "C7": "OPEN",
+  "D6": "OPEN",
+  "D3_G1": "HISTORICAL_TIMING_UNDISCHARGED",
+  "new_predecessor": "Two complete pair-count leakage effects plus terminal optical readout",
+  "new_theorem_consequence": "All finite services preserve exactly one mark, with spectator extension and finite-error amplitude accumulation bound.",
+  "strongest_remaining_objection": "Mixed-pair number constraint is not independently fixed by the located pre-pilot source; calibrated/symmetric alternatives can double marks.",
+  "reasonable_extra_effort": "Conditional; no assured packaging-only route. Missing historical source is unavailable. New independent source constraint or robust consequence on unresolved domain requires scientific work.",
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/row_04/source_history/check.py",
+      "exit_code": 0,
+      "observed": "7 historical Git blobs;180 oriented cases; native1,2/3 versus37/48,35/48; catalogue smooth alternatives pass, linear alternatives fail."
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_04.number_closure.measure",
+      "exit_code": 0,
+      "observed": "120pairsettings;60cellrotations; nativeleakage0; reversibleconversions5/18,9/18; existingrecords compared without write."
+    },
+    {
+      "command": "python3 -I -B model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/headline.py",
+      "exit_code": 0,
+      "observed": "A5conversion/countreconstruction;735two-readersinglesin749starts."
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_04/number_closure model/candidate_laws/mamenas_visser/openwave/row_04/independent_release model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness",
+      "exit_code": 0,
+      "observed": "10passedin0.95s; number_closuredirectory contains no tests."
+    }
+  ],
+  "inputs_sha256": {
+    "AGENTS.md": "630b82a3b3e42717caa8e4b2013813bcfe7c5b37e4d260ab95b96b18438dea73",
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "6c96e875ef13395e0f86eaa1a9bec81df898d20449162a3cace557fc8b667ed8",
+    "model/candidate_laws/mamenas_visser/AGENTS.md": "afa6fd036cb596df799ca6b0b7304c6958ffe1e2ddba3665665581bedcc94224",
+    "model/candidate_laws/mamenas_visser/openwave/AGENTS.md": "53972bb83b7d6a9c6d32ee55919429d4adb3f1ebe397234d6c17e381f4dbca90",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/README.md": "c1301653d61c3e86babcf0510ecbaf10da28f08bf8c5724c07d6cbab539e788d",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/README.md": "54d494d2d56aa103e5bf70bc9790fd36e28469499a9cef51e109f5f53adadcb0",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/check.py": "f13fdfafa2224acecb43b753b359eee88eff02e5c00b3def258e7c4c9a4a3fd7",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/sources.json": "a46601de18708a6d10b0ee0bafda9796e2bec9c79fbf138306c856679f80094b",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/README.md": "f2997883d7e9d44ab1b5b2c2e6c31cce4fe289bfb9082a5f2d5b7ed638534a26",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/DESIGN.md": "674e9caed3a12805a4c4489b95582b6a977b8e69924f267272b11e2b7126012f",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/measure.py": "27c5acdc010d035a65f2a6940f8ee3feac84c4d7102af3faeed692b3b35183a3",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/headline.py": "32e4c9be64d7c9d4201c127cbe45825e74e90c0632b6f2930a5d4b2ce442a8f8",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/records.json": "20bdc8a4f907d2e64a9deda1ea1da8cfb5cc59309d7b281f9b95af03a10a0baa",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure/NumberClosure.lean": "4cd1bc0cec08325d0c9bf792cfe35b91fa141f1d968392601067a359ea0d0704",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness/README.md": "57a1570dd6c2a24d955836c1fbb4fb4d7e259a035790ba1c718c2733c3d61420",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/orbital_line/README.md": "7c11449aa837e4287053d6210e8dd3f6c34a73423b300a5ef86bb012cf987c6e",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_04_hostile_audit/REVIEW.md": "2022fbb416c431556beb238cea8beab751861fb0c7d943d1b41a14f608972986"
+  },
+  "review_markdown_sha256": "429905e7533aac3697bc36168d2371f14f59f6fb7b910bf6761918d9b5685f12",
+  "external_actions": [],
+  "shared_edits": [],
+  "independence": "Did not author checked studies; reruns reuse named author implementations. No separate fresh independent quantum implementation, full outgoing diff audit, complete Lean rebuild, source-history online requery or all-candidate E5 suite is claimed."
+}

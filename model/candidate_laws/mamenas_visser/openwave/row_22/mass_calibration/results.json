@@ -1,0 +1,742 @@
+{
+  "10m_archive_invariance": {
+    "branch_phase_offsets_radians": [
+      0.217,
+      -0.431
+    ],
+    "distinct_booked_settings": 315,
+    "max_superoperator_entry_difference": 2.279701575033225e-16,
+    "recorded_owner_booking_masks": 132000,
+    "tested_sector_conditioned_branch_maps": 630
+  },
+  "nucleon_anchors": {
+    "comparisons": {
+      "sum_endpoint_angles": [
+        {
+          "lab": 1,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.127631826047567e-07,
+          "neutron_anchored_held_proton_MeV": [
+            807.954195469449,
+            805.5549151596467,
+            810.2236907374669
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.3723938051250946e-07,
+          "proton_anchored_held_neutron_MeV": [
+            1091.111373074314,
+            1088.0550910544455,
+            1094.3611602507722
+          ],
+          "ratio_interval": [
+            1.1628944155603775,
+            1.1596370640369773,
+            1.1663580027362812
+          ]
+        },
+        {
+          "lab": 2,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.1276086113330673e-07,
+          "neutron_anchored_held_proton_MeV": [
+            807.949651356319,
+            805.550379027042,
+            810.2191589325787
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.3724127723205674e-07,
+          "proton_anchored_held_neutron_MeV": [
+            1091.1175097605649,
+            1088.0611768811332,
+            1094.3673227050017
+          ],
+          "ratio_interval": [
+            1.1629009559726096,
+            1.1596435502436504,
+            1.1663645706117396
+          ]
+        }
+      ],
+      "sum_endpoint_angles_no_commutator": [
+        {
+          "lab": 1,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.210007085330187e-07,
+          "neutron_anchored_held_proton_MeV": [
+            824.0785590622181,
+            821.4060431665935,
+            826.5886861754616
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.3064077370568755e-07,
+          "proton_anchored_held_neutron_MeV": [
+            1069.7621020537495,
+            1066.5135228002518,
+            1073.242665955196
+          ],
+          "ratio_interval": [
+            1.1401405989851296,
+            1.1366782992001376,
+            1.143850145438292
+          ]
+        },
+        {
+          "lab": 2,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.210312209995796e-07,
+          "neutron_anchored_held_proton_MeV": [
+            824.1382850174655,
+            821.4656580465114,
+            826.6485381167486
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.306168119065426e-07,
+          "proton_anchored_held_neutron_MeV": [
+            1069.684575545645,
+            1066.4363038833785,
+            1073.1647792754216
+          ],
+          "ratio_interval": [
+            1.1400579720915263,
+            1.136596000133861,
+            1.1437671346777125
+          ]
+        }
+      ],
+      "sum_phi": [
+        {
+          "lab": 1,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.5602214949226505e-07,
+          "neutron_anchored_held_proton_MeV": [
+            892.630506878512,
+            891.1923333402216,
+            894.0709865496393
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.052483309308226e-07,
+          "proton_anchored_held_neutron_MeV": [
+            987.6068595085623,
+            986.0156798085275,
+            989.2006232769912
+          ],
+          "ratio_interval": [
+            1.0525804514855952,
+            1.0508845897862438,
+            1.0542790672564184
+          ]
+        },
+        {
+          "lab": 2,
+          "neutron_anchor_propagated_standard_uncertainty_MeV": 4.56027245074736e-07,
+          "neutron_anchored_held_proton_MeV": [
+            892.6404811141252,
+            891.2022501220833,
+            894.0810183993025
+          ],
+          "proton_anchor_propagated_standard_uncertainty_MeV": 3.0524492013012777e-07,
+          "proton_anchored_held_neutron_MeV": [
+            987.595824132374,
+            986.004616425163,
+            989.189616026059
+          ],
+          "ratio_interval": [
+            1.0525686901038889,
+            1.0508727985547992,
+            1.0542673358502983
+          ]
+        }
+      ]
+    },
+    "physical_ratio": 1.0013784194633624,
+    "reference": {
+      "neutron_comparison_with_standard_uncertainty": [
+        939.56542194,
+        4.8e-07
+      ],
+      "neutron_minus_proton_with_standard_uncertainty": [
+        1.29333251,
+        3.8e-07
+      ],
+      "proton_anchor_with_standard_uncertainty": [
+        938.27208943,
+        2.9e-07
+      ],
+      "source": "https://physics.nist.gov/cuu/pdf/all.pdf"
+    }
+  },
+  "quark_work_meter": {
+    "labs": [
+      {
+        "clock_seed": 31,
+        "contact_control_line": 21,
+        "grid_lines": [
+          [
+            6,
+            11,
+            14,
+            4,
+            9,
+            12
+          ],
+          [
+            10,
+            15,
+            18,
+            8,
+            13,
+            16
+          ],
+          [
+            15,
+            20,
+            23,
+            13,
+            18,
+            21
+          ],
+          [
+            7,
+            12,
+            15,
+            5,
+            10,
+            13
+          ],
+          [
+            9,
+            14,
+            17,
+            7,
+            12,
+            15
+          ],
+          [
+            13,
+            18,
+            21,
+            11,
+            16,
+            19
+          ]
+        ],
+        "native_maximum_discharge_upper": 0.0004182044028688519,
+        "offset_examples": [
+          {
+            "assumed_probe_A_in_meter_spacings": 2,
+            "conjugate": [
+              4,
+              9,
+              12,
+              2,
+              7,
+              10
+            ],
+            "probe": [
+              2,
+              6,
+              11,
+              3,
+              5,
+              9
+            ],
+            "probe_C_over_A": 5.5
+          },
+          {
+            "assumed_probe_A_in_meter_spacings": 3,
+            "conjugate": [
+              3,
+              8,
+              11,
+              1,
+              6,
+              9
+            ],
+            "probe": [
+              3,
+              7,
+              12,
+              4,
+              6,
+              10
+            ],
+            "probe_C_over_A": 4.0
+          }
+        ],
+        "opposite_offset_control_line": 18,
+        "splits": [
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "ED"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FF"
+          }
+        ]
+      },
+      {
+        "clock_seed": 2026112301,
+        "contact_control_line": 21,
+        "grid_lines": [
+          [
+            6,
+            11,
+            14,
+            4,
+            9,
+            12
+          ],
+          [
+            10,
+            15,
+            18,
+            8,
+            13,
+            16
+          ],
+          [
+            15,
+            20,
+            23,
+            13,
+            18,
+            21
+          ],
+          [
+            7,
+            12,
+            15,
+            5,
+            10,
+            13
+          ],
+          [
+            9,
+            14,
+            17,
+            7,
+            12,
+            15
+          ],
+          [
+            13,
+            18,
+            21,
+            11,
+            16,
+            19
+          ]
+        ],
+        "native_maximum_discharge_upper": 0.0004182044028688519,
+        "offset_examples": [
+          {
+            "assumed_probe_A_in_meter_spacings": 2,
+            "conjugate": [
+              4,
+              9,
+              12,
+              2,
+              7,
+              10
+            ],
+            "probe": [
+              2,
+              6,
+              11,
+              3,
+              5,
+              9
+            ],
+            "probe_C_over_A": 5.5
+          },
+          {
+            "assumed_probe_A_in_meter_spacings": 3,
+            "conjugate": [
+              3,
+              8,
+              11,
+              1,
+              6,
+              9
+            ],
+            "probe": [
+              3,
+              7,
+              12,
+              4,
+              6,
+              10
+            ],
+            "probe_C_over_A": 4.0
+          }
+        ],
+        "opposite_offset_control_line": 18,
+        "splits": [
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "AF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "BF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "CF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "DF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "ED"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "EF"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FA"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FB"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FC"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FD"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FE"
+          },
+          {
+            "held_count": 25,
+            "max_grid_residual": 0,
+            "row_column_anchor": "FF"
+          }
+        ]
+      }
+    ],
+    "offset_kernel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "rank": 11
+  },
+  "source_sha256": {
+    "nucleon_lab": "8e030abb34d5f56f49c4069344a1c6384179a8bc339c24409c1ad90d0364d051",
+    "quark_lab": "5a3d0faeb4c90800e1dbec7410baea0c19df6160a5d1fe03894d8af9d7698a66",
+    "slice_level_202": "4153e1d22a4ede380e0523365f072416b0df22613740b0d698d860548b3ad5e1"
+  }
+}

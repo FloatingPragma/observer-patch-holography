@@ -1,0 +1,5 @@
+# Mamenas–Visser follow-up on the seven electron criteria
+
+The published M10 column is on Interval Echo. OW-04 is Partial there and its other six electron cells are Untested. This local follow-up assesses the candidate of Piotr Mamenas and Maarten Visser on its own measured sources. Each row package retains its earlier frozen dossier, appends new observations, and carries a version-specific independent decision. [Official cells](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10) · [Nomination, source and credit](../electron_submission/PIN.md)
+
+An observable conclusion is credited when the recorded antecedent and finite implication apply to the same preparation and domain. These exploratory experiments were designed with earlier results known. Earlier receipts, candidate choices, and held terms retain their recorded identities. Filing depends on every clause and the complete published-candidate and prospective requirements in the submission guidelines. [Guidelines](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md) · [Previous independent assessment](../electron_submission/REVIEW.md)

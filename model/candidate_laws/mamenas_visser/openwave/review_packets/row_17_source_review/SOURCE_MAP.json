@@ -1,0 +1,478 @@
+{
+  "law_pin": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "ordinary_law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "official_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "public_submission_commit": null,
+  "source_archive_sha256": "4f41339ab35216008d3d525f61bf3585f23a41f6320169e251ac836cfeb8b975",
+  "prior_archive_sha256": "b2e36b7afdd719d1b6c545f7008a61ff88cc482b525440929733af0606108493",
+  "source_files": {
+    "LICENSE": {
+      "sha256": "4a6f033cdc9d89c7b5b1a04f69dd4cfd118360954591186f5da08f2359cf89fe",
+      "origin": "pinned Git bytes"
+    },
+    "Lean/Geometry/InternalClockRestFrequency.lean": {
+      "sha256": "360bc5881d10d6a8974a068ba75248a889069dbed3a3b3900178b42397909ef6",
+      "origin": "pinned Git bytes"
+    },
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": {
+      "sha256": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+      "origin": "pinned Git bytes"
+    },
+    "model/__init__.py": {
+      "sha256": "eff7e4cc748c51d89ef0dd1626dbe42a9bd453a2d6933eb26eb96cbc36113078",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/__init__.py": {
+      "sha256": "bbd25238833740b44970f281287117808a3a54417dd2b98b229d5ffc6d2a7d21",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/contrast_memory_spherical_v1/__init__.py": {
+      "sha256": "f0f559d3cf1a03b45285c75aaf5e7b864ac64599366f60acada0fe71406b8629",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/contrast_memory_spherical_v1/candidate.py": {
+      "sha256": "c1a2579ef2f1aa0f32f164b5f09c872586bfa38df68f9df7d9de3c3b36813628",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/contrast_memory_spherical_v1/law.py": {
+      "sha256": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/interval_echo/__init__.py": {
+      "sha256": "e4d2f7825f7e52c6bae01303edfd7f524db449dba04cb17c1e6249b49218e5f2",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/interval_echo/candidate.py": {
+      "sha256": "ab125475fd254ce3900a3f71643f9081de37fafe626632788c5e3c1bb5e61106",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/SPEC.md": {
+      "sha256": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/__init__.py": {
+      "sha256": "5f2e4a8266ca0fe24cfa831a3913a58a4e0fc36e0afa0545a045b3d6b060859d",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/candidate.py": {
+      "sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/__init__.py": {
+      "sha256": "fd8f15659e714143f398b79b563529c2e26c93bfa9dcc9057c302be6e777e684",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": {
+      "sha256": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/__init__.py": {
+      "sha256": "056fa439b278bc724e8b0ff487c1baf72ec8394f6584de0642b21989c38ad04c",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/__init__.py": {
+      "sha256": "e5f6df3d1fe73cb9dd31d4dd1e9f0dcbba82462762f498f7306fd2ef838d0ac9",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/banks.py": {
+      "sha256": "820ec18fcbbded73d6ccacf129676817666eab9221cc4569824713923f2f8724",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/orbital.py": {
+      "sha256": "1374a3f5b459c951ec1c2065d751fbf3557caba32538f1ffbf5d8b8c1c500740",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/__init__.py": {
+      "sha256": "86814fa1671fae5b197840afcb93a0290378e5ee8c1b09b23c31061bacba68cc",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/balance.py": {
+      "sha256": "75418345d4b57f0e11fad02cbe35115c30f5071019a4e9c31790b3158fec50fb",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/README.md": {
+      "sha256": "b7bd6ce035845d862b87a21ccf35ff0fff71dd189511fb3e66a47241bca3f915",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge_radius/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/DESIGN.md": {
+      "sha256": "31fe848e73041a11bb9ba326d475719ddac020284118206263bfd9a8bcd9dc7f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/ExchangeBounds.lean": {
+      "sha256": "2851f91f3e4b2d3c1f44f3591b83b51164260f3158f4f4cfc982347c994b74d1",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/PROOF.md": {
+      "sha256": "9dc092f3ee1c10029d20077872a0782671134e99991603c2c24fcb2c1f7273df",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/README.md": {
+      "sha256": "64bf33e91a4fe5072fdc4be65a866e7bb07311e8ff7bbaf961f40cd4c2d45151",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json": {
+      "sha256": "6f29e30ee4b08af44846579109a70855143319e90e38d0c592d41f690f2fe402",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/__init__.py": {
+      "sha256": "a84592609b097b5996a4142b2b03c3f111e42cf1f87555fa89f1a7e8e8d21b3a",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/__main__.py": {
+      "sha256": "3decbbf18e977f0ac89c033b076d4866a5af0a085526c896c403b85b0d86ceb0",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/composition.py": {
+      "sha256": "45fa30dfae60734305008339b2b7905755141766d859a6e6a95d1b9057f45704",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py": {
+      "sha256": "09e464eec35c12ad6d2214266bdc6afbda1b8423805b3c9dfe1d2e64c68e637f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/instrument.py": {
+      "sha256": "3e088436709d9ea1af297fdb27dcb6a6766288b3109e4bbd99b4e91617b54fe8",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/rings.py": {
+      "sha256": "4a0038363455e91705ee3846ed0bc345d6213f570510e70f236f333257211e77",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": {
+      "sha256": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+      "origin": "pinned Git bytes"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_09/__init__.py": {
+      "sha256": "acc8a8e5aea7edf1c0f6170adaf46e35e2a012307646ffdd3672e4bbdb5da48f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": {
+      "sha256": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/README.md": {
+      "sha256": "21db219fe5a48c77b5674e506f8183627bfef3af997966d912c9c8735bb426e0",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__init__.py": {
+      "sha256": "3d80cd0a1f85e0a3a1155454d7ac6494a70e899cbfdc186114878f6ae465b0da",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/__init__.py": {
+      "sha256": "e749bdf2c836c4671d3ea6e04babcdc0acaa45ba0f78120f86c8c2a2e1a26941",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/THRESHOLDS.json": {
+      "sha256": "2bed7672ecd475097b00ce79bf5e7c9598621da90890698fc2b6c1b04705f3b5",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/__init__.py": {
+      "sha256": "5502b627f8a9a2609edf3de99716d9b2e9b931bb3d652b3ad9cb426b91997afc",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/Connected.lean": {
+      "sha256": "655c81da3a682c4456d55f52029cc827e64ae8683fbe260d8cf84d7f48d0df0c",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/DESIGN.md": {
+      "sha256": "ddf55ee9b3bda1e819b0b3a5d5f6a09888e53fe1c190003e0fc35f883b8c8b97",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITIONS.json": {
+      "sha256": "5b67f16333b02c3f000cb48daf48799921bacaecb966ec0b69423f13badb1d11",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PARTITION_DESIGN.md": {
+      "sha256": "4f8674e3d5f3cdf7d66d50e893803892ff1d73b61d5bd691542915e0ee673f8e",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/PROOF.md": {
+      "sha256": "dce8ceceb9196b2580086b5c82e26c7f39369fdcde770072400c1caf1ea8d1b4",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/README.md": {
+      "sha256": "05388d0daa2aa105899d20ca227ee13e071c2ab3c0bcda2583b67aa163092721",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/RESULTS.json": {
+      "sha256": "973ecb58ac7d6d5145126ee341fc67defac934c379cc97eafa5d948b35fe4d12",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/__init__.py": {
+      "sha256": "30e7579b00c4c179339bea39c9a0c41e319cc4fdbba6374ab376b61b35c8c475",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/__main__.py": {
+      "sha256": "566e1d78266afe527c6d65a49cd0258760c33248fbb9077b0ddb13a9df3f3606",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/all_sites.py": {
+      "sha256": "3f4955ba37903e8b432a9ae929054178628b7680b768ce72df40acf774eef6be",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/composites.py": {
+      "sha256": "b9a9cde8fb2e6f2cc307f59f013675e00f99d17beca66d2b2c9cdcfb696cf7d1",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/headline.py": {
+      "sha256": "103a035bf4c6421af712fc0700027f8d3d0ee6ca0b6993f4d1532d795dfbe772",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/instrument.py": {
+      "sha256": "0db3bbfc2510d041caaf1e3b83b8b0149cf630935e9634814e3cbe3a6188fdcf",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/partitions.py": {
+      "sha256": "d931c0cc3075cb71b7280eb05eaf3143485fe37b2cf5295c619153bab24a0ab5",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/SCIENCE.json": {
+      "sha256": "f21f954ac18ddb109a467aa9113a3a8c6d780e80dab871fbd52aef4961309143",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py": {
+      "sha256": "f91a7f379541b4c18898afff92393bcc4bd2c0f30e2b28108c6746935c57e4ad",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/survey.py": {
+      "sha256": "45e676e8cbea91b4f63096abcf3f47adc4058ad9bc54e08f71449acdb7ee21ce",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/test_response.py": {
+      "sha256": "769bc9bd291b6e929e21769f52e19cffd5934ebf724e5317c001d1d61fbb0340",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/DESIGN.md": {
+      "sha256": "b3b9d388deb0fd2d8fbfd4e5cb9994b2958d8206f88f8de49a01557016161650",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/Daughter.lean": {
+      "sha256": "f7ff7930fa6a654a3402e0d993af698b6d8a78059cae3a94b97be943c79a1e27",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/INITIAL_BANKS.json.gz": {
+      "sha256": "61c7dd54cf2c47d2a167abd4800a6f23cf39ec7bce883da158a9d662cc872c60",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/PROOF.md": {
+      "sha256": "9bdc7633ddcbcb21155a081ca5f681bc63f33f20fd2cd75c4214fb1707d68b1f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md": {
+      "sha256": "2e676442be58fb8e53bf7e04552654f97022ba2081f74b99fcc3226872d95eae",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE.json": {
+      "sha256": "651629db5a52a161bddc363b09d435acbf5c58dbf929cbd9c5603ee5459be08b",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE_DESIGN.md": {
+      "sha256": "dcb07dc959cf8a630db14dad2249d5d9ed48e0d836be4863a6c4094ca0646343",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESULTS.json": {
+      "sha256": "e3ffca178a78d7acb14eadff506a325892b285f678bd606a08efac68214de935",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/__init__.py": {
+      "sha256": "1c91aed51a54ef67dab0b7a808f7f0ccb54f0098f5d6d36f9bae80b33bab39e8",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/__main__.py": {
+      "sha256": "9a11e879b433ceb0b717039c852171490a8cff1a3998cdd904c67cd6caa7c69f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/apparatus.py": {
+      "sha256": "5310b85b64b02e2d9dd0d4443a7d7e87eeb99c3d3cfff247233ee5d4c9612089",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/detectors.py": {
+      "sha256": "2b68d2e01c467e5341eea20c731cd1e547e98f29720655d14b4ebcff5eaed48f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/headline.py": {
+      "sha256": "090bde804df9940e0f983222963132bc9d47c5c2445ca4f4f7d4566e851b0c2f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/resource.py": {
+      "sha256": "33cfaa8478926b9198b4cb848e38c1e32563e85ffcf431754953915949b84236",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/review/SCIENCE.json": {
+      "sha256": "74e4be4b76df4ceda5e97cbbb2be76fe358a6b8aca383b7ac38d9eeb5f9a3829",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/review/audit_check.py": {
+      "sha256": "261e2c9f935b4679befabc0b1610997637770a68811979bd9823d84ad731180f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/spin.py": {
+      "sha256": "7266f40b96ed6ac2913168708e7a3d6cbbb91af8063954cf37b05fa7e51fc87f",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/timing.py": {
+      "sha256": "b76aef5c677455bc9c76774283f7178b9a2bdcecb4d497660e0a5117095d95b7",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_20/__init__.py": {
+      "sha256": "18c01e7128775b2ff06723f7f917672bb3c53f45ae78cc264d4a78aa072831ac",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/__init__.py": {
+      "sha256": "f16ff9c0432e5940c91008d64f0a09483159501af5e254936df36b82f89a230b",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py": {
+      "sha256": "f817113d9b31794251d6041cbb02934eac55dee2f175c2b54ca65f4727da8e77",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": {
+      "sha256": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_29/__init__.py": {
+      "sha256": "c42a2b480fa3ab17e3639baf60649fdf5ae60af9558b69df1b0104ead9f5f178",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_29/__main__.py": {
+      "sha256": "dd1566ff500c4f3d3ee433f439a08bd63e37a7a1cc5c8c976b787850fc4c12f5",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/__init__.py": {
+      "sha256": "9aae4bdf5a42465d316f11cc582036cefa68fb736342c129cc66afa1a3a4bb88",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/__init__.py": {
+      "sha256": "14c8011da5b7d2a3a0a33c1286af850437ac5710a4a151c2afc2172bb49704df",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/field.py": {
+      "sha256": "a50b3d549c9a9c9c6604dad63ce49752eaa980023868864d541fcaf939fd3fe1",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/instrument.py": {
+      "sha256": "c95989de67fac2f890a6ec97c012ca7d5b2e9226a7350617b7b1a7c375419f8a",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/__init__.py": {
+      "sha256": "33baf1ee32bb834424644fb3c47c899f2007cb528f45591ac7381e231e344d6a",
+      "origin": "local research snapshot"
+    },
+    "model/candidate_laws/mamenas_visser/openwave/row_31/spectral_audit/source_check.py": {
+      "sha256": "bc292b3b3adf601b1f55047b797e8bc732bd6c03aed7cbda3714ae3d51747fe5",
+      "origin": "local research snapshot"
+    },
+    "model/evaluation/__init__.py": {
+      "sha256": "8eeff7b511006225b9bd7b7f778211d53a0b6248bf8002ddfeeb625f1cf3597b",
+      "origin": "pinned Git bytes"
+    },
+    "model/evaluation/openwave_criteria.json": {
+      "sha256": "c8ff8ed2d32a209dd912dcc7549a43dcffb078c0c4d6a3051068e01b6dfed185",
+      "origin": "local research snapshot"
+    },
+    "model/executable_model/__init__.py": {
+      "sha256": "566a91a5a889bf6aaae75d941861fe8294b39e44e123467690912036d64d4442",
+      "origin": "pinned Git bytes"
+    },
+    "model/executable_model/carrier.py": {
+      "sha256": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+      "origin": "pinned Git bytes"
+    },
+    "model/executable_model/carriers/FEDERATION_LEVEL0.npz": {
+      "sha256": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+      "origin": "pinned Git bytes"
+    },
+    "model/executable_model/carriers/FEDERATION_LEVEL1.npz": {
+      "sha256": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+      "origin": "pinned Git bytes"
+    },
+    "model/executable_model/carriers/FEDERATION_LEVEL2.npz": {
+      "sha256": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673",
+      "origin": "pinned Git bytes"
+    },
+    "model/executable_model/symmetry.py": {
+      "sha256": "b3ae25ba62c4d60833a95ec7de5ad1cf0523fe0927634275cb41aca3bc5ce7ab",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/__init__.py": {
+      "sha256": "76c898880c3435bdc4e2a7c45987c9122f71f4a50569180d0c86cd9c2ece7017",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/interval_echo_consensus/__init__.py": {
+      "sha256": "4d27398eaa5470cc6b558833eabb086ad30876d9a3a2074e3112ba4b00a24c38",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/interval_echo_consensus/signed_effects/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/interval_echo_consensus/signed_effects/measure.py": {
+      "sha256": "ffea099e0e8e64e430fd0d60a5f70e052734a4766f6a13fe4a66afd56c302889",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/interval_echo_consensus/signed_effects/sequential.py": {
+      "sha256": "4b33c965534d696aac973191d257052cd2e52e7ee32a158bba0eead30ee336cc",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser/__init__.py": {
+      "sha256": "94580fdb104b2df0344f5d8038a5021a4bc1c28276126c494655d28249a689ba",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser/__main__.py": {
+      "sha256": "8cd7b63ca3c1c60e56ad960075ea071d7160bc39cac51e433556f75852d7b6d9",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/__init__.py": {
+      "sha256": "892e984f358a5995be6fdb754e4dfc25a17d745efc5acfe2ae6fbc81307bf77e",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/observer_catalogue/__init__.py": {
+      "sha256": "a385ab6d519b99948618ac11ce234c20cbec0e377f1a7cc904ef502ca4f140a7",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/observer_catalogue/collective.py": {
+      "sha256": "b059797cfe4f2ff29ae8cfb5e4c0b235fc9a76c8968eb7f8f3ff096aa1d2cc92",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/observer_catalogue/local.py": {
+      "sha256": "e6c9dafb18d7826030828b9953e5c2d31118691eaef116ee3a8be0505d5ea300",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/__init__.py": {
+      "sha256": "b136141e425e71bd81d423cc8438f24dccb55b9c6f4547107724d894ed921552",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/colour_and_nucleons.py": {
+      "sha256": "9c9d7332600472a06367542246f5a359e65f21e844a2e46e56a0c6cbf82a3674",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/observer_histories.py": {
+      "sha256": "c3a7d02002866acfcbb946816069fbd2352938350e15fef3bf5a9c91f5354ed6",
+      "origin": "pinned Git bytes"
+    },
+    "model/experiments/mamenas_visser_family_measurements/__init__.py": {
+      "sha256": "227dd1ec9e539457b02c08c6c34da01f428fe05355a01b8f5d69878812227593",
+      "origin": "local research snapshot"
+    },
+    "model/experiments/mamenas_visser_family_measurements/nucleons/__init__.py": {
+      "sha256": "f16d9f2f94f97dea41e404fd5876260ab0bd8a6877ab6b833745c851da0d5865",
+      "origin": "local research snapshot"
+    },
+    "model/experiments/mamenas_visser_family_measurements/nucleons/mass/README.md": {
+      "sha256": "518d156a79b415b6bffdb4b5020c2e353b960d55f89b649c17b518870659851e",
+      "origin": "local research snapshot"
+    },
+    "model/experiments/mamenas_visser_family_measurements/nucleons/mass/__init__.py": {
+      "sha256": "5112ebd44e2237164591ce14c68d7b772f4f08eb030e960b551982418155a5ca",
+      "origin": "local research snapshot"
+    },
+    "requirements.txt": {
+      "sha256": "c699c1ccca0b69d4359816fc02bc7f5645967a532322a8a453ee0d9c1fc7c41f",
+      "origin": "pinned Git bytes"
+    }
+  }
+}

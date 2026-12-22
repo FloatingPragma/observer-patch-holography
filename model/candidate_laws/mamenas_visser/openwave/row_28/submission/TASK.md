@@ -1,0 +1,14 @@
+# Local roadmap draft for OW-28
+
+**Roadmap entry.** Test whether a repair rule on the candidate’s own sector and gateway records selects the physical level of the finite OPH screen and predicts a cosmological constant consistent with independently measured clocks and distances. The working record is unregistered upstream. No task number or cell change is requested.
+
+| Task element | Decision and result |
+| --- | --- |
+| Source and prior knowledge | OPH fourfold screen at fixed canonical pixel, 20 base cells, ordinary area units and conditional de Sitter horizon identification. Level 202 and the cosmological scale were already known. Compare 122, 201, 203 and 212 as controls and test across the whole monotone family. [Choices and original protocols](DESIGN.md) |
+| Test on formation | Use the opposite-sector and four-mark criterion on six independent prepared screens. Exact native sign and connectivity implications predict the marked fraction and global stop rate. Count every mark and every complementary sign pattern, rerun the one-visit, unrestricted-sector and movable-edge alternatives. [Source and input projection](EXTRACT.py) |
+| Test on the sky | At the selected level compare the geometric vacuum rate with observational window bounds, then calculate Λ from every one of 59,891 released weighted BAO+CMB rows. The published posterior and screen are existing tests. [Units and methodology](METHOD_NOTE.md) |
+| Deviation, failure and uncertainty | The rate changes by a factor 1024 between 202 and 212. The unique externally compatible integer misses the sharp amplitude by 4.28429 posterior SD. All archived screens continue under the primary stopping criterion. The alternate partial split overspends the price in both held spheres. The clock-modification fit is kept as a fitted sensitivity. [Full outcomes](RECEIPT.json) |
+| Reproduce | `python3 -I -B headline.py` returns 0 upon reproducing the conditional result and its failures. `python3 -I -B headline.py --require-full` returns 2. `python3 -B EXTRACT.py` checks the bundled projections. The raw archive and Lean runs have separate commands. [Full reproduction](../README.md) |
+| Disposition | HOLD. A fresh task would require the law’s own accessible horizon, unrounded selector, proper area identification and independently selected line, duration and distance observations. No owner authorization or prospective upstream freeze accompanies this local draft. |
+
+A future intrinsic rule must specify a record that triggers its halt before selecting the depth. An alternative with a broad or different distribution of depths fails that claim. A claimed horizon must reproduce the writable message capacity at ordinary physical calibration. If these pass, the predicted common expansion history and Λ must survive the held astronomical comparison with traced uncertainties.

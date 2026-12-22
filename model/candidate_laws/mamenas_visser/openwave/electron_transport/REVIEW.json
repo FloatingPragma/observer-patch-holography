@@ -1,0 +1,109 @@
+{
+  "payload_sha256": "e28a35d652bf16051663b43f640b2ab91c163f600ec5a78a3186d2f6a136cf29",
+  "report_sha256": {
+    "reviews/exchange.md": "d7d80011a34494faf608c59bb0b79ff7bd4de9bc3ab79d495770616aff883cb9",
+    "reviews/exchange_check.py": "d69e0f29f2c760ca1a85ddd39f1e3c6eba3caa43f15181580b3cbcbe3e268f04",
+    "reviews/filing.md": "64df8b94f24b4ca6a7386fd508cab6636727aabcde034425de751b1b51699f44",
+    "reviews/filing_check.py": "c874980da37fa6439cb011a3d6ec0f88d29afb85cfd4371e60c178df04e77f99",
+    "reviews/flux.md": "5b2a38554bfe2d6af14af71c42d1487df9cf50d04b34cbd77af195c6623570c8",
+    "reviews/flux_check.py": "22c6d9923807ef39b9a6cb867c4dbce5e8a4eb9f8d4cda21630913f85c677418",
+    "reviews/free_clock.md": "0ecf38be4d7862eb5d9f7f14a3bc23ee1968742503601d22452945045b627206",
+    "reviews/free_clock_check.py": "23671d232ef0d2b37a72de63a09b8d85a778adb208b56dcdc6b61232be31fd31",
+    "reviews/receiver.md": "99c6eb511ddcfd43beef3f898aabe97382199cbde3858e84b34c579c5f13d25f",
+    "reviews/receiver_check.py": "3601fad909171a9d6986905c207cebdbb28f47106d7d84aec3638504eda86308",
+    "reviews/recoil.md": "7de99a9e3f25e66e16c5d15d8425fa741d47b6973b9298039577304bb357352d",
+    "reviews/recoil.py": "31e381c97f5195dfc21ab9c0759614136a92d7560b1fcc39bfff9ea393958c55",
+    "reviews/stability.md": "4702652bea829ac38f3b3b75f3507781c5cc027f9b751b32510518731718d1dd",
+    "reviews/stability_check.py": "73ed9ef28d56c2d26f2b9f5740eae477a81f114d40e5e12820b9420596afae2d"
+  },
+  "rows": {
+    "OW-01": {
+      "finding": "The actual one-mark donor resolves ordered orbital transport. Complete sharp charge records are invariant under all tested scalar weights, while a coherent control responds. The primitive electromagnetic identification is still open.",
+      "grade": "partial",
+      "packet_sha256": "8944869feacb763a730ec2a5a144ad1e420fe49e1796794a7dac76512d663e8c",
+      "reports": [
+        "reviews/flux.md",
+        "reviews/flux_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-02": {
+      "finding": "Original-start replay confirms calibrated opposite cyclic angular impulses and zero native grating drift. A supplied dispersive guide resolves the sign of a moving grating. No source-matched rest-energy measurement or second physical prediction follows from these records.",
+      "grade": "partial",
+      "packet_sha256": "b8354d6580829944d4621b9ad3a8b1850043923938a0c1a93cd4cbbc689a2186",
+      "reports": [
+        "reviews/recoil.md",
+        "reviews/recoil.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-03": {
+      "finding": "The counted negative tick measures a distinct motion law and each resolved path records a turn. The autonomous stopped and all-encounter ensembles contract fixed orbital dials. A self-starting frequency and independently weighed rest source remain open.",
+      "grade": "partial",
+      "packet_sha256": "d1bd726b7ef93198a59639547bda84a7d824a51b9f551f9d573d566b9bbcc18b",
+      "reports": [
+        "reviews/free_clock.md",
+        "reviews/free_clock_check.py",
+        "reviews/recoil.md",
+        "reviews/recoil.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-04": {
+      "finding": "The tested common coherent two-register symmetry class protects the retained mark. A real recorded auxiliary rotation and a scalar endpoint-odd pointer distinguish separate extensions. The registered finite persistence result stands. The pre-pilot mixed-endpoint choice is still independent filing evidence to be supplied.",
+      "grade": "demonstrated",
+      "packet_sha256": "3f13b3ae1f064dc50942912c5dbad06148c8183bd3bb108257b8f3760c9c8d44",
+      "reports": [
+        "reviews/stability.md",
+        "reviews/stability_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-05": {
+      "finding": "Comparing charge and angular readings on the same trials shows that native polarized arrivals remain on the mark. A distinct clear receiver does recover the planted orbital transfer. A stationary self-sourced exterior dipole and its calibrated Larmor response remain open.",
+      "grade": "open",
+      "packet_sha256": "d568e9071f308052c53fe3b5a8d79685c5bec5003a1c43fdc9af9882390159a3",
+      "reports": [
+        "reviews/receiver.md",
+        "reviews/receiver_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-06": {
+      "finding": "Pair exchange minus is the total spin-one subspace of the two calibrated vector qutrits, and the marked donor carries its prepared vector hand. A physically calibrated half-unit of field angular momentum on the individual excitation is still open.",
+      "grade": "open",
+      "packet_sha256": "e5ff592cc947ff5bc5d39034743bd92c9143e594086d89a66f233bc2e72c2ea0",
+      "reports": [
+        "reviews/exchange.md",
+        "reviews/exchange_check.py",
+        "reviews/receiver.md",
+        "reviews/receiver_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-07": {
+      "finding": "Common-host ejecta witness orbital entanglement following a genuine physical exchange. Independent-host partners match their individual clock and charge records and yield a different pair signal. Intrinsic exchange or full-turn minus for an independently identified whole excitation remains open.",
+      "grade": "open",
+      "packet_sha256": "857db1617f930f3187c5c5e4deb02415dce29d448d1bdf03f0fc332443ebc82c",
+      "reports": [
+        "reviews/exchange.md",
+        "reviews/exchange_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    }
+  }
+}

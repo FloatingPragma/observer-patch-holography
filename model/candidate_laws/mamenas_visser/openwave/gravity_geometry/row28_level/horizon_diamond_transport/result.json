@@ -1,0 +1,388 @@
+{
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "center_records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+  "center_clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+  "published_run_receipt_sha256": "251bd6ef79e2211621868676e83b8ed80daa4804561efd6c6476280a41d76e25",
+  "archive_topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "center_prefix_banks_compared": 4620,
+  "center_prefix_detector_bits_compared": 3360,
+  "stock_replay_tolerance": 3e-13,
+  "launch_sweep": 130,
+  "return_sweeps": {
+    "T": 135,
+    "2T": 140
+  },
+  "center_clock_absolute_reference_visits_by_enrolled_sweep": {
+    "130": 472.291811836687,
+    "133": 483.15682846139,
+    "135": 491.539148007196,
+    "140": 510.786484177705
+  },
+  "T_reference_visits": 19.247336170509,
+  "2T_reference_visits": 38.494672341018,
+  "calendar_cut": {
+    "core_radius": 2,
+    "core_owners_by_distance": [
+      1,
+      3,
+      6
+    ],
+    "owners_in_closed_material_replay": 14,
+    "omitted_antipodal_gateways": 12,
+    "center_and_active_neighbor_material_component": [
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746"
+    ],
+    "fixed_sector_center_outbound_shared_record_hops_upper_bound": 1,
+    "sector_change_center_outbound_shared_record_hops_upper_bound": 2,
+    "outbound_owner_offsets_allowing_local_sector_changes": [
+      -333,
+      -12,
+      -11,
+      -5,
+      0,
+      1
+    ],
+    "inbound_origin_offsets_allowing_local_sector_changes": [
+      -12,
+      -5,
+      -3,
+      -1,
+      0,
+      1
+    ],
+    "two_way_owner_offsets": [
+      -12,
+      -5,
+      0,
+      1
+    ]
+  },
+  "gateway_arms": [
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "owner_delta": -12,
+      "origin_port": 10,
+      "peer_port": 8,
+      "antipodal": false,
+      "origin_and_peer_sectors": [
+        1,
+        0
+      ],
+      "windows": null
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+      "owner_delta": -5,
+      "origin_port": 1,
+      "peer_port": 2,
+      "antipodal": true,
+      "origin_and_peer_sectors": [
+        0,
+        0
+      ],
+      "windows": {
+        "T": {
+          "matched_request": {
+            "request_word": 0,
+            "request_negative_shot_probability": 0.0,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 0,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 9.986176050109,
+            "origin_reference_visit_counts": [
+              3,
+              5,
+              2,
+              12
+            ],
+            "origin_elapsed_reference_visits": 18.184836622694,
+            "origin_terminal_click_words": [
+              4070,
+              4073
+            ],
+            "origin_pre_gateway_stock_matches_baseline": false
+          },
+          "withheld_reply": {
+            "request_word": 15,
+            "request_negative_shot_probability": 0.293771734049,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 15,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 10.865016624703,
+            "origin_reference_visit_counts": [
+              5,
+              3,
+              5,
+              11
+            ],
+            "origin_elapsed_reference_visits": 19.247336170509,
+            "origin_terminal_click_words": [
+              4095,
+              3561
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          },
+          "echo": {
+            "request_word": 15,
+            "request_negative_shot_probability": 0.293771734049,
+            "return_word": 143,
+            "peer_commit": {
+              "stored_request_bank": 15,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 10.865016624703,
+            "origin_reference_visit_counts": [
+              5,
+              3,
+              5,
+              11
+            ],
+            "origin_elapsed_reference_visits": 19.247336170509,
+            "origin_terminal_click_words": [
+              4095,
+              3561
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          }
+        },
+        "2T": {
+          "matched_request": {
+            "request_word": 0,
+            "request_negative_shot_probability": 0.0,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 0,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 18.184836622694,
+            "origin_reference_visit_counts": [
+              9,
+              10,
+              4,
+              22
+            ],
+            "origin_elapsed_reference_visits": 35.668711351064,
+            "origin_terminal_click_words": [
+              935,
+              423
+            ],
+            "origin_pre_gateway_stock_matches_baseline": false
+          },
+          "withheld_reply": {
+            "request_word": 15,
+            "request_negative_shot_probability": 0.293771734049,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 15,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 19.247336170509,
+            "origin_reference_visit_counts": [
+              10,
+              6,
+              10,
+              22
+            ],
+            "origin_elapsed_reference_visits": 38.494672341018,
+            "origin_terminal_click_words": [
+              2743,
+              255
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          },
+          "echo": {
+            "request_word": 15,
+            "request_negative_shot_probability": 0.293771734049,
+            "return_word": 153,
+            "peer_commit": {
+              "stored_request_bank": 15,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 19.247336170509,
+            "origin_reference_visit_counts": [
+              10,
+              6,
+              10,
+              22
+            ],
+            "origin_elapsed_reference_visits": 38.494672341018,
+            "origin_terminal_click_words": [
+              2743,
+              255
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          }
+        }
+      }
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759",
+      "owner_delta": 1,
+      "origin_port": 3,
+      "peer_port": 0,
+      "antipodal": true,
+      "origin_and_peer_sectors": [
+        0,
+        0
+      ],
+      "windows": {
+        "T": {
+          "matched_request": {
+            "request_word": 0,
+            "request_negative_shot_probability": 0.0,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 0,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 10.865016624703,
+            "origin_reference_visit_counts": [
+              4,
+              4,
+              4,
+              11
+            ],
+            "origin_elapsed_reference_visits": 18.630664495396,
+            "origin_terminal_click_words": [
+              3943,
+              3657
+            ],
+            "origin_pre_gateway_stock_matches_baseline": false
+          },
+          "withheld_reply": {
+            "request_word": 63,
+            "request_negative_shot_probability": 0.455580122213,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 63,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 10.865016624703,
+            "origin_reference_visit_counts": [
+              5,
+              3,
+              5,
+              11
+            ],
+            "origin_elapsed_reference_visits": 19.247336170509,
+            "origin_terminal_click_words": [
+              4095,
+              3561
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          },
+          "echo": {
+            "request_word": 63,
+            "request_negative_shot_probability": 0.455580122213,
+            "return_word": 149,
+            "peer_commit": {
+              "stored_request_bank": 63,
+              "sweep": 133
+            },
+            "commit_origin_elapsed_reference_visits": 10.865016624703,
+            "origin_reference_visit_counts": [
+              5,
+              3,
+              5,
+              11
+            ],
+            "origin_elapsed_reference_visits": 19.247336170509,
+            "origin_terminal_click_words": [
+              4095,
+              3561
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          }
+        },
+        "2T": {
+          "matched_request": {
+            "request_word": 0,
+            "request_negative_shot_probability": 0.0,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 0,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 18.630664495396,
+            "origin_reference_visit_counts": [
+              8,
+              6,
+              7,
+              23
+            ],
+            "origin_elapsed_reference_visits": 36.141178344467,
+            "origin_terminal_click_words": [
+              2770,
+              972
+            ],
+            "origin_pre_gateway_stock_matches_baseline": false
+          },
+          "withheld_reply": {
+            "request_word": 63,
+            "request_negative_shot_probability": 0.455580122213,
+            "return_word": 0,
+            "peer_commit": {
+              "stored_request_bank": 63,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 19.247336170509,
+            "origin_reference_visit_counts": [
+              10,
+              6,
+              10,
+              22
+            ],
+            "origin_elapsed_reference_visits": 38.494672341018,
+            "origin_terminal_click_words": [
+              2743,
+              255
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          },
+          "echo": {
+            "request_word": 63,
+            "request_negative_shot_probability": 0.455580122213,
+            "return_word": 17,
+            "peer_commit": {
+              "stored_request_bank": 63,
+              "sweep": 135
+            },
+            "commit_origin_elapsed_reference_visits": 19.247336170509,
+            "origin_reference_visit_counts": [
+              10,
+              6,
+              10,
+              22
+            ],
+            "origin_elapsed_reference_visits": 38.494672341018,
+            "origin_terminal_click_words": [
+              2743,
+              255
+            ],
+            "origin_pre_gateway_stock_matches_baseline": true
+          }
+        }
+      }
+    }
+  ],
+  "single_local_sector_change_control": {
+    "changed_center_port": 10,
+    "receiving_port": 8,
+    "request_words_aligned_and_orthogonal": [
+      0,
+      84
+    ],
+    "distance_two_recorded_owners": 6,
+    "distance_two_detector_words_compared": 1680,
+    "distance_two_detector_words_since_launch": 132,
+    "distance_two_recorded_banks_since_launch": 2178,
+    "distance_two_difference_in_shared_banks": 0,
+    "first_distance_two_shared_bank_difference": null
+  }
+}

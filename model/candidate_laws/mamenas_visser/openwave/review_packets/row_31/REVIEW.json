@@ -1,0 +1,73 @@
+{
+  "row": "OW-31",
+  "filing_type": "unfiled full-criterion assessment",
+  "candidate": "Mamenas–Visser at Q=0",
+  "candidate_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "official_M10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "reviewer": "Codex independent orbital reviewer",
+  "date": "2026-11-29, Asia/Bangkok",
+  "scientific_manifest_sha256": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc",
+  "audit_target_sha256": "609b576fab27b96448313866f78db6fd2d2e9510fa1c637aabdfeb5811b33998",
+  "source_attachment_sha256": "baad13972d62324b5a73ae009d1bbc55d43de595529246c9daed107e97ea1622",
+  "draft_sha256": "6c299df7687758776bb4f400c6ee6fb74b89e1e7f145514fe3dd199c4de7cc1b",
+  "cell_sha256": "68cf2aa05a216c1a76860927020ac39a80dc78311129371476d00ed3942d4f17",
+  "local_component": "Partial",
+  "scientific_component_review": "PASS on the stated finite domain",
+  "row_verdict": "HOLD",
+  "single_row_package_verdict": "HOLD",
+  "expected_full_credit": false,
+  "physical_blocker": "A central charge and a calibrated reader on the same standing material must still give held hydrogen-like spacings.",
+  "independent_check": "Independent ordered 132×132 red/blue propagation and signed Kraus paths identify twelve nonvanishing common-negative histories. All exact material contrasts, sign partitions, X/Y/complement banks, alternating-difference minima and passive disk bounds agree. The changed swap produces a period-three revival and a failing native gate. The independent three-board frequency comparison leaves at least 0.065206 radians/period clearance to the two held targets. The unassisted finite native channel proof assumes fixed independent fresh like stocks and a twelve-contact schedule.",
+  "producer_imports_by_independent_checker": [],
+  "findings": [
+    {
+      "id": "ORB-01",
+      "issue": "A plain path read would erase the desired cross return for orthogonal material references.",
+      "status": "Verified",
+      "retest": "The actual reader coherently retracts each arm into its own launch and measures common success. X/Y/complement banks keep every start.",
+      "version": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc"
+    },
+    {
+      "id": "ORB-02",
+      "issue": "The first changed-instrument sign decomposition originally used the native all-plus value.",
+      "status": "Verified",
+      "retest": "On the deterministic swap with fair signs both changed one-cycle A/C contributions vanish. Native 35/384 equals 1/64 plus 29/384.",
+      "version": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc"
+    },
+    {
+      "id": "ORB-03",
+      "issue": "The initial receipt lacked direct X/Y/complement simulated count banks for the two material arms.",
+      "status": "Verified",
+      "retest": "Two seeded stations now record all three outcomes at waits one and three, with simultaneous counting widths.",
+      "version": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc"
+    },
+    {
+      "id": "ORB-04",
+      "issue": "The ring reduction alone discarded physical port IDs.",
+      "status": "Verified",
+      "retest": "The clean source check validates every physical edge, the native six-level bookings and the route embedding.",
+      "version": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc"
+    },
+    {
+      "id": "ORB-05",
+      "issue": "Draft wording changed after the preliminary digest.",
+      "status": "Verified",
+      "retest": "The final version binds the clarified draft, cell, full source and replay. All exact hashes were rechecked.",
+      "version": "981144a2c5763758636c0c58114baea522032c91c7f23e52e3097a18abe15adc"
+    }
+  ],
+  "open_release_items": [
+    "G1",
+    "G7",
+    "G8",
+    "E2",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "outgoing_upstream_diff": null,
+  "public_packet_commit": null,
+  "owner_release": false
+}

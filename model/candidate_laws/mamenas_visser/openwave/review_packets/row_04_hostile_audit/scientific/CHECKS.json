@@ -1,0 +1,66 @@
+{
+  "scope": "Finite science/design audit; no public timing/source verification. Exact model matrices, existing raw records and justified reductions; no new categorical draws. Only disposable audit output is written.",
+  "checks": [
+    {
+      "name": "historical_source_counterexample",
+      "command": [
+        "python",
+        "-B",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.548,
+      "stdout": "7 historical Git blobs and 180 oriented contrast cases verified.\nA localized donor on (0,1), then active (0,10): native 1 and 2/3, alternative 37/48 and 35/48.\nAt least 1/45 of first appointments under this source give that exact alternative obstruction.\nA pointer-basis preserving phase gives (31-sqrt(5))/36 at home on an active (0,5) contact.\nBoth matched profiles reproduce the four original catalogue probabilities; both linear profiles fail.\n",
+      "stderr": ""
+    },
+    {
+      "name": "native_release_replay",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_04.independent_release",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 3.202,
+      "stdout": "OW-04 entangled-channel calibration and blind release reproduced\n",
+      "stderr": ""
+    },
+    {
+      "name": "focused_tests",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/two_readings",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/number_closure",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/mobile_witness",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/retained_parity"
+      ],
+      "exit_code": 0,
+      "seconds": 1.513,
+      "stdout": "...............                                                          [100%]\n15 passed in 1.13s\n",
+      "stderr": ""
+    },
+    {
+      "name": "own_matched_controls",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "openwave.mamenas_visser.row_04_hostile_audit.scientific.matched_controls"
+      ],
+      "exit_code": 0,
+      "seconds": 0.435,
+      "stdout": "{\n  \"execution\": \"Complete finite matrix probabilities and deterministic permutation of saved tapes; no fresh draws and no producer/reviewer imports beyond candidate law.\",\n  \"edges\": 60,\n  \"settings\": [\n    0.0,\n    0.816496580927726,\n    1.4142135623730951\n  ],\n  \"complete_donor_output_residual_max\": 5.982097494069415e-17,\n  \"added_gate_unitarity_residual_max\": 4.4283785050406595e-17,\n  \"counterexample\": {\n    \"launch\": [\n      0,\n      1\n    ],\n    \"service\": [\n      0,\n      10\n    ],\n    \"active_contrast\": 1.4142135623730951,\n    \"home_plus\": 0.770833333333333,\n    \"neighbor_plus\": 0.7291666666666665,\n    \"other10_plus\": 0.6666666666666666,\n    \"threshold\": 0.8333333333333334,\n    \"native_home_plus\": 0.9999999999999996,\n    \"native_neighbor_plus\": 0.6666666666666665,\n    \"first_appointment_probability_lower\": 0.022222222222222223,\n    \"four_obstructing_orientations\": [\n      {\n        \"service\": [\n          0,\n          10\n        ],\n        \"home_plus\": 0.770833333333333,\n        \"neighbor_plus\": 0.7291666666666665\n      },\n      {\n        \"service\": [\n          10,\n          0\n        ],\n        \"home_plus\": 0.7708333333333333,\n        \"neighbor_plus\": 0.7291666666666665\n      },\n      {\n        \"service\": [\n          0,\n          11\n        ],\n        \"home_plus\": 0.7708333333333334,\n        \"neighbor_plus\": 0.7291666666666666\n      },\n      {\n        \"service\": [\n          11,\n          0\n        ],\n        \"home_plus\": 0.7708333333333334,\n        \"neighbor_plus\": 0.7291666666666667\n      }\n    ]\n  },\n  \"full_swap_mobility\": [\n    {\n      \"seed\": 640411,\n      \"sharp_mark_survives_every_flight\": true,\n      \"home_orientation_counts\": {\n        \"0\": 60,\n        \"1\": 47,\n        \"11\": 14,\n        \"37\": 3,\n        \"150\": 3\n      },\n      \"total_orientations\": 60\n    },\n    {\n      \"seed\": 640412,\n      \"sharp_mark_survives_every_flight\": true,\n      \"home_orientation_counts\": {\n        \"0\": 60,\n        \"1\": 52,\n        \"11\": 15,\n        \"37\": 6,\n        \"150\": 5\n      },\n      \"total_orientations\": 60\n    }\n  ],\n  \"source_record_sha256\": \"b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd\"\n}\n",
+      "stderr": "",
+      "scope_amendment": "Same matched calculation additionally verifies all four orientations used by the first-appointment lower bound. Rerun passed after this audit-code-only extension."
+    }
+  ]
+}

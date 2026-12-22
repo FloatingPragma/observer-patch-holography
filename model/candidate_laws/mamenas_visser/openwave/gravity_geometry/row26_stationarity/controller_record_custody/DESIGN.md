@@ -1,0 +1,7 @@
+# Find the second observer's retained comparison record
+
+Use the 48-sweep level-202 archive and its shared centre record. Derive reciprocal observer addresses independently from the registered topology. Withhold one owner's gateway record at a time and attempt recovery from the other owner at the same appointment. Report exact recovery and every missing exterior correspondent. Compare a shifted appointment. On the level-13 USB archive enroll both endpoint bytes from a fixed address sample across the sphere and both stored sweeps. Decode the four comparison bits separately from the endpoint-local detector bits.
+
+Calibrate the distinction between a stored word and later material responses on the actual centre. Reproduce the first four archived sweeps on its one-hop core. At a registered internal appointment test a same-count permutation and a change from four to five negatives while leaving all later draws fixed. Keep all resulting observer records and verify the exact support of any difference. Confirm that both modified inputs were possible at the original local comparison.
+
+A reversible blanking operation controlled by the retained peer word can clear the working copy while preserving the information in the held archive. The readout identifies what has been retained, and which local facts or addresses are missing. It does not assign the actual implementation a physical reset heat or an independently measured proper strain.

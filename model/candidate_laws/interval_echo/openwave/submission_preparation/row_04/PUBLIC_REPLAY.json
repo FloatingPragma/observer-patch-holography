@@ -1,0 +1,58 @@
+{
+  "classification": "offline, pre-registration historical reproduction",
+  "public_parent": "9ade2801a7d0b5ebe16a9fc01923b93926246833",
+  "proposed_source": "d1108910a827557d95858d0decd79e579af49b34",
+  "source_lineage_after_public_parent": [
+    "c2cef59cd05db06da67e34c22914019616819768",
+    "d53012eb176ff2352583302614407f2448263efe",
+    "1af0aecaf96e70b3257e235c15237ff4697cee55",
+    "5ca2984144f1aff8cb8e0a9bfc6ea2255e942472",
+    "43289a1ff06d17f4c31a5ae690350a4d70a4a8d5",
+    "968efa2004da7d7e973d8aad11e3fc0cbae78b97",
+    "d1108910a827557d95858d0decd79e579af49b34"
+  ],
+  "source_manifest_entries_verified": 46,
+  "bound_release_artifacts_verified": 6,
+  "headline": {
+    "source_columns": [
+      14,
+      15
+    ],
+    "resolved_releases": 32,
+    "unresolved_strengths": [
+      0
+    ],
+    "commissioning_exhaustion": 7.964339699111335e-27,
+    "minimum_calculated_signed_weight": 0.999999500949,
+    "minimum_calculated_click_probability": 0.124999937619,
+    "minimum_signed_weight_after_allowance": 0.999999498949,
+    "maximum_observed_swap_weight": 0.410438892525,
+    "largest_signed_weight_drift_below": 2e-10,
+    "commuting_control_maximum_two_port_probability": 0.366307750126
+  },
+  "coherent_flight_at_37": {
+    "signed_weight": {
+      "observed_minimum": 0.021882839306,
+      "observed_maximum": 0.514993370987,
+      "launches_rejecting_0p98": 32
+    },
+    "two_tip_occupancy": {
+      "observed_minimum": 0.414087435669,
+      "observed_maximum": 0.744749531062,
+      "launches_rejecting_0p98": 32
+    }
+  },
+  "staged_platform_check": {
+    "public_OpenWave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+    "only_touched_path_export": true,
+    "verified_base_blobs": 2,
+    "two_patch_application": "passed in order",
+    "staged_script_and_control": "matched the frozen evidence",
+    "files_after_applying_patches": 9
+  },
+  "wall_seconds": {
+    "headline": 0.208,
+    "coherent_control": 0.182,
+    "complete_wrapper": 2.464
+  }
+}

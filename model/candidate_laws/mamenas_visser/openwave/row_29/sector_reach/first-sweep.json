@@ -1,0 +1,54 @@
+{
+  "sweep": 1,
+  "reported_owners": 100234,
+  "certified_topology_sha256": "190ae110262dee883df8d1dac4c449a7ac9629e8a3dd56d06f42b80cd8e5a802",
+  "archive_array_sha256": {
+    "click_words": "559b6f52c35b85d14f4072f73d42bbd7e90373fbe9c0ddf5df422d53ee0b25ea",
+    "owner_bytes": "2b6beca0d1955ac68d5e8349065017f86ea5b8c8ab012dc02ad68047b1d70cef",
+    "sign_banks": "46a1c058c70c7f6d0025f1e55ff3b0a2222c7f1eb17a7891df2e7c310985e7fe",
+    "words": "f2e8ea89d0520d377d14ab6f5205d7456f3209be8f16f4c8c78dff1736df04ef"
+  },
+  "individual_archived_detector_bits_reproduced": 2405616,
+  "reciprocal_core_gateways": {
+    "antipodal": {
+      "gateways": 99846,
+      "gateways_with_at_least_one_negative_sign": 91485,
+      "endpoint_click_bits_changed_A_B": [
+        0,
+        0
+      ],
+      "coincidences_added": 0,
+      "coincidences_removed": 0
+    },
+    "opposite_sector": {
+      "gateways": 24769,
+      "gateways_with_at_least_one_negative_sign": 24666,
+      "endpoint_click_bits_changed_A_B": [
+        12233,
+        12224
+      ],
+      "coincidences_added": 6628,
+      "coincidences_removed": 4303
+    },
+    "same_sector": {
+      "gateways": 25154,
+      "gateways_with_at_least_one_negative_sign": 16585,
+      "endpoint_click_bits_changed_A_B": [
+        5934,
+        6016
+      ],
+      "coincidences_added": 2463,
+      "coincidences_removed": 3843
+    }
+  },
+  "same_sector_endpoint_orthogonal_minus_aligned_source_controls": {
+    "endpoints": 50308,
+    "absolute_changes_at_least_0p01": 49404,
+    "absolute_change_quantiles_10_50_90": [
+      0.056883263,
+      0.2584242158,
+      0.4162516278
+    ],
+    "maximum_absolute_change": 0.5303683761
+  }
+}

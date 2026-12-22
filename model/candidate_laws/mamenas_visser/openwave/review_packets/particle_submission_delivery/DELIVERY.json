@@ -1,0 +1,80 @@
+{
+  "schema": "oph.mv.audited_particle_delivery.v1",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "publication_commit": "bcd3564c261ef2f91d6ae72d279a8872cbc87ab6",
+  "publication_tree": "a3c61b72c0c64e0bd527d86e7787228973d907e0",
+  "local_publication_ref": "refs/heads/codex/mv-ow08-ow09-submissions",
+  "reviewed_payload_tree": "d48b70cf9b1bb2b8d55630a087acc340e3be298e",
+  "reviewed_payload_diff_sha256": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+  "final_rer_diff_sha256": "3d1c80b1eb09f01593b61cd404b9e1d417ec83f5ddf4cf71661523ec9125039d",
+  "final_rer_diff": "FINAL_RER.diff",
+  "only_post_review_changes": [
+    "openwave/mamenas_visser/row_08_submission/REVIEW.md",
+    "openwave/mamenas_visser/row_08_submission/REVIEW.json",
+    "openwave/mamenas_visser/row_09_submission/REVIEW.md",
+    "openwave/mamenas_visser/row_09_submission/REVIEW.json"
+  ],
+  "packets": {
+    "row_08_submission": {
+      "manifest_sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+      "payload_files": 117,
+      "cell_sha256": "0ad2c607e91e577e0a5230138c634ffc881b4ed34c52f9d29ccb00d63460fd66",
+      "pr_draft_sha256": "d028118bb850c8d5cf3ed0412bda2fa06a039aa6c325994fefcdacdfcd69e905",
+      "review_files": {
+        "REVIEW.md": "24092f8bf632482cc4fbb8167cc442a226adb3b4eb17f91c1c14c3ebf31d361d",
+        "REVIEW.json": "4c8988c7aab8b170de8714ad6d8a4cbfab6ecf63a1af3c8b05f28d147d6069b7"
+      }
+    },
+    "row_09_submission": {
+      "manifest_sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+      "payload_files": 121,
+      "cell_sha256": "d275f743107a71943f90ec1a4c180212d62fe9cfb515ddc8b1c72fc9a5f8e6bc",
+      "pr_draft_sha256": "ab8c3466f8f3c5999f30173a1105b4667d333139a5e10ebd4af1d6e006be4346",
+      "review_files": {
+        "REVIEW.md": "e5386bc7e2a9bf5931ed73f8b1b9cb660b743e8f52e9518dd699b9da8a5b4a30",
+        "REVIEW.json": "69b43680cc5e59541eb62fd5da0e3cc3b6863701cb848f6abaccdf7149b54467"
+      }
+    }
+  },
+  "archives": {
+    "OW-08": {
+      "path": "openwave/mamenas_visser/OW-08-full-submission.tar.gz",
+      "sha256": "31297491459d7793bb20b84cbab6d974f061123083d32e09f97492ba6d4f49f1",
+      "bytes": 2648337
+    },
+    "OW-09": {
+      "path": "openwave/mamenas_visser/OW-09-full-submission.tar.gz",
+      "sha256": "a1ef39eafc19e992db22ef8fdddc1d60f305a4c7db4dd1bdb2c23f8db4ae4efe",
+      "bytes": 3048234
+    }
+  },
+  "external_review_inputs": {
+    "PROSPECTIVE_TREE_VALIDATION.json": "c09a9b3dc13332d754116be747cbd302b42a36d29cf3873e28f2612422c963ba",
+    "PIN_LAYOUT_PROPOSAL.json": "0a0d90e5ac5273af529bc3800064bffe605ba1153a6c2df8a53c77ac10eb92e4",
+    "PROPOSED_DIFF.json": "cbe7ffb44fc4ff5d7f872ed910ada36bc080c0826ddbcccaeb00632283e2a289",
+    "ATLAS_METROLOGY_VALIDATION.json": "73093e7e745170859a3e2df77b3aeee998fc846c4e00c003bf0ea1e8abcbb398",
+    "EVALUATION_OVERLAY.json": "c3163b2cfce2d52a95890010f89cf82a16d0e5cbc2086f71e85cebf820b4e30d",
+    "FINAL_RER.diff": "3d1c80b1eb09f01593b61cd404b9e1d417ec83f5ddf4cf71661523ec9125039d",
+    "PROPOSED_RER.diff": "6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5",
+    "MODELS_MAINTAINER_PROPOSAL.md": "031a545f8a5f16f2120a53ecb504e53feedfafa9a8fc6718d785fa975bc7668c",
+    "MODELS_FORMAT_CHECK.json": "04030cc169ef9a99760324ea4733666560fc44c7e5e1e28eb761fd7769a07e25",
+    "HISTORICAL_IE_COLUMN.md": "cfe6db24c62d01a53a3eb79d8789060374bb98a3dc19557ba753248e72d29a31",
+    "MODELS_MAINTAINER_PROPOSAL.patch": "87e99dc4fa7f2e9238e6d861a92734568fc99981bc116f7ff91baa0f3e669076",
+    "TEST_HARNESS.json": "85f2c53366a9942a11b5ae5488f7d38087bf967dacd3e8cc46e611de96eee974",
+    "validation/verify_models_proposal.py": "b45eae5b5d012df64036c92633e2ccabfde6f64be92f2053d7e9c21129742ca7",
+    "validation/UPSTREAM_SOURCE.json": "8538dfb2d8aa895e436b7c330e72562fb038afcd12ee7634f74e043511f3ac0d",
+    "validation/check_models_md_88bc.py": "2d4e15d89cb37ada9367b7bcd58bb28cfbbafe1fd35da7052fab9249dd251af7",
+    "validation/upstream_live_docs_88bc.tar.gz": "4c3538bce013e723b9f7cbf03cc8280ddb6fcae0a185dd62f1c58497cb0763e6",
+    "evaluation_overlay/model/evaluation/EVIDENCE.md": "81f437d222c9d71d9a4c0a9f314e28c16670b59270a8d23eed9eeab60091a4ab",
+    "evaluation_overlay/model/evaluation/openwave_criteria.json": "91b9e447ff3233e7ea140df7a4e5e55e8cce6530c1ec176317b7b8f018843dad",
+    "evaluation_overlay/model/candidate_laws/mamenas_visser/EVALUATION.json": "6bb48c5d6895af42ae66c31cd2d0abcca094a2ca54b0411cb514824fc96f6855",
+    "test_harness/openwave/mamenas_visser/conftest.py": "27e23ef72ed8104f4e9d5d83551a0817975cbc264eaf9923ce33fd8ff7ecca35"
+  },
+  "scientific_expectation": "Full credit on both literal finite native primary criteria per independent G6; no universal SM/eV/Lorentz extension claimed.",
+  "filing_status": "HOLD: public pre-run/task/source timing and any required confirmatory execution; anonymous public source and hosted simulator verification; eligible candidate/pin transition and owner-authorized release.",
+  "publicly_retrieved": false,
+  "owner_instruction": "No PR or push",
+  "external_writes": [],
+  "platform_award_claimed": false,
+  "shared_working_head_at_delivery": "7a6a0eb84952e00f3c96d0915b5dc12d529938bf"
+}

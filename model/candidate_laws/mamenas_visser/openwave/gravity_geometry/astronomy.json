@@ -1,0 +1,5293 @@
+{
+  "uniform_density": {
+    "source_sha256": {
+      "table1.dat": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+      "table2.dat": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962"
+    },
+    "galaxies": 153,
+    "rings": 3168,
+    "selection": "Q=1 or 2, inclination >=30 deg, all published rings, distances and inclinations at catalogue values.",
+    "model": "v^2 = gas|gas| + .5 disk|disk| + .7 bulge|bulge| + A r^2, A>=0 independently by galaxy. Free-template check floats the three nonnegative baryon coefficients.",
+    "conflicts": [
+      {
+        "extra_km_s": 0,
+        "fixed": 103,
+        "free": 16
+      },
+      {
+        "extra_km_s": 5,
+        "fixed": 83,
+        "free": 5
+      }
+    ],
+    "individual": [
+      {
+        "galaxy": "CamB",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              184.552084779
+            ],
+            "limiting_radii_kpc": [
+              1.79,
+              1.47
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              282.094145002
+            ],
+            "limiting_radii_kpc": [
+              1.79,
+              1.79
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "D512-2",
+        "rings": 4,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              36.4433865017,
+              276.952511777
+            ],
+            "limiting_radii_kpc": [
+              1.92,
+              3.83
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              323.51360361
+            ],
+            "limiting_radii_kpc": [
+              1.92,
+              3.83
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "D564-8",
+        "rings": 6,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              19.626701355,
+              123.475012997
+            ],
+            "limiting_radii_kpc": [
+              2.56,
+              3.07
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              1.72305806958,
+              163.528488366
+            ],
+            "limiting_radii_kpc": [
+              3.07,
+              3.07
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "D631-7",
+        "rings": 16,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              66.6955718841,
+              108.254895437
+            ],
+            "limiting_radii_kpc": [
+              3.59,
+              7.19
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              43.9765898979,
+              123.63323152
+            ],
+            "limiting_radii_kpc": [
+              4.49,
+              7.19
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "DDO064",
+        "rings": 14,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              4.96508601177,
+              821.551873702
+            ],
+            "limiting_radii_kpc": [
+              1.88,
+              2.27
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              947.471009189
+            ],
+            "limiting_radii_kpc": [
+              2.27,
+              2.98
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "DDO154",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              202.315490321,
+              69.6161831172
+            ],
+            "limiting_radii_kpc": [
+              1.48,
+              5.92
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              122.196346208,
+              85.1669957542
+            ],
+            "limiting_radii_kpc": [
+              1.97,
+              5.92
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "DDO161",
+        "rings": 31,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              37.2111176955,
+              23.9218442401
+            ],
+            "limiting_radii_kpc": [
+              6.75,
+              12.9
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              26.2042589849,
+              28.2785535725
+            ],
+            "limiting_radii_kpc": [
+              6.75,
+              12.9
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "DDO168",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              240.63378354,
+              214.390726624
+            ],
+            "limiting_radii_kpc": [
+              2.47,
+              4.12
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              169.168917701,
+              254.451052762
+            ],
+            "limiting_radii_kpc": [
+              2.47,
+              4.12
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "DDO170",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              70.4961956137,
+              24.884610426
+            ],
+            "limiting_radii_kpc": [
+              3.36,
+              12.33
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              50.106695287,
+              29.4692650542
+            ],
+            "limiting_radii_kpc": [
+              4.86,
+              12.33
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "ESO079-G014",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              156.935876479,
+              93.7224766804
+            ],
+            "limiting_radii_kpc": [
+              8.34,
+              16.67
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              138.173907636,
+              100.583132144
+            ],
+            "limiting_radii_kpc": [
+              8.34,
+              16.67
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "ESO116-G012",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              321.62380959,
+              152.23706221
+            ],
+            "limiting_radii_kpc": [
+              2.68,
+              9.09
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              233.839781967,
+              167.383241294
+            ],
+            "limiting_radii_kpc": [
+              2.68,
+              9.09
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "ESO444-G084",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              520.988767132,
+              393.914945919
+            ],
+            "limiting_radii_kpc": [
+              1.81,
+              3.39
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              386.682732517,
+              456.871237633
+            ],
+            "limiting_radii_kpc": [
+              1.81,
+              3.39
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "ESO563-G021",
+        "rings": 30,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              674.072441915,
+              59.1373976076
+            ],
+            "limiting_radii_kpc": [
+              5.79,
+              42.41
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 9 lower",
+                "ring 25 lower",
+                "ring 2 upper",
+                "ring 29 upper"
+              ],
+              "weights": [
+                "36045026187064524882161/157721275872113806614178",
+                "2061402800576308565256/78860637936056903307089",
+                "113516342504528878613153/157721275872113806614178",
+                "106239515246520683904/4150559891371415963531"
+              ],
+              "negative_rhs": "-478860867297027573837955568503/63088510348845522645671200"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              613.369842889,
+              61.1381113818
+            ],
+            "limiting_radii_kpc": [
+              5.79,
+              42.41
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 9 lower",
+                "ring 25 lower",
+                "ring 2 upper",
+                "ring 29 upper"
+              ],
+              "weights": [
+                "36045026187064524882161/157721275872113806614178",
+                "2061402800576308565256/78860637936056903307089",
+                "113516342504528878613153/157721275872113806614178",
+                "106239515246520683904/4150559891371415963531"
+              ],
+              "negative_rhs": "-382533766687370099277812277503/63088510348845522645671200"
+            }
+          }
+        ]
+      },
+      {
+        "galaxy": "F565-V2",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              35.8940891725,
+              153.437328254
+            ],
+            "limiting_radii_kpc": [
+              7.54,
+              8.8
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              26.9233653934,
+              168.365014205
+            ],
+            "limiting_radii_kpc": [
+              7.54,
+              8.8
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F568-3",
+        "rings": 18,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              71.2078426276,
+              91.8087503913
+            ],
+            "limiting_radii_kpc": [
+              4.6,
+              17.98
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              48.145460775,
+              97.4540044803
+            ],
+            "limiting_radii_kpc": [
+              4.6,
+              17.98
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F568-V1",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              299.71997709,
+              111.430143921
+            ],
+            "limiting_radii_kpc": [
+              2.74,
+              17.63
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              230.856425489,
+              117.655674128
+            ],
+            "limiting_radii_kpc": [
+              2.74,
+              17.63
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F571-8",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              155.686106595,
+              -611.878616042
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              0.78
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              130.640636342,
+              118.330121277
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              15.55
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F571-V1",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              16.8319235268,
+              63.8401813652
+            ],
+            "limiting_radii_kpc": [
+              7.78,
+              13.59
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              9.48000277556,
+              70.1426989611
+            ],
+            "limiting_radii_kpc": [
+              7.78,
+              13.59
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F574-1",
+        "rings": 14,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              174.29896712,
+              85.4399190602
+            ],
+            "limiting_radii_kpc": [
+              3.29,
+              12.6
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              127.736204396,
+              93.4961044974
+            ],
+            "limiting_radii_kpc": [
+              3.29,
+              12.6
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F583-1",
+        "rings": 25,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              97.3032167525,
+              47.9132508489
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              15.49
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              75.0482013032,
+              52.8061386988
+            ],
+            "limiting_radii_kpc": [
+              5.4,
+              15.49
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "F583-4",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              46.4903715322,
+              150.40861168
+            ],
+            "limiting_radii_kpc": [
+              5.05,
+              7.29
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              29.6880972454,
+              168.642056221
+            ],
+            "limiting_radii_kpc": [
+              5.05,
+              7.29
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "IC2574",
+        "rings": 34,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              65.7608398738,
+              49.1095943265
+            ],
+            "limiting_radii_kpc": [
+              2.28,
+              7.1
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              29.1136069261,
+              58.2204691968
+            ],
+            "limiting_radii_kpc": [
+              6.54,
+              9.38
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "IC4202",
+        "rings": 32,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              399.39150803,
+              -16419.6574802
+            ],
+            "limiting_radii_kpc": [
+              4.73,
+              0.77
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 4 lower",
+                "ring 29 lower",
+                "ring 31 lower",
+                "ring 1 upper",
+                "ring 14 upper"
+              ],
+              "weights": [
+                "440738780021666462713559143030/912502277917677686177179370087",
+                "13861301910123599241139806737/3650009111670710744708717480348",
+                "10998913988320674916864104803/3650009111670710744708717480348",
+                "1584606596571859916881465859179/3650009111670710744708717480348",
+                "277587179113740702815011137509/3650009111670710744708717480348"
+              ],
+              "negative_rhs": "-2149992996236691378285725915460572753/365000911167071074470871748034800"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              329.563436684,
+              -15451.5346939
+            ],
+            "limiting_radii_kpc": [
+              6.27,
+              0.77
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 4 lower",
+                "ring 29 lower",
+                "ring 31 lower",
+                "ring 1 upper",
+                "ring 14 upper"
+              ],
+              "weights": [
+                "440738780021666462713559143030/912502277917677686177179370087",
+                "13861301910123599241139806737/3650009111670710744708717480348",
+                "10998913988320674916864104803/3650009111670710744708717480348",
+                "1584606596571859916881465859179/3650009111670710744708717480348",
+                "277587179113740702815011137509/3650009111670710744708717480348"
+              ],
+              "negative_rhs": "-1605452542110391659925020839313161253/365000911167071074470871748034800"
+            }
+          }
+        ]
+      },
+      {
+        "galaxy": "KK98-251",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              34.0601258366,
+              160.564122324
+            ],
+            "limiting_radii_kpc": [
+              2.06,
+              3.13
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              208.232262246
+            ],
+            "limiting_radii_kpc": [
+              3.13,
+              3.13
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0024",
+        "rings": 29,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              768.930603027,
+              111.722123107
+            ],
+            "limiting_radii_kpc": [
+              1.28,
+              11.27
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              455.820251465,
+              121.693551206
+            ],
+            "limiting_radii_kpc": [
+              1.28,
+              11.27
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0055",
+        "rings": 21,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              83.5993176985,
+              46.4966371174
+            ],
+            "limiting_radii_kpc": [
+              5.52,
+              12.89
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              62.0045897002,
+              52.6596648493
+            ],
+            "limiting_radii_kpc": [
+              5.52,
+              12.89
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0100",
+        "rings": 21,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              110.499538109,
+              139.989604507
+            ],
+            "limiting_radii_kpc": [
+              4.34,
+              9.35
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              79.3882382297,
+              153.567344791
+            ],
+            "limiting_radii_kpc": [
+              4.34,
+              9.35
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0247",
+        "rings": 26,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              558.810785322,
+              96.8452945561
+            ],
+            "limiting_radii_kpc": [
+              1.08,
+              14.01
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              380.858435246,
+              104.436486939
+            ],
+            "limiting_radii_kpc": [
+              1.61,
+              14.01
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0289",
+        "rings": 28,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              103.864196778,
+              7.23100764461
+            ],
+            "limiting_radii_kpc": [
+              10.6,
+              65.07
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              89.5308041118,
+              7.6868300783
+            ],
+            "limiting_radii_kpc": [
+              10.6,
+              65.07
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0300",
+        "rings": 25,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              215.784493945,
+              89.7795838007
+            ],
+            "limiting_radii_kpc": [
+              1.36,
+              10.45
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              141.910199126,
+              99.6511526751
+            ],
+            "limiting_radii_kpc": [
+              3.17,
+              10.45
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0801",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              848.545697105,
+              12.3705982965
+            ],
+            "limiting_radii_kpc": [
+              1.96,
+              52.86
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              402.117125677,
+              13.1991062421
+            ],
+            "limiting_radii_kpc": [
+              1.96,
+              52.86
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC0891",
+        "rings": 18,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              110.409571538,
+              -1045.51233425
+            ],
+            "limiting_radii_kpc": [
+              10.64,
+              3.24
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 0 lower",
+                "ring 9 lower",
+                "ring 2 upper",
+                "ring 14 upper",
+                "ring 17 upper"
+              ],
+              "weights": [
+                "1361583970246770319804139816521/35887002307116376898490393963192",
+                "2420173038012582136898836547245/4485875288389547112311299245399",
+                "1087200869441002405892575918198/4485875288389547112311299245399",
+                "1759100202236360295498428637727/35887002307116376898490393963192",
+                "196138619791857080869021907725/1495291762796515704103766415133"
+              ],
+              "negative_rhs": "-8502726553281807017076928878397276299/4784933640948850253132052528425600"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              91.7494932409,
+              -811.173056699
+            ],
+            "limiting_radii_kpc": [
+              10.64,
+              3.24
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC1003",
+        "rings": 36,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              91.2806784463,
+              14.4738400665
+            ],
+            "limiting_radii_kpc": [
+              6.22,
+              30.24
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              71.1196047913,
+              15.8462383056
+            ],
+            "limiting_radii_kpc": [
+              7.87,
+              30.24
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC1090",
+        "rings": 24,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              108.460029875,
+              23.0882809641
+            ],
+            "limiting_radii_kpc": [
+              5.09,
+              30.09
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              79.3468191551,
+              25.0062006293
+            ],
+            "limiting_radii_kpc": [
+              9.11,
+              30.09
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2403",
+        "rings": 73,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              3054.19399238,
+              45.3073356202
+            ],
+            "limiting_radii_kpc": [
+              0.76,
+              20.87
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 43 lower",
+                "ring 72 lower",
+                "ring 22 upper",
+                "ring 52 upper"
+              ],
+              "weights": [
+                "968239487746683639591/2005262230409659824131",
+                "52083105511207127008/2005262230409659824131",
+                "479361747880407041052/2005262230409659824131",
+                "505577889271362016480/2005262230409659824131"
+              ],
+              "negative_rhs": "-2756132385205423535265561/2718999634453776032720"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1964.33942175,
+              48.7994166778
+            ],
+            "limiting_radii_kpc": [
+              0.76,
+              20.87
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2683",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              162.798016394,
+              32.5843031347
+            ],
+            "limiting_radii_kpc": [
+              5.77,
+              34.62
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              122.712020039,
+              34.3656305515
+            ],
+            "limiting_radii_kpc": [
+              8.66,
+              34.62
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2841",
+        "rings": 50,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1375.79310141,
+              23.8729429585
+            ],
+            "limiting_radii_kpc": [
+              4.47,
+              63.64
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1238.73721304,
+              24.6923156398
+            ],
+            "limiting_radii_kpc": [
+              4.47,
+              63.64
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2903",
+        "rings": 34,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              238.496999953,
+              -122171.643555
+            ],
+            "limiting_radii_kpc": [
+              7.68,
+              0.32
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 16 lower",
+                "ring 0 upper",
+                "ring 19 upper",
+                "ring 31 upper"
+              ],
+              "weights": [
+                "808235018451894517/1786351717652565606",
+                "5740859530208908611/17268066603974800858",
+                "10466726010988237361/51804199811924402574",
+                "676079675204498387/51804199811924402574"
+              ],
+              "negative_rhs": "-54482622293671094982138/8634033301987400429"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              205.351519267,
+              -113724.37793
+            ],
+            "limiting_radii_kpc": [
+              7.68,
+              0.32
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 16 lower",
+                "ring 0 upper",
+                "ring 19 upper",
+                "ring 31 upper"
+              ],
+              "weights": [
+                "808235018451894517/1786351717652565606",
+                "5740859530208908611/17268066603974800858",
+                "10466726010988237361/51804199811924402574",
+                "676079675204498387/51804199811924402574"
+              ],
+              "negative_rhs": "-40654110926660449409978/8634033301987400429"
+            }
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2915",
+        "rings": 30,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              183.525490889,
+              126.271998087
+            ],
+            "limiting_radii_kpc": [
+              3.01,
+              9.7
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              133.194920586,
+              138.382743118
+            ],
+            "limiting_radii_kpc": [
+              3.01,
+              9.7
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2955",
+        "rings": 24,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              3110.46565333,
+              41.7541326116
+            ],
+            "limiting_radii_kpc": [
+              0.75,
+              35.43
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              530.021208889,
+              44.0285166977
+            ],
+            "limiting_radii_kpc": [
+              0.75,
+              35.43
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2976",
+        "rings": 27,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              241.183312301,
+              1739.30984494
+            ],
+            "limiting_radii_kpc": [
+              1.29,
+              2.27
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              9.64414965986,
+              1961.70888238
+            ],
+            "limiting_radii_kpc": [
+              2.1,
+              2.27
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC2998",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              76.59627744,
+              19.5303148347
+            ],
+            "limiting_radii_kpc": [
+              12.5,
+              42.28
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              64.66027744,
+              20.7638133655
+            ],
+            "limiting_radii_kpc": [
+              12.5,
+              42.28
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3109",
+        "rings": 25,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              161.276442308,
+              151.839665885
+            ],
+            "limiting_radii_kpc": [
+              0.52,
+              6.45
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              73.7556997085,
+              172.223056307
+            ],
+            "limiting_radii_kpc": [
+              4.9,
+              6.45
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3198",
+        "rings": 43,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              340.193149028,
+              11.6869087377
+            ],
+            "limiting_radii_kpc": [
+              2.89,
+              44.08
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              244.468720442,
+              12.5438105595
+            ],
+            "limiting_radii_kpc": [
+              2.89,
+              44.08
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3521",
+        "rings": 41,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              76.8263747982,
+              173.116008329
+            ],
+            "limiting_radii_kpc": [
+              13.32,
+              15.49
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              67.1179050672,
+              182.126027144
+            ],
+            "limiting_radii_kpc": [
+              13.32,
+              17.74
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3726",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              47.6017170272,
+              46.6821286852
+            ],
+            "limiting_radii_kpc": [
+              8.72,
+              30.08
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              28.9269421766,
+              49.1633224522
+            ],
+            "limiting_radii_kpc": [
+              8.72,
+              30.08
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3741",
+        "rings": 21,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              112.752977223,
+              88.1402133659
+            ],
+            "limiting_radii_kpc": [
+              0.93,
+              6.54
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              47.5729464286,
+              103.442423243
+            ],
+            "limiting_radii_kpc": [
+              2.8,
+              6.54
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3769",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              60.3248648052,
+              18.3224231598
+            ],
+            "limiting_radii_kpc": [
+              8.72,
+              37.16
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              46.9763461619,
+              19.5390513385
+            ],
+            "limiting_radii_kpc": [
+              8.72,
+              37.16
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3877",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              226.01179249,
+              176.18498593
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              11.35
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              163.436191214,
+              192.214794388
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              11.35
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3893",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              142.269846922,
+              126.460591757
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              19.05
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              109.429394053,
+              132.991271485
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              19.05
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3917",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              283.201338776,
+              109.179425968
+            ],
+            "limiting_radii_kpc": [
+              3.5,
+              13.94
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              220.752359184,
+              117.69614756
+            ],
+            "limiting_radii_kpc": [
+              3.5,
+              13.94
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3949",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              891.34804498
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              6.11
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              951.216094192
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              6.11
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3953",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              186.745263791,
+              179.360614718
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              15.68
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              148.670863745,
+              190.179674485
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              15.68
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3972",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              187.321177783,
+              262.34430301
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              8.72
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              142.549513272,
+              283.517815341
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              8.72
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC3992",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              255.553050046,
+              30.6721429292
+            ],
+            "limiting_radii_kpc": [
+              9.19,
+              46.02
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              230.628858661,
+              32.0060489213
+            ],
+            "limiting_radii_kpc": [
+              9.19,
+              46.02
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4010",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              92.7102538157,
+              135.144966881
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              10.47
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              72.3902236024,
+              148.281148029
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              10.47
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4013",
+        "rings": 36,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              77.6913345655,
+              35.5614070529
+            ],
+            "limiting_radii_kpc": [
+              7.69,
+              30.31
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              50.096291407,
+              37.7547330069
+            ],
+            "limiting_radii_kpc": [
+              9.12,
+              30.31
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4051",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              168.174611918
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              12.19
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              181.936749686
+            ],
+            "limiting_radii_kpc": [
+              6.98,
+              12.19
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4068",
+        "rings": 6,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              47.2111921274,
+              382.728310627
+            ],
+            "limiting_radii_kpc": [
+              1.91,
+              1.91
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              511.562498287
+            ],
+            "limiting_radii_kpc": [
+              1.91,
+              1.91
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4085",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              12.6522256063,
+              435.584556433
+            ],
+            "limiting_radii_kpc": [
+              5.32,
+              5.32
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              491.410210795
+            ],
+            "limiting_radii_kpc": [
+              5.32,
+              5.32
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4088",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              9.43880670252,
+              63.9478839464
+            ],
+            "limiting_radii_kpc": [
+              21.48,
+              17.42
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              6.54537849075,
+              70.3903251011
+            ],
+            "limiting_radii_kpc": [
+              21.48,
+              17.42
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4100",
+        "rings": 24,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              364.713765061,
+              66.7165097286
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              22.76
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              294.283485801,
+              70.7028607715
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              22.76
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4138",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              178.397885103,
+              158.752053313
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              13.47
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              120.672519448,
+              169.526911683
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              13.47
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4157",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              19.6312705066,
+              61.7860595601
+            ],
+            "limiting_radii_kpc": [
+              20.9,
+              29.61
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              16.243069687,
+              64.7002242367
+            ],
+            "limiting_radii_kpc": [
+              20.9,
+              29.61
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4183",
+        "rings": 23,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              132.190025606,
+              44.3198203742
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              18.93
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              96.5297875571,
+              48.1987649329
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              18.93
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4217",
+        "rings": 19,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              17.2572382154,
+              -11698.9159466
+            ],
+            "limiting_radii_kpc": [
+              11.35,
+              0.87
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              7.37861618596,
+              -10492.6799841
+            ],
+            "limiting_radii_kpc": [
+              13.12,
+              0.87
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC4559",
+        "rings": 32,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              40.4508148285,
+              40.015973156
+            ],
+            "limiting_radii_kpc": [
+              12.43,
+              20.97
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              33.603135564,
+              43.4759651649
+            ],
+            "limiting_radii_kpc": [
+              12.43,
+              20.97
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5005",
+        "rings": 18,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              760.318129703
+            ],
+            "limiting_radii_kpc": [
+              11.47,
+              11.47
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              789.012065363
+            ],
+            "limiting_radii_kpc": [
+              11.47,
+              11.47
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5033",
+        "rings": 22,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              170.946378541,
+              20.6208982933
+            ],
+            "limiting_radii_kpc": [
+              10.28,
+              44.59
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 0 lower",
+                "ring 8 lower",
+                "ring 21 lower",
+                "ring 2 upper",
+                "ring 12 upper"
+              ],
+              "weights": [
+                "3411570676363202576869602074578/128708459692211748782798907167207",
+                "72104317685842325158303639929972/128708459692211748782798907167207",
+                "677497982303951833477045271061/128708459692211748782798907167207",
+                "22944097261392479648742705933595/128708459692211748782798907167207",
+                "29570976086309789565405913958001/128708459692211748782798907167207"
+              ],
+              "negative_rhs": "-56958686113207178336243160107060957/128708459692211748782798907167207"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              151.784468444,
+              21.7449921718
+            ],
+            "limiting_radii_kpc": [
+              10.28,
+              44.59
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5055",
+        "rings": 28,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              69.268554208,
+              10.3275429176
+            ],
+            "limiting_radii_kpc": [
+              14.3,
+              54.59
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 7 lower",
+                "ring 18 lower",
+                "ring 13 upper",
+                "ring 23 upper"
+              ],
+              "weights": [
+                "93573785575671892848/110539263676161808064471",
+                "62907670330090599870959/110539263676161808064471",
+                "22077528825760842834108/110539263676161808064471",
+                "25460490734734693466556/110539263676161808064471"
+              ],
+              "negative_rhs": "-5232703297764018387584161791/2763481591904045201611775"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              59.4196618417,
+              10.9943062039
+            ],
+            "limiting_radii_kpc": [
+              14.3,
+              54.59
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 7 lower",
+                "ring 18 lower",
+                "ring 13 upper",
+                "ring 23 upper"
+              ],
+              "weights": [
+                "93573785575671892848/110539263676161808064471",
+                "62907670330090599870959/110539263676161808064471",
+                "22077528825760842834108/110539263676161808064471",
+                "25460490734734693466556/110539263676161808064471"
+              ],
+              "negative_rhs": "-133237984990983213342062216/2763481591904045201611775"
+            }
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5371",
+        "rings": 19,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              645.96875,
+              16.7239290653
+            ],
+            "limiting_radii_kpc": [
+              2.88,
+              43.32
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              431.968942901,
+              17.9468708782
+            ],
+            "limiting_radii_kpc": [
+              2.88,
+              43.32
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5585",
+        "rings": 24,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1361.22928994,
+              74.3009783419
+            ],
+            "limiting_radii_kpc": [
+              0.26,
+              10.96
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 11 lower",
+                "ring 4 upper",
+                "ring 20 upper",
+                "ring 21 upper"
+              ],
+              "weights": [
+                "21036550380046357643/57415999451849814798",
+                "34863156423994827211/57415999451849814798",
+                "129768348094860643/57415999451849814798",
+                "1386524299713769301/57415999451849814798"
+              ],
+              "negative_rhs": "-1143549222099941483423239/7655466593579975306400"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              174.675189142,
+              83.0754202408
+            ],
+            "limiting_radii_kpc": [
+              2.74,
+              10.96
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5907",
+        "rings": 19,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              705.996179978,
+              17.8564434794
+            ],
+            "limiting_radii_kpc": [
+              5.03,
+              50.33
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              634.259601437,
+              18.8098174145
+            ],
+            "limiting_radii_kpc": [
+              5.03,
+              50.33
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC5985",
+        "rings": 33,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1435.54172253,
+              61.0696676357
+            ],
+            "limiting_radii_kpc": [
+              3.54,
+              34.72
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 6 lower",
+                "ring 31 lower",
+                "ring 0 upper",
+                "ring 19 upper",
+                "nonnegative coefficient 0"
+              ],
+              "weights": [
+                "868646643758512071969130000/428412654060929661187278166231",
+                "122060032890066433197896000/428412654060929661187278166231",
+                "289114459707194325281130000/428412654060929661187278166231",
+                "547942960080778718447616000/428412654060929661187278166231",
+                "426584889964493109638382394231/428412654060929661187278166231"
+              ],
+              "negative_rhs": "-613478267323486562749251399825/428412654060929661187278166231"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1322.24341947,
+              63.6205221346
+            ],
+            "limiting_radii_kpc": [
+              4.97,
+              34.72
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6015",
+        "rings": 44,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              2933.69094353,
+              28.8574088104
+            ],
+            "limiting_radii_kpc": [
+              1.32,
+              29.23
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 8 lower",
+                "ring 24 lower",
+                "ring 18 upper",
+                "ring 43 upper"
+              ],
+              "weights": [
+                "6389713839490962684027/12375026107601743988819",
+                "974700411291371864552/12375026107601743988819",
+                "4963066616058990330961/12375026107601743988819",
+                "461604279227369993/120145884539822757173"
+              ],
+              "negative_rhs": "-6340111245028443937877685/12375026107601743988819"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              2408.55320248,
+              30.864682045
+            ],
+            "limiting_radii_kpc": [
+              1.32,
+              29.23
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6195",
+        "rings": 23,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              15.3029301473,
+              31.0214850692
+            ],
+            "limiting_radii_kpc": [
+              36.43,
+              36.43
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              13.627905815,
+              33.0536670864
+            ],
+            "limiting_radii_kpc": [
+              36.43,
+              36.43
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6503",
+        "rings": 31,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              327.513526779,
+              30.5690846683
+            ],
+            "limiting_radii_kpc": [
+              3.79,
+              21.29
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 5 lower",
+                "ring 27 lower",
+                "ring 2 upper",
+                "ring 17 upper"
+              ],
+              "weights": [
+                "1202108851594996354944/2272853860121560456115",
+                "16128457821551436416/454570772024312091223",
+                "136327881736149057219/454570772024312091223",
+                "308463310738061632996/2272853860121560456115"
+              ],
+              "negative_rhs": "-1385461103398017298653468/2272853860121560456115"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              251.977990267,
+              33.4040764534
+            ],
+            "limiting_radii_kpc": [
+              3.79,
+              21.29
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6674",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              522.208233497,
+              11.9184608046
+            ],
+            "limiting_radii_kpc": [
+              7.49,
+              72.41
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              478.981929087,
+              12.432459095
+            ],
+            "limiting_radii_kpc": [
+              7.49,
+              72.41
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6789",
+        "rings": 4,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              1365.63879277,
+              16088.4377163
+            ],
+            "limiting_radii_kpc": [
+              0.51,
+              0.51
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              454.450788158,
+              18768.1762784
+            ],
+            "limiting_radii_kpc": [
+              0.51,
+              0.51
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC6946",
+        "rings": 58,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              248.237502946,
+              -30675.2307479
+            ],
+            "limiting_radii_kpc": [
+              4.12,
+              0.19
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              157.807207913,
+              102.246625367
+            ],
+            "limiting_radii_kpc": [
+              4.12,
+              17.87
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC7331",
+        "rings": 36,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              46.8329901333,
+              -24.7612738511
+            ],
+            "limiting_radii_kpc": [
+              15.0,
+              4.27
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              37.0329901333,
+              43.9546192693
+            ],
+            "limiting_radii_kpc": [
+              15.0,
+              34.23
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC7793",
+        "rings": 46,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              82.7421598639,
+              185.921573408
+            ],
+            "limiting_radii_kpc": [
+              4.2,
+              7.87
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              38.8079195011,
+              205.909658055
+            ],
+            "limiting_radii_kpc": [
+              4.2,
+              7.87
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "NGC7814",
+        "rings": 18,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              284.596537529,
+              119.335210997
+            ],
+            "limiting_radii_kpc": [
+              8.37,
+              19.53
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              254.835015109,
+              125.649757473
+            ],
+            "limiting_radii_kpc": [
+              8.37,
+              19.53
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC00128",
+        "rings": 22,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              149.64945664,
+              7.69184705704
+            ],
+            "limiting_radii_kpc": [
+              6.25,
+              48.77
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              128.60625664,
+              8.23775155435
+            ],
+            "limiting_radii_kpc": [
+              6.25,
+              53.75
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC00191",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              725.660509886,
+              63.0798902414
+            ],
+            "limiting_radii_kpc": [
+              0.62,
+              9.98
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              349.108378508,
+              72.2716203951
+            ],
+            "limiting_radii_kpc": [
+              1.12,
+              9.98
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC00634",
+        "rings": 4,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              74.9036943783,
+              38.4431312606
+            ],
+            "limiting_radii_kpc": [
+              9.01,
+              18.01
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              64.1806230837,
+              42.1920510568
+            ],
+            "limiting_radii_kpc": [
+              9.01,
+              18.01
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC00731",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              340.627701968,
+              58.1428507218
+            ],
+            "limiting_radii_kpc": [
+              0.91,
+              10.91
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              203.112053967,
+              65.9981386748
+            ],
+            "limiting_radii_kpc": [
+              1.81,
+              10.91
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC00891",
+        "rings": 5,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              94.6595227875,
+              75.3274301849
+            ],
+            "limiting_radii_kpc": [
+              4.45,
+              7.39
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              70.2686630476,
+              88.3282120629
+            ],
+            "limiting_radii_kpc": [
+              4.45,
+              7.39
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC01281",
+        "rings": 25,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              5171.484375,
+              214.008455789
+            ],
+            "limiting_radii_kpc": [
+              0.08,
+              4.99
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              5171.484375,
+              245.895877928
+            ],
+            "limiting_radii_kpc": [
+              0.08,
+              4.99
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC02259",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1163.32112649,
+              147.923488068
+            ],
+            "limiting_radii_kpc": [
+              1.02,
+              8.14
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              811.533352557,
+              164.147552204
+            ],
+            "limiting_radii_kpc": [
+              1.02,
+              8.14
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC02487",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              437.285071229,
+              20.5152926013
+            ],
+            "limiting_radii_kpc": [
+              9.93,
+              70.33
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              404.528078422,
+              21.2231942045
+            ],
+            "limiting_radii_kpc": [
+              9.93,
+              70.33
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC02885",
+        "rings": 19,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              3908.23461246,
+              18.2233410906
+            ],
+            "limiting_radii_kpc": [
+              1.7,
+              74.07
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              3034.53219031,
+              18.8621976128
+            ],
+            "limiting_radii_kpc": [
+              1.7,
+              74.07
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC02916",
+        "rings": 43,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              166.81880935,
+              -954.197590139
+            ],
+            "limiting_radii_kpc": [
+              8.14,
+              2.21
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 4 lower",
+                "ring 20 lower",
+                "ring 42 lower",
+                "ring 10 upper",
+                "ring 38 upper"
+              ],
+              "weights": [
+                "2784635250319539288077483078793/7814927736669678850004711412986",
+                "2168314835043667499936553313078/11722391605004518275007067119479",
+                "39804645595617782254110292466/11722391605004518275007067119479",
+                "1723034241636787789860783006363/3907463868334839425002355706493",
+                "112144349317040460745219917771/7814927736669678850004711412986"
+              ],
+              "negative_rhs": "-403041995563487050606486741625415879/195373193416741971250117785324650"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              135.600691522,
+              -495.566521979
+            ],
+            "limiting_radii_kpc": [
+              8.14,
+              2.21
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 4 lower",
+                "ring 20 lower",
+                "ring 10 upper",
+                "ring 38 upper",
+                "nonnegative coefficient 3"
+              ],
+              "weights": [
+                "953167395663939305243250000/11185991987752534312682536957",
+                "493271878702409998657310000/11185991987752534312682536957",
+                "1178844730936461361840890000/11185991987752534312682536957",
+                "31141069103056021060310000/11185991987752534312682536957",
+                "8529566913346667625880776957/11185991987752534312682536957"
+              ],
+              "negative_rhs": "-216620671130293389835619742400/11185991987752534312682536957"
+            }
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC02953",
+        "rings": 115,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              772.319003689,
+              19.7847554328
+            ],
+            "limiting_radii_kpc": [
+              5.32,
+              59.99
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 67 lower",
+                "ring 90 lower",
+                "ring 41 upper",
+                "ring 76 upper",
+                "ring 113 upper"
+              ],
+              "weights": [
+                "32135609597781583223162539498298/108460777954362074878278519242735",
+                "25932072642530608384615580683139/108460777954362074878278519242735",
+                "8797002000810429516025959124161/108460777954362074878278519242735",
+                "7265683910734153014555912757109/21692155590872414975655703848547",
+                "5267674159568688681694876151592/108460777954362074878278519242735"
+              ],
+              "negative_rhs": "-86191943546043011412348663623130395799/43384311181744829951311407697094000"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              671.302835449,
+              20.5878008701
+            ],
+            "limiting_radii_kpc": [
+              5.32,
+              59.99
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC03205",
+        "rings": 48,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              885.11124227,
+              34.1777769683
+            ],
+            "limiting_radii_kpc": [
+              4.15,
+              40.04
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              771.045340107,
+              35.7627304763
+            ],
+            "limiting_radii_kpc": [
+              4.15,
+              40.04
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC03546",
+        "rings": 30,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              134.142404327,
+              57.3196752914
+            ],
+            "limiting_radii_kpc": [
+              11.14,
+              22.92
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              118.344609652,
+              61.2829255678
+            ],
+            "limiting_radii_kpc": [
+              11.14,
+              22.92
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC03580",
+        "rings": 47,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              88.8828422477,
+              -2341.43404656
+            ],
+            "limiting_radii_kpc": [
+              7.53,
+              1.03
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              71.7049844006,
+              -1543.99790744
+            ],
+            "limiting_radii_kpc": [
+              7.53,
+              1.03
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC04278",
+        "rings": 25,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              109.715929688,
+              242.298243751
+            ],
+            "limiting_radii_kpc": [
+              5.13,
+              6.51
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              87.8668517189,
+              269.150469206
+            ],
+            "limiting_radii_kpc": [
+              5.13,
+              6.51
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC04325",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1164.0794898,
+              304.218162064
+            ],
+            "limiting_radii_kpc": [
+              1.4,
+              5.59
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              904.640714286,
+              339.180287761
+            ],
+            "limiting_radii_kpc": [
+              1.4,
+              5.59
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC04483",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              235.989843029,
+              506.993169865
+            ],
+            "limiting_radii_kpc": [
+              0.57,
+              1.21
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              731.363089953
+            ],
+            "limiting_radii_kpc": [
+              1.21,
+              1.21
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC04499",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              116.184297388,
+              91.0546490636
+            ],
+            "limiting_radii_kpc": [
+              2.73,
+              8.18
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              62.9835299011,
+              104.527488179
+            ],
+            "limiting_radii_kpc": [
+              2.73,
+              8.18
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05005",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              1.40542474978,
+              24.8920151085
+            ],
+            "limiting_radii_kpc": [
+              21.07,
+              28.61
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.409818879718,
+              26.744111074
+            ],
+            "limiting_radii_kpc": [
+              22.72,
+              28.61
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05253",
+        "rings": 73,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              251.764271665,
+              17.9309169291
+            ],
+            "limiting_radii_kpc": [
+              4.94,
+              46.67
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 15 lower",
+                "ring 59 lower",
+                "ring 56 upper",
+                "ring 70 upper",
+                "nonnegative coefficient 3"
+              ],
+              "weights": [
+                "39757819170945572576805000/2043282667528596084494612943683",
+                "4871484206185560024816000000/2043282667528596084494612943683",
+                "3186084428179736462592801250/2043282667528596084494612943683",
+                "1353728237513303235002363750/2043282667528596084494612943683",
+                "2033831612837546539199624973683/2043282667528596084494612943683"
+              ],
+              "negative_rhs": "-22623260936590361356923284309175/4086565335057192168989225887366"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              185.821483646,
+              18.9763288037
+            ],
+            "limiting_radii_kpc": [
+              6.66,
+              46.67
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05414",
+        "rings": 6,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              80.1547570193,
+              253.5243161
+            ],
+            "limiting_radii_kpc": [
+              3.42,
+              4.11
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              48.498298021,
+              298.574961076
+            ],
+            "limiting_radii_kpc": [
+              4.11,
+              4.11
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05716",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              288.618975939,
+              39.882647353
+            ],
+            "limiting_radii_kpc": [
+              2.07,
+              11.4
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              199.001948704,
+              46.1037923207
+            ],
+            "limiting_radii_kpc": [
+              2.07,
+              11.4
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05721",
+        "rings": 23,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              950.492844632,
+              213.500232238
+            ],
+            "limiting_radii_kpc": [
+              1.53,
+              6.74
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              711.909393823,
+              236.580914466
+            ],
+            "limiting_radii_kpc": [
+              1.53,
+              6.74
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05750",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              14.6566655188,
+              31.0472189955
+            ],
+            "limiting_radii_kpc": [
+              6.6,
+              22.85
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              6.27741850321,
+              33.659632749
+            ],
+            "limiting_radii_kpc": [
+              6.6,
+              22.85
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05764",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              955.317902533,
+              275.963886176
+            ],
+            "limiting_radii_kpc": [
+              1.09,
+              3.62
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              697.29255648,
+              326.519424773
+            ],
+            "limiting_radii_kpc": [
+              1.45,
+              3.62
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05829",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              9.91857477051,
+              155.313260632
+            ],
+            "limiting_radii_kpc": [
+              6.91,
+              6.91
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              1.3737321485,
+              175.502545651
+            ],
+            "limiting_radii_kpc": [
+              6.91,
+              6.91
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05918",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              30.2915486392,
+              187.340641276
+            ],
+            "limiting_radii_kpc": [
+              1.67,
+              4.46
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.266700516801,
+              220.847247079
+            ],
+            "limiting_radii_kpc": [
+              4.46,
+              4.46
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC05986",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              489.808598276,
+              196.009481288
+            ],
+            "limiting_radii_kpc": [
+              2.51,
+              9.41
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              393.732706264,
+              211.98385002
+            ],
+            "limiting_radii_kpc": [
+              3.13,
+              9.41
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06399",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              116.561651367,
+              179.685637551
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              7.85
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              86.9756976263,
+              198.282740882
+            ],
+            "limiting_radii_kpc": [
+              4.37,
+              7.85
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06446",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              375.164354604,
+              139.819068436
+            ],
+            "limiting_radii_kpc": [
+              1.74,
+              9.52
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              249.322103316,
+              153.136895567
+            ],
+            "limiting_radii_kpc": [
+              1.74,
+              9.52
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06614",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              13.097816735,
+              17.2081395502
+            ],
+            "limiting_radii_kpc": [
+              34.96,
+              64.59
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              11.768248847,
+              17.8948822591
+            ],
+            "limiting_radii_kpc": [
+              34.96,
+              64.59
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06667",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              312.072004228,
+              156.777125238
+            ],
+            "limiting_radii_kpc": [
+              1.74,
+              7.85
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              215.625974369,
+              173.848811716
+            ],
+            "limiting_radii_kpc": [
+              1.74,
+              7.85
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06786",
+        "rings": 45,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              896.983866041,
+              46.9865667704
+            ],
+            "limiting_radii_kpc": [
+              4.22,
+              34.05
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              787.28844141,
+              49.1320684404
+            ],
+            "limiting_radii_kpc": [
+              4.22,
+              34.05
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06787",
+        "rings": 71,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              620.934468594,
+              -1586.80137759
+            ],
+            "limiting_radii_kpc": [
+              4.61,
+              2.13
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 3 lower",
+                "ring 48 lower",
+                "ring 70 lower",
+                "ring 44 upper",
+                "ring 64 upper"
+              ],
+              "weights": [
+                "225323488047457377081980126685/48168482882741348202647215745731",
+                "3281108091523784241678671320352/6881211840391621171806745106533",
+                "251840391080818652047842883929/6881211840391621171806745106533",
+                "18143022637295740728516557650644/48168482882741348202647215745731",
+                "5069497379165929840963078538435/48168482882741348202647215745731"
+              ],
+              "negative_rhs": "-3547580545234968531409443798274654443/4816848288274134820264721574573100"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              514.09796773,
+              -1062.10389693
+            ],
+            "limiting_radii_kpc": [
+              4.61,
+              2.13
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06818",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              34.5696182478,
+              202.345437435
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              6.98
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              19.1094177933,
+              224.286965008
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              6.98
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06917",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              160.049861224,
+              152.442849402
+            ],
+            "limiting_radii_kpc": [
+              3.5,
+              10.47
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              117.728996708,
+              165.53341881
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              10.47
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06923",
+        "rings": 6,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              92.9496040005,
+              340.571495102
+            ],
+            "limiting_radii_kpc": [
+              3.72,
+              5.16
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              52.1934472193,
+              381.54709753
+            ],
+            "limiting_radii_kpc": [
+              3.72,
+              5.16
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06930",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              60.4805263388,
+              65.5696723465
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              16.61
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              38.5193935377,
+              70.9159653357
+            ],
+            "limiting_radii_kpc": [
+              5.24,
+              16.61
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC06983",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              297.167620851,
+              100.264627325
+            ],
+            "limiting_radii_kpc": [
+              2.61,
+              14.86
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              207.767876279,
+              107.487718029
+            ],
+            "limiting_radii_kpc": [
+              2.61,
+              14.86
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07089",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              17.486905371,
+              130.467050859
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              8.72
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              5.19185633811,
+              145.012333242
+            ],
+            "limiting_radii_kpc": [
+              6.11,
+              8.72
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07125",
+        "rings": 13,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              21.4094868827,
+              15.02794487
+            ],
+            "limiting_radii_kpc": [
+              7.2,
+              18.68
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              12.9893479938,
+              17.4581453845
+            ],
+            "limiting_radii_kpc": [
+              7.2,
+              18.68
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07151",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              545.8914,
+              215.800981818
+            ],
+            "limiting_radii_kpc": [
+              1.5,
+              5.5
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              346.335844444,
+              247.057180165
+            ],
+            "limiting_radii_kpc": [
+              1.5,
+              5.5
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07232",
+        "rings": 4,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              443.087596669,
+              4761.94541939
+            ],
+            "limiting_radii_kpc": [
+              0.82,
+              0.82
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              71.2850981559,
+              5698.88771565
+            ],
+            "limiting_radii_kpc": [
+              0.82,
+              0.82
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07261",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              32.1121367665,
+              211.382578576
+            ],
+            "limiting_radii_kpc": [
+              4.76,
+              6.67
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              13.3104984641,
+              235.411044103
+            ],
+            "limiting_radii_kpc": [
+              4.76,
+              6.67
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07323",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              64.6186846887,
+              246.132120842
+            ],
+            "limiting_radii_kpc": [
+              4.07,
+              5.82
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              32.291293639,
+              277.854112788
+            ],
+            "limiting_radii_kpc": [
+              4.07,
+              5.82
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07399",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1616.59782317,
+              425.444056056
+            ],
+            "limiting_radii_kpc": [
+              0.61,
+              6.13
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1058.41547971,
+              460.931283581
+            ],
+            "limiting_radii_kpc": [
+              1.22,
+              6.13
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07524",
+        "rings": 31,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              106.087279983,
+              58.645729072
+            ],
+            "limiting_radii_kpc": [
+              3.45,
+              10.69
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              72.3863172771,
+              66.9939313645
+            ],
+            "limiting_radii_kpc": [
+              3.79,
+              10.69
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07559",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              302.738607071
+            ],
+            "limiting_radii_kpc": [
+              2.53,
+              2.53
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              382.024332516
+            ],
+            "limiting_radii_kpc": [
+              2.53,
+              2.53
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07577",
+        "rings": 9,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              342.669952032
+            ],
+            "limiting_radii_kpc": [
+              1.69,
+              1.69
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              469.24115052
+            ],
+            "limiting_radii_kpc": [
+              1.69,
+              1.69
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07603",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              382.463743407,
+              333.946969293
+            ],
+            "limiting_radii_kpc": [
+              1.37,
+              4.11
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              234.062309771,
+              381.868778897
+            ],
+            "limiting_radii_kpc": [
+              1.71,
+              4.11
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07690",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              94.6845374892,
+              293.823473199
+            ],
+            "limiting_radii_kpc": [
+              1.18,
+              4.13
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              340.695999859
+            ],
+            "limiting_radii_kpc": [
+              4.13,
+              4.13
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC07866",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              467.747779801
+            ],
+            "limiting_radii_kpc": [
+              2.32,
+              2.32
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              571.697690621
+            ],
+            "limiting_radii_kpc": [
+              2.32,
+              2.32
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC08286",
+        "rings": 17,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              788.72265928,
+              121.041607881
+            ],
+            "limiting_radii_kpc": [
+              1.9,
+              8.04
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              631.243434903,
+              136.01648474
+            ],
+            "limiting_radii_kpc": [
+              1.9,
+              8.04
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC08490",
+        "rings": 30,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              679.453016869,
+              82.4951102914
+            ],
+            "limiting_radii_kpc": [
+              1.36,
+              10.15
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              423.99237673,
+              92.0609818244
+            ],
+            "limiting_radii_kpc": [
+              1.36,
+              10.15
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC08550",
+        "rings": 11,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              497.125092996,
+              137.463659431
+            ],
+            "limiting_radii_kpc": [
+              0.97,
+              5.36
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              239.679925031,
+              161.828774156
+            ],
+            "limiting_radii_kpc": [
+              1.47,
+              5.36
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC08699",
+        "rings": 41,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              1105.1211534,
+              64.2979406653
+            ],
+            "limiting_radii_kpc": [
+              1.73,
+              25.7
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              546.326351933,
+              67.6734648973
+            ],
+            "limiting_radii_kpc": [
+              2.83,
+              25.7
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC08837",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              13.7177457467,
+              176.259606009
+            ],
+            "limiting_radii_kpc": [
+              3.68,
+              4.2
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              213.391125283
+            ],
+            "limiting_radii_kpc": [
+              4.2,
+              4.2
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC09037",
+        "rings": 22,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              21.8440410035,
+              -206.843477451
+            ],
+            "limiting_radii_kpc": [
+              17.0,
+              2.43
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              17.1589198962,
+              -49.0931345154
+            ],
+            "limiting_radii_kpc": [
+              17.0,
+              2.43
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC09133",
+        "rings": 68,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              221.94919855,
+              4.54635986951
+            ],
+            "limiting_radii_kpc": [
+              8.31,
+              108.31
+            ],
+            "floating_all_three_feasible": false,
+            "rational_contradiction": {
+              "inequalities": [
+                "ring 32 lower",
+                "ring 52 lower",
+                "ring 14 upper",
+                "ring 47 upper",
+                "ring 63 upper"
+              ],
+              "weights": [
+                "696315655075856035157261942563/13488170061179522612056065664447",
+                "6041115155210357128846436788448/13488170061179522612056065664447",
+                "148358693639291517078422507936/13488170061179522612056065664447",
+                "15942250884880738290964364440624/40464510183538567836168196993341",
+                "3864890786881315501957468835876/40464510183538567836168196993341"
+              ],
+              "negative_rhs": "-7565711850154691410121282244121818271/5395268024471809044822426265778800"
+            }
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              182.727464337,
+              4.76125953229
+            ],
+            "limiting_radii_kpc": [
+              8.31,
+              108.31
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC09992",
+        "rings": 5,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              222.550488696
+            ],
+            "limiting_radii_kpc": [
+              3.89,
+              3.89
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              265.571615969
+            ],
+            "limiting_radii_kpc": [
+              3.89,
+              3.89
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC10310",
+        "rings": 7,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              64.6264135961,
+              135.526857193
+            ],
+            "limiting_radii_kpc": [
+              3.31,
+              7.74
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              30.0338122142,
+              152.386153844
+            ],
+            "limiting_radii_kpc": [
+              3.31,
+              7.74
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC11455",
+        "rings": 36,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              91.635302717,
+              40.9222989199
+            ],
+            "limiting_radii_kpc": [
+              11.05,
+              39.87
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              71.684851252,
+              42.8249586111
+            ],
+            "limiting_radii_kpc": [
+              11.05,
+              39.87
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC11557",
+        "rings": 12,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              86.8357985035
+            ],
+            "limiting_radii_kpc": [
+              10.56,
+              10.56
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              97.6416553676
+            ],
+            "limiting_radii_kpc": [
+              10.56,
+              10.56
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC11820",
+        "rings": 10,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              84.8971070855,
+              27.5105161416
+            ],
+            "limiting_radii_kpc": [
+              5.26,
+              15.82
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              66.012201998,
+              31.246445473
+            ],
+            "limiting_radii_kpc": [
+              5.26,
+              15.82
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC11914",
+        "rings": 65,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              14793.3686785,
+              716.665573553
+            ],
+            "limiting_radii_kpc": [
+              0.93,
+              8.6
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              11958.3588507,
+              758.600403191
+            ],
+            "limiting_radii_kpc": [
+              0.93,
+              8.6
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC12506",
+        "rings": 31,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              518.20197204,
+              26.6070752458
+            ],
+            "limiting_radii_kpc": [
+              4.1,
+              49.99
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              445.626124331,
+              27.7495321829
+            ],
+            "limiting_radii_kpc": [
+              4.1,
+              49.99
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC12632",
+        "rings": 15,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              138.610624808,
+              54.8584066085
+            ],
+            "limiting_radii_kpc": [
+              2.85,
+              10.66
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              92.565687904,
+              62.7388595651
+            ],
+            "limiting_radii_kpc": [
+              2.85,
+              10.66
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGC12732",
+        "rings": 16,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              108.518687307,
+              45.6671173469
+            ],
+            "limiting_radii_kpc": [
+              2.88,
+              15.4
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              65.7187258873,
+              50.575196281
+            ],
+            "limiting_radii_kpc": [
+              2.88,
+              15.4
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGCA442",
+        "rings": 8,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": false,
+            "uniform_amplitude_bounds": [
+              126.836212125,
+              80.6887086993
+            ],
+            "limiting_radii_kpc": [
+              2.11,
+              6.33
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              68.0051645818,
+              96.2244483877
+            ],
+            "limiting_radii_kpc": [
+              2.96,
+              6.33
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      },
+      {
+        "galaxy": "UGCA444",
+        "rings": 36,
+        "tests": [
+          {
+            "extra_km_s": 0,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.678518286475,
+              506.489550173
+            ],
+            "limiting_radii_kpc": [
+              2.26,
+              2.55
+            ],
+            "floating_all_three_feasible": true
+          },
+          {
+            "extra_km_s": 5,
+            "fixed_baryons_feasible": true,
+            "uniform_amplitude_bounds": [
+              0.0,
+              601.453025759
+            ],
+            "limiting_radii_kpc": [
+              2.55,
+              2.55
+            ],
+            "floating_all_three_feasible": true
+          }
+        ]
+      }
+    ]
+  },
+  "pressureless_comparison": {
+    "redshifts": [
+      0.51,
+      0.706,
+      0.934,
+      1.321,
+      1.484,
+      2.33
+    ],
+    "calibration_free_contrasts": [
+      -1.52054556761,
+      -2.97134463106,
+      -5.08353347889,
+      -6.84698112736,
+      -6.16934041036,
+      -8.42720977737
+    ],
+    "errors": [
+      0.401551325438,
+      0.451222382818,
+      0.390649205521,
+      0.737680993562,
+      1.97439500274,
+      0.919309297539
+    ],
+    "chi_squared": 406.988327574,
+    "dof": 6,
+    "gaussian_tail": 8.78920902606e-85,
+    "source_sha256": {
+      "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+      "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+    },
+    "hypothesis": "Spatially flat pressureless FLRW with zero Lambda and negligible radiation. Gaussian joint BAO likelihood, six linear contrasts of D_M/r_d and D_H/r_d."
+  }
+}

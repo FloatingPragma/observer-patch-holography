@@ -1,0 +1,48 @@
+{
+  "comparison_date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "official_criteria_url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md",
+  "official_models_sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+  "openwave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "rer_public_head": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "open_pulls": 0,
+  "rows": {
+    "19": {
+      "test_line": 121,
+      "test_line_sha256": "5e65354e9d07253d0285f237b2739f55963d042300266f1191470a98a9bfb866",
+      "public_cell_line": 454,
+      "cell_line_sha256": "ac6c47e68ab1c4a5127cb9df6fb77f4f3eee1c3cffefe7eb83156895074b6842"
+    },
+    "26": {
+      "test_line": 130,
+      "test_line_sha256": "a3b3989c5e4444907fc10005b4b54de422c8d754a9545653a775d5b5225405e1",
+      "public_cell_line": 462,
+      "cell_line_sha256": "8c9a0ffea298a614a566096103ec20dd32beecae78a7b1100c0ed7535be29217"
+    },
+    "27": {
+      "test_line": 131,
+      "test_line_sha256": "8718d130ecbf702177c27f5aa0c4914f2cefe39433a95357ea47dd957cd01ff6",
+      "public_cell_line": 463,
+      "cell_line_sha256": "1c9167e0a6794fae572ab4bb7786983e9de7ca87212ea6374dec1e54da67a219"
+    },
+    "28": {
+      "test_line": 132,
+      "test_line_sha256": "6b85423b41a4905e19abf5662132614bc520adff122564800207c4cf7c6c190e",
+      "public_cell_line": 464,
+      "cell_line_sha256": "309919638acd7b1d5fa987bf7c5c35914e139495c7a09bf85f1ab8eb5c59c6fa"
+    }
+  },
+  "merged_row4_precedents": {
+    "749": {
+      "html_url": "https://github.com/openwave-labs/openwave/pull/749",
+      "title": "M10.4: Request row 4 validation for the prepared Interval Echo pair",
+      "merged_at": "2026-11-25T15:03:08Z"
+    },
+    "754": {
+      "html_url": "https://github.com/openwave-labs/openwave/pull/754",
+      "title": "M10.4 closed: the pin moves to the written-record candidate, row 4 stays at partial",
+      "merged_at": "2026-11-25T15:55:52Z"
+    }
+  },
+  "previous_platform_receipt_sha256": "411cab942757af05f806a3c534f3f9428f85864709a5bc9e977acfffb84b14bc"
+}

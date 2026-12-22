@@ -1,0 +1,761 @@
+{
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "record_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+  "clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "probe_clock_reference_visits": {
+    "130": 472.291811837,
+    "133": 483.156828461,
+    "135": 491.539148007,
+    "140": 510.786484178
+  },
+  "direct_gateway_results": [
+    {
+      "elapsed_sweep": 130,
+      "center_port": 10,
+      "sender_port": 8,
+      "sender_owner_offset": -12,
+      "antipodal": false,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 84,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.789803012987
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 84,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.789803012987
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.680268090543
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 84,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.789803012987
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 84,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.680268090543
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 130,
+      "center_port": 1,
+      "sender_port": 2,
+      "sender_owner_offset": -5,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 15,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.293771734049,
+          "marginal_polarization_probability": 0.281701778867
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 5,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.211510720596,
+          "marginal_polarization_probability": 0.281701778867
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.281701778867
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 15,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.281701778867
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 15,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.281701778867
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 130,
+      "center_port": 3,
+      "sender_port": 0,
+      "sender_owner_offset": 1,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 63,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.455580122213,
+          "marginal_polarization_probability": 0.776175705779
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 55,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.387336003059,
+          "marginal_polarization_probability": 0.776175705779
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.776175705779
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 63,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.776175705779
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 63,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.776175705779
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 133,
+      "center_port": 10,
+      "sender_port": 8,
+      "sender_owner_offset": -12,
+      "antipodal": false,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 45,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.225117242576
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 45,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.225117242576
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.081836283044
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 45,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.225117242576
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 45,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.081836283044
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 133,
+      "center_port": 1,
+      "sender_port": 2,
+      "sender_owner_offset": -5,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 2,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.40443468303,
+          "marginal_polarization_probability": 0.254285552553
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.27316081943,
+          "marginal_polarization_probability": 0.254285552553
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.254285552553
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 130,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.254285552553
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 130,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.254285552553
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 133,
+      "center_port": 3,
+      "sender_port": 0,
+      "sender_owner_offset": 1,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 143,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.395503593267,
+          "marginal_polarization_probability": 0.877063572442
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 12,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.259248320687,
+          "marginal_polarization_probability": 0.877063572442
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.877063572442
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 143,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.877063572442
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 143,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.877063572442
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 135,
+      "center_port": 10,
+      "sender_port": 8,
+      "sender_owner_offset": -12,
+      "antipodal": false,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 129,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.769656142834
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 129,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.769656142834
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.578185791133
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 129,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.769656142834
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 129,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.578185791133
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 135,
+      "center_port": 1,
+      "sender_port": 2,
+      "sender_owner_offset": -5,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 14,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.466016148715,
+          "marginal_polarization_probability": 0.658377745157
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 15,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.473668291037,
+          "marginal_polarization_probability": 0.658377745157
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.658377745157
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 143,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.658377745157
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 143,
+          "polarization_clicks": [
+            1,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.658377745157
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 135,
+      "center_port": 3,
+      "sender_port": 0,
+      "sender_owner_offset": 1,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 149,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.472917805352,
+          "marginal_polarization_probability": 0.99847627163
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.027158500453,
+          "marginal_polarization_probability": 0.99847627163
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.99847627163
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 149,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.99847627163
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 149,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.99847627163
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 140,
+      "center_port": 10,
+      "sender_port": 8,
+      "sender_owner_offset": -12,
+      "antipodal": false,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 163,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.580503449779
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 163,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.580503449779
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.318340343132
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 163,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.580503449779
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 163,
+          "polarization_clicks": [
+            0,
+            0
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.318340343132
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 140,
+      "center_port": 1,
+      "sender_port": 2,
+      "sender_owner_offset": -5,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 153,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.345534043208,
+          "marginal_polarization_probability": 0.64580654349
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 153,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.350615496214,
+          "marginal_polarization_probability": 0.64580654349
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.64580654349
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 153,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.64580654349
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 153,
+          "polarization_clicks": [
+            1,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.64580654349
+        }
+      }
+    },
+    {
+      "elapsed_sweep": 140,
+      "center_port": 3,
+      "sender_port": 0,
+      "sender_owner_offset": 1,
+      "antipodal": true,
+      "arms": {
+        "native_waiting": {
+          "posted_sign_bank": 17,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.431104402519,
+          "marginal_polarization_probability": 0.766362901655
+        },
+        "same_sector_as_native_writer_rotated": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.216432091325,
+          "marginal_polarization_probability": 0.766362901655
+        },
+        "aligned_to_receiver": {
+          "posted_sign_bank": 0,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.0,
+          "marginal_polarization_probability": 0.766362901655
+        },
+        "orthogonal_to_receiver": {
+          "posted_sign_bank": 17,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.766362901655
+        },
+        "orthogonal_with_turn_held": {
+          "posted_sign_bank": 17,
+          "polarization_clicks": [
+            0,
+            1
+          ],
+          "negative_probability": 0.5,
+          "marginal_polarization_probability": 0.766362901655
+        }
+      }
+    }
+  ],
+  "distance_two_challenges": [
+    {
+      "source_owner_offset": -333,
+      "intermediate_owner_offset": -12,
+      "first_gate_antipodal": true,
+      "intermediate_owner_sign_banks": [
+        0,
+        169
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    },
+    {
+      "source_owner_offset": -328,
+      "intermediate_owner_offset": -5,
+      "first_gate_antipodal": true,
+      "intermediate_owner_sign_banks": [
+        0,
+        42
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    },
+    {
+      "source_owner_offset": -11,
+      "intermediate_owner_offset": -12,
+      "first_gate_antipodal": true,
+      "intermediate_owner_sign_banks": [
+        0,
+        179
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    },
+    {
+      "source_owner_offset": -3,
+      "intermediate_owner_offset": -5,
+      "first_gate_antipodal": false,
+      "intermediate_owner_sign_banks": [
+        0,
+        104
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    },
+    {
+      "source_owner_offset": -2,
+      "intermediate_owner_offset": 1,
+      "first_gate_antipodal": true,
+      "intermediate_owner_sign_banks": [
+        0,
+        104
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    },
+    {
+      "source_owner_offset": -1,
+      "intermediate_owner_offset": 1,
+      "first_gate_antipodal": false,
+      "intermediate_owner_sign_banks": [
+        0,
+        75
+      ],
+      "center_bank_differences": 0,
+      "first_center_bank_difference": null,
+      "center_material_and_clocks_unchanged": true
+    }
+  ],
+  "registered_owner_causal_scope": {
+    "outbound_owner_offsets_allowing_local_sector_changes": [
+      -333,
+      -12,
+      -11,
+      -5,
+      0,
+      1
+    ],
+    "inbound_origin_offsets_allowing_local_sector_changes": [
+      -12,
+      -5,
+      -3,
+      -1,
+      0,
+      1
+    ],
+    "two_way_owner_offsets": [
+      -12,
+      -5,
+      0,
+      1
+    ]
+  }
+}

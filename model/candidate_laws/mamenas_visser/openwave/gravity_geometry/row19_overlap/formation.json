@@ -1,0 +1,1238 @@
+{
+  "copies_per_site": 256,
+  "seed": 190039992,
+  "surveys": [
+    {
+      "file": "L0.deep.native.npz",
+      "sha256": "80fe983d4252aaa146abace5b7d398acb4e9f1bf50d64241c21d4d2624ed4734",
+      "archive_signs_reproduced": 80640,
+      "archive_polarization_clicks_reproduced": 7680,
+      "rows": [
+        {
+          "sweep": 1,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 131,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -1.04906667016e-16,
+              "exact_rms_of_local_mean": 1.95220767456e-16,
+              "native_line_counts": [
+                11787,
+                9945,
+                11804
+              ],
+              "conjugate_line_counts": [
+                11781,
+                9942,
+                11813
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 109,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.3059196119e-17,
+              "exact_rms_of_local_mean": 6.80782396973e-17,
+              "native_line_counts": [
+                10224,
+                7345,
+                10335
+              ],
+              "conjugate_line_counts": [
+                10284,
+                7330,
+                10290
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -1.59951453179e-16,
+              "exact_rms_of_local_mean": 2.17825014955e-16,
+              "native_line_counts": [
+                899,
+                978,
+                939
+              ],
+              "conjugate_line_counts": [
+                904,
+                1022,
+                890
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.01638129649e-16,
+              "exact_rms_of_local_mean": 1.23674563732e-16,
+              "native_line_counts": [
+                1101,
+                162,
+                1041
+              ],
+              "conjugate_line_counts": [
+                1051,
+                154,
+                1099
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 4,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 131,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -1.03983064546e-16,
+              "exact_rms_of_local_mean": 2.11413118678e-16,
+              "native_line_counts": [
+                10965,
+                11520,
+                11051
+              ],
+              "conjugate_line_counts": [
+                10952,
+                11609,
+                10975
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 109,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 2.98969957052e-17,
+              "exact_rms_of_local_mean": 1.02655462318e-16,
+              "native_line_counts": [
+                9103,
+                9529,
+                9272
+              ],
+              "conjugate_line_counts": [
+                9148,
+                9640,
+                9116
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 1.60784533664e-16,
+              "exact_rms_of_local_mean": 2.74096140171e-16,
+              "native_line_counts": [
+                1049,
+                680,
+                1087
+              ],
+              "conjugate_line_counts": [
+                1046,
+                679,
+                1091
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -1.23158447916e-17,
+              "exact_rms_of_local_mean": 2.66318890553e-17,
+              "native_line_counts": [
+                455,
+                1428,
+                421
+              ],
+              "conjugate_line_counts": [
+                475,
+                1344,
+                485
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 8,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 131,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -7.74937084897e-17,
+              "exact_rms_of_local_mean": 1.92676641742e-16,
+              "native_line_counts": [
+                11123,
+                11114,
+                11299
+              ],
+              "conjugate_line_counts": [
+                11229,
+                11161,
+                11146
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 109,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 2.67860704002e-17,
+              "exact_rms_of_local_mean": 8.22808997406e-17,
+              "native_line_counts": [
+                8746,
+                10441,
+                8717
+              ],
+              "conjugate_line_counts": [
+                8778,
+                10393,
+                8733
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 9.38604013447e-17,
+              "exact_rms_of_local_mean": 2.92694213117e-16,
+              "native_line_counts": [
+                832,
+                1066,
+                918
+              ],
+              "conjugate_line_counts": [
+                845,
+                1080,
+                891
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 8.50441492981e-17,
+              "exact_rms_of_local_mean": 9.81932224689e-17,
+              "native_line_counts": [
+                877,
+                512,
+                915
+              ],
+              "conjugate_line_counts": [
+                928,
+                465,
+                911
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 16,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 131,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -6.63142930268e-17,
+              "exact_rms_of_local_mean": 1.86860927749e-16,
+              "native_line_counts": [
+                11285,
+                10992,
+                11259
+              ],
+              "conjugate_line_counts": [
+                11210,
+                11087,
+                11239
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 109,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.09504570736e-17,
+              "exact_rms_of_local_mean": 9.54030861839e-17,
+              "native_line_counts": [
+                8726,
+                10560,
+                8618
+              ],
+              "conjugate_line_counts": [
+                8724,
+                10559,
+                8621
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 1.8883157667e-17,
+              "exact_rms_of_local_mean": 2.04089416848e-16,
+              "native_line_counts": [
+                925,
+                966,
+                925
+              ],
+              "conjugate_line_counts": [
+                937,
+                979,
+                900
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.09935119824e-16,
+              "exact_rms_of_local_mean": 1.16583045836e-16,
+              "native_line_counts": [
+                997,
+                285,
+                1022
+              ],
+              "conjugate_line_counts": [
+                1029,
+                289,
+                986
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "L0.haar.native.npz",
+      "sha256": "a112cce56409c158022456a23b70025435207c074d35cb2cea278e1d3cd98d92",
+      "archive_signs_reproduced": 80640,
+      "archive_polarization_clicks_reproduced": 7680,
+      "rows": [
+        {
+          "sweep": 1,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 134,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.0424747300863,
+              "exact_rms_of_local_mean": 0.339998216124,
+              "native_line_counts": [
+                12199,
+                11458,
+                10647
+              ],
+              "conjugate_line_counts": [
+                10592,
+                11551,
+                12161
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 106,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.00739184105882,
+              "exact_rms_of_local_mean": 0.143043632211,
+              "native_line_counts": [
+                8493,
+                9483,
+                9160
+              ],
+              "conjugate_line_counts": [
+                9136,
+                9307,
+                8693
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.153121688692,
+              "exact_rms_of_local_mean": 0.367718905426,
+              "native_line_counts": [
+                1127,
+                1074,
+                615
+              ],
+              "conjugate_line_counts": [
+                656,
+                1002,
+                1158
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.0329549510822,
+              "exact_rms_of_local_mean": 0.143414027998,
+              "native_line_counts": [
+                1012,
+                560,
+                732
+              ],
+              "conjugate_line_counts": [
+                722,
+                606,
+                976
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 4,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 134,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.0252333841612,
+              "exact_rms_of_local_mean": 0.32696305392,
+              "native_line_counts": [
+                11123,
+                12996,
+                10185
+              ],
+              "conjugate_line_counts": [
+                10095,
+                13077,
+                11132
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 106,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.022127961715,
+              "exact_rms_of_local_mean": 0.143531016974,
+              "native_line_counts": [
+                8723,
+                8022,
+                10391
+              ],
+              "conjugate_line_counts": [
+                10491,
+                7998,
+                8647
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.125691377079,
+              "exact_rms_of_local_mean": 0.368203131427,
+              "native_line_counts": [
+                747,
+                838,
+                1231
+              ],
+              "conjugate_line_counts": [
+                1204,
+                864,
+                748
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.0697880017624,
+              "exact_rms_of_local_mean": 0.127615066733,
+              "native_line_counts": [
+                522,
+                807,
+                975
+              ],
+              "conjugate_line_counts": [
+                1001,
+                786,
+                517
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 8,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 134,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.0073679092159,
+              "exact_rms_of_local_mean": 0.387510614047,
+              "native_line_counts": [
+                11975,
+                10059,
+                12270
+              ],
+              "conjugate_line_counts": [
+                12276,
+                10059,
+                11969
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 106,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.00905893561521,
+              "exact_rms_of_local_mean": 0.141966193513,
+              "native_line_counts": [
+                9006,
+                9686,
+                8444
+              ],
+              "conjugate_line_counts": [
+                8364,
+                9621,
+                9151
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.204317341017,
+              "exact_rms_of_local_mean": 0.391409577624,
+              "native_line_counts": [
+                550,
+                1009,
+                1257
+              ],
+              "conjugate_line_counts": [
+                1244,
+                1007,
+                565
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.0431516473502,
+              "exact_rms_of_local_mean": 0.102131322278,
+              "native_line_counts": [
+                818,
+                960,
+                526
+              ],
+              "conjugate_line_counts": [
+                504,
+                955,
+                845
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 16,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 134,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.030854118428,
+              "exact_rms_of_local_mean": 0.367028677779,
+              "native_line_counts": [
+                12047,
+                11415,
+                10842
+              ],
+              "conjugate_line_counts": [
+                10761,
+                11542,
+                12001
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 106,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.00138159277704,
+              "exact_rms_of_local_mean": 0.133162824452,
+              "native_line_counts": [
+                8950,
+                9363,
+                8823
+              ],
+              "conjugate_line_counts": [
+                8790,
+                9423,
+                8923
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 11,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.0265192560731,
+              "exact_rms_of_local_mean": 0.448488798884,
+              "native_line_counts": [
+                1094,
+                530,
+                1192
+              ],
+              "conjugate_line_counts": [
+                1194,
+                509,
+                1113
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 9,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.0435202340041,
+              "exact_rms_of_local_mean": 0.106463097438,
+              "native_line_counts": [
+                773,
+                1023,
+                508
+              ],
+              "conjugate_line_counts": [
+                494,
+                1034,
+                776
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "L2.deep.native.npz",
+      "sha256": "9ae77af6367ea0a0a96a67b6a3fe356e0b82bb0090ba88c8ac27276212f30fc5",
+      "archive_signs_reproduced": 1290240,
+      "archive_polarization_clicks_reproduced": 122880,
+      "rows": [
+        {
+          "sweep": 1,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1928,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -8.99274573959e-17,
+              "exact_rms_of_local_mean": 1.91583221234e-16,
+              "native_line_counts": [
+                172265,
+                149057,
+                172246
+              ],
+              "conjugate_line_counts": [
+                172830,
+                148973,
+                171765
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1912,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.47505362405e-17,
+              "exact_rms_of_local_mean": 6.93530764314e-17,
+              "native_line_counts": [
+                176202,
+                137245,
+                176025
+              ],
+              "conjugate_line_counts": [
+                176138,
+                137084,
+                176250
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 166,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -1.29913715841e-16,
+              "exact_rms_of_local_mean": 2.04148897906e-16,
+              "native_line_counts": [
+                14284,
+                13893,
+                14319
+              ],
+              "conjugate_line_counts": [
+                14306,
+                13872,
+                14318
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 154,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 9.0189360738e-17,
+              "exact_rms_of_local_mean": 1.04634683634e-16,
+              "native_line_counts": [
+                18166,
+                2975,
+                18283
+              ],
+              "conjugate_line_counts": [
+                18362,
+                3042,
+                18020
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 4,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1928,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -9.51802736298e-17,
+              "exact_rms_of_local_mean": 2.03761149485e-16,
+              "native_line_counts": [
+                164702,
+                163365,
+                165501
+              ],
+              "conjugate_line_counts": [
+                164971,
+                163661,
+                164936
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1912,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 2.85310795642e-17,
+              "exact_rms_of_local_mean": 9.81690700841e-17,
+              "native_line_counts": [
+                159066,
+                170682,
+                159724
+              ],
+              "conjugate_line_counts": [
+                159296,
+                170367,
+                159809
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 166,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 1.52814084738e-16,
+              "exact_rms_of_local_mean": 2.50408350165e-16,
+              "native_line_counts": [
+                15310,
+                11784,
+                15402
+              ],
+              "conjugate_line_counts": [
+                15407,
+                11832,
+                15257
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 154,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.46854137505e-17,
+              "exact_rms_of_local_mean": 5.78574628722e-17,
+              "native_line_counts": [
+                9969,
+                19519,
+                9936
+              ],
+              "conjugate_line_counts": [
+                9933,
+                19593,
+                9898
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 8,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1928,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -6.87943954887e-17,
+              "exact_rms_of_local_mean": 1.89698033186e-16,
+              "native_line_counts": [
+                168104,
+                156929,
+                168535
+              ],
+              "conjugate_line_counts": [
+                167890,
+                156851,
+                168827
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1912,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 2.34054002072e-17,
+              "exact_rms_of_local_mean": 7.82774465318e-17,
+              "native_line_counts": [
+                156123,
+                177284,
+                156065
+              ],
+              "conjugate_line_counts": [
+                155966,
+                177380,
+                156126
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 166,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 1.08062081626e-16,
+              "exact_rms_of_local_mean": 2.54084745379e-16,
+              "native_line_counts": [
+                14372,
+                13630,
+                14494
+              ],
+              "conjugate_line_counts": [
+                14525,
+                13673,
+                14298
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 154,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 5.84670108212e-17,
+              "exact_rms_of_local_mean": 8.88531929196e-17,
+              "native_line_counts": [
+                13357,
+                12700,
+                13367
+              ],
+              "conjugate_line_counts": [
+                13458,
+                12640,
+                13326
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 16,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1928,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -7.06797730047e-17,
+              "exact_rms_of_local_mean": 1.90094088792e-16,
+              "native_line_counts": [
+                164205,
+                164103,
+                165260
+              ],
+              "conjugate_line_counts": [
+                164258,
+                164487,
+                164823
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1912,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 1.42188903798e-17,
+              "exact_rms_of_local_mean": 9.27657029138e-17,
+              "native_line_counts": [
+                154018,
+                181315,
+                154139
+              ],
+              "conjugate_line_counts": [
+                154676,
+                180596,
+                154200
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 166,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 1.22208139565e-16,
+              "exact_rms_of_local_mean": 2.40227724803e-16,
+              "native_line_counts": [
+                14014,
+                14038,
+                14444
+              ],
+              "conjugate_line_counts": [
+                14220,
+                14037,
+                14239
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 154,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 8.89506207783e-17,
+              "exact_rms_of_local_mean": 1.15925012181e-16,
+              "native_line_counts": [
+                14023,
+                11514,
+                13887
+              ],
+              "conjugate_line_counts": [
+                13956,
+                11581,
+                13887
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "L2.haar.native.npz",
+      "sha256": "d96a3a115fd1487b79e62075bfe26dfe808078154b1f1864eead7164eaf6414d",
+      "archive_signs_reproduced": 1290240,
+      "archive_polarization_clicks_reproduced": 122880,
+      "rows": [
+        {
+          "sweep": 1,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1919,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.00547162263328,
+              "exact_rms_of_local_mean": 0.360591127447,
+              "native_line_counts": [
+                164778,
+                164989,
+                161497
+              ],
+              "conjugate_line_counts": [
+                161049,
+                166037,
+                164178
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1921,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.00147772468098,
+              "exact_rms_of_local_mean": 0.136463440652,
+              "native_line_counts": [
+                164176,
+                165281,
+                162319
+              ],
+              "conjugate_line_counts": [
+                162235,
+                165145,
+                164396
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 145,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.00683857859347,
+              "exact_rms_of_local_mean": 0.352831421681,
+              "native_line_counts": [
+                12156,
+                12515,
+                12449
+              ],
+              "conjugate_line_counts": [
+                12447,
+                12686,
+                11987
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 175,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.01341514557,
+              "exact_rms_of_local_mean": 0.137643364297,
+              "native_line_counts": [
+                16031,
+                14790,
+                13979
+              ],
+              "conjugate_line_counts": [
+                14048,
+                14766,
+                15986
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 4,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1919,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.00136465916195,
+              "exact_rms_of_local_mean": 0.367953118478,
+              "native_line_counts": [
+                165633,
+                158414,
+                167217
+              ],
+              "conjugate_line_counts": [
+                167646,
+                157818,
+                165800
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1921,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.00144186330815,
+              "exact_rms_of_local_mean": 0.137787401373,
+              "native_line_counts": [
+                163426,
+                163288,
+                165062
+              ],
+              "conjugate_line_counts": [
+                165706,
+                163408,
+                162662
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 145,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.0111794031133,
+              "exact_rms_of_local_mean": 0.337961377368,
+              "native_line_counts": [
+                13057,
+                11743,
+                12320
+              ],
+              "conjugate_line_counts": [
+                12410,
+                11845,
+                12865
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 175,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.0182960610195,
+              "exact_rms_of_local_mean": 0.13182903374,
+              "native_line_counts": [
+                15858,
+                15830,
+                13112
+              ],
+              "conjugate_line_counts": [
+                13030,
+                16060,
+                15710
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 8,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1919,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": -0.00652438836855,
+              "exact_rms_of_local_mean": 0.361006486978,
+              "native_line_counts": [
+                164898,
+                165507,
+                160859
+              ],
+              "conjugate_line_counts": [
+                160873,
+                164602,
+                165789
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1921,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.00597890186636,
+              "exact_rms_of_local_mean": 0.136405322866,
+              "native_line_counts": [
+                159408,
+                164524,
+                167844
+              ],
+              "conjugate_line_counts": [
+                167774,
+                164275,
+                159727
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 145,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.00214951235577,
+              "exact_rms_of_local_mean": 0.386972426534,
+              "native_line_counts": [
+                13127,
+                10676,
+                13317
+              ],
+              "conjugate_line_counts": [
+                13245,
+                10624,
+                13251
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 175,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.00894377688986,
+              "exact_rms_of_local_mean": 0.147178123552,
+              "native_line_counts": [
+                15655,
+                14400,
+                14745
+              ],
+              "conjugate_line_counts": [
+                14666,
+                14202,
+                15932
+              ]
+            }
+          ]
+        },
+        {
+          "sweep": 16,
+          "all_registered_axes": [
+            {
+              "sector": 0,
+              "ports": 1919,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.00354336052959,
+              "exact_rms_of_local_mean": 0.37692897912,
+              "native_line_counts": [
+                165490,
+                157962,
+                167812
+              ],
+              "conjugate_line_counts": [
+                167724,
+                158054,
+                165486
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 1921,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": 0.0056518597365,
+              "exact_rms_of_local_mean": 0.135505002185,
+              "native_line_counts": [
+                159613,
+                164023,
+                168140
+              ],
+              "conjugate_line_counts": [
+                168262,
+                163246,
+                160268
+              ]
+            }
+          ],
+          "probe_five_axis_four_five": [
+            {
+              "sector": 0,
+              "ports": 145,
+              "angle_radians": 0.880436706031,
+              "exact_mean_signed": 0.029368081154,
+              "exact_rms_of_local_mean": 0.357593388937,
+              "native_line_counts": [
+                12027,
+                11836,
+                13257
+              ],
+              "conjugate_line_counts": [
+                13314,
+                11832,
+                11974
+              ]
+            },
+            {
+              "sector": 1,
+              "ports": 175,
+              "angle_radians": 0.336296896761,
+              "exact_mean_signed": -0.0100420249833,
+              "exact_rms_of_local_mean": 0.14429814773,
+              "native_line_counts": [
+                15722,
+                14514,
+                14564
+              ],
+              "conjugate_line_counts": [
+                14312,
+                14530,
+                15958
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

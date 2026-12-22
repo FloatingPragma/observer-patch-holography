@@ -1,0 +1,2428 @@
+{
+ "domain": "one twelve-port cell, individually selectable internal product services",
+ "scope_of_numerics": "four specific positive contrasts, every port and both triplets",
+ "analytic_upper_bound_on_any_single_native_angle": "pi*sqrt(3)/5 < pi/2",
+ "sector_word_count": 4096,
+ "calculated_cases": [
+  {
+   "contrast": 0.125,
+   "cases": [
+    {
+     "port": 0,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 0,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 0,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 1,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      2,
+      3
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 0,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      3,
+      6
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 1,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      3,
+      4
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 0,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      4,
+      5
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 1,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      4,
+      9
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 0,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      6,
+      8
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 1,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      6,
+      8
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.002392364984,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.063609817396,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000561995463,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.024313474802,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      3,
+      8
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      1,
+      8
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      1,
+      9
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      1,
+      9
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      2,
+      10
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.06366402685,
+      0.06366402685
+     ],
+     "isolated_angle": 0.003520744141,
+     "conjugating_edge": [
+      2,
+      11
+     ],
+     "sine_of_axis_separation": 0.063596744211,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.024317494396,
+      0.024317494396
+     ],
+     "isolated_angle": 0.000512344137,
+     "conjugating_edge": [
+      2,
+      11
+     ],
+     "sine_of_axis_separation": 0.024313748922,
+     "spectator_residual": 0.0
+    }
+   ]
+  },
+  {
+   "contrast": 0.5,
+   "cases": [
+    {
+     "port": 0,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      0,
+      1
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 0,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      0,
+      1
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 0,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      2,
+      3
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 1,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 0,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      3,
+      4
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 1,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      3,
+      4
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 0,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      4,
+      5
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 1,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      4,
+      5
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 0,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      6,
+      8
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 1,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      6,
+      8
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.042739488465,
+     "conjugating_edge": [
+      0,
+      7
+     ],
+     "sine_of_axis_separation": 0.25815722358,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.009414934759,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.099791276009,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      3,
+      8
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      3,
+      8
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      1,
+      9
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      3,
+      9
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.261982321749,
+      0.261982321749
+     ],
+     "isolated_angle": 0.061839569488,
+     "conjugating_edge": [
+      0,
+      11
+     ],
+     "sine_of_axis_separation": 0.257236799314,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.100068342457,
+      0.100068342457
+     ],
+     "isolated_angle": 0.008728798889,
+     "conjugating_edge": [
+      2,
+      11
+     ],
+     "sine_of_axis_separation": 0.099806752135,
+     "spectator_residual": 0.0
+    }
+   ]
+  },
+  {
+   "contrast": 1.0,
+   "cases": [
+    {
+     "port": 0,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      0,
+      1
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 0,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      0,
+      1
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 0,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 1,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 0,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      3,
+      6
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 1,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      3,
+      4
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 0,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      4,
+      5
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 1,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      4,
+      9
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 0,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      6,
+      8
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 1,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      6,
+      7
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.221816443947,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.529219068921,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.042833373009,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.214347536417,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      1,
+      8
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      1,
+      8
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      1,
+      9
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      3,
+      9
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.568319449975,
+      0.568319449975
+     ],
+     "isolated_angle": 0.305634977276,
+     "conjugating_edge": [
+      2,
+      11
+     ],
+     "sine_of_axis_separation": 0.520916676979,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.217078713423,
+      0.217078713423
+     ],
+     "isolated_angle": 0.041634290125,
+     "conjugating_edge": [
+      0,
+      11
+     ],
+     "sine_of_axis_separation": 0.214404552261,
+     "spectator_residual": 0.0
+    }
+   ]
+  },
+  {
+   "contrast": 1.4142135623730951,
+   "cases": [
+    {
+     "port": 0,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 0,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      0,
+      1
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 1,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      1,
+      5
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 0,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 2,
+     "sector": 1,
+     "incident_edges": [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      2,
+      4
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 0,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      3,
+      6
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 3,
+     "sector": 1,
+     "incident_edges": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      3,
+      4
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 0,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      4,
+      9
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 4,
+     "sector": 1,
+     "incident_edges": [
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      4,
+      9
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 5,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      0,
+      5
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 0,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      6,
+      7
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 6,
+     "sector": 1,
+     "incident_edges": [
+      [
+       6,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      6,
+      7
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.558511860559,
+     "conjugating_edge": [
+      0,
+      7
+     ],
+     "sine_of_axis_separation": 0.743131710847,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 7,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.098556679322,
+     "conjugating_edge": [
+      1,
+      7
+     ],
+     "sine_of_axis_separation": 0.326596726421,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      1,
+      8
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 8,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      1,
+      8
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 0,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      1,
+      9
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 9,
+     "sector": 1,
+     "incident_edges": [
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      3,
+      9
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      2,
+      10
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 10,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       10
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      0,
+      10
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 0,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.880436706031,
+      0.880436706031
+     ],
+     "isolated_angle": 0.72892531758,
+     "conjugating_edge": [
+      0,
+      11
+     ],
+     "sine_of_axis_separation": 0.721517047554,
+     "spectator_residual": 0.0
+    },
+    {
+     "port": 11,
+     "sector": 1,
+     "incident_edges": [
+      [
+       0,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "edge_angles": [
+      0.336296896761,
+      0.336296896761
+     ],
+     "isolated_angle": 0.100816645015,
+     "conjugating_edge": [
+      2,
+      11
+     ],
+     "sine_of_axis_separation": 0.32643812231,
+     "spectator_residual": 0.0
+    }
+   ]
+  }
+ ]
+}

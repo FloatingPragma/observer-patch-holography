@@ -1,0 +1,561 @@
+{
+  "schema": "mv.ow02.charged-neutral-reference.v1",
+  "seconds_ratio_assumed": 1,
+  "charged_mesh": 64,
+  "clock_records": {
+    "A": {
+      "shared_offers": 99,
+      "shared_accepts": 39,
+      "stops": {
+        "1": {
+          "offered": 4,
+          "charged_accepted": 1,
+          "neutral_accepted": 1
+        },
+        "2": {
+          "offered": 8,
+          "charged_accepted": 2,
+          "neutral_accepted": 2
+        },
+        "4": {
+          "offered": 17,
+          "charged_accepted": 4,
+          "neutral_accepted": 4
+        },
+        "8": {
+          "offered": 25,
+          "charged_accepted": 8,
+          "neutral_accepted": 8
+        },
+        "16": {
+          "offered": 45,
+          "charged_accepted": 16,
+          "neutral_accepted": 16
+        },
+        "32": {
+          "offered": 85,
+          "charged_accepted": 32,
+          "neutral_accepted": 32
+        },
+        "64": {
+          "offered": 152,
+          "charged_accepted": 60,
+          "neutral_accepted": 64
+        },
+        "96": {
+          "offered": 215,
+          "charged_accepted": 82,
+          "neutral_accepted": 96
+        }
+      }
+    },
+    "B": {
+      "shared_offers": 99,
+      "shared_accepts": 50,
+      "stops": {
+        "1": {
+          "offered": 2,
+          "charged_accepted": 1,
+          "neutral_accepted": 1
+        },
+        "2": {
+          "offered": 3,
+          "charged_accepted": 2,
+          "neutral_accepted": 2
+        },
+        "4": {
+          "offered": 6,
+          "charged_accepted": 4,
+          "neutral_accepted": 4
+        },
+        "8": {
+          "offered": 13,
+          "charged_accepted": 8,
+          "neutral_accepted": 8
+        },
+        "16": {
+          "offered": 35,
+          "charged_accepted": 16,
+          "neutral_accepted": 16
+        },
+        "32": {
+          "offered": 67,
+          "charged_accepted": 32,
+          "neutral_accepted": 32
+        },
+        "64": {
+          "offered": 123,
+          "charged_accepted": 61,
+          "neutral_accepted": 64
+        },
+        "96": {
+          "offered": 183,
+          "charged_accepted": 90,
+          "neutral_accepted": 96
+        }
+      }
+    }
+  },
+  "physical_Z_MeV_c2": 91187.9,
+  "physical_Z_one_sigma_MeV_c2": 2.0,
+  "simultaneous_counting_coverage_at_least": 0.98,
+  "neutral_frequencies_on_reference_chart": {
+    "common": [
+      0.4691102817122307,
+      0.46866147039350636,
+      0.46955908458183376
+    ],
+    "literal": [
+      30.023131825459316,
+      30.022679192724475,
+      30.02358447337399
+    ],
+    "double_rate": [
+      0.9382359342501898,
+      0.9377879520192864,
+      0.9386838735378943
+    ],
+    "double_break": [
+      0.9381927657689881,
+      0.937746028586767,
+      0.938639492708946
+    ],
+    "unbroken": [
+      -8.430704442772622e-05,
+      -0.0005088124418435297,
+      0.00034019835008729157
+    ]
+  },
+  "source_sha256": {
+    "uncompressed_charged_counts": "459c2f61667e17d07bd2d13e774ab2d0c9990c05e0651798342008e00fb2dfdb",
+    "neutral_receipt": "1727e18d9fb613a8566a330ad650302a707572e459c38b858c16f847c405047e"
+  },
+  "charts": {
+    "L12": {
+      "A": {
+        "charged_gap": 0.00019405341040958505,
+        "charged_gap_interval": [
+          0.0001940304678998987,
+          0.00019407636014393434
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.0004136626673397546,
+            "gap_ratio_interval": [
+              0.00041321843037643,
+              0.00041410777801081087
+            ],
+            "mass_MeV_c2": 37.72102994311081,
+            "mass_interval_MeV_c2": [
+              37.68052090732286,
+              37.761618650472016
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.463463290163143e-06,
+            "gap_ratio_interval": [
+              6.4626016947434105e-06,
+              6.464325148934932e-06
+            ],
+            "mass_MeV_c2": 0.5893896441570676,
+            "mass_interval_MeV_c2": [
+              0.5893110770800926,
+              0.5894682352485637
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.00020682794521685715,
+            "gap_ratio_interval": [
+              0.00020670480592001537,
+              0.0002069512193305966
+            ],
+            "mass_MeV_c2": 18.860205985640246,
+            "mass_interval_MeV_c2": [
+              18.848977171753766,
+              18.871447093196508
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.0002068374618626797,
+            "gap_ratio_interval": [
+              0.0002067145793534854,
+              0.00020696047141507783
+            ],
+            "mass_MeV_c2": 18.86107378858785,
+            "mass_interval_MeV_c2": [
+              18.84986839062769,
+              18.872290771350976
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.0003533368616860404,
+          "gap_ratio_interval": [
+            0.0003529574092798673,
+            0.00035371706038423426
+          ],
+          "mass_MeV_c2": 32.22004640974048,
+          "mass_interval_MeV_c2": [
+            32.18544494167161,
+            32.25471593061151
+          ]
+        }
+      },
+      "B": {
+        "charged_gap": 0.00019405354081531698,
+        "charged_gap_interval": [
+          0.0001940305982673441,
+          0.00019407649058797313
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.00041366294532498964,
+            "gap_ratio_interval": [
+              0.00041321870801443064,
+              0.00041410805634399387
+            ],
+            "mass_MeV_c2": 37.72105529200062,
+            "mass_interval_MeV_c2": [
+              37.6805462245491,
+              37.761644031090476
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.463467633671765e-06,
+            "gap_ratio_interval": [
+              6.462606036911332e-06,
+              6.464329493784969e-06
+            ],
+            "mass_MeV_c2": 0.5893900402324975,
+            "mass_interval_MeV_c2": [
+              0.5893114730332668,
+              0.5894686314463143
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.0002068280842071976,
+            "gap_ratio_interval": [
+              0.00020670494480324228,
+              0.00020695135842818097
+            ],
+            "mass_MeV_c2": 18.860218659877514,
+            "mass_interval_MeV_c2": [
+              18.848989836223577,
+              18.871459777213122
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.00020683760085941542,
+            "gap_ratio_interval": [
+              0.000206714718243279,
+              0.00020696061051888077
+            ],
+            "mass_MeV_c2": 18.861086463408284,
+            "mass_interval_MeV_c2": [
+              18.8498810556963,
+              18.872303455934645
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.0003878090112421778,
+          "gap_ratio_interval": [
+            0.0003873925387635287,
+            0.0003882263028224942
+          ],
+          "mass_MeV_c2": 35.36348933625058,
+          "mass_interval_MeV_c2": [
+            35.32551208551478,
+            35.40154127914732
+          ]
+        }
+      }
+    },
+    "L13": {
+      "A": {
+        "charged_gap": 0.00019276699452166736,
+        "charged_gap_interval": [
+          0.00019274412159838805,
+          0.00019278987466709205
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.00041092042113866447,
+            "gap_ratio_interval": [
+              0.0004104789533995205,
+              0.00041136275722691303
+            ],
+            "mass_MeV_c2": 37.47097027075042,
+            "mass_interval_MeV_c2": [
+              37.430713754700136,
+              37.51130596973202
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.420615798589102e-06,
+            "gap_ratio_interval": [
+              6.419757166880609e-06,
+              6.421474693498096e-06
+            ],
+            "mass_MeV_c2": 0.5854824713801632,
+            "mass_interval_MeV_c2": [
+              0.5854041745577923,
+              0.585560792203235
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.0002054568445789928,
+            "gap_ratio_interval": [
+              0.00020533443370230334,
+              0.0002055793895112092
+            ],
+            "mass_MeV_c2": 18.735178197784737,
+            "mass_interval_MeV_c2": [
+              18.724015807002267,
+              18.746352812809192
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.000205466298137213,
+            "gap_ratio_interval": [
+              0.00020534414234172255,
+              0.00020558858026584938
+            ],
+            "mass_MeV_c2": 18.736040247906367,
+            "mass_interval_MeV_c2": [
+              18.72490111744276,
+              18.747190898424247
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.0003509945263892759,
+          "gap_ratio_interval": [
+            0.0003506174393620904,
+            0.00035137235513132156
+          ],
+          "mass_MeV_c2": 32.00645377293265,
+          "mass_interval_MeV_c2": [
+            31.97206799880636,
+            32.04090718247944
+          ]
+        }
+      },
+      "B": {
+        "charged_gap": 0.00019276671213186872,
+        "charged_gap_interval": [
+          0.0001927438393048035,
+          0.0001927895921810267
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.0004109198191697679,
+            "gap_ratio_interval": [
+              0.0004104783522108867,
+              0.00041136215447613617
+            ],
+            "mass_MeV_c2": 37.47091537847088,
+            "mass_interval_MeV_c2": [
+              37.43065893357111,
+              37.51125100615445
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.420606392848213e-06,
+            "gap_ratio_interval": [
+              6.419747764486142e-06,
+              6.421465284408936e-06
+            ],
+            "mass_MeV_c2": 0.5854816136904035,
+            "mass_interval_MeV_c2": [
+              0.5854033171731858,
+              0.5855599342081536
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.00020545654359947548,
+            "gap_ratio_interval": [
+              0.00020533413296891214,
+              0.00020557908828526067
+            ],
+            "mass_MeV_c2": 18.735150752094608,
+            "mass_interval_MeV_c2": [
+              18.723988383755863,
+              18.74632534464752
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.00020546599714384687,
+            "gap_ratio_interval": [
+              0.00020534384159411206,
+              0.00020558827902643408
+            ],
+            "mass_MeV_c2": 18.736012800953393,
+            "mass_interval_MeV_c2": [
+              18.72487369289973,
+              18.74716342903457
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.00038523733047165744,
+          "gap_ratio_interval": [
+            0.00038482345519770625,
+            0.0003856520198213777
+          ],
+          "mass_MeV_c2": 35.12898316731645,
+          "mass_interval_MeV_c2": [
+            35.09124275022292,
+            35.166797818269806
+          ]
+        }
+      }
+    },
+    "independent_charts": {
+      "A": {
+        "charged_gap": 0.00019508618536753975,
+        "charged_gap_interval": [
+          0.00019506318561978401,
+          0.00019510919234293802
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.0004158642284613423,
+            "gap_ratio_interval": [
+              0.00041541776535640386,
+              0.00041631156958372696
+            ],
+            "mass_MeV_c2": 37.921785678510034,
+            "mass_interval_MeV_c2": [
+              37.88107364554322,
+              37.962577776043936
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.497862598135369e-06,
+            "gap_ratio_interval": [
+              6.496998577660611e-06,
+              6.498726882117159e-06
+            ],
+            "mass_MeV_c2": 0.5925264448125082,
+            "mass_interval_MeV_c2": [
+              0.592447656599858,
+              0.5926052570538113
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.00020792870774390753,
+            "gap_ratio_interval": [
+              0.00020780498218701888,
+              0.00020805256873136438
+            ],
+            "mass_MeV_c2": 18.960582208880663,
+            "mass_interval_MeV_c2": [
+              18.94929993517166,
+              18.97187683221878
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.00020793827503843274,
+            "gap_ratio_interval": [
+              0.00020781480763911277,
+              0.00020806187005342793
+            ],
+            "mass_MeV_c2": 18.9614546303771,
+            "mass_interval_MeV_c2": [
+              18.95019589751465,
+              18.972725000244978
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.00035521736181072993,
+          "gap_ratio_interval": [
+            0.000354836007908595,
+            0.00035559946568610015
+          ],
+          "mass_MeV_c2": 32.39152526706066,
+          "mass_interval_MeV_c2": [
+            32.356750405568164,
+            32.42636851703753
+          ]
+        }
+      },
+      "B": {
+        "charged_gap": 0.00019508691871255272,
+        "charged_gap_interval": [
+          0.0001950639187634886,
+          0.00019510992588936434
+        ],
+        "neutral_settings": {
+          "common": {
+            "gap_ratio": 0.0004158657917291741,
+            "gap_ratio_interval": [
+              0.000415419326701352,
+              0.0004163131347783774
+            ],
+            "mass_MeV_c2": 37.921928229620754,
+            "mass_interval_MeV_c2": [
+              37.881216021310216,
+              37.962720502857195
+            ]
+          },
+          "literal": {
+            "gap_ratio": 6.497887024135202e-06,
+            "gap_ratio_interval": [
+              6.497022996587179e-06,
+              6.4987513151939545e-06
+            ],
+            "mass_MeV_c2": 0.5925286721681383,
+            "mass_interval_MeV_c2": [
+              0.592449883310492,
+              0.5926074850547748
+            ]
+          },
+          "double_rate": {
+            "gap_ratio": 0.00020792948936501816,
+            "gap_ratio_interval": [
+              0.00020780576322068235,
+              0.0002080533509406311
+            ],
+            "mass_MeV_c2": 18.960653483268338,
+            "mass_interval_MeV_c2": [
+              18.94937115599126,
+              18.971948160239176
+            ]
+          },
+          "double_break": {
+            "gap_ratio": 0.0002079390566955076,
+            "gap_ratio_interval": [
+              0.00020781558870970515,
+              0.00020806265229766457
+            ],
+            "mass_MeV_c2": 18.961525908044276,
+            "mass_interval_MeV_c2": [
+              18.95026712170172,
+              18.972796331454205
+            ]
+          },
+          "unbroken": null
+        },
+        "common_setting_per_matched_offer_at_96": {
+          "gap_ratio": 0.0003898741797461007,
+          "gap_ratio_interval": [
+            0.0003894556187825175,
+            0.0003902935638547288
+          ],
+          "mass_MeV_c2": 35.551807715269454,
+          "mass_interval_MeV_c2": [
+            35.513640019978325,
+            35.590050471428626
+          ]
+        }
+      }
+    }
+  }
+}

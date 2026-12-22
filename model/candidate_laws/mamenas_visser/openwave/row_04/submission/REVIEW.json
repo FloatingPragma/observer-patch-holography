@@ -1,0 +1,46 @@
+{
+  "row": "OW-04",
+  "date": "2026-11-29",
+  "role": "Codex producer local adversarial check",
+  "verdict": "HOLD",
+  "requested_award": null,
+  "upstream_verdict_for_this_work": null,
+  "outgoing_authorization": null,
+  "composite_audit": "../../electron_submission/REVIEW.md",
+  "reviewed_sha256": {
+    "CELL.md": "60efa39860c3c0c230c414c70f6c560aeee89c655ebad897449d2e4e209c98df",
+    "CHECKLIST.md": "5b167fe0f97b3271f68fd18963c68ad6b0ee90477b89802defb7f22c7400b648",
+    "CLAUSES.md": "8077f2af757ed47a92508892912fad1bf37ff1657be21a1ad00adcff17323555",
+    "CONTROLS.md": "185018e2431f9dd5af4de7580f856fd6b13675fd30f39477bded1147418bf755",
+    "DESIGN.md": "04414e9bcb864025535de825f78976158fa0c25147fe5ba0f6b6a61b8b5a31c3",
+    "METHOD_NOTE.md": "3b1c75c5cbc843b2ee3dc42886e1395d61a811800c74fa57404fca51c2d4f5c1",
+    "PIN.md": "42566a00604f0d77fc002c0c4398d1d5c9a5876c2c77d28340171949da55044a",
+    "PREREG.json": "c4ce6da8457e55fbac49ee7794e2f44a9c641614ddb07597c661a41e5659fddb",
+    "README.md": "ecfb53148448b180b8013116fccf99b12ff904e89d4dc8140203d846f7be3d53",
+    "RECEIPT.json": "8284fb4eccc364a911d0788b369d3ad2a35c37a9ad3ff06a70042cdf59f89c5c",
+    "REVIEW.md": "2bd560763d22f4080ea39ef5436798d267cfe92303847e73e5da04db327dd65d",
+    "SOURCE_FILES.sha256": "4cfdfc23f13aed63f596a5078ae4fc2b857b680e575fae1bfca45020fd217ffd",
+    "headline.py": "8d2072396c6c839d7ffdcb9de2755fe16a70d2c62094fb2fc1891ee4f0d08cf7",
+    "history.json.gz": "184eadf034f2611fb4ce087b0125b5d728a4493a0a82f668dcee516395fe1911",
+    "pilots.json.gz": "be76daeb072e2f52f1b26f8a5b5da0be494d496f36b367c57d7635fc99c3aa98"
+  },
+  "findings": [
+    "R4-01 OPEN",
+    "R4-02 OPEN",
+    "R4-03 CONDITIONAL",
+    "R4-04 RESOLVED AT STATED SCOPE"
+  ],
+  "clean_replay": {
+    "command": "python3 -I -B headline.py",
+    "python": "Python 3.12.6",
+    "original_runtime_seconds": 0.065,
+    "exit": 0,
+    "scientific_mutation_exit": 1,
+    "scientific_mutation_message": "native marginal miss"
+  },
+  "full_two_row_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_04 model/candidate_laws/mamenas_visser/openwave/row_05",
+    "passed": 41
+  },
+  "gate_table_correction": "The common package editor corrected the G2–G9 descriptions against section 9 and rechecked this checklist binding before the independent final review. The producer calculations, measurement files and claim wording retain their original hashes."
+}

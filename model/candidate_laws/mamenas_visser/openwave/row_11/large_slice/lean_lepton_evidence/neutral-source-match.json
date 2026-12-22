@@ -1,0 +1,219 @@
+{
+  "run": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep",
+  "bank_excerpt_sha256": "4153e1d22a4ede380e0523365f072416b0df22613740b0d698d860548b3ad5e1",
+  "weighed_source_receipt_sha256": "2476a72b24a28aeb7f110cab8e5af907779007516653e0091ad39bef676875a8",
+  "center_row": 7940505,
+  "center_and_two_peer_original_station_clicks_verified": 72000,
+  "scope": "One native booking anywhere, and dated intervals of whole sweeps on the two passive clear center gateways. Phase is an integrated turn, not a mass or frequency.",
+  "targets": [
+    {
+      "guide_size": 8,
+      "calibrated_gap_intervals_by_station": [
+        [
+          0.249712915084,
+          0.25020709311
+        ],
+        [
+          0.249784196168,
+          0.250278375613
+        ]
+      ],
+      "gap_common": [
+        0.249784196168,
+        0.25020709311
+      ],
+      "posted_contrasts": [
+        0.478324155916,
+        0.478324922506
+      ],
+      "contrast_squared_intervals_by_station": [
+        [
+          0.228768617763,
+          0.228819378502
+        ],
+        [
+          0.228769351122,
+          0.22882011186
+        ]
+      ],
+      "single_bookings_matching_gap": 0,
+      "allowed_settings_in_either_booking_interval": []
+    },
+    {
+      "guide_size": 16,
+      "calibrated_gap_intervals_by_station": [
+        [
+          0.124722812206,
+          0.125216988888
+        ],
+        [
+          0.124764096827,
+          0.125258272071
+        ]
+      ],
+      "gap_common": [
+        0.124764096827,
+        0.125216988888
+      ],
+      "posted_contrasts": [
+        0.244101817861,
+        0.244093303505
+      ],
+      "contrast_squared_intervals_by_station": [
+        [
+          0.059560317114,
+          0.059611077852
+        ],
+        [
+          0.059556160447,
+          0.059606921185
+        ]
+      ],
+      "single_bookings_matching_gap": 0,
+      "allowed_settings_in_either_booking_interval": []
+    },
+    {
+      "guide_size": 32,
+      "calibrated_gap_intervals_by_station": [
+        [
+          0.062235876164,
+          0.062730051924
+        ],
+        [
+          0.062203666228,
+          0.062697845307
+        ]
+      ],
+      "gap_common": [
+        0.062235876164,
+        0.062697845307
+      ],
+      "posted_contrasts": [
+        0.122725690815,
+        0.122721834771
+      ],
+      "contrast_squared_intervals_by_station": [
+        [
+          0.015036214817,
+          0.015086975555
+        ],
+        [
+          0.015035268361,
+          0.015086029099
+        ]
+      ],
+      "single_bookings_matching_gap": 0,
+      "allowed_settings_in_either_booking_interval": []
+    }
+  ],
+  "single_bookings": {
+    "oriented_pairs_and_counts": 1296,
+    "allowed_squared_contrasts": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2
+    ],
+    "smallest_nonzero_clear_sector_gap_rad": 0.2559245433,
+    "matched_positive_control_reference_gap_rad": 0.880436706
+  },
+  "center_intervals": [
+    {
+      "port": 3,
+      "receiving_row_and_port": [
+        7940506,
+        0
+      ],
+      "tested_intervals": 500500,
+      "phase_matches_by_guide_size": {
+        "8": 6,
+        "16": 0,
+        "32": 0
+      },
+      "peer_matches_by_guide_size": {
+        "8": 4,
+        "16": 2,
+        "32": 0
+      },
+      "both_endpoints_matching_same_window": {
+        "8": 0,
+        "16": 0,
+        "32": 0
+      },
+      "first_matches": [
+        {
+          "start_after_sweep": 17,
+          "stop_after_sweep": 233,
+          "phase_rad": 0.2498114122,
+          "same_dates_peer_phase_rad": 1.7315006566,
+          "elapsed_center_reference_visits": 793.40869097,
+          "signed_source_probabilities_plus_minus": [
+            0.4994723516,
+            0.4994723516
+          ],
+          "matched_chart_retained_arrival": {
+            "source_and_receiver_preparation_probabilities": [
+              0.4994723516,
+              0.1409407871
+            ],
+            "joint_preparation_probability": 0.0703960264,
+            "selected_arrival_given_preparation_by_retained_sign": [
+              0.25,
+              0.25
+            ],
+            "selected_arrival_per_original_start": 0.0351980132,
+            "ordinary_and_blank_selected_transfer_given_preparation": [
+              0.0,
+              0.0
+            ],
+            "peer_own_clock_level_probabilities_minus_axis_plus_on_arrived_upper": [
+              0.1565407844,
+              0.4782231371,
+              0.3652360784
+            ],
+            "scope": "Exact finite diagnostic probabilities on a copy replayed to the start. New signed level selections and a retained SWAP specimen; the original terminal readers did not perform them."
+          }
+        },
+        null,
+        null
+      ],
+      "maximum_computed_signed_probability_difference_on_matches": 0.0
+    },
+    {
+      "port": 1,
+      "receiving_row_and_port": [
+        7940500,
+        2
+      ],
+      "tested_intervals": 500500,
+      "phase_matches_by_guide_size": {
+        "8": 0,
+        "16": 0,
+        "32": 0
+      },
+      "peer_matches_by_guide_size": {
+        "8": 1,
+        "16": 0,
+        "32": 1
+      },
+      "both_endpoints_matching_same_window": {
+        "8": 0,
+        "16": 0,
+        "32": 0
+      },
+      "first_matches": [
+        null,
+        null,
+        null
+      ],
+      "maximum_computed_signed_probability_difference_on_matches": 0.0
+    }
+  ],
+  "aligned_ordinary_donor_upper_circular_probability_bound": "1/2",
+  "aligned_ordinary_donor_signed_imbalance": "0 at every booked history for the unconditioned level read",
+  "control_pure_circular_signed_probabilities": [
+    1.0,
+    0.0
+  ]
+}

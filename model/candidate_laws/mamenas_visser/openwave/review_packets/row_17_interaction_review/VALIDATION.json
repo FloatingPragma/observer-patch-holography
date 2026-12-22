@@ -1,0 +1,123 @@
+{
+  "source_sha256": "0f677fcac10c8a5a942fef39f83f31ba459957ecd0789ec3c43c997e56768c69",
+  "previous_sha256": "df789884f35ed5f7c564bb634757f9c551e9200f83f042757710addd6d01c216",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.805,
+      "output": "{\n  \"balanced_exact_radians\": 0.03412919856783447,\n  \"observed_held_phase_and_99pct_radius\": {\n    \"east\": [\n      0.033956497772578476,\n      0.002784894579967112\n    ],\n    \"west\": [\n      0.034082466637428976,\n      0.0027841511763262742\n    ]\n  },\n  \"composite_populated_X_return_differences_and_simultaneous_radii\": {\n    \"east\": [\n      0.030452924076935922,\n      0.01001476188358858\n    ],\n    \"west\": [\n      0.033486833735270366,\n      0.010008285736161842\n    ]\n  },\n  \"changed_law_observed_and_radius\": {\n    \"east\": [\n      -0.00011643704544406219,\n      0.0027848731963075017\n    ],\n    \"west\": [\n      -7.836318470655357e-05,\n      0.0027843222641670004\n    ]\n  },\n  \"both_4He_fixed_extrema_calendars\": {\n    \"4He_n\": {\n      \"P0/ascending\": {\n        \"east\": [\n          0.03806571156523386,\n          0.004843149876037137\n        ],\n        \"west\": [\n          0.04010897210215347,\n          0.00484375699324288\n        ]\n      },\n      \"P0/descending\": {\n        \"east\": [\n          0.049308604802070555,\n          0.004840138116869141\n        ],\n        \"west\": [\n          0.048853884678538684,\n          0.004842985661225468\n        ]\n      },\n      \"P1/ascending\": {\n        \"east\": [\n          0.040824702281531344,\n          0.004839737472042036\n        ],\n        \"west\": [\n          0.0406621372422844,\n          0.004843504586928716\n        ]\n      },\n      \"P1/descending\": {\n        \"east\": [\n          0.017667993770954737,\n          0.004846574006447496\n        ],\n        \"west\": [\n          0.018326078275841873,\n          0.0048450916395396185\n        ]\n      }\n    },\n    \"4He_p\": {\n      \"P0/ascending\": {\n        \"east\": [\n          0.04078040060098864,\n          0.004839395139171598\n        ],\n        \"west\": [\n          0.04170608836809997,\n          0.004843408551976196\n        ]\n      },\n      \"P0/descending\": {\n        \"east\": [\n          0.016966461259240617,\n          0.004844018499499795\n        ],\n        \"west\": [\n          0.017878940671920418,\n          0.004843633601358351\n        ]\n      },\n      \"P1/ascending\": {\n        \"east\": [\n          0.039102879775765764,\n          0.004843323832225894\n        ],\n        \"west\": [\n          0.04034786751619457,\n          0.004844338847749802\n        ]\n      },\n      \"P1/descending\": {\n        \"east\": [\n          0.04845269045697265,\n          0.004848215306814887\n        ],\n        \"west\": [\n          0.0486465415996884,\n          0.004842967831038046\n        ]\n      }\n    }\n  },\n  \"whole_cell_exact_ranges\": {\n    \"2H_n\": [\n      -0.003199061794,\n      -0.001745163569\n    ],\n    \"3H_n\": [\n      -0.132982605044,\n      -0.107680399796\n    ],\n    \"3He_p\": [\n      -0.132982605044,\n      -0.107680399796\n    ],\n    \"4He_n\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"4He_p\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"6He_2n\": [\n      -1.057594297921,\n      -0.770616450389\n    ],\n    \"6He_nn_cluster\": [\n      -0.41861492009,\n      -0.139055318067\n    ]\n  },\n  \"complete_four_stock_fragment_partitions\": {\n    \"0P1N+0P1N+1P0N+1P0N\": [\n      -0.670630471375,\n      -0.641664352997\n    ],\n    \"0P1N+0P1N+2P0N\": [\n      -0.300868726851,\n      -0.269488666327\n    ],\n    \"0P1N+1P0N+1P1N\": [\n      -0.470663220185,\n      -0.449640535089\n    ],\n    \"0P1N+2P1N\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"0P2N+1P0N+1P0N\": [\n      -0.300868726851,\n      -0.269488666327\n    ],\n    \"0P2N+2P0N\": [\n      0.338110650979,\n      0.363972805209\n    ],\n    \"1P0N+1P2N\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"1P1N+1P1N\": [\n      -0.008896581196,\n      0.004182670619\n    ]\n  }\n}"
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.39,
+      "output": "{\n  \"175321\": {\n    \"balanced\": [\n      -1.002256921539096,\n      -0.9977430784609042\n    ],\n    \"conjugate\": [\n      0.9977434050182136,\n      1.0022565949817865\n    ],\n    \"equal_stock\": [\n      -0.002159743458164632,\n      0.0023531956775027945\n    ],\n    \"dephased\": [\n      -0.002220660757095505,\n      0.002293674738593762\n    ],\n    \"short_clock\": [\n      -0.8682815918621839,\n      -0.8637677407379974\n    ],\n    \"weak_exchange\": [\n      -0.24726279068724555,\n      -0.2446239383373366\n    ],\n    \"fine_clock\": [\n      -3.769208936561249e-05,\n      -2.59379476309039e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012796917263295052,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0020475067678744816,\n      \"gate_phase_error_per_bond\": 1.9600155786125122e-09\n    },\n    \"odd_energy_read\": [\n      -0.002098983254229288,\n      0.002414328500416674\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3208824559450596\n    ]\n  },\n  \"175327\": {\n    \"balanced\": [\n      -1.0022558954198764,\n      -0.9977441045801235\n    ],\n    \"conjugate\": [\n      0.9977435156899312,\n      1.0022564843100688\n    ],\n    \"equal_stock\": [\n      -0.0017966673891295257,\n      0.0027170848872473553\n    ],\n    \"dephased\": [\n      -0.002052488516282012,\n      0.002461675285592868\n    ],\n    \"short_clock\": [\n      -0.8677621951171497,\n      -0.8632475982106713\n    ],\n    \"weak_exchange\": [\n      -0.24710673821737986,\n      -0.24446721515608058\n    ],\n    \"fine_clock\": [\n      -3.765238307136065e-05,\n      -2.5898231539959333e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012406381482047793,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0019850210423738896,\n      \"gate_phase_error_per_bond\": 1.8646772178067656e-09\n    },\n    \"odd_energy_read\": [\n      -0.0022788480618393366,\n      0.0022367147718172133\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3207955072875057\n    ]\n  }\n}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 48.679,
+      "output": "Rebuilt all native stationary bookings, stock and composite phase and charge counts."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response.partitions"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 18.144,
+      "output": "Rebuilt every 2P+2N fragment partition and its independently held phase counts."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 9.057,
+      "output": "Two live signed comparisons, shuttles, stationary work and three complete ring spectra reproduced."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.isotope_response",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 3.932,
+      "output": "Changed native service rejected: native balanced unlike-stock curvature is absent."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.mediated_exchange",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 2.907,
+      "output": "Balanced exchange rejected by the delivered parity clock, Y=-0.000164 +/- 0.002258."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.109,
+      "output": "native exchange parity and hand"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/isotope_response/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.988,
+      "output": "{\n \"all_site_exact\": {\n  \"0P1N+0P1N+1P0N+1P0N\": [\n   -0.6706304713744728,\n   -0.6416643529971671\n  ],\n  \"0P1N+0P1N+2P0N\": [\n   -0.3008687268514514,\n   -0.26948866632682833\n  ],\n  \"0P1N+1P0N+1P1N\": [\n   -0.4706632201849823,\n   -0.4496405350888848\n  ],\n  \"0P1N+2P1N\": [\n   0.016665835549004804,\n   0.04844688415821974\n  ],\n  \"0P2N+1P0N+1P0N\": [\n   -0.3008687268514514,\n   -0.26948866632682833\n  ],\n  \"0P2N+2P0N\": [\n   0.3381106509789875,\n   0.3639728052090332\n  ],\n  \"1P0N+1P2N\": [\n   0.016665835549004804,\n   0.04844688415821974\n  ],\n  \"1P1N+1P1N\": [\n   -0.008896581196343512,\n   0.004182670618546602\n  ],\n  \"2H_n\": [\n   -0.0031990617932020626,\n   -0.001745163569384811\n  ],\n  \"3H_n\": [\n   -0.1329826050437699,\n   -0.10768039979674437\n  ],\n  \"3He_p\": [\n   -0.1329826050437699,\n   -0.10768039979674437\n  ],\n  \"4He_n\": [\n   0.016665835549004804,\n   0.04844688415821974\n  ],\n  \"4He_p\": [\n   0.016665835549004804,\n   0.04844688415821974\n  ],\n  \"6He_2n\": [\n   -1.057594297921197,\n   -0.7706164503892898\n  ],\n  \"6He_nn_cluster\": [\n   -0.4186149200907572,\n   -0.13905531806711835\n  ]\n },\n \"four_free_held_phases\": [\n  [\n   -0.6405075387274559,\n   0.004842765873348202\n  ],\n  [\n   -0.6399548454906405,\n   0.0048457290316749405\n  ],\n  [\n   -0.6703593454903389,\n   0.004842374615235333\n  ],\n  [\n   -0.6690260457505488,\n   0.004843410110270539\n  ],\n  [\n   -0.640383222514795,\n   0.004841506739306504\n  ],\n  [\n   -0.6400296902632796,\n   0.00484268849342793\n  ],\n  [\n   -0.6695773692456886,\n   0.004843902188557727\n  ],\n  [\n   -0.668313888594902,\n   0.004841890979743194\n  ]\n ],\n \"isotope_sha256\": \"973ecb58ac7d6d5145126ee341fc67defac934c379cc97eafa5d948b35fe4d12\",\n \"mediated_exchange\": {\n  \"N20_ground_and_zone_edge_fragment_binding\": {\n   \"2\": {\n    \"0\": -5.60855501349543e-17,\n    \"10\": 0.9999999999999996\n   },\n   \"3\": {\n    \"0\": 4.858427999285191e-16,\n    \"10\": 0.33333332721499265\n   },\n   \"4\": {\n    \"0\": -2.0605109674794465e-15,\n    \"10\": 0.16665808891386935\n   }\n  },\n  \"two_station_random_bond_cohorts\": 24\n },\n \"mediated_sha256\": \"6f29e30ee4b08af44846579109a70855143319e90e38d0c592d41f690f2fe402\",\n \"partitions_sha256\": \"5b67f16333b02c3f000cb48daf48799921bacaecb966ec0b69423f13badb1d11\",\n \"stationary\": {\n  \"beta_censuses\": [\n   [\n    \"east\",\n    1,\n    2097152\n   ],\n   [\n    \"east\",\n    16,\n    2097152\n   ],\n   [\n    \"east\",\n    256,\n    2097152\n   ],\n   [\n    \"west\",\n    1,\n    2097152\n   ],\n   [\n    \"west\",\n    16,\n    2097152\n   ],\n   [\n    \"west\",\n    256,\n    2097152\n   ]\n  ],\n  \"catalogue_spectral_floor_brights_by_arm_station\": {\n   \"ascending/dephased\": [\n    0,\n    0,\n    0,\n    0\n   ],\n   \"ascending/determinant\": [\n    0,\n    0,\n    0,\n    0\n   ],\n   \"descending/dephased\": [\n    0,\n    0,\n    0,\n    0\n   ],\n   \"descending/determinant\": [\n    0,\n    0,\n    0,\n    0\n   ]\n  },\n  \"minimum_4He_held_lower\": 0.012122442759740823,\n  \"observed_joined_minus_separated_axial_X\": {\n   \"ascending/dephased/east\": [\n    0.03379424514588178,\n    0.013696921172272534\n   ],\n   \"ascending/dephased/west\": [\n    0.03762260783908156,\n    0.013694641180540135\n   ],\n   \"ascending/determinant/east\": [\n    0.030452924076935922,\n    0.01369493604736836\n   ],\n   \"ascending/determinant/west\": [\n    0.033486833735270366,\n    0.013686080077963052\n   ],\n   \"descending/dephased/east\": [\n    0.04283548094257905,\n    0.01369413659304844\n   ],\n   \"descending/dephased/west\": [\n    0.04045427420365383,\n    0.013696475306202948\n   ],\n   \"descending/determinant/east\": [\n    0.03911187158422039,\n    0.01370262578045341\n   ],\n   \"descending/determinant/west\": [\n    0.04000929040568629,\n    0.013695522589479849\n   ]\n  },\n  \"one_edge_formula\": 0.03412919856783447,\n  \"two_station_held_and_radius\": {\n   \"pair\": [\n    [\n     0.033956497772578476,\n     0.0034237114509048654\n    ],\n    [\n     0.034082466637428976,\n     0.003422797515765537\n    ]\n   ],\n   \"pair_without_commutator\": [\n    [\n     -0.00011643704544406219,\n     0.0034236851619862084\n    ],\n    [\n     -7.836318470655357e-05,\n     0.0034230078499360964\n    ]\n   ]\n  }\n },\n \"supplementary_source_and_two_gate\": {\n  \"source_only_uniform_minus_central_Y\": {\n   \"10/175321\": 0.00010992976469825777,\n   \"10/175327\": 0.0001108484023824019,\n   \"20/175321\": 1.517753118474019e-05,\n   \"20/175327\": 1.470508854861663e-05,\n   \"5/175321\": 0.0003567933659747169,\n   \"5/175327\": 0.0003560582027883896\n  },\n  \"total_move_and_hand_edge_records\": 134,\n  \"two_gate_conditional_Y\": {\n   \"175321/balanced\": 1.0,\n   \"175321/conjugate\": -1.0,\n   \"175327/balanced\": 1.0,\n   \"175327/conjugate\": -1.0\n  }\n }\n}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.072,
+      "output": "Verified 32 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.695,
+      "output": "{\n  \"balanced_exact_radians\": 0.03412919856783447,\n  \"observed_held_phase_and_99pct_radius\": {\n    \"east\": [\n      0.033956497772578476,\n      0.002784894579967112\n    ],\n    \"west\": [\n      0.034082466637428976,\n      0.0027841511763262742\n    ]\n  },\n  \"composite_populated_X_return_differences_and_simultaneous_radii\": {\n    \"east\": [\n      0.030452924076935922,\n      0.01001476188358858\n    ],\n    \"west\": [\n      0.033486833735270366,\n      0.010008285736161842\n    ]\n  },\n  \"changed_law_observed_and_radius\": {\n    \"east\": [\n      -0.00011643704544406219,\n      0.0027848731963075017\n    ],\n    \"west\": [\n      -7.836318470655357e-05,\n      0.0027843222641670004\n    ]\n  },\n  \"both_4He_fixed_extrema_calendars\": {\n    \"4He_n\": {\n      \"P0/ascending\": {\n        \"east\": [\n          0.03806571156523386,\n          0.004843149876037137\n        ],\n        \"west\": [\n          0.04010897210215347,\n          0.00484375699324288\n        ]\n      },\n      \"P0/descending\": {\n        \"east\": [\n          0.049308604802070555,\n          0.004840138116869141\n        ],\n        \"west\": [\n          0.048853884678538684,\n          0.004842985661225468\n        ]\n      },\n      \"P1/ascending\": {\n        \"east\": [\n          0.040824702281531344,\n          0.004839737472042036\n        ],\n        \"west\": [\n          0.0406621372422844,\n          0.004843504586928716\n        ]\n      },\n      \"P1/descending\": {\n        \"east\": [\n          0.017667993770954737,\n          0.004846574006447496\n        ],\n        \"west\": [\n          0.018326078275841873,\n          0.0048450916395396185\n        ]\n      }\n    },\n    \"4He_p\": {\n      \"P0/ascending\": {\n        \"east\": [\n          0.04078040060098864,\n          0.004839395139171598\n        ],\n        \"west\": [\n          0.04170608836809997,\n          0.004843408551976196\n        ]\n      },\n      \"P0/descending\": {\n        \"east\": [\n          0.016966461259240617,\n          0.004844018499499795\n        ],\n        \"west\": [\n          0.017878940671920418,\n          0.004843633601358351\n        ]\n      },\n      \"P1/ascending\": {\n        \"east\": [\n          0.039102879775765764,\n          0.004843323832225894\n        ],\n        \"west\": [\n          0.04034786751619457,\n          0.004844338847749802\n        ]\n      },\n      \"P1/descending\": {\n        \"east\": [\n          0.04845269045697265,\n          0.004848215306814887\n        ],\n        \"west\": [\n          0.0486465415996884,\n          0.004842967831038046\n        ]\n      }\n    }\n  },\n  \"whole_cell_exact_ranges\": {\n    \"2H_n\": [\n      -0.003199061794,\n      -0.001745163569\n    ],\n    \"3H_n\": [\n      -0.132982605044,\n      -0.107680399796\n    ],\n    \"3He_p\": [\n      -0.132982605044,\n      -0.107680399796\n    ],\n    \"4He_n\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"4He_p\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"6He_2n\": [\n      -1.057594297921,\n      -0.770616450389\n    ],\n    \"6He_nn_cluster\": [\n      -0.41861492009,\n      -0.139055318067\n    ]\n  },\n  \"complete_four_stock_fragment_partitions\": {\n    \"0P1N+0P1N+1P0N+1P0N\": [\n      -0.670630471375,\n      -0.641664352997\n    ],\n    \"0P1N+0P1N+2P0N\": [\n      -0.300868726851,\n      -0.269488666327\n    ],\n    \"0P1N+1P0N+1P1N\": [\n      -0.470663220185,\n      -0.449640535089\n    ],\n    \"0P1N+2P1N\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"0P2N+1P0N+1P0N\": [\n      -0.300868726851,\n      -0.269488666327\n    ],\n    \"0P2N+2P0N\": [\n      0.338110650979,\n      0.363972805209\n    ],\n    \"1P0N+1P2N\": [\n      0.016665835549,\n      0.048446884158\n    ],\n    \"1P1N+1P1N\": [\n      -0.008896581196,\n      0.004182670619\n    ]\n  }\n}\n{\n  \"175321\": {\n    \"balanced\": [\n      -1.002256921539096,\n      -0.9977430784609042\n    ],\n    \"conjugate\": [\n      0.9977434050182136,\n      1.0022565949817865\n    ],\n    \"equal_stock\": [\n      -0.002159743458164632,\n      0.0023531956775027945\n    ],\n    \"dephased\": [\n      -0.002220660757095505,\n      0.002293674738593762\n    ],\n    \"short_clock\": [\n      -0.8682815918621839,\n      -0.8637677407379974\n    ],\n    \"weak_exchange\": [\n      -0.24726279068724555,\n      -0.2446239383373366\n    ],\n    \"fine_clock\": [\n      -3.769208936561249e-05,\n      -2.59379476309039e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012796917263295052,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0020475067678744816,\n      \"gate_phase_error_per_bond\": 1.9600155786125122e-09\n    },\n    \"odd_energy_read\": [\n      -0.002098983254229288,\n      0.002414328500416674\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3208824559450596\n    ]\n  },\n  \"175327\": {\n    \"balanced\": [\n      -1.0022558954198764,\n      -0.9977441045801235\n    ],\n    \"conjugate\": [\n      0.9977435156899312,\n      1.0022564843100688\n    ],\n    \"equal_stock\": [\n      -0.0017966673891295257,\n      0.0027170848872473553\n    ],\n    \"dephased\": [\n      -0.002052488516282012,\n      0.002461675285592868\n    ],\n    \"short_clock\": [\n      -0.8677621951171497,\n      -0.8632475982106713\n    ],\n    \"weak_exchange\": [\n      -0.24710673821737986,\n      -0.24446721515608058\n    ],\n    \"fine_clock\": [\n      -3.765238307136065e-05,\n      -2.5898231539959333e-05\n    ],\n    \"refinement\": {\n      \"unitary_norm_error\": 0.00012406381482047793,\n      \"generator_phase_rate_error_on_a_prepared_exact_eigenray\": 0.0019850210423738896,\n      \"gate_phase_error_per_bond\": 1.8646772178067656e-09\n    },\n    \"odd_energy_read\": [\n      -0.0022788480618393366,\n      0.0022367147718172133\n    ],\n    \"near_lower_far_measured_upper\": [\n      0.5068493150685,\n      0.3207955072875057\n    ]\n  }\n}"
+    }
+  ]
+}

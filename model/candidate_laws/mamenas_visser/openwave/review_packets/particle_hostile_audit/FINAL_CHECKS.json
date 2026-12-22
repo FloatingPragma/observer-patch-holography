@@ -1,0 +1,57 @@
+{
+  "scope": "Shared working checkout after the hostile-audit status correction. Includes source, archived packet and evaluation-format tests. Frozen delivery byte verification is separately in CHECKS.json; no clean-tree claim for the shared checkout.",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.407,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/check_private_links.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.148,
+      "stdout": "private links: 0 file(s)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/check_docs_policy.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.041,
+      "stdout": "docs policy OK: 19 files, 0 known violation(s) exempted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "model/evaluation/test_evaluation.py",
+        "model/candidate_laws/mamenas_visser/openwave",
+        "openwave/mamenas_visser"
+      ],
+      "exit_code": 0,
+      "seconds": 22.582,
+      "stdout": "........................................................................ [ 11%]\n........................................................................ [ 22%]\n........................................................................ [ 33%]\n........................................................................ [ 45%]\n........................................................................ [ 56%]\n........................................................................ [ 67%]\n........................................................................ [ 79%]\n........................................................................ [ 90%]\n............................................................             [100%]\n636 passed in 22.04s\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "source": "Original shared-sign bytes and terminal click words at the center and its three neighbours, 1000 sweeps per owner. No interventions or mass anchors.",
+  "discovery_sweeps": [
+    1,
+    500
+  ],
+  "held_sweeps": [
+    501,
+    1000
+  ],
+  "training_cycles_inclusive": [
+    4,
+    200
+  ],
+  "original_same_sector_shared_signs": 480000,
+  "original_terminal_reader_bits": 96000,
+  "resolved_clocks_by_readout": {
+    "pair_scalar": 0,
+    "port_dipole": 0,
+    "port_dipole_at_pair_scalar_frequency": 0
+  },
+  "controls": "24-cycle injected reference recovers frequency and passes on all four clocks. Constant input fails on all four.",
+  "owners": [
+    {
+      "row": 7940505,
+      "clock_port": 0,
+      "same_sector_internal_seams": 25,
+      "reference_visits_at_split": 1811.782392055413,
+      "selected_dipole_axis": 0,
+      "pair_scalar": {
+        "training_cycles": 87,
+        "frequency_per_reference_visit": 0.04801901176514973,
+        "training_sinusoid_amplitude": 0.008064502651858273,
+        "training_mse_gain": 3.232088263308324e-05,
+        "held_mse_gains": [
+          -3.4863260838177766e-05,
+          -3.169318786369915e-05
+        ],
+        "simultaneous_99_half_width": 9.899683479112624e-05,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole": {
+        "training_cycles": 85,
+        "frequency_per_reference_visit": 0.04691512643721525,
+        "training_sinusoid_amplitude": 0.04398615517629264,
+        "training_mse_gain": 0.0009742829644125767,
+        "held_mse_gains": [
+          -0.0010421949172724303,
+          -0.0005440822256870468
+        ],
+        "simultaneous_99_half_width": 0.002942266630332085,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole_at_pair_scalar_frequency": {
+        "training_cycles": 87,
+        "frequency_per_reference_visit": 0.04801901176514973,
+        "training_sinusoid_amplitude": 0.009163945440007436,
+        "training_mse_gain": 4.182386567505256e-05,
+        "held_mse_gains": [
+          0.00016017261634176667,
+          3.069392677292413e-07
+        ],
+        "simultaneous_99_half_width": 0.0006129831253096194,
+        "resolved_gain_on_both_held_streams": false
+      }
+    },
+    {
+      "row": 7940493,
+      "clock_port": 1,
+      "same_sector_internal_seams": 11,
+      "reference_visits_at_split": 2146.8046840342076,
+      "selected_dipole_axis": 2,
+      "pair_scalar": {
+        "training_cycles": 173,
+        "frequency_per_reference_visit": 0.08058488100319582,
+        "training_sinusoid_amplitude": 0.012504472615095854,
+        "training_mse_gain": 7.866994049636272e-05,
+        "held_mse_gains": [
+          -0.00012310813264542812,
+          -9.62688665325088e-05
+        ],
+        "simultaneous_99_half_width": 0.0002314103406647792,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole": {
+        "training_cycles": 114,
+        "frequency_per_reference_visit": 0.053102175921181057,
+        "training_sinusoid_amplitude": 0.04732277106998742,
+        "training_mse_gain": 0.0011094137783371578,
+        "held_mse_gains": [
+          -0.0006927047245579463,
+          -0.0013414495515137168
+        ],
+        "simultaneous_99_half_width": 0.0031654553487574007,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole_at_pair_scalar_frequency": {
+        "training_cycles": 173,
+        "frequency_per_reference_visit": 0.08058488100319582,
+        "training_sinusoid_amplitude": 0.01250711168056424,
+        "training_mse_gain": 7.868411840730811e-05,
+        "held_mse_gains": [
+          5.5245266392162104e-05,
+          -9.966108613541802e-05
+        ],
+        "simultaneous_99_half_width": 0.0008366100013077438,
+        "resolved_gain_on_both_held_streams": false
+      }
+    },
+    {
+      "row": 7940500,
+      "clock_port": 1,
+      "same_sector_internal_seams": 13,
+      "reference_visits_at_split": 1938.3022480229126,
+      "selected_dipole_axis": 1,
+      "pair_scalar": {
+        "training_cycles": 160,
+        "frequency_per_reference_visit": 0.08254646568315213,
+        "training_sinusoid_amplitude": 0.009979559149486837,
+        "training_mse_gain": 4.921211709244685e-05,
+        "held_mse_gains": [
+          -5.021342268333616e-05,
+          -3.7664378665802155e-05
+        ],
+        "simultaneous_99_half_width": 0.00016988436254356318,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole": {
+        "training_cycles": 53,
+        "frequency_per_reference_visit": 0.027343516757544144,
+        "training_sinusoid_amplitude": 0.04559518330477433,
+        "training_mse_gain": 0.0010412490490712119,
+        "held_mse_gains": [
+          -0.001311279078098035,
+          -0.00027509994360027176
+        ],
+        "simultaneous_99_half_width": 0.003049895718410439,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole_at_pair_scalar_frequency": {
+        "training_cycles": 160,
+        "frequency_per_reference_visit": 0.08254646568315213,
+        "training_sinusoid_amplitude": 0.01574498491797409,
+        "training_mse_gain": 0.0001234408042176186,
+        "held_mse_gains": [
+          -9.267376362599379e-05,
+          -0.0003707408443365815
+        ],
+        "simultaneous_99_half_width": 0.001053193750023543,
+        "resolved_gain_on_both_held_streams": false
+      }
+    },
+    {
+      "row": 7940506,
+      "clock_port": 1,
+      "same_sector_internal_seams": 11,
+      "reference_visits_at_split": 2018.495138858797,
+      "selected_dipole_axis": 2,
+      "pair_scalar": {
+        "training_cycles": 36,
+        "frequency_per_reference_visit": 0.017835068961500417,
+        "training_sinusoid_amplitude": 0.011529691121208848,
+        "training_mse_gain": 6.632077200321753e-05,
+        "held_mse_gains": [
+          1.1156698029190537e-06,
+          -2.8666118635323018e-05
+        ],
+        "simultaneous_99_half_width": 0.00021337083396045066,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole": {
+        "training_cycles": 106,
+        "frequency_per_reference_visit": 0.05251436971997345,
+        "training_sinusoid_amplitude": 0.04477870750175534,
+        "training_mse_gain": 0.0010050474461412568,
+        "held_mse_gains": [
+          -2.6773357889340175e-05,
+          -0.00034435988487583073
+        ],
+        "simultaneous_99_half_width": 0.0029952810447689674,
+        "resolved_gain_on_both_held_streams": false
+      },
+      "port_dipole_at_pair_scalar_frequency": {
+        "training_cycles": 36,
+        "frequency_per_reference_visit": 0.017835068961500417,
+        "training_sinusoid_amplitude": 0.010512155902368946,
+        "training_mse_gain": 5.532560522877722e-05,
+        "held_mse_gains": [
+          -0.00021249207432451738,
+          -0.00014635126974084698
+        ],
+        "simultaneous_99_half_width": 0.0007031659257424441,
+        "resolved_gain_on_both_held_streams": false
+      }
+    }
+  ]
+}

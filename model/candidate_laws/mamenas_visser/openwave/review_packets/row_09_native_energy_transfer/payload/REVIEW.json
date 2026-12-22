@@ -1,0 +1,264 @@
+{
+  "schema": "oph.mv.independent_native_transfer_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T15:48:30.574673+07:00",
+  "timezone": "Asia/Bangkok",
+  "source_hashes": {
+    "PROTOCOL.md": "6ffbfb2f78bbf20a32b984d2b45afedde86170b2ed97bd36a19300aaf650db96",
+    "PROOF.md": "0496b95bd14b57babe16b8bc7a65598fa3d2bf23337ea957a8d84f8d560a8ff9",
+    "__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "TransferLedger.lean": "4e2775c78328f3920a40df8a8c18ac6bb6bb832de954200e81c00a1759fff103",
+    "results.json": "755524a996709b741948f39529a8aeba529ddaea506e4c524d712a0024462c03",
+    "test_transfer.py": "64d060d0a74b8a559b3941ec4d76386e9ad72f39e8dd46097882158498e80776",
+    "README.md": "21db219fe5a48c77b5674e506f8183627bfef3af997966d912c9c8735bb426e0",
+    "INPUT.json": "f924f5a187034892c755e0a0a1534dc7b1b22f70d8142db8efd0f1bce48c4230",
+    "verify.py": "a5f9e8b8399b3f4562f6d4ca89c63e2ee555aee8f6e8c4210d81c55e7abfad78"
+  },
+  "source_digest_line_manifest_sha256": "e1be6276a82f1c9c1cc6e7f491dccf2fbed2d8b4d7bd188065eaec3704d2d600",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8"
+  },
+  "review_markdown_sha256": "09e183306aa529678b8b09fb356c9ea454bbd7b8bc1c5bf5f64602cbf3bdaa70",
+  "scoped_precursor_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "scope": "Independent G0 and finite component review of the exact nine source files, not a submission packet audit or physical-laboratory validation.",
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer",
+      "exit_code": 0,
+      "result": "2 passed in 2.48s"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.native_energy_transfer --check",
+      "exit_code": 0,
+      "result": "reproduced results.json"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/TransferLedger.lean",
+      "exit_code": 0,
+      "result": "compiled without diagnostics"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/verify.py",
+      "exit_code": 0,
+      "result": "All 24 complete AA/AB level laws, Ramsey probabilities and record consistency checks pass; isolated directory replay also passes."
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/verify.py --require-full",
+      "exit_code": 1,
+      "result": "Explicitly refuses full-row clearance."
+    }
+  ],
+  "independent_computation": {
+    "independent_method": "Diagonalized the two primitive native unitary blocks directly, built actual retained Kraus branches independently of producer functions, and checked complete analytic joint laws at six populations in each sector. Uses candidate.py primitives and NumPy; no producer experiment module imported.",
+    "completeness_residual": 2.220446049250313e-16,
+    "energy_commutator_residual": 5.23691153334427e-16,
+    "max_joint_table_error": 1.1102230246251565e-15,
+    "cases": [
+      {
+        "sector": 0,
+        "population": 0.0,
+        "joint_event_probability": -1.5838832169449891e-18,
+        "mixed_source_AA_minus": 0.0,
+        "max_joint_table_error": 4.440892098500626e-16
+      },
+      {
+        "sector": 0,
+        "population": 0.05,
+        "joint_event_probability": 0.025000000000000015,
+        "mixed_source_AA_minus": 0.04750000000000004,
+        "max_joint_table_error": 4.440892098500626e-16
+      },
+      {
+        "sector": 0,
+        "population": 0.25,
+        "joint_event_probability": 0.12500000000000006,
+        "mixed_source_AA_minus": 0.1875,
+        "max_joint_table_error": 3.3306690738754696e-16
+      },
+      {
+        "sector": 0,
+        "population": 0.6,
+        "joint_event_probability": 0.30000000000000004,
+        "mixed_source_AA_minus": 0.24,
+        "max_joint_table_error": 3.3306690738754696e-16
+      },
+      {
+        "sector": 0,
+        "population": 0.91,
+        "joint_event_probability": 0.45499999999999996,
+        "mixed_source_AA_minus": 0.08189999999999997,
+        "max_joint_table_error": 9.71445146547012e-17
+      },
+      {
+        "sector": 0,
+        "population": 1.0,
+        "joint_event_probability": 0.49999999999999994,
+        "mixed_source_AA_minus": 0.0,
+        "max_joint_table_error": 5.551115123125783e-17
+      },
+      {
+        "sector": 1,
+        "population": 0.0,
+        "joint_event_probability": -1.733040529193974e-17,
+        "mixed_source_AA_minus": 0.0,
+        "max_joint_table_error": 1.1102230246251565e-15
+      },
+      {
+        "sector": 1,
+        "population": 0.05,
+        "joint_event_probability": 0.02499999999999993,
+        "mixed_source_AA_minus": 0.04750000000000004,
+        "max_joint_table_error": 1.1102230246251565e-15
+      },
+      {
+        "sector": 1,
+        "population": 0.25,
+        "joint_event_probability": 0.12499999999999978,
+        "mixed_source_AA_minus": 0.1875,
+        "max_joint_table_error": 8.881784197001252e-16
+      },
+      {
+        "sector": 1,
+        "population": 0.6,
+        "joint_event_probability": 0.2999999999999995,
+        "mixed_source_AA_minus": 0.24,
+        "max_joint_table_error": 4.996003610813204e-16
+      },
+      {
+        "sector": 1,
+        "population": 0.91,
+        "joint_event_probability": 0.4549999999999994,
+        "mixed_source_AA_minus": 0.08189999999999997,
+        "max_joint_table_error": 3.3306690738754696e-16
+      },
+      {
+        "sector": 1,
+        "population": 1.0,
+        "joint_event_probability": 0.4999999999999992,
+        "mixed_source_AA_minus": 0.0,
+        "max_joint_table_error": 3.885780586188048e-16
+      }
+    ]
+  },
+  "claim_verdicts": [
+    {
+      "id": "NET-1",
+      "claim": "Actual-sign retained source/receiver instrument and complete source-dependent joint law",
+      "verdict": "PASS",
+      "scope": "One commissioned seam; g/e source populations and the retained comparison-output member.",
+      "result": "P(+,gg)=1−p; P(±,ge)=P(±,eg)=p/4, all other AB/level entries zero; receiving excitation with source cooling has probability p/2."
+    },
+    {
+      "id": "NET-2",
+      "claim": "Energy ledger on the commissioned endpoint clock meters",
+      "verdict": "PASS",
+      "scope": "Identical endpoint H defined from one seam’s principal frequencies, with a separate zero in each sector.",
+      "result": "Every retained branch commutes with H⊗I+I⊗H. The explicit joint level table, rather than mean conservation alone, establishes the selected event’s source loss Δ and receiver gain Δ."
+    },
+    {
+      "id": "NET-3",
+      "claim": "Zero host-relative excess of conserved additive one-port meters",
+      "verdict": "PASS",
+      "scope": "Only Q=q0P0+q1P1, relative to the same-sector ground host.",
+      "result": "Both local preparations stay in their sector, so the receiver excess is qb−qb=0. This does not establish a physical electric-current attachment or individual particle charge."
+    },
+    {
+      "id": "NET-4",
+      "claim": "Transport mechanism is comparison-output retention",
+      "verdict": "PASS",
+      "scope": "Compared ordinary delivered specimens, retained outputs and repair-turn-disabled retained outputs.",
+      "result": "Ordinary calibrated receiver stays in g; disabling W while retaining the comparison outputs preserves the full AB/level transfer law."
+    },
+    {
+      "id": "NET-5",
+      "claim": "Source coherence is not determined by the receiving level records",
+      "verdict": "PASS",
+      "scope": "AB-sign/source/receiver level table after marginalizing independent AA records.",
+      "result": "Dephasing g/e preserves the AB/level table. Its AA-minus probability becomes p(1−p), so the full public tape distinguishes coherent and dephased preparations at intermediate p. Both AA signs give the same clipped setting for a fixed AB sign."
+    },
+    {
+      "id": "NET-6",
+      "claim": "These records close the complete physical OW-09 criterion",
+      "verdict": "OPEN",
+      "scope": "Full-row scientific claim, which this source does not make.",
+      "result": "A same-excitation physical electric-meter attachment and light-rest-mass/dispersion implication are unestablished. The existing conditional current and mass theorems do not consume only these records."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "NET-R1",
+      "finding": "Dephased source self-comparison is not pure-plus at intermediate p.",
+      "resolution": "AA-minus=p(1−p) retained in complete raw banks; setting independence established after correct clipping and AA marginalization.",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "NET-R2",
+      "finding": "Proof text omitted the upper clipping at two in s².",
+      "resolution": "Formula corrected to min(2,max(0,AA+BB−2AB)).",
+      "status": "VERIFIED"
+    }
+  ],
+  "open_physical_interfaces": [
+    "Physical electric-meter attachment on the same g/e excitation",
+    "Same-excitation light-rest-mass/dispersion theorem with established measured antecedents"
+  ],
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": [],
+  "standalone_author_replay_review": {
+    "imports": [
+      "Python standard library",
+      "NumPy",
+      "SciPy"
+    ],
+    "candidate_or_producer_imports": false,
+    "source_read_in_full": true,
+    "checked_AA_AB_level_laws": 24,
+    "max_probability_residual": 5.349054532644004e-13,
+    "jobs": [
+      {
+        "arguments": [],
+        "exit_code": 0,
+        "wall_seconds": 0.715204,
+        "stdout": "{\n  \"verdict\": \"VERIFIED_SCOPED_ANTECEDENT\",\n  \"full_OW09\": \"HOLD\",\n  \"max_probability_residual\": 5.349054532644004e-13,\n  \"records_sha256\": \"755524a996709b741948f39529a8aeba529ddaea506e4c524d712a0024462c03\",\n  \"sectors\": [\n    {\n      \"sector\": 0,\n      \"clock_gap\": 0.8804367060311745,\n      \"hot_joint_probability\": 0.5\n    },\n    {\n      \"sector\": 1,\n      \"clock_gap\": 0.33629689676090907,\n      \"hot_joint_probability\": 0.5\n    }\n  ],\n  \"remaining\": \"Same-excitation physical charge-meter attachment and light-mass implication.\"\n}",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "--require-full"
+        ],
+        "exit_code": 1,
+        "wall_seconds": 0.58919,
+        "stdout": "{\n  \"verdict\": \"VERIFIED_SCOPED_ANTECEDENT\",\n  \"full_OW09\": \"HOLD\",\n  \"max_probability_residual\": 5.349054532644004e-13,\n  \"records_sha256\": \"755524a996709b741948f39529a8aeba529ddaea506e4c524d712a0024462c03\",\n  \"sectors\": [\n    {\n      \"sector\": 0,\n      \"clock_gap\": 0.8804367060311745,\n      \"hot_joint_probability\": 0.5\n    },\n    {\n      \"sector\": 1,\n      \"clock_gap\": 0.33629689676090907,\n      \"hot_joint_probability\": 0.5\n    }\n  ],\n  \"remaining\": \"Same-excitation physical charge-meter attachment and light-mass implication.\"\n}",
+        "stderr": ""
+      }
+    ],
+    "isolated_replay": {
+      "exit_code": 0,
+      "outside_repository": true
+    },
+    "independent_integrity_mutations": [
+      {
+        "mutation": "INPUT theta=0, with original measured gap records held fixed",
+        "exit_code": 1,
+        "reason": "clock-gap/probability check rejected the changed native turn"
+      },
+      {
+        "mutation": "move one raw count between original level bins while holding archived marginal fixed",
+        "exit_code": 1,
+        "reason": "record marginal-integrity check rejected the changed raw bank"
+      }
+    ]
+  },
+  "supplemental_shared_index_review": {
+    "path": "model/candidate_laws/mamenas_visser/openwave/PARTICLE_THEOREM_CHAIN.md",
+    "included_in_source_binding": false,
+    "scientific_accuracy": "The current index accurately states conditional theorem routes and missing same-source physical interfaces; no unsupported full-row closure found. All local cited paths resolve."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "actual_observations": {
+    "east": {
+      "bare donor": {
+        "first_hits": 2089001,
+        "lower_target_and_combined": [
+          0.10144739870688824,
+          0.1008463341372785
+        ],
+        "raw_stop64_each_display": [
+          2042737,
+          2095775
+        ],
+        "ready_source_weight": 1.0
+      },
+      "closed contact": {
+        "first_hits": 0,
+        "lower_target_and_combined": null,
+        "raw_stop64_each_display": [
+          0,
+          0
+        ],
+        "ready_source_weight": 0.0
+      },
+      "coherent link": {
+        "downstream": {
+          "00": [
+            0,
+            77658
+          ],
+          "12": [
+            0,
+            77287
+          ],
+          "21": [
+            38928,
+            77588
+          ]
+        },
+        "downstream_gap": 0.8804367060311741,
+        "first_hits": 231449,
+        "independent_fundamental": 0.448296626459,
+        "lower_target_and_combined": [
+          0.9989151091159543,
+          0.9934906699910812
+        ],
+        "new_spin_cohort": {
+          "actual_first_daughters": {
+            "nonzero": 0,
+            "total": 231619,
+            "upper_spin_one": 0.0003049092132032078
+          },
+          "original_parent": {
+            "nonzero": 0,
+            "total": 2097152,
+            "upper_spin_one": 3.367856878770477e-05
+          },
+          "planted_spin_one_daughter": {
+            "nonzero": 1397238,
+            "total": 2097152,
+            "upper_spin_one": 1.0
+          }
+        },
+        "original_cohort": 2097152,
+        "raw_stop64_each_display": [
+          77069,
+          225548
+        ],
+        "ready_source_weight": 0.1111111111110879,
+        "returns_to_eight": 115754
+      },
+      "dephased link": {
+        "first_hits": 232140,
+        "lower_target_and_combined": [
+          0.3127728076219515,
+          0.30736446314301136
+        ],
+        "raw_stop64_each_display": [
+          77737,
+          225824
+        ],
+        "ready_source_weight": 0.1111111111110879
+      },
+      "empty donor": {
+        "first_hits": 0,
+        "lower_target_and_combined": null,
+        "raw_stop64_each_display": [
+          0,
+          0
+        ],
+        "ready_source_weight": 0.0
+      },
+      "parked pulse": {
+        "first_hits": 463892,
+        "lower_target_and_combined": [
+          0.4866464257287805,
+          0.4839398424670316
+        ],
+        "raw_stop64_each_display": [
+          154591,
+          452054
+        ],
+        "ready_source_weight": 0.22222222222222238
+      },
+      "resource": {
+        "coherent": {
+          "determinant_lower": 0.9883471964906768,
+          "first_reactions": 21524,
+          "resource_originals": 67108864,
+          "resource_success": 196701
+        },
+        "dephased": {
+          "determinant_lower": 0.26365364523350854,
+          "first_reactions": 21599,
+          "resource_originals": 67108864,
+          "resource_success": 196715
+        }
+      }
+    },
+    "west": {
+      "bare donor": {
+        "first_hits": 2089007,
+        "lower_target_and_combined": [
+          0.10258747180153494,
+          0.1019864087718817
+        ],
+        "raw_stop64_each_display": [
+          2043275,
+          2095695
+        ],
+        "ready_source_weight": 1.0
+      },
+      "closed contact": {
+        "first_hits": 0,
+        "lower_target_and_combined": null,
+        "raw_stop64_each_display": [
+          0,
+          0
+        ],
+        "ready_source_weight": 0.0
+      },
+      "coherent link": {
+        "downstream": {
+          "00": [
+            0,
+            77237
+          ],
+          "12": [
+            0,
+            77899
+          ],
+          "21": [
+            38423,
+            77194
+          ]
+        },
+        "downstream_gap": 0.8804367060311741,
+        "first_hits": 232243,
+        "independent_fundamental": 0.448296704242,
+        "lower_target_and_combined": [
+          0.9989188195273462,
+          0.9935129148044419
+        ],
+        "new_spin_cohort": {
+          "actual_first_daughters": {
+            "nonzero": 0,
+            "total": 231721,
+            "upper_spin_one": 0.0003047746711380568
+          },
+          "original_parent": {
+            "nonzero": 0,
+            "total": 2097152,
+            "upper_spin_one": 3.367869179204856e-05
+          },
+          "planted_spin_one_daughter": {
+            "nonzero": 1398116,
+            "total": 2097152,
+            "upper_spin_one": 1.0
+          }
+        },
+        "original_cohort": 2097152,
+        "raw_stop64_each_display": [
+          77743,
+          225363
+        ],
+        "ready_source_weight": 0.11111111111046515,
+        "returns_to_eight": 115808
+      },
+      "dephased link": {
+        "first_hits": 231495,
+        "lower_target_and_combined": [
+          0.3113944234617744,
+          0.3059710064585067
+        ],
+        "raw_stop64_each_display": [
+          77419,
+          224909
+        ],
+        "ready_source_weight": 0.11111111111046515
+      },
+      "empty donor": {
+        "first_hits": 0,
+        "lower_target_and_combined": null,
+        "raw_stop64_each_display": [
+          0,
+          0
+        ],
+        "ready_source_weight": 0.0
+      },
+      "parked pulse": {
+        "first_hits": 463951,
+        "lower_target_and_combined": [
+          0.48719830279133847,
+          0.48449205223398895
+        ],
+        "raw_stop64_each_display": [
+          154906,
+          450668
+        ],
+        "ready_source_weight": 0.22222222222222238
+      },
+      "resource": {
+        "coherent": {
+          "determinant_lower": 0.9884050269185849,
+          "first_reactions": 21629,
+          "resource_originals": 67108864,
+          "resource_success": 195830
+        },
+        "dephased": {
+          "determinant_lower": 0.2622784792607512,
+          "first_reactions": 21664,
+          "resource_originals": 67108864,
+          "resource_success": 196322
+        }
+      }
+    }
+  },
+  "challenge": "The author's parked nuclear half-turn and unbalanced resource filters both failed their independent observable gates with exit status 1. Independently parking both logical rotations in audit_check.py leaves the alphabet and carrier fixed and fails at the original three-positive-sign probabilities, exit 1. The separate dephased source preserves material exit rates and reduces determinant fidelity.",
+  "coverage": "Each elementary one-sided binomial endpoint uses risk 0.01/65536. Original full-cohort clock trials use a simultaneous Hoeffding allowance. The 10^-12 categorical grid contributes less than 10^-8 through the quoted 512-offer observation window. Numerical outputs in actual_observations retain variation below rounded manuscript precision.",
+  "disposition": "PASS for the scoped finite instrument. Local Partial. HOLD for the full physical OpenWave criterion.",
+  "initial_receipt_sha256": {
+    "RESOURCE.json": "2e65288f1142efd0b30a5fc4bcace586aee47760c229cf6ccb17ed062e45bf3e",
+    "RESULTS.json": "beb7793eeca1e6164f47c744af3ea75f91ce7b523dacadcf866200675012dd20"
+  },
+  "limitations": [
+    "The two data stations and all original launches are finite simulations. The six nuclear determinants, calibrated proper chart turns, tetrahedral masks, local hosts, fresh anchors, receivers and preparation calendar are enrolled apparatus. The exterior resource is made on-site from two further supplied determinant faces.",
+    "The three material units are relative to calibrated hosts. Both emitted registers are in sector zero and give the same conserved-charge result against the same host. A negatively changing donor and unchanged partner on their own hosts do not distinguish an electron and an antineutrino intrinsically. The clocks supply angular units per comparison.",
+    "The measured charge accounting, common-chart spin and local neutral energy transfer establish a specific source/daughter record. A physical spatial spin, weak current, emission kinematics, calibrated eventwise beta Q and autonomous aging in milliseconds still need a same-source connection.",
+    "The nuclear target is freshly enrolled after the resource is formed. The resource-success probability and whole original-pair denominator explicitly precede this enrollment. No observer resets a failed original into the credited sample."
+  ],
+  "method": [
+    "The independent reader loads the two integer receipts and imports only the source law and native carrier. It checks the neighboring addresses and computes the full opposite-sector stay and swap maps on all nine logical columns, the twelve-orientation twirl and the probability of simultaneous self readiness.",
+    "It reconstructs the three positive-filter matrix with independent Rodrigues turns from both measured postings, contracts all nine Fourier maps, verifies the ideal filter entrywise, and compares the coherent, dephased, parked, unrelated and sterile instruments. The four-basis witness is checked as an operator inequality on all 27 target dimensions before computing its one-sided joint confidence bounds directly from the all-original target and five spectator bins.",
+    "The ready audit follows original survivors and both signed exit branches on every retained tag at each of eight attempts. A binomial-series formula for the sum of three independent geometric waits with p=1/9 and a geometric wait with p=1/18, delayed by 32 pulse opportunities, independently checks every first-hit and both prospective calendars at every stop. The sterile apparatus retains its actual earlier signs; returning the original donor releases the terminal condition.",
+    "The spin audit sums the three local magnetic tags on each of the eighteen triplets and checks the five spectators per axis. A determinant is invariant under a common proper rotation. The sum of Cartesian nonzero projection operators is 2I on the spin-one irrep, and the other total-spin sectors have positive contributions. A separate charge-matched spin-one positive control and independent simultaneous exact one-sided limits resolve the response.",
+    "The native spectrum for the downstream adjacent edge is independently diagonalized. Recounting both signs for all 4 by 4 emitter/receiver levels verifies every possible outgoing upper, lower and axial energy transfer. The first mixed-stock level assignments follow from the Fourier results and the measured swap into calibrated spectral projectors. The subsequent 19-to-18 cooled-emitter and excited-receiver coincidences are a distinct direct measurement.",
+    "The two-catalogue-face audit resolves six outcomes per real sign-and-return-colour filter on both sectors and reconstructs the unnormalized Schmidt amplitudes on both survivor ports, including all coherences and dephased controls. Four initial two-donor amplitudes 1/2 give three surviving equal amplitudes 1/32, with yield 3/1024 and final original-pair yield (1-2^-8)/3072. Source-stage counts, rejected stocks and the new nuclei are conserved at every stage."
+  ],
+  "physical_comparison": {
+    "atomic_mass_Q_beta": {
+      "evaluation": "https://doi.org/10.1088/1674-1137/abddaf",
+      "standard_uncertainty_keV": 0.0532,
+      "table": "https://www.anl.gov/sites/www/files/2021-05/mass_1.mas20.txt",
+      "value_keV": 3505.2147
+    },
+    "different_mass_test": "The AME2020 two-neutron breakup threshold of 975.4569(532) keV tests free-fragment binding; it is a different channel from the ground-state beta energy release.",
+    "ground_state_consequence": "The registered common internal-triplet spin assignment fails the lithium ground-state spin test despite successful positive-control readings. The original supplied-link event distribution tends to 1/9, so rescaling raw appointment durations cannot produce an original-population half-life.",
+    "independent_ground_state_scheme_and_eval": "https://www.bipm.org/documents/d/guest/he-6_report",
+    "measured_half_life": {
+      "milliseconds": 807.25,
+      "source": "https://doi.org/10.1103/PhysRevC.106.045502",
+      "stat_ms": 0.16,
+      "sys_ms": 0.11
+    },
+    "reaction": "The dominant physical decay takes the helium-6 0+ ground state to the lithium-6 1+ ground state. The isotope evaluation also describes a beta-delayed deuteron branch of order two parts per million."
+  },
+  "reproduction": "Both native acquisitions reproduce byte-for-byte under Python 3.12.6 and 3.13.7. The separate Lean target compiles and the independent executable passes. The original pre-grid receipts were also successfully audited and are retained verbatim in INITIAL_BANKS.json.gz. The two acquisitions are distinct simulated tapes.",
+  "reviewer": "Codex colour reviewer",
+  "scope": "Independent review of OW-17 material daughters and the subsequent two-catalogue-face source on the Mamenas–Visser six-level seam.",
+  "source_sha256_from_repository": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/charge/balance.py": "75418345d4b57f0e11fad02cbe35115c30f5071019a4e9c31790b3158fec50fb",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/DESIGN.md": "b3b9d388deb0fd2d8fbfd4e5cb9994b2958d8206f88f8de49a01557016161650",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/Daughter.lean": "f7ff7930fa6a654a3402e0d993af698b6d8a78059cae3a94b97be943c79a1e27",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/INITIAL_BANKS.json.gz": "61c7dd54cf2c47d2a167abd4800a6f23cf39ec7bce883da158a9d662cc872c60",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/PROOF.md": "9bdc7633ddcbcb21155a081ca5f681bc63f33f20fd2cd75c4214fb1707d68b1f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/README.md": "2e676442be58fb8e53bf7e04552654f97022ba2081f74b99fcc3226872d95eae",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE.json": "651629db5a52a161bddc363b09d435acbf5c58dbf929cbd9c5603ee5459be08b",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESOURCE_DESIGN.md": "dcb07dc959cf8a630db14dad2249d5d9ed48e0d836be4863a6c4094ca0646343",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/RESULTS.json": "e3ffca178a78d7acb14eadff506a325892b285f678bd606a08efac68214de935",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/__init__.py": "1c91aed51a54ef67dab0b7a808f7f0ccb54f0098f5d6d36f9bae80b33bab39e8",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/__main__.py": "9a11e879b433ceb0b717039c852171490a8cff1a3998cdd904c67cd6caa7c69f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/apparatus.py": "5310b85b64b02e2d9dd0d4443a7d7e87eeb99c3d3cfff247233ee5d4c9612089",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/detectors.py": "2b68d2e01c467e5341eea20c731cd1e547e98f29720655d14b4ebcff5eaed48f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/headline.py": "090bde804df9940e0f983222963132bc9d47c5c2445ca4f4f7d4566e851b0c2f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/resource.py": "33cfaa8478926b9198b4cb848e38c1e32563e85ffcf431754953915949b84236",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/review/audit_check.py": "261e2c9f935b4679befabc0b1610997637770a68811979bd9823d84ad731180f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/spin.py": "7266f40b96ed6ac2913168708e7a3d6cbbb91af8063954cf37b05fa7e51fc87f",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/material_daughters/timing.py": "b76aef5c677455bc9c76774283f7178b9a2bdcecb4d497660e0a5117095d95b7",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/experiments/mamenas_visser_defect_catalogue/particle_search/colour_and_nucleons.py": "9c9d7332600472a06367542246f5a359e65f21e844a2e46e56a0c6cbf82a3674"
+  }
+}

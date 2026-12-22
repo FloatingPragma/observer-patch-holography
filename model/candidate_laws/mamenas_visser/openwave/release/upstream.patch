@@ -1,0 +1,72 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 245d49d772bcc26a060133013fa2a91a871eee5e..f727db41a08c941b42149eeca061eedcb626d047 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -9,6 +9,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🔶 [M10.5](tasks/m10_5_task_details.md) | Mamenas–Visser pin and release histories | Review the proposed six-level seam law and register a two-copy free-release comparison on shared and independently generated histories. | Candidate and prospective terms review |
+ 
+ ## BACKLOG
+ 
+diff --git a/openwave/xperiments/m10_oph/research/m10_theory_canonical.md b/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
+index 35e0adeddf4cb735458fdc2686d91b437eeb5548..d6045b3fc62b551f8bb0e6ffa20b15661f464a7a 100644
+--- a/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
++++ b/openwave/xperiments/m10_oph/research/m10_theory_canonical.md
+@@ -96,6 +96,17 @@ M10.4 proposes replacing the M10.3 pin with Interval Echo at [`09f062f77f7f540f2
+ 
+ [Protocol and controls](tasks/m10_4_task_details.md) · [Derivation and replay](findings/m10_4_method_note.md)
+ 
++## 1.4 Proposed Mamenas–Visser candidate for M10.5
++
++The authors nominate the executable law of Piotr Mamenas and Maarten Visser at [`2ce7905b302b`](https://github.com/FloatingPragma/observer-patch-holography/tree/2ce7905b302b3aa413e95aabb8b6e3c838082e41/model/candidate_laws/mamenas_visser) to replace the Interval Echo pin in § 1.3. Its free release brings a single polarized excitation on homogeneous material. The M10.4 result concerned two loads beside eleven chosen writes. The standing decisions remain associated with their respective pins. [Proposed task](tasks/m10_5_task_details.md) · [Source declaration and ancestry](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/model/candidate_laws/mamenas_visser/openwave/release/PIN.md)
++
++| Element | Candidate and observer domain |
++| --- | --- |
++| Carrier and update | Twelve six-level ports, thirty seams, two rank-three sectors per port. At each addressed end a sector measurement is followed by the local rotation specified by the recorded seam contrast. The two endpoint channels have product completion. |
++| Memory, launch and schedule | One polarized first-triplet stock in a tracial first-triplet host. Each ordered seam has equal booking probability. Three fresh pair comparisons publish the next setting. The physical port registers and the classical appointment word are retained. |
++| Observable | Each local two-copy SWAP reader publishes signs. The complete terminal census identifies a unique high-purity port at the booked appointment if its lower limit and the other eleven upper limits separate at 5/6. A second experiment compares independently generated histories. |
++| Calibration and interpretation | The preparation and frames come from one-register spectroscopy. A homogeneous reference-entangled process test checks the product service. It does not establish the historical reason for choosing that service. The finite census concerns the location of a polarization excess on this cell. |
++
+ ## 2. Arena
+ 
+ A holographic screen of twelve-port icosahedral carriers. Each carrier holds integer
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b8dec889078eb7fabd401e5910b23ad7c8f9b9e9
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,32 @@
++# M10.5 · Proposed Mamenas–Visser pin and free-release comparison
++
++**Status**: proposed registration. The authors nominate the Mamenas–Visser executable at `2ce7905b302b3aa413e95aabb8b6e3c838082e41` to replace M10.4. The scientific request at this stage is to register a new observer comparison before its held run. The previously reviewed Interval Echo results remain its ancestry. Cell decisions require a subsequent result. [Candidate declaration](../m10_theory_canonical.md) · [Author source and commands](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/openwave/mamenas_visser/row_04/README.md)
++
++## Task planning
++
++The row 4 test asks whether the prepared particle persists during free evolution. The spectroscopy source is one polarized qutrit on a tracial 12-port board. Its projective sector record and signed local turn are Mamenas–Visser's. Each endpoint receives the same one-register channel. The historical release and an alternate endpoint-exchange rule were already known when this comparison was designed. The first published product rule and stability pilot share a commit. A later channel test cannot establish what independently fixed that choice. [Original source and spectroscopy](https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/__main__.py#L113-L149) · [Historical independent audit](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/model/candidate_laws/mamenas_visser/openwave/release/row_04/INDEPENDENT_REVIEW.md)
++
++The historical equal-history release has exact SWAP-plus probabilities of one at the launch port and two thirds at each background port. The new question is whether the same two-copy detector still resolves that port if each copy experiences its own history. Each orientation receives one fixed pair of independently drawn tapes per lab. The calculated law and count resolution conditional on that tape pair will both be reported.
++
++| Input or gate | Registered term |
++| --- | --- |
++| Law and protocol | Twelve ports, sixty oriented seams. Specified product endpoint service, surviving pure polarization and tracial host. Random appointments are independent of the preparation. The fresh stock signs determine the public setting before each local service. |
++| Inputs | Historical lab seeds 640411 and 640412. Development seeds 909001 and 909002, three orientations per lab. Held seeds 54012041 and 54012042, all sixty orientations per lab, initial census and separate endpoint cohorts after 37, 150 and 300 bookings. |
++| Instrument | At each port and setting draw 65,536 signs. Compare two copies sharing one tape, two copies with independently drawn tapes, and a shared-tape local erasure replacement. Retain both tapes, all ports, plus counts, probabilities and unresolved releases. |
++| Resolution | With family error 0.01 over 14,400 means, require the launch-port lower limit above 5/6 and all other upper limits below it. Every launch and every shared-history stop must resolve the source. At 300, every erasure source must have been contacted and all twelve upper limits must be below 5/6. Any unresolved mandatory control blocks a pass. |
++| Separate histories | A counterexample to transfer requires at least one lot in each lab for which the calculated probabilities and simultaneous count intervals both contradict the registered home reading on the same lot. Otherwise classify that comparison as inconclusive. The tested quantity is address discrimination by this instrument. A mobile localized object can survive a failed home reading. |
++| Prior knowledge | The equal-history theorem and original release draws were known. The development runs resolved separate-history contradictions on two of three and three of three lots. Held records have yet to be acquired. A positive future comparison cannot backdate the origin of the endpoint choice. |
++
++**Scope**: The task concerns the response of a specified two-copy detector on a finite cell with known source materials and new booking histories. It makes no claim about an electron lifetime, an endpoint model selected by nature or credit on a different row.
++
++The author will preserve the first held record in exclusive-create mode after registration, then use the read-only check on that same file. The code, seeds and gates are frozen by their digests. The author compute supplies the full record. The current public stability display illustrates the reviewed Interval Echo pair. [New observation protocol](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/openwave/mamenas_visser/row_04/PREREG.json) · [Frozen driver](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/openwave/mamenas_visser/row_04/future_histories.py) · [Local free-release method](https://github.com/FloatingPragma/observer-patch-holography/blob/2ce7905b302b3aa413e95aabb8b6e3c838082e41/openwave/mamenas_visser/row_04/METHOD_NOTE.md) · [Public display](https://floatingpragma.ai/oph/simulation/openwave/row-4/)
++
++## Reproduction from the nominated source root
++
++The development command uses three orientations per lab. The two held commands are reserved until the terms are public and the upstream task is registered. First-record creation requires a fresh filename.
++
++~~~sh
++python3 -B -m openwave.mamenas_visser.row_04.future_histories --development
++python3 -B -m openwave.mamenas_visser.row_04.future_histories --first-record mv-history-held.json
++python3 -B -m openwave.mamenas_visser.row_04.future_histories --check mv-history-held.json
++~~~

@@ -1,0 +1,38 @@
+{
+  "base_commit": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "source_tree": "working tree; files identified by SHA-256, no immutable public packet commit",
+  "files": {
+    "candidate_snapshot.py": {
+      "source": "model/candidate_laws/mamenas_visser/candidate.py",
+      "sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9"
+    },
+    "pair_records.json": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/antimatter/results.json",
+      "sha256": "c62d7f1053d6ea6dffeeb74ccae7b2671f2586034cb609571fb39e73bac23228"
+    },
+    "charge_closure.json": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/results.json",
+      "sha256": "75a2006ed59b6e23642788116217802b140d7e3cc05236c855dc6e839b88ed71"
+    },
+    "ChargeClosure.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/charge_closure/ChargeClosure.lean",
+      "sha256": "3c051f975b63f4546b49c9139519f6faaf119a682e824c65268f6555f363238c"
+    },
+    "PairRecords.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/PairRecords.lean",
+      "sha256": "dcf2335c7f4b95d872c7240e162ed447126147008d21bc32e6df1e64c0ffa577"
+    },
+    "LocalCharge.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/LocalCharge.lean",
+      "sha256": "85a6cf0e8b289e35894105244198741e0e2e526572076521ec0e8fe8fef96dac"
+    },
+    "Transport.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/stock_transport/Transport.lean",
+      "sha256": "0067ace9f73aad118c58864ce7b74caf11d1f367025fc82de2e47dd7b7c8bf0f"
+    },
+    "ConservedCharge.source.txt": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md",
+      "sha256": "b7ef539aea3902e47d4ebd8d7c14d90851da8f2a504cfde83a45374850d6c629"
+    }
+  }
+}

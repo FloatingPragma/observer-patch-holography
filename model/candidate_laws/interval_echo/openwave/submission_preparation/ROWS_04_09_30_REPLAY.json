@@ -1,0 +1,154 @@
+{
+  "review_date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "scope": "Local finite-model measurements, simulated count banks, independent decoders and source replays. The two reserved prospective cohorts have zero observations.",
+  "official_openwave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "official_m10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "rows": {
+    "4": {
+      "verified_files": 31,
+      "manifest_sha256": "74090323882f9af8550e6c5cd1cdcddb2c522d05a5efbf2f6cf3718827ed5afb",
+      "public_source": "d1108910a827557d95858d0decd79e579af49b34",
+      "public_export_files": 46,
+      "public_export_sha256": "8ad887a4e6c98baf0b0cf01d5fe6885793df5400f817743818de05ab26d8b8e1",
+      "scientific_rehearsal_receipt_sha256": "7a967a685e8983608b80a98da7d09f025c3f1d7ef811d6d75d2c522f77896f06"
+    },
+    "9": {
+      "verified_files": 177,
+      "manifest_sha256": "53e741f33d332e0decda73ca9a1e7fb668b5e5876e265aa945a9a11ddaeb528a",
+      "local_candidate": "4242fb58853f14f8c5cfabb90b460041a92324c7",
+      "parent": "d1108910a827557d95858d0decd79e579af49b34",
+      "candidate_bundle_sha256": "42229f9188b6c3a362c109ed10af608e0c64d2592afd0442622e699436321763",
+      "development_bank_archive_sha256": "b64c06c25fa3fbb0373e81c80d5f15b20e393b5bb4e872f3d8b9c07687ce1bfc",
+      "platform_script_seconds": 0.0516,
+      "platform_headline_exit": 0,
+      "scientific_control_exit": 1,
+      "reserved_confirmation_observations": 0,
+      "exposed_model_measurements": {
+        "all_eligible_frequency_labels": 4,
+        "positive_length_time_stock_aperture_comparisons": 16,
+        "confidence_under_simulated_sampling_law": 0.99,
+        "minimum_excess_per_original_launch": 1.4344213599576763e-08,
+        "largest_omitted_parent_lower_excess": -5.921191529692593e-07,
+        "four_label_records": "row_09/full_band/results.json",
+        "higher_resolution_observer_banks": 2560,
+        "higher_resolution_comparisons": 160,
+        "higher_resolution_synthetic_tape": "row_09/local_research/records.json.gz",
+        "higher_resolution_synthetic_tape_sha256": "474a496e0325a70d08a9a54da6f7c4a8d755037541ff53d995b2d9769c8c2851",
+        "byte_identical_higher_resolution_reacquisition": true,
+        "parent_meter_certificate": "row_09/local_research/herald.json",
+        "isolated_reservoir_read": "row_09/reservoir_read/bath_only.json",
+        "isolated_guided_bath_energies": {
+          "23": 0.016730553897344444,
+          "45": 0.008458311513520686
+        },
+        "isolated_bath_lower_excess_across_both_stocks": 2.4790337584360497e-08,
+        "independent_realization": "Powered, deliberately shuttered source with operator-bounded joint probabilities, independently compiled reader and no additional draws."
+      }
+    },
+    "30": {
+      "verified_files": 90,
+      "manifest_sha256": "316c559319cd53424d37426b480c28a7c4586c04515ba7816bd19bed0e4803f6",
+      "local_candidate": "11284e0c67e12d48436aa81ca00cf1a6f1f0cb54",
+      "parent": "d1108910a827557d95858d0decd79e579af49b34",
+      "candidate_bundle_sha256": "e630ea9b7a57e32c9bd17481c30bee212541740572b3be15ae3c0789e6a2f014",
+      "development_bank_archive_sha256": "70292f13cdc67b1d8b4d57a67085aae0054a462499d8ffa99c8116870e72c443",
+      "platform_script_seconds": 0.0413,
+      "platform_headline_exit": 0,
+      "scientific_control_exit": 1,
+      "reserved_confirmation_observations": 0,
+      "exposed_model_measurements": {
+        "gapped_clock_and_space_lines": 50,
+        "separate_critical_reference_lines": 2,
+        "comparisons": 131208,
+        "native_long_waves": {
+          "320": 7,
+          "768": 5
+        },
+        "native_low_waves_reject_matched_parabolic_tangent": 12,
+        "native_measured_low_squared_frequency_remainder_upper_bounds_after_linear_detuning": {
+          "320": 5.721e-08,
+          "768": 1.839e-08
+        },
+        "reference_critical_speed": [
+          0.018331283875807354,
+          0.018333001450916403
+        ],
+        "limiting_gap_interval_on_declared_family": [
+          0.009189980407754053,
+          0.009189982036998626
+        ],
+        "bounded_alternating_control_gap_intervals": [
+          [
+            0.007351938367605349,
+            0.007352043956216099
+          ],
+          [
+            0.011027892388400773,
+            0.011028061199836937
+          ]
+        ],
+        "swapped_clock_pairs_rejected": 50,
+        "raw_counts": "row_30/local_research/counts.npz",
+        "raw_counts_sha256": "30d35f263a3c9bf2da7f56a5dac965785ab03e082d6e8c9cf567c4d81e567e2a",
+        "raw_array_digest": "cad295bdac0a4dd75aa760568a769522d4b73bc3e4aaa702f65a05f2ff1ec742",
+        "readings": "row_30/local_research/records.json",
+        "independent_reader": "row_30/independent_read/prism_audit.py",
+        "scope": "The bound uses the same-scale mass and the measured linear detuning. A single limit uses a coherently guarded preparation, common units and a convergent mass gap."
+      }
+    }
+  },
+  "native_environment": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "mpmath": "1.3.0",
+    "numerical_threads": 1
+  },
+  "offline_replay": {
+    "driver": "verify_04_09_30.py",
+    "driver_sha256": "b124cce44ef36d16c75dab17f1b74625291cd0b1ae632d29ed91daf4c469e343",
+    "full_mode": true,
+    "checked": "Frozen source exports, historical record regenerations, six scratch patch stages, 2048-period all-band decay records, calibrated parent and reservoir meters, higher resolution counts and direct re-acquisition of the larger prism banks with two independent readings and adverse controls.",
+    "portable_archive_verified": true,
+    "independent_audit_manifest_sha256": "a07c978139ffd872ad2d1d6975d55d5a25a105ae8f35addb84f5e5074deb819c"
+  },
+  "source_checks": {
+    "affected_pytest": "129 passed",
+    "lean": [
+      "ParentRead.lean",
+      "TwoSign.lean",
+      "FullBand.lean",
+      "BathRead.lean",
+      "PrismRefinement.lean",
+      "AngleRemainder.lean"
+    ],
+    "eval_report": "current",
+    "observables_register": "valid",
+    "paper_manifest": "validated local preview, canonical book and eight papers",
+    "flagship_pages": 58,
+    "raw_registrations": 0,
+    "reviewed_pdf_pages": {
+      "flagship": [
+        30,
+        35
+      ],
+      "particle": [
+        12
+      ],
+      "executable": [
+        46,
+        52
+      ]
+    }
+  },
+  "additional_official_base_rehearsal": {
+    "commit": "ae21691c04e81fc2ac7c6ae7d8913b9b635cef29",
+    "matrix_changed_by_rehearsal": false,
+    "six_staged_patches_apply_in_order": true,
+    "unchanged_portable_stdout_sha256": {
+      "09": "76363b7643fb46625d995a4378e54689747e648f7c301e7d1bcec5995e1b68b6",
+      "30": "cd9d7a5a2fdd80a3c21436d57068b79d4dad1285832ed594a153eb6b8ae9eb1f"
+    }
+  }
+}

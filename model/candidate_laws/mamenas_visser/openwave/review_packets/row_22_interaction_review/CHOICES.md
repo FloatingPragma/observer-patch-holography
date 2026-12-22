@@ -1,0 +1,3 @@
+# Choices and causal contribution
+
+The persistent material, reference basis, stationary replenished pair, tile singlet filters, two-direction routes, phase standard, pure polarization pins and calibrated parity cost are supplied. The local cost is fixed by the measured exchange generator. Respectively renewing the material, crossing two clouds and varying the pin separation change the readings. Nothing in the source commissions an unscreened fundamental pair or a physical string tension. [Deciding interventions](CONTROLS.md) · [Complete protocol and alternatives](source.tar.gz) · [Independent challenge](SCIENCE.json)

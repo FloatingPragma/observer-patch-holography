@@ -1,0 +1,22 @@
+{
+  "rows": [7961447, 7961450],
+  "ports": [10, 8],
+  "parked_source_seam": [6, 10],
+  "receiving_scalar_seam": [3, 8],
+  "receiver_clock_port": 1,
+  "one_based_source_sweeps": [481, 512, 543, 574, 605, 636, 667, 698, 729, 760, 791, 822, 853, 884, 915, 946],
+  "following_sweeps": 16,
+  "training_starts": 8,
+  "reference_visits_per_clock_service": "sqrt(k*(k+8)/48) at k=min(4,negative count)",
+  "equal_clock_rule": "Compare the same receiving booking before the update, only when the two cumulative count vectors for nonzero clock increments since their own source-sweep end match exactly.",
+  "periods_in_visits": [6, 12, 24, 48],
+  "decays_in_visits": [16, 32, 64],
+  "selection": "Use the only marked active pair in the checked-in optical neighbourhood. Use the lowest marked internal source neighbour and lowest marked receiving neighbour distinct from the reference port. The late sweep cadence and 12 damped shapes were fixed before the new traces.",
+  "shape_test": "Fit a damped sine and cosine on odd sign shots of the first eight equal-clock traces. Freeze amplitudes, period, and decay. Require positive mean squared-error gain over zero on each of the odd, even and exact held readouts. Report the full denominator and the same-booking mismatched clocks.",
+  "synthetic_control": "Common fresh random draws for p_minus=0.25 versus p_minus=0.25+0.20 exp(-t/32) cos(2 pi t/12). Use the same eligible dates and fitting rule.",
+  "receiver_replication": {
+    "shots_per_arm": 262144,
+    "seeds": [202611307961447, 202611307961450],
+    "method": "After the original replay, draw fresh independent counts at every held equal-clock appointment, without rebooking after the readout. Resolve an effect only if the simultaneous 99 percent intervals in both banks exclude zero in the same direction."
+  }
+}

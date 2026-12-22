@@ -1,0 +1,1984 @@
+{
+  "instrument": {
+    "protocol_sha256": "a17afd15ebe87ea2966034665972fc1f35450e6556d9081412eb9da9ce71d993",
+    "source_emitter_sha256": "57f3b0e8ce9cdbbd1c3fdbcd6b3d1787c5f37b3a4665308c122c50c409d56db9",
+    "cycle_energy_sha256": "e6610b5c22a5d28d01745f3a94c196d32d56b1eabe627dfe1653b81a8715c74a",
+    "reference_charge": "load relative to the same prepared local stock",
+    "calibrated_pointer_word_order": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "calibrated_pointer_head20_probabilities": {
+      "odd_magnitude": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "odd_sign": [
+        0.49999999999999994,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.5000000000000001
+      ],
+      "even_magnitude": [
+        0.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.5,
+        0.0
+      ],
+      "even_sign": [
+        0.0,
+        0.14644660940672627,
+        0.5,
+        0.14644660940672627,
+        0.5,
+        0.8535533905932737,
+        0.5,
+        0.8535533905932737,
+        1.0
+      ]
+    },
+    "receiving_aperture_charge": [
+      -2,
+      0,
+      2
+    ],
+    "neighboring_complement_charge": [
+      2,
+      0,
+      -2
+    ],
+    "parent_and_other_material_charge_change": 0,
+    "clock_switching_can_exchange_energy": true,
+    "pointer_stocks_returned_to_declared_total_charge": true,
+    "end_clock_outputs": [
+      "light_frequency_port",
+      "complement"
+    ],
+    "clock_paths": {
+      "delay_registers": 4,
+      "labels_per_register": 2048
+    },
+    "panels": {
+      "23": {
+        "receiver_ports": [
+          1272,
+          1277,
+          1273,
+          1287
+        ],
+        "opened_link": [
+          1282,
+          1272
+        ],
+        "pointers": {
+          "parent": {
+            "data_ports": [
+              1,
+              38
+            ],
+            "pointer_ports": [
+              25,
+              24
+            ],
+            "routes": [
+              [
+                1,
+                38,
+                46,
+                36,
+                27,
+                28,
+                29
+              ],
+              [
+                38,
+                46,
+                36,
+                27,
+                28,
+                29
+              ]
+            ],
+            "round_trip_swaps": [
+              22,
+              18
+            ]
+          },
+          "outside_neighbor": {
+            "data_ports": [
+              1316,
+              1282
+            ],
+            "pointer_ports": [
+              61,
+              60
+            ],
+            "routes": [
+              [
+                1316,
+                1309,
+                1308,
+                1335,
+                1334,
+                1297,
+                1296,
+                1306,
+                1172,
+                1167,
+                1166,
+                121,
+                128,
+                123,
+                156,
+                157,
+                164,
+                70,
+                71,
+                65
+              ],
+              [
+                1282,
+                1316,
+                1309,
+                1308,
+                1335,
+                1334,
+                1297,
+                1296,
+                1306,
+                1172,
+                1167,
+                1166,
+                121,
+                128,
+                123,
+                156,
+                157,
+                164,
+                70,
+                71,
+                65
+              ]
+            ],
+            "round_trip_swaps": [
+              74,
+              78
+            ]
+          },
+          "inside_neighbor": {
+            "data_ports": [
+              1272,
+              1277
+            ],
+            "pointer_ports": [
+              96,
+              97
+            ],
+            "routes": [
+              [
+                1272,
+                1282,
+                1316,
+                1309,
+                1308,
+                1335,
+                1334,
+                1297,
+                1296,
+                1306,
+                1172,
+                1167,
+                1166,
+                121,
+                120,
+                130,
+                133,
+                132,
+                99,
+                100,
+                101
+              ],
+              [
+                1277,
+                1272,
+                1282,
+                1316,
+                1309,
+                1308,
+                1335,
+                1334,
+                1297,
+                1296,
+                1306,
+                1172,
+                1167,
+                1166,
+                121,
+                120,
+                130,
+                133,
+                132,
+                99,
+                100,
+                101
+              ]
+            ],
+            "round_trip_swaps": [
+              78,
+              82
+            ]
+          }
+        },
+        "charge_support": {
+          "input_and_output_total_guide_load": 46,
+          "unaffected_guide_dimer_raw_load": 38,
+          "enumerated_local_rail_preparation_continuations": 24,
+          "pointer_charge_records": [
+            {
+              "parent": 0,
+              "outside_neighbor": 2,
+              "inside_dimer": -2,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            },
+            {
+              "parent": 0,
+              "outside_neighbor": 0,
+              "inside_dimer": 0,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            },
+            {
+              "parent": 0,
+              "outside_neighbor": -2,
+              "inside_dimer": 2,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            }
+          ],
+          "outside_supported_charge_ledger_probability": 0
+        },
+        "period_average_ordinary_energy_calibration": {
+          "calculated": 0.0664858679125969,
+          "sampled": 0.06649648654146977,
+          "simultaneous_99pct_interval": [
+            0.06640309988611222,
+            0.06658987319682731
+          ]
+        },
+        "original_cycle_relative_switch_work": {
+          "calculated": -20.29321287215815,
+          "sampled": -20.293052531044868,
+          "simultaneous_99pct_interval": [
+            -20.295265676983096,
+            -20.29083938510664
+          ]
+        },
+        "arms": {
+          "decay": {
+            "preparation": "parent",
+            "calendar": "native",
+            "source_duty_fraction": 0.5,
+            "target": 0.06640625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.06680802562871707
+            ],
+            "bright_amplitude_norm_upper": 4.946223227854405e-06,
+            "light_annihilator_norm": 0.29520606389658427,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780164e-10
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780154e-10
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    1.0858075401480956e-16,
+                    3.659844241224372e-07
+                  ],
+                  [
+                    0.0008405862302629777,
+                    0.9052069235798224
+                  ],
+                  [
+                    1.0858075401480953e-16,
+                    3.659844241224372e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0008405869103469999,
+                "pre_open_light_absent_tag_upper": 2.7329203244197737e-11,
+                "pre_open_light_contribution": [
+                  0.0008402831236156549,
+                  0.0008408893915687069
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0008403132476002268,
+                  0.0008408592572588582
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    1.1257930523366139e-17,
+                    3.7946201939514435e-08
+                  ],
+                  [
+                    0.0004571527419069362,
+                    0.09349452958675533
+                  ],
+                  [
+                    1.1257930523366139e-17,
+                    3.7946201939514435e-08
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0004571531067042087,
+                "pre_open_light_absent_tag_upper": 2.833874155014051e-12,
+                "pre_open_light_contribution": [
+                  0.000457080758260408,
+                  0.0004572247312212129
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.00045708791261839536,
+                  0.00045721757579255637
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.0005537578680335424,
+              "pre_open_light_contribution": [
+                0.0005534994177027024,
+                0.000554016378690537
+              ]
+            }
+          },
+          "cold": {
+            "preparation": "sham",
+            "calendar": "native",
+            "source_duty_fraction": 0.5,
+            "target": 0.06640625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.06680802562871707
+            ],
+            "bright_amplitude_norm_upper": 4.946223227854405e-06,
+            "light_annihilator_norm": 0.29520606389658427,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780164e-10
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780154e-10
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    1.170468187284151e-16,
+                    3.945203082839346e-07
+                  ],
+                  [
+                    0.0008167906945772894,
+                    0.9758761698552927
+                  ],
+                  [
+                    1.170468187284151e-16,
+                    3.945203082839346e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0008167913535073932,
+                "pre_open_light_absent_tag_upper": 2.946008916422423e-11,
+                "pre_open_light_contribution": [
+                  0.0008164804807348514,
+                  0.0008171009673399058
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0008165113109283072,
+                  0.0008170701260161008
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    2.791865809760539e-18,
+                    9.41031777801697e-09
+                  ],
+                  [
+                    0.0002562875951000074,
+                    0.023049943993777605
+                  ],
+                  [
+                    2.791865809760539e-18,
+                    9.41031777801697e-09
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.00025628779955635424,
+                "pre_open_light_absent_tag_upper": 7.029882349875571e-13,
+                "pre_open_light_contribution": [
+                  0.00025626075053047855,
+                  0.00025631444107551265
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0002562634186078743,
+                  0.0002563117727325202
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.00042137327064879564,
+              "pre_open_light_contribution": [
+                0.0004211478242980048,
+                0.0004215987773257413
+              ]
+            }
+          },
+          "cut": {
+            "preparation": "parent",
+            "calendar": "native",
+            "source_duty_fraction": 0,
+            "target": 0.06640625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.06755114817718326
+            ],
+            "bright_amplitude_norm_upper": 3.3492948599715522e-06,
+            "light_annihilator_norm": 0.292914178448954,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780164e-10
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780154e-10
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0,
+                "pre_open_light_absent_tag_upper": 0.0,
+                "pre_open_light_contribution": [
+                  0.0,
+                  0.0
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    1.1983868455584297e-16,
+                    4.039306261215032e-07
+                  ],
+                  [
+                    4.900972002180493e-12,
+                    0.9999991921338441
+                  ],
+                  [
+                    1.1983868455584292e-16,
+                    4.039306261215032e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 4.893476726012675e-12,
+                "pre_open_light_absent_tag_upper": 1.5139304672023386e-11,
+                "pre_open_light_contribution": [
+                  0.0,
+                  3.7267848566965434e-11
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  3.094816406890799e-11
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 4.900972002180505e-12,
+              "pre_open_light_contribution": [
+                0.0,
+                3.726784856696553e-11
+              ]
+            }
+          },
+          "ordinary_packet_with_cut_parent": {
+            "preparation": "packet",
+            "calendar": "native",
+            "source_duty_fraction": 0,
+            "target": 0.06640625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.06755114817718326
+            ],
+            "bright_amplitude_norm_upper": 3.3492948599715522e-06,
+            "light_annihilator_norm": 0.292914178448954,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780164e-10
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.9667968288780154e-10
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    1.1983868262818963e-16,
+                    4.0393061962392094e-07
+                  ],
+                  [
+                    0.007589051931352904,
+                    0.9924101402074051
+                  ],
+                  [
+                    1.1983868262818963e-16,
+                    4.0393061962392094e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.007589058067157733,
+                "pre_open_light_absent_tag_upper": 1.5139304672023386e-11,
+                "pre_open_light_contribution": [
+                  0.007588374029183503,
+                  0.007589729863800915
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0075884683940592645,
+                  0.0075896354910820795
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0,
+                "pre_open_light_absent_tag_upper": 0.0,
+                "pre_open_light_contribution": [
+                  0.0,
+                  0.0
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.007589051931352922,
+              "pre_open_light_contribution": [
+                0.00758837402918352,
+                0.007589729863800933
+              ]
+            }
+          },
+          "half_common_link_duty": {
+            "preparation": "parent",
+            "calendar": "half",
+            "source_duty_fraction": 0.5,
+            "target": 0.06640625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [],
+            "bright_amplitude_norm_upper": 2.0210732090159757e-08,
+            "light_annihilator_norm": 0.0,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 4.6227807093401907e-07,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.100950652184816,
+                "clock_at_signed_line": 0.8004687192557569,
+                "clock_at_inherited_light_label": 4.336759096611712e-10
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.100950652184816,
+                "clock_at_signed_line": 0.8004687192557565,
+                "clock_at_inherited_light_label": 4.336759096611709e-10
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    5.500952041257404e-17,
+                    1.268442521796543e-07
+                  ],
+                  [
+                    1.923692842285011e-17,
+                    0.738095529743378
+                  ],
+                  [
+                    5.500952041257407e-17,
+                    1.268442521796543e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 1.9236934859034682e-17,
+                "pre_open_light_absent_tag_upper": 3.014927094277345e-16,
+                "pre_open_light_contribution": [
+                  0.0,
+                  4.730423907148472e-16
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  4.730422609143042e-16
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    1.9519452177947117e-17,
+                    4.5009123800728137e-08
+                  ],
+                  [
+                    6.7889090976696456e-18,
+                    0.26190412654986983
+                  ],
+                  [
+                    1.9519452177947133e-17,
+                    4.5009123800728137e-08
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 6.788911368726489e-18,
+                "pre_open_light_absent_tag_upper": 1.0698098219247877e-16,
+                "pre_open_light_contribution": [
+                  0.0,
+                  1.676692108882344e-16
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  1.6766916485536763e-16
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 2.628936789599227e-17,
+              "pre_open_light_contribution": [
+                0.0,
+                6.420166737653944e-16
+              ]
+            }
+          }
+        }
+      },
+      "45": {
+        "receiver_ports": [
+          2693,
+          2692,
+          2690,
+          2497
+        ],
+        "opened_link": [
+          2688,
+          2693
+        ],
+        "pointers": {
+          "parent": {
+            "data_ports": [
+              1,
+              38
+            ],
+            "pointer_ports": [
+              25,
+              24
+            ],
+            "routes": [
+              [
+                1,
+                38,
+                46,
+                36,
+                27,
+                28,
+                29
+              ],
+              [
+                38,
+                46,
+                36,
+                27,
+                28,
+                29
+              ]
+            ],
+            "round_trip_swaps": [
+              22,
+              18
+            ]
+          },
+          "outside_neighbor": {
+            "data_ports": [
+              1923,
+              2688
+            ],
+            "pointer_ports": [
+              61,
+              60
+            ],
+            "routes": [
+              [
+                1923,
+                1922,
+                1930,
+                2120,
+                2113,
+                2112,
+                2151,
+                2150,
+                2137,
+                2136,
+                2283,
+                2282,
+                2221,
+                2220,
+                2247,
+                2246,
+                2209,
+                2208,
+                2218,
+                3080,
+                3073,
+                3072,
+                3111,
+                3110,
+                3118,
+                3104,
+                3097,
+                3096,
+                3243,
+                3242,
+                3250,
+                3188,
+                3181,
+                3180,
+                3207,
+                3206,
+                3214,
+                3176,
+                3169,
+                3168,
+                1203,
+                1202,
+                49,
+                48,
+                58,
+                92,
+                85,
+                84,
+                63,
+                64,
+                65
+              ],
+              [
+                2688,
+                1923,
+                1922,
+                1930,
+                2120,
+                2113,
+                2112,
+                2151,
+                2150,
+                2137,
+                2136,
+                2283,
+                2282,
+                2221,
+                2220,
+                2247,
+                2246,
+                2209,
+                2208,
+                2218,
+                3080,
+                3073,
+                3072,
+                3111,
+                3110,
+                3118,
+                3104,
+                3097,
+                3096,
+                3243,
+                3242,
+                3250,
+                3188,
+                3181,
+                3180,
+                3207,
+                3206,
+                3214,
+                3176,
+                3169,
+                3168,
+                1203,
+                1202,
+                49,
+                48,
+                58,
+                92,
+                85,
+                84,
+                63,
+                64,
+                65
+              ]
+            ],
+            "round_trip_swaps": [
+              198,
+              202
+            ]
+          },
+          "inside_neighbor": {
+            "data_ports": [
+              2693,
+              2692
+            ],
+            "pointer_ports": [
+              96,
+              97
+            ],
+            "routes": [
+              [
+                2693,
+                2689,
+                2696,
+                2734,
+                2724,
+                2725,
+                2714,
+                2715,
+                2720,
+                2866,
+                2856,
+                2857,
+                2798,
+                2799,
+                2804,
+                2830,
+                2820,
+                2821,
+                2786,
+                2787,
+                2792,
+                3658,
+                3648,
+                3649,
+                1058,
+                1059,
+                1064,
+                1102,
+                1092,
+                1093,
+                1082,
+                1083,
+                1088,
+                1126,
+                1116,
+                1117,
+                1022,
+                1023,
+                1028,
+                1044,
+                1045,
+                1010,
+                1011,
+                240,
+                241,
+                98,
+                100,
+                101
+              ],
+              [
+                2692,
+                2691,
+                2696,
+                2734,
+                2724,
+                2725,
+                2714,
+                2715,
+                2720,
+                2866,
+                2856,
+                2857,
+                2798,
+                2799,
+                2804,
+                2830,
+                2820,
+                2821,
+                2786,
+                2787,
+                2792,
+                3658,
+                3648,
+                3649,
+                1058,
+                1059,
+                1064,
+                1102,
+                1092,
+                1093,
+                1082,
+                1083,
+                1088,
+                1126,
+                1116,
+                1117,
+                1022,
+                1023,
+                1028,
+                1044,
+                1045,
+                1010,
+                1011,
+                240,
+                241,
+                98,
+                100,
+                101
+              ]
+            ],
+            "round_trip_swaps": [
+              186,
+              186
+            ]
+          }
+        },
+        "charge_support": {
+          "input_and_output_total_guide_load": 90,
+          "unaffected_guide_dimer_raw_load": 82,
+          "enumerated_local_rail_preparation_continuations": 24,
+          "pointer_charge_records": [
+            {
+              "parent": 0,
+              "outside_neighbor": 2,
+              "inside_dimer": -2,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            },
+            {
+              "parent": 0,
+              "outside_neighbor": 0,
+              "inside_dimer": 0,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            },
+            {
+              "parent": 0,
+              "outside_neighbor": -2,
+              "inside_dimer": 2,
+              "final_probe_dimer": 0,
+              "other_guide_dimers": 0,
+              "pointer_stock_change": 0
+            }
+          ],
+          "outside_supported_charge_ledger_probability": 0
+        },
+        "period_average_ordinary_energy_calibration": {
+          "calculated": 0.03379624330643046,
+          "sampled": 0.033780832562339574,
+          "simultaneous_99pct_interval": [
+            0.03360267940172725,
+            0.0339589857229519
+          ]
+        },
+        "original_cycle_relative_switch_work": {
+          "calculated": -20.79008969000064,
+          "sampled": -20.78982109736431,
+          "simultaneous_99pct_interval": [
+            -20.793983971641655,
+            -20.785658223086966
+          ]
+        },
+        "arms": {
+          "decay": {
+            "preparation": "parent",
+            "calendar": "native",
+            "source_duty_fraction": 0.5,
+            "target": 0.03515625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.03396662692419109
+            ],
+            "bright_amplitude_norm_upper": 4.98287956171852e-06,
+            "light_annihilator_norm": 0.2075312359303612,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.278394277356027e-06
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.2783942773560265e-06
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    8.937815360618682e-13,
+                    3.922848256688101e-07
+                  ],
+                  [
+                    0.0002454944635628368,
+                    0.9726666705298003
+                  ],
+                  [
+                    8.937815360618682e-13,
+                    3.922848256688101e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.00024549466143253886,
+                "pre_open_light_absent_tag_upper": 2.802057050242873e-11,
+                "pre_open_light_contribution": [
+                  0.0002453286133759873,
+                  0.00024566036979082733
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.000245340470934238,
+                  0.0002456485045044806
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    2.4882738255444353e-14,
+                    1.0921148227909158e-08
+                  ],
+                  [
+                    0.00011651022144161637,
+                    0.02697051837141015
+                  ],
+                  [
+                    2.4882738255444353e-14,
+                    1.0921148227909158e-08
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.00011651031503751086,
+                "pre_open_light_absent_tag_upper": 7.801259164674675e-13,
+                "pre_open_light_contribution": [
+                  0.0001164911546950773,
+                  0.00011652928974840726
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.00011649251804559994,
+                  0.00011652792618272524
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.0001293812095796979,
+              "pre_open_light_contribution": [
+                0.00012925915203489385,
+                0.00012950332472589474
+              ]
+            }
+          },
+          "cold": {
+            "preparation": "sham",
+            "calendar": "native",
+            "source_duty_fraction": 0.5,
+            "target": 0.03515625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.03396662692419109
+            ],
+            "bright_amplitude_norm_upper": 4.98287956171852e-06,
+            "light_annihilator_norm": 0.2075312359303612,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.278394277356027e-06
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.2783942773560265e-06
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    8.982891900099588e-13,
+                    3.942632557122336e-07
+                  ],
+                  [
+                    0.00022329397479951447,
+                    0.9775956149064828
+                  ],
+                  [
+                    8.982891900099588e-13,
+                    3.942632557122336e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.00022329415474878024,
+                "pre_open_light_absent_tag_upper": 2.816188825751056e-11,
+                "pre_open_light_contribution": [
+                  0.00022313540434896394,
+                  0.00022345260157384154
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.00022314674134707487,
+                  0.000223441256808659
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    2.0375084307353786e-14,
+                    8.942718184485626e-09
+                  ],
+                  [
+                    0.00010027096168269148,
+                    0.022080013743249784
+                  ],
+                  [
+                    2.0375084307353786e-14,
+                    8.942718184485626e-09
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.00010027104220065419,
+                "pre_open_light_absent_tag_upper": 6.388081613856438e-13,
+                "pre_open_light_contribution": [
+                  0.00010025495558433392,
+                  0.00010028696905866534
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.00010025610008703573,
+                  0.00010028582437977972
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.00011255744636130083,
+              "pre_open_light_contribution": [
+                0.00011244360272736378,
+                0.00011267134759663068
+              ]
+            }
+          },
+          "cut": {
+            "preparation": "parent",
+            "calendar": "native",
+            "source_duty_fraction": 0,
+            "target": 0.03515625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.03415723606818307
+            ],
+            "bright_amplitude_norm_upper": 3.2114668541281674e-06,
+            "light_annihilator_norm": 0.20912482280469094,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.278394277356027e-06
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.2783942773560265e-06
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0,
+                "pre_open_light_absent_tag_upper": 0.0,
+                "pre_open_light_contribution": [
+                  0.0,
+                  0.0
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    9.18664274317308e-13,
+                    4.0320597389671733e-07
+                  ],
+                  [
+                    2.2564714720220516e-13,
+                    0.9999991935859843
+                  ],
+                  [
+                    9.18664274317308e-13,
+                    4.0320597389671733e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 2.240272555700169e-13,
+                "pre_open_light_absent_tag_upper": 1.2946770090562851e-11,
+                "pre_open_light_contribution": [
+                  0.0,
+                  1.6590838941661957e-11
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  1.3590200199801642e-11
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 2.2564714720220627e-13,
+              "pre_open_light_contribution": [
+                0.0,
+                1.6590838941662038e-11
+              ]
+            }
+          },
+          "ordinary_packet_with_cut_parent": {
+            "preparation": "packet",
+            "calendar": "native",
+            "source_duty_fraction": 0,
+            "target": 0.03515625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [
+              0.03415723606818307
+            ],
+            "bright_amplitude_norm_upper": 3.2114668541281674e-06,
+            "light_annihilator_norm": 0.20912482280469094,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 1.8491118561891895e-06,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.278394277356027e-06
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.371551312743291,
+                "clock_at_signed_line": 0.5009771977017485,
+                "clock_at_inherited_light_label": 2.2783942773560265e-06
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    9.18664274317308e-13,
+                    4.0320597389671733e-07
+                  ],
+                  [
+                    0.0019574040110569447,
+                    0.9980417895751531
+                  ],
+                  [
+                    9.18664274317308e-13,
+                    4.0320597389671733e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.001957405589680214,
+                "pre_open_light_absent_tag_upper": 1.2946770090562851e-11,
+                "pre_open_light_contribution": [
+                  0.001957085640212007,
+                  0.0019577224077954223
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.001957119854462641,
+                  0.00195768818827827
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 0.0,
+                "pre_open_light_absent_tag_upper": 0.0,
+                "pre_open_light_contribution": [
+                  0.0,
+                  0.0
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 0.0019574040110569542,
+              "pre_open_light_contribution": [
+                0.001957085640212017,
+                0.001957722407795432
+              ]
+            }
+          },
+          "half_common_link_duty": {
+            "preparation": "parent",
+            "calendar": "half",
+            "source_duty_fraction": 0.5,
+            "target": 0.03515625,
+            "light_cutoff": 0.09701233190850897,
+            "eligible_positive_energies": [],
+            "bright_amplitude_norm_upper": 1.1074421875746733e-08,
+            "light_annihilator_norm": 0.0,
+            "opening_and_read_amplitude_norm_upper_in_zero_bin": 4.6227807093401907e-07,
+            "signed_detector_calibration": [
+              {
+                "aperture_charge": -2,
+                "phase_gap_energy_per_period": 1.100950652184816,
+                "clock_at_signed_line": 0.8004687192557569,
+                "clock_at_inherited_light_label": 9.67263179886116e-07
+              },
+              {
+                "aperture_charge": 2,
+                "phase_gap_energy_per_period": 1.100950652184816,
+                "clock_at_signed_line": 0.8004687192557565,
+                "clock_at_inherited_light_label": 9.67263179886116e-07
+              }
+            ],
+            "switch_work": {
+              "mean_extra_work_at_each_toggle": 0.0,
+              "exchange_switch_operator_norm": 0.5,
+              "same_dwell_and_retained_diagonal": true
+            },
+            "parent_records": [
+              {
+                "parent_exchange": 1,
+                "original_probabilities": [
+                  [
+                    1.560772265909534e-13,
+                    1.613594722566988e-07
+                  ],
+                  [
+                    1.6401269522911877e-17,
+                    0.9389374627238777
+                  ],
+                  [
+                    1.5607722659095349e-13,
+                    1.613594722566988e-07
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 1.6401275084963614e-17,
+                "pre_open_light_absent_tag_upper": 1.1515397770052302e-16,
+                "pre_open_light_contribution": [
+                  0.0,
+                  2.1847294219751165e-16
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  2.1847288768121133e-16
+                ]
+              },
+              {
+                "parent_exchange": -1,
+                "original_probabilities": [
+                  [
+                    1.0150215749427327e-14,
+                    1.0493737570770996e-08
+                  ],
+                  [
+                    1.0125535195031471e-18,
+                    0.061062193569370114
+                  ],
+                  [
+                    1.0150215749427331e-14,
+                    1.0493737570770996e-08
+                  ]
+                ],
+                "same_parent_and_original_clock_tag_before_opening": 1.0125538626357226e-18,
+                "pre_open_light_absent_tag_upper": 7.488842181494787e-18,
+                "pre_open_light_contribution": [
+                  0.0,
+                  1.4008792003381187e-17
+                ],
+                "measured_zero_bin_light_contribution": [
+                  0.0,
+                  1.4008788482950832e-17
+                ]
+              }
+            ],
+            "uninspected_parent_zero_charge_tag": {
+              "light_port_probability": 1.73890037909287e-17,
+              "pre_open_light_contribution": [
+                0.0,
+                2.3239277775763735e-16
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "samples": {
+    "draw_model": "seeded simulation draws from each computed Born law",
+    "seed": 90134,
+    "shots": 4398046511104,
+    "individual_tail": 4.1666666666666665e-05,
+    "draws": {
+      "23": {
+        "decay": [
+          [
+            [
+              0,
+              1608008
+            ],
+            [
+              3696963922,
+              3981142431417
+            ],
+            [
+              0,
+              1607319
+            ]
+          ],
+          [
+            [
+              0,
+              166510
+            ],
+            [
+              2010524869,
+              411193042754
+            ],
+            [
+              0,
+              166305
+            ]
+          ]
+        ],
+        "cold": [
+          [
+            [
+              0,
+              1733241
+            ],
+            [
+              3592311199,
+              4291948731780
+            ],
+            [
+              0,
+              1735280
+            ]
+          ],
+          [
+            [
+              0,
+              41144
+            ],
+            [
+              1127171512,
+              101374745571
+            ],
+            [
+              0,
+              41377
+            ]
+          ]
+        ],
+        "cut": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1776614
+            ],
+            [
+              29,
+              4398042956669
+            ],
+            [
+              0,
+              1777792
+            ]
+          ]
+        ],
+        "ordinary_packet_with_cut_parent": [
+          [
+            [
+              0,
+              1776108
+            ],
+            [
+              33376879451,
+              4364666081125
+            ],
+            [
+              0,
+              1774420
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "half_common_link_duty": [
+          [
+            [
+              0,
+              557472
+            ],
+            [
+              0,
+              3246177020337
+            ],
+            [
+              0,
+              556728
+            ]
+          ],
+          [
+            [
+              0,
+              197700
+            ],
+            [
+              0,
+              1151867981305
+            ],
+            [
+              0,
+              197562
+            ]
+          ]
+        ]
+      },
+      "45": {
+        "decay": [
+          [
+            [
+              6,
+              1723755
+            ],
+            [
+              1079673267,
+              4277833211421
+            ],
+            [
+              6,
+              1725294
+            ]
+          ],
+          [
+            [
+              0,
+              47820
+            ],
+            [
+              512414429,
+              118617667221
+            ],
+            [
+              0,
+              47885
+            ]
+          ]
+        ],
+        "cold": [
+          [
+            [
+              4,
+              1733324
+            ],
+            [
+              982063491,
+              4299511049504
+            ],
+            [
+              0,
+              1735207
+            ]
+          ],
+          [
+            [
+              0,
+              39706
+            ],
+            [
+              440992661,
+              97108857899
+            ],
+            [
+              0,
+              39308
+            ]
+          ]
+        ],
+        "cut": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1775225
+            ],
+            [
+              1,
+              4398042962452
+            ],
+            [
+              9,
+              1773415
+            ]
+          ]
+        ],
+        "ordinary_packet_with_cut_parent": [
+          [
+            [
+              3,
+              1770944
+            ],
+            [
+              8608768192,
+              4389434197106
+            ],
+            [
+              5,
+              1774854
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "half_common_link_duty": [
+          [
+            [
+              0,
+              708771
+            ],
+            [
+              0,
+              4129490314356
+            ],
+            [
+              1,
+              710917
+            ]
+          ],
+          [
+            [
+              0,
+              46458
+            ],
+            [
+              0,
+              268554684278
+            ],
+            [
+              0,
+              46323
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "checks": {
+    "23": {
+      "zero_charge_tag_pre_open_light_intervals": {
+        "decay": [
+          0.000840234805323108,
+          0.0008409498212118726
+        ],
+        "cold": [
+          0.000816433198594097,
+          0.0008171608844083903
+        ],
+        "cut": [
+          0.0,
+          2.2932474870043047e-12
+        ],
+        "ordinary_packet_with_cut_parent": [
+          0.007588183044809232,
+          0.007589864516261193
+        ],
+        "half_common_link_duty": [
+          0.0,
+          2.346137852994885e-12
+        ]
+      },
+      "decay_excess_lower_over_cold_and_cut": 2.307392091471772e-05,
+      "calculated_excess_lower_without_parent_level_inspection": 0.00013190064037696116
+    },
+    "45": {
+      "zero_charge_tag_pre_open_light_intervals": {
+        "decay": [
+          0.0002452940492435637,
+          0.00024568458707411044
+        ],
+        "cold": [
+          0.00022310879301344735,
+          0.0002234820565790417
+        ],
+        "cut": [
+          0.0,
+          2.2932474870043047e-12
+        ],
+        "ordinary_packet_with_cut_parent": [
+          0.0019570059766764627,
+          0.0019578085951017323
+        ],
+        "half_common_link_duty": [
+          0.0,
+          2.3258635068154112e-12
+        ]
+      },
+      "decay_excess_lower_over_cold_and_cut": 2.181199266452203e-05,
+      "calculated_excess_lower_without_parent_level_inspection": 1.6587804438263163e-05
+    }
+  }
+}

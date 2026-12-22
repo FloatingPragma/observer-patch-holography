@@ -1,0 +1,338 @@
+{
+  "scope": "Native gate choices and terminal sharp-word readings, with fresh relay endpoint copies and all zero flags retained.",
+  "error_budget": {
+    "clock_calibration": 0.001,
+    "formation_birth_and_death": 0.002,
+    "fuel_flag_intervals": 0.001,
+    "lag_joint_cells": 0.003,
+    "relay_probabilities": 0.002,
+    "relay_null": 0.001
+  },
+  "joint_coverage_lower": 0.99,
+  "stationary_births": {
+    "trials": 4194304,
+    "joint_counts": [
+      3898825,
+      28740,
+      29116,
+      237623
+    ],
+    "native_write_choices": 6290485,
+    "appointment_choices": 12582912,
+    "birth_probability_interval": [
+      0.006720375562863998,
+      0.0069857024381077965
+    ],
+    "death_probability_interval": [
+      0.0068091626139704245,
+      0.007076205820642845
+    ],
+    "exact_births_per_sweep": "5291025/764002304",
+    "fuel_strata": [
+      {
+        "fuel": 0,
+        "trials": 3239563,
+        "initial_positive_flags": 0,
+        "initial_flag_interval": [
+          0.0,
+          2.843077069072691e-06
+        ],
+        "joint_counts": [
+          3239563,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "fuel": 1,
+        "trials": 864221,
+        "initial_positive_flags": 238419,
+        "initial_flag_interval": [
+          0.2740912073505362,
+          0.2776684519756986
+        ],
+        "joint_counts": [
+          601424,
+          24378,
+          24481,
+          213938
+        ]
+      },
+      {
+        "fuel": 2,
+        "trials": 86626,
+        "initial_positive_flags": 27276,
+        "initial_flag_interval": [
+          0.30901683494514914,
+          0.3207657050515355
+        ],
+        "joint_counts": [
+          55099,
+          4251,
+          4542,
+          22734
+        ]
+      },
+      {
+        "fuel": 3,
+        "trials": 3818,
+        "initial_positive_flags": 1044,
+        "initial_flag_interval": [
+          0.2470766689160844,
+          0.30094694085735446
+        ],
+        "joint_counts": [
+          2663,
+          111,
+          93,
+          951
+        ]
+      },
+      {
+        "fuel": 4,
+        "trials": 76,
+        "initial_positive_flags": 0,
+        "initial_flag_interval": [
+          0.0,
+          0.11413320958991865
+        ],
+        "joint_counts": [
+          76,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "plateau_from_independent_fuel_reads_interval": [
+      0.01339154590084629,
+      0.014109005889416121
+    ],
+    "exact_plateau": "501962272564551/36481220032331776",
+    "exchange_only_control": {
+      "trials": 524288,
+      "flags_changed": 0,
+      "write_events": 0
+    }
+  },
+  "held_lag": {
+    "trials": 262144,
+    "held_levels": [
+      0,
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "joint_cell_halfwidth": 0.004296951349024714,
+    "native_write_choices": 100662716,
+    "appointment_choices": 201326592,
+    "rows": {
+      "0": {
+        "joint_counts": [
+          245376,
+          0,
+          0,
+          16768
+        ],
+        "held_covariance_interval": [
+          0.05440312071486296,
+          0.06470153771545036
+        ],
+        "predicted_covariance": 0.05954904628599807,
+        "flags_positive_at_endpoint": 16768,
+        "fuel_record_changes": 0
+      },
+      "1": {
+        "joint_counts": [
+          243587,
+          1789,
+          1814,
+          14954
+        ],
+        "held_covariance_interval": [
+          0.04749017961631102,
+          0.058281273730638024
+        ],
+        "predicted_covariance": 0.0526236417783575,
+        "flags_positive_at_endpoint": 16743,
+        "fuel_record_changes": 0
+      },
+      "4": {
+        "joint_counts": [
+          242528,
+          2848,
+          3010,
+          13758
+        ],
+        "held_covariance_interval": [
+          0.042965721868902663,
+          0.05374783340365788
+        ],
+        "predicted_covariance": 0.048299945803162395,
+        "flags_positive_at_endpoint": 16606,
+        "fuel_record_changes": 0
+      },
+      "16": {
+        "joint_counts": [
+          241093,
+          4283,
+          4437,
+          12331
+        ],
+        "held_covariance_interval": [
+          0.037519934553642414,
+          0.0483025706185916
+        ],
+        "predicted_covariance": 0.042991237807174024,
+        "flags_positive_at_endpoint": 16614,
+        "fuel_record_changes": 0
+      },
+      "64": {
+        "joint_counts": [
+          237676,
+          7700,
+          7626,
+          9142
+        ],
+        "held_covariance_interval": [
+          0.025291756932982943,
+          0.036089342108460355
+        ],
+        "predicted_covariance": 0.03060407145353168,
+        "flags_positive_at_endpoint": 16842,
+        "fuel_record_changes": 0
+      },
+      "256": {
+        "joint_counts": [
+          234261,
+          11115,
+          11232,
+          5536
+        ],
+        "held_covariance_interval": [
+          0.011588825416608651,
+          0.022373887433704963
+        ],
+        "predicted_covariance": 0.016705694214434644,
+        "flags_positive_at_endpoint": 16651,
+        "fuel_record_changes": 0
+      }
+    }
+  },
+  "relay_endpoints": {
+    "rows": {
+      "0": {
+        "trials_per_bank": 1048576,
+        "successes": {
+          "original/probe1": 318483,
+          "original/probe2": 320182,
+          "source/probe1": 322338,
+          "source/probe2": 322461
+        },
+        "probability_intervals": {
+          "original/probe1": [
+            0.3020856420038373,
+            0.30537594613476343
+          ],
+          "original/probe2": [
+            0.3037034591556155,
+            0.3069986856327781
+          ],
+          "source/probe1": [
+            0.30575647418163293,
+            0.3090578778681508
+          ],
+          "source/probe2": [
+            0.30587360004152514,
+            0.3091753538139899
+          ]
+        },
+        "differences": {
+          "1": {
+            "held_difference_interval": [
+              0.00038052804686949937,
+              0.006972235864313503
+            ],
+            "predicted_difference": 0.003010977118123807
+          },
+          "2": {
+            "held_difference_interval": [
+              -0.0011250855912529611,
+              0.005471894658374443
+            ],
+            "predicted_difference": 0.003010977118123807
+          }
+        }
+      },
+      "16": {
+        "trials_per_bank": 1048576,
+        "successes": {
+          "original/probe1": 298272,
+          "original/probe2": 299749,
+          "source/probe1": 305827,
+          "source/probe2": 305162
+        },
+        "probability_intervals": {
+          "original/probe1": [
+            0.28284226182498956,
+            0.28607024424175276
+          ],
+          "original/probe2": [
+            0.2842484291640225,
+            0.2874812059024284
+          ],
+          "source/probe1": [
+            0.2900351473079777,
+            0.29328725015598395
+          ],
+          "source/probe2": [
+            0.2894020010556336,
+            0.2926520207922323
+          ]
+        },
+        "differences": {
+          "1": {
+            "held_difference_interval": [
+              0.003964903066224934,
+              0.010444988330994387
+            ],
+            "predicted_difference": 0.006482000335793292
+          },
+          "2": {
+            "held_difference_interval": [
+              0.001920795153205146,
+              0.008403591628209806
+            ],
+            "predicted_difference": 0.006482000335793292
+          }
+        }
+      }
+    },
+    "null_original_against_original": {
+      "trials_per_bank": 262144,
+      "banks": {
+        "0": {
+          "successes": 75047,
+          "interval": [
+            0.2832135665727188,
+            0.28936333043299445
+          ]
+        },
+        "1": {
+          "successes": 74462,
+          "interval": [
+            0.2809892590982225,
+            0.28712458545541425
+          ]
+        }
+      },
+      "difference_interval": [
+        -0.00837407133477197,
+        0.003911018882695461
+      ]
+    }
+  }
+}

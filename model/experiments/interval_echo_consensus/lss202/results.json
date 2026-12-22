@@ -1,0 +1,101 @@
+{
+  "schema": "oph.interval-echo.strict-lss202.aws-run.v1",
+  "summary": {
+    "schema": "oph.interval-echo.strict-lss202.v1",
+    "law": "Interval Echo, strict sharp-load repair service",
+    "preparation": "Independent sharp extreme loads from the registered wide address draws",
+    "offer_probability": "1/4",
+    "seed": 20261126,
+    "level": 202,
+    "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "radius": 2582,
+    "core_owners": 10003960,
+    "causal_halo_rings": 1,
+    "sweeps": 1000,
+    "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "suffix_width": 4,
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "kernel_sha256": "ea775831a6c1427e5bf3c04a38c8e2d17fcd30ea94d6ca2d674f6df01e0f45a0",
+    "records_sha256": {
+      "owner_suffixes": "346452a5bf8285b7640b98e462e0518aa5b68908f85b5dc7d04e3e87a406f8b4",
+      "initial_masks": "bda0223e121285391806cea4eba1b1597008aa369ee4f0a7703d36cbcbba9493",
+      "rounds": "8d6dcf110c967c00924bc3ba14d140eea6a01bac1ac8cc8253bd833d6db03568",
+      "partners": "4c9b563bb245afcf397af45f84d1e66f2be3afd41857c7b0391a0b1ff203804f",
+      "gateway_suffixes": "5c863d48bef53e1d37fa5db3c27f421cacc4603d5074e4cc95f0d520557b906f",
+      "gateway_ports": "bf0da622268e85746c83112c206a774f82f5b194b76ec247ffefc0624359ce4f",
+      "gateway_initial": "442f7f5f818880f59c808a6af82e7ff3fefcafe1b463a27310f829f6c371eeac"
+    },
+    "kernel_and_preparation_seconds": 5.724028556,
+    "verified_seconds": 19.187332857,
+    "observed_internal_writes": 37321377,
+    "observed_two_owner_gateway_writes": 7498942,
+    "observed_writes_to_halo": 5815,
+    "core_load_change_from_gateway_records": -111,
+    "remaining_ready_internal_seams": 0,
+    "remaining_ready_gateway_endpoints": 0,
+    "last_reported_write_round": 81,
+    "independent_round_replay_owners": 130,
+    "source_revision": "2e7c327a5010d59e459f403bac60438c32e874d4",
+    "archive_bytes": 600241536
+  },
+  "archive": {
+    "prefix": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-interval-echo-10m-1000sweep-e4d9a8",
+    "completion_marker": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-interval-echo-10m-1000sweep-e4d9a8/complete.json",
+    "status": "complete",
+    "schema": "oph.interval-echo.strict-lss202.v1",
+    "law": "Interval Echo, strict sharp-load repair service",
+    "artifact": "full.records.npz",
+    "core_owners": 10003960,
+    "sweeps": 1000,
+    "source_bundle": {
+      "uri": "s3://oph-lss202-484819296236-us-east-1/bootstrap/20261130-interval-echo-10m-1000sweep-e4d9a8/bundle.tar.gz",
+      "sha256": "aaa2e70a77d900c11c9004b6dec4ff819094b9497a471f20e005b447b531086f"
+    },
+    "objects": {
+      "full.records.npz": {
+        "bytes": 600241536,
+        "crc64nvme": "aS/KQVkTqTI=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"548e3e6668f396ed92328ea85ab7ab8a-72\""
+      },
+      "full.topology.npz": {
+        "bytes": 131944426,
+        "crc64nvme": "Q15P9IcSyYY=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"9cb6c6800eaef993e8b6d8b9617bd617-16\""
+      },
+      "full.run.json": {
+        "bytes": 1991,
+        "crc64nvme": "M8pbYxuzulQ=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"50026206a2bb51cc28b9c15799be86e1\""
+      },
+      "center.records.json": {
+        "bytes": 223246,
+        "crc64nvme": "9xnomCkRE7k=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"619e9375c5457775a00c65e80d038015\""
+      },
+      "archive.sha256": {
+        "bytes": 333,
+        "crc64nvme": "Y5tOmqtIMnk=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"86b58559500f703e5a225cd4e5f100cd\""
+      }
+    }
+  },
+  "execution_and_readback": {
+    "elapsed_launch_to_s3_complete_seconds": 74.0,
+    "archive_verified_utc": "2026-11-30T07:13:43+00:00",
+    "center_cuts_verified": 1001,
+    "center_gateway_repairs_reciprocal": 2,
+    "edge_query_owners": [
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381730304",
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357561823231"
+    ],
+    "instance_state": "terminated",
+    "instance_id": "i-0bf1e8f8a31b8f5b5",
+    "instance_type": "r9gd.48xlarge",
+    "availability_zone": "us-east-1a"
+  }
+}

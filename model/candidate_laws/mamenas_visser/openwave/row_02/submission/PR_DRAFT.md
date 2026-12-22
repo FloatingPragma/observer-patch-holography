@@ -1,0 +1,5 @@
+# Unsent cover draft · OW-02
+
+The authors have a local research result for Mamenas–Visser, a candidate distinct from the public M10 pin. **HOLD.** A receiver can detect contributions from two Mamenas–Visser preparations. Its response to three standards with identical energy depends on their order. Reading the two residual stocks recovers the input on parked histories and exposes an energy-accounting gap during the native conditional turns. A dynamical holding and selection argument must attach the anchor to a particular physically weighed defect. A second number independent of both the guide choice and the anchored quantity, or exact two-defect additivity of independently measured complete work, remains open.
+
+This packet requests no cell change. A future submission requires the completed own-process observable and a version-specific audit and authorization. The proposed local wording is recorded in [CELL.md](CELL.md). [Method](METHOD_NOTE.md) · [Clause assessment](CLAUSES.md) · [Checklist](CHECKLIST.md)

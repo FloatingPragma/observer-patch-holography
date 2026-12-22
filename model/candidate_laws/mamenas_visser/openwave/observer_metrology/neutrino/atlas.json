@@ -1,0 +1,40 @@
+{
+  "title": "Neutrino mass from charged-daughter endpoints",
+  "question": "Can the energy of an observed charged daughter identify the masses and flavour weights of unobserved neutral excitations?",
+  "readout": "Two stations separately read charged daughter A, B or C above five energy thresholds, summing over all escaping momenta and neutral modes. Independent flight masses forecast the endpoint curves. Two fresh thresholds with pure calibration stocks measured each tag’s heavy-mode fraction without using the mixing matrix.",
+  "result": "The 60 independently predicted tag/window probabilities agreed with both stations’ counts. Under one solar-splitting calibration, tag A gave conditional effective masses 7.66 or 12.36 meV on the two spectra. Its heavy-mode fraction was 7.19%, while B and C gave 37.76% and 55.07%. All three exceed the measured electron-flavour admixture.",
+  "scope": "Six measured Mamenas–Visser seam clocks on supplied moving guides give the finite neutral energies. The charged emission vertex, three tags, heavy energy reservoir, momentum distribution and threshold resolution are specified instruments. Absolute masses in eV assume normal ordering and a solar-splitting calibration.",
+  "remaining": "A native charged-current decay with an independently identified charged lepton would supply the missing physical flavour assignment. The tested mixing and mass-splitting ratios disagree with reactor and atmospheric data.",
+  "targets": [
+    "nu-e",
+    "nu-mu",
+    "nu-tau"
+  ],
+  "rows": [
+    {
+      "label": "Electron-neutrino hypothesis",
+      "measurement": "The endpoint-fit effective mass of tag A was 7.66 meV on the lower spectrum and 12.36 meV on the raised spectrum in both labs. KATRIN bounded the physical electron-channel effective mass below 450 meV at 90% confidence.",
+      "interpretation": "The KATRIN upper limit admits both preparations. The heavy neutral component of A exceeds 6.26% in both endpoint fits, compared with Daya Bay’s electron fraction of 2.175%. B and C have even larger heavy components."
+    },
+    {
+      "label": "Muon-neutrino hypothesis",
+      "measurement": "Under the proposed B assignment, the endpoint moments gave 10.92–10.93 and 14.61 meV; the heavy-mode fraction was about 37.76%. Both stations predicted the independent held daughter count.",
+      "interpretation": "These are effective masses for the measured tag on the supplied charged vertex. Independent muon production or detection is required to name B."
+    },
+    {
+      "label": "Tau-neutrino hypothesis",
+      "measurement": "For C the endpoint moments gave 12.13 and 15.53–15.54 meV. The inferred heavy-mode fraction was about 55.07%.",
+      "interpretation": "The three tags are separately selectable on the furnished apparatus. Physical tau production is a different preparation with its own threshold."
+    },
+    {
+      "label": "Absolute scale and unit controls",
+      "measurement": "The mass-insensitive oscillation phases were identical after raising all three squared masses by one chart unit. At the 2.05 charged-side threshold, pooled passage fell from 8.85% to 5.04%. With onsite service alone, all three flavours passed this threshold on every start.",
+      "interpretation": "Endpoint suppression distinguishes absolute guide spectra. The calibrated atmospheric splitting of about 1.79×10⁻⁴ eV² is incompatible with the held physical 2.51×10⁻³ eV²."
+    }
+  ],
+  "properties": {
+    "charge": "The emitter supplies compensating charged outputs and labels each escaping branch neutral. A native electric current on the escaping mode has separate evidentiary requirements.",
+    "energy": "The positive, principal finite walk frequency sets the neutral energy. Two observers measure the complementary charged energy, with the decay energy and threshold response calibrated.",
+    "mass": "The charged-side effective mass is the square root of the flavour-weighted mean squared propagation masses. Normal ordering and the measured solar splitting supply the only physical scale."
+  }
+}

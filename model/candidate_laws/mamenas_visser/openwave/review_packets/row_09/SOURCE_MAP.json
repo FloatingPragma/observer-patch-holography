@@ -1,0 +1,30 @@
+{
+  "base_commit": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "source_tree": "working tree; files identified by SHA-256, no immutable public packet commit",
+  "files": {
+    "passive_detector_snapshot.py": {
+      "source": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/detector.py",
+      "sha256": "cceefd4dfb8f08bf60cbd36a4e82ac3b2cf33d1f1110dd329c3001058652b608"
+    },
+    "source_records.json": {
+      "source": "model/experiments/mamenas_visser_family_measurements/family_hypotheses/charged_leptons/results.json",
+      "sha256": "dee56db9e95ecfb2b23334a6a4614dc277a67e2fe9f804ee8161db4d3eba3ce1"
+    },
+    "decay_product_records.json": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/results.json",
+      "sha256": "afd41b45ab5026cae37e477fdd740af41c8c23c131ceda52c5b51a8371028303"
+    },
+    "product_intertwiner.json": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/results.json",
+      "sha256": "c2f7fc8549b3ba4449b3314d560ba9b4d6e21d9d079880693387ba827dbc39b0"
+    },
+    "RecordTransfer.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_09/product_intertwiner/RecordTransfer.lean",
+      "sha256": "4bea3a913cd911a63825377870b964836c3148f38cc93bc2384415c350674919"
+    },
+    "ProductRecords.lean": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/observer_metrology/decay_products/ProductRecords.lean",
+      "sha256": "fa0d281c25702991ce7efead3edf8457d1ae54f339ff706adb5e8085c6d1e87b"
+    }
+  }
+}

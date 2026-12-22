@@ -1,0 +1,55 @@
+# Independent full filing review: OW-08
+
+**Scientific PASS; full credit expected on the complete literal primary, at the declared finite construction. Local filing preparation and G6 audit are complete. Release remains HOLD; this is not SUBMITTABLE or an upstream award.**
+
+Actual opposite finite Coulomb-source defects disappear, and the same completed source events export positive conserved observer-time generator energy to an identical exterior clock.
+
+Reviewer: Codex `/root/particle_design_review`, 2026-11-29. Payload binding: SHA256(MANIFEST.sha256) `72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341`, covering 117 files and excluding the root review pair and manifest itself. REVIEW.json binds the exact claim/cover/pin/checklist documents, all external proposal/validation hashes and this review text. Executable sourceA is `90ac4204bdada0145c3ace0bc8599ff4e0d5845b`, tree `7c00861f525aac9cc90f48696ad71599fe6d5df3`, parent `6bf94c39e82f255cdcab6e01a8593a3ba70c69d3`. The exact pre-review publication tree is `d48b70cf9b1bb2b8d55630a087acc340e3be298e`; the251-path binary delta has SHA256 `6b6324f9d13677f5f1f873c89f5bd7f84cb4acc33791d3aa3c26fb45ba3305e5`. Only the four root review files may be added before the external final commit/delivery binding; an altered payload or proposal requires a fresh audit.
+
+## Independence and observer scope
+
+The reviewer did not author the scientific producers, but supplied substantial design/interface advice, challenged earlier interpretations and wrote the independent component reviews. At the integrator's request the reviewer also edited OW08 root checklist/status and tape-scope prose before freeze. Full independence of design origin or author wording is not claimed. Separate standard-library coordinate/equation/raw-record reconstructions, exact Git/archive comparisons and isolated payload checks provide the actual independent evidence. Filed readers import none of those temporary reviewer scripts. Calculated finite laws carry the model result; simulated draws test record acquisition/inversion. No physical laboratory run or literal execution of every represented wireword is asserted.
+
+## Full criterion, source joins and strongest partial case
+
+The strongest partial-credit case is particle/hole heat rearrangement under an inserted conversion apparatus, with a chosen meter called energy. The same-source registered continuous full-M3 flow, actual material hand and finite Stone implication identify its noncentral generator; host/sector inventories cancel centers. The matched unknown-register intertwiner transfers that same flow and restores helpers. Mandatory sharp SWAP/Lüders source ancestry defeats the inserted-annihilation-coupling objection. The literal primary permits unidentified radiation; it does not require Maxwell photons, universal CPT, e± masses or positronium follow-up. The M5✅ conduit/unidentified-radiation precedent accepts charge disappearance and a closed energy ledger; imposing those extra clauses only here would be inconsistent. Neutral-hot and charged-ground controls separate charge from energy rather than making either a decoder tautology.
+
+The isolated headline reconstructs2380 source-clock banks,960 recipient-context banks,38 matched-wire/phase banks and1996 native/null control banks, plus the original charge/departure transcript. Native gaps from frozen coordinates are0.8804367060312083 and0.33629689676091323; full-M3 probability residual is5.246e-13. The charged completed one-hot collection probability is(1−2^-20)^12/324=0.00308638443180318. Across the matched-wire cohorts4,973,097 qualified source events retain matching source/recipient ledgers. Global theta0 keeps that material probability while its actual identity group has zero relative generator energy in every positive clock unit; source-only disabled turn is correctly only a phase control. Earlier unmatched recipient axes remain a genuine negative context test, not a radiation no-go.
+
+The applicable component reviews retain exact producer/proof hashes, successful Lean checks, meaningful tests and their narrower domains. The final joins use those exact same sources and measured operators. Earlier failed sources, negative branches, recipient mismatch, work-meter ambiguities and corrected pilots remain historical at their original scopes; their former open premises are not silently transferred or treated as law-wide contradictions. Every exact consumer's measured construction, clock, source and uncertainty are stated. No extra direct tiny-mass/force detector, universal SM map, free-wave premise or continuum limit is imposed beyond the literal row.
+
+## Every outcome-deciding choice
+
+| Ledger piece | Finding | Reason at the published bar |
+| --- | --- | --- |
+| Six-level law, Q=0, pi/5, two sectors | PASS | Registered source predates this experiment; no target mass, probability or photon count fitted. |
+| Sharp AB and retained postcomparison registers | PASS | Mandatory comparison plus Lüders delivery already fixes the map; following its output adds no pair-conversion operation. Ordinary delivered stock is another cohort. |
+| Uniform source/reference enrollment | PASS | All36×36 classes, both cold heterogeneous orientations and complements retained; no successful input state selected into enrollment. |
+| Clock rays and fractional exposure | PASS | Prior registered native service and full-M3 process/hand records identify actual source flow. No listener, full-M6 or arbitrary logU assumed. |
+| One-hot dispatch | PASS | Measurement channel with both bands/locations/modes and all 0/2-hot complements; no fitted energy value or rest-mass claim. |
+| Generic signed wire and20-retry bound | PASS | Earlier whole-unknown-register task fixes transfer independently of annihilation; unknown/entangled payload and failures checked. |
+| First adjacent owner, same local port | PASS | Geometric reader matching; generic whole-register transfer already preserves every observable. It does not create source neutralization or install a fitted gap. |
+| Theta0 control | PASS | Adversarial control only; no emergence credit assigned to its chosen setting. |
+| 20/80/320-owner domain | PASS | Earlier carrier/compiler domain, all tested; no winning geometry selected. |
+
+These findings apply the two-part target-choice test to the actual record, including the selection among prior tasks. Construction need not be unique. A mere declaration that apparatus is supplied would not suffice; the independently fixed primitive/task and complete declared input domain do. Identified photons/positronium or PMNS/flavour/absolute-mass predictions remain separate rows or follow-ups, not credited here.
+
+## Exact local execution, custody and outgoing version
+
+Independent fresh-directory `python3 -I -B headline.py` passes in0.236s; source verifier and exact archive checks pass for170 files plus one symlink. Root manifest covers every payload file. The root scientific regression suite passes (6tests); `--require-full` correctly exits1 because release is excluded. Reviewer scientific mutations reject missing_process, missing_phase, wrong_null_theta, changed_energy_ledger, wrong_qualified_count, negative_probability, manifest_corruption. Source A's170SHA256s and alias were also checked directly against Git blobs. All active source snapshots match A; historical/context snapshots carry separate immutable provenance.
+
+The full binary RER diff was applied through a separate temporary index and reconstructs the exact prospective tree. Its251path/blob hashes are verified across payload, preview tools, test harness and three-file evaluation overlay. The overlay changes only OW08/09 criterion records; the other29 JSON records are equal to A. Its generated evaluation agrees with the packets. The byte-verifying harness runs staged tests under their original A package rather than pretending copied relative imports form new physics. Exact clean prospective-tree validation passes all four required E5 checks and85 tests, with clean before/after status. The broader working-checkout578-test run is separately labelled, not substituted for this tree.
+
+The proposed restricted upstream additions and exact PR_DRAFT/cell bytes are bound. The separate conditional maintainer MODELS patch applies to the exact official88bc21747808ac6acca23d35e8f2c2372a4906e5blob and equals the proposed bytes. Official format validation scans45 live documents, leaves other models unchanged and gives54/55 prose words for the two cells. Only 08/09 request new credit; all other 29 new-candidate rows are unclaimed, while the old Interval Echo decisions remain pinned history. The patch is a maintainer-only proposal, not an author-side change or acceptance claim. Candidate/canonical/briefing adoption still needs their pin decision.
+
+Exact HTML hashes, source-vs-archive mode,2×100,000 browser sampler draws,112 archived direction views, exact 2^63 integer accounting, corruption rejection and local Chrome desktop/mobile checks are bound. The reviewer reran the Node checks and verified tested HTML bytes. No hosted public URL or anonymous public retrieval is claimed. The future execution guard rejects missing registration and dirty source before output; it does not forge a registration or execute new held-out draws.
+
+## Findings and final dispositions
+
+- R1 — **Verified resolved**: Incomplete control-bank/model census could pass the draft reader. Exact process/phase/lab/model keysets, nulltheta and native phase laws enforced; reviewer missingpanel and wrongnull mutations reject.
+- R2 — **Verified resolved**: Wire archive wording overstated individual internal tapes. Checklist/DESIGN/CONTROLS distinguish exact signed law, coarse original-start fates and sampled retry examples; no source bytes changed.
+- R3 — **Verified resolved**: Future driver accepted dirty checkout with matching HEAD. Clean-worktree, closure/import and external-output guards added; synthetic dirty-checkout guard rejects before output.
+- R4 — **Verified resolved**: Working E5 success did not establish prospective publication metadata/harness. Minimal08/09 evaluation overlay plus byte-verifying test harness included; prospective clean tree all4checks/85 tests pass.
+- R5 — **Verified resolved**: Conditional MODELS patch and proposed file differed at final newline. Exact official Gitblob materialized; patch applies to exact proposed bytes, official formatting check passes.
+
+No unresolved scientific or authorized-local-package finding remains. CHECKLIST.md and REVIEW.json give every A1–F4 and G0–G9 disposition. Scientific clauses, source joins, choices, controls, reproduction, exact proposed version and local audit pass. Actual remaining filing conditions are public pre-run/task timing and any claimed confirmatory execution; anonymous published source/pin verification; hosted simulator verification; and owner-authorized release. The current owner instruction excludes PR and push. Those gates are honestly HOLD, not unperformed local review work. No upstream message, source push, pin move or award has occurred.

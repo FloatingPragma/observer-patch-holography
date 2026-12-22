@@ -1,0 +1,46 @@
+{
+  "release": "ACT DR6 lensing v1.2",
+  "archive_url": "https://lambda.gsfc.nasa.gov/data/suborbital/ACT/ACT_dr6/likelihood/data/ACT_dr6_likelihood_v1.2.tgz",
+  "archive_sha256": "bbcde3bcacd7c9a97138c4873c8a1217635a18504d15c4f86b1fba39d3601085",
+  "archive_bytes": 361306879,
+  "members": {
+    "v1.2/covmat_act.txt": {
+      "file": "covmat_act.txt",
+      "sha256": "e710817fc88e0321e6d2a8dc3805489ada0df3f3d930e6e341e4aa929a36f361",
+      "bytes": 8290
+    },
+    "v1.2/like_corrs/cosmo2017_10K_acc3_lenspotentialCls.dat": {
+      "file": "cosmo2017_10K_acc3_lenspotentialCls.dat",
+      "sha256": "53d01931defba4cadda8781f9d6049cc56fea075295f58405812096abc2da9ae",
+      "bytes": 1120001
+    },
+    "v1.2/covmat_act_cmbmarg.txt": {
+      "file": "covmat_act_cmbmarg.txt",
+      "sha256": "18ce4a7c542b7e23ecc17d492a8dbf748bf84a3bc30dc337a8999d9f4925c294",
+      "bytes": 8280
+    },
+    "v1.2/clkk_bandpowers_act.txt": {
+      "file": "clkk_bandpowers_act.txt",
+      "sha256": "7660d216c48aa639dd374a6284b927a2821427fca8e98a3a7845da47c16806ae",
+      "bytes": 624
+    },
+    "v1.2/binning_matrix_act.txt": {
+      "file": "binning_matrix_act.txt",
+      "sha256": "a88fa3dc1ac5289e0580d8d0c1c3e9ee149f06cf62dad328cb5a248fd9985084",
+      "bytes": 1350098
+    }
+  },
+  "likelihood_source_url": "https://raw.githubusercontent.com/ACTCollaboration/act_dr6_lenslike/5d54308ec60acbf545fd4e46a10091cc6f8a2237/act_dr6_lenslike/act_dr6_lenslike.py",
+  "likelihood_source_sha256": "dc8148148f55c6a319b82e81a66b1d1567c2c8e9d96b1319589828fcd462c284",
+  "papers": [
+    "https://arxiv.org/abs/2304.05202",
+    "https://arxiv.org/abs/2304.05203"
+  ],
+  "source_pages": [
+    "https://lambda.gsfc.nasa.gov/product/act/actadv_dr6_lensing_lh_info.html",
+    "https://github.com/ACTCollaboration/act_dr6_lenslike"
+  ],
+  "license_url": "https://raw.githubusercontent.com/ACTCollaboration/act_dr6_lenslike/5d54308ec60acbf545fd4e46a10091cc6f8a2237/LICENSE",
+  "license_sha256": "97924d9979ac33b37b7d5d82f28bf9e2c8a2e892eab1d46de42214e8af49ceb4",
+  "sampling_scope": "The public lens-only Gaussian compression is evaluated as supplied. Model-specific higher-point sky covariance and the ACT reconstruction/mask response for rare alternate populations are not computed."
+}

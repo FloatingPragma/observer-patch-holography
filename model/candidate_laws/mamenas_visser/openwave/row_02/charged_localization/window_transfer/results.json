@@ -1,0 +1,401 @@
+{
+  "schema": "mv.ow02.compact-packet.v1",
+  "source_tags_terminal_middle": [
+    1,
+    2
+  ],
+  "protocol_sha256": "f35d1891fc5760c39c9d712db3b76394655328dd82a0de9f1ee478611d414740",
+  "source_reading_sha256": "c9adc4aec2eea48a6e7ff5c45da35948beb9af78b5fb5986f97a245972eda17d",
+  "window": 64,
+  "starts_per_bank": 4294967296,
+  "simultaneous_confidence": 0.99,
+  "seeds": [
+    742073,
+    742079
+  ],
+  "count_order": [
+    "launch window",
+    "left front",
+    "right front",
+    "other",
+    "refusal"
+  ],
+  "charts": {
+    "L13": [
+      {
+        "tick": 64,
+        "opportunities": [
+          163,
+          131
+        ],
+        "max_return_probability_numeric": 9.28976532704e-09,
+        "analytic_upper": 3.716e-08,
+        "labs": [
+          {
+            "charged_guide": {
+              "counts": [
+                31,
+                2147516058,
+                2147442088,
+                0,
+                9119
+              ],
+              "same_interval": [
+                3.112e-09,
+                1.4009e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147451675,
+                2147506222,
+                0,
+                9399
+              ],
+              "same_interval": [
+                0.0,
+                2.458e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294958000,
+                0,
+                0,
+                0,
+                9296
+              ],
+              "same_interval": [
+                0.999999997542,
+                1.0
+              ]
+            }
+          },
+          {
+            "charged_guide": {
+              "counts": [
+                31,
+                2147532758,
+                2147425150,
+                0,
+                9357
+              ],
+              "same_interval": [
+                3.112e-09,
+                1.4009e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147475818,
+                2147481992,
+                0,
+                9486
+              ],
+              "same_interval": [
+                0.0,
+                2.458e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294958223,
+                0,
+                0,
+                0,
+                9073
+              ],
+              "same_interval": [
+                0.999999997542,
+                1.0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "tick": 4096,
+        "opportunities": [
+          10399,
+          8113
+        ],
+        "max_return_probability_numeric": 9.28941193632e-09,
+        "analytic_upper": 0.000152203516,
+        "labs": [
+          {
+            "charged_guide": {
+              "counts": [
+                35,
+                2147164751,
+                2147203594,
+                4056,
+                594860
+              ],
+              "same_interval": [
+                3.719e-09,
+                1.5264e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147157241,
+                2147214722,
+                0,
+                595333
+              ],
+              "same_interval": [
+                0.0,
+                2.459e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294371902,
+                0,
+                0,
+                0,
+                595394
+              ],
+              "same_interval": [
+                0.999999997541,
+                1.0
+              ]
+            }
+          },
+          {
+            "charged_guide": {
+              "counts": [
+                36,
+                2147168804,
+                2147198635,
+                4084,
+                595737
+              ],
+              "same_interval": [
+                3.874e-09,
+                1.5575e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147210405,
+                2147162376,
+                0,
+                594515
+              ],
+              "same_interval": [
+                0.0,
+                2.459e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294371850,
+                0,
+                0,
+                0,
+                595446
+              ],
+              "same_interval": [
+                0.999999997541,
+                1.0
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "independent_charts": [
+      {
+        "tick": 64,
+        "opportunities": [
+          163,
+          131
+        ],
+        "max_return_probability_numeric": 9.51473747224e-09,
+        "analytic_upper": 3.8059e-08,
+        "labs": [
+          {
+            "charged_guide": {
+              "counts": [
+                32,
+                2147493682,
+                2147464297,
+                0,
+                9285
+              ],
+              "same_interval": [
+                3.262e-09,
+                1.4324e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147453773,
+                2147504138,
+                0,
+                9385
+              ],
+              "same_interval": [
+                0.0,
+                2.458e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294957968,
+                0,
+                0,
+                0,
+                9328
+              ],
+              "same_interval": [
+                0.999999997542,
+                1.0
+              ]
+            }
+          },
+          {
+            "charged_guide": {
+              "counts": [
+                35,
+                2147509343,
+                2147448363,
+                0,
+                9555
+              ],
+              "same_interval": [
+                3.719e-09,
+                1.5262e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147472056,
+                2147485897,
+                0,
+                9343
+              ],
+              "same_interval": [
+                0.0,
+                2.458e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294957963,
+                0,
+                0,
+                0,
+                9333
+              ],
+              "same_interval": [
+                0.999999997542,
+                1.0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "tick": 4096,
+        "opportunities": [
+          10399,
+          8113
+        ],
+        "max_return_probability_numeric": 9.51436675816e-09,
+        "analytic_upper": 0.00015588946,
+        "labs": [
+          {
+            "charged_guide": {
+              "counts": [
+                34,
+                2147183044,
+                2147178754,
+                4284,
+                601180
+              ],
+              "same_interval": [
+                3.566e-09,
+                1.4953e-08
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147202173,
+                2147162059,
+                0,
+                603064
+              ],
+              "same_interval": [
+                0.0,
+                2.459e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294364377,
+                0,
+                0,
+                0,
+                602919
+              ],
+              "same_interval": [
+                0.999999997541,
+                1.0
+              ]
+            }
+          },
+          {
+            "charged_guide": {
+              "counts": [
+                18,
+                2147175944,
+                2147184772,
+                4262,
+                602300
+              ],
+              "same_interval": [
+                1.313e-09,
+                9.769e-09
+              ]
+            },
+            "phase_zero": {
+              "counts": [
+                0,
+                2147177084,
+                2147188159,
+                0,
+                602053
+              ],
+              "same_interval": [
+                0.0,
+                2.459e-09
+              ]
+            },
+            "parked": {
+              "counts": [
+                4294366204,
+                0,
+                0,
+                0,
+                601092
+              ],
+              "same_interval": [
+                0.999999997541,
+                1.0
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

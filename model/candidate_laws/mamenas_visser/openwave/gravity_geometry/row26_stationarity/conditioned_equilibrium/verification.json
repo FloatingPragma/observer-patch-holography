@@ -1,0 +1,93 @@
+{
+  "scope": "Strict local generalized-entropy maximum for the fully read twelve-tag ordinary material under its fresh native polarimeter preparation, screened source-veto ensemble and reconstructed convex local branch.",
+  "RER_base_checkout": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "source_sha256": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/sector_words.py": "17660421bd66a7627f5fb8e42cf5f9e73048d9fae5f6f53ed6b3fc09753ae384",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/surface.py": "c5b24c2b49af5ee81c80dbb3489b0fce4726caabcab5988e3f2f2bfecc82e003",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+  },
+  "protocol_sha256": {
+    "DESIGN.md": "cd4e128a49ff038da27edc3dfc678326d1bf1f472069864df84168b18c954588",
+    "POLARIZED.md": "eaeefebc96938a62298afa6a0c26d4a2896ce889b3711b597a887d640c1cbc36",
+    "SELECTED.md": "f49716c6eef26836f2d56a0a26ece26b033cc700407fe62b109c63eac974e7cb"
+  },
+  "native_acquisition": {
+    "fair_direct_starts": 262144,
+    "raw_accepted": 119068,
+    "operator_maximum_tag_probability_error": 2.220446049250313e-16,
+    "word_starts_each_bank": 70368744177664,
+    "clock_launches_per_edge_per_held_bank": 281474976710656,
+    "word_and_ranging_arms": 13,
+    "independent_calibration": "Large fresh sources and clock-only banks are independent across preparations, and sufficient statistics were sampled directly from their full native laws.",
+    "raw_records_sha256": "cab7c569a4c9bcbc80a2de7fa4af09b19f939147fee9c688053a1e72a0c6072d",
+    "three_simulator_commands": [
+      "scan.py",
+      "polar_scan.py",
+      "acquire.py"
+    ],
+    "byte_identical_all_regenerations": true,
+    "regenerated": {
+      "grid.json": "169c0c82cbe9ce9ee3dc417f1bf853c6f23faf60d2327126a11d1a2976314c89",
+      "polar-grid.json": "9d696618e0771ca39aa635eec7b0541cf2c060df192ff9c377e43053dfd94085",
+      "records.zip": "cab7c569a4c9bcbc80a2de7fa4af09b19f939147fee9c688053a1e72a0c6072d"
+    }
+  },
+  "clock_confidence": {
+    "level": 0.99,
+    "ordinary_price_interval": [
+      1.0142763528103795,
+      1.0161499097161095
+    ],
+    "largest_held_constant_volume_priced_change_upper": -0.00046707210515788697,
+    "outer_volume_interval_for_eight_held_shapes": [
+      5.4110754120492235,
+      5.4111651234794165
+    ],
+    "largest_single_volume_half_width": 4.4838448097106465e-05
+  },
+  "finite_certificate": {
+    "shape_dimension": 30,
+    "word_simplex_dimension": 4095,
+    "fixed_volume_word_dimension": 4094,
+    "fiber_dimension": 4065,
+    "strict_definiteness_pivots": 60,
+    "outward_dyadic_bits": 160,
+    "strict_curvature_margin": "24341/42632"
+  },
+  "isolated_check": {
+    "environment": "macOS-15.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.7",
+    "only_dependencies": [
+      "SELECTED.md",
+      "certificate.py",
+      "check.py",
+      "volume.py",
+      "cell.json",
+      "certificate.json",
+      "held-results.json",
+      "records.zip"
+    ],
+    "commands": [
+      {
+        "name": "python3 -I -B certificate.py",
+        "seconds": 0.186,
+        "exit": 0
+      },
+      {
+        "name": "python3 -I -B check.py",
+        "seconds": 1.352,
+        "exit": 0
+      }
+    ],
+    "altered_physical_control": "In a separate temporary copy the matched first held edge's equal-tag tick sum was replaced with zero. The independent calculation rejected the control with ValueError: ranging bound."
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "file": "Conditioned.lean",
+    "declarations_without_sorry": 5,
+    "imports": "ObserverPatchHolography.EinsteinBranch.StationarityReadout",
+    "exit": 0
+  },
+  "nature_of_selection": "The polarized protocol was registered after the isotropic-family saddle search. The selected t,k pair was frozen before all fresh native acquisitions, and its certified local maximum follows for that source. A law-selected ordinary material, true common proper geometry across balls, stress identification and universal gravitational coupling remain separate measurements."
+}

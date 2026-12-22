@@ -1,0 +1,33 @@
+{
+  "public_prerequisite": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "local_commit": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "tree": "5c2e682e7a1e87f06c4adafb31a4603ca0968914",
+  "science_bundle_sha256": "9d87f1e3f487b1704534697210c48cb831fc9c377e3a8abe1cdd259aeb3bc08c",
+  "verified_science_blobs": 517,
+  "verified_row_source_entries": {
+    "19": 60,
+    "26": 23,
+    "27": 36,
+    "28": 42
+  },
+  "unique_row_sources": 129,
+  "selected_data": {
+    "code/cosmology/rar_deep_regime/data/table1.dat": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+    "code/cosmology/rar_deep_regime/data/table2.dat": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/cap-meter.json": "4291d7d0aedc6c838c53305127b5a6e4f1d7666f6daa6757a71bc0a7672c8005",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/independent-probe.npz": "8fe1a063dc76206f4d6d6810a06e96b3d5feb5b4fe94f5e51c96a4a6504be53c",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/local_calibrations.json": "a54a786664e1a224d7486f6dd2da76b117055e111ee8e2bba50a4e5bedbd8136",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/native_signal/local_calibrations.npz": "8d5f82c42e7a17b736590fe2dac305d2de452e69c2a99b03a1611eafdd4c03a5",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/matched-lensing.json": "b9e5caca44ae81cadcf324133742c73adbe6e434d0aaf77323bac0e8e21c2afa",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/bulk-pulses.json": "0c766117a711f3f8f8554f022f1a70dcb5b85be337eb3712c4cd471ca90b8955",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/spectral-stress.json": "e806a957292b0b9df1e4a2fd16be9a0707387fdf8be7d57c3b2cf6e1698f58e4",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/word-counts.npz": "2ded792c4ecd2a296f54a3dcba5dd3b6a76791b93c981000344d369c244edc50",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/observations.json": "55911b51bb2bd276e062e60ff5359969e9190dcad7b282dae422bc2516c4108a",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/live_ruler/timing.json": "1070b2ff5116cca4b0ad21a552f3306328b1a34d1b934e3ae577df0d7d70ed1c",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/bao-cmb-columns.txt.gz": "4068590852fb763e917e914160174cde451e57d4468f9f4febb8b1ff9a18ecc4"
+  },
+  "recompute_sha256": "8d257da83e55634eeb7aa229b330142fde682769568944e5d1e91a3e8da2ebf4",
+  "independent_result_sha256": "87d4698c6b831d679b9fbf317d80fd50917ee781a81980fba1abed0bdf6f8965",
+  "python": "3.12.6",
+  "clean_replay": "passed"
+}

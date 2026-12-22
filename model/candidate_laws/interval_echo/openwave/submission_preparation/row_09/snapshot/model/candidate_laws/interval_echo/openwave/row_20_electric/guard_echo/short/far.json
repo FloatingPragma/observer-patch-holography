@@ -1,0 +1,2401 @@
+{
+  "preexisting_release_sha256": "6a9dc0b1343c0edb8befbf82d9f5e8c0f7375a7f427e53476a902136f64c6ba0",
+  "protocol_sha256": "69c6cffaaa2a635761508f8d331b40711a13142d8034103b0c1115fa82b89dc2",
+  "seed": 98235,
+  "panels": {
+    "23": {
+      "far_exchange_rails": [
+        1273,
+        1287
+      ],
+      "far_exchange_tip_and_fixed_double": [
+        1287,
+        1286
+      ],
+      "physical_periods_before_aperture": 207,
+      "exchange_meter": {
+        "tip_active_dwell": 0.04833107083143444,
+        "tip_private_wait": 0.07400809360979892,
+        "largest_projector_difference": 3.796880002348577e-15
+      },
+      "single_light_mode_calibration_far_high_and_low_counts": [
+        357755121607,
+        4040291389497
+      ],
+      "single_light_mode_calibrated_far_high_probability_interval": [
+        0.0813432715899051,
+        0.08134492222694296
+      ],
+      "lower_parent_and_excited_far_single_light_excess_lower": 0.00038398031682240367,
+      "mode_reassignment_control": {
+        "excited_far_sign_excess_lower_after_induced_mode_control": 0.00010446813942478728,
+        "ground_far_sign_excess_lower_after_induced_mode_control": 0.0003518746128094251,
+        "both_far_signs_excess_lower_after_induced_mode_control": 0.0004563427522342124,
+        "light_removed_from_the_input_then_far_projection_per_sign_upper": 0.0002795122399245237
+      },
+      "arms": {
+        "parent": {
+          "end_exchange_plus_before_the_observer_measurement": 0.6770326780790015,
+          "physical_branch_amplitude_allowance": 5.7047555744571424e-08,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.6257617629232948,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.0395263876943783e-16,
+                    3.50383349029779e-07
+                  ],
+                  [
+                    0.0026192941620031955,
+                    0.6231417679945933
+                  ],
+                  [
+                    1.0395263876943807e-16,
+                    3.50383349029779e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0006315531283295631,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0006314768257290761,
+                    0.000631629435539669
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0006313868527339488,
+                    0.0006317194258166164
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.0945719603169104e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.2986306849420874,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    4.9266325746313895e-17,
+                    1.6606060659847086e-07
+                  ],
+                  [
+                    0.001816472455036918,
+                    0.29681388036583717
+                  ],
+                  [
+                    4.9266325746313784e-17,
+                    1.6606060659847086e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0003840706499285758,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00038402885011334844,
+                    0.0003841124520185405
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.000383980379349311,
+                    0.0003841609311175231
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 5.304841213875129e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9243924478653821,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.5321776485022274e-16,
+                    5.16443955628251e-07
+                  ],
+                  [
+                    0.0032918204849337277,
+                    0.9210995944925369
+                  ],
+                  [
+                    1.5321776485022313e-16,
+                    5.16443955628251e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0016702283663267863,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0016700785578685634,
+                    0.0016703781815037256
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0016699007178433832,
+                    0.0016705560469507225
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.6070266482110033e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.051270915155706705,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    8.58540818395403e-18,
+                    2.893802512270516e-08
+                  ],
+                  [
+                    0.0010977921054392613,
+                    0.05017306517421718
+                  ],
+                  [
+                    8.585408183954052e-18,
+                    2.893802512270516e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 3.3841603262718065e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    3.3824113375169433e-06,
+                    3.385909767096324e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    3.3805266790280723e-06,
+                    3.3877959253269453e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 9.759057022111022e-13,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.02433663697891119,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    4.033798816814076e-18,
+                    1.3596611240416241e-08
+                  ],
+                  [
+                    0.0005480147272932359,
+                    0.023788595058395465
+                  ],
+                  [
+                    4.033798816814068e-18,
+                    1.3596611240416241e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 2.5100712367882588e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    2.5089770189576985e-06,
+                    2.511165693172548e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    2.507858676922242e-06,
+                    2.512284772240122e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 4.877929228620392e-13,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0756075521346179,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.261910822750613e-17,
+                    4.2534636363121496e-08
+                  ],
+                  [
+                    0.0015932468559225967,
+                    0.07401422020942254
+                  ],
+                  [
+                    1.261910822750616e-17,
+                    4.2534636363121496e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 8.524379190441806e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    8.521079896988589e-06,
+                    8.527679122501312e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    8.517447209467476e-06,
+                    8.531313991088223e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4098360436399209e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.6770326780790015,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1253804695339188e-16,
+                    3.793213741524842e-07
+                  ],
+                  [
+                    0.0017832333332883292,
+                    0.6752486861029646
+                  ],
+                  [
+                    1.1253804695339215e-16,
+                    3.793213741524842e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0007242713075337695,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0007241864378079404,
+                    0.0007243561822323846
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0007240862166510712,
+                    0.0007244564220699059
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.182671903376532e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.32296732192099853,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    5.3300124563127956e-17,
+                    1.7965721783888708e-07
+                  ],
+                  [
+                    0.001479692758265213,
+                    0.3214872698482975
+                  ],
+                  [
+                    5.3300124563127845e-17,
+                    1.7965721783888708e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.00044867873018528695,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00044863184319313555,
+                    0.0004487256196274152
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00044857736087447855,
+                    0.0004487801109484972
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 5.726200863364522e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.6583687307772893e-16,
+                    5.589785919913728e-07
+                  ],
+                  [
+                    0.0019652010641027216,
+                    0.9980336809787129
+                  ],
+                  [
+                    1.6583687307772935e-16,
+                    5.589785919913728e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0019156286981190942,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0019154620298855794,
+                    0.001915795373603364
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0019152639365004236,
+                    0.0019159934944688452
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.736554002512044e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        },
+        "cold": {
+          "end_exchange_plus_before_the_observer_measurement": 0.9179537791392296,
+          "physical_branch_amplitude_allowance": 5.7047555744571424e-08,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.8486501450315862,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1500498503025726e-16,
+                    3.876364495123153e-07
+                  ],
+                  [
+                    0.0034036268967259234,
+                    0.845245742861961
+                  ],
+                  [
+                    1.1500498503025756e-16,
+                    3.876364495123153e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.0925228361280118e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.4771923893855512e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4771923893855512e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.07581519905055484,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    6.859991261858352e-18,
+                    2.3122777941069426e-08
+                  ],
+                  [
+                    0.0010255937490395253,
+                    0.07478955905595942
+                  ],
+                  [
+                    6.859991261858337e-18,
+                    2.3122777941069426e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.2009115052191427e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.4135211306386367e-12
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4135211306386367e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9244653440821411,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.2186468426585608e-16,
+                    4.107592274533851e-07
+                  ],
+                  [
+                    0.0028475144608036992,
+                    0.9216170081028823
+                  ],
+                  [
+                    1.2186468426585645e-16,
+                    4.107592274533851e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.3596147254691475e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.6071515656630702e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.6071515656630702e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.06930363410764338,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.383762625869415e-18,
+                    3.162896309582906e-08
+                  ],
+                  [
+                    0.0014659178107848763,
+                    0.0678376530389323
+                  ],
+                  [
+                    9.383762625869438e-18,
+                    3.162896309582906e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.953257975441041e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.2978399881249639e-12
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.2978399881249639e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.0062310218102155255,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    5.644665955383046e-19,
+                    1.9026315407066433e-09
+                  ],
+                  [
+                    0.00017908856791930419,
+                    0.006051929437033139
+                  ],
+                  [
+                    5.644665955383032e-19,
+                    1.9026315407066433e-09
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    4.122622014482308e-14
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.4568628463049764e-13
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4568628463049764e-13,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0755346559178589,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.94820564221427e-18,
+                    3.3531594636535726e-08
+                  ],
+                  [
+                    0.0015469489752710068,
+                    0.0739876398793986
+                  ],
+                  [
+                    9.9482056422143e-18,
+                    3.3531594636535726e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.190264831000943e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.4085423046656247e-12
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4085423046656247e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.9179537791392296,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.2438874765612668e-16,
+                    4.1926541260814435e-07
+                  ],
+                  [
+                    0.002267259849017827,
+                    0.9156856807593863
+                  ],
+                  [
+                    1.24388747656127e-16,
+                    4.1926541260814435e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.3366889695591087e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.595992846589176e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.595992846589176e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.08204622086077035,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    7.424457857396654e-18,
+                    2.5025409481776064e-08
+                  ],
+                  [
+                    0.0010043284681469174,
+                    0.08104184234180445
+                  ],
+                  [
+                    7.424457857396639e-18,
+                    2.5025409481776064e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.436885492686516e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.5239935863997515e-12
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.5239935863997515e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.3181288990807033e-16,
+                    4.4429082208992073e-07
+                  ],
+                  [
+                    0.0015179171436224023,
+                    0.9984811942747331
+                  ],
+                  [
+                    1.3181288990807075e-16,
+                    4.4429082208992073e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.625377477115897e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.736554002512044e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.736554002512044e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.27911499163478e-15
+                }
+              }
+            }
+          }
+        },
+        "cut": {
+          "end_exchange_plus_before_the_observer_measurement": 0.9243384602174984,
+          "physical_branch_amplitude_allowance": 7.907179732378077e-06,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.9243384602174931,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1627118163871604e-16,
+                    3.9190429892387216e-07
+                  ],
+                  [
+                    0.0032609741233545664,
+                    0.9210767022855405
+                  ],
+                  [
+                    1.1627118163871631e-16,
+                    3.9190429892387216e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.001632490035013461,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0016317076684866675,
+                    0.001633272589058734
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0016315318885024778,
+                    0.0016334484627862668
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4063091146422138e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.07566153978250119,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    3.4167350063490318e-18,
+                    1.1516691759441837e-08
+                  ],
+                  [
+                    0.0015968776952728022,
+                    0.07406463905384486
+                  ],
+                  [
+                    3.416735006349025e-18,
+                    1.1516691759441837e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 1.131175750956954e-05,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    1.1255221489186719e-05,
+                    1.1368435167280788e-05
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    1.1251044928997202e-05,
+                    1.1372633457441753e-05
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.168364993682806e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9999999999999942,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.196874852246561e-16,
+                    4.034209906833145e-07
+                  ],
+                  [
+                    0.001965153604176856,
+                    0.9980340395538357
+                  ],
+                  [
+                    1.1968748522465648e-16,
+                    4.034209906833145e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0019155835535950771,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0019147298194077237,
+                    0.0019164374780702741
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0019145317638890628,
+                    0.0019166356321335455
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4441622703674295e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.9243384602174984,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1627118163871668e-16,
+                    3.9190429892387444e-07
+                  ],
+                  [
+                    0.003260974123354583,
+                    0.9210767022855457
+                  ],
+                  [
+                    1.1627118163871698e-16,
+                    3.9190429892387444e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.001632490035013461,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0016317076684866675,
+                    0.001633272589058734
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0016315318885024778,
+                    0.0016334484627862668
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4063091146422162e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.07566153978250162,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    3.4167350063490518e-18,
+                    1.1516691759441903e-08
+                  ],
+                  [
+                    0.001596877695272811,
+                    0.07406463905384528
+                  ],
+                  [
+                    3.416735006349044e-18,
+                    1.1516691759441903e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 1.1311757509569546e-05,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    1.1255221489186726e-05,
+                    1.1368435167280794e-05
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    1.1251044928997208e-05,
+                    1.137263345744176e-05
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.168364993682812e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1968748522465678e-16,
+                    4.034209906833167e-07
+                  ],
+                  [
+                    0.0019651536041768647,
+                    0.9980340395538415
+                  ],
+                  [
+                    1.1968748522465715e-16,
+                    4.034209906833167e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0019155835535950762,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0019147298194077224,
+                    0.0019164374780702728
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0019145317638890617,
+                    0.0019166356321335444
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4441622703674319e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        },
+        "injected": {
+          "end_exchange_plus_before_the_observer_measurement": 0.7782843298911606,
+          "physical_branch_amplitude_allowance": 7.907179732378077e-06,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.7782843298911561,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    6.841182080342972e-17,
+                    2.305892680559651e-07
+                  ],
+                  [
+                    0.01341555956501518,
+                    0.7648683091476047
+                  ],
+                  [
+                    6.841182080342989e-17,
+                    2.305892680559651e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.010174269613287228,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.01017234583019115,
+                    0.010176193578278005
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.010171943094766753,
+                    0.010176596397836992
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.330146431053375e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.22171567010883808,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.5685501115700428e-17,
+                    8.657738996048526e-08
+                  ],
+                  [
+                    0.002184396419658087,
+                    0.21953110053440003
+                  ],
+                  [
+                    2.5685501115700373e-17,
+                    8.657738996048526e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.00020036877029781512,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00020012036800700532,
+                    0.00020061732665948006
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00020009021907644063,
+                    0.00020064751527384207
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 9.6877326234666e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9999999999999942,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.409650519527204e-17,
+                    3.171666580164512e-07
+                  ],
+                  [
+                    0.01420096787652376,
+                    0.9857983977901542
+                  ],
+                  [
+                    9.409650519527229e-17,
+                    3.171666580164512e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.011250369876962221,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.011248300765194036,
+                    0.01125243917901825
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.011247820718751926,
+                    0.011252919324004969
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4441622703674295e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    6.252690729261337e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 6.252690729261337e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.7782843298911606,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    6.841182080343011e-17,
+                    2.3058926805596643e-07
+                  ],
+                  [
+                    0.01341555956501526,
+                    0.7648683091476091
+                  ],
+                  [
+                    6.841182080343028e-17,
+                    2.3058926805596643e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.010174269613287224,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.010172345830191143,
+                    0.010176193578277998
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.010171943094766748,
+                    0.010176596397836985
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.3301464310533774e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.22171567010883936,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.568550111570057e-17,
+                    8.657738996048575e-08
+                  ],
+                  [
+                    0.0021843964196581003,
+                    0.21953110053440128
+                  ],
+                  [
+                    2.5685501115700518e-17,
+                    8.657738996048575e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.000200368770297815,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00020012036800700524,
+                    0.00020061732665947995
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00020009021907644055,
+                    0.000200647515273842
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 9.687732623466609e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.40965051952726e-17,
+                    3.1716665801645306e-07
+                  ],
+                  [
+                    0.014200967876523845,
+                    0.98579839779016
+                  ],
+                  [
+                    9.409650519527283e-17,
+                    3.1716665801645306e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.01125036987696221,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.011248300765194027,
+                    0.011252439179018239
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.011247820718751918,
+                    0.01125291932400496
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 2.2631556982242967e-06,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.4441622703674319e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "45": {
+      "far_exchange_rails": [
+        2690,
+        2497
+      ],
+      "far_exchange_tip_and_fixed_double": [
+        2497,
+        2496
+      ],
+      "physical_periods_before_aperture": 405,
+      "exchange_meter": {
+        "tip_active_dwell": 0.04833107083143444,
+        "tip_private_wait": 0.07400809360979892,
+        "largest_projector_difference": 3.796880002348577e-15
+      },
+      "single_light_mode_calibration_far_high_and_low_counts": [
+        340267249624,
+        4057779261480
+      ],
+      "single_light_mode_calibrated_far_high_probability_interval": [
+        0.07736698986144967,
+        0.07736864049848753
+      ],
+      "lower_parent_and_excited_far_single_light_excess_lower": 3.8808267302235676e-05,
+      "mode_reassignment_control": {
+        "excited_far_sign_excess_lower_after_induced_mode_control": -9.31730560126089e-06,
+        "ground_far_sign_excess_lower_after_induced_mode_control": 0.0004797133229605018,
+        "both_far_signs_excess_lower_after_induced_mode_control": 0.000470396017359241,
+        "light_removed_from_the_input_then_far_projection_per_sign_upper": 4.812581060085093e-05
+      },
+      "arms": {
+        "parent": {
+          "end_exchange_plus_before_the_observer_measurement": 0.7733136239425245,
+          "physical_branch_amplitude_allowance": 5.7645162967486144e-08,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.7146933093263709,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    8.948821422667516e-13,
+                    3.9276788751436605e-07
+                  ],
+                  [
+                    0.0012846899247946748,
+                    0.7134078338640114
+                  ],
+                  [
+                    8.948821422667532e-13,
+                    3.9276788751436605e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0005283918485902816,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0005283173859819953,
+                    0.0005284663164456877
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0005278391335613527,
+                    0.000528944852849435
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.446151122622469e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.20947706964124438,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.6247135872042354e-13,
+                    1.1519988536699463e-07
+                  ],
+                  [
+                    0.0005596267945089267,
+                    0.20891721244643977
+                  ],
+                  [
+                    2.6247135872042303e-13,
+                    1.1519988536699463e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 3.888999830607552e-05,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    3.887872748774777e-05,
+                    3.890127075785354e-05
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    3.880850499959004e-05,
+                    3.897157708603276e-05
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 4.273673588175276e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9241703789676152,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1573535048562381e-12,
+                    5.079677728813569e-07
+                  ],
+                  [
+                    0.0008685542484584654,
+                    0.9233008087812963
+                  ],
+                  [
+                    1.157353504856241e-12,
+                    5.079677728813569e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.00040336794044367553,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00040329428120668007,
+                    0.00040344160640676165
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0004028191568751287,
+                    0.00040391709757741707
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.8678259736253012e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.058620314616153586,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    7.335168014515851e-14,
+                    3.219438973635868e-08
+                  ],
+                  [
+                    0.00039273577685730224,
+                    0.05822751445037011
+                  ],
+                  [
+                    7.335168014515866e-14,
+                    3.219438973635868e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 3.215681730251428e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    3.2138686058491634e-06,
+                    3.2174953659523053e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    3.203192197234396e-06,
+                    3.2281955648179825e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.2150774761045851e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.01720930641623113,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.154987987014168e-14,
+                    9.458341294133947e-09
+                  ],
+                  [
+                    0.0001293476178515982,
+                    0.017079939881653843
+                  ],
+                  [
+                    2.1549879870141634e-14,
+                    9.458341294133947e-09
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 2.6932449042320446e-07,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    2.6901242277277775e-07,
+                    2.6963673897563563e-07
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    2.6734002539785873e-07,
+                    2.7131629358025597e-07
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 3.66906585284457e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.07582962103238472,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.49015603324325e-14,
+                    4.165273103049231e-08
+                  ],
+                  [
+                    0.000452460492047264,
+                    0.07537707723468559
+                  ],
+                  [
+                    9.490156033243273e-14,
+                    4.165273103049231e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 2.3919645385866106e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    2.3902109154961266e-06,
+                    2.3937188047304656e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    2.3797418140896022e-06,
+                    2.404218571640379e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.565427838014396e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.7733136239425245,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.682338224119098e-13,
+                    4.2496227725072463e-07
+                  ],
+                  [
+                    0.0010472541500700545,
+                    0.7722655198659635
+                  ],
+                  [
+                    9.682338224119116e-13,
+                    4.2496227725072463e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0006140480667154105,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.000613964684497942,
+                    0.0006141314545945417
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0006134283906162096,
+                    0.0006146680556503403
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.5641786451124603e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.22668637605747555,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.840212385905653e-13,
+                    1.246582266611286e-07
+                  ],
+                  [
+                    0.0005088490360595511,
+                    0.22617727770439464
+                  ],
+                  [
+                    2.8402123859056473e-13,
+                    1.246582266611286e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 4.563132558452981e-05,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    4.561865710169153e-05,
+                    4.564399582616796e-05
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    4.553952664205478e-05,
+                    4.5723216958388e-05
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 4.6215691581342486e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.2522550651886705e-12,
+                    5.49620503911849e-07
+                  ],
+                  [
+                    0.0004869956747397133,
+                    0.9995119050817479
+                  ],
+                  [
+                    1.2522550651886736e-12,
+                    5.49620503911849e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0004678782228101681,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00046779580295872096,
+                    0.0004679606499216563
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00046726350751409134,
+                    0.0004684933421893092
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.020415322073871e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        },
+        "cold": {
+          "end_exchange_plus_before_the_observer_measurement": 0.8844889305507619,
+          "physical_branch_amplitude_allowance": 5.7645162967486144e-08,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.8174373393468504,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    6.67491933723293e-13,
+                    2.929652792906309e-07
+                  ],
+                  [
+                    0.0010891598648804042,
+                    0.8163475935500764
+                  ],
+                  [
+                    6.674919337232942e-13,
+                    2.929652792906309e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.986663451520614e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.6530044259884622e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.6530044259884622e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.10674277601064519,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    3.9329066599792895e-14,
+                    1.7261708043021206e-08
+                  ],
+                  [
+                    0.000731763324225495,
+                    0.10601097816292496
+                  ],
+                  [
+                    3.9329066599792825e-14,
+                    1.7261708043021206e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    4.3804943451468756e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.1933740392101446e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.1933740392101446e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9241801153574956,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    7.068210015672748e-13,
+                    3.1022698733365085e-07
+                  ],
+                  [
+                    0.0008087077591604622,
+                    0.9233707871429467
+                  ],
+                  [
+                    7.068210015672765e-13,
+                    3.1022698733365085e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.36307961289506e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.8678455674816296e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.8678455674816296e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.06705159120391165,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    5.472718846325261e-14,
+                    2.4020014689157733e-08
+                  ],
+                  [
+                    0.00041980970530098183,
+                    0.06663173345847183
+                  ],
+                  [
+                    5.4727188463252715e-14,
+                    2.4020014689157733e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.880397000042928e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.3868114706691426e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.3868114706691426e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.008768293438592789,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    3.2346257435423545e-15,
+                    1.4196921015603895e-09
+                  ],
+                  [
+                    9.743850214264888e-05,
+                    0.008670852097059468
+                  ],
+                  [
+                    3.234625743542348e-15,
+                    1.4196921015603895e-09
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    5.355210227062195e-14
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.91547152231922e-12
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.91547152231922e-12,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.07581988464250444,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    5.796181430874855e-14,
+                    2.543970679071802e-08
+                  ],
+                  [
+                    0.0004451981701944556,
+                    0.07537463559278049
+                  ],
+                  [
+                    5.796181430874869e-14,
+                    2.543970679071802e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.214896598348555e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.5652298107304555e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.5652298107304555e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.8844889305507619,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    7.222191221865454e-13,
+                    3.1698529397978864e-07
+                  ],
+                  [
+                    0.0007857377840852813,
+                    0.8837025587946442
+                  ],
+                  [
+                    7.222191221865469e-13,
+                    3.1698529397978864e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.2232010452996702e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    1.7879658694607911e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 1.7879658694607911e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.115511069449238,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    4.256369234333526e-14,
+                    1.8681400144581598e-08
+                  ],
+                  [
+                    0.0007489486900357585,
+                    0.11476208339631683
+                  ],
+                  [
+                    4.2563692343335176e-14,
+                    1.8681400144581598e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    4.707958936894193e-13
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.3712531426237218e-11
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.3712531426237218e-11,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    7.647828158760236e-13,
+                    3.3566669412436896e-07
+                  ],
+                  [
+                    0.0004253929025051342,
+                    0.999573935762577
+                  ],
+                  [
+                    7.647828158760252e-13,
+                    3.3566669412436896e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    3.6300205726892187e-12
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.020415322073871e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.020415322073871e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": 3.420195822265051e-15
+                }
+              }
+            }
+          }
+        },
+        "cut": {
+          "end_exchange_plus_before_the_observer_measurement": 0.9241464300863065,
+          "physical_branch_amplitude_allowance": 1.5416599421598257e-05,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.924146430086296,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    8.912543051291666e-13,
+                    3.911756131114306e-07
+                  ],
+                  [
+                    0.0008653600171403537,
+                    0.923280287716147
+                  ],
+                  [
+                    8.912543051291683e-13,
+                    3.911756131114306e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0003993709995942946,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0003986841244319127,
+                    0.00040005846594087156
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0003982117304594299,
+                    0.00040053195370249965
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.424866701558665e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.07585356991369266,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.6250897731152014e-14,
+                    1.1521639633947985e-08
+                  ],
+                  [
+                    0.0004524300695002776,
+                    0.07540111680086062
+                  ],
+                  [
+                    2.625089773115196e-14,
+                    1.1521639633947985e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 2.7167543554237605e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    2.6645074585361738e-06,
+                    2.769508531581864e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    2.6534515748969926e-06,
+                    2.780803360822964e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 3.731124362181399e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9999999999999887,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.17505204319391e-13,
+                    4.0269725274537715e-07
+                  ],
+                  [
+                    0.00048708606477705575,
+                    0.9995121085388711
+                  ],
+                  [
+                    9.175052043193932e-13,
+                    4.0269725274537715e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0004679662148478715,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00046721957569077766,
+                    0.0004687134501112423
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00046668760827922465,
+                    0.0004692465705513123
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.745673969350307e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.9241464300863065,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    8.912543051291767e-13,
+                    3.9117561311143503e-07
+                  ],
+                  [
+                    0.0008653600171403628,
+                    0.9232802877161573
+                  ],
+                  [
+                    8.912543051291785e-13,
+                    3.9117561311143503e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.00039937099959429413,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00039868412443191215,
+                    0.00040005846594087097
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00039821173045942937,
+                    0.00040053195370249906
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.42486670155871e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.07585356991369352,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    2.625089773115231e-14,
+                    1.1521639633948116e-08
+                  ],
+                  [
+                    0.00045243006950028273,
+                    0.07540111680086146
+                  ],
+                  [
+                    2.625089773115226e-14,
+                    1.1521639633948116e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 2.7167543554237622e-06,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    2.664507458536176e-06,
+                    2.769508531581866e-06
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    2.6534515748969947e-06,
+                    2.7808033608229662e-06
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 3.7311243621814066e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.175052043194013e-13,
+                    4.026972527453817e-07
+                  ],
+                  [
+                    0.00048708606477706063,
+                    0.9995121085388824
+                  ],
+                  [
+                    9.175052043194037e-13,
+                    4.026972527453817e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0004679662148478722,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.00046721957569077825,
+                    0.00046871345011124287
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.00046668760827922525,
+                    0.0004692465705513129
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.745673969350353e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        },
+        "injected": {
+          "end_exchange_plus_before_the_observer_measurement": 0.871112735775046,
+          "physical_branch_amplitude_allowance": 1.5416599421598257e-05,
+          "all_parent_and_far_records": {
+            "1": {
+              "1": {
+                "two_exchange_results_probability": 0.8711127357750361,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.477138713355736e-13,
+                    4.1595597635870357e-07
+                  ],
+                  [
+                    0.004406109180930439,
+                    0.8667057946802575
+                  ],
+                  [
+                    9.477138713355754e-13,
+                    4.1595597635870357e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.003067478673102826,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.003065580253483339,
+                    0.0030693776803568332
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.003064308225534535,
+                    0.00307065075995484
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.196418614390572e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.12888726422495253,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.524480817964053e-13,
+                    6.691016358120284e-08
+                  ],
+                  [
+                    0.0009162010601618767,
+                    0.1279709293441586
+                  ],
+                  [
+                    1.52448081796405e-13,
+                    6.691016358120284e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 1.6836191529890167e-07,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    1.5542426151667194e-07,
+                    1.8181673059507733e-07
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    1.519595126439943e-07,
+                    1.8560477188561584e-07
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 4.202269659034145e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.9999999999999887,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.1001619567808595e-12,
+                    4.828661399399028e-07
+                  ],
+                  [
+                    0.0039037824169190776,
+                    0.9960952518485894
+                  ],
+                  [
+                    1.1001619567808623e-12,
+                    4.828661399399028e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.003025203477755537,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0030233046482290873,
+                    0.0030271029033882638
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.003021951203490962,
+                    0.003028457501154906
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.745673969350307e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "-1": {
+              "1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 0.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.0,
+                    2.376973543652268e-10
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 2.376973543652268e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            },
+            "None": {
+              "1": {
+                "two_exchange_results_probability": 0.871112735775046,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    9.477138713355843e-13,
+                    4.1595597635870833e-07
+                  ],
+                  [
+                    0.00440610918093049,
+                    0.8667057946802673
+                  ],
+                  [
+                    9.47713871335586e-13,
+                    4.1595597635870833e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.0030674786731028293,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.003065580253483342,
+                    0.0030693776803568363
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.003064308225534538,
+                    0.0030706507599548433
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.196418614390614e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "-1": {
+                "two_exchange_results_probability": 0.128887264224954,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.5244808179640707e-13,
+                    6.691016358120361e-08
+                  ],
+                  [
+                    0.0009162010601618874,
+                    0.12797092934416004
+                  ],
+                  [
+                    1.5244808179640677e-13,
+                    6.691016358120361e-08
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 1.683619152989021e-07,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    1.5542426151667239e-07,
+                    1.818167305950778e-07
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    1.5195951264399467e-07,
+                    1.8560477188561637e-07
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 4.2022696590341573e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              },
+              "None": {
+                "two_exchange_results_probability": 1.0,
+                "signed_charge_clock_law_per_original": [
+                  [
+                    1.100161956780872e-12,
+                    4.828661399399083e-07
+                  ],
+                  [
+                    0.0039037824169191227,
+                    0.9960952518486007
+                  ],
+                  [
+                    1.1001619567808746e-12,
+                    4.828661399399083e-07
+                  ]
+                ],
+                "vacuum_after_clock": {
+                  "untouched_one_excitation_clock_then_vacuum_weight": 0.003025203477755531,
+                  "physically_opened_zero_charge_clock_vacuum_interval": [
+                    0.003023304648229081,
+                    0.0030271029033882577
+                  ],
+                  "isolated_single_light_mode_tag_interval": [
+                    0.003021951203490956,
+                    0.0030284575011548997
+                  ],
+                  "outside_light_single_mode_annihilator_norm": 1.2308870139165729e-05,
+                  "no_light_single_mode_physical_vacuum_tag_upper": 8.745673969350353e-10,
+                  "even_input_parity_injection_vacuum_tag_upper": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

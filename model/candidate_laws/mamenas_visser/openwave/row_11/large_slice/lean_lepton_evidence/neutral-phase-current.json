@@ -1,0 +1,154 @@
+{
+  "booking": {
+    "donor_row_port": [
+      7961449,
+      10
+    ],
+    "receiver_row_port": [
+      7961444,
+      8
+    ],
+    "source_receipt_sha256": "4c6e24b9b8059bd1921f1f86474f14100731b3dc9fe2ead848e133bae7b62dfe",
+    "archive_shared_byte": 42,
+    "archived_click_words_donor_receiver": [
+      [
+        1371,
+        3739
+      ],
+      [
+        1231,
+        3310
+      ]
+    ],
+    "independent_archive_counts": {
+      "internal_bank_bytes": 60,
+      "shared_bank_bytes": 1,
+      "terminal_bits": 48
+    },
+    "first_receiving_seam_following_sweep": [
+      8,
+      9
+    ],
+    "marked_partner_port": 9,
+    "original_second_booking_byte": 78,
+    "second_sign_bank_sha256": "2e545bb566446ae450dea2e9937232e1f984df67c7dc9c9d270aaa97eeeac107"
+  },
+  "archive_topology_sha256": "3078a97261c1ad7739fbced85391a3365feec2ed2e2ccde0d4e8cfa618583d75",
+  "ordinary_fresh_bookings": {
+    "original": {
+      "first_minus_count_probabilities_0_through_8": [
+        0.016393334102,
+        0.088095383009,
+        0.207117627865,
+        0.278254969995,
+        0.233640869698,
+        0.125555190753,
+        0.042169703511,
+        0.008093350973,
+        0.000679570094
+      ],
+      "receiver_intensity_click_probability_after_partner_contact": 0.332317322778,
+      "signed_sector_exchange_probability": 0
+    },
+    "host_blank": {
+      "first_minus_count_probabilities_0_through_8": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "receiver_intensity_click_probability_after_partner_contact": 0.566085947612,
+      "signed_sector_exchange_probability": 0
+    },
+    "upper": {
+      "first_minus_count_probabilities_0_through_8": [
+        0.00390625,
+        0.03125,
+        0.109375,
+        0.21875,
+        0.2734375,
+        0.21875,
+        0.109375,
+        0.03125,
+        0.00390625
+      ],
+      "receiver_intensity_click_probability_after_partner_contact": 0.290805128715,
+      "signed_sector_exchange_probability": 0
+    },
+    "lower": {
+      "first_minus_count_probabilities_0_through_8": [
+        0.00390625,
+        0.03125,
+        0.109375,
+        0.21875,
+        0.2734375,
+        0.21875,
+        0.109375,
+        0.03125,
+        0.00390625
+      ],
+      "receiver_intensity_click_probability_after_partner_contact": 0.290805128715,
+      "signed_sector_exchange_probability": 0
+    }
+  },
+  "ordinary_original_vs_blank_first_count_total_variation": 0.983606665898,
+  "retained_count_pairs_checked": 81,
+  "retained_reference": {
+    "tagged_current_probability": 0.25,
+    "matched_reference_fidelity": 1.0,
+    "same_quadrature_probabilities_pp_pm_mp_mm": [
+      [
+        0.125,
+        -0.0,
+        -0.0,
+        0.125
+      ],
+      [
+        -0.0,
+        0.125,
+        0.125,
+        -0.0
+      ],
+      [
+        0.125,
+        0.0,
+        0.0,
+        0.125
+      ]
+    ]
+  },
+  "retained_dephased_reference": {
+    "tagged_current_probability": 0.25,
+    "matched_reference_fidelity": 0.5,
+    "same_quadrature_probabilities_pp_pm_mp_mm": [
+      [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      [
+        0.125,
+        0.0,
+        0.0,
+        0.125
+      ]
+    ]
+  },
+  "retained_host_blank": {
+    "tagged_current_probability": 0.0,
+    "matched_reference_fidelity": null,
+    "same_quadrature_probabilities_pp_pm_mp_mm": null
+  }
+}

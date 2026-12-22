@@ -1,0 +1,84 @@
+{
+  "scope": "Local packaging and repository integration checks performed after the independent scientific decision. The scientific review covers the payload identified below.",
+  "date": "2026-11-29",
+  "scientific_payload_sha256": "d9b6033414727f96c63a72b7a10cbf000f7ad89f53893fd369eec4cc3ec63de8",
+  "scientific_review_sha256": "9df0a4ef0b5447b42e41ee90c9353d820a765de73abfedf3926bea3f9c8e0d17",
+  "source_commit": "617bf4cd082e68980583d4e9e87a7b0b67f9a7dc",
+  "scientific_verdict": "HOLD",
+  "archives": {
+    "OW-19.zip": {
+      "sha256": "6f5759785b66922c6f52e38acbbb4e61396ee61bbe06c8fa426386c59f21f7a8",
+      "bytes": 6535186,
+      "files": 212,
+      "root_readme_links": 9
+    },
+    "OW-26.zip": {
+      "sha256": "5bd374cab365f8c66850a2babf6dac32dae811d17e8fb2e4415b3121ebbeaa6d",
+      "bytes": 2188140,
+      "files": 189,
+      "root_readme_links": 9
+    },
+    "OW-27.zip": {
+      "sha256": "174acbd981284db27dff51ab8be869c4b8122e9a55e5cb2de4eee11deeaa07c1",
+      "bytes": 2318780,
+      "files": 178,
+      "root_readme_links": 9
+    },
+    "OW-28.zip": {
+      "sha256": "eec4e33de5dc16521eb15787718efeb1d5ea0735ca95251fdae6dd758dd80536",
+      "bytes": 6221937,
+      "files": 182,
+      "root_readme_links": 9
+    }
+  },
+  "archive_checks": {
+    "build_command": "python3 -B package.py --build",
+    "verify_command": "python3 -B package.py",
+    "verify_exit": 0,
+    "isolated_offline_replays": 8,
+    "identical_sha256_after_separate_rebuild": true,
+    "require_full_command": "python3 -B package.py --require-full",
+    "require_full_exit": 2,
+    "reason": "All four scientific criteria remain on HOLD."
+  },
+  "relative_links": {
+    "markdown_files": 31,
+    "local_targets": 365,
+    "missing": 0
+  },
+  "source_reproduction": {
+    "signed_source_manifest": "review/source-replay.json",
+    "independent_lean": "review/lean-results.json",
+    "deep_media": "review/original-media-results.json",
+    "all_four_native_source_studies_reproduced": true
+  },
+  "repository_checks": {
+    "command": "python -B -m pytest -q -p no:cacheprovider model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "four_row_integration": {
+      "layout": "Working RER runtime with the four OW staging rows and four reviewed downloads.",
+      "result": "307 passed in 20.76s"
+    },
+    "isolated_scientific_checkout": {
+      "result": "49 passed in 7.47s",
+      "adjacent_wave_support": "Prior WAVE_SUPPORT.patch applied with the already supplied clock_readout.py excluded. The two files below support the adjacent OW-29 regression. The four scientific studies replay on their own named sources.",
+      "extra_runtime_files_sha256": {
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/__main__.py": "d7360089b845ec7a212f7eb09b5d464406775b9d20ea35042a6d3d5831831da0",
+        "model/experiments/mamenas_visser_family_measurements/family_hypotheses/sphere_replication/bookings.json": "f8fc6c8a22493af129b3805c505429ea1d6b670887b93fbf2a8879802154caf0"
+      }
+    },
+    "shared_working_checkout": {
+      "earlier_result": "307 passed in 26.99s",
+      "later_collection_error": "An independently staged loose copy of OW-09 payload/test_transfer.py imports a relative runtime beyond the staging package. Unfiltered discovery in the shared checkout then failed during collection.",
+      "error_line": "ImportError: attempted relative import beyond top-level package",
+      "scope_recovery": "--ignore=openwave/mamenas_visser/row_09_native_energy_transfer/payload",
+      "result_with_only_duplicate_excluded": "307 passed in 18.36s",
+      "all_ow09_payload_files_byte_identical_to_canonical_sources": 12,
+      "canonical_ow09_tests_included": true,
+      "duplicate_ow09_standalone_manifest_and_replay_exit": 0
+    },
+    "model_evaluate_check": "evaluation files are current",
+    "private_links_found": 0,
+    "docs_policy_files_checked": 19,
+    "docs_policy_violations": 0
+  }
+}

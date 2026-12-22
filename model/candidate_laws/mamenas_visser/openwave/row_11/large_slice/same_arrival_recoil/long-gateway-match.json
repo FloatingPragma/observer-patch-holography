@@ -1,0 +1,42 @@
+{
+  "record_scope": "certified core geometry and recorded initial sector words",
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "level": 202,
+  "sweeps_in_archive": 1000,
+  "core_owners": 10003960,
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "sector_words_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "sector_word_bytes_read": 20007920,
+  "reciprocal_core_gateways_by_class": {
+    "identical": 0,
+    "nonneighbor": 5000043,
+    "neighbor": 0,
+    "antipodal": 10000086
+  },
+  "sector_word_eligibility": {
+    "singleton_sources": 29380,
+    "skipped_by_first_failed_condition": {
+      "gateway_receiver_has_mark": 3666,
+      "mark_on_internal_port": 22087,
+      "no_clear_internal_exit": 114,
+      "gateway_leaves_reported_core": 5
+    },
+    "gateways_with_clear_entry_and_clear_internal_exit": {
+      "antipodal": 2320,
+      "nonneighbor": 1188
+    },
+    "clear_internal_exits_by_gateway_class": {
+      "antipodal": 5936,
+      "nonneighbor": 3090
+    }
+  },
+  "registered_setting_menu_by_nonzero_gateway_clock_geometry": {
+    "nonneighbor": {
+      "pairs": 16,
+      "exact_single_booking_matches": [],
+      "rational_squared_gap_pairs": [],
+      "exact_unwrapped_integer_repeat_matches": [],
+      "closest_single_booking_gap_radians": 0.007479808434975144
+    }
+  }
+}

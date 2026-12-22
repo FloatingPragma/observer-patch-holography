@@ -1,0 +1,70 @@
+{
+  "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "source_array_hashes": {
+    "click_words": "559b6f52c35b85d14f4072f73d42bbd7e90373fbe9c0ddf5df422d53ee0b25ea",
+    "owner_bytes": "2b6beca0d1955ac68d5e8349065017f86ea5b8c8ab012dc02ad68047b1d70cef",
+    "sign_banks": "46a1c058c70c7f6d0025f1e55ff3b0a2222c7f1eb17a7891df2e7c310985e7fe",
+    "words": "f2e8ea89d0520d377d14ab6f5205d7456f3209be8f16f4c8c78dff1736df04ef"
+  },
+  "topology_digest": "190ae110262dee883df8d1dac4c449a7ac9629e8a3dd56d06f42b80cd8e5a802",
+  "sweep": 1,
+  "center_clock_reference_visits": 1.078509926,
+  "readout": "registered polarization meter after the gateway pass",
+  "source_control": "calculated probability for two local sender preparations before the gateway",
+  "gateways": [
+    {
+      "center_port": 10,
+      "peer_port": 8,
+      "center_sector": 1,
+      "peer_sector": 0,
+      "negative_shots": 5,
+      "archived_station_clicks": [
+        1,
+        1
+      ],
+      "archived_stock_negative_probability": 0.5,
+      "archived_pre_turn_click_probability": 0.127033524556,
+      "archived_post_turn_click_probability": 0.453025821906,
+      "conditional_source_control_click_probability": {
+        "same_ray": 0.127033524556,
+        "orthogonal_ray": 0.425162335292
+      }
+    },
+    {
+      "center_port": 3,
+      "peer_port": 0,
+      "center_sector": 0,
+      "peer_sector": 0,
+      "negative_shots": 2,
+      "archived_station_clicks": [
+        0,
+        0
+      ],
+      "archived_stock_negative_probability": 0.394892839937,
+      "archived_pre_turn_click_probability": 0.0,
+      "archived_post_turn_click_probability": 0.0,
+      "conditional_source_control_click_probability": {
+        "same_ray": 0.0,
+        "orthogonal_ray": 0.0
+      }
+    },
+    {
+      "center_port": 1,
+      "peer_port": 2,
+      "center_sector": 0,
+      "peer_sector": 0,
+      "negative_shots": 2,
+      "archived_station_clicks": [
+        0,
+        0
+      ],
+      "archived_stock_negative_probability": 0.426162585359,
+      "archived_pre_turn_click_probability": 0.0,
+      "archived_post_turn_click_probability": 0.0,
+      "conditional_source_control_click_probability": {
+        "same_ray": 0.0,
+        "orthogonal_ray": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "An applied weak ladder at one real marked source, its first eight-shot shared booking with a native real marked peer, and the two original-axis endpoint readers. Simulated laws are compared to the actual archived bin at the independently enrolled gateway.",
+  "inventory_sha256": "64b1dd93b9900c334bc9b3b0962e695b68eeb9c4ee58f0a420b3fc8a96d0e336",
+  "orientation_bookings": [
+    {
+      "sweep": 1,
+      "pair": [
+        0,
+        10
+      ],
+      "bank": 130
+    },
+    {
+      "sweep": 1,
+      "pair": [
+        2,
+        10
+      ],
+      "bank": 76
+    }
+  ],
+  "marked_peer_gateway_count": 3666,
+  "outcome_bins_per_gate": 81,
+  "largest_plus_vs_minus_joint_total_variation": 0.0,
+  "gateways_with_native_vs_applied_ladder_total_variation_above_1e-10": 3666,
+  "native_vs_applied_ladder_total_variation_range_mean": [
+    0.15324288085686588,
+    0.9840340622653257,
+    0.6384516550350999
+  ],
+  "source_local_transported_circular_success_per_original_start_plus_minus": [
+    0.27304975759843353,
+    7.491242318190673e-33
+  ],
+  "actual_archived_booking": {
+    "rows": [
+      6396870,
+      6396871
+    ],
+    "ports": [
+      8,
+      10
+    ],
+    "archived_negative_count_source_peer_hit_counts": [
+      2,
+      1,
+      0
+    ],
+    "probability_for_this_same_observed_bin_plus_minus_native": [
+      0.09803753876803786,
+      0.09803753876803786,
+      0.1262856641848688
+    ]
+  }
+}

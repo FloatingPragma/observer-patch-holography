@@ -1,0 +1,112 @@
+{
+  "bounded": "python3 -B replay.py",
+  "date": "2026-11-29",
+  "designs": {
+    "CURVATURE_DESIGN.md": "43557694945adce76c0bbbf849eee736fbd0476f022370e45db5a06e80ad2437",
+    "DESIGN.md": "a13a4f65ba64ca90814da83421498767684af2329a072bcdde1bcd94043062ef",
+    "RING_DESIGN.md": "418fc5c515bc5a5ce5cb87f098d8aa164390bd7db895be73662d1146708fae1f"
+  },
+  "environment": {
+    "lean": "4.29.1",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.6",
+    "scipy": "1.18.1",
+    "system": "Darwin arm64"
+  },
+  "evidence": {
+    "every_ACV_formula_has_endpoint_error_at_least": [
+      0.00015708349138421338,
+      0.00018972639948700018
+    ],
+    "individually_decoded_native_full_words": 18432,
+    "ordinary_C_derivatives": [
+      4.522777747824095,
+      48.3825379587505
+    ],
+    "positive_equal_area_full": {
+      "forecast": -0.000135506519564071,
+      "observed": -0.00013553110588127026
+    },
+    "positive_split_rim_full": {
+      "forecast": -0.00018975483372293331,
+      "observed": -0.00018976713345253415
+    },
+    "reporter_failure_upper": 5.068016176386843e-35,
+    "three_invariant_fiber_determinant": -0.004328534941883551
+  },
+  "forecast_hashes": {
+    "curvature_forecast.json": "e01c155d66d3d3e7dc6c2d574dae0f8e86313a9bd2ad3f157b5daf73cc43618f",
+    "forecast.json": "62735e9944fe75f356be4ebfb9f075315c586a9b3e4e38b7c4b649157768d22b",
+    "ring_forecast.json": "7565368c361966cbf3bf0fedc564187c0c2d9156f10112876a9727d6e6a3d4a6"
+  },
+  "full": "../../../../../../../.venv/bin/python -B replay.py --full",
+  "law": "Mamenas\u2013Visser Q=0",
+  "measured_seconds": {
+    "bounded": 2.03,
+    "full": 67.21
+  },
+  "package_sha256": {
+    "CURVATURE_DESIGN.md": "43557694945adce76c0bbbf849eee736fbd0476f022370e45db5a06e80ad2437",
+    "DESIGN.md": "a13a4f65ba64ca90814da83421498767684af2329a072bcdde1bcd94043062ef",
+    "EqualArea.lean": "d2413e4b94e70f5013fbdea803b7d9ed69200c4e3cf73382b0581b1b14f791dc",
+    "METHOD.md": "4d6668b6dcad1566eab2ab411885fb638335efb9069fa1ee86cf1dd8e19c63d8",
+    "README.md": "b2ea416efde388dca16ab8e6c7ee73d1d0e73a76eaadaffdbe453ed600c4031a",
+    "RING_DESIGN.md": "418fc5c515bc5a5ce5cb87f098d8aa164390bd7db895be73662d1146708fae1f",
+    "acquire.py": "493708a6f97a5f546002a9d22323284c91fffdf9f8491f04dabecc956d5705ba",
+    "check_curvature.py": "b869eab5b6ec8532694580c4962019b6e3a33a3d1f25b906bb6fa832eb06abf6",
+    "check_lean.py": "95a1c81b69875b4686a89ebbf67bdbcd6aa1fcd93cf222d867bf59a7b2042fe9",
+    "check_ring.py": "303cb96efda65a0c77d893c31fdf8571336cd137ed14660065532dea47a8d1d9",
+    "checks.py": "e4936e02f430e324858ed80932f9823f93393b8dc32be5e028865d558383ca6b",
+    "curvature.py": "66f1e6f7393b46f425426a0986af582d220ec820c89ef06dda9c82eded318edc",
+    "curvature_control.py": "9e37ee4251ca7590e0d40c739331cc96ce74c1a3f2326566075c98a64ef7846b",
+    "curvature_forecast.json": "e01c155d66d3d3e7dc6c2d574dae0f8e86313a9bd2ad3f157b5daf73cc43618f",
+    "curvature_held.json.gz": "8e2cddac13c1788e3e33116e08bca423196095fb941f9053f0965dcf6d87c2db",
+    "dihedral.py": "528ea943b7dc980d9cf8c1d2a2133e1dc6e8954065d245f036b0efd03ad8a4ce",
+    "forecast.json": "62735e9944fe75f356be4ebfb9f075315c586a9b3e4e38b7c4b649157768d22b",
+    "held.json.gz": "d6a50f08334dcd2dd7e2c34a47e2750b24746e130ca8ce02e5429d90de88d4dc",
+    "native.py": "ddea027319bf26b9736415581389bebb4d977dafaac9b71959eff5ae22699e5e",
+    "ordinary.json.gz": "c5554b708ab090a5cc3ec4bfc941791a76e09dca5f598b499a0677082fdb9335",
+    "predict.py": "116ae0c0c384d926a1b70a327bf8b8a4e995dca48f7ab10b3647b67007b63624",
+    "replay.py": "eea4b25540d1b5af740a61d9441914259911fd3f12918ddb750b92fc0c7108b4",
+    "ring_control.py": "f2dba447ab7ca93d09b7f10a8758fdec2e3e6d3de2bf52cfff364827b0cc49f2",
+    "ring_forecast.json": "7565368c361966cbf3bf0fedc564187c0c2d9156f10112876a9727d6e6a3d4a6",
+    "ring_held.json.gz": "a682e1aaffa7bc559f9541581c699435e3c501af8a1b3c431b657de55e03b272",
+    "ring_mesh.py": "6f0297ab058fb87a2684e5877f39225fdf11353142eddc2a7972a06d39e7facb",
+    "shape.py": "79c62d8b05b15131cfa746fddad55d1bef37ede62a013944a5c733736f638fe5"
+  },
+  "primary_rer_sha256": {
+    "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean": "c71bdea545e559ab627aa04c92dca9f0053ffb685f9597531c6ff1d8d8e14396",
+    "Lean/lean-toolchain": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/transmission.py": "c994f71468b4f8ddf77673b6b6f7095f7f09f0dcd9384ca338b32698636af6e9",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/boundary_transmission/weighted.py": "0a5cb028c0a7c96b71f0c3cac7c65acfbf0fedf75554db2df9a828c99fc861dc",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/count_bounds.py": "a1372565735838cf32da9cb2798c5d617c87375249c008c7502c673fa04427b6",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/interior_balance/relay.py": "c70060f9153908db7f907bd20d038a04f48cfe0b815d992242f817ae8dde0418",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/ProperBall.lean": "823eebf28291d94d5f2a025fd7dda9336ad35e48b0fb620552360a8cda464e85",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/RECEIPT.json": "d6776da3995cf52ed2a3196c88017dce65a23cf47c0de4e34a28270a5c5ff8c1",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/acquire.py": "ee67fd67650b6e1e486e538fd96c289582fb6d89368742880305424379ef1971",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/interval.py": "0ac3763220180b507bc8fa3f89da397323a2c9b4bc2746a09b8ab067cdad046c",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/proper_ball/material.py": "fd1a604069ec61868b1c92f555059fddabe63093bba1abc46da32202108f1c63",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refined_geometry/first_variation.py": "d444d0e3ad539bb729088b08188c41676c4212ec2c3d721a8e79b8e66e48364a",
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refined_geometry/shell.py": "e86362b6ab44712a3202956a1f17477da69199dc7ef497946587439c1e05d92a",
+    "model/candidate_laws/mamenas_visser/openwave/row_26/submission/TASK.md": "b511939f12efc6c16c434e67ebc9469066a3c05caddd332fb34067d0a85b6181",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex": "3dfe39d79adcef1674cb49ab8c93a6ba09f3ccdfe67ec86b2a0348dff909e5b0"
+  },
+  "row": "OW-26",
+  "scope": "Original asymmetric cell 2; controlled native observer instruments. No public submission.",
+  "seeds": [
+    261201,
+    261202,
+    261203,
+    261204,
+    261205,
+    261206,
+    261207
+  ],
+  "status": "The local edge-work identity holds on the admitted material. A,V and C are insufficient on the registered split-rim source. Proper geometry, universally normalized transported stress and two-mass attraction remain open.",
+  "transcript_sha256": "f76824d50ab86bb5534f303316438e8cb7fabe5fcff64cc5f16f3cff31c55408"
+}

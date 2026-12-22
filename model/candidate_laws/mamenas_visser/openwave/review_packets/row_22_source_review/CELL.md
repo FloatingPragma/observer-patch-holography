@@ -1,0 +1,1 @@
+A moving charge writes measured parity into material links. With two fixed charges, the minimum stored work rises by one odd-link unit per graph hop. Closed charge loops preserve this result. A supplied second pair can screen the measured link work. The physical colour assignment and work in GeV/fm remain open.

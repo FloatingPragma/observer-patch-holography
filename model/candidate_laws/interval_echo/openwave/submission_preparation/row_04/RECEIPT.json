@@ -1,0 +1,195 @@
+{
+  "classification": "local rehearsal of historical reproduction on actual OpenWave checkout",
+  "prior_outcomes_known": true,
+  "upstream_registration": null,
+  "upstream_execution_receipt": null,
+  "official_score_changed": false,
+  "OpenWave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+  "RER_source": "d1108910a827557d95858d0decd79e579af49b34",
+  "public_source_files_checked": 46,
+  "PREREG_sha256": "f60d98b13f3235175c03284732add957be9682258de60a469c30e13d95f0b9fa",
+  "local_task_commit": "47b42bb76710d348a90cfc40c08d3197e7cd28eb",
+  "local_task_tree": "ce371ac7f1018bbb6c9aa4eaf102b6dcc0e2dd3e",
+  "local_reproduction_tree": "63274910bf2f83421157be498ff17779d0d6bb0d",
+  "local_task_commit_precedes_local_stage_and_run": true,
+  "local_registration_diff_paths": [
+    "openwave/xperiments/m10_oph/research/data/m10_5_public_source.sha256",
+    "openwave/xperiments/m10_oph/research/m10_roadmap.md",
+    "openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md"
+  ],
+  "local_reproduction_diff_paths": [
+    "openwave/xperiments/m10_oph/research/data/m10_5_author_preflight.json",
+    "openwave/xperiments/m10_oph/research/data/m10_5_reference_control.json",
+    "openwave/xperiments/m10_oph/research/findings/m10_5_method_note.md",
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md",
+    "openwave/xperiments/m10_oph/research/scripts/m10_5_reference_control.py",
+    "openwave/xperiments/m10_oph/research/scripts/m10_5_spectroscopy.py"
+  ],
+  "inputs_and_drafts_sha256": {
+    "01-row-04-registration.patch": "a6ba7c20c7a3c65bd36c3274eadc095d2b7df5445ce64be4793eb1de52c6714f",
+    "02-row-04-reproduction.patch": "8b52580f72d7dc76556940c0c690dac6a42919d6bdff7ef9479bdeac79baeaeb",
+    "DESIGN.md": "7aa229e540756bdb9fe3e0de4c35f706069b5255d2179bb4e8547523810ff657",
+    "CLAUSES.md": "fb29b05dff5eaecc9a88ecd473b838b63c05a679b3fd0f9de11e662588929e38",
+    "CONTROLS.md": "c81d0a3979cfa45573540f2ad8ad39715899aaa18bd9178aacf0fecc83cd784f",
+    "CELL.md": "4727127c1cc0ac70ab1265ea46ab2a10cbadc21b494bc3e64c175313b9c45843",
+    "METHOD_NOTE.md": "86959a5e4baf858e44ed87f5e17861f431bdbaa1f132fc55e32d3f6c4d2eea55",
+    "PUBLIC_REPLAY.json": "c4bd92e9970baa2babb83a62e0f1682a991cafb2ed51dabc96b3288b064ad66f",
+    "PUBLIC_SOURCE.sha256": "3dd44bc27ea01abeff26e18b00cea7e9e4eca3f0e6d3c86a80f5610feae23cc8",
+    "TASK_DRAFT.md": "4c3d8164b81c39fa7c208c040cdaaaf9df67f94522d07bfa0be753a8e9f47c87",
+    "headline.py": "7b5fd4e9ec1db00a984b4a6f826dbe27aec45ae35beaf21d09ae0afca91ae0a8",
+    "rehearse.py": "004db98115a920e68ec54397a93b4b61219b2c040faaa7be2d44dc4f48b10d78",
+    "audit_window.py": "16bbd2dbd761a1656072da3ff08da7b7f6b8c2a9f2dbd706b478ffb004467c5b",
+    "replay.py": "1f2c80b0d5d913b5d039a0b7cb55045c821e72d54f0003a169a8e20811b009e1"
+  },
+  "platform_manifest_sha256": "3dd44bc27ea01abeff26e18b00cea7e9e4eca3f0e6d3c86a80f5610feae23cc8",
+  "environment": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "system": "Darwin arm64",
+    "numeric_threads": 1
+  },
+  "identical_repeat_headline_stdout_sha256": "ac18df502f16965c4333fdbd64512d15ab38b068668ec63c978e0fcab8cbe779",
+  "commands": {
+    "staged_headline": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "openwave/xperiments/m10_oph/research/scripts/m10_5_spectroscopy.py",
+        "/private/tmp/oph-row4-rehearsal.zh19rrdM/rer"
+      ],
+      "exit_code": 0,
+      "seconds": 0.513,
+      "stdout": "{\n  \"source_columns\": [\n    14,\n    15\n  ],\n  \"resolved_releases\": 32,\n  \"unresolved_strengths\": [\n    0\n  ],\n  \"commissioning_exhaustion\": 7.964339699111335e-27,\n  \"minimum_calculated_signed_weight\": 0.999999500949,\n  \"minimum_calculated_click_probability\": 0.124999937619,\n  \"minimum_signed_weight_after_allowance\": 0.999999498949,\n  \"maximum_observed_swap_weight\": 0.410438892525,\n  \"largest_signed_weight_drift_below\": 2e-10,\n  \"commuting_control_maximum_two_port_probability\": 0.366307750126\n}",
+      "stderr": "",
+      "stdout_sha256": "ac18df502f16965c4333fdbd64512d15ab38b068668ec63c978e0fcab8cbe779"
+    },
+    "staged_control": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "openwave/xperiments/m10_oph/research/scripts/m10_5_reference_control.py",
+        "/private/tmp/oph-row4-rehearsal.zh19rrdM/rer",
+        "--headline",
+        "openwave/xperiments/m10_oph/research/scripts/m10_5_spectroscopy.py",
+        "--check",
+        "openwave/xperiments/m10_oph/research/data/m10_5_reference_control.json"
+      ],
+      "exit_code": 0,
+      "seconds": 1.493,
+      "stdout": "{\n  \"0\": {\n    \"signed_weight\": {\n      \"observed_minimum\": 0.999999500949,\n      \"observed_maximum\": 0.999999999999,\n      \"launches_rejecting_0p98\": 0\n    },\n    \"two_tip_occupancy\": {\n      \"observed_minimum\": 0.999999604709,\n      \"observed_maximum\": 1.0,\n      \"launches_rejecting_0p98\": 0\n    }\n  },\n  \"1\": {\n    \"signed_weight\": {\n      \"observed_minimum\": 0.097793118308,\n      \"observed_maximum\": 0.939428874976,\n      \"launches_rejecting_0p98\": 32\n    },\n    \"two_tip_occupancy\": {\n      \"observed_minimum\": 0.275400025654,\n      \"observed_maximum\": 0.998123226244,\n      \"launches_rejecting_0p98\": 28\n    }\n  },\n  \"7\": {\n    \"signed_weight\": {\n      \"observed_minimum\": 0.089687218151,\n      \"observed_maximum\": 0.820877712991,\n      \"launches_rejecting_0p98\": 32\n    },\n    \"two_tip_occupancy\": {\n      \"observed_minimum\": 0.248499766145,\n      \"observed_maximum\": 0.945295278644,\n      \"launches_rejecting_0p98\": 32\n    }\n  },\n  \"37\": {\n    \"signed_weight\": {\n      \"observed_minimum\": 0.021882839306,\n      \"observed_maximum\": 0.514993370987,\n      \"launches_rejecting_0p98\": 32\n    },\n    \"two_tip_occupancy\": {\n      \"observed_minimum\": 0.414087435669,\n      \"observed_maximum\": 0.744749531062,\n      \"launches_rejecting_0p98\": 32\n    }\n  },\n  \"150\": {\n    \"signed_weight\": {\n      \"observed_minimum\": 0.023389551273,\n      \"observed_maximum\": 0.56703670427,\n      \"launches_rejecting_0p98\": 32\n    },\n    \"two_tip_occupancy\": {\n      \"observed_minimum\": 0.380882844709,\n      \"observed_maximum\": 0.701845431525,\n      \"launches_rejecting_0p98\": 32\n    }\n  }\n}",
+      "stderr": "",
+      "stdout_sha256": "5f89e4e246b0aa041ee90eea994802e9e2e622c7136329d4149ce7d8244e8bab"
+    },
+    "provenance.menu": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.interval_echo.openwave.row_04_spectral.provenance.menu"
+      ],
+      "exit_code": 0,
+      "seconds": 31.976,
+      "stdout": "[('ascending', 32, 1, 5), ('reversed_cell_labels', 2730, 0, 28), ('descending', 1, 1, 1)]",
+      "stderr": "",
+      "stdout_sha256": "cbf15bc4ec6597f612461d1b9bf6a169ce7f1f93a1e3f3f9455b0364fbc1b052"
+    },
+    "provenance.terminal": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.interval_echo.openwave.row_04_spectral.provenance.terminal"
+      ],
+      "exit_code": 0,
+      "seconds": 1.958,
+      "stdout": "Signed return floor 0.999999498949 on 32 resolved launches",
+      "stderr": "",
+      "stdout_sha256": "55068246cad6952ee6ee294cace8b1cdad436ca58f99dd4b0d87ca2744f66a0b"
+    },
+    "phase_reader": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.interval_echo.openwave.row_04_spectral.phase_reader"
+      ],
+      "exit_code": 0,
+      "seconds": 1.411,
+      "stdout": "Verified both prefix and sign effects on the complete 32-, 70- and 70-word sectors.",
+      "stderr": "",
+      "stdout_sha256": "441162c690b7bc3135ac3a45b8435a699f4a2fc243617594712b718ca546a5ae"
+    },
+    "donor_release": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.interval_echo.openwave.row_04_spectral.donor_release"
+      ],
+      "exit_code": 0,
+      "seconds": 1.648,
+      "stdout": "32 launches, minimum computed free-persistence bound 0.9999995008, 99% sampling lower bound 0.9941931338",
+      "stderr": "",
+      "stdout_sha256": "b891ce141c67596fd6023e05b175a93afffb4d6cfef850b3b98ed05afef9182c"
+    },
+    "independent_late_window": {
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-W",
+        "error",
+        "/Users/muellerberndt/Projects/oph-meta/openwave/row_04/audit_window.py",
+        "/private/tmp/oph-row4-rehearsal.zh19rrdM/rer",
+        "--check",
+        "/Users/muellerberndt/Projects/oph-meta/openwave/row_04/WINDOW.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.552,
+      "stderr": "",
+      "stdout_sha256": "4739f0dec647c7c386ce1f74606a73708cff97f9f43603dd346ae885274409c2"
+    }
+  },
+  "result": {
+    "source_columns": [
+      14,
+      15
+    ],
+    "resolved_releases": 32,
+    "unresolved_strengths": [
+      0
+    ],
+    "commissioning_exhaustion": 7.964339699111335e-27,
+    "minimum_calculated_signed_weight": 0.999999500949,
+    "minimum_calculated_click_probability": 0.124999937619,
+    "minimum_signed_weight_after_allowance": 0.999999498949,
+    "maximum_observed_swap_weight": 0.410438892525,
+    "largest_signed_weight_drift_below": 2e-10,
+    "commuting_control_maximum_two_port_probability": 0.366307750126
+  },
+  "coherent_flight_control_at_37": {
+    "signed_weight": {
+      "observed_minimum": 0.021882839306,
+      "observed_maximum": 0.514993370987,
+      "launches_rejecting_0p98": 32
+    },
+    "two_tip_occupancy": {
+      "observed_minimum": 0.414087435669,
+      "observed_maximum": 0.744749531062,
+      "launches_rejecting_0p98": 32
+    }
+  }
+}

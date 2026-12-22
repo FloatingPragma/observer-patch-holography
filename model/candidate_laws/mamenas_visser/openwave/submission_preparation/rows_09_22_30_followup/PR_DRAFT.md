@@ -1,0 +1,7 @@
+# Draft · Measured premises on three proposed M10 research tasks
+
+M10.6 through M10.8 are local proposed backlog entries following the proposed Mamenas–Visser pin change. This amendment attaches historical findings and a small runnable comparison to them. The public M10 scoring record still uses Interval Echo. The amendment requests no cell award. [Public criterion table](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+The native decay gives a charge-neutral excitation with a measured cyclic recoil. A calorimeter on the same excitation reads one internal rung, and transferring the independent pulse scale to that internal energy is kinematically inconsistent. On the static colour source, insertions that a coherent receiver resolves leave all closed sharp-pair records invariant. On the pre-existing formation schedule the measured ordinary material return is flat in winding, while the complete sharp-stock return relaxes. A separate original-start calculation follows an emitted polarization notice through native bookings.
+
+These findings narrow the three registered questions to same-product inertial mass, positive relaxed colour tension and an independent propagating matter band. All simulated draws are distinguished from exact finite outcome probabilities. The authors would bring any new credit claim with a source, controls and numeric premise tests registered before execution. The prerequisite nomination and earlier backlog text remain part of this local proposal.

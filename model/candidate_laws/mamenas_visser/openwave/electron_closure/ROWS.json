@@ -1,0 +1,121 @@
+{
+  "studies": {
+    "row_01/charge_closure": {
+      "commands": [
+        [
+          "row_01.charge_closure.measure"
+        ],
+        [
+          "row_01.charge_closure.continuation"
+        ]
+      ],
+      "replays": [
+        "headline.py",
+        "retention_headline.py"
+      ]
+    },
+    "row_02/rest_clock_closure": {
+      "commands": [
+        [
+          "row_02.rest_clock_closure"
+        ],
+        [
+          "row_02.rest_clock_closure.bare"
+        ],
+        [
+          "row_02.rest_clock_closure.verify"
+        ]
+      ],
+      "replays": [
+        "headline.py",
+        "bare_headline.py"
+      ]
+    },
+    "row_04/number_closure": {
+      "commands": [
+        [
+          "row_04.number_closure.measure"
+        ]
+      ]
+    },
+    "row_06/field_readout_closure": {
+      "commands": [
+        [
+          "row_06.field_readout_closure.measure"
+        ]
+      ]
+    }
+  },
+  "rows": {
+    "OW-01": {
+      "grade": "partial",
+      "study": "row_01/charge_closure",
+      "cell": "Both stations read coarse winding +1, 0, +1 at native visits 35–37 on both archived words. The resolved spin-one texture at release has winding +2. On continued mature sources the old +1 disappears within three further bookings. Integer surface readout is established; native conservation and the exclusion of two independently enclosed half-charged daughters remain open.",
+      "measured": "The two independent readers use signed cyclic comparisons and Cartesian polarization measurements. They resolve a missed phase wrap in both old releases. Both the earlier coarse integer and the degree of the geodesically reconstructed polarization field change under native repair. On both continued mature sources the coarse value is zero at booking three and returns to +1 at five. At booking twenty both reconstructed polarization degrees are zero. The result concerns conservation through the history.",
+      "control": "Three shared-midpoint refinements resolve the spin-one line. Native histories, a commutator omission, nearly dark panels, independent reader banks, a continuation and a cut/rejoin control distinguish aliasing, refusal and loss of the observable. An open regional cap can carry half the whole-sphere degree. It alone does not establish two separately closed daughters.",
+      "remaining": "OW-01 still needs an integer topological charge conserved on its stated admissible domain that forbids a split into two independently enclosed half units. The old coarse integer fails its native continuation. Mapping a surviving class to electric charge would also require a compatible electric measurement on that source.",
+      "choice": "The packet supplies the circular texture and the interpolation. Detector resolution and the previously chosen 90-booking stop both decide the apparent +1. The continuation tests the latter choice.",
+      "equation": "c_1=2\\,\\deg(\\mathbf n),\\qquad q_{\\rm coarse}=(2\\pi)^{-1}\\sum_f\\operatorname{Arg}B_f."
+    },
+    "OW-02": {
+      "grade": "partial",
+      "study": "row_02/rest_clock_closure",
+      "cell": "Four unfiltered returns at four ports of one sphere cell have distinct timing matches. The compensated model gives half a rung at every detuning; simulated gain spans 0.498892–0.501004. With bare turns both laboratories exclude a common lower donor gap on each return under zero controller work. A localized rest source and second one-anchor prediction remain open.",
+      "measured": "Both laboratories read comparison signs and terminal material energy bins on the same original starts. Removing frame compensation changes the receiver response. For each of the four sources the complete bare dataset makes the zero-controller-work inequalities on a single lower donor gap inconsistent.",
+      "control": "The coherent balanced exchange control changes its received energy by one rung under a matched phase reversal, despite matching the single-contact populations. The bare-service arms include both seam orientations, donor populations, calibrated upper gaps and receiver readings. The earlier ensemble experiment independently measured drive work over 192 material budgets.",
+      "remaining": "OW-02 permits one 511 keV anchor. Establish a law-selected localized rest excitation and its physical rest-energy observable, then use that one scale to predict a second measured quantity. An arbitrary free-source energy offset survives these transition tests. The zero-controller-work attachment fails on both terminal meters.",
+      "choice": "The donor energy dial, optical reference, charge tag and receiver coupling are explicit. Setting the electron rest energy or setting it equal to its own measured optical frequency would decide the requested prediction.",
+      "equation": "\\ell\\,\\Delta P_{\\rm donor,above}+h\\,\\Delta P_{\\rm donor,upper}+\\nu\\,\\langle n_{\\rm receiver}\\rangle=0\\quad(W_{\\rm controller}=0)."
+    },
+    "OW-03": {
+      "grade": "partial",
+      "study": "row_02/rest_clock_closure",
+      "cell": "On four unfiltered sphere returns under a posted timing word, both stations identify the matching transition frequencies. Compensated receiver gain stays at half a rung in the model on and off resonance. Integer-booking aliases and the independent free-source energy offset remain. The internal frequency can be read; the same-source Compton equality remains open.",
+      "measured": "Both stations resolve the same four matching optical standards from the sign histories of two contacts on the earlier unfiltered sphere returns under their posted 84-appointment timing word. The compensated two-contact calorimeter gives half a rung on and off resonance. This supplies a second way to read a transition frequency on the actual clock-bearing material.",
+      "control": "A coherent balanced exchange allows phase-sensitive energy absorption on matched inputs. Returning the bare native turns exposes an additional active energy contribution. The older clockless tracial return still gives the same mean rung on the previous energy dial. Whole-booking alias generators still yield identical sampled phase histories.",
+      "remaining": "For OW-03 establish an autonomously selected, frequency-rigid oscillation of the same rest excitation, a rest-energy observable independent of its timing frequency, and an intermediate exposure or finite theorem resolving whole-booking aliases to test the Compton relation.",
+      "choice": "The receiver reference and timing protocol select a measurable transition. Assigning its measured frequency times ℏ to the free source's rest energy would supply the missing equality.",
+      "equation": "C_{12}(\\tau)\\ \\text{resolves a transition},\\qquad \\langle n_{\\rm receiver}\\rangle_{\\rm compensated}=1/2,\\qquad \\omega_{\\rm rest}=m c^2/\\hbar."
+    },
+    "OW-04": {
+      "grade": "demonstrated",
+      "study": "row_04/number_closure",
+      "cell": "Two tracial input counts certify persistence of one optical mark anywhere under the registered service. Native leakage is zero. Reversible, blank-preserving controls respecting cell rotations and endpoint interchange give active one-to-two probabilities of 5/18 for one common gate and 9/18 for a seam-dependent family. Independent historical grounds for mixed-pair behavior remain open.",
+      "measured": "The two registered challenge outputs have zero probability of changing their input number. The trace identity forces each forbidden Kraus block to vanish, even beside an arbitrary spectator. The archived two-reader orbital instrument then certifies one mark after free evolution on its release domain, including transported marks.",
+      "control": "A quarter-exchange preserves the number and moves the address. Two reversible conversions respect proper cell rotations, endpoint interchange and the entire blank subspace. The common gate gives 5/18 one-to-two probability. A seam-dependent covariant family gives 9/18, the largest permitted by the target rank. A separate coherent error shows that unobserved leakage over t bookings can grow as t². Count budgets are prospective forecasts.",
+      "remaining": "Local stability on the specified finite sources is demonstrated. Historical full filing still needs independent grounds for how the one-port formula constrains mixed-pair outputs. The first located pair specification contains the stability pilot. The owner has no dated pre-pilot notebook. A separate prospective public test remains available.",
+      "choice": "At fixed public settings, either preservation of the addressed sector marginals on every pair input or just the two measured number tests suffices. The product method is a stronger supplied choice. Symmetry and blank calibration alone permit the measured 5/18 alternative.",
+      "equation": "d_np_n=\\sum_j\\lVert (I-\\Pi_n)K_j\\Pi_n\\rVert_{\\rm HS}^2,\\qquad n=0,1."
+    },
+    "OW-05": {
+      "grade": "open",
+      "study": "row_06/field_readout_closure",
+      "cell": "On the charged donor a one-contact exterior receiver distinguishes opposite relative polarizations on accepted preparations with total variation 0.408248. One sharp native comparison erases the distinction even when its sign is kept. A weaker control retains 80%. The stationary dipole field, its Larmor response and an independently weighed magnetic moment on that donor remain open.",
+      "measured": "The calibrated donor is a two-port vector bond. Reversing its prepared relative polarization changes an exterior one-contact receiver. After one sharp retained comparison the two complete signed outputs coincide. Every subsequent instrument then has the same record probabilities for these two inputs.",
+      "control": "Removing the sharp comparison restores the receiver response. A weaker comparator with strength 0.6 retains 80% of its original distinguishability. A matched open-frame rotation leaves it intact. Earlier stationarity experiments distinguish moving or transferred polarization from a field at rest.",
+      "remaining": "Read a stationary source producing a persistent external dipole, its response to a rotated field and the gyromagnetic ratio on that same material. The prepared relative pickup establishes finite signal transmission on one bonded donor.",
+      "choice": "The donor preparation, two distinct local torques, filter and exterior receiver specify this pickup. A scale and an independently identified circulating stationary current are still needed to infer a magnetic moment.",
+      "equation": "D_{\\rm out}=\\tfrac12\\sum_y|p_L(y)-p_R(y)|,\\qquad D_{\\rm open}=0.408248,\\quad D_{\\rm sharp}=0."
+    },
+    "OW-06": {
+      "grade": "open",
+      "study": "row_06/field_readout_closure",
+      "cell": "Two vector ports of a charged donor support two measurable spin-½ factors in their selected total-spin 0⊕1 sector. Opposite relative polarizations give distinct endpoint records before service. A shared sharp comparison erases the distinction. Physical rotations act on both factors. Attaching one protected half-unit to the freely measured electron field remains open.",
+      "measured": "Projecting two calibrated endpoint torques into the low-total-spin channel gives two commuting angular momentum algebras with individual Casimir 3/4. Their sum is the physical rotation generator. An addressed path and endpoint dials distinguish the two factor preparations without a microscopic spinor ancilla. A replica comparison can resolve some changes of singlet–triplet phase. The zero distinction concerns the two exchanged relative-polarization preparations.",
+      "control": "The open endpoint dial separates the prepared alternatives at total variation 0.816495. The complete sign-resolved comparison sends both preparations to identical branches, a weaker comparator transmits 80% of the separation, and unfiltered and collinear torque controls give different path signals.",
+      "remaining": "Show that observers can isolate a protected field-carried half-unit on the law-selected free charged excitation, with a calibrated angular-momentum readout. The whole tested two-port rotation is an integer representation; each selected factor has a distinct laboratory addressing operation.",
+      "choice": "Selection of total spin 0⊕1 and repeated torques on a chosen factor enable the synthesized measurement. The native comparison does not preserve the signed distinction needed to follow that factor freely.",
+      "equation": "\\mathbf T=\\mathbf L+\\mathbf R,\\qquad [L_i,R_j]=0,\\qquad \\mathbf L^2=\\mathbf R^2=3P/4\\quad\\text{in calibrated dimensionless material units}."
+    },
+    "OW-07": {
+      "grade": "open",
+      "study": "row_06/field_readout_closure",
+      "cell": "On a charged bond an addressed full turn gives fringe −0.988027 and a perpendicular half-turn commutator gives −0.987349. Turning the whole spatial frame gives +1 on both paths. The full-core spatial or exchange minus and the dynamical partial-credit half-turn remain open.",
+      "measured": "A path-controlled sequence of calibrated vector torques on one factor gives a near-minus fringe with active-path survival 0.974862. A directly synthesized full turn of one addressed factor gives −0.988027. Acting with the actual proper cell half-turns on both constituents gives a unit positive fringe. The addressed and full spatial paths are operationally distinguishable.",
+      "control": "Use two physical site-permuting rotations, both exchanged endpoint addressings (the same near-minus), collinear torques, an unfiltered commutator and varying finite filter depth. A retained native comparison erases the addressed relative orientations. Prior whole-dimer exchange also returned a positive fringe.",
+      "remaining": "OW-07 requires the physical 2π rotation of the entire excitation or exchange of two cores to give the minus sign. The published partial route also needs a law-selected half turn against a polar control. Neither signature follows for this whole donor from the addressed path.",
+      "choice": "The filter, addressing pulses and phase reference select one of two factors. Omitting that choice on the same donor changes the sign. The experiment preserves the distinction between a spatial transformation and a laboratory intervention.",
+      "equation": "C=U_y^{-1}U_x^{-1}U_yU_x,\\qquad \\Re\\langle C_{\\rm addressed}\\rangle=-0.987349,\\quad \\Re\\langle C_{\\rm spatial}\\rangle=+1."
+    }
+  }
+}

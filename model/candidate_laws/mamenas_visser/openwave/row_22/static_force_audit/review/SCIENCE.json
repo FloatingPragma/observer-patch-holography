@@ -1,0 +1,72 @@
+{
+  "row": "OW-22",
+  "verdict": "PASS on local scoped results; Open / HOLD on the official strong-force criterion",
+  "reviewer": "Independent Codex orbital reviewer",
+  "scope": "Finite model experiments on fixed stationary endpoint cartridges and fresh public comparison stocks.",
+  "checks": {
+    "old_negative_routes": 17,
+    "new_static_return_banks": 720,
+    "exact_ground_rates": [
+      0.10643653292879836,
+      0.05180284245605411,
+      -0.0
+    ],
+    "fixed_ground_rate_ceiling": 0.15487841913626912,
+    "all_source_ceiling": 0.20328574694020365,
+    "added_clock_slope": 0.07444378602718979,
+    "independent_booking": {
+      "1": {
+        "max_singular": 1.0,
+        "shared_asymptotic_exponent": 1.1102230246251565e-16,
+        "minimum_absolute_overlap": 0.000602529163353769,
+        "negative_coefficients": 0
+      },
+      "8": {
+        "max_singular": 0.9995081577396,
+        "shared_asymptotic_exponent": 0.0012099522101630907,
+        "minimum_absolute_overlap": 3.743451602626291e-05,
+        "negative_coefficients": 1
+      },
+      "64": {
+        "max_singular": 0.9999181212219,
+        "shared_asymptotic_exponent": 0.000204907706628101,
+        "minimum_absolute_overlap": 0.0010526786945185748,
+        "negative_coefficients": 0
+      },
+      "mean": {
+        "max_singular": 1.0,
+        "shared_asymptotic_exponent": 0.0,
+        "minimum_absolute_overlap": 1.0,
+        "negative_coefficients": 0
+      }
+    }
+  },
+  "replay": {
+    "original_extraction": 0,
+    "native_static_force": 0,
+    "native_static_force_filled_mutation": 1,
+    "static_force_count_reader": 0,
+    "native_colour_booking": 0,
+    "native_colour_single_axis_mutation": 1,
+    "independent_native_geometry_and_count_bank_checker": 0
+  },
+  "observer_claim": "Both laboratories reject a stationary same-dressing positive spectral representation at 17 of 21 old contour stops. All 720 fresh static-return banks agree with the reconstructed positive three-multiplet operator. Tracial one-end calibrations agree when remote coincidences and ground decays differ. The added route-slot clock has an independently predictable slope. Complete finite tracial banks give a common route exponent for the absolute real-time return, with one negative leading coefficient at eight pilots. The supplied endpoint clock produces no calibrated equilibrium string tension.",
+  "limits": [
+    "The two-end positive transfer assumes fresh independent visits, fixed tracial comparison stocks, simultaneous inverse-closed orientation choices and a supplied common path router. Conditioning a self stock on an arbitrary nontracial payload or using a persistent medium changes the transfer.",
+    "The old moment test uses a fixed initial and final dressing at three consecutive holdings. Other clocks and dressings are outside that rejection.",
+    "The renewed finite-bank colour experiment uses the ordinary native rotations with the actual posted three-bank setting. Nonparallel axes remove the plateau for every finite bank size at least two. A negative slow coefficient requires fitting the absolute contrast where an attenuation rate is quoted.",
+    "Neither stationary run measures energy-bearing Gauss links or a conversion of static work per separation into GeV/fm."
+  ],
+  "sources_sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/README.md": "7046c22ea6531cc1c9e040004db570442570a025ad0977d93685596fa16605b2",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/PROOF.md": "fa50570292172d498b47efd61a275537611438510bb40674183f823b88e76d4e",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/ORIGINAL.json": "a27290c42d6f937782037729e12de0d5d3ffd3163c67a46861ccb9f6c75d34f2",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/RECORDS.json": "cf71192d3067827842c2316c05166d347e5def85883557bc4f80a3f8a8ec4be4",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/measure.py": "f198808fe7c304e83707a6ffc57adba984be33520fd9acf8dad2ffd2f9b15e01",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/headline.py": "22e9b10e2b2a467d978ba06c20c6e8b7febf4d93caae852457ba33b5a07bf364",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/static_force_audit/review/audit_check.py": "220e6669f54ca61b7171cdbbd232df02773646eaeb39166c61e5e4ac0704f968",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW22.json": "e626be3afed7ddd7aacc153410b97442ee045a7a2ce2ea5b15cbdee0c9a007b1",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/colour.py": "5dbaf8d1596b36950d244c1b1f350d7b680bde4fe6c814f85bba01b65da77a7e",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/banks.py": "820ec18fcbbded73d6ccacf129676817666eab9221cc4569824713923f2f8724"
+  }
+}

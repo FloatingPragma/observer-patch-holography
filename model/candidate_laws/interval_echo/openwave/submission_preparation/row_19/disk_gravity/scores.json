@@ -1,0 +1,507 @@
+{
+ "calibration": {
+  "m0": 45370347.60056884,
+  "rho": 35830597.29508888,
+  "weighted_squared_speed_score": 1418.1712124638143
+ },
+ "original": {
+  "m0": 14214177.953221302,
+  "rho": 16051069.41158415
+ },
+ "cases": {
+  "fresh": {
+   "held": {
+    "multipole": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.645826
+    },
+    "columns": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.653436
+    },
+    "monopole": {
+     "within": 88,
+     "below": 169,
+     "above": 75,
+     "no_circular_solution": 0,
+     "rms_kms": 37.075257
+    },
+    "coarse": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.639557
+    }
+   },
+   "per_galaxy": {
+    "DDO154": {
+     "within": 0,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 14.530338
+    },
+    "IC2574": {
+     "within": 4,
+     "below": 0,
+     "above": 18,
+     "no_circular_solution": 0,
+     "rms_kms": 15.533915
+    },
+    "NGC7793": {
+     "within": 6,
+     "below": 20,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.537189
+    },
+    "NGC2403": {
+     "within": 0,
+     "below": 72,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 23.282588
+    },
+    "NGC3198": {
+     "within": 3,
+     "below": 32,
+     "above": 2,
+     "no_circular_solution": 0,
+     "rms_kms": 19.95911
+    },
+    "NGC6946": {
+     "within": 36,
+     "below": 7,
+     "above": 11,
+     "no_circular_solution": 0,
+     "rms_kms": 10.733752
+    },
+    "NGC3521": {
+     "within": 23,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.611427
+    },
+    "NGC2841": {
+     "within": 0,
+     "below": 50,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 86.80918
+    },
+    "NGC5055": {
+     "within": 5,
+     "below": 5,
+     "above": 17,
+     "no_circular_solution": 0,
+     "rms_kms": 15.69762
+    },
+    "NGC7331": {
+     "within": 13,
+     "below": 0,
+     "above": 23,
+     "no_circular_solution": 0,
+     "rms_kms": 20.846015
+    }
+   },
+   "maximum_speed_difference_kms": {
+    "columns": 0.124376,
+    "coarse": 0.240166
+   }
+  },
+  "measured": {
+   "held": {
+    "multipole": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.646662
+    },
+    "columns": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.654233
+    },
+    "monopole": {
+     "within": 88,
+     "below": 169,
+     "above": 75,
+     "no_circular_solution": 0,
+     "rms_kms": 37.082987
+    },
+    "coarse": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.639929
+    }
+   },
+   "per_galaxy": {
+    "DDO154": {
+     "within": 0,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 14.680656
+    },
+    "IC2574": {
+     "within": 4,
+     "below": 0,
+     "above": 18,
+     "no_circular_solution": 0,
+     "rms_kms": 15.384841
+    },
+    "NGC7793": {
+     "within": 6,
+     "below": 20,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.512868
+    },
+    "NGC2403": {
+     "within": 0,
+     "below": 72,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 23.31807
+    },
+    "NGC3198": {
+     "within": 3,
+     "below": 32,
+     "above": 2,
+     "no_circular_solution": 0,
+     "rms_kms": 19.968154
+    },
+    "NGC6946": {
+     "within": 36,
+     "below": 7,
+     "above": 11,
+     "no_circular_solution": 0,
+     "rms_kms": 10.718218
+    },
+    "NGC3521": {
+     "within": 23,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.615923
+    },
+    "NGC2841": {
+     "within": 0,
+     "below": 50,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 86.81788
+    },
+    "NGC5055": {
+     "within": 5,
+     "below": 5,
+     "above": 17,
+     "no_circular_solution": 0,
+     "rms_kms": 15.656661
+    },
+    "NGC7331": {
+     "within": 13,
+     "below": 0,
+     "above": 23,
+     "no_circular_solution": 0,
+     "rms_kms": 20.811915
+    }
+   },
+   "maximum_speed_difference_kms": {
+    "columns": 0.124251,
+    "coarse": 0.254803
+   }
+  },
+  "permanent": {
+   "held": {
+    "multipole": {
+     "within": 88,
+     "below": 175,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.655811
+    },
+    "columns": {
+     "within": 88,
+     "below": 175,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.663352
+    },
+    "monopole": {
+     "within": 88,
+     "below": 169,
+     "above": 75,
+     "no_circular_solution": 0,
+     "rms_kms": 37.097047
+    },
+    "coarse": {
+     "within": 87,
+     "below": 176,
+     "above": 69,
+     "no_circular_solution": 0,
+     "rms_kms": 37.648984
+    }
+   },
+   "per_galaxy": {
+    "DDO154": {
+     "within": 0,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 15.177102
+    },
+    "IC2574": {
+     "within": 4,
+     "below": 0,
+     "above": 18,
+     "no_circular_solution": 0,
+     "rms_kms": 15.270051
+    },
+    "NGC7793": {
+     "within": 6,
+     "below": 20,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.486273
+    },
+    "NGC2403": {
+     "within": 0,
+     "below": 72,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 23.366128
+    },
+    "NGC3198": {
+     "within": 4,
+     "below": 32,
+     "above": 1,
+     "no_circular_solution": 0,
+     "rms_kms": 19.988201
+    },
+    "NGC6946": {
+     "within": 36,
+     "below": 7,
+     "above": 11,
+     "no_circular_solution": 0,
+     "rms_kms": 10.705483
+    },
+    "NGC3521": {
+     "within": 24,
+     "below": 10,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.620417
+    },
+    "NGC2841": {
+     "within": 0,
+     "below": 50,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 86.827934
+    },
+    "NGC5055": {
+     "within": 5,
+     "below": 5,
+     "above": 17,
+     "no_circular_solution": 0,
+     "rms_kms": 15.616829
+    },
+    "NGC7331": {
+     "within": 13,
+     "below": 0,
+     "above": 23,
+     "no_circular_solution": 0,
+     "rms_kms": 20.786172
+    }
+   },
+   "maximum_speed_difference_kms": {
+    "columns": 0.125105,
+    "coarse": 0.279864
+   }
+  },
+  "one_galaxy_fit": {
+   "held": {
+    "multipole": {
+     "within": 74,
+     "below": 140,
+     "above": 118,
+     "no_circular_solution": 0,
+     "rms_kms": 36.313395
+    },
+    "columns": {
+     "within": 74,
+     "below": 140,
+     "above": 118,
+     "no_circular_solution": 0,
+     "rms_kms": 36.340858
+    },
+    "monopole": {
+     "within": 81,
+     "below": 132,
+     "above": 119,
+     "no_circular_solution": 0,
+     "rms_kms": 34.722916
+    },
+    "coarse": {
+     "within": 74,
+     "below": 140,
+     "above": 118,
+     "no_circular_solution": 0,
+     "rms_kms": 36.308198
+    }
+   },
+   "per_galaxy": {
+    "DDO154": {
+     "within": 0,
+     "below": 11,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 13.614573
+    },
+    "IC2574": {
+     "within": 0,
+     "below": 0,
+     "above": 22,
+     "no_circular_solution": 0,
+     "rms_kms": 23.337555
+    },
+    "NGC7793": {
+     "within": 15,
+     "below": 9,
+     "above": 2,
+     "no_circular_solution": 0,
+     "rms_kms": 11.540018
+    },
+    "NGC2403": {
+     "within": 5,
+     "below": 67,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 17.183538
+    },
+    "NGC3198": {
+     "within": 8,
+     "below": 22,
+     "above": 7,
+     "no_circular_solution": 0,
+     "rms_kms": 14.835911
+    },
+    "NGC6946": {
+     "within": 15,
+     "below": 0,
+     "above": 39,
+     "no_circular_solution": 0,
+     "rms_kms": 24.60007
+    },
+    "NGC3521": {
+     "within": 31,
+     "below": 3,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 11.257883
+    },
+    "NGC2841": {
+     "within": 0,
+     "below": 50,
+     "above": 0,
+     "no_circular_solution": 0,
+     "rms_kms": 75.613781
+    },
+    "NGC5055": {
+     "within": 5,
+     "below": 0,
+     "above": 22,
+     "no_circular_solution": 0,
+     "rms_kms": 29.665986
+    },
+    "NGC7331": {
+     "within": 3,
+     "below": 0,
+     "above": 33,
+     "no_circular_solution": 0,
+     "rms_kms": 38.162909
+    }
+   },
+   "maximum_speed_difference_kms": {
+    "columns": 0.409089,
+    "coarse": 0.333648
+   }
+  }
+ },
+ "excludes_every_inward_addition_at_fixed_ordinary_force": {
+  "NGC6946": [
+   {
+    "radius_kpc": 0.19,
+    "ordinary_kms": 195.84783846139325,
+    "upper_kms": 169.0,
+    "maximum_extra_squared_speed_in_milli": -9795375
+   }
+  ],
+  "NGC5055": [
+   {
+    "radius_kpc": 2.87,
+    "ordinary_kms": 198.58496770903884,
+    "upper_kms": 196.76,
+    "maximum_extra_squared_speed_in_milli": -721491
+   },
+   {
+    "radius_kpc": 4.3,
+    "ordinary_kms": 192.52814937042325,
+    "upper_kms": 191.94,
+    "maximum_extra_squared_speed_in_milli": -226124
+   }
+  ],
+  "NGC7331": [
+   {
+    "radius_kpc": 3.21,
+    "ordinary_kms": 264.4347516496272,
+    "upper_kms": 263.0,
+    "maximum_extra_squared_speed_in_milli": -756737
+   },
+   {
+    "radius_kpc": 3.74,
+    "ordinary_kms": 275.6652313586173,
+    "upper_kms": 265.0,
+    "maximum_extra_squared_speed_in_milli": -5766319
+   },
+   {
+    "radius_kpc": 4.27,
+    "ordinary_kms": 275.8196327856304,
+    "upper_kms": 260.0,
+    "maximum_extra_squared_speed_in_milli": -8476469
+   },
+   {
+    "radius_kpc": 4.81,
+    "ordinary_kms": 273.4442633700696,
+    "upper_kms": 263.0,
+    "maximum_extra_squared_speed_in_milli": -5602765
+   },
+   {
+    "radius_kpc": 5.35,
+    "ordinary_kms": 274.5129842648613,
+    "upper_kms": 267.0,
+    "maximum_extra_squared_speed_in_milli": -4068378
+   },
+   {
+    "radius_kpc": 5.88,
+    "ordinary_kms": 269.34129562694244,
+    "upper_kms": 267.0,
+    "maximum_extra_squared_speed_in_milli": -1255733
+   }
+  ]
+ }
+}

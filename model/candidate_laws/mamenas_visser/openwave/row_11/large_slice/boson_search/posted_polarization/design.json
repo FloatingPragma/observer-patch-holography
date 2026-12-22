@@ -1,0 +1,11 @@
+{
+  "source_and_bridge_rows": [7961444, 7961449],
+  "receiver_rows": [7961437, 7961450],
+  "ordinary_dates": "Use all 16 held donor interventions and twenty appointments per receiver from photon_routes_held_design.json",
+  "reference": "Prepare a local Bell reference and a degenerate two-dimensional one-rung launch. Prepare both receiver bases and the relay in the ground rung.",
+  "controls": "Retain both parity reports, dephase the polarization at the relay, block the exit, use a ground blank, and copy a source-basis result through a classical booking.",
+  "admission": "The donor and relay report ground and the receiver reports one rung before choosing the paired polarization setting. Record every refused start.",
+  "shots_per_panel": 262144,
+  "station_seeds": [625703, 729137],
+  "simultaneous_error_rate": 0.01
+}

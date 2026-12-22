@@ -1,0 +1,84 @@
+{
+  "seed": 190127034,
+  "baseline_active_probability": 0.388888888889,
+  "prior_source_transfer": 0.0416666666667,
+  "exact_booking_rate_slope": 0.5,
+  "clocks": [
+    {
+      "sector": 0,
+      "outer_phase_step": 1.76087341206,
+      "calibration_samples": 268435456,
+      "quiet_active_calibration_hits": [
+        134215479,
+        266019495
+      ],
+      "held_samples": 536870912,
+      "held_arms": [
+        {
+          "bookings": [
+            339281984,
+            197588928
+          ],
+          "clicks_by_booking": [
+            169646254,
+            195810883
+          ]
+        },
+        {
+          "bookings": [
+            316894899,
+            219976013
+          ],
+          "clicks_by_booking": [
+            158436536,
+            217995541
+          ]
+        }
+      ],
+      "inferred_booking_slope": 0.49960268282,
+      "simultaneous_99": [
+        0.493933422796,
+        0.505279106235
+      ],
+      "sparse_dense_counterfactual_clock_click_difference_on_paired_words": 0
+    },
+    {
+      "sector": 1,
+      "outer_phase_step": 0.672593793522,
+      "calibration_samples": 268435456,
+      "quiet_active_calibration_hits": [
+        134217662,
+        217825758
+      ],
+      "held_samples": 536870912,
+      "held_arms": [
+        {
+          "bookings": [
+            339288843,
+            197582069
+          ],
+          "clicks_by_booking": [
+            169638389,
+            160339454
+          ]
+        },
+        {
+          "bookings": [
+            316884307,
+            219986605
+          ],
+          "clicks_by_booking": [
+            158435997,
+            178518296
+          ]
+        }
+      ],
+      "inferred_booking_slope": 0.500653668755,
+      "simultaneous_99": [
+        0.491718566068,
+        0.509606575965
+      ],
+      "sparse_dense_counterfactual_clock_click_difference_on_paired_words": 0
+    }
+  ]
+}

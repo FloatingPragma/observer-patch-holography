@@ -1,0 +1,262 @@
+{
+  "native_prediction_sha256": "abdeccf2563f47a6ac856b6f3caf1933bd134c2e864385227be8038149e64d35",
+  "setup": {
+    "level": 2,
+    "cell": 53,
+    "peer": 55,
+    "slot": 1,
+    "source_port": 10,
+    "receiver_port": 3,
+    "forward": true,
+    "sector": 1,
+    "source_clock_edge": [
+      0,
+      5
+    ],
+    "receiver_clock_edge": [
+      1,
+      5
+    ],
+    "p_source": 0.20982142703,
+    "p_receiver": 0.5,
+    "two_step": false,
+    "matched": false
+  },
+  "stopped_clock": {
+    "level": 0,
+    "cell": 0,
+    "ports": [
+      0,
+      5
+    ],
+    "offers": 17179869184,
+    "terminal_negative_bookings": 0
+  },
+  "independent_clock_calibration": [
+    {
+      "trials": 17179869184,
+      "negative": 3604676892,
+      "observed": 0.20981981023,
+      "limits": [
+        0.20980660514,
+        0.20983301533
+      ]
+    },
+    {
+      "trials": 17179869184,
+      "negative": 8590017810,
+      "observed": 0.50000484393,
+      "limits": [
+        0.49999163883,
+        0.5
+      ]
+    }
+  ],
+  "forecast_s_from_calibration_99": [
+    1.0024569783,
+    1.0026585005
+  ],
+  "forecast_Q_from_calibration_99": [
+    1.1604499816,
+    1.1604921282
+  ],
+  "tagged_trials_per_endpoint": 134217728,
+  "tagged": [
+    {
+      "matched": false,
+      "spectral_tagged": [
+        {
+          "source_stops": [
+            4,
+            16
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              225267219,
+              28159703
+            ],
+            [
+              901165264,
+              28174080
+            ]
+          ],
+          "slope": 0.41966166471,
+          "limits": [
+            0.4189445903,
+            0.42037873913
+          ]
+        },
+        {
+          "source_stops": [
+            4,
+            16
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              536885834,
+              67105344
+            ],
+            [
+              2147382346,
+              67098459
+            ]
+          ],
+          "slope": 0.99992356387,
+          "limits": [
+            0.99861292557,
+            1.0012342022
+          ]
+        }
+      ],
+      "duration_tagged": [
+        {
+          "source_stops": [
+            8,
+            32
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              450585258,
+              28164641
+            ],
+            [
+              1802370806,
+              28154533
+            ]
+          ],
+          "slope": 0.41964632769,
+          "limits": [
+            0.41914448685,
+            0.42014816854
+          ]
+        },
+        {
+          "source_stops": [
+            8,
+            32
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              1073749408,
+              67108535
+            ],
+            [
+              4294996489,
+              67102313
+            ]
+          ],
+          "slope": 1.0000047768,
+          "limits": [
+            0.99908642806,
+            1.0009231255
+          ]
+        }
+      ],
+      "predicted_s": 1.3829787409,
+      "tagged_s": 1.3826897902,
+      "tagged_Q": 1.0001177695,
+      "tagged_Q_99": [
+        0.99499636656,
+        1.0052649151
+      ]
+    },
+    {
+      "matched": true,
+      "spectral_tagged": [
+        {
+          "source_stops": [
+            4,
+            16
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              536909844,
+              67122111
+            ],
+            [
+              2147542513,
+              67101140
+            ]
+          ],
+          "slope": 0.99999935552,
+          "limits": [
+            0.99868871723,
+            1.0013099938
+          ]
+        },
+        {
+          "source_stops": [
+            4,
+            16
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              536829679,
+              67100802
+            ],
+            [
+              2147507188,
+              67104506
+            ]
+          ],
+          "slope": 1.0000425161,
+          "limits": [
+            0.99873187782,
+            1.0013531544
+          ]
+        }
+      ],
+      "duration_tagged": [
+        {
+          "source_stops": [
+            8,
+            32
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              1073776574,
+              67111854
+            ],
+            [
+              4295030593,
+              67106246
+            ]
+          ],
+          "slope": 1.0000071212,
+          "limits": [
+            0.9990887725,
+            1.0009254699
+          ]
+        },
+        {
+          "source_stops": [
+            8,
+            32
+          ],
+          "summed_clock_and_capture_ticks": [
+            [
+              1073765710,
+              67087037
+            ],
+            [
+              4294911586,
+              67119972
+            ]
+          ],
+          "slope": 0.99998551452,
+          "limits": [
+            0.99906716582,
+            1.0009038632
+          ]
+        }
+      ],
+      "predicted_s": 0.0,
+      "tagged_s": 4.3160620332e-05,
+      "tagged_Q": 0.99993523565,
+      "tagged_Q_99": [
+        0.99548751754,
+        1.0044028254
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "payload_sha256": "e3cf89a1d57aa8a84c4415e466dc551f82b95821c84b981b392899e8283654ba",
+  "report_sha256": {
+    "reviews/charge_field.md": "f75bb34182873680e2d8cadbb72a647289b9380064d386a6481d218cb140ca86",
+    "reviews/charge_field_check.py": "4bb6c4a4ade60f163d55b41995537227f4bca4072486e6be15db864a3b8e6921",
+    "reviews/filing.md": "93d74a75ede4a371e5e46393bf925941d22bc75124f8f434c2066502f95d10f8",
+    "reviews/filing_check.py": "5fec9b49c75b42897af0c19d26fb976e8476261f7b2518d15b8886766283c5e9",
+    "reviews/rest.md": "140a5b1aec432f701466c1f1d225296652ed8b9dcb928b63f6a71e1b830b3f6f",
+    "reviews/rest_check.py": "06b1fca1a0ecd9281d8681467a8e8d3fdba0858b4090781900ab636bc5e982d2",
+    "reviews/singleton.md": "a61fb5d7565797fb225e840f8a732a3bc9b1f8eff1792a631e336a7b7acddef7",
+    "reviews/singleton_check.py": "456d6b5c4838ecd2d7cce4e815f42f420cf6afc8329f625027f59f371bc5f467",
+    "reviews/sphere.md": "1a6d132abf1fba9610505e6d03eeb675ce1173aa2e74b97e3780ae213e3da851",
+    "reviews/sphere.py": "2783b48751c543f8ab3720a782d56c9b6e6e03a86495c81e3685322c5e52b947"
+  },
+  "rows": {
+    "OW-01": {
+      "finding": "The matched orbital herald selects a conserved unit. The sharp marked sphere donors meet the same calibrated charge theorem, and the mixed contact transfers their recorded orbital axis. The effective electromagnetic coupling remains open.",
+      "grade": "partial",
+      "packet_sha256": "639b87358f4da2f2f45620d7287fd9911520edebedd1b6b8c9b244ab5c142b88",
+      "reports": [
+        "reviews/charge_field.md",
+        "reviews/charge_field_check.py",
+        "reviews/sphere.md",
+        "reviews/sphere.py",
+        "reviews/singleton.md",
+        "reviews/singleton_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-02": {
+      "finding": "The paired and optical interferometers recover a controlled reference rate. Joint rephasing of the exposed material and pointer leaves these readings fixed. The finite rest-energy premise and a second prediction on a single scale remain open.",
+      "grade": "partial",
+      "packet_sha256": "4f90920bbde0019b7f120300dd0d79e6c2233fbaad6d0bcc49555e1d4e860b35",
+      "reports": [
+        "reviews/rest.md",
+        "reviews/rest_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-03": {
+      "finding": "The same charged returns preserve their measured orbital timing through a mixed contact, and the two stations distinguish four prepared curves among 600 ports. Their clock is explicitly serviced, and its relation to an independently determined rest energy remains open.",
+      "grade": "partial",
+      "packet_sha256": "bd760ea41ef670bca4b6bfa18afb922021bc485c6f0311d1d3a97058cc8478aa",
+      "reports": [
+        "reviews/rest.md",
+        "reviews/rest_check.py",
+        "reviews/sphere.md",
+        "reviews/sphere.py",
+        "reviews/singleton.md",
+        "reviews/singleton_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-04": {
+      "finding": "The observed one-mark readouts and the number-preservation theorem demonstrate the scoped free stability result. A coherent angular witness can disappear on a one-mark transplant without destroying the mark. A competing symmetric mixed service changes the actual material counts. Historical A6 remains unresolved.",
+      "grade": "demonstrated",
+      "packet_sha256": "998c58e5af55f225f18cce379999e62ca1e28ec03d3927bac671aec86973e034",
+      "reports": [
+        "reviews/sphere.md",
+        "reviews/sphere.py",
+        "reviews/singleton.md",
+        "reviews/singleton_check.py",
+        "reviews/charge_field.md",
+        "reviews/charge_field_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-05": {
+      "finding": "Radial agreement is compatible with the wrong dipole assignment. Independent meridional measurements and a circulation control resolve the uniform material polarization. The stationary exterior electron dipole and its Larmor response remain open.",
+      "grade": "open",
+      "packet_sha256": "aacd46425929dd5a5e7bc3f3cc3995a40924f115f824dd11c7c375fa9a669b20",
+      "reports": [
+        "reviews/charge_field.md",
+        "reviews/charge_field_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-06": {
+      "finding": "The persistent orbital shell is neutral under the demonstrated material meter. True unit-charged returns carry a transported orbital alignment with zero measured signed polarization along the tested axis. The finite integer bins and this alignment do not supply field-carried half-spin.",
+      "grade": "open",
+      "packet_sha256": "152c9f89fdcbc9bfbab5c2f166e712369881c1afeea1887b40ce2ccbe36b934b",
+      "reports": [
+        "reviews/charge_field.md",
+        "reviews/charge_field_check.py",
+        "reviews/singleton.md",
+        "reviews/singleton_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-07": {
+      "finding": "The physical material turn on the tag-1 shell gives +1. Odd bins occur with a supplied half-phase reference. A physical whole-core full-turn or exchange minus, or a dynamically selected partial-credit half-turn, remains open.",
+      "grade": "open",
+      "packet_sha256": "5394c705a551baf97e41935d7b2596f5e20f780964b4c67bf97d536b02a5b1d7",
+      "reports": [
+        "reviews/charge_field.md",
+        "reviews/charge_field_check.py",
+        "reviews/filing.md",
+        "reviews/filing_check.py"
+      ],
+      "verdict": "HOLD"
+    }
+  }
+}

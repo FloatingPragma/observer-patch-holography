@@ -1,0 +1,52 @@
+{
+  "row": "OW-17",
+  "filing_type": "unfiled full-criterion assessment",
+  "candidate": "Mamenas–Visser at Q=0",
+  "candidate_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "official_M10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "reviewer": "Codex independent nuclear reviewer",
+  "date": "2026-11-29, Asia/Bangkok",
+  "scientific_manifest_sha256": "ae52ee40c9967c5ae9cc27203472b8dcd81255d654b93cf310135c17d8884751",
+  "audit_target_sha256": "dcd96ece2f9910b73894477b8eb5929b3979339cb4e83376bcde1833806dbcea",
+  "source_attachment_sha256": "3f063982ce1c7ff29be838862832fc01be961362a5b798d7880bc44477991e71",
+  "draft_sha256": "67b556e132c5742e763c6e44887791385accffd213a9984b50f45ec35d10efb7",
+  "cell_sha256": "dc5b822f26feb7afa7f07f3294f999517f83dcc5fbd88ac9fabee1f78ef3d009",
+  "local_component": "Partial",
+  "scientific_component_review": "PASS on the stated finite domain",
+  "row_verdict": "HOLD",
+  "single_row_package_verdict": "HOLD",
+  "expected_full_credit": false,
+  "physical_blocker": "Binding across identified species, excitation energies and a calibrated halo decay on the same material remain open.",
+  "independent_check": "The independent code sums labelled red/blue sign histories and retains 30 or 60 individual transient position words, including for the four-orbit weak control. Native first-hit and recapture, both full inverses, the raw first-seam colour census and failed AME forecasts agree. The largest discrepancy among the 42 seeded bin frequencies is 0.001679, inside 0.008303. The older verifier isolates the exact largest roots at all six windings. Historical acquisitions replay the 12-port route in one cell and the 24-port route on 20 cells. The native incidence of the 12-port route is separately verified in every one of the 320 cells (3,840 ports).",
+  "producer_imports_by_independent_checker": [],
+  "findings": [
+    {
+      "id": "NUC-01",
+      "issue": "The weak comparison preserves dimer orientation. Raising the averaged two-gap table to a power gave an incorrect control lifetime.",
+      "status": "Verified",
+      "retest": "The revised producer carries four core orbits. Independent full 30- and 60-word transient systems give the second exit 225/2048, recapture 81/4096 and mean 1740/229.",
+      "version": "ae52ee40c9967c5ae9cc27203472b8dcd81255d654b93cf310135c17d8884751"
+    },
+    {
+      "id": "NUC-02",
+      "issue": "Early wording could assign 60/17 to the passive original same-sector stock, or imply continuous monitoring.",
+      "status": "Verified",
+      "retest": "The cell, choices and method identify immediate compensation or different-sector marks, and continued cycle-boundary checks. The independent raw first-visit census reproduces 0.093184613312. The official and local verdicts are explicit.",
+      "version": "ae52ee40c9967c5ae9cc27203472b8dcd81255d654b93cf310135c17d8884751"
+    }
+  ],
+  "open_release_items": [
+    "G1",
+    "G7",
+    "G8",
+    "E2",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "outgoing_upstream_diff": null,
+  "public_packet_commit": null,
+  "owner_release": false
+}

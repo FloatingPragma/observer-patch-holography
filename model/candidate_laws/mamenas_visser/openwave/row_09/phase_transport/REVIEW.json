@@ -1,0 +1,77 @@
+{
+  "schema": "oph.mv.scoped_particle_component_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T16:08:06.710954+07:00",
+  "source_hashes": {
+    "DESIGN.md": "f87eb1713dca6ae2080264a0941850c9ffa13c24679ced5ae7bdd3902a11b70a",
+    "README.md": "1ca093f348c34e25edc0f9c6fb5136858b67905d6b8320f0288672b1fc642870",
+    "__main__.py": "5e09865d39dfdedf070ebeacbb2cceaa8ea5915c37b1e1a0b87f0440628c4e70",
+    "__init__.py": "4973526dce8c3e6ac7226f10b03aa37519af94bb54c5112e2cf6ae90713a2cfd",
+    "results.json": "1f61ad5cc51e58ee4e556676d29b1ff3695c6542cf8ec9a7bb6ea72bc0e053db",
+    "PhaseRecords.lean": "b84ea9125f0ba68ecc4dcb8124eb216f6f4c69df4aa403016601a1369bd1ea06",
+    "test_phase.py": "b78e58775c13ea1c5eebb53c8252a0ef16cff12f8c53ae50e59e06c258e24f53"
+  },
+  "source_digest_line_manifest_sha256": "b09839bad7cc0d6f470a30e4ea2dfe3245d331adf46a0e117ee4fb11ef3f9a33",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "review_markdown_sha256": "dc108fd87b573c45ea294fd4786b1b44c422ce13d228da34c0bc502fbaf97da3",
+  "scoped_component_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "full_row_G6_clearance": false,
+  "submittable": false,
+  "actual_independence": "The reviewer proposed the half-identity/half-reset channel and receiving phase/reference experiment before production. The producer code and receipts were authored by a separate agent. This review independently checks that implementation, raw records and arithmetic, but is not independent of the scientific design origin and supplies no G6 clearance.",
+  "claim_verdicts": [
+    {
+      "claim": "Complete source/reference receiving channel on the calibrated two-mode code",
+      "verdict": "PASS",
+      "evidence": "Exact branch derivation and independent primitive reconstruction establish T(rho)=(rho+ground)/2, including an idle reference. This is not a unitary channel."
+    },
+    {
+      "claim": "Receiving phase and reference entanglement",
+      "verdict": "PASS",
+      "evidence": "X/Y contrast is 1/2; XX,YY,ZZ=(1/2,-1/2,1/2), Bell fidelity5/8. Dephasing and ordinary controls give3/8 and1/4."
+    },
+    {
+      "claim": "Every source sign and detector outcome retained",
+      "verdict": "PASS",
+      "evidence": "AA/AB/receiver/reference banks preserve all original starts. Mixed Bell source AA-minus=1/4; BB-plus makes the clipped setting depend only on AB."
+    },
+    {
+      "claim": "Full light neutral decay-product identification",
+      "verdict": "OPEN",
+      "evidence": "No same-excitation physical electric-current or light-mass implication is established by this experiment."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "PHASE-R1",
+      "finding": "Constant-one Bell formula needed a zero-leakage qualification.",
+      "status": "VERIFIED",
+      "resolution": "Decoder uses measured receiving code probability from ZZ. Pcode+Czz is one[0,2] variable, preserving the stated three-term Hoeffding bound."
+    }
+  ],
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.phase_transport --check",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source",
+      "exit_code": 0,
+      "result": "2 passed in0.71s"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport/PhaseRecords.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "raw_banks": 84,
+    "analytic_moment_max_residual_after_archive_rounding": 0.0,
+    "original_counts_and_normalization_verified": true,
+    "prior_independent_primitive_channel_cases": 24,
+    "prior_independent_primitive_channel_max_residual": 1.6654038648196422e-16
+  },
+  "lean_scope": "PhaseRecords proves product/finite-convex separability ceilings and exact witness arithmetic. The full six-level channel reduction is a hand derivation plus executable finite matrix checks, not a theorem claimed to be formalized in that Lean module.",
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": []
+}

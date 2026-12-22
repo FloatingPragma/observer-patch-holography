@@ -1,0 +1,303 @@
+{
+  "source_sha256": "7071fb00bd3fb50d6308c28d3c1b0126ff5c8adc09ab0afcc03e7fcbec166ea7",
+  "shots_per_setting": 16777216,
+  "panels": {
+    "native_20": {
+      "cells": 20,
+      "home_cells": [
+        0,
+        13
+      ],
+      "signed_storage_frequencies": [
+        -8.001168164417793,
+        23.998573696901524
+      ],
+      "fitted_storage_standard_errors": [
+        0.0008945308625052219,
+        0.004216023589541366
+      ],
+      "inferred_kappa": 7.998702766241865,
+      "compact_exchange_per_copy": 3,
+      "readings": [
+        {
+          "storage_degree": 5,
+          "stock": "vacancy",
+          "predicted": 42.99351383120933,
+          "observed": 43.01673984574385,
+          "calibration_se_envelope": 0.01277638613011647,
+          "observed_fit_se": 0.004917381851102835,
+          "difference": 0.02322601453452222,
+          "error_if_exchange_omitted": 3.023226014534522
+        },
+        {
+          "storage_degree": 5,
+          "stock": "excess",
+          "predicted": 42.99351383120933,
+          "observed": 43.00663453713851,
+          "calibration_se_envelope": 0.01277638613011647,
+          "observed_fit_se": 0.005921491979306596,
+          "difference": 0.013120705929182463,
+          "error_if_exchange_omitted": 3.0131207059291825
+        },
+        {
+          "storage_degree": 5,
+          "stock": "two_vacancies",
+          "predicted": 85.98702766241865,
+          "observed": 85.99823637702531,
+          "calibration_se_envelope": 0.02555277226023294,
+          "observed_fit_se": 0.017573748690318716,
+          "difference": 0.011208714606652848,
+          "error_if_exchange_omitted": 6.011208714606653
+        },
+        {
+          "storage_degree": 5,
+          "stock": "opposite_signs",
+          "predicted": 85.98702766241865,
+          "observed": 86.0290374481023,
+          "calibration_se_envelope": 0.02555277226023294,
+          "observed_fit_se": 0.012876784327123532,
+          "difference": 0.04200978568364633,
+          "error_if_exchange_omitted": 6.042009785683646
+        },
+        {
+          "storage_degree": 6,
+          "stock": "vacancy",
+          "predicted": 34.992345666791536,
+          "observed": 34.994302998291076,
+          "calibration_se_envelope": 0.013670916992621693,
+          "observed_fit_se": 0.004737332628067586,
+          "difference": 0.001957331499539805,
+          "error_if_exchange_omitted": 3.00195733149954
+        },
+        {
+          "storage_degree": 6,
+          "stock": "excess",
+          "predicted": 66.99208752811084,
+          "observed": 66.98767556194213,
+          "calibration_se_envelope": 0.016992409719657837,
+          "observed_fit_se": 0.007053989013022966,
+          "difference": -0.00441196616871764,
+          "error_if_exchange_omitted": 2.9955880338312824
+        },
+        {
+          "storage_degree": 6,
+          "stock": "two_vacancies",
+          "predicted": 69.98469133358307,
+          "observed": 70.00710003401078,
+          "calibration_se_envelope": 0.027341833985243386,
+          "observed_fit_se": 0.011582093087293395,
+          "difference": 0.02240870042770382,
+          "error_if_exchange_omitted": 6.022408700427704
+        },
+        {
+          "storage_degree": 6,
+          "stock": "opposite_signs",
+          "predicted": 101.98443319490237,
+          "observed": 101.95407736755509,
+          "calibration_se_envelope": 0.03066332671227953,
+          "observed_fit_se": 0.014231010198545302,
+          "difference": -0.03035582734727882,
+          "error_if_exchange_omitted": 5.969644172652721
+        }
+      ]
+    },
+    "native_320": {
+      "cells": 320,
+      "home_cells": [
+        0,
+        208
+      ],
+      "signed_storage_frequencies": [
+        -8.000014335757513,
+        23.99900080834104
+      ],
+      "fitted_storage_standard_errors": [
+        0.0010648900643883139,
+        0.003465400530503605
+      ],
+      "inferred_kappa": 7.999493236291764,
+      "compact_exchange_per_copy": 3,
+      "readings": [
+        {
+          "storage_degree": 5,
+          "stock": "vacancy",
+          "predicted": 42.99746618145882,
+          "observed": 43.00412940942692,
+          "calibration_se_envelope": 0.011325726487229798,
+          "observed_fit_se": 0.007355974691049283,
+          "difference": 0.006663227968104479,
+          "error_if_exchange_omitted": 3.0066632279681045
+        },
+        {
+          "storage_degree": 5,
+          "stock": "excess",
+          "predicted": 42.99746618145882,
+          "observed": 43.0019820734035,
+          "calibration_se_envelope": 0.011325726487229798,
+          "observed_fit_se": 0.004748810077624328,
+          "difference": 0.004515891944677719,
+          "error_if_exchange_omitted": 3.0045158919446777
+        },
+        {
+          "storage_degree": 5,
+          "stock": "two_vacancies",
+          "predicted": 85.99493236291764,
+          "observed": 86.00891631506065,
+          "calibration_se_envelope": 0.022651452974459595,
+          "observed_fit_se": 0.01185022148879048,
+          "difference": 0.013983952143007627,
+          "error_if_exchange_omitted": 6.013983952143008
+        },
+        {
+          "storage_degree": 5,
+          "stock": "opposite_signs",
+          "predicted": 85.99493236291764,
+          "observed": 85.99126796318325,
+          "calibration_se_envelope": 0.022651452974459595,
+          "observed_fit_se": 0.010283678539255818,
+          "difference": -0.0036643997343901447,
+          "error_if_exchange_omitted": 5.99633560026561
+        },
+        {
+          "storage_degree": 6,
+          "stock": "vacancy",
+          "predicted": 34.997451845701306,
+          "observed": 35.010635431693295,
+          "calibration_se_envelope": 0.012390616551618112,
+          "observed_fit_se": 0.0059758639669899435,
+          "difference": 0.013183585991988878,
+          "error_if_exchange_omitted": 3.013183585991989
+        },
+        {
+          "storage_degree": 6,
+          "stock": "excess",
+          "predicted": 66.99646698979987,
+          "observed": 67.00351702767314,
+          "calibration_se_envelope": 0.014791127017733401,
+          "observed_fit_se": 0.00879099910390944,
+          "difference": 0.007050037873270298,
+          "error_if_exchange_omitted": 3.0070500378732703
+        },
+        {
+          "storage_degree": 6,
+          "stock": "two_vacancies",
+          "predicted": 69.99490369140261,
+          "observed": 70.01523799531405,
+          "calibration_se_envelope": 0.024781233103236225,
+          "observed_fit_se": 0.008161372055985721,
+          "difference": 0.020334303911440088,
+          "error_if_exchange_omitted": 6.02033430391144
+        },
+        {
+          "storage_degree": 6,
+          "stock": "opposite_signs",
+          "predicted": 101.99391883550118,
+          "observed": 101.99094946797987,
+          "calibration_se_envelope": 0.02718174356935151,
+          "observed_fit_se": 0.015476541916565946,
+          "difference": -0.0029693675213025017,
+          "error_if_exchange_omitted": 5.9970306324786975
+        }
+      ]
+    },
+    "unit_centered_20": {
+      "cells": 20,
+      "home_cells": [
+        0,
+        13
+      ],
+      "signed_storage_frequencies": [
+        7.9996922111232305,
+        7.999173673559119
+      ],
+      "fitted_storage_standard_errors": [
+        0.001500575077231191,
+        0.0011181790435002327
+      ],
+      "inferred_kappa": 7.9994329423411745,
+      "compact_exchange_per_copy": 3,
+      "readings": [
+        {
+          "storage_degree": 5,
+          "stock": "vacancy",
+          "predicted": 42.99716471170588,
+          "observed": 42.98580487101724,
+          "calibration_se_envelope": 0.006546885301828559,
+          "observed_fit_se": 0.005672538684193361,
+          "difference": -0.011359840688641043,
+          "error_if_exchange_omitted": 2.988640159311359
+        },
+        {
+          "storage_degree": 5,
+          "stock": "excess",
+          "predicted": 42.99716471170588,
+          "observed": 43.00694202233929,
+          "calibration_se_envelope": 0.006546885301828559,
+          "observed_fit_se": 0.007750414859561662,
+          "difference": 0.009777310633410252,
+          "error_if_exchange_omitted": 3.0097773106334103
+        },
+        {
+          "storage_degree": 5,
+          "stock": "two_vacancies",
+          "predicted": 85.99432942341176,
+          "observed": 86.01314553543845,
+          "calibration_se_envelope": 0.013093770603657118,
+          "observed_fit_se": 0.014041576049783464,
+          "difference": 0.018816112026698306,
+          "error_if_exchange_omitted": 6.018816112026698
+        },
+        {
+          "storage_degree": 5,
+          "stock": "opposite_signs",
+          "predicted": 85.99432942341176,
+          "observed": 85.99871588526236,
+          "calibration_se_envelope": 0.013093770603657118,
+          "observed_fit_se": 0.012558164228478172,
+          "difference": 0.004386461850600654,
+          "error_if_exchange_omitted": 6.004386461850601
+        },
+        {
+          "storage_degree": 6,
+          "stock": "vacancy",
+          "predicted": 50.9968569228291,
+          "observed": 50.9901023190792,
+          "calibration_se_envelope": 0.00804746037905975,
+          "observed_fit_se": 0.010126808545909602,
+          "difference": -0.00675460374990422,
+          "error_if_exchange_omitted": 2.993245396250096
+        },
+        {
+          "storage_degree": 6,
+          "stock": "excess",
+          "predicted": 50.99633838526499,
+          "observed": 51.01188788000689,
+          "calibration_se_envelope": 0.007665064345328791,
+          "observed_fit_se": 0.006928065935706783,
+          "difference": 0.015549494741897263,
+          "error_if_exchange_omitted": 3.0155494947418973
+        },
+        {
+          "storage_degree": 6,
+          "stock": "two_vacancies",
+          "predicted": 101.9937138456582,
+          "observed": 102.00695654866264,
+          "calibration_se_envelope": 0.0160949207581195,
+          "observed_fit_se": 0.014269642999784714,
+          "difference": 0.013242703004436862,
+          "error_if_exchange_omitted": 6.013242703004437
+        },
+        {
+          "storage_degree": 6,
+          "stock": "opposite_signs",
+          "predicted": 101.99319530809409,
+          "observed": 101.99289427648364,
+          "calibration_se_envelope": 0.01571252472438854,
+          "observed_fit_se": 0.017337940167875123,
+          "difference": -0.0003010316104479216,
+          "error_if_exchange_omitted": 5.999698968389552
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "candidate_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "expected": {
+    "one_comparison": {
+      "edge": 0.25,
+      "cell": 0.578125,
+      "neighbor_disagreement": 0.369140625
+    },
+    "four_comparisons": {
+      "edge": 0.46875,
+      "cell": 0.85006713867,
+      "neighbor_disagreement": 0.21523565054
+    }
+  },
+  "max_probability_ever_stops": "[0.0000000057407454695411268303461755691708008963484670815432621537623362155, 0.0000000057407454695411268303461755691708008963484670815432621537623373746]",
+  "ever_stop_bound_distinct_only_at_verified_root": "[0.00000026111354260519409859125125016082012658181561153205510148886146446, 0.00000026111354260519409859125125016082012658181561153205510148886153865]",
+  "log10_stop_bound_202_without_distinct_ports": "[-6.8097289996595931771572196751454989505636486898250299719242942996e+121, -6.8097289996595931771572196751454989505636486898250299719242930141e+121]",
+  "log10_stop_probability_fresh_level_202": "[-3.4048644998297965885786098375727494752818243449125149859621474069e+122, -3.4048644998297965885786098375727494752818243449125149859621463785e+122]",
+  "relative_to_continuous_source": {
+    "interval_fraction_for_price": "[0.97375413325802493756509728171064866356562446425479093193747917607, 0.97375413325802493756509743441172090368437885455078236616785276219]",
+    "proposed_fraction": "[0.850067138671875, 0.850067138671875]",
+    "relative_capacity_error_at_mean_unconformed_mix": "[-0.094627940170448335159248592220911500526497505078397627198596658696, -0.09462794017044833515924848645041958941422878871375000192685489986]",
+    "nearest_full_log_comparison_not_used_to_choose": true
+  },
+  "levels": [
+    {
+      "level": 0,
+      "all": {
+        "total_edges": 30,
+        "opposite_edges": 14,
+        "opposite_and_active_edges": 14,
+        "opposite_mark_rate": 0.46666666667,
+        "four_signs_among_opposite": [
+          0,
+          3,
+          7,
+          3,
+          1
+        ],
+        "all_active_edges": 27,
+        "mark_binomial_standardized_residual": -0.022866478019,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 20,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 30,
+        "movable_edges": 22,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 9,
+              "total": 30,
+              "fraction": 0.3
+            },
+            "cell": {
+              "positive": 14,
+              "total": 20,
+              "fraction": 0.7
+            },
+            "disagreement": {
+              "positive": 10,
+              "total": 30,
+              "fraction": 0.33333333333
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 14,
+              "total": 30,
+              "fraction": 0.46666666667
+            },
+            "cell": {
+              "positive": 18,
+              "total": 20,
+              "fraction": 0.9
+            },
+            "disagreement": {
+              "positive": 6,
+              "total": 30,
+              "fraction": 0.2
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 27,
+              "total": 30,
+              "fraction": 0.9
+            },
+            "cell": {
+              "positive": 20,
+              "total": 20,
+              "fraction": 1.0
+            },
+            "disagreement": {
+              "positive": 0,
+              "total": 30,
+              "fraction": 0.0
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 10,
+              "total": 30,
+              "fraction": 0.33333333333
+            },
+            "cell": {
+              "positive": 15,
+              "total": 20,
+              "fraction": 0.75
+            },
+            "disagreement": {
+              "positive": 11,
+              "total": 30,
+              "fraction": 0.36666666667
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+          "external": "6f0c97c8779a4ffb497f28e227c970697c463ca7ee91b3fb10b92578940d0717",
+          "internal": "d386b209bc9c59aa25efe00c763eccc73c15a346d46ed4e180fdaa6b8fb1bf19"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "all": {
+        "total_edges": 120,
+        "opposite_edges": 57,
+        "opposite_and_active_edges": 55,
+        "opposite_mark_rate": 0.45833333333,
+        "four_signs_among_opposite": [
+          2,
+          15,
+          16,
+          17,
+          7
+        ],
+        "all_active_edges": 84,
+        "mark_binomial_standardized_residual": -0.22866478019,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 80,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 120,
+        "movable_edges": 56,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 28,
+              "total": 120,
+              "fraction": 0.23333333333
+            },
+            "cell": {
+              "positive": 44,
+              "total": 80,
+              "fraction": 0.55
+            },
+            "disagreement": {
+              "positive": 46,
+              "total": 120,
+              "fraction": 0.38333333333
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 55,
+              "total": 120,
+              "fraction": 0.45833333333
+            },
+            "cell": {
+              "positive": 70,
+              "total": 80,
+              "fraction": 0.875
+            },
+            "disagreement": {
+              "positive": 22,
+              "total": 120,
+              "fraction": 0.18333333333
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 84,
+              "total": 120,
+              "fraction": 0.7
+            },
+            "cell": {
+              "positive": 79,
+              "total": 80,
+              "fraction": 0.9875
+            },
+            "disagreement": {
+              "positive": 3,
+              "total": 120,
+              "fraction": 0.025
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 26,
+              "total": 120,
+              "fraction": 0.21666666667
+            },
+            "cell": {
+              "positive": 45,
+              "total": 80,
+              "fraction": 0.5625
+            },
+            "disagreement": {
+              "positive": 47,
+              "total": 120,
+              "fraction": 0.39166666667
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+          "external": "bd63f8f803b49e12cdeaa4529041ab05d9b2065c0188e91860cf2dc7e97e76c8",
+          "internal": "9bf3642f802aa527c9424e67356f7ba9502b157082f8f01e06897ab8eade9d09"
+        }
+      }
+    },
+    {
+      "level": 2,
+      "all": {
+        "total_edges": 480,
+        "opposite_edges": 236,
+        "opposite_and_active_edges": 221,
+        "opposite_mark_rate": 0.46041666667,
+        "four_signs_among_opposite": [
+          15,
+          56,
+          85,
+          65,
+          15
+        ],
+        "all_active_edges": 336,
+        "mark_binomial_standardized_residual": -0.3658636483,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 320,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 480,
+        "movable_edges": 172,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 125,
+              "total": 480,
+              "fraction": 0.26041666667
+            },
+            "cell": {
+              "positive": 188,
+              "total": 320,
+              "fraction": 0.5875
+            },
+            "disagreement": {
+              "positive": 178,
+              "total": 480,
+              "fraction": 0.37083333333
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 221,
+              "total": 480,
+              "fraction": 0.46041666667
+            },
+            "cell": {
+              "positive": 269,
+              "total": 320,
+              "fraction": 0.840625
+            },
+            "disagreement": {
+              "positive": 119,
+              "total": 480,
+              "fraction": 0.24791666667
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 336,
+              "total": 480,
+              "fraction": 0.7
+            },
+            "cell": {
+              "positive": 312,
+              "total": 320,
+              "fraction": 0.975
+            },
+            "disagreement": {
+              "positive": 24,
+              "total": 480,
+              "fraction": 0.05
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 87,
+              "total": 480,
+              "fraction": 0.18125
+            },
+            "cell": {
+              "positive": 166,
+              "total": 320,
+              "fraction": 0.51875
+            },
+            "disagreement": {
+              "positive": 176,
+              "total": 480,
+              "fraction": 0.36666666667
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+          "external": "e1e86ed1ed1dee9f609804b4d62d0aefce79bab5139087be86e063954ff9bc02",
+          "internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+        }
+      }
+    },
+    {
+      "level": 6,
+      "all": {
+        "total_edges": 122880,
+        "opposite_edges": 61623,
+        "opposite_and_active_edges": 57861,
+        "opposite_mark_rate": 0.47087402344,
+        "four_signs_among_opposite": [
+          3762,
+          15682,
+          23258,
+          15150,
+          3771
+        ],
+        "all_active_edges": 89511,
+        "mark_binomial_standardized_residual": 1.4920376907,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 81920,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 122880,
+        "movable_edges": 26548,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 30748,
+              "total": 122880,
+              "fraction": 0.25022786458
+            },
+            "cell": {
+              "positive": 47385,
+              "total": 81920,
+              "fraction": 0.57843017578
+            },
+            "disagreement": {
+              "positive": 45387,
+              "total": 122880,
+              "fraction": 0.36936035156
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 57861,
+              "total": 122880,
+              "fraction": 0.47087402344
+            },
+            "cell": {
+              "positive": 69720,
+              "total": 81920,
+              "fraction": 0.85107421875
+            },
+            "disagreement": {
+              "positive": 26152,
+              "total": 122880,
+              "fraction": 0.21282552083
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 89511,
+              "total": 122880,
+              "fraction": 0.72844238281
+            },
+            "cell": {
+              "positive": 80212,
+              "total": 81920,
+              "fraction": 0.97915039062
+            },
+            "disagreement": {
+              "positive": 4748,
+              "total": 122880,
+              "fraction": 0.038639322917
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 12428,
+              "total": 122880,
+              "fraction": 0.10113932292
+            },
+            "cell": {
+              "positive": 24786,
+              "total": 81920,
+              "fraction": 0.30256347656
+            },
+            "disagreement": {
+              "positive": 27370,
+              "total": 122880,
+              "fraction": 0.22273763021
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+          "external": "7f139df9ad0a8f490271d993a333d6232b62ab3ef8984ccf63e47b97d81a51ef",
+          "internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+        }
+      }
+    },
+    {
+      "level": 12,
+      "all": {
+        "total_edges": 503316480,
+        "opposite_edges": 251674156,
+        "opposite_and_active_edges": 235947488,
+        "opposite_mark_rate": 0.46878554026,
+        "four_signs_among_opposite": [
+          15726668,
+          62900723,
+          94397501,
+          62920933,
+          15728331
+        ],
+        "all_active_edges": 364939224,
+        "mark_binomial_standardized_residual": 1.5977951516,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 327680,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 485120,
+        "movable_edges": 97216,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 121222,
+              "total": 485120,
+              "fraction": 0.24988044195
+            },
+            "cell": {
+              "positive": 182194,
+              "total": 315040,
+              "fraction": 0.57832021331
+            },
+            "disagreement": {
+              "positive": 169754,
+              "total": 460040,
+              "fraction": 0.36899834797
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 227231,
+              "total": 485120,
+              "fraction": 0.46840163259
+            },
+            "cell": {
+              "positive": 267764,
+              "total": 315040,
+              "fraction": 0.849936516
+            },
+            "disagreement": {
+              "positive": 99194,
+              "total": 460040,
+              "fraction": 0.21562038084
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 352133,
+              "total": 485120,
+              "fraction": 0.72586782652
+            },
+            "cell": {
+              "positive": 308539,
+              "total": 315040,
+              "fraction": 0.97936452514
+            },
+            "disagreement": {
+              "positive": 17599,
+              "total": 460040,
+              "fraction": 0.038255369098
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 45489,
+              "total": 485120,
+              "fraction": 0.093768552111
+            },
+            "cell": {
+              "positive": 88431,
+              "total": 315040,
+              "fraction": 0.28069768918
+            },
+            "disagreement": {
+              "positive": 91709,
+              "total": 460040,
+              "fraction": 0.19935005652
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "ef75377422f1d67199d40588b2396715a6b9601dc1337d85415fa80c3b905714",
+          "external": "3a10697625c46e21bbe6ecb0f5cd1499aeafd7708485ff0acdf53b9a7113e147",
+          "internal": "aa32516fa2daed9b837995e903638f02831e56b58a72b1391499a7009b42a64a"
+        }
+      }
+    },
+    {
+      "level": 13,
+      "all": {
+        "total_edges": 2013265920,
+        "opposite_edges": 1006642920,
+        "opposite_and_active_edges": 943740084,
+        "opposite_mark_rate": 0.46876077056,
+        "four_signs_among_opposite": [
+          62902836,
+          251640206,
+          377525346,
+          251658351,
+          62916181
+        ],
+        "all_active_edges": 1459699438,
+        "mark_binomial_standardized_residual": 0.96843107298,
+        "discordant_peer_receipts": 0,
+        "candidate_would_refine": true
+      },
+      "raw": {
+        "cells_read": 327680,
+        "all_have_three_distinct_gateway_ports": true,
+        "tested_edges": 485120,
+        "movable_edges": 97216,
+        "reciprocal_gateway_failures": 0,
+        "disagreeing_shared_sign_words": 0,
+        "controls_blank_and_all_request_have_interface_disagreements": [
+          0,
+          0
+        ],
+        "cut": {
+          "opposite_first": {
+            "edge": {
+              "positive": 120853,
+              "total": 485120,
+              "fraction": 0.24911980541
+            },
+            "cell": {
+              "positive": 181532,
+              "total": 315040,
+              "fraction": 0.57621889284
+            },
+            "disagreement": {
+              "positive": 170077,
+              "total": 460040,
+              "fraction": 0.36970046083
+            }
+          },
+          "opposite_four": {
+            "edge": {
+              "positive": 226929,
+              "total": 485120,
+              "fraction": 0.4677791062
+            },
+            "cell": {
+              "positive": 267648,
+              "total": 315040,
+              "fraction": 0.84956830879
+            },
+            "disagreement": {
+              "positive": 99361,
+              "total": 460040,
+              "fraction": 0.21598339275
+            }
+          },
+          "all_four": {
+            "edge": {
+              "positive": 352204,
+              "total": 485120,
+              "fraction": 0.72601418206
+            },
+            "cell": {
+              "positive": 308539,
+              "total": 315040,
+              "fraction": 0.97936452514
+            },
+            "disagreement": {
+              "positive": 17444,
+              "total": 460040,
+              "fraction": 0.037918441875
+            }
+          },
+          "opposite_four_movable": {
+            "edge": {
+              "positive": 45614,
+              "total": 485120,
+              "fraction": 0.094026220317
+            },
+            "cell": {
+              "positive": 88767,
+              "total": 315040,
+              "fraction": 0.28176422042
+            },
+            "disagreement": {
+              "positive": 91713,
+              "total": 460040,
+              "fraction": 0.19935875141
+            }
+          }
+        },
+        "sample_sha256": {
+          "gates": "c66ca148aea9bc869ca35b8a7f2765b1bdb8991549c2a737ab0883dd106431ad",
+          "external": "51e52229bf3e096f0a949132d6e347d28cdb6b94df14def30ee4ada667c0146b",
+          "internal": "0cb2533924b8efba5e1e337df1a99bc36fa0d129051d97e108f27dab557cc5d8"
+        }
+      }
+    }
+  ]
+}

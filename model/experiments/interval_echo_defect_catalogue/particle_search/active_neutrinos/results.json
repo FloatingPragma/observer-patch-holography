@@ -1,0 +1,2429 @@
+{
+  "input_sha256": {
+    "openwave/interval_echo/row_09/clock_resolution/results.json.gz": "34ca09d8edb92f4a203639f131b79c5bc008a0b1148170eabd4446863c1a0b75",
+    "openwave/interval_echo/row_09/parent_preparation/records.json": "4462a6ed41f0248cb1ffb4d71d777697b3ba43fb3dcb33a349139888a5d80783",
+    "openwave/interval_echo/row_09/full_band/results.json": "5c5dd6d917b2d48203a2099f290b856124ac74a0a9be8a03fad22f04c0f74728",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/results.json": "6a9dc0b1343c0edb8befbf82d9f5e8c0f7375a7f427e53476a902136f64c6ba0"
+  },
+  "all_original_launches_per_arm": 4294967296,
+  "common_count_confidence": 0.99,
+  "distinct_parent_and_joint_count_intervals": 640,
+  "herald_probability_allowance_per_sign": 1e-08,
+  "emission": {
+    "23": {
+      "phase_cutoff_interval": [
+        0.012499991934213575,
+        0.012500008624774298
+      ],
+      "phase_intervals_first_two": [
+        [
+          0.008333412675812536,
+          0.008333412685812537
+        ],
+        [
+          0.024963558331298888,
+          0.02496355834129889
+        ]
+      ],
+      "four_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "edge_label_response_by_mode": [
+        [
+          0.001384418349845716,
+          0.001384418409708916
+        ],
+        [
+          1.058081447202041e-06,
+          1.058081545049603e-06
+        ]
+      ],
+      "edge_label_all_modes_other_than_second_upper": 0.001384418409708916,
+      "cases": [
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 4,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0005685036844119232,
+                  0.0005728184936000862
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.610066601266721e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338650804177381e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.0041034604117499195,
+                  0.004115942751775459
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.000568499074345322,
+              "excess_lower_per_original_launch": 0.000284229537172661
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0006893470529936705,
+                  0.0006941084291885778
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624294749221223e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0006893514626850478,
+                  0.0006944806945201238
+                ],
+                "injected_bath_on_cut": [
+                  0.0041035104630991566,
+                  0.004115992878920719
+                ]
+              },
+              "hot_minus_largest_control_lower": -5.133641526453318e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 20,
+            "hot_probability_interval": [
+              9.230576385017185e-10,
+              1.3341439589385367e-08
+            ],
+            "upper_if_second_mode_absent": 1.7728352510284718e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.4726172082499604e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.473767169958822e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587298978e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.473767169958822e-12,
+              "excess_lower_per_original_launch": -2.000073688358498e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 4,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.3267488800067113e-05,
+                  2.4142294172893134e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.575420942655996e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338625528974655e-09
+                ],
+                "injected_bath_on_cut": [
+                  6.793800418190378e-05,
+                  6.955533162262252e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": 2.3262913379124455e-05,
+              "excess_lower_per_original_launch": 1.1611456689562228e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.93548261993353e-05,
+                  3.0344360337215557e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624266141329661e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.00014936323829736135,
+                  0.0001517565246548473
+                ],
+                "injected_bath_on_cut": [
+                  6.785045831811525e-05,
+                  6.946674971543709e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": -0.000122401698455512
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 0,
+            "hot_probability_interval": [
+              0.0,
+              4.256971437665825e-09
+            ],
+            "upper_if_second_mode_absent": 1.4380557081648094e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.2322885712818035e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.2334126174213256e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587297943e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.2334126174213256e-12,
+              "excess_lower_per_original_launch": -2.000061670630871e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 9,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0006007074342135008,
+                  0.0006051427412582352
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.610288331521301e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338660798386452e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.004053765973984312,
+                  0.004067285626932497
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.0006007028239251692,
+              "excess_lower_per_original_launch": 0.00030033141196258463
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0006896363733554558,
+                  0.0006943987462554398
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624292405054594e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0006895453247041251,
+                  0.0006951352779335389
+                ],
+                "injected_bath_on_cut": [
+                  0.004054318128010787,
+                  0.00406783869797103
+                ]
+              },
+              "hot_minus_largest_control_lower": -5.4989045780830595e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 10,
+            "hot_probability_interval": [
+              1.6351554353276083e-10,
+              9.412860032774427e-09
+            ],
+            "upper_if_second_mode_absent": 1.7766128454481924e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.475329045111955e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.4754421016013754e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587299387e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.4754421016013754e-12,
+              "excess_lower_per_original_launch": -2.0000737721050803e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 9,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.559257623745895e-05,
+                  2.6511634889678036e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.588357048540535e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338657368554822e-09
+                ],
+                "injected_bath_on_cut": [
+                  6.850315186031526e-05,
+                  7.027335771746011e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": 2.5587987880410407e-05,
+              "excess_lower_per_original_launch": 1.2773993940205204e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.9376775304689194e-05,
+                  3.0366676147381317e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624274252719577e-09
+                ],
+                "cut_restored_at_detector": [
+                  7.739122582918104e-05,
+                  7.927203737642083e-05
+                ],
+                "injected_bath_on_cut": [
+                  6.862630361730423e-05,
+                  7.03980894898362e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": -4.9895262071731635e-05
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 0,
+            "hot_probability_interval": [
+              0.0,
+              4.256974944745292e-09
+            ],
+            "upper_if_second_mode_absent": 1.5606645445400505e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.320305947064429e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.320408165162975e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587299248e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.320408165162975e-12,
+              "excess_lower_per_original_launch": -2.0000660204082582e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 4,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0005684848489345793,
+                  0.0005727995874131303
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.610063996793443e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338656280018436e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.004105475502453508,
+                  0.00411796089385508
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.0005684802388705825,
+              "excess_lower_per_original_launch": 0.00028422011943529126
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0006891798333071477,
+                  0.0006939406333516212
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624292434323e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.000688688719008588,
+                  0.0006938154907115095
+                ],
+                "injected_bath_on_cut": [
+                  0.004102537837431721,
+                  0.00411501878016974
+                ]
+              },
+              "hot_minus_largest_control_lower": -4.635657404361755e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 13,
+            "hot_probability_interval": [
+              3.437060485290021e-10,
+              1.064629043952545e-08
+            ],
+            "upper_if_second_mode_absent": 1.7728435198234988e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.4726231442028847e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.4737646089132465e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587299202e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.4737646089132465e-12,
+              "excess_lower_per_original_launch": -2.0000736882304458e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 4,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.3291264003495712e-05,
+                  2.4166511452128006e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.575415036099241e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.433863836364717e-09
+                ],
+                "injected_bath_on_cut": [
+                  6.792920326118956e-05,
+                  6.954642657693995e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": 2.3286688588459612e-05,
+              "excess_lower_per_original_launch": 1.1623344294229806e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.933865321897035e-05,
+                  3.0327917064038948e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624269327046181e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.00014918572208166687,
+                  0.0001515775918090522
+                ],
+                "injected_bath_on_cut": [
+                  6.810360110601225e-05,
+                  6.972288643460898e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": -0.00012223893859008184
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1,
+            "hot_probability_interval": [
+              0.0,
+              4.979831368934173e-09
+            ],
+            "upper_if_second_mode_absent": 1.4380254094811947e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.2322668207450073e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.2334086052838566e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587298468e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.2334086052838566e-12,
+              "excess_lower_per_original_launch": -2.0000616704302643e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 9,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0006003062932650452,
+                  0.0006047401245212475
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.610289359012428e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.433867020855785e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.004055465500456725,
+                  0.004068987975753999
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.0006003016829756861,
+              "excess_lower_per_original_launch": 0.00030013084148784307
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.000689357286186531,
+                  0.0006941186976410737
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624296067924697e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0006891410016695884,
+                  0.0006947293200290826
+                ],
+                "injected_bath_on_cut": [
+                  0.004054495273554334,
+                  0.004068016137703233
+                ]
+              },
+              "hot_minus_largest_control_lower": -5.372033842551607e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 13,
+            "hot_probability_interval": [
+              3.437103880584164e-10,
+              1.0646286099996036e-08
+            ],
+            "upper_if_second_mode_absent": 1.7766377103856086e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.475346895004751e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.4754358432034132e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587299773e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.4754358432034132e-12,
+              "excess_lower_per_original_launch": -2.00007377179216e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 9,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.5692796125383863e-05,
+                  2.661363577017734e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.588357082875191e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.4338680468524648e-09
+                ],
+                "injected_bath_on_cut": [
+                  6.817351606748218e-05,
+                  6.993948571737895e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": 2.568820776830099e-05,
+              "excess_lower_per_original_launch": 1.2824103884150495e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  2.9328718400494384e-05,
+                  3.0317816183917243e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  4.624268413214905e-09
+                ],
+                "cut_restored_at_detector": [
+                  7.727937534585835e-05,
+                  7.91588357078968e-05
+                ],
+                "injected_bath_on_cut": [
+                  6.839620486568948e-05,
+                  7.016503743655871e-05
+                ]
+              },
+              "hot_minus_largest_control_lower": -4.9830117307402415e-05
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1,
+            "hot_probability_interval": [
+              0.0,
+              4.97982942029662e-09
+            ],
+            "upper_if_second_mode_absent": 1.5606441409238294e-06
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.3202912998783162e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.3204143417645067e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.0000000587300194e-13
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.3204143417645067e-12,
+              "excess_lower_per_original_launch": -2.0000660207170884e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cold_parent": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  1.5796205879273808e-12
+                ],
+                "injected_bath_on_cut": [
+                  0.0,
+                  1.5796205879273808e-12
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.5796205879273808e-12
+            }
+          }
+        }
+      ],
+      "mode_1_summary": {
+        "positive_comparisons": 8,
+        "lower_range": [
+          1.1611456689562228e-05,
+          0.00030033141196258463
+        ]
+      },
+      "mode_2_summary": {
+        "positive_comparisons": 0,
+        "lower_range": [
+          -2.0000737721050803e-08,
+          -2.0000616704302643e-08
+        ]
+      }
+    },
+    "45": {
+      "phase_cutoff_interval": [
+        0.01249999195922501,
+        0.012500008650070973
+      ],
+      "phase_intervals_first_two": [
+        [
+          0.004304303864900407,
+          0.004304303874900408
+        ],
+        [
+          0.012907859113389875,
+          0.012907859123389875
+        ]
+      ],
+      "four_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "edge_label_response_by_mode": [
+        [
+          0.00018687073319724023,
+          0.00018687073654328806
+        ],
+        [
+          0.7505988854938604,
+          0.7505989730358228
+        ]
+      ],
+      "edge_label_all_modes_other_than_second_upper": 0.00018687073654328806,
+      "cases": [
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 4,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  4.648877058265564e-05,
+                  4.8088898747370394e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.622095576366656e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.615059080197977e-10
+                ],
+                "injected_bath_on_cut": [
+                  0.0003524492280969926,
+                  0.0003574019966735627
+                ]
+              },
+              "hot_minus_largest_control_lower": 4.6482148487079274e-05,
+              "excess_lower_per_original_launch": 2.3221074243539637e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  5.338414495705268e-05,
+                  5.511536578881491e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718294635366301e-09
+                ],
+                "cut_restored_at_detector": [
+                  5.335982152203086e-05,
+                  5.529783245265549e-05
+                ],
+                "injected_bath_on_cut": [
+                  0.0003523771057474449,
+                  0.0003573293694449521
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.9136874956028122e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1273034,
+            "hot_probability_interval": [
+              0.0002949397548901503,
+              0.0002978677929733915
+            ],
+            "upper_if_second_mode_absent": 3.293625841006052e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0002887393175282717,
+                  0.0003041654238145127
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.088105849712062e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.398566009459501e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.0017640876602920135,
+                  0.0018043148561781518
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.00028867843646977455,
+              "excess_lower_per_original_launch": 0.00014431921823488729
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0003292734122960058,
+                  0.00034627568100558103
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452728977488678e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0003294708756764114,
+                  0.0003469866129578953
+                ],
+                "injected_bath_on_cut": [
+                  0.0017645740814985643,
+                  0.001804806790070021
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.7713200661889487e-05
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 4,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  7.507416925805371e-08,
+                  1.5034063963907826e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.3857420589001885e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.6150550986380735e-10
+                ],
+                "injected_bath_on_cut": [
+                  2.1739040369036168e-07,
+                  3.5752818165642567e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": 6.868842719915353e-08,
+              "excess_lower_per_original_launch": 1.4344213599576763e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  8.217837287996278e-08,
+                  1.6362615106636048e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718165123139248e-09
+                ],
+                "cut_restored_at_detector": [
+                  1.073395552315851e-06,
+                  1.3633383148536741e-06
+                ],
+                "injected_bath_on_cut": [
+                  2.3595584298284804e-07,
+                  3.812209410175256e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.2811599419737113e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 9540,
+            "hot_probability_interval": [
+              2.0967653896040333e-06,
+              2.3505486915304716e-06
+            ],
+            "upper_if_second_mode_absent": 2.6691917908751995e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.6503123804960586e-06,
+                  2.8782053603625875e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  5.2274412578480775e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.398563939414923e-09
+                ],
+                "injected_bath_on_cut": [
+                  4.7700680692816575e-06,
+                  7.077456170533314e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.5980379679175778e-06,
+              "excess_lower_per_original_launch": 7.790189839587889e-07
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.8829278282453526e-06,
+                  3.3667584198647746e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452689677273793e-08
+                ],
+                "cut_restored_at_detector": [
+                  1.4471866880503846e-07,
+                  7.342118334238099e-07
+                ],
+                "injected_bath_on_cut": [
+                  4.770697894397844e-06,
+                  7.078223329001891e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.1487159948215427e-06
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 9,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  4.6015340750373426e-05,
+                  4.7607369952331126e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.621932323108232e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.615062163958036e-10
+                ],
+                "injected_bath_on_cut": [
+                  0.0003493060487324017,
+                  0.00035489315647657465
+                ]
+              },
+              "hot_minus_largest_control_lower": 4.600871881805032e-05,
+              "excess_lower_per_original_launch": 2.298435940902516e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  5.373036735734669e-05,
+                  5.546714722129175e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718297963442073e-09
+                ],
+                "cut_restored_at_detector": [
+                  5.3284508784496427e-05,
+                  5.5480507714370184e-05
+                ],
+                "injected_bath_on_cut": [
+                  0.0003501831990896359,
+                  0.0003557772878982777
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.750140357023491e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1228697,
+            "hot_probability_interval": [
+              0.00028464245305383,
+              0.0002875190704243423
+            ],
+            "upper_if_second_mode_absent": 3.293605595348892e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0002785518119462736,
+                  0.0002937068889239764
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.087530745223474e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985676127308175e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.0018004756286348362,
+                  0.0018425779262869644
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.00027849093663882135,
+              "excess_lower_per_original_launch": 0.00013922546831941069
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0003292814588154242,
+                  0.0003462839326434898
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452729987382905e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.00032881593669188333,
+                  0.0003469499355407079
+                ],
+                "injected_bath_on_cut": [
+                  0.001801475879504271,
+                  0.0018435897993484146
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.7668476725283687e-05
+            }
+          }
+        },
+        {
+          "mouth_dimers": 2,
+          "periods_per_dimer": 9,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  8.106605285367544e-08,
+                  1.5894559787218458e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.403642586524629e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.6150633711537654e-10
+                ],
+                "injected_bath_on_cut": [
+                  2.2588513746634279e-07,
+                  3.8985281267402784e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": 7.466241026715082e-08,
+              "excess_lower_per_original_launch": 1.733120513357541e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  9.271225110470334e-08,
+                  1.7834907053166926e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.71816483340551e-09
+                ],
+                "cut_restored_at_detector": [
+                  4.603518127734865e-07,
+                  6.848314040739627e-07
+                ],
+                "injected_bath_on_cut": [
+                  2.2567518087999656e-07,
+                  3.8957704248065243e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": -5.921191529692593e-07
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 9118,
+            "hot_probability_interval": [
+              2.0013455792542074e-06,
+              2.2494595829026647e-06
+            ],
+            "upper_if_second_mode_absent": 2.714989637303798e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.5622930341627396e-06,
+                  2.7708698381796164e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  5.290899875875267e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985682403614535e-09
+                ],
+                "injected_bath_on_cut": [
+                  4.707568770651687e-06,
+                  7.091884406599817e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.509384035403987e-06,
+              "excess_lower_per_original_launch": 7.346920177019935e-07
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.9184174865905444e-06,
+                  3.4141562553698875e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452689589354402e-08
+                ],
+                "cut_restored_at_detector": [
+                  8.084272569811955e-06,
+                  1.1133164976510204e-05
+                ],
+                "injected_bath_on_cut": [
+                  4.723249904666777e-06,
+                  7.11112785582819e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": -9.214747489919659e-06
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 4,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  4.641315527843683e-05,
+                  4.801199268382212e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.622086023407292e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.6150579333840376e-10
+                ],
+                "injected_bath_on_cut": [
+                  0.0003521660632965466,
+                  0.00035711684937189523
+                ]
+              },
+              "hot_minus_largest_control_lower": 4.640653319241342e-05,
+              "excess_lower_per_original_launch": 2.318326659620671e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  5.366073666776637e-05,
+                  5.5396399965373866e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718296481960756e-09
+                ],
+                "cut_restored_at_detector": [
+                  5.3535295092817845e-05,
+                  5.54764610345372e-05
+                ],
+                "injected_bath_on_cut": [
+                  0.00035246713768507463,
+                  0.00035742003161158884
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.815724366770832e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1271294,
+            "hot_probability_interval": [
+              0.0002945356300295905,
+              0.00029746166719698424
+            ],
+            "upper_if_second_mode_absent": 3.293622477097083e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.00028833946763950875,
+                  0.0003037550223717897
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.08807966747397e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985654132218366e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.001764361315582227,
+                  0.0018045916129423392
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.00028827858684283403,
+              "excess_lower_per_original_launch": 0.00014411929342141703
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.00032891040050077953,
+                  0.0003459034130769633
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452729537832036e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.00032905513999101734,
+                  0.00034655996674334626
+                ],
+                "injected_bath_on_cut": [
+                  0.0017642145326166965,
+                  0.0018044431664302372
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.764956624256673e-05
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 4,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  7.729008736198395e-08,
+                  1.5346748443166733e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.385746946523145e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.615057199608278e-10
+                ],
+                "injected_bath_on_cut": [
+                  2.1845484255818843e-07,
+                  3.5889237229740145e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": 7.09043404154608e-08,
+              "excess_lower_per_original_launch": 1.5452170207730403e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  9.16948919576771e-08,
+                  1.7693788252475686e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718160321088665e-09
+                ],
+                "cut_restored_at_detector": [
+                  1.0797907417172391e-06,
+                  1.370543718408263e-06
+                ],
+                "injected_bath_on_cut": [
+                  2.2058467623720202e-07,
+                  3.616197987807706e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.2788488264505858e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 9515,
+            "hot_probability_interval": [
+              2.091110790897962e-06,
+              2.3445617663392155e-06
+            ],
+            "upper_if_second_mode_absent": 2.6692330086248148e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.6452929680543611e-06,
+                  2.8715843140046653e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  5.227463903797305e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985650317259983e-09
+                ],
+                "injected_bath_on_cut": [
+                  4.7874947558315475e-06,
+                  7.098679359797302e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.5930183290163881e-06,
+              "excess_lower_per_original_launch": 7.76509164508194e-07
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.8723699393817708e-06,
+                  3.352636325840088e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452688220096587e-08
+                ],
+                "cut_restored_at_detector": [
+                  1.4385999307177322e-07,
+                  7.322766900060634e-07
+                ],
+                "injected_bath_on_cut": [
+                  4.772797344805707e-06,
+                  7.080780489868975e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.1400932493757075e-06
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 9,
+          "bath": "connected_bath_with_first_link_cut",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  4.618823986599501e-05,
+                  4.778322987270456e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.621934293629944e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.6150652180720357e-10
+                ],
+                "injected_bath_on_cut": [
+                  0.00034897488085517986,
+                  0.0003545593506209601
+                ]
+              },
+              "hot_minus_largest_control_lower": 4.618161793170138e-05,
+              "excess_lower_per_original_launch": 2.3070808965850692e-05
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  5.3744341730246916e-05,
+                  5.548134558484082e-05
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.718292577570128e-09
+                ],
+                "cut_restored_at_detector": [
+                  5.3259986305089995e-05,
+                  5.5455485036700627e-05
+                ],
+                "injected_bath_on_cut": [
+                  0.0003490247132462143,
+                  0.00035460958001876563
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.7111433064537104e-06
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 1232038,
+            "hot_probability_interval": [
+              0.0002854183868225961,
+              0.0002882989110080457
+            ],
+            "upper_if_second_mode_absent": 3.293583831951438e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.00027931942522408694,
+                  0.00029449505063595634
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.087530643950219e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985692005889134e-09
+                ],
+                "injected_bath_on_cut": [
+                  0.0018001543264505155,
+                  0.0018422528901200891
+                ]
+              },
+              "hot_minus_largest_control_lower": 0.00027925854991764745,
+              "excess_lower_per_original_launch": 0.00013960927495882373
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  0.0003295267633765841,
+                  0.00034653548904828746
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452728353056753e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.00032910169238665316,
+                  0.00034724346292125245
+                ],
+                "injected_bath_on_cut": [
+                  0.0018018036639764017,
+                  0.0018439213917535544
+                ]
+              },
+              "hot_minus_largest_control_lower": -1.7716699544668372e-05
+            }
+          }
+        },
+        {
+          "mouth_dimers": 3,
+          "periods_per_dimer": 9,
+          "bath": "isolated_exchange_product",
+          "mode_1": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  8.147100128563777e-08,
+                  1.5951206929637518e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.403671701103136e-09
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  4.615059767135379e-10
+                ],
+                "injected_bath_on_cut": [
+                  2.239959059975716e-07,
+                  3.873705156971067e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": 7.506732958453463e-08,
+              "excess_lower_per_original_launch": 1.7533664792267313e-08
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  9.128819985639684e-08,
+                  1.7637315665897064e-07
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.7181611836722565e-09
+                ],
+                "cut_restored_at_detector": [
+                  4.774378414929715e-07,
+                  7.056324897322162e-07
+                ],
+                "injected_bath_on_cut": [
+                  2.2840578284517592e-07,
+                  3.9316087275745656e-07
+                ]
+              },
+              "hot_minus_largest_control_lower": -6.143442898758194e-07
+            }
+          },
+          "edge_without_second_mode": {
+            "hot_joint_count": 9317,
+            "hot_probability_interval": [
+              2.046334129824851e-06,
+              2.297137559287433e-06
+            ],
+            "upper_if_second_mode_absent": 2.7150037870468873e-08
+          },
+          "mode_2": {
+            "parent_only": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.6020697149959764e-06,
+                  2.8237598130380773e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  5.2909640371934814e-08
+                ],
+                "cut_restored_at_detector": [
+                  0.0,
+                  2.3985663666037053e-09
+                ],
+                "injected_bath_on_cut": [
+                  4.73684234673211e-06,
+                  7.127803389915024e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": 1.5491600746240415e-06,
+              "excess_lower_per_original_launch": 7.545800373120207e-07
+            },
+            "omitted_parent": {
+              "four_label_weight_per_prepared_arm": {
+                "excited_parent": [
+                  1.875158397223788e-06,
+                  3.3563671091311404e-06
+                ],
+                "cold_parent": [
+                  0.0,
+                  6.452688481846696e-08
+                ],
+                "cut_restored_at_detector": [
+                  8.06477721154176e-06,
+                  1.1110285148086597e-05
+                ],
+                "injected_bath_on_cut": [
+                  4.732032492046115e-06,
+                  7.1219030365264275e-06
+                ]
+              },
+              "hot_minus_largest_control_lower": -9.235126750862809e-06
+            }
+          }
+        }
+      ],
+      "mode_1_summary": {
+        "positive_comparisons": 8,
+        "lower_range": [
+          1.4344213599576763e-08,
+          2.3221074243539637e-05
+        ]
+      },
+      "mode_2_summary": {
+        "positive_comparisons": 8,
+        "lower_range": [
+          7.346920177019935e-07,
+          0.00014431921823488729
+        ]
+      }
+    }
+  },
+  "multiplicity_control": {
+    "guide_dimers": 45,
+    "source_excitation_numbers": [
+      1,
+      3,
+      5
+    ],
+    "base_occupied_mode_number": 2,
+    "common_spectator_subspace_dimension_at_least": 8,
+    "computed_inclusive_probability_and_charged_trace_norm_check_tolerance": 3e-11,
+    "ideal_vacuum_probabilities_for_three_and_five": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "calibration_cases": [
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 2,
+        "parent_exchange": 1,
+        "parent_weight": 0.9196221487924854,
+        "balanced_clock_inclusive_then_outside": [
+          4.714065548565441e-05,
+          2.030981606702325e-06,
+          1.7487419915701956e-08,
+          0.022308194073090586,
+          0.897264054823378
+        ],
+        "charged_exit_weights": [
+          3.553857522554504e-07,
+          3.553857522554504e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.0623457968191557e-08,
+          1.1625314579210035e-09,
+          1.5563568479177306e-08,
+          0.02080868538797349
+        ]
+      },
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 2,
+        "parent_exchange": -1,
+        "parent_weight": 0.08037785120751462,
+        "balanced_clock_inclusive_then_outside": [
+          4.713921306003286e-05,
+          2.0315344288403176e-06,
+          2.040318149482813e-09,
+          0.0016584751961457958,
+          0.07867014090554708
+        ],
+        "charged_exit_weights": [
+          3.115900735565272e-08,
+          3.115900735565272e-08
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.149655629877384e-08,
+          1.8515700005068982e-09,
+          1.351116927723685e-10,
+          0.00015896651509537772
+        ]
+      },
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 2,
+        "parent_exchange": null,
+        "parent_weight": 1.0,
+        "balanced_clock_inclusive_then_outside": [
+          2.8526074320969335e-09,
+          3.248424843176269e-10,
+          1.8618048087460655e-08,
+          0.024605169852282165,
+          0.9753940352627005
+        ],
+        "charged_exit_weights": [
+          3.86544759611103e-07,
+          3.86544759611103e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          7.49302335513173e-12,
+          1.4895273955754447e-10,
+          1.8595651956108246e-08,
+          0.024605169847894532
+        ]
+      },
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 3,
+        "parent_exchange": 1,
+        "parent_weight": 0.9196221487924854,
+        "balanced_clock_inclusive_then_outside": [
+          4.714065844423614e-05,
+          2.030981732973968e-06,
+          1.748742060045659e-08,
+          0.02230819528733848,
+          0.8972641034945926
+        ],
+        "charged_exit_weights": [
+          3.3044147817288737e-07,
+          3.3044147817288737e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.06235907291481e-08,
+          1.1625360152666095e-09,
+          1.556356906667401e-08,
+          0.020808686516782197
+        ]
+      },
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 3,
+        "parent_exchange": -1,
+        "parent_weight": 0.08037785120751462,
+        "balanced_clock_inclusive_then_outside": [
+          4.71392158382717e-05,
+          2.031534548499322e-06,
+          2.040318250037189e-09,
+          0.0016584752898435905,
+          0.07867014508219218
+        ],
+        "charged_exit_weights": [
+          2.9022386910802836e-08,
+          2.9022386910802836e-08
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.14965470801619e-08,
+          1.8515695980390777e-09,
+          1.3511169780804664e-10,
+          0.00015896652354642802
+        ]
+      },
+      {
+        "periods_per_dimer": 4,
+        "mouth_dimers": 3,
+        "parent_exchange": null,
+        "parent_weight": 1.0,
+        "balanced_clock_inclusive_then_outside": [
+          2.8526060518578813e-09,
+          3.2484109492459055e-10,
+          1.8618048789703743e-08,
+          0.024605171184893197,
+          0.9753940880918807
+        ],
+        "charged_exit_weights": [
+          3.5946386508369015e-07,
+          3.5946386508369015e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          7.491508003987167e-12,
+          1.4895134440411352e-10,
+          1.8595652657189466e-08,
+          0.02460517118050612
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 2,
+        "parent_exchange": 1,
+        "parent_weight": 0.9196221487924656,
+        "balanced_clock_inclusive_then_outside": [
+          4.714065548573577e-05,
+          2.030981606705822e-06,
+          1.7487419915699378e-08,
+          0.022308194073089625,
+          0.8972640548233591
+        ],
+        "charged_exit_weights": [
+          3.5538575225546244e-07,
+          3.5538575225546244e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.062345796914263e-08,
+          1.1625314579496294e-09,
+          1.5563568479159353e-08,
+          0.02080868538795335
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 2,
+        "parent_exchange": -1,
+        "parent_weight": 0.08037785120753438,
+        "balanced_clock_inclusive_then_outside": [
+          4.713921306004198e-05,
+          2.0315344288407093e-06,
+          2.040318149483017e-09,
+          0.001658475196146222,
+          0.0786701409055664
+        ],
+        "charged_exit_weights": [
+          3.115900735566211e-08,
+          3.115900735566211e-08
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.1496556298645164e-08,
+          1.8515700005011768e-09,
+          1.3511169277221537e-10,
+          0.00015896651509522534
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 2,
+        "parent_exchange": null,
+        "parent_weight": 1.0,
+        "balanced_clock_inclusive_then_outside": [
+          2.8526075187623135e-09,
+          3.2484248803517226e-10,
+          1.861804808745822e-08,
+          0.024605169852281686,
+          0.975394035262701
+        ],
+        "charged_exit_weights": [
+          3.865447596111246e-07,
+          3.865447596111246e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          7.493023337835708e-12,
+          1.4895273954139821e-10,
+          1.8595651956086773e-08,
+          0.024605169847870756
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 3,
+        "parent_exchange": 1,
+        "parent_weight": 0.9196221487924656,
+        "balanced_clock_inclusive_then_outside": [
+          4.714065844431747e-05,
+          2.0309817329774594e-06,
+          1.7487420600454e-08,
+          0.022308195287337514,
+          0.8972641034945738
+        ],
+        "charged_exit_weights": [
+          3.304414781729009e-07,
+          3.304414781729009e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.062359073009941e-08,
+          1.1625360152952294e-09,
+          1.5563569066656035e-08,
+          0.020808686516762057
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 3,
+        "parent_exchange": -1,
+        "parent_weight": 0.08037785120753438,
+        "balanced_clock_inclusive_then_outside": [
+          4.713921583828081e-05,
+          2.031534548499714e-06,
+          2.0403182500373936e-09,
+          0.0016584752898440168,
+          0.07867014508221151
+        ],
+        "charged_exit_weights": [
+          2.9022386910811667e-08,
+          2.9022386910811667e-08
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          4.149654708003272e-08,
+          1.8515695980333724e-09,
+          1.3511169780789374e-10,
+          0.00015896652354627583
+        ]
+      },
+      {
+        "periods_per_dimer": 9,
+        "mouth_dimers": 3,
+        "parent_exchange": null,
+        "parent_weight": 1.0,
+        "balanced_clock_inclusive_then_outside": [
+          2.85260613842861e-09,
+          3.248410986376892e-10,
+          1.8618048789701308e-08,
+          0.024605171184892718,
+          0.975394088091881
+        ],
+        "charged_exit_weights": [
+          3.594638650837126e-07,
+          3.594638650837126e-07
+        ],
+        "one_excitation_four_vacuum_probabilities": [
+          7.491507986693101e-12,
+          1.48951344387964e-10,
+          1.8595652657167992e-08,
+          0.024605171180482374
+        ]
+      }
+    ]
+  },
+  "second_mode_space_and_time": {
+    "1": {
+      "23": {
+        "wave_number_interval": [
+          0.2000064509384951,
+          0.2010819064169241
+        ],
+        "three_spatial_count_pairs_occupied_then_vacuum": [
+          [
+            [
+              1561418595719,
+              2836627915385
+            ],
+            [
+              1689809472851,
+              2708237038253
+            ]
+          ],
+          [
+            [
+              3810947738421,
+              587098772683
+            ],
+            [
+              3642360487972,
+              755686023132
+            ]
+          ],
+          [
+            [
+              3346638996934,
+              1051407514170
+            ],
+            [
+              3548665027902,
+              849381483202
+            ]
+          ]
+        ],
+        "clock_frequency_interval": [
+          0.04821464591598342,
+          0.048224937961584294
+        ],
+        "clock_counts_xy": [
+          [
+            8387312,
+            8383519,
+            8367582,
+            8305508,
+            8057823,
+            7119675,
+            4080712,
+            6121,
+            8364533,
+            8292122,
+            8007273
+          ],
+          [
+            4301018,
+            4403534,
+            4612052,
+            5027358,
+            5824512,
+            7199127,
+            8387110,
+            3972494,
+            4642648,
+            5091068,
+            5941724
+          ]
+        ],
+        "period": 0.5176990805136197,
+        "angles": [
+          0.1250000000000001,
+          0.12499999999999982
+        ],
+        "frequency_from_spatial_record": [
+          0.048087495711790926,
+          0.04834521109211425
+        ],
+        "frequency_if_full_duty_relation_used": [
+          0.048087495711790926,
+          0.04834521109211425
+        ],
+        "ordinary_energies_above_vacuum_first_two": [
+          0.01601851952371221,
+          0.047987126799057
+        ],
+        "ordinary_energy_cutoff": 0.024145300755795233
+      },
+      "45": {
+        "wave_number_interval": [
+          0.10169747687432681,
+          0.10553357476861969
+        ],
+        "three_spatial_count_pairs_occupied_then_vacuum": [
+          [
+            [
+              1631789398814,
+              2766257112290
+            ],
+            [
+              1713096716328,
+              2684949794776
+            ]
+          ],
+          [
+            [
+              3711247054068,
+              686799457036
+            ],
+            [
+              3619544222128,
+              778502288976
+            ]
+          ],
+          [
+            [
+              3470078520704,
+              927967990400
+            ],
+            [
+              3571192870574,
+              826853640530
+            ]
+          ]
+        ],
+        "clock_frequency_interval": [
+          0.024928031385605714,
+          0.024938323431206572
+        ],
+        "clock_counts_xy": [
+          [
+            8388272,
+            8387155,
+            8383107,
+            8366259,
+            8299316,
+            8035865,
+            7038596,
+            3851858,
+            55565,
+            8167642,
+            7529068
+          ],
+          [
+            4247183,
+            4302597,
+            4409774,
+            4626653,
+            5052687,
+            5879559,
+            7280690,
+            8374800,
+            3511185,
+            5534976,
+            6736262
+          ]
+        ],
+        "period": 0.5176990805136197,
+        "angles": [
+          0.1250000000000001,
+          0.12499999999999982
+        ],
+        "frequency_from_spatial_record": [
+          0.024480876984474167,
+          0.025403483735738336
+        ],
+        "frequency_if_full_duty_relation_used": [
+          0.024480876984474167,
+          0.025403483735738336
+        ],
+        "ordinary_energies_above_vacuum_first_two": [
+          0.00827238446727906,
+          0.024807739211949353
+        ],
+        "ordinary_energy_cutoff": 0.024145300755795233
+      }
+    },
+    "0.5": {
+      "23": {
+        "wave_number_interval": [
+          0.2373663756988397,
+          0.2664142579074957
+        ],
+        "three_spatial_count_pairs_occupied_then_vacuum": [
+          [
+            [
+              1712029392817,
+              2686017118287
+            ],
+            [
+              1706535478579,
+              2691511032525
+            ]
+          ],
+          [
+            [
+              4257600425448,
+              140446085656
+            ],
+            [
+              4252640808250,
+              145405702854
+            ]
+          ],
+          [
+            [
+              2750041074121,
+              1648005436983
+            ],
+            [
+              2765140122462,
+              1632906388642
+            ]
+          ]
+        ],
+        "clock_frequency_interval": [
+          0.12809971270576193,
+          0.12811000475134215
+        ],
+        "clock_counts_xy": [
+          [
+            8379532,
+            8351774,
+            8242135,
+            7811472,
+            6241400,
+            1994680,
+            2301087,
+            1706719,
+            2951639,
+            736619,
+            5699855
+          ],
+          [
+            4473014,
+            4750782,
+            5294977,
+            6317405,
+            7856941,
+            7765297,
+            450520,
+            7571052,
+            188546,
+            6566799,
+            280178
+          ]
+        ],
+        "period": 0.5176990815505651,
+        "angles": [
+          0.1250000000000001,
+          0.0625000000000001
+        ],
+        "frequency_from_spatial_record": [
+          0.12730034352322545,
+          0.12894329470071894
+        ],
+        "frequency_if_full_duty_relation_used": [
+          0.057031657171166324,
+          0.06397248795434692
+        ],
+        "ordinary_energies_above_vacuum_first_two": [
+          0.12260511048796717,
+          0.12807248274574023
+        ],
+        "ordinary_energy_cutoff": 0.024145300707432465
+      },
+      "45": {
+        "wave_number_interval": [
+          0.0,
+          0.25419382292143944
+        ],
+        "three_spatial_count_pairs_occupied_then_vacuum": [
+          [
+            [
+              1707359248276,
+              2690687262828
+            ],
+            [
+              1706536460008,
+              2691510051096
+            ]
+          ],
+          [
+            [
+              4253450096529,
+              144596414575
+            ],
+            [
+              4252642032222,
+              145404478882
+            ]
+          ],
+          [
+            [
+              2762716107240,
+              1635330403864
+            ],
+            [
+              2765138988462,
+              1632907522642
+            ]
+          ]
+        ],
+        "clock_frequency_interval": [
+          0.12285284971690213,
+          0.12286314176248239
+        ],
+        "clock_counts_xy": [
+          [
+            8380242,
+            8354604,
+            8253684,
+            7857939,
+            6396917,
+            2315056,
+            1685269,
+            3009022,
+            672781,
+            5909743,
+            1404874
+          ],
+          [
+            4459894,
+            4725637,
+            5249737,
+            6236255,
+            7763298,
+            7943061,
+            834446,
+            8216517,
+            1915625,
+            8021373,
+            7328225
+          ]
+        ],
+        "period": 0.5176990815505651,
+        "angles": [
+          0.1250000000000001,
+          0.0625000000000001
+        ],
+        "frequency_from_spatial_record": [
+          0.12072650353716238,
+          0.12823209503403896
+        ],
+        "frequency_if_full_duty_relation_used": [
+          5.629400444196818e-16,
+          0.061054018812948994
+        ],
+        "ordinary_energies_above_vacuum_first_two": [
+          0.1212606807679155,
+          0.12284813228923756
+        ],
+        "ordinary_energy_cutoff": 0.024145300707432465
+      }
+    }
+  },
+  "wave_seed": 914215,
+  "starts_per_spatial_bank": 4398046511104,
+  "starts_per_temporal_quadrature": 8388608,
+  "clock_dwell_periods": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ]
+}

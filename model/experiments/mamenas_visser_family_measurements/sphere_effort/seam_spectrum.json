@@ -1,0 +1,952 @@
+{
+  "schema": "oph.mv.maintenance.seam_spectrum.v1",
+  "seed": 281941,
+  "edge": [
+    0,
+    1
+  ],
+  "shots_per_bank": 1048576,
+  "controlled_axes": [
+    "x",
+    "y",
+    "z"
+  ],
+  "joint_confidence_at_least": 0.99,
+  "results": [
+    {
+      "source_squared_mismatch": 0.0,
+      "stock_booking": {
+        "swap_records": {
+          "aa": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "bb": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "ab": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          }
+        },
+        "raw_phi": 0.0,
+        "phi_estimate": 0.0,
+        "phi_interval": [
+          0.0,
+          0.010765226237546189
+        ],
+        "alpha": 8e-05
+      },
+      "panels": [
+        {
+          "sector": 0,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.0,
+          "forecast_from_stock_interval": [
+            0.0,
+            0.0528120126136383
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            },
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 0,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.0,
+          "forecast_from_stock_interval": [
+            0.0,
+            0.05274108908131972
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            },
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.0,
+          "forecast_from_stock_interval": [
+            0.0,
+            0.02017239380412166
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            },
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.0,
+          "forecast_from_stock_interval": [
+            0.0,
+            0.020145303425378163
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            },
+            {
+              "axis_returns": [
+                1048576,
+                1048576,
+                1048576
+              ],
+              "radians_per_service": 0.0,
+              "joint_99pct": [
+                0.0,
+                0.0038060799394571882
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_squared_mismatch": 0.16,
+      "stock_booking": {
+        "swap_records": {
+          "aa": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "bb": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "ab": {
+            "born_probability": 0.96,
+            "yes": 1006641,
+            "no": 41935
+          }
+        },
+        "raw_phi": 0.15996932983398438,
+        "phi_estimate": 0.15996932983398438,
+        "phi_interval": [
+          0.14920410359643818,
+          0.17073455607153057
+        ],
+        "alpha": 8e-05
+      },
+      "panels": [
+        {
+          "sector": 0,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.20733419952006737,
+          "forecast_from_stock_interval": [
+            0.19997711586623027,
+            0.21447392873894325
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1005220,
+                1039190,
+                1012591
+              ],
+              "radians_per_service": 0.20697618246236574,
+              "joint_99pct": [
+                0.20471614943140878,
+                0.2092482457103568
+              ]
+            },
+            {
+              "axis_returns": [
+                1005204,
+                1039353,
+                1012799
+              ],
+              "radians_per_service": 0.2065592186030704,
+              "joint_99pct": [
+                0.2043009235732885,
+                0.20882960608960122
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 0,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.20330865892098027,
+          "forecast_from_stock_interval": [
+            0.19634863970693503,
+            0.21003817098263639
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1009822,
+                1033627,
+                1016440
+              ],
+              "radians_per_service": 0.20345173889799018,
+              "joint_99pct": [
+                0.20113577922395068,
+                0.20577870868153872
+              ]
+            },
+            {
+              "axis_returns": [
+                1010041,
+                1033920,
+                1016369
+              ],
+              "radians_per_service": 0.2029246405840541,
+              "joint_99pct": [
+                0.2006100590000291,
+                0.20525029243469448
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.07919461718641359,
+          "forecast_from_stock_interval": [
+            0.07638446128872407,
+            0.08192175107755344
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1045577,
+                1042257,
+                1044721
+              ],
+              "radians_per_service": 0.07932177530799644,
+              "joint_99pct": [
+                0.0770011633565426,
+                0.08167041059158238
+              ]
+            },
+            {
+              "axis_returns": [
+                1045489,
+                1042343,
+                1044779
+              ],
+              "radians_per_service": 0.07915238610418254,
+              "joint_99pct": [
+                0.07682929105900496,
+                0.08150342068126554
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.07765699750065494,
+          "forecast_from_stock_interval": [
+            0.07499850672324199,
+            0.08022744238050519
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1046369,
+                1042951,
+                1043969
+              ],
+              "radians_per_service": 0.0770772171985378,
+              "joint_99pct": [
+                0.07476879463088315,
+                0.07941518607646694
+              ]
+            },
+            {
+              "axis_returns": [
+                1046424,
+                1043005,
+                1043820
+              ],
+              "radians_per_service": 0.07720137768834509,
+              "joint_99pct": [
+                0.07489502746375118,
+                0.07953734922577234
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_squared_mismatch": 0.64,
+      "stock_booking": {
+        "swap_records": {
+          "aa": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "bb": {
+            "born_probability": 0.9999999999999999,
+            "yes": 1048576,
+            "no": 0
+          },
+          "ab": {
+            "born_probability": 0.8399999999999999,
+            "yes": 880356,
+            "no": 168220
+          }
+        },
+        "raw_phi": 0.6417083740234375,
+        "phi_estimate": 0.6417083740234375,
+        "phi_interval": [
+          0.6309431477858913,
+          0.6524736002609837
+        ],
+        "alpha": 8e-05
+      },
+      "panels": [
+        {
+          "sector": 0,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.43864713419809714,
+          "forecast_from_stock_interval": [
+            0.4344475536160292,
+            0.4428237936641312
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                859901,
+                1024449,
+                881660
+              ],
+              "radians_per_service": 0.43828275290352225,
+              "joint_99pct": [
+                0.43607269205174537,
+                0.44049863290525404
+              ]
+            },
+            {
+              "axis_returns": [
+                859678,
+                1024318,
+                882035
+              ],
+              "radians_per_service": 0.4382658368390013,
+              "joint_99pct": [
+                0.43605520929921887,
+                0.4404822784593962
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 0,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.4071986844934526,
+          "forecast_from_stock_interval": [
+            0.40376867904248676,
+            0.4106000379087684
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                899306,
+                990307,
+                923760
+              ],
+              "radians_per_service": 0.4071486675275628,
+              "joint_99pct": [
+                0.40482046549400613,
+                0.4094819716793791
+              ]
+            },
+            {
+              "axis_returns": [
+                899489,
+                989930,
+                923906
+              ],
+              "radians_per_service": 0.40716963737303846,
+              "joint_99pct": [
+                0.4048407468030805,
+                0.40950362237384635
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.16754829619593672,
+          "forecast_from_stock_interval": [
+            0.16594419915208086,
+            0.16914363815252775
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1031319,
+                1019808,
+                1036391
+              ],
+              "radians_per_service": 0.16723735325527858,
+              "joint_99pct": [
+                0.16491787607261688,
+                0.16957017797075172
+              ]
+            },
+            {
+              "axis_returns": [
+                1031178,
+                1019828,
+                1036460
+              ],
+              "radians_per_service": 0.16731252685384124,
+              "joint_99pct": [
+                0.16499315948469082,
+                0.16964523868450937
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.15553605730225412,
+          "forecast_from_stock_interval": [
+            0.15422591180158257,
+            0.1568352586991542
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1039860,
+                1025820,
+                1029641
+              ],
+              "radians_per_service": 0.15554418885315446,
+              "joint_99pct": [
+                0.15323139685593679,
+                0.15787153939218787
+              ]
+            },
+            {
+              "axis_returns": [
+                1039891,
+                1025648,
+                1029749
+              ],
+              "radians_per_service": 0.15559618230311817,
+              "joint_99pct": [
+                0.153284107513576,
+                0.15792283169318969
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_squared_mismatch": 1.44,
+      "stock_booking": {
+        "swap_records": {
+          "aa": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "bb": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "ab": {
+            "born_probability": 0.64,
+            "yes": 670405,
+            "no": 378171
+          }
+        },
+        "raw_phi": 1.4426078796386719,
+        "phi_estimate": 1.4426078796386719,
+        "phi_interval": [
+          1.4318426534011257,
+          1.453373105876218
+        ],
+        "alpha": 8e-05
+      },
+      "panels": [
+        {
+          "sector": 0,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.7121724846152473,
+          "forecast_from_stock_interval": [
+            0.7088082366284207,
+            0.7155313772095928
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                609757,
+                1000356,
+                629105
+              ],
+              "radians_per_service": 0.7121818405575868,
+              "joint_99pct": [
+                0.7099813490503747,
+                0.7143853522241076
+              ]
+            },
+            {
+              "axis_returns": [
+                609925,
+                1000212,
+                629577
+              ],
+              "radians_per_service": 0.7119329421695153,
+              "joint_99pct": [
+                0.709732051216572,
+                0.7141368531525064
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 0,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.6105365425327591,
+          "forecast_from_stock_interval": [
+            0.6082542620404495,
+            0.6128103232202762
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                734458,
+                921751,
+                783374
+              ],
+              "radians_per_service": 0.6104013995907184,
+              "joint_99pct": [
+                0.6080534450591314,
+                0.6127522702972265
+              ]
+            },
+            {
+              "axis_returns": [
+                733837,
+                921661,
+                783581
+              ],
+              "radians_per_service": 0.610650375831482,
+              "joint_99pct": [
+                0.6083024706628108,
+                0.6130011957356907
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.27202568327056287,
+          "forecast_from_stock_interval": [
+            0.27074065488617854,
+            0.2733086660770426
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                994243,
+                972553,
+                1026392
+              ],
+              "radians_per_service": 0.2725408859861346,
+              "joint_99pct": [
+                0.2702457892809925,
+                0.27484445005231134
+              ]
+            },
+            {
+              "axis_returns": [
+                994467,
+                973027,
+                1026773
+              ],
+              "radians_per_service": 0.27155848313693337,
+              "joint_99pct": [
+                0.2692645087830238,
+                0.2738609756122685
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.23320420787366816,
+          "forecast_from_stock_interval": [
+            0.23233245429746677,
+            0.23407271481333655
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1028857,
+                997766,
+                1006149
+              ],
+              "radians_per_service": 0.233804475729012,
+              "joint_99pct": [
+                0.2314866124944277,
+                0.23613184109455254
+              ]
+            },
+            {
+              "axis_returns": [
+                1029008,
+                998093,
+                1006503
+              ],
+              "radians_per_service": 0.23292918985255598,
+              "joint_99pct": [
+                0.23061144090038757,
+                0.23525648021162318
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_squared_mismatch": 1.9,
+      "stock_booking": {
+        "swap_records": {
+          "aa": {
+            "born_probability": 1.0,
+            "yes": 1048576,
+            "no": 0
+          },
+          "bb": {
+            "born_probability": 0.9999999999999999,
+            "yes": 1048576,
+            "no": 0
+          },
+          "ab": {
+            "born_probability": 0.525,
+            "yes": 550180,
+            "no": 498396
+          }
+        },
+        "raw_phi": 1.9012298583984375,
+        "phi_estimate": 1.9012298583984375,
+        "phi_interval": [
+          1.8904646321608913,
+          1.9119950846359837
+        ],
+        "alpha": 8e-05
+      },
+      "panels": [
+        {
+          "sector": 0,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.8513263895687576,
+          "forecast_from_stock_interval": [
+            0.8481380980966599,
+            0.8545115459178836
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                475169,
+                979988,
+                482959
+              ],
+              "radians_per_service": 0.8509254531849845,
+              "joint_99pct": [
+                0.8487105179884936,
+                0.853142403373239
+              ]
+            },
+            {
+              "axis_returns": [
+                476381,
+                979903,
+                481750
+              ],
+              "radians_per_service": 0.8509480264996374,
+              "joint_99pct": [
+                0.8487329285968519,
+                0.853165138684441
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 0,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.6545084971874737,
+            0.16362712429686843
+          ],
+          "forecast": 0.7008980085509414,
+          "forecast_from_stock_interval": [
+            0.6989108640686535,
+            0.7028795351041026
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                649122,
+                885243,
+                710745
+              ],
+              "radians_per_service": 0.7005949683526943,
+              "joint_99pct": [
+                0.6982360630684357,
+                0.7029561546157048
+              ]
+            },
+            {
+              "axis_returns": [
+                649223,
+                884274,
+                711350
+              ],
+              "radians_per_service": 0.7006659146664231,
+              "joint_99pct": [
+                0.6983063358830044,
+                0.703027770429153
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": true,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.3251777452955314,
+          "forecast_from_stock_interval": [
+            0.3239599263192316,
+            0.326394366761415
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                966719,
+                942042,
+                1022173
+              ],
+              "radians_per_service": 0.324932396869836,
+              "joint_99pct": [
+                0.3226519122469968,
+                0.32722009419621406
+              ]
+            },
+            {
+              "axis_returns": [
+                966643,
+                941455,
+                1022022
+              ],
+              "radians_per_service": 0.3255677129832702,
+              "joint_99pct": [
+                0.323287124004019,
+                0.32785549796710584
+              ]
+            }
+          ]
+        },
+        {
+          "sector": 1,
+          "commutator": false,
+          "coefficients_A_B": [
+            0.09549150281252627,
+            0.023872875703131576
+          ],
+          "forecast": 0.26771921661934517,
+          "forecast_from_stock_interval": [
+            0.26696019496766804,
+            0.26847609241304227
+          ],
+          "readers": [
+            {
+              "axis_returns": [
+                1023162,
+                982122,
+                993062
+              ],
+              "radians_per_service": 0.26768824453964535,
+              "joint_99pct": [
+                0.2653699504304293,
+                0.27001477982105265
+              ]
+            },
+            {
+              "axis_returns": [
+                1023083,
+                981955,
+                993458
+              ],
+              "radians_per_service": 0.2675490931520252,
+              "joint_99pct": [
+                0.2652305830974532,
+                0.26987584525617003
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

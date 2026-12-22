@@ -1,0 +1,533 @@
+{
+  "constant_volume_word_dimension": 4094,
+  "edge_space_tangent_dimension_at_fixed_volume": 29,
+  "full_tangent_dimension": 4095,
+  "held_meshes": {
+    "anticopy": [
+      {
+        "all_clock_area": 16.7006125015,
+        "all_clock_volume": 5.839380543,
+        "changed": false,
+        "expected_area": 16.7006128887,
+        "expected_volume": 5.8393807449,
+        "min_word_probability": 2.96468853e-05,
+        "path": "ordinary",
+        "strain": 0
+      },
+      {
+        "all_clock_area": 16.7014082036,
+        "all_clock_volume": 5.839380829,
+        "changed": false,
+        "expected_area": 16.7014080464,
+        "expected_volume": 5.8393807449,
+        "min_word_probability": 2.41420876e-05,
+        "path": "ceiling_split",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 16.6998654115,
+        "all_clock_volume": 5.8393805914,
+        "changed": false,
+        "expected_area": 16.699865702,
+        "expected_volume": 5.8393807449,
+        "min_word_probability": 2.89772002e-05,
+        "path": "ceiling_split",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 16.7010040702,
+        "all_clock_volume": 5.83938052,
+        "changed": false,
+        "expected_area": 16.7010045006,
+        "expected_volume": 5.8393807449,
+        "min_word_probability": 2.68964035e-05,
+        "path": "ceiling_split",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 16.7002330025,
+        "all_clock_volume": 5.8393806048,
+        "changed": false,
+        "expected_area": 16.7002332694,
+        "expected_volume": 5.8393807449,
+        "min_word_probability": 2.93062842e-05,
+        "path": "ceiling_split",
+        "strain": 0.0078125
+      }
+    ],
+    "independent": [
+      {
+        "all_clock_area": 17.1259903016,
+        "all_clock_volume": 6.0671066265,
+        "changed": false,
+        "expected_area": 17.125990651,
+        "expected_volume": 6.0671068122,
+        "min_word_probability": 0.000244140625,
+        "path": "ordinary",
+        "strain": 0
+      }
+    ],
+    "opposite_source": [
+      {
+        "all_clock_area": 17.687586885,
+        "all_clock_volume": 6.3590454291,
+        "changed": false,
+        "expected_area": 17.6875867349,
+        "expected_volume": 6.3590453464,
+        "min_word_probability": 7.1780259e-06,
+        "path": "ordinary",
+        "strain": 0
+      },
+      {
+        "all_clock_area": 17.6861505258,
+        "all_clock_volume": 6.359045411,
+        "changed": false,
+        "expected_area": 17.686150399,
+        "expected_volume": 6.3590453464,
+        "min_word_probability": 8.3893178e-06,
+        "path": "ceiling_split",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.6890936389,
+        "all_clock_volume": 6.3590452557,
+        "changed": false,
+        "expected_area": 17.6890938117,
+        "expected_volume": 6.3590453464,
+        "min_word_probability": 5.966734e-06,
+        "path": "ceiling_split",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.6868592786,
+        "all_clock_volume": 6.3590450832,
+        "changed": false,
+        "expected_area": 17.6868597698,
+        "expected_volume": 6.3590453464,
+        "min_word_probability": 7.7836718e-06,
+        "path": "ceiling_split",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.6883313501,
+        "all_clock_volume": 6.359045329,
+        "changed": false,
+        "expected_area": 17.688331385,
+        "expected_volume": 6.3590453464,
+        "min_word_probability": 6.57238e-06,
+        "path": "ceiling_split",
+        "strain": 0.0078125
+      }
+    ],
+    "ordinary": [
+      {
+        "all_clock_area": 17.5112424735,
+        "all_clock_volume": 6.2692065957,
+        "changed": false,
+        "expected_area": 17.5112433053,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.96468853e-05,
+        "path": "ordinary",
+        "strain": 0
+      },
+      {
+        "all_clock_area": 17.5083037209,
+        "all_clock_volume": 6.2676856551,
+        "changed": false,
+        "expected_area": 17.508303942,
+        "expected_volume": 6.2676857745,
+        "min_word_probability": 3.02501156e-05,
+        "path": "one_dimer",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5141389127,
+        "all_clock_volume": 6.2706942431,
+        "changed": false,
+        "expected_area": 17.5141386539,
+        "expected_volume": 6.270694101,
+        "min_word_probability": 2.90492142e-05,
+        "path": "one_dimer",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5097789338,
+        "all_clock_volume": 6.2684505977,
+        "changed": false,
+        "expected_area": 17.509779084,
+        "expected_volume": 6.2684506805,
+        "min_word_probability": 2.99478191e-05,
+        "path": "one_dimer",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5126969683,
+        "all_clock_volume": 6.2699550907,
+        "changed": false,
+        "expected_area": 17.5126965219,
+        "expected_volume": 6.2699548523,
+        "min_word_probability": 2.93473414e-05,
+        "path": "one_dimer",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5064226107,
+        "all_clock_volume": 6.2665888125,
+        "changed": false,
+        "expected_area": 17.5064222457,
+        "expected_volume": 6.2665886141,
+        "min_word_probability": 2.91836904e-05,
+        "path": "one_cross",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5160486944,
+        "all_clock_volume": 6.2718052358,
+        "changed": false,
+        "expected_area": 17.5160484564,
+        "expected_volume": 6.2718051092,
+        "min_word_probability": 2.91836904e-05,
+        "path": "one_cross",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5088344863,
+        "all_clock_volume": 6.2679002237,
+        "changed": false,
+        "expected_area": 17.508834613,
+        "expected_volume": 6.2679002914,
+        "min_word_probability": 2.94152737e-05,
+        "path": "one_cross",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5136484469,
+        "all_clock_volume": 6.2705089282,
+        "changed": false,
+        "expected_area": 17.51364802,
+        "expected_volume": 6.2705087035,
+        "min_word_probability": 2.94152737e-05,
+        "path": "one_cross",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5070478991,
+        "all_clock_volume": 6.266954227,
+        "changed": false,
+        "expected_area": 17.5070478748,
+        "expected_volume": 6.2669542089,
+        "min_word_probability": 2.95357936e-05,
+        "path": "mixed",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5154109725,
+        "all_clock_volume": 6.2714350278,
+        "changed": false,
+        "expected_area": 17.5154107455,
+        "expected_volume": 6.2714349097,
+        "min_word_probability": 2.9139655e-05,
+        "path": "mixed",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5091491264,
+        "all_clock_volume": 6.2680837704,
+        "changed": false,
+        "expected_area": 17.5091490669,
+        "expected_volume": 6.2680837397,
+        "min_word_probability": 2.95919466e-05,
+        "path": "mixed",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5133307095,
+        "all_clock_volume": 6.2703241901,
+        "changed": false,
+        "expected_area": 17.5133305458,
+        "expected_volume": 6.2703241044,
+        "min_word_probability": 2.93928289e-05,
+        "path": "mixed",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5112432939,
+        "all_clock_volume": 6.2692070318,
+        "changed": false,
+        "expected_area": 17.5112433053,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.5832188e-05,
+        "path": "parity",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5112431224,
+        "all_clock_volume": 6.2692069482,
+        "changed": false,
+        "expected_area": 17.5112433053,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.34615825e-05,
+        "path": "parity",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5112429984,
+        "all_clock_volume": 6.2692068767,
+        "changed": false,
+        "expected_area": 17.5112433053,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.77395366e-05,
+        "path": "parity",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5112433811,
+        "all_clock_volume": 6.2692070851,
+        "changed": false,
+        "expected_area": 17.5112433053,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.15542339e-05,
+        "path": "parity",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5003005646,
+        "all_clock_volume": 6.2633315408,
+        "changed": false,
+        "expected_area": 17.5003004883,
+        "expected_volume": 6.263331498,
+        "min_word_probability": 3.20713373e-05,
+        "path": "scale",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5221893922,
+        "all_clock_volume": 6.2750861789,
+        "changed": false,
+        "expected_area": 17.5221895424,
+        "expected_volume": 6.2750862616,
+        "min_word_probability": 2.72224332e-05,
+        "path": "scale",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5057713431,
+        "all_clock_volume": 6.266268744,
+        "changed": false,
+        "expected_area": 17.5057714693,
+        "expected_volume": 6.2662688115,
+        "min_word_probability": 3.08591113e-05,
+        "path": "scale",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5167157939,
+        "all_clock_volume": 6.2721460863,
+        "changed": false,
+        "expected_area": 17.5167159964,
+        "expected_volume": 6.2721461931,
+        "min_word_probability": 2.84346593e-05,
+        "path": "scale",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5110528803,
+        "all_clock_volume": 6.2692068848,
+        "changed": false,
+        "expected_area": 17.5110531767,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.43480195e-05,
+        "path": "fixed_split",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5114362069,
+        "all_clock_volume": 6.2692070263,
+        "changed": false,
+        "expected_area": 17.5114362375,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.49445123e-05,
+        "path": "fixed_split",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5111477389,
+        "all_clock_volume": 6.2692069623,
+        "changed": false,
+        "expected_area": 17.5111478911,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.19976068e-05,
+        "path": "fixed_split",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5113394849,
+        "all_clock_volume": 6.269207079,
+        "changed": false,
+        "expected_area": 17.5113394204,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.72958541e-05,
+        "path": "fixed_split",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5110748065,
+        "all_clock_volume": 6.2692074187,
+        "changed": false,
+        "expected_area": 17.5110741002,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.23441532e-05,
+        "path": "fixed_local",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5114203024,
+        "all_clock_volume": 6.2692070365,
+        "changed": false,
+        "expected_area": 17.5114203072,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.38443942e-05,
+        "path": "fixed_local",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5111578008,
+        "all_clock_volume": 6.2692070816,
+        "changed": false,
+        "expected_area": 17.5111577276,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.09956781e-05,
+        "path": "fixed_local",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5113311112,
+        "all_clock_volume": 6.2692071894,
+        "changed": false,
+        "expected_area": 17.5113308322,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.67460049e-05,
+        "path": "fixed_local",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 17.5103433555,
+        "all_clock_volume": 6.2692069929,
+        "changed": false,
+        "expected_area": 17.5103434503,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.35965526e-05,
+        "path": "ceiling_split",
+        "strain": -0.015625
+      },
+      {
+        "all_clock_area": 17.5122084838,
+        "all_clock_volume": 6.2692070898,
+        "changed": false,
+        "expected_area": 17.5122084051,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.5697218e-05,
+        "path": "ceiling_split",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 17.5107852526,
+        "all_clock_volume": 6.2692070339,
+        "changed": false,
+        "expected_area": 17.5107852641,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 3.16217189e-05,
+        "path": "ceiling_split",
+        "strain": -0.0078125
+      },
+      {
+        "all_clock_area": 17.5117176473,
+        "all_clock_volume": 6.2692070376,
+        "changed": false,
+        "expected_area": 17.5117176576,
+        "expected_volume": 6.2692070431,
+        "min_word_probability": 2.76720516e-05,
+        "path": "ceiling_split",
+        "strain": 0.0078125
+      },
+      {
+        "all_clock_area": 8.244752759,
+        "all_clock_volume": 2.0260274078,
+        "changed": true,
+        "expected_area": 8.2447526038,
+        "expected_volume": 2.0260273503,
+        "min_word_probability": 2.96468853e-05,
+        "path": "ceiling_split",
+        "strain": 0.0
+      },
+      {
+        "all_clock_area": 8.2426548084,
+        "all_clock_volume": 2.0251835451,
+        "changed": true,
+        "expected_area": 8.2426548802,
+        "expected_volume": 2.0251835714,
+        "min_word_probability": 2.5697218e-05,
+        "path": "ceiling_split",
+        "strain": 0.015625
+      },
+      {
+        "all_clock_area": 8.2467219588,
+        "all_clock_volume": 2.0268201116,
+        "changed": true,
+        "expected_area": 8.2467219344,
+        "expected_volume": 2.0268201023,
+        "min_word_probability": 3.35965526e-05,
+        "path": "ceiling_split",
+        "strain": -0.015625
+      }
+    ]
+  },
+  "max_spectrum_change_on_halving_step": 4e-09,
+  "orbits": 24,
+  "ordinary_fixed_volume_envelope_eigenvalues": [
+    -0.894754,
+    -0.791713,
+    -0.791713,
+    -0.791713,
+    -0.581038,
+    -0.581038,
+    -0.581038,
+    -0.519909,
+    -0.519909,
+    -0.30202,
+    -0.30202,
+    -0.256592,
+    -0.256592,
+    -0.256592,
+    -0.092784,
+    -0.092784,
+    -0.092784,
+    0.102105,
+    0.102105,
+    0.102105,
+    0.121796,
+    7.233289,
+    7.233289,
+    7.233289,
+    7.823403,
+    7.823403,
+    9.39388,
+    9.39388,
+    9.39388
+  ],
+  "squared_edge_jacobian": {
+    "prime": 1009,
+    "ranks": [
+      30,
+      30
+    ],
+    "roots": [
+      85,
+      924
+    ]
+  },
+  "symmetric_shape_classes": [
+    6,
+    24
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "bookings": 150,
+  "class": "Exact finite channel effects and prospective count budgets",
+  "coherent_small_rotation_control": {
+    "angle": 0.001,
+    "single_loss": 9.99999666666711e-07,
+    "union_of_individually_observed_losses": 0.00014999995000000666,
+    "unmonitored_final_loss": 0.02233175543719699,
+    "unmonitored_upper": 0.022499992500001
+  },
+  "dimensions": [
+    9,
+    18,
+    9
+  ],
+  "edge_stabilizer_multiplicities_source_target": [
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "forecast_if_zero_errors_two_meters_familywise_99_percent": {
+    "1073741824": {
+      "unmonitored_150_loss_upper": 0.004065667535638097,
+      "zero_error_upper_each": 1.0038685273180485e-08
+    },
+    "16777216": {
+      "unmonitored_150_loss_upper": 0.26020263999991833,
+      "zero_error_upper_each": 6.42475654320786e-07
+    },
+    "4294967296": {
+      "unmonitored_150_loss_upper": 0.0010164168877358326,
+      "zero_error_upper_each": 2.5096713277427966e-09
+    }
+  },
+  "group_order": 60,
+  "intertwiner_multiplicities_mixed_to_11_by_target": {
+    "alternating": 0,
+    "quadrupole": 1,
+    "scalar": 0
+  },
+  "prior_optical_start_counts": [
+    {
+      "arms": {
+        "equalized_reader": {
+          "agreed_single": 0,
+          "at_launch": 0,
+          "incomplete": 6
+        },
+        "native": {
+          "agreed_single": 351,
+          "at_launch": 351,
+          "incomplete": 6
+        },
+        "quarter_exchange": {
+          "agreed_single": 351,
+          "at_launch": 33,
+          "incomplete": 6
+        },
+        "sector_loss": {
+          "agreed_single": 0,
+          "at_launch": 0,
+          "incomplete": 6
+        }
+      },
+      "original_singles": 357,
+      "seed": 440871
+    },
+    {
+      "arms": {
+        "equalized_reader": {
+          "agreed_single": 0,
+          "at_launch": 0,
+          "incomplete": 8
+        },
+        "native": {
+          "agreed_single": 384,
+          "at_launch": 384,
+          "incomplete": 8
+        },
+        "quarter_exchange": {
+          "agreed_single": 384,
+          "at_launch": 26,
+          "incomplete": 8
+        },
+        "sector_loss": {
+          "agreed_single": 0,
+          "at_launch": 0,
+          "incomplete": 8
+        }
+      },
+      "original_singles": 392,
+      "seed": 440872
+    }
+  ],
+  "settings": 120,
+  "tested_service_contrasts": [
+    0.0,
+    1.4142135623730951
+  ],
+  "transition_tables_input_then_output": {
+    "equivariant_conversion_active": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.7222222222222222,
+        0.2777777777777778
+      ],
+      [
+        0.0,
+        0.5555555555555556,
+        0.4444444444444444
+      ]
+    ],
+    "equivariant_conversion_idle": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_both_settings": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "quarter_exchange_both_settings": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "seam_covariant_conversion_active": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "seam_covariant_conversion_idle": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

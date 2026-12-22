@@ -1,0 +1,106 @@
+{
+  "reviewed_date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "openwave_main": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "rer_main": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "published_m10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "proposed_local_law_release": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "upstream_sources": {
+    "MODELS.md": {
+      "sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md"
+    },
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md": {
+      "sha256": "7465aa203e9492a14766b91f791e51ef863c5cedd8bc43d5cca51f717a3ee89d",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/m10_theory_canonical.md"
+    },
+    "openwave/xperiments/m10_oph/research/m10_roadmap.md": {
+      "sha256": "075af8c2bddd184b64b08edbc43b2914ff37235daf16879131d9e34c2d18dd5c",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/m10_roadmap.md"
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md": {
+      "sha256": "54cf2e31971b5050576bb7f1978d78add1d9c091defad4242e27515d7b55cddb",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md"
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md": {
+      "sha256": "88ac00e0fd5be7ecebf3a6ca4b6238c0f9186eb0ab4c857fd7669cbba8180ef4",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md"
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md": {
+      "sha256": "5332d6a56520cc5b172928dfba31d839427cd43a530fc473f28769d900aecaad",
+      "url": "https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md"
+    }
+  },
+  "rows": {
+    "OW-01": {
+      "title": "Charge quantization",
+      "simplest_test": "integer topological charge; a split e → e/2 + e/2 impossible",
+      "regime": "static",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 101,
+      "m10_line": 435
+    },
+    "OW-02": {
+      "title": "Electron rest energy (mass)",
+      "simplest_test": "a localized state the dynamics selects, set to 511 keV by one anchor; validated when a second quantity fixed by that anchor agrees with measurement",
+      "regime": "static",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 102,
+      "m10_line": 436
+    },
+    "OW-03": {
+      "title": "de Broglie clock (Zitterbewegung)",
+      "simplest_test": "self-starting frequency-rigid internal oscillation at ω = mc²/ℏ",
+      "regime": "dynamic",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 103,
+      "m10_line": 437
+    },
+    "OW-04": {
+      "title": "Particle stability (Derrick escape)",
+      "simplest_test": "the particle state persists in free evolution",
+      "regime": "dynamic",
+      "official_cell": "⚠️ [partially validated]",
+      "criterion_line": 104,
+      "m10_line": 438
+    },
+    "OW-05": {
+      "title": "Magnetic moment μ (g ≈ 2, magnetostatics)",
+      "simplest_test": "intrinsic magnetostatics: a stationary state sources a static dipole B from internal circulation, g ≈ 2; dipole Larmor response",
+      "regime": "dynamic",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 105,
+      "m10_line": 439
+    },
+    "OW-06": {
+      "title": "Angular momentum J (spin ℏ/2)",
+      "simplest_test": "field-carried J = ℏ/2 on the electron state",
+      "regime": "dynamic",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 106,
+      "m10_line": 440
+    },
+    "OW-07": {
+      "title": "Spin-½ statistics (720° double cover)",
+      "simplest_test": "a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial",
+      "regime": "static",
+      "official_cell": "🚧 [not yet tested]",
+      "criterion_line": 107,
+      "m10_line": 441
+    }
+  },
+  "open_pull_requests_at_check": 0,
+  "admission_thread": {
+    "url": "https://github.com/openwave-labs/openwave/discussions/712",
+    "open": true,
+    "last_activity": "2026-11-25T14:36:36Z"
+  },
+  "local_review_tasks_are_registered_upstream": false,
+  "public_demonstration": {
+    "url": "https://floatingpragma.ai/oph/simulation/openwave/row-4/",
+    "http_status": 200,
+    "law": "Interval Echo",
+    "view": "The stability of a prepared pair"
+  },
+  "mamenas_visser_observer_atlas": "http://127.0.0.1:8765/#particles/e"
+}

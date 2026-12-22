@@ -1,0 +1,2513 @@
+{
+  "schema": "oph.mv.repair_inertia.v1",
+  "bookings_sha256": "d95fc7a5b7caa8cc8b9f5c875495e3c93ce33b0b9cd367552faced373ef899b9",
+  "ticks": 240,
+  "shots_per_position_bank": 17179869184,
+  "bounded_coordinate_means": 352,
+  "joint_alpha_for_motion": 0.01,
+  "independent_clock_replays": [
+    {
+      "seed": 31,
+      "booked_bits_to_read": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reunion": {
+        "traveller": 354,
+        "home": 383
+      }
+    },
+    {
+      "seed": 2026112301,
+      "booked_bits_to_read": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reunion": {
+        "traveller": 394,
+        "home": 393
+      }
+    }
+  ],
+  "minimum_launch_fraction_within_one_eighth_ring": 0.9986337045,
+  "momentum_impulse": "8 integer windings, Gaussian momentum envelope over 13 winding bins",
+  "units": "site=1, accepted tick=1, hbar=1",
+  "panels": [
+    {
+      "arm": "0/sector0/full",
+      "booked_phi": 0.0,
+      "sector": 0,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.0,
+      "gap_from_three_axis_counts": [
+        0.0,
+        0.0
+      ],
+      "curvature_at_zero": null,
+      "band_mass_at_zero": null,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 1.0,
+          "finite_mass_forecast": null,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -1.0000009481,
+                0.9999992205
+              ],
+              "velocity_halfwidths": [
+                0.0001497559,
+                0.0001497559
+              ],
+              "finite_curvature": 40.7436688665,
+              "curvature_joint_interval": [
+                40.737567262,
+                40.749770471
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            },
+            {
+              "velocity_minus_plus": [
+                -0.9999999316,
+                0.9999950652
+              ],
+              "velocity_halfwidths": [
+                0.0001497559,
+                0.0001497558
+              ],
+              "finite_curvature": 40.7435635065,
+              "curvature_joint_interval": [
+                40.7374619041,
+                40.7496651089
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 1.0,
+          "finite_mass_forecast": null,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.9999994269,
+                0.9999925218
+              ],
+              "velocity_halfwidths": [
+                0.0002995117,
+                0.0002995117
+              ],
+              "finite_curvature": 81.487002824,
+              "curvature_joint_interval": [
+                81.4625964131,
+                81.5114092348
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            },
+            {
+              "velocity_minus_plus": [
+                -0.9999995769,
+                0.999994573
+              ],
+              "velocity_halfwidths": [
+                0.0002995116,
+                0.0002995117
+              ],
+              "finite_curvature": 81.4870925109,
+              "curvature_joint_interval": [
+                81.4626861051,
+                81.5114989167
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "0.16/sector0/full",
+      "booked_phi": 0.1599693298,
+      "sector": 0,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.2073341995,
+      "gap_from_three_axis_counts": [
+        0.2069761825,
+        0.2065592186
+      ],
+      "curvature_at_zero": 4.5434635863,
+      "band_mass_at_zero": 0.2200964046,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.1106495198,
+          "finite_mass_forecast": 0.2218147232,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.1106513468,
+                0.1106499875
+              ],
+              "velocity_halfwidths": [
+                0.0001497749,
+                0.0001497749
+              ],
+              "finite_curvature": 4.5083137619,
+              "curvature_joint_interval": [
+                4.5022113855,
+                4.5144161384
+              ],
+              "finite_mass": 0.2218124232,
+              "mass_joint_interval": [
+                0.2215125875,
+                0.2221130716
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.1106444109,
+                0.1106524178
+              ],
+              "velocity_halfwidths": [
+                0.0001497749,
+                0.0001497748
+              ],
+              "finite_curvature": 4.5082219735,
+              "curvature_joint_interval": [
+                4.5021195967,
+                4.5143243503
+              ],
+              "finite_mass": 0.2218169393,
+              "mass_joint_interval": [
+                0.2215170915,
+                0.2221176001
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0556475747,
+          "finite_mass_forecast": 0.2205279631,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0556434763,
+                0.0556521765
+              ],
+              "velocity_halfwidths": [
+                0.0002995159,
+                0.0002995157
+              ],
+              "finite_curvature": 4.5345928409,
+              "curvature_joint_interval": [
+                4.5101860974,
+                4.5589995845
+              ],
+              "finite_mass": 0.2205269657,
+              "mass_joint_interval": [
+                0.2193463679,
+                0.2217203411
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0556573692,
+                0.0556572939
+              ],
+              "velocity_halfwidths": [
+                0.0002995159,
+                0.0002995156
+              ],
+              "finite_curvature": 4.535367391,
+              "curvature_joint_interval": [
+                4.5109606544,
+                4.5597741275
+              ],
+              "finite_mass": 0.2204893041,
+              "mass_joint_interval": [
+                0.2193091087,
+                0.2216822705
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "0.16/sector1/full",
+      "booked_phi": 0.1599693298,
+      "sector": 1,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.0791946172,
+      "gap_from_three_axis_counts": [
+        0.0793217753,
+        0.0791523861
+      ],
+      "curvature_at_zero": 12.5213509788,
+      "band_mass_at_zero": 0.0798635867,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.2915142713,
+          "finite_mass_forecast": 0.0841937943,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.2915136993,
+                0.291513039
+              ],
+              "velocity_halfwidths": [
+                0.0001498677,
+                0.0001498678
+              ],
+              "finite_curvature": 11.8773231824,
+              "curvature_joint_interval": [
+                11.8712170209,
+                11.8834293439
+              ],
+              "finite_mass": 0.0841940549,
+              "mass_joint_interval": [
+                0.0841507928,
+                0.0842373615
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.2915174883,
+                0.2915157463
+              ],
+              "velocity_halfwidths": [
+                0.0001498678,
+                0.0001498677
+              ],
+              "finite_curvature": 11.8774555232,
+              "curvature_joint_interval": [
+                11.8713493622,
+                11.8835616842
+              ],
+              "finite_mass": 0.0841931168,
+              "mass_joint_interval": [
+                0.0841498556,
+                0.0842364225
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.1515421965,
+          "finite_mass_forecast": 0.080979731,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.1515373661,
+                0.1515433537
+              ],
+              "velocity_halfwidths": [
+                0.0002995387,
+                0.0002995388
+              ],
+              "finite_curvature": 12.3486194448,
+              "curvature_joint_interval": [
+                12.3242108285,
+                12.3730280611
+              ],
+              "finite_mass": 0.0809807124,
+              "mass_joint_interval": [
+                0.0808209595,
+                0.0811410981
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.1515362331,
+                0.1515421403
+              ],
+              "velocity_halfwidths": [
+                0.0002995388,
+                0.0002995388
+              ],
+              "finite_curvature": 12.3485238435,
+              "curvature_joint_interval": [
+                12.324115226,
+                12.3729324611
+              ],
+              "finite_mass": 0.0809813394,
+              "mass_joint_interval": [
+                0.080821584,
+                0.0811417276
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "0.64/sector0/full",
+      "booked_phi": 0.641708374,
+      "sector": 0,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.4386471342,
+      "gap_from_three_axis_counts": [
+        0.4382827529,
+        0.4382658368
+      ],
+      "curvature_at_zero": 1.6624815712,
+      "band_mass_at_zero": 0.6015104271,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.0407438242,
+          "finite_mass_forecast": 0.6023904988,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0407492127,
+                0.0407442837
+              ],
+              "velocity_halfwidths": [
+                0.0001497591,
+                0.0001497591
+              ],
+              "finite_curvature": 1.6601718752,
+              "curvature_joint_interval": [
+                1.6540701415,
+                1.6662736089
+              ],
+              "finite_mass": 0.602347272,
+              "mass_joint_interval": [
+                0.6001415342,
+                0.6045692833
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0407481104,
+                0.0407510814
+              ],
+              "velocity_halfwidths": [
+                0.0001497591,
+                0.0001497591
+              ],
+              "finite_curvature": 1.6602879008,
+              "curvature_joint_interval": [
+                1.6541861669,
+                1.6663896346
+              ],
+              "finite_mass": 0.6023051782,
+              "mass_joint_interval": [
+                0.6000997481,
+                0.6045268785
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0203942533,
+          "finite_mass_forecast": 0.6017306001,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0203896758,
+                0.020398494
+              ],
+              "velocity_halfwidths": [
+                0.0002995126,
+                0.0002995125
+              ],
+              "finite_curvature": 1.6618595441,
+              "curvature_joint_interval": [
+                1.6374530664,
+                1.6862660218
+              ],
+              "finite_mass": 0.60173557,
+              "mass_joint_interval": [
+                0.5930262409,
+                0.6107045268
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0203893968,
+                0.020398827
+              ],
+              "velocity_halfwidths": [
+                0.0002995125,
+                0.0002995126
+              ],
+              "finite_curvature": 1.6618617469,
+              "curvature_joint_interval": [
+                1.6374552693,
+                1.6862682245
+              ],
+              "finite_mass": 0.6017347724,
+              "mass_joint_interval": [
+                0.5930254662,
+                0.6107037052
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "0.64/sector1/full",
+      "booked_phi": 0.641708374,
+      "sector": 1,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.1675482962,
+      "gap_from_three_axis_counts": [
+        0.1672373533,
+        0.1673125269
+      ],
+      "curvature_at_zero": 5.7433401767,
+      "band_mass_at_zero": 0.1741147084,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.1392705947,
+          "finite_mass_forecast": 0.1762302564,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.1392689966,
+                0.139267517
+              ],
+              "velocity_halfwidths": [
+                0.0001497852,
+                0.0001497852
+              ],
+              "finite_curvature": 5.6742992613,
+              "curvature_joint_interval": [
+                5.6681964644,
+                5.6804020583
+              ],
+              "finite_mass": 0.1762332147,
+              "mass_joint_interval": [
+                0.1760438768,
+                0.1764229603
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.1392742394,
+                0.1392735454
+              ],
+              "velocity_halfwidths": [
+                0.0001497851,
+                0.0001497852
+              ],
+              "finite_curvature": 5.674528875,
+              "curvature_joint_interval": [
+                5.6684260789,
+                5.6806316712
+              ],
+              "finite_mass": 0.1762260836,
+              "mass_joint_interval": [
+                0.176036761,
+                0.1764158139
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0702664173,
+          "finite_mass_forecast": 0.1746473889,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0702524297,
+                0.0702690697
+              ],
+              "velocity_halfwidths": [
+                0.0002995179,
+                0.0002995179
+              ],
+              "finite_curvature": 5.7253609593,
+              "curvature_joint_interval": [
+                5.7009540465,
+                5.7497678721
+              ],
+              "finite_mass": 0.1746614767,
+              "mass_joint_interval": [
+                0.1739200646,
+                0.1754092371
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0702629805,
+                0.0702534485
+              ],
+              "velocity_halfwidths": [
+                0.000299518,
+                0.000299518
+              ],
+              "finite_curvature": 5.7251543679,
+              "curvature_joint_interval": [
+                5.7007474469,
+                5.7495612889
+              ],
+              "finite_mass": 0.1746677794,
+              "mass_joint_interval": [
+                0.1739263136,
+                0.1754155941
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.44/sector0/full",
+      "booked_phi": 1.4426078796,
+      "sector": 0,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.7121724846,
+      "gap_from_three_axis_counts": [
+        0.7121818406,
+        0.7119329422
+      ],
+      "curvature_at_zero": 0.295014897,
+      "band_mass_at_zero": 3.3896593368,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.0072370799,
+          "finite_mass_forecast": 3.391380643,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0072379585,
+                0.0072336469
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497565
+              ],
+              "finite_curvature": 0.2948131236,
+              "curvature_joint_interval": [
+                0.2887114914,
+                0.3009147558
+              ],
+              "finite_mass": 3.3919792572,
+              "mass_joint_interval": [
+                3.3232002772,
+                3.4636653888
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0072350619,
+                0.0072370445
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497567
+              ],
+              "finite_curvature": 0.2948233302,
+              "curvature_joint_interval": [
+                0.2887216945,
+                0.3009249658
+              ],
+              "finite_mass": 3.3918618294,
+              "mass_joint_interval": [
+                3.3230875254,
+                3.4635429863
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.003619918,
+          "finite_mass_forecast": 3.390089586,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0036055574,
+                0.0036055216
+              ],
+              "velocity_halfwidths": [
+                0.0002995123,
+                0.0002995121
+              ],
+              "finite_curvature": 0.2938057904,
+              "curvature_joint_interval": [
+                0.2693993427,
+                0.3182122381
+              ],
+              "finite_mass": 3.4036088894,
+              "mass_joint_interval": [
+                3.1425566973,
+                3.7119615434
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0036161071,
+                0.0036206087
+              ],
+              "velocity_halfwidths": [
+                0.0002995121,
+                0.0002995121
+              ],
+              "finite_curvature": 0.2948503241,
+              "curvature_joint_interval": [
+                0.2704438805,
+                0.3192567678
+              ],
+              "finite_mass": 3.3915512994,
+              "mass_joint_interval": [
+                3.1322750239,
+                3.6976248018
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.44/sector0/full/onsite",
+      "booked_phi": 1.4426078796,
+      "sector": 0,
+      "commutator": true,
+      "routed": false,
+      "gap_from_booked_stock": 0.7121724846,
+      "gap_from_three_axis_counts": [
+        0.7121818406,
+        0.7119329422
+      ],
+      "curvature_at_zero": null,
+      "band_mass_at_zero": null,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.0,
+          "finite_mass_forecast": null,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -2.6555e-06,
+                4.0289e-06
+              ],
+              "velocity_halfwidths": [
+                0.0001497565,
+                0.0001497566
+              ],
+              "finite_curvature": 0.0001361735,
+              "curvature_joint_interval": [
+                -0.0059654565,
+                0.0062378035
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            },
+            {
+              "velocity_minus_plus": [
+                8.734e-07,
+                1.1576e-06
+              ],
+              "velocity_halfwidths": [
+                0.0001497565,
+                0.0001497566
+              ],
+              "finite_curvature": 5.7883e-06,
+              "curvature_joint_interval": [
+                -0.0060958422,
+                0.0061074189
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0,
+          "finite_mass_forecast": null,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                7.4165e-06,
+                3.3342e-06
+              ],
+              "velocity_halfwidths": [
+                0.000299512,
+                0.0002995122
+              ],
+              "finite_curvature": -0.0001663314,
+              "curvature_joint_interval": [
+                -0.024572772,
+                0.0242401092
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            },
+            {
+              "velocity_minus_plus": [
+                6.8958e-06,
+                1.0141e-06
+              ],
+              "velocity_halfwidths": [
+                0.000299512,
+                0.0002995122
+              ],
+              "finite_curvature": -0.0002396449,
+              "curvature_joint_interval": [
+                -0.0246460849,
+                0.0241667951
+              ],
+              "finite_mass": null,
+              "mass_joint_interval": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.44/sector1/full",
+      "booked_phi": 1.4426078796,
+      "sector": 1,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.2720256833,
+      "gap_from_three_axis_counts": [
+        0.272540886,
+        0.2715584831
+      ],
+      "curvature_at_zero": 3.3060575494,
+      "band_mass_at_zero": 0.3024750734,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.0807899271,
+          "finite_mass_forecast": 0.3037964443,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0807837908,
+                0.0807875333
+              ],
+              "velocity_halfwidths": [
+                0.0001497664,
+                0.0001497664
+              ],
+              "finite_curvature": 3.2915039852,
+              "curvature_joint_interval": [
+                3.2854019533,
+                3.2976060172
+              ],
+              "finite_mass": 0.3038124834,
+              "mass_joint_interval": [
+                0.3032502958,
+                0.3043767594
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0807918731,
+                0.0807879694
+              ],
+              "velocity_halfwidths": [
+                0.0001497664,
+                0.0001497664
+              ],
+              "finite_curvature": 3.2916775212,
+              "curvature_joint_interval": [
+                3.2855754889,
+                3.2977795534
+              ],
+              "finite_mass": 0.3037964666,
+              "mass_joint_interval": [
+                0.3032343381,
+                0.304360683
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0405270566,
+          "finite_mass_forecast": 0.302806257,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0405174453,
+                0.040524421
+              ],
+              "velocity_halfwidths": [
+                0.000299514,
+                0.0002995139
+              ],
+              "finite_curvature": 3.3019426861,
+              "curvature_joint_interval": [
+                3.277536092,
+                3.3263492803
+              ],
+              "finite_mass": 0.3028520162,
+              "mass_joint_interval": [
+                0.3006298845,
+                0.3051072427
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0405278327,
+                0.0405223117
+              ],
+              "velocity_halfwidths": [
+                0.000299514,
+                0.0002995139
+              ],
+              "finite_curvature": 3.3022799663,
+              "curvature_joint_interval": [
+                3.2778733743,
+                3.3266865584
+              ],
+              "finite_mass": 0.3028210843,
+              "mass_joint_interval": [
+                0.300599405,
+                0.3050758482
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.9/sector0/full",
+      "booked_phi": 1.9012298584,
+      "sector": 0,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.8513263896,
+      "gap_from_three_axis_counts": [
+        0.8509254532,
+        0.8509480265
+      ],
+      "curvature_at_zero": -0.2652519237,
+      "band_mass_at_zero": -3.7700009338,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": -0.0065069961,
+          "finite_mass_forecast": -3.7718929293,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                0.0065068064,
+                -0.0065124583
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497566
+              ],
+              "finite_curvature": -0.2652262821,
+              "curvature_joint_interval": [
+                -0.2713279158,
+                -0.2591246483
+              ],
+              "finite_mass": -3.7703654109,
+              "mass_joint_interval": [
+                -3.8591465783,
+                -3.6855772728
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                0.006504825,
+                -0.0065103947
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497567
+              ],
+              "finite_curvature": -0.265143879,
+              "curvature_joint_interval": [
+                -0.2712455148,
+                -0.2590422433
+              ],
+              "finite_mass": -3.7715371885,
+              "mass_joint_interval": [
+                -3.8603742285,
+                -3.6866969058
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": -0.0032547226,
+          "finite_mass_forecast": -3.7704738432,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                0.0032531294,
+                -0.0032536029
+              ],
+              "velocity_halfwidths": [
+                0.000299512,
+                0.000299512
+              ],
+              "finite_curvature": -0.2651081232,
+              "curvature_joint_interval": [
+                -0.2895145598,
+                -0.2407016865
+              ],
+              "finite_mass": -3.7720458659,
+              "mass_joint_interval": [
+                -4.1545201214,
+                -3.4540577191
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                0.0032603948,
+                -0.0032614949
+              ],
+              "velocity_halfwidths": [
+                0.0002995121,
+                0.000299512
+              ],
+              "finite_curvature": -0.2657256923,
+              "curvature_joint_interval": [
+                -0.2901321296,
+                -0.241319255
+              ],
+              "finite_mass": -3.7632793099,
+              "mass_joint_interval": [
+                -4.1438881452,
+                -3.446705476
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.9/sector0/linear",
+      "booked_phi": 1.9012298584,
+      "sector": 0,
+      "commutator": false,
+      "routed": true,
+      "gap_from_booked_stock": 0.7008980086,
+      "gap_from_three_axis_counts": [
+        0.7005949684,
+        0.7006659147
+      ],
+      "curvature_at_zero": 0.3412557023,
+      "band_mass_at_zero": 2.930353964,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.008371336,
+          "finite_mass_forecast": 2.9318728215,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0083749528,
+                0.0083711927
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497566
+              ],
+              "finite_curvature": 0.3411496737,
+              "curvature_joint_interval": [
+                0.3350480385,
+                0.347251309
+              ],
+              "finite_mass": 2.9312647117,
+              "mass_joint_interval": [
+                2.879758763,
+                2.9846466332
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0083669175,
+                0.0083744282
+              ],
+              "velocity_halfwidths": [
+                0.0001497567,
+                0.0001497567
+              ],
+              "finite_curvature": 0.3410518943,
+              "curvature_joint_interval": [
+                0.3349502577,
+                0.3471535309
+              ],
+              "finite_mass": 2.932105104,
+              "mass_joint_interval": [
+                2.8805698658,
+                2.9855179302
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.004187295,
+          "finite_mass_forecast": 2.9307336162,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0041809556,
+                0.0041783405
+              ],
+              "velocity_halfwidths": [
+                0.0002995122,
+                0.0002995122
+              ],
+              "finite_curvature": 0.3405883624,
+              "curvature_joint_interval": [
+                0.3161819119,
+                0.364994813
+              ],
+              "finite_mass": 2.9360956224,
+              "mass_joint_interval": [
+                2.7397649624,
+                3.1627362675
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0041946212,
+                0.0041894788
+              ],
+              "velocity_halfwidths": [
+                0.000299512,
+                0.0002995121
+              ],
+              "finite_curvature": 0.3415989646,
+              "curvature_joint_interval": [
+                0.3171925264,
+                0.3660054028
+              ],
+              "finite_mass": 2.9274093413,
+              "mass_joint_interval": [
+                2.7322001049,
+                3.1526593999
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "arm": "1.9/sector1/full",
+      "booked_phi": 1.9012298584,
+      "sector": 1,
+      "commutator": true,
+      "routed": true,
+      "gap_from_booked_stock": 0.3251777453,
+      "gap_from_three_axis_counts": [
+        0.3249323969,
+        0.325567713
+      ],
+      "curvature_at_zero": 2.6289310493,
+      "band_mass_at_zero": 0.3803827416,
+      "meshes": {
+        "2048": {
+          "impulse_q": 0.0245436926,
+          "predicted_positive_velocity": 0.0643345079,
+          "finite_mass_forecast": 0.3815012097,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0643360181,
+                0.0643347468
+              ],
+              "velocity_halfwidths": [
+                0.0001497629,
+                0.0001497628
+              ],
+              "finite_curvature": 2.6212592991,
+              "curvature_joint_interval": [
+                2.6151574118,
+                2.6273611864
+              ],
+              "finite_mass": 0.3814960238,
+              "mass_joint_interval": [
+                0.3806100224,
+                0.3823861598
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0643383448,
+                0.0643334498
+              ],
+              "velocity_halfwidths": [
+                0.0001497629,
+                0.0001497628
+              ],
+              "finite_curvature": 2.6212802756,
+              "curvature_joint_interval": [
+                2.6151783882,
+                2.627382163
+              ],
+              "finite_mass": 0.3814929709,
+              "mass_joint_interval": [
+                0.3806069837,
+                0.3823830927
+              ]
+            }
+          ]
+        },
+        "4096": {
+          "impulse_q": 0.0122718463,
+          "predicted_positive_velocity": 0.0322381002,
+          "finite_mass_forecast": 0.3806628254,
+          "prediction_in_both_curvature_intervals": true,
+          "labs": [
+            {
+              "velocity_minus_plus": [
+                -0.0322422389,
+                0.0322456884
+              ],
+              "velocity_halfwidths": [
+                0.0002995133,
+                0.0002995133
+              ],
+              "finite_curvature": 2.6274745334,
+              "curvature_joint_interval": [
+                2.6030679964,
+                2.6518810705
+              ],
+              "finite_mass": 0.3805936032,
+              "mass_joint_interval": [
+                0.3770908172,
+                0.3841620739
+              ]
+            },
+            {
+              "velocity_minus_plus": [
+                -0.0322361378,
+                0.0322439061
+              ],
+              "velocity_halfwidths": [
+                0.0002995133,
+                0.0002995133
+              ],
+              "finite_curvature": 2.6271533382,
+              "curvature_joint_interval": [
+                2.6027467983,
+                2.6515598781
+              ],
+              "finite_mass": 0.3806401345,
+              "mass_joint_interval": [
+                0.3771364955,
+                0.3842094823
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "mismatch_removed": [
+    {
+      "preparation": "within_one_sector",
+      "labs": [
+        {
+          "before": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8388243,
+                "no": 8388973
+              }
+            },
+            "raw_phi": 2.0000870228,
+            "phi_estimate": 2.0,
+            "phi_interval": [
+              1.9977028312,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "after": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8386044,
+                "no": 8391172
+              }
+            },
+            "raw_phi": 2.0006113052,
+            "phi_estimate": 2.0,
+            "phi_interval": [
+              1.9977028312,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "removed_joint_interval": [
+            -0.0022971688,
+            0.0022971688
+          ]
+        },
+        {
+          "before": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8391993,
+                "no": 8385223
+              }
+            },
+            "raw_phi": 1.9991929531,
+            "phi_estimate": 1.9991929531,
+            "phi_interval": [
+              1.9968957843,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "after": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8386237,
+                "no": 8390979
+              }
+            },
+            "raw_phi": 2.0005652905,
+            "phi_estimate": 2.0,
+            "phi_interval": [
+              1.9977028312,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "removed_joint_interval": [
+            -0.0031042157,
+            0.0022971688
+          ]
+        }
+      ]
+    },
+    {
+      "preparation": "opposite_relative_phase",
+      "labs": [
+        {
+          "before": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8388858,
+                "no": 8388358
+              }
+            },
+            "raw_phi": 1.9999403954,
+            "phi_estimate": 1.9999403954,
+            "phi_interval": [
+              1.9976432266,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "after": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 0.75,
+                "yes": 12580468,
+                "no": 4196748
+              },
+              "bb": {
+                "born_probability": 0.75,
+                "yes": 12582172,
+                "no": 4195044
+              },
+              "ab": {
+                "born_probability": 0.75,
+                "yes": 12578033,
+                "no": 4199183
+              }
+            },
+            "raw_phi": 0.0007836819,
+            "phi_estimate": 0.0007836819,
+            "phi_interval": [
+              0.0,
+              0.0030808506
+            ],
+            "alpha": 0.00125
+          },
+          "removed_joint_interval": [
+            1.9945623759,
+            2.0
+          ]
+        },
+        {
+          "before": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "bb": {
+                "born_probability": 1.0,
+                "yes": 16777216,
+                "no": 0
+              },
+              "ab": {
+                "born_probability": 0.5,
+                "yes": 8390174,
+                "no": 8387042
+              }
+            },
+            "raw_phi": 1.9996266365,
+            "phi_estimate": 1.9996266365,
+            "phi_interval": [
+              1.9973294677,
+              2.0
+            ],
+            "alpha": 0.00125
+          },
+          "after": {
+            "swap_records": {
+              "aa": {
+                "born_probability": 0.75,
+                "yes": 12582988,
+                "no": 4194228
+              },
+              "bb": {
+                "born_probability": 0.75,
+                "yes": 12586187,
+                "no": 4191029
+              },
+              "ab": {
+                "born_probability": 0.75,
+                "yes": 12581857,
+                "no": 4195359
+              }
+            },
+            "raw_phi": 0.0006510019,
+            "phi_estimate": 0.0006510019,
+            "phi_interval": [
+              0.0,
+              0.0029481707
+            ],
+            "alpha": 0.00125
+          },
+          "removed_joint_interval": [
+            1.994381297,
+            2.0
+          ]
+        }
+      ]
+    }
+  ],
+  "position_counts_sha256": "f4658da46014f0e44e14fce98c1a27a6ab7836d484caa2e724798aba71ed608c"
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Read-only replay of saved source-history counterexamples and archived separate-history calculations; exact Lean accumulation/threshold consumer. No online documentary timestamp refresh or prospective held-seed acquisition is claimed.",
+  "checks": [
+    {
+      "name": "source_provenance_counterlaw",
+      "command": [
+        "python",
+        "-B",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/check.py"
+      ],
+      "exit": 0,
+      "seconds": 0.433,
+      "stdout": "7 historical Git blobs and 180 oriented contrast cases verified.\nA localized donor on (0,1), then active (0,10): native 1 and 2/3, alternative 37/48 and 35/48.\nAt least 1/45 of first appointments under this source give that exact alternative obstruction.\nA pointer-basis preserving phase gives (31-sqrt(5))/36 at home on an active (0,5) contact.\nBoth matched profiles reproduce the four original catalogue probabilities; both linear profiles fail.\n",
+      "stderr": ""
+    },
+    {
+      "name": "archived_separate_histories",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/archival_histories/reconstruct.py",
+        "--check"
+      ],
+      "exit": 0,
+      "seconds": 0.502,
+      "stdout": "Verified 120 archived releases and calculated two independent-history meters on 60 orientation pairs.\n",
+      "stderr": ""
+    },
+    {
+      "name": "lean_finite_consumer",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "../model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean"
+      ],
+      "exit": 0,
+      "seconds": 34.113,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

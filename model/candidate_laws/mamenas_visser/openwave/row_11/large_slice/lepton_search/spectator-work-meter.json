@@ -1,0 +1,190 @@
+{
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "source_and_spectators": [
+    [
+      6396870,
+      8
+    ],
+    [
+      6396871,
+      2
+    ],
+    [
+      6396871,
+      6
+    ]
+  ],
+  "common_phase_gap_rad": 0.2273855325,
+  "joint_starts_per_arm_station": 536870912,
+  "equal_ordinary_histories": {
+    "equal_compared_booking_bits": 487520,
+    "equal_compared_reader_bits": 48000,
+    "upper_and_lower_transcript_sha256": "3441864cbcb6253f4c548e7cb2a6d0e12e49851493f19a26f11844fd7f2ec0c4"
+  },
+  "arms": {
+    "upper_active": {
+      "native_event_probability": 1.2439373252841718e-05,
+      "meter_event_probability": 1.2143476216293994e-05,
+      "native_both_spectator_rises_probability": 0.01319299506040952,
+      "meter_both_spectator_rises_probability": 0.012634168167303388,
+      "total_variation_all_27_terminal_bins": 0.004044349955011547,
+      "internal_bank_bytes_changed_per_first_count": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "meter_levels_on_target_event": [
+        4,
+        1,
+        1
+      ],
+      "pointer_changes_on_target_event": [
+        2,
+        -1,
+        -1
+      ],
+      "probability_spectator_store_debit_at_first_gateway": 0.0,
+      "stations": [
+        {
+          "ordinary_target_events": 6698,
+          "target_events_with_independent_three_store_labels": 6490,
+          "opposite_store_donor_gain_and_both_discharges": 6490
+        },
+        {
+          "ordinary_target_events": 6665,
+          "target_events_with_independent_three_store_labels": 6583,
+          "opposite_store_donor_gain_and_both_discharges": 6583
+        }
+      ]
+    },
+    "upper_parked": {
+      "native_event_probability": 1.77776025415857e-05,
+      "meter_event_probability": 1.777760254159121e-05,
+      "native_both_spectator_rises_probability": 0.012634168167303405,
+      "meter_both_spectator_rises_probability": 0.012634168167303393,
+      "total_variation_all_27_terminal_bins": 2.558723062913866e-15,
+      "internal_bank_bytes_changed_per_first_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meter_levels_on_target_event": [
+        4,
+        1,
+        1
+      ],
+      "pointer_changes_on_target_event": [
+        2,
+        -1,
+        -1
+      ],
+      "probability_spectator_store_debit_at_first_gateway": 0.0,
+      "stations": [
+        {
+          "ordinary_target_events": 9582,
+          "target_events_with_independent_three_store_labels": 9361,
+          "opposite_store_donor_gain_and_both_discharges": 9361
+        },
+        {
+          "ordinary_target_events": 9638,
+          "target_events_with_independent_three_store_labels": 9546,
+          "opposite_store_donor_gain_and_both_discharges": 9546
+        }
+      ]
+    },
+    "lower_active": {
+      "native_event_probability": 1.2439373252842768e-05,
+      "meter_event_probability": 1.2143476216294983e-05,
+      "native_both_spectator_rises_probability": 0.013192995060409511,
+      "meter_both_spectator_rises_probability": 0.012634168167303356,
+      "total_variation_all_27_terminal_bins": 0.004044349955010838,
+      "internal_bank_bytes_changed_per_first_count": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "meter_levels_on_target_event": [
+        0,
+        1,
+        1
+      ],
+      "pointer_changes_on_target_event": [
+        -2,
+        -1,
+        -1
+      ],
+      "probability_spectator_store_debit_at_first_gateway": 0.0,
+      "stations": [
+        {
+          "ordinary_target_events": 6740,
+          "target_events_with_independent_three_store_labels": 6453,
+          "opposite_store_donor_gain_and_both_discharges": 6453
+        },
+        {
+          "ordinary_target_events": 6689,
+          "target_events_with_independent_three_store_labels": 6577,
+          "opposite_store_donor_gain_and_both_discharges": 6577
+        }
+      ]
+    },
+    "lower_parked": {
+      "native_event_probability": 1.7777602541586618e-05,
+      "meter_event_probability": 1.777760254159199e-05,
+      "native_both_spectator_rises_probability": 0.01263416816730341,
+      "meter_both_spectator_rises_probability": 0.012634168167303356,
+      "total_variation_all_27_terminal_bins": 1.4812879491405396e-15,
+      "internal_bank_bytes_changed_per_first_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meter_levels_on_target_event": [
+        0,
+        1,
+        1
+      ],
+      "pointer_changes_on_target_event": [
+        -2,
+        -1,
+        -1
+      ],
+      "probability_spectator_store_debit_at_first_gateway": 0.0,
+      "stations": [
+        {
+          "ordinary_target_events": 9497,
+          "target_events_with_independent_three_store_labels": 9588,
+          "opposite_store_donor_gain_and_both_discharges": 9588
+        },
+        {
+          "ordinary_target_events": 9560,
+          "target_events_with_independent_three_store_labels": 9723,
+          "opposite_store_donor_gain_and_both_discharges": 9723
+        }
+      ]
+    }
+  }
+}

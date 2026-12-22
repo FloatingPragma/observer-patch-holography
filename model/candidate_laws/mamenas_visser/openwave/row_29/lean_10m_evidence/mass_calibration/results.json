@@ -1,0 +1,785 @@
+{
+  "phase_receipt_sha256": "9543ecb8b23ef13a25934bd929b9a425e8b54ff7ca648189b5adb0b960008134",
+  "phase_interval_coverage": 0.99,
+  "enrolled_donors": 4,
+  "enrolled_receiver_pairs": 6,
+  "enrolled_rung_pairs": 24,
+  "held_rejections": 24,
+  "single_local_triplet_normal_ordering_unwrapped_phase_ratio": {
+    "timed_receiver_words": 9,
+    "largest_over_lower_adjacent_phase_gap": 2,
+    "NuFIT_IC24_with_SK_31_over_21_central_and_marginal_envelope": [
+      33.31564282871169,
+      31.317908730665984,
+      35.599778883360976
+    ]
+  },
+  "smallest_held_positive_separation": 0.12712113343750042,
+  "smallest_time_calibration_factor_for_equal_frequency": 1.1443799847132732,
+  "cases": [
+    {
+      "donor_row": 3714977,
+      "comparisons": [
+        {
+          "receiver_indices": [
+            0,
+            1
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.8804158934921416,
+                  0.8804623001585192
+                ],
+                [
+                  1.0075834335960197,
+                  1.0076298402478774
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.12712113343750042,
+                0.12721394675573583
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.1443799847132732,
+                1.1444930148309178
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.8804158934921416,
+                  0.8804623001585192
+                ],
+                [
+                  2.0151668671920393,
+                  2.0152596804957548
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.13470456703352,
+                1.1348437870036132
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                2.2887599694265464,
+                2.2889860296618356
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.760831786984283,
+                  1.7609246003170385
+                ],
+                [
+                  1.0075834335960197,
+                  1.0076298402478774
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.7532019467364057,
+                0.7533411667210188
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.5721899923566366,
+                0.5722465074154589
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.760831786984283,
+                  1.7609246003170385
+                ],
+                [
+                  2.0151668671920393,
+                  2.0152596804957548
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.25424226687500084,
+                0.25442789351147166
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.1443799847132732,
+                1.1444930148309178
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "donor_row": 6298743,
+      "comparisons": [
+        {
+          "receiver_indices": [
+            0,
+            1
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.0929333900477614,
+                  1.0929797965774932
+                ],
+                [
+                  0.8804173224104357,
+                  0.8804637292130542
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.2124696608347072,
+                0.21256247416705754
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.8055202165377019,
+                0.8055968801306159
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.0929333900477614,
+                  1.0929797965774932
+                ],
+                [
+                  1.7608346448208714,
+                  1.7609274584261083
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.6678548482433782,
+                0.667994068378347
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.6110404330754038,
+                1.6111937602612318
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  2.1858667800955227,
+                  2.1859595931549864
+                ],
+                [
+                  0.8804173224104357,
+                  0.8804637292130542
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.3054030508824686,
+                1.3055422707445508
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.40276010826885095,
+                0.40279844006530796
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  2.1858667800955227,
+                  2.1859595931549864
+                ],
+                [
+                  1.7608346448208714,
+                  1.7609274584261083
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.4249393216694144,
+                0.42512494833411507
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.8055202165377019,
+                0.8055968801306159
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        },
+        {
+          "receiver_indices": [
+            0,
+            2
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.0929333900477614,
+                  1.0929797965774932
+                ],
+                [
+                  0.7299996837023962,
+                  0.7300460904327338
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3628872996150275,
+                0.362980112875097
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.6678986070815616,
+                0.6679694271220231
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.0929333900477614,
+                  1.0929797965774932
+                ],
+                [
+                  1.4599993674047924,
+                  1.4600921808654677
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3670195708272992,
+                0.3671587908177063
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.3357972141631231,
+                1.3359388542440462
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  2.1858667800955227,
+                  2.1859595931549864
+                ],
+                [
+                  0.7299996837023962,
+                  0.7300460904327338
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.4558206896627888,
+                1.4559599094525901
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.3339493035407808,
+                0.33398471356101156
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  2.1858667800955227,
+                  2.1859595931549864
+                ],
+                [
+                  1.4599993674047924,
+                  1.4600921808654677
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.725774599230055,
+                0.725960225750194
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.6678986070815616,
+                0.6679694271220231
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        },
+        {
+          "receiver_indices": [
+            1,
+            2
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.8804173224104357,
+                  0.8804637292130542
+                ],
+                [
+                  0.7299996837023962,
+                  0.7300460904327338
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.15037123197770186,
+                0.15046404551065795
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.8291081841098207,
+                0.8292045963316459
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.8804173224104357,
+                  0.8804637292130542
+                ],
+                [
+                  1.4599993674047924,
+                  1.4600921808654677
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.5795356381917383,
+                0.579674858455032
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.6582163682196414,
+                1.6584091926632918
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.7608346448208714,
+                  1.7609274584261083
+                ],
+                [
+                  0.7299996837023962,
+                  0.7300460904327338
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.0307885543881374,
+                1.030927774723712
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.41455409205491034,
+                0.41460229816582295
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.7608346448208714,
+                  1.7609274584261083
+                ],
+                [
+                  1.4599993674047924,
+                  1.4600921808654677
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3007424639554037,
+                0.3009280910213159
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.8291081841098207,
+                0.8292045963316459
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "donor_row": 9890530,
+      "comparisons": [
+        {
+          "receiver_indices": [
+            0,
+            1
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.729996021752953,
+                  0.7300424284968913
+                ],
+                [
+                  1.0710863809932616,
+                  1.071132787674609
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3410439524963703,
+                0.3411367659216561
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.4671563448696496,
+                1.4673131849437728
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  0.729996021752953,
+                  0.7300424284968913
+                ],
+                [
+                  2.142172761986523,
+                  2.142265575349218
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.4121303334896318,
+                1.412269553596265
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                2.9343126897392993,
+                2.9346263698875457
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.459992043505906,
+                  1.4600848569937825
+                ],
+                [
+                  1.0710863809932616,
+                  1.071132787674609
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3888592558312969,
+                0.38899847600052095
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.7335781724348248,
+                0.7336565924718864
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.459992043505906,
+                  1.4600848569937825
+                ],
+                [
+                  2.142172761986523,
+                  2.142265575349218
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.6820879049927406,
+                0.6822735318433122
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.4671563448696496,
+                1.4673131849437728
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "donor_row": 9899527,
+      "comparisons": [
+        {
+          "receiver_indices": [
+            0,
+            1
+          ],
+          "line_pairs": [
+            {
+              "rungs": [
+                1,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.5804881080249351,
+                  1.580534514720458
+                ],
+                [
+                  1.2639822900238886,
+                  1.2640286967411385
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.3164594112837966,
+                0.3165522246965693
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.7997182461070416,
+                0.7997710899076225
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                1,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                0,
+                1
+              ],
+              "held_line_intervals_99": [
+                [
+                  1.5804881080249351,
+                  1.580534514720458
+                ],
+                [
+                  2.5279645800477772,
+                  2.528057393482277
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.9474300653273193,
+                0.9475692854573419
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                1.5994364922140831,
+                1.599542179815245
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                1
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  3.1609762160498702,
+                  3.161069029440916
+                ],
+                [
+                  1.2639822900238886,
+                  1.2640286967411385
+                ]
+              ],
+              "held_ordered_difference_99": [
+                1.8969475193087317,
+                1.8970867394170272
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.3998591230535208,
+                0.39988554495381123
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            },
+            {
+              "rungs": [
+                2,
+                2
+              ],
+              "order_nominated_by_first_bank": [
+                1,
+                0
+              ],
+              "held_line_intervals_99": [
+                [
+                  3.1609762160498702,
+                  3.161069029440916
+                ],
+                [
+                  2.5279645800477772,
+                  2.528057393482277
+                ]
+              ],
+              "held_ordered_difference_99": [
+                0.6329188225675932,
+                0.6331044493931386
+              ],
+              "time_duration_B_over_A_for_equal_frequency_99": [
+                0.7997182461070416,
+                0.7997710899076225
+              ],
+              "held_rejects_equal_per_exposure_lines": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

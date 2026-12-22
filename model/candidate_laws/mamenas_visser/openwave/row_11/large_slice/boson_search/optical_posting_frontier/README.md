@@ -1,0 +1,24 @@
+# The three ordinary postings from an optical source
+
+Keeping the original active gateway word on the held 10M optical route fixes the receiving material, its clock and its two farther readers. Two other observers can still detect the source through their own shared signs on the donor's passive ports. Their readings change by 342 and 294 bits across 320 appointments. Keeping all three donor words fixes every exterior history in the test while the donor detector retains a response. [Replay](__main__.py) · [Observer records](receipt.json) · [Finite history implication](PostingFrontier.lean)
+
+## Follow the two sides of the booking
+
+Use the clear source at row 7,961,444 port 8 and its active receiver at row 7,961,449 port 10. The other two source contacts go directly to rows 7,961,446 and 7,961,969. They retain their shared signs and use the identity turn for every word. Two farther readers, rows 7,961,437 and 7,961,450, compare at the receiver's other two ports. The twelve-owner enrollment certifies the contacts and checks both archived copies of the shared bookings at ten dates. The replay verifies 29,760 original comparison bits and 2,880 original terminal bits. [Original route and cut census](../photon_routes.md) · [Certified collar and original byte ranges](../closed_return/README.md)
+
+Start each twenty-sweep window at its original archived replay. Park the registered donor turn at the first appointment and keep the same scheduled draws. In the first control every word follows the ordinary comparison. In the second control each active donor–receiver word is supplied from the unmodified arm and posted on both sides. The third control supplies all three incident words that way. All local comparisons and turns continue to use the live specimen and their registered draws, including at the donor. The replay reconstructs both terminal detector words, the internal sign words, and each observer's elapsed clock in reference visits from the opening epoch. The four passive bit-response counts in each ordinary parked window agree with the held route receipt. [Held source choices](../photon_routes_held_design.json) · [Held route counts](../photon_routes_held.json)
+
+With only the active word supplied, both direct passive readers change shared bits in every window, at 170 and 162 of the 320 appointments. The two farther readers' signs agree exactly. With all three incident words supplied, all enrolled shared words agree. The eleven observers beyond the donor have 844,800 identical internal sign bits and 84,480 identical terminal bits, as well as identical detector probabilities and elapsed clocks. The donor's maximum change in terminal detector probability exceeds 0.99 with all three words supplied. The source intervention and the exterior equality hold in the same histories.
+
+## What the three words determine
+
+On this ordinary rule, a common count chooses the local product turn independently at each endpoint. At fixed posted word, the exterior endpoint takes only its own incoming material and its part of that turn. Its other comparisons and clicks follow from that material and the registered controls. The three incident postings are therefore the only input from the donor needed to reconstruct the complete exterior step. With the same exterior preparation and controls, equality of that word tape implies equality of the full exterior history by induction. The exterior history also keeps a copy of each boundary word, so agreement of the complete histories entails agreement of those words. The same local material at each appointment gives equal distributions for any common calibrated local read, including a phase analyzer or a work meter applied on separate copies, when that read draws only on the ordinary delivered material. [Finite history proof](PostingFrontier.lean) · [Ordinary antipodal turn identity](../../../../BookingRecords.lean)
+
+The observer records thus identify a route by which the distant comparison changes, and the complete word control rules out an independent response through this ordinary delivery. The supplied paired-field receiver couples to a separate field input and can measure energy and phase even with the ordinary words fixed. Connecting such an input to a native emitted and absorbed mode supplies a distinct premise of the finite photon comparison. [Paired-field instrument](../paired_field_coherent_arrival/README.md) · [Finite light-signal premises](../../../../../../../../Lean/Screen/LightSignalMaxwellComposition.lean)
+
+Run from the research root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_11.large_slice.boson_search.optical_posting_frontier
+(cd Lean && lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/optical_posting_frontier/PostingFrontier.lean)
+```

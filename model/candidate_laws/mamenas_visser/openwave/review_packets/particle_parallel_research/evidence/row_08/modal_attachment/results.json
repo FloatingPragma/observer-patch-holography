@@ -1,0 +1,329 @@
+{
+  "schema": "oph.mv.canonical_modal_attachment.v1",
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "protocol_sha256": "3b918cc50200879f27570aad58f1d60e53ffcdb19afef58ce95964e01b2b3386",
+  "clock_receipt_sha256": "755524a996709b741948f39529a8aeba529ddaea506e4c524d712a0024462c03",
+  "canonical_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "canonical_faces": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      1,
+      7
+    ],
+    [
+      0,
+      5,
+      11
+    ],
+    [
+      0,
+      7,
+      10
+    ],
+    [
+      0,
+      10,
+      11
+    ],
+    [
+      1,
+      5,
+      9
+    ],
+    [
+      1,
+      7,
+      8
+    ],
+    [
+      1,
+      8,
+      9
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      2,
+      4,
+      11
+    ],
+    [
+      2,
+      6,
+      10
+    ],
+    [
+      2,
+      10,
+      11
+    ],
+    [
+      3,
+      4,
+      9
+    ],
+    [
+      3,
+      6,
+      8
+    ],
+    [
+      3,
+      8,
+      9
+    ],
+    [
+      4,
+      5,
+      9
+    ],
+    [
+      4,
+      5,
+      11
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      6,
+      7,
+      10
+    ]
+  ],
+  "exact_profiles": [
+    {
+      "lambda": "3 - sqrt(5)",
+      "gram_diagonal": "20*sqrt(5) + 60",
+      "rank": 3,
+      "normal_eigenrelation_exact": true
+    },
+    {
+      "lambda": "sqrt(5) + 3",
+      "gram_diagonal": "60 - 20*sqrt(5)",
+      "rank": 3,
+      "normal_eigenrelation_exact": true
+    }
+  ],
+  "controls": {
+    "galois_reassignment_eigenrelation_residual": 14.472135955,
+    "face_orientation_normal_unchanged": true,
+    "one_incidence_mutation_residual": 7.2360679775
+  },
+  "labs": [
+    {
+      "seed": 914031,
+      "positive_clock_gap_intervals_99": [
+        [
+          0.87952221505,
+          0.881323913644
+        ],
+        [
+          0.335600524952,
+          0.337402243526
+        ]
+      ],
+      "discrete_step_squared_intervals_99": [
+        [
+          0.948986743392,
+          0.95262351855
+        ],
+        [
+          0.021308850449,
+          0.021536083354
+        ]
+      ],
+      "continuous_clock_scale_squared_intervals_99": [
+        [
+          1.012602304895,
+          1.016755179628
+        ],
+        [
+          0.021509979021,
+          0.021741557678
+        ]
+      ],
+      "sector_1_held_stability_product_from_sector_0": [
+        4.968959098146,
+        4.988001500091
+      ],
+      "common_counting_metric_step_excluded": true
+    },
+    {
+      "seed": 914047,
+      "positive_clock_gap_intervals_99": [
+        [
+          0.879533954831,
+          0.881335900087
+        ],
+        [
+          0.335228300557,
+          0.337030126479
+        ]
+      ],
+      "discrete_step_squared_intervals_99": [
+        [
+          0.94901042292,
+          0.95264773161
+        ],
+        [
+          0.021262051372,
+          0.021489056024
+        ]
+      ],
+      "continuous_clock_scale_squared_intervals_99": [
+        [
+          1.012629337318,
+          1.016782836567
+        ],
+        [
+          0.021462290783,
+          0.021693627096
+        ]
+      ],
+      "sector_1_held_stability_product_from_sector_0": [
+        4.969083085763,
+        4.988128281323
+      ],
+      "common_counting_metric_step_excluded": true
+    }
+  ],
+  "scope": "Canonical cross-product profiles and existing native seam clock banks; no spatial field detector attachment.",
+  "conclusion": "This profile dictionary and the two native triplet clocks do not share the counting-metric finite Maxwell step. Sector reassignment cannot repair the dictionary while retaining its representation map."
+}

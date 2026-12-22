@@ -1,0 +1,1 @@
+Two simulated observers find a connected deposit on one shared receiver for six of eight source/order combinations. Independent two-rung standards reveal order-dependent collection. With both actual sources the native turns change the three-register total at port 4. The complete rest work and the independently selected 511 keV source remain open.

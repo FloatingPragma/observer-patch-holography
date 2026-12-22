@@ -1,0 +1,38 @@
+{
+  "scope": "Fresh bounded check of downloaded center files; not a full 370GB replay or independent source implementation.",
+  "archived_sha256_matches": [
+    "center.records.json",
+    "center.clock.json"
+  ],
+  "center_sweeps": 1000,
+  "all_record_bit_ranges_and_coincidence_sets_valid": true,
+  "first_48_sweeps_equal_local_wide_reference": true,
+  "port0_replayed_detector_bits": 2000,
+  "port0_detector_mismatches": 0,
+  "port0_reference_visits": 3599.9390106598676,
+  "port0_count_distribution": [
+    557,
+    623,
+    868,
+    1066,
+    1886
+  ],
+  "dependencies": [
+    "numpy",
+    "current candidate.py (unchanged from OW08 source90ac)",
+    "formation dynamic_slice.rotation and wide_draws"
+  ],
+  "reading_scope": "theorem-decoded native internal reference visits, not an independent new spin-analyzer acquisition, continuous-time full-M3 calibration, or same-product energy export",
+  "source_digests": {
+    "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/experiments/mamenas_visser_formation/dynamic_slice.py": "e7a73fd32518861241dfde5abd5129ed6163247733c389ee4a2f8c6b1e4d2212",
+    "model/candidate_laws/mamenas_visser/openwave/row_11/long_slice/wide_trajectory.npz": "19a1ac5c7a914243a9b74bc2aba32f3e28ba248132e4acc65bebc87d9032ccd7"
+  },
+  "downloaded_digests": {
+    "complete.json": "46fa044135da29e5b6a49315618e48b225de1edc2d24f52a66af2f8894fc2a34",
+    "center.records.json": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+    "center.clock.json": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+    "archive.sha256": "08c3fdeebb1fd0d210523aea53cc87ceb1c73627dc7261ecf4ab6119759d1c75",
+    "mv-catalog.json": "2a9d80c4da3e37c145ffe7084f2763ba8ff6d4bc641988cb711ba6bb56114e2b"
+  }
+}

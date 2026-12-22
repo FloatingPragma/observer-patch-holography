@@ -1,0 +1,158 @@
+{
+  "source_sha256": "de2e18054a1cdc61f00bc81a07fafb8a9746155dc7001f872178cbbf8e2b2f82",
+  "previous_sha256": "d133ff0f3c9917b7601e8bd68f8ac71520a61fff934ff0d65e5221ac458ff438",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/colour_contact.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.703,
+      "output": "OW-22 colour encounter, last route difference in clock rungs: 0.1602864716563"
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.449,
+      "output": "OW-22 measured trail work, in clock rungs at the last prepared separation: {'out': 14.5196030000645, 'returned': 30.4592532520018, 'slow': 0.0198326589385}"
+    },
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/read_contour.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.098,
+      "output": "Twenty-one registered contours have positive asymptotic return and zero late log debit."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.trail_calorimetry.source_check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 4.809,
+      "output": "18 ordered native port-label pairs, both signs and both motion outcomes; maximum error 3.33e-16\nNative colour collision and all three feedback signs: {'trace': 0.4583333333333333, 'cyclic': 0.46875, 'cyclic_dephased': 0.4583333333333333}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.wilson_contour.measure"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 4.081,
+      "output": "The native contour and both stations' full records reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.767,
+      "output": "Selected original sign and spin banks reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.769,
+      "output": "The pinned joint services, connected menus and measured controls reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.106,
+      "output": "PASS: every protected bare-stock readout is calibrated by total sector inventory."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/colour_contact.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.235,
+      "output": "FAIL: the colour-dependent material calorimeter record differs from the native result"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.156,
+      "output": "FAIL: native colour-source heat, return or control differs from the receipt"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/read_contour.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.12,
+      "output": "the late-time contour fails the stationary axial-overlap law"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.1,
+      "output": "the observed angles and axes do not identify the joint-meter space"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/review/audit_check.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 7.446,
+      "output": "source booking 11/24 15/32 terminal differences [('1', np.float64(0.006814004429334775)), ('20', np.float64(0.03599777172526131)), ('80', np.float64(0.08147692377648807)), ('320', np.float64(0.16028647165635146))]\ncontours, lower axial probability, area-control slope range (21, 0.0015036692013753448, 0.6928540543951576, 0.6947905330424337)"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.195,
+      "output": "Verified 27 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.82,
+      "output": "OW-22 colour encounter, last route difference in clock rungs: 0.1602864716563\nOW-22 measured trail work, in clock rungs at the last prepared separation: {'out': 14.5196030000645, 'returned': 30.4592532520018, 'slow': 0.0198326589385}\nTwenty-one registered contours have positive asymptotic return and zero late log debit."
+    }
+  ]
+}

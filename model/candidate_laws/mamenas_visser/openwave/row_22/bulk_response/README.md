@@ -1,0 +1,32 @@
+# A stationary colour source changes the cell interior
+
+Two simulated stations replenished entangled colour pairs at fixed sites while the other ten stocks remained on the native icosahedral cell. Changing only the pair preparation changed the measured negative SWAP rate on **every** source-free seam and the real colour return on **every** source-free triangular face. No path was selected. The trace and cyclic sources had identical one-port readings. On a separate local apparatus two stationary, widely separated source marks each acquired a nearly perfect three-stock colour singlet after a sequence of measured signs. [Full detector banks](RECORDS.json) · [Count-only intervals](INFERENCE.json) · [Finite implications](PROOF.md)
+
+A separate static energy meter pins opposite two-mode polarizations on a 20-host ring. A finite bound puts the connected minimum at **at least 0.50684 exchange units** for adjacent pins. The two stations’ antipodal trial gives a **99% upper bound below 0.321** at ten routed bonds. The minimum therefore decreases between those two separations. This result establishes a static interaction on the commissioned exchange apparatus. A physical colour string still requires a rising potential and an energy–length calibration. [Two-pin static energy and measured exchange](../../observer_metrology/mediated_exchange/README.md)
+
+| Observable | Two-station reading |
+|---|---|
+| Antipodal sources, 20 free seams | The smallest excess negative probability for cyclic over trace was 0.019187. Its simultaneous 99% lower bound exceeds 0.01850. |
+| Antipodal sources, 10 free faces | The smallest trace-minus-cyclic real three-cycle signal was 0.041263. Its simultaneous lower bound exceeds 0.03989. |
+| All three separations | The source-free two-sign covariance reached at least 0.75678 on every tested edge. A fresh, independently equilibrated second specimen gave a result consistent with zero. |
+| Independent calendar trajectories | Twenty-four two-bin banks used 4,194,304 original lineages each. The largest discrepancy with the independently solved stationary sign or fidelity prediction was 0.000396, within a simultaneous half-width of 0.001368. |
+| Local dressing, graph distances 1, 3, 14, 32 and 64 | Two local six-round heralds admitted 91,617 to 92,719 of 67,108,864 starts per source and station. The exact double admission is 0.0013717473. Every conditional joint volume-singlet probability had a simultaneous 99% lower bound above 0.99972. The individual bare marks lost the identifiable initial remote trace correlation. |
+| A seam opened between adjacent admitted clouds | The two stations recorded joint volume survival of 0.555390 and 0.555881. The exact ideal input gives 5/9. With the clouds parked the ideal survival is one. |
+
+The first apparatus chooses uniformly among the 30 physical seams and one fixed two-site reload. The delivered edge sees a genuine sharp comparison, with every sign retained for evolution. A named triangle aperture measures both quadratures of the cyclic permutation in the shared zero-booking colour basis. An independent sharp pilot can guarantee zero contrast on each delivered appointment. Two fresh negative self comparisons admit any live AB sign. It takes nine pilot rounds in expectation per admitted seam. Source admissions, readouts, unchanged-delivery controls and first refusals have their own original denominators. The main census has 67,108,864 originals per setting and two seeds. The phase-sensitive colour detector, tracial standards, pair supply, uniform calendar and triangle schedule are experimental preparations. [Pre-run design](DESIGN.md) · [Temporal supplement](TEMPORAL_PROTOCOL.md) · [Later sharp-pilot realization](POSTING_PROTOCOL.md)
+
+The second apparatus tiles every cell with the same four independent local filters. The two marked tiles never have to meet. The real zero-charge source rotations admit a locally neutral cloud with an antisymmetric three-colour report. Interpreting a material pair as a fundamental and conjugate is a supplied representation assignment. A changed complex-centre analyser distinguishes that assignment from three fundamentals. A single opening of the native exchange between two parked clouds resolves how readily local neutrality can be lost under another permitted service. [Three-stock proof](PROOF.md#locally-dressing-a-stationary-source) · [Disjoint-tile preparation and measurements](screening.py)
+
+The material census establishes a source-dependent stationary interior and short-time memory for a specified meter. A finite area theorem would require a measured conditional law for ordered gauge plaquettes and a calibrated static transfer with the same sources. The observed three-cycle is a material permutation. The local dressing shows a screening mechanism available to the native real vector representation. Neither experiment supplies a static colour energy that rises with distance or a tension near 1 GeV/fm. All readings here come from the finite model. [Finite area implication and its outstanding premise](PROOF.md#what-an-area-implication-would-need) · [Earlier stationary work and energy controls](../static_force_audit/README.md)
+
+## Reproduce the observations
+
+From the reverse-engineering-reality root run the first two commands. The third substitutes the recorded no-delivery control for the live source. It must exit with status 1.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 -B -m model.candidate_laws.mamenas_visser.openwave.row_22.bulk_response.measure --check
+python3 -B model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/headline.py --check
+python3 -B model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/headline.py --mutate
+~~~
+
+The first command requires NumPy and SciPy and verifies every stored byte and source commitment. The second independently reads the original sign and colour banks with the Python standard library. It reserves 32,768 cases for a joint 99% family and conditions the rare-event intervals on the actual number admitted. The simultaneous frequency half-width on each main bank is 0.000342. Face differences have radius four times this value, and single-probability differences twice this value. The exact rational sibling coefficients, source-independent convergence bound, successful and refused signs, and fixed seed pairs are included. [Source commitments](SOURCES.json) · [All reads and changes](measure.py) · [Direct event sampling](lineage.py) · [Count-only reader](headline.py)

@@ -1,0 +1,574 @@
+{
+  "source_cell": 24664,
+  "receiver_cell": 24825,
+  "service_horizon": 256,
+  "simultaneous_failure_probability": 0.01,
+  "clocks": {
+    "first_internal": {
+      "low_transfer": {
+        "launches": 4096,
+        "completed": 3029,
+        "timeouts": 1067,
+        "largest_forecast_cdf_error": 0.02121310764,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 43,
+        "median_interval": [
+          42,
+          43
+        ],
+        "matched_bright_median": 43,
+        "matched_median_interval": [
+          42,
+          44
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1676,
+            "median": 43
+          },
+          {
+            "label": 1,
+            "completed": 1059,
+            "median": 43
+          },
+          {
+            "label": 3,
+            "completed": 294,
+            "median": 44
+          }
+        ],
+        "observed_histogram": {
+          "25": 3,
+          "26": 1,
+          "27": 5,
+          "28": 4,
+          "29": 16,
+          "30": 9,
+          "31": 28,
+          "32": 34,
+          "33": 70,
+          "34": 75,
+          "35": 93,
+          "36": 78,
+          "37": 143,
+          "38": 132,
+          "39": 184,
+          "40": 195,
+          "41": 223,
+          "42": 172,
+          "43": 246,
+          "44": 172,
+          "45": 201,
+          "46": 146,
+          "47": 159,
+          "48": 108,
+          "49": 119,
+          "50": 82,
+          "51": 80,
+          "52": 60,
+          "53": 43,
+          "54": 39,
+          "55": 37,
+          "56": 13,
+          "57": 16,
+          "58": 19,
+          "59": 10,
+          "60": 2,
+          "61": 1,
+          "62": 1,
+          "63": 3,
+          "64": 4,
+          "65": 2,
+          "68": 1,
+          "257": 1067
+        }
+      },
+      "high_transfer": {
+        "launches": 4096,
+        "completed": 3331,
+        "timeouts": 765,
+        "largest_forecast_cdf_error": 0.03678385417,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 43,
+        "median_interval": [
+          42,
+          43
+        ],
+        "matched_bright_median": 42,
+        "matched_median_interval": [
+          42,
+          43
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1960,
+            "median": 42
+          },
+          {
+            "label": 1,
+            "completed": 719,
+            "median": 42
+          },
+          {
+            "label": 3,
+            "completed": 652,
+            "median": 44
+          }
+        ],
+        "observed_histogram": {
+          "27": 1,
+          "28": 1,
+          "29": 17,
+          "30": 4,
+          "31": 31,
+          "32": 38,
+          "33": 56,
+          "34": 82,
+          "35": 117,
+          "36": 90,
+          "37": 178,
+          "38": 129,
+          "39": 231,
+          "40": 200,
+          "41": 251,
+          "42": 217,
+          "43": 233,
+          "44": 187,
+          "45": 206,
+          "46": 178,
+          "47": 174,
+          "48": 123,
+          "49": 124,
+          "50": 93,
+          "51": 101,
+          "52": 65,
+          "53": 49,
+          "54": 42,
+          "55": 31,
+          "56": 27,
+          "57": 17,
+          "58": 13,
+          "59": 4,
+          "60": 8,
+          "61": 5,
+          "62": 1,
+          "63": 3,
+          "64": 3,
+          "66": 1,
+          "257": 765
+        }
+      },
+      "matched_cdf_difference": 0.02225799173
+    },
+    "polarimeter_a": {
+      "low_transfer": {
+        "launches": 4096,
+        "completed": 3029,
+        "timeouts": 1067,
+        "largest_forecast_cdf_error": 0.02010091146,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 45,
+        "median_interval": [
+          44,
+          45
+        ],
+        "matched_bright_median": 45,
+        "matched_median_interval": [
+          44,
+          46
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1676,
+            "median": 45
+          },
+          {
+            "label": 1,
+            "completed": 1059,
+            "median": 44
+          },
+          {
+            "label": 3,
+            "completed": 294,
+            "median": 46
+          }
+        ],
+        "observed_histogram": {
+          "25": 1,
+          "26": 1,
+          "27": 2,
+          "28": 4,
+          "29": 5,
+          "30": 9,
+          "31": 6,
+          "32": 16,
+          "33": 24,
+          "34": 59,
+          "35": 47,
+          "36": 86,
+          "37": 79,
+          "38": 110,
+          "39": 113,
+          "40": 163,
+          "41": 155,
+          "42": 218,
+          "43": 157,
+          "44": 204,
+          "45": 182,
+          "46": 218,
+          "47": 147,
+          "48": 196,
+          "49": 121,
+          "50": 152,
+          "51": 90,
+          "52": 86,
+          "53": 74,
+          "54": 85,
+          "55": 58,
+          "56": 48,
+          "57": 21,
+          "58": 28,
+          "59": 19,
+          "60": 13,
+          "61": 10,
+          "62": 5,
+          "63": 4,
+          "64": 5,
+          "65": 1,
+          "66": 5,
+          "68": 1,
+          "70": 1,
+          "257": 1067
+        }
+      },
+      "high_transfer": {
+        "launches": 4096,
+        "completed": 3331,
+        "timeouts": 765,
+        "largest_forecast_cdf_error": 0.03279622396,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 45,
+        "median_interval": [
+          44,
+          46
+        ],
+        "matched_bright_median": 45,
+        "matched_median_interval": [
+          44,
+          46
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1960,
+            "median": 44
+          },
+          {
+            "label": 1,
+            "completed": 719,
+            "median": 44
+          },
+          {
+            "label": 3,
+            "completed": 652,
+            "median": 46
+          }
+        ],
+        "observed_histogram": {
+          "28": 1,
+          "29": 5,
+          "30": 3,
+          "31": 15,
+          "32": 21,
+          "33": 22,
+          "34": 52,
+          "35": 51,
+          "36": 84,
+          "37": 84,
+          "38": 127,
+          "39": 116,
+          "40": 210,
+          "41": 161,
+          "42": 256,
+          "43": 187,
+          "44": 221,
+          "45": 175,
+          "46": 265,
+          "47": 164,
+          "48": 195,
+          "49": 128,
+          "50": 159,
+          "51": 111,
+          "52": 123,
+          "53": 72,
+          "54": 86,
+          "55": 51,
+          "56": 49,
+          "57": 34,
+          "58": 33,
+          "59": 23,
+          "60": 11,
+          "61": 4,
+          "62": 12,
+          "63": 6,
+          "64": 6,
+          "65": 3,
+          "66": 5,
+          "257": 765
+        }
+      },
+      "matched_cdf_difference": 0.01692632157
+    },
+    "polarimeter_b": {
+      "low_transfer": {
+        "launches": 4096,
+        "completed": 3029,
+        "timeouts": 1067,
+        "largest_forecast_cdf_error": 0.01505533854,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 45,
+        "median_interval": [
+          44,
+          45
+        ],
+        "matched_bright_median": 45,
+        "matched_median_interval": [
+          44,
+          46
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1676,
+            "median": 45
+          },
+          {
+            "label": 1,
+            "completed": 1059,
+            "median": 45
+          },
+          {
+            "label": 3,
+            "completed": 294,
+            "median": 46
+          }
+        ],
+        "observed_histogram": {
+          "25": 1,
+          "26": 1,
+          "27": 2,
+          "28": 4,
+          "29": 3,
+          "30": 10,
+          "31": 10,
+          "32": 18,
+          "33": 19,
+          "34": 59,
+          "35": 43,
+          "36": 84,
+          "37": 91,
+          "38": 107,
+          "39": 106,
+          "40": 168,
+          "41": 150,
+          "42": 222,
+          "43": 164,
+          "44": 199,
+          "45": 194,
+          "46": 209,
+          "47": 157,
+          "48": 181,
+          "49": 127,
+          "50": 145,
+          "51": 95,
+          "52": 103,
+          "53": 65,
+          "54": 79,
+          "55": 51,
+          "56": 45,
+          "57": 21,
+          "58": 39,
+          "59": 11,
+          "60": 14,
+          "61": 7,
+          "62": 5,
+          "63": 3,
+          "64": 8,
+          "65": 2,
+          "66": 4,
+          "67": 1,
+          "68": 1,
+          "70": 1,
+          "257": 1067
+        }
+      },
+      "high_transfer": {
+        "launches": 4096,
+        "completed": 3331,
+        "timeouts": 765,
+        "largest_forecast_cdf_error": 0.02677408854,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 45,
+        "median_interval": [
+          44,
+          45
+        ],
+        "matched_bright_median": 44,
+        "matched_median_interval": [
+          44,
+          46
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1960,
+            "median": 44
+          },
+          {
+            "label": 1,
+            "completed": 719,
+            "median": 44
+          },
+          {
+            "label": 3,
+            "completed": 652,
+            "median": 46
+          }
+        ],
+        "observed_histogram": {
+          "28": 1,
+          "29": 5,
+          "30": 4,
+          "31": 14,
+          "32": 17,
+          "33": 24,
+          "34": 55,
+          "35": 42,
+          "36": 89,
+          "37": 85,
+          "38": 125,
+          "39": 124,
+          "40": 217,
+          "41": 153,
+          "42": 259,
+          "43": 186,
+          "44": 247,
+          "45": 171,
+          "46": 251,
+          "47": 158,
+          "48": 192,
+          "49": 137,
+          "50": 155,
+          "51": 103,
+          "52": 124,
+          "53": 79,
+          "54": 84,
+          "55": 52,
+          "56": 46,
+          "57": 34,
+          "58": 32,
+          "59": 16,
+          "60": 15,
+          "61": 10,
+          "62": 8,
+          "63": 4,
+          "64": 7,
+          "65": 3,
+          "66": 3,
+          "257": 765
+        }
+      },
+      "matched_cdf_difference": 0.02460025908
+    },
+    "duration_8_to_32": {
+      "low_transfer": {
+        "launches": 4096,
+        "completed": 3029,
+        "timeouts": 1067,
+        "largest_forecast_cdf_error": 0.004177517361,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 3,
+        "median_interval": [
+          2,
+          3
+        ],
+        "matched_bright_median": 3,
+        "matched_median_interval": [
+          2,
+          3
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1676,
+            "median": 3
+          },
+          {
+            "label": 1,
+            "completed": 1059,
+            "median": 3
+          },
+          {
+            "label": 3,
+            "completed": 294,
+            "median": 3
+          }
+        ],
+        "observed_histogram": {
+          "1": 59,
+          "2": 1416,
+          "3": 1415,
+          "4": 132,
+          "5": 7,
+          "257": 1067
+        }
+      },
+      "high_transfer": {
+        "launches": 4096,
+        "completed": 3331,
+        "timeouts": 765,
+        "largest_forecast_cdf_error": 0.007514105903,
+        "simultaneous_99_uniform_allowance": 0.1300788563,
+        "per_time_median": 3,
+        "median_interval": [
+          2,
+          3
+        ],
+        "matched_bright_median": 3,
+        "matched_median_interval": [
+          2,
+          3
+        ],
+        "conditional_labels": [
+          {
+            "label": 0,
+            "completed": 1960,
+            "median": 3
+          },
+          {
+            "label": 1,
+            "completed": 719,
+            "median": 3
+          },
+          {
+            "label": 3,
+            "completed": 652,
+            "median": 2
+          }
+        ],
+        "observed_histogram": {
+          "1": 68,
+          "2": 1537,
+          "3": 1592,
+          "4": 132,
+          "5": 2,
+          "257": 765
+        }
+      },
+      "matched_cdf_difference": 0.00753160845
+    }
+  }
+}

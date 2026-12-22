@@ -1,0 +1,250 @@
+{
+  "schema": "oph.mv.atlas.mass_and_symmetry.v1",
+  "families": {
+    "Charged leptons": {
+      "study": "charged_leptons",
+      "measurement": "Two labs inferred inertias from three moving momenta and tested a separate zero-momentum reading. A second experiment read three cyclic intensities and clocked each output after selection.",
+      "calibration": "The electron fixes the unit on the moving guide. In the independent cyclic test, the muon/electron ratio fixes one phase and leaves the tau out of that fit.",
+      "gauge": "The charged leptons share the same gauge charges across generations. In the exterior matter code the left-handed charged lepton belongs to L with its neutrino, and eᶜ is a weak singlet. A geometric or cyclic triplet alone cannot label e, μ and τ."
+    },
+    "Gauge bosons": {
+      "study": "gauge_bosons",
+      "measurement": "A transverse field with supplied spatial transfers carries two circular photon tags, eight colour tags, W± and Z. Two readers fitted nonzero momenta and checked both rest and a held momentum. With frozen bookings the distant tag is independent of the source. Fresh bookings on a two-hop route transmit a source-dependent signal through the comparison records.",
+      "calibration": "The supplied electroweak field uses two measured triplet rates as candidate weak and hypercharge couplings. Z sets the sole physical-energy unit. W tests that identification.",
+      "gauge": "Eight colour currents belong to the adjoint of SU(3). The three weak currents and hypercharge current supply W± and two neutral combinations after symmetry breaking. The registered real rotations preserve a three-plus-five split of the eight traceless triplet modes."
+    },
+    "Active neutrinos": {
+      "study": "neutrinos",
+      "measurement": "Two independent labs measured motion of prepared neutral propagation modes against a null clocked guide. The three lower-spectrum chart masses were about 0.500, 1.025 and 1.466. Raising all three squared masses by one changed the flight speeds while preserving both splittings.",
+      "calibration": "Using only the NuFIT 6.1 solar splitting for normal ordering gives a held atmospheric splitting near 1.79 × 10⁻⁴ eV². Including counting and solar uncertainty, all upper bounds are below 2.068 × 10⁻⁴; the corresponding NuFIT interval starts at 2.450 × 10⁻³ eV².",
+      "gauge": "Each active left-handed flavour belongs to the weak doublet L with a charged lepton. The three propagation masses belong to mass eigenmodes. A flavour tag requires the corresponding charged-current vertex."
+    },
+    "Quarks": {
+      "study": "quarks",
+      "measurement": "A supplied occupation-changing work meter tracked colour-singlet formation. Eleven anonymous calibration channels predicted 25 held work lines in each lab. A changed contact moved one line by three energy spacings at the same bookings.",
+      "calibration": "Eleven combinations of twelve constituent offsets can be inferred. Assigning the anonymous mirror channels as charge-conjugate mesons leaves a gap of at least 3.3584 meter units in one pair for every tested tag-preserving correspondence. A physical quark mass requires a flavour-tagged observable and a defined mass convention.",
+      "gauge": "The exterior code puts each left-handed up/down pair in (3,2). Right-handed up-type and down-type quarks differ in hypercharge. Successive generations share those gauge assignments. The registered colour and two material tags leave the three flavours of each type tied."
+    },
+    "Scalar boson": {
+      "study": "scalar_boson",
+      "measurement": "On the supplied compact field, two labs found rest gaps near 0, 3.143 and 6.284 in common inverse-time units across the hidden compact orders. The +1 and −1 modes share their mass. Local native rebooking can move a distant reading through the public tape.",
+      "calibration": "Assign order +1 the 2026 PDG Higgs value, 125.13 ± 0.11 GeV. Then the unfit −1 order gives 125.11 and 125.17 GeV, and the +2 order gives 250.18 and 250.13 GeV. The latter is a guide harmonic without a second elementary Standard Model Higgs target.",
+      "gauge": "The electroweak Higgs field is a colour-singlet weak doublet before symmetry breaking. An isotropic local scalar or a compact spatial harmonic does not establish its coupling to W and Z."
+    },
+    "Composite nucleons": {
+      "study": "nucleons",
+      "measurement": "A three-port colour singlet is readable when supplied. The native product source preserves separability. On two level-13 histories its connected breakup work was zero. A supplied three-body contact cost three meter quanta to break; the reverse process returned three.",
+      "calibration": "The proton fixes a trial proportionality between rest energy and each of two maintenance readings. The measured neutron is held out. The breakup experiment independently measures binding relative to separated fragments.",
+      "gauge": "Both nucleons are colour singlets. The antisymmetric three-triplet determinant survives a shared SU(3) rotation. Flavour, electric charge, and formation or recoil data distinguish uud from udd."
+    }
+  },
+  "targets": {
+    "photon": {
+      "value": "The two injected circular channels have rest-gap upper bounds below 0.021 GeV on the Z scale of the supplied field.",
+      "check": "Both helicities became detectably massive when a gap was added at the same bookings. The native receiver has no resolved propagating photon pole."
+    },
+    "gluon": {
+      "value": "All eight injected colour components are compatible with zero gap, with upper bounds below 0.021 GeV on the same supplied field.",
+      "check": "The real native triplet turns preserve three antisymmetric and five symmetric traceless directions. A supplied complex colour rotation transfers a prepared mode between them at a fixed address."
+    },
+    "W": {
+      "value": "85.19 GeV/c² for both signs on the Z-anchored two-rate field. A separate two-endpoint assignment gives 80.2306 GeV/c².",
+      "check": "PDG W is 80.3625 ± 0.0077 GeV/c². The first assignment and the exploratory two-endpoint assignment both miss it. The latter choice gives a genuine √2 variance relation on independent endpoint preparations."
+    },
+    "Z": {
+      "value": "91.1879 GeV/c² is the input to the gauge-family comparison.",
+      "check": "Neutral-mixing and dispersion readouts are provided on the supplied field. This calibration makes W the independent mass comparison."
+    },
+    "H": {
+      "value": "The measured compact-mode masses in units of ℏ are about 12.56 for order ±1 and 25.09 for order 2 on the supplied scalar field.",
+      "check": "Order zero has a rest gap consistent with zero. Identical maintenance bookings support different compact masses. Higgs production or decay and electroweak couplings remain unmeasured on this material."
+    },
+    "e": {
+      "value": "0.51099895069 MeV/c² is the single input used to set the moving-guide mass unit.",
+      "check": "The two readers then assign the other branch 1.3369 and 1.3349 MeV/c². The charged-current identity of the anchored mode remains open."
+    },
+    "mu": {
+      "value": "The cyclic intensity at 2/9 radians is equivalent to 105.659414 MeV/c² on the electron scale. The distinct moving branch is only about 1.336 MeV/c².",
+      "check": "PDG gives 105.6583755 MeV/c². On the same cyclic outputs the independent seam spectroscopy resolves the same two lines for each label."
+    },
+    "tau": {
+      "value": "Holding tau out of the one-phase electron–muon calibration gives a cyclic intensity equivalent of 1776.969027 MeV/c².",
+      "check": "PDG gives 1776.93 ± 0.09 MeV/c². The separate geometric guide installs the corresponding intensity as a mass term. On the registered seam the three selected outputs have the same measured work and frequencies."
+    },
+    "nu-e": {
+      "value": "Three mass eigenmodes can be weighed by flight on the supplied neutral guide. A unique mass for the electron flavour is unresolved.",
+      "check": "The transported propagation modes would be identified with this flavour by a weak interaction that produces or detects the associated charged lepton. A shared shift of all squared masses is invisible to the relative oscillation but visible in flight."
+    },
+    "nu-mu": {
+      "value": "Three mass eigenmodes can be weighed by flight on the supplied neutral guide. A unique mass for the muon flavour is unresolved.",
+      "check": "The transported propagation modes would be identified with this flavour by a weak interaction that produces or detects the associated charged lepton. A shared shift of all squared masses is invisible to the relative oscillation but visible in flight."
+    },
+    "nu-tau": {
+      "value": "Three mass eigenmodes can be weighed by flight on the supplied neutral guide. A unique mass for the tau flavour is unresolved.",
+      "check": "The transported propagation modes would be identified with this flavour by a weak interaction that produces or detects the associated charged lepton. A shared shift of all squared masses is invisible to the relative oscillation but visible in flight."
+    },
+    "u": {
+      "value": "The same observed material class remains available to up, charm and top. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "c": {
+      "value": "The same observed material class remains available to up, charm and top. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "t": {
+      "value": "The same observed material class remains available to up, charm and top. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "d": {
+      "value": "The same observed material class remains available to down, strange and bottom. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "s": {
+      "value": "The same observed material class remains available to down, strange and bottom. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "b": {
+      "value": "The same observed material class remains available to down, strange and bottom. Individual quark masses are unresolved by these native records.",
+      "check": "Colour-singlet work lines can measure additive combinations on the supplied meter. A held contact changes from 18 to 21 work spacings without changing local repair effort."
+    },
+    "proton": {
+      "value": "938.27208943 MeV/c² fixes the physical unit for the two workload comparisons.",
+      "check": "A prepared singlet passes the colour test. Product-source sphere histories give zero connected breakup work; a separately supplied three-body contact gives a finite binding energy."
+    },
+    "neutron": {
+      "value": "With the proton as sole input, two readers obtain 987.61 and 987.60 MeV/c² from mismatch, or 1091.11 and 1091.12 MeV/c² from summed turns.",
+      "check": "The held neutron is 939.56542 MeV/c². Both workload prescriptions miss it outside their joint counting intervals. Pairing sector-complement patterns makes the workload masses exactly equal."
+    }
+  },
+  "symmetries": [
+    {
+      "key": "carrier",
+      "group": "Icosahedral carrier",
+      "label": "The 60 carrier rotations",
+      "sym": "A₅",
+      "lead": "The twelve port addresses split into one invariant line, two inequivalent triplets and one quintet.",
+      "rows": [
+        [
+          "Rotation classes",
+          "1, 15, 20, 12 and 12 elements"
+        ],
+        [
+          "Fixed port addresses",
+          "12, 0, 0, 2 and 2 per element"
+        ],
+        [
+          "Port representation",
+          "1 ⊕ 3 ⊕ 3′ ⊕ 5, each once"
+        ]
+      ],
+      "finding": "Both address readers recovered the fixed-address fractions. A rotation-invariant mass operator acts as a scalar on each irreducible copy. Splitting three generations requires another measurable interaction.",
+      "sources": [
+        "symmetry",
+        "symmetry_data",
+        "family_band"
+      ]
+    },
+    {
+      "key": "currents",
+      "group": "Gauge currents",
+      "label": "Six, eleven and twelve responses",
+      "sym": "Dₚ",
+      "lead": "The choice of Qₚ and the phase reference determine how many independent weak-service responses observers can distinguish.",
+      "rows": [
+        [
+          "Archived Qₚ = 0",
+          "6 matrix directions, 6 ordinary responses"
+        ],
+        [
+          "Gauge paper’s Qₚ",
+          "12 matrix directions, 11 ordinary responses"
+        ],
+        [
+          "Same Qₚ and coherent bypass",
+          "All 12 directions are observable on the enlarged apparatus"
+        ]
+      ],
+      "finding": "Each lab independently resolved the first six or eleven directions. For the extra phase their first-sector readings were −0.05359 and −0.05139 per unit contrast against −π/60. Removing the identity component gave zero within uncertainty. The algebraic gauge theorem also assumes a complete reversible menu and internally implemented changes of frame.",
+      "sources": [
+        "symmetry",
+        "tangent",
+        "phase_reference",
+        "gauge_theorem",
+        "branch_phase"
+      ]
+    },
+    {
+      "key": "matter",
+      "group": "Gauge representations",
+      "label": "Matter and gauge multiplets",
+      "sym": "Y",
+      "lead": "The RER five-level exterior code groups fields using colour, weak response and hypercharge. Individual gauge assignments can recur in several generations.",
+      "rows": [
+        [
+          "Q",
+          "(3, 2), 6Y = +1"
+        ],
+        [
+          "uᶜ, dᶜ",
+          "(3̄, 1), 6Y = −4, +2"
+        ],
+        [
+          "L",
+          "(1, 2), 6Y = −3"
+        ],
+        [
+          "eᶜ",
+          "(1, 1), 6Y = +6"
+        ],
+        [
+          "H",
+          "(1, 2), 6Y = +3"
+        ],
+        [
+          "Gauge fields",
+          "8 colour, 3 weak, 1 hypercharge"
+        ]
+      ],
+      "finding": "The fermions use the all-left convention. The theorem’s five-dimensional lift establishes the global quotient on that code. Applying those names to a sphere excitation also needs the corresponding measured currents. A singlet test accepts both proposed nucleons.",
+      "sources": [
+        "symmetry",
+        "matter",
+        "particle_theorem",
+        "gauge_bosons_mass",
+        "nucleons_mass"
+      ]
+    },
+    {
+      "key": "mass",
+      "group": "Gauge representations",
+      "label": "Symmetry and lepton masses",
+      "sym": "ℓ",
+      "lead": "The same gauge representation can carry three very different masses. A shared unit and a held-out recoil or rest measurement test candidate assignments.",
+      "rows": [
+        [
+          "Cyclic detector, μ/e fixes one phase",
+          "Tau intensity equivalent 1776.969027 MeV/c²"
+        ],
+        [
+          "Same three selected outputs",
+          "Same two temporal frequencies and same host mismatch"
+        ],
+        [
+          "Independent moving guide",
+          "Electron anchor gives 1.337 and 1.335 MeV/c² for the other branch"
+        ],
+        [
+          "All native five-seam temporal lines",
+          "Heavy/light spans 89.888 with Qₚ = 0 and 9.5985 with the gauge paper’s Qₚ"
+        ]
+      ],
+      "finding": "The near-tau intensity gives a reproducible geometric target. The present registered seam does not convert those three outputs into three different masses. A separate OPH guide installs the cyclic intensity as a mass term and supplies a transfer construction to test.",
+      "sources": [
+        "charged_leptons_mass",
+        "kinetic",
+        "family_band",
+        "gauge_lines"
+      ]
+    }
+  ]
+}

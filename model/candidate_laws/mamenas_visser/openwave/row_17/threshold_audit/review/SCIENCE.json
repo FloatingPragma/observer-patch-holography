@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-29 Asia/Bangkok",
+  "reviewer": "Codex colour reviewer",
+  "local_assessment": "Partial",
+  "full_criterion": "HOLD",
+  "scope": "Independent scientific review of the measured fragment thresholds, proposed helium dictionary and independently commissioned nuclear pulse. This reviews the scientific source. The final aggregate filing words and checklist have their own envelope.",
+  "scientific_verdict": "PASS, scoped. A successfully delivered lower-energy mark is observed at the same additive material floor after separation. Removing colour information destroys the daughter coherence. A physical isotope rest-energy threshold does not follow. The independent-pilot pulse tritium and alpha tests reject their tested assignments. The previous one-half-hazard open receiver and previous 4.4491324 MeV single-live-sign ceiling retain their own protocols.",
+  "native_pin": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "bound_source": {
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/DESIGN.md": "fe06dfbf2e5b031471c9568d9806d378b6808c30ed659cd42853331ff7e87c40",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/PHYSICAL.json": "daa63b59cd67c5991596bc2685c4ceada492e2909079642be8226fe7a2698e54",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/README.md": "8c464c534a8a66753c6db9b53f7f274139688e6bf7a5fc2d9b92d2145f987c53",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/ThresholdRecords.lean": "2d77ed6140a200f5e1a420e5defc9cfa05355f80d06de82b00983226eabd8d28",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/__init__.py": "7a7e42d67bc931140b885fad9d3e3b509a7507e8c991f45a8a71d9e2cab112ea",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/headline.py": "fb7fed8afff7165a9456da30de7015f33e68f87ba4a3e2bfd493f71baf3820bc",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/instrument.py": "1419927ab54616be56ba7595d68a91037c4fc1f0b531d20b873215bb62269dac",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/measure.py": "86d18f6cb50fd0475f999280371c4f11ac1fdc0bf709cf746c550cf2f39645e6",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/results.json": "c645fe1057f79fcca051a16459974bea301be79fac4e1fb0a63fbc280e4e7590",
+    "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/test_threshold.py": "4030f7d4235c5ddb2a8af427e0c9500d9870fae4f9482f26f9111816072cce92",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/DESIGN.md": "28953d5ccb0c48bf726802baa0a4ea14a29142aa5254efd482a8671212fccdc6",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/banks.py": "820ec18fcbbded73d6ccacf129676817666eab9221cc4569824713923f2f8724",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/nuclear.py": "d53c27112f2667aef7fbac4ede5750d5a856b3bbe2bd9c800379e41867f91c0c",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/measure.py": "9a617da23dfc9e7d7e836c3e25d1aefe774c33f70267ff34e7357537a1cc92eb",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/headline.py": "c1184cdd58a48d1638d1f4b7da63e863cc76325ea7c4656e1467dc564e9166b3",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/booking_calibration/OW17.json": "61ca9619bcfda66c55b318f0d75fd0314a7097b2fa5c8956541d492f74954269"
+  },
+  "independent_calculation": {
+    "sha256": "46912d72b27c09aef228f7dc75bd887b3bc18065463e79880da61c42a7888873",
+    "author_imports": [],
+    "method": "Constructed qutrit clock axes from the three literal icosahedral labels, used Rodrigues rotations in the circular/axial frame, and computed the finite pilot convolution from binomial laws. Summing both live projections leaves the total-energy observable unchanged since it commutes with exchange. The spectrum is the symmetrized rotated two-colour distribution, with an independent two-cold-mode convolution on the split arm and a hypergeometric sum over every possible spectator inventory. The independent program compared all 544 energy bins and raw populations from the 48 held arms.",
+    "threshold": {
+      "173101": {
+        "low_edge_dissociations": 524149,
+        "six_source_final_count": 139,
+        "six_original_final_count": 0,
+        "separate_pilot_endpoint_count": 65831
+      },
+      "173117": {
+        "low_edge_dissociations": 524105,
+        "six_source_final_count": 126,
+        "six_original_final_count": 0,
+        "separate_pilot_endpoint_count": 65477
+      }
+    },
+    "bank": {
+      "counted_tritium_assignment_intervals_MeV": {
+        "172741": [
+          6.27018733678746,
+          6.39736014520724
+        ],
+        "172753": [
+          6.269064730906525,
+          6.396211442739625
+        ]
+      },
+      "max_MeV_by_pilot": {
+        "1": 3.0291965276595745,
+        "8": 4.7734311532414315,
+        "64": 5.62888883841014,
+        "mean": 6.3336581563001415
+      },
+      "independently_reconstructed_population_bins": 544,
+      "four_mark_herald_range": {
+        "172741": [
+          132075,
+          133505
+        ],
+        "172753": [
+          131642,
+          133572
+        ]
+      }
+    },
+    "path_in_research_tree": "model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/review/audit_check.py",
+    "command": "python3 -B model/candidate_laws/mamenas_visser/openwave/row_17/threshold_audit/review/audit_check.py .",
+    "changed_delivery_exit_code": 1
+  },
+  "other_checks": [
+    "Each separate source and all reported transfer-stage endpoints preserve original denominators. The admitted hot/cold positive-SWAP route has identity amplitude 1/2 on any hot ray, hence one-hop transfer probability 1/4 even with spectators. A separate idle pilot on every leg gives total 1/512 for assembly and two transfers.",
+    "Both independent daughter/arrival and first/second-triplet control tables, the whole-parent Ramsey modes, all phase cohorts and sixteen individual first-tag waiting bins for both calendars agree. Tagged external stocks can make a first gain; an untagged closed source cannot gain a third tag at any tick.",
+    "Verified actual carrier incidence, disjoint paths at three hops from the core, two-fragment separation six, and the other distant fragment five hops from its daughter. Directly checked all 82 oriented native label pairs and three contrasts: zero count-commutator residual. The block structure proves all contrasts.",
+    "The original-clock physical input datasets and direct spectrometry are different instruments. Verified the AME2020 S2n(helium-6) release bytes and isotope row, the primary TITAN Penning-trap paper, and the primary beta half-life and daughter measurement.",
+    "Native threshold program and common nuclear program both reproduced their full saved receipts. Removing the actual served hotspot gives the expected threshold failure. Substituting the fresh sign for the delivered sign fails the common nuclear bank. Two focused pytest checks and ThresholdRecords.lean pass."
+  ],
+  "physical_inputs": {
+    "AME2020_S2n_helium6_keV": [
+      975.4569,
+      0.0532
+    ],
+    "AME2020_S2n_release_sha256": "e6ba1d2256f90053464c48e24d44691828dc49820ce64054aa418d834cc18e90",
+    "AME2020_Sn_deuterium_keV": [
+      2224.5662,
+      0.0004
+    ],
+    "TITAN_S2n_keV": [
+      975.46,
+      0.23
+    ],
+    "beta_half_life_ms": [
+      806.89,
+      0.11,
+      -0.19,
+      0.23
+    ],
+    "primary_refs": [
+      "https://www-nds.iaea.org/amdc/ame2020/rct1.mas20.txt",
+      "https://arxiv.org/pdf/1107.1684",
+      "https://link.aps.org/accepted/10.1103/PhysRevC.86.035506"
+    ]
+  },
+  "limitations": [
+    "The zero threshold refers to the admitted additive internal clock meter. Neither spatial interaction energy nor apparatus work is included. The exact-departure example is enough to exclude a positive lower bound for every admitted event in that meter.",
+    "The four-plus-two preparation is planted separately. Its 139/126 completed launches do not certify a halo on the older independently formed six-mark preparation, which yields zero complete departures in these two banks.",
+    "The 2^40-launch pulse arm has directly retained four-mark heralds. The earlier 2^19-launch source has zero recorded four-mark heralds and supplied follow-on conditional preparations.",
+    "At the population-mean independent pilot setting, the highest allowed three-mark pulse prediction actually exceeds tritium. Its nearest gap is 0.07642806 MeV. Other assignments miss by more. The stationary ground-energy and excitation spectrum of an independently identified isotope, a spontaneous beta daughter, and a halo half-life in physical units remain open."
+  ],
+  "signature": "Codex colour reviewer independently confirms the finite fragment and fresh-pilot pulse results on these source hashes. Full OW-17 HOLD."
+}

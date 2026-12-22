@@ -1,0 +1,27 @@
+# Reciprocal link phase and two energy readings on the gateway charge
+
+Both simulated stations resolved opposite signed link readings after calibrated phase kicks of $+\pi/4$ and $-\pi/4$ on **all 197 eligible gateway exits**. The supplied guide clock resolved the same positive energy increment for either kick. Counts on the local clock agreed across both kicks and zero, as did the complete sign-and-address counts at each of **182 eligible native onward contacts**. The two energy readings respond differently to the same intervention on copies of the same released charge. [Design](DESIGN.md) · [All detector counts](records.json.gz) · [Independent decoder](verify.py)
+
+The measurements use 120 level-12 and 120 level-13 held donors from `mamenas-visser-formation-20261129` on My Passport. The receipt accounts for 39 donors without an eligible gateway, four eligible gateway donors without a clear exit, and 15 eligible exits without a clear third port. Each station drew $2^{25}$ original starts per setting, launch and meter. The original two launch cohorts, both comparison signs, stays and misses remain in the counts. Both USB excerpt extractions and the full deterministic count replay reproduce the deposited files. [Gateway enrolment and source extraction](../charged_gateway_phase/README.md) · [Prior spatial fringe and third-port enrolment](../gateway_exit_continuation/README.md)
+
+## What the observers compare
+
+The pulse applies equal and opposite phase gradients to the charge and a two-arm reference through the supplied relative potential. Independent charge and reference analyzers read the real and imaginary exchange quadratures. Zero-kick charge counts and the measured reference rotation predict the kicked charge quadratures. Across all stations, launches and exits, the simultaneous 99% lower bound on the magnitude of the signed charge response exceeds **0.66190**. Copying the exit address before reading leaves the absolute signed response below **0.01285** when pooling arrivals at each copied site. Zero also lies within the intervals for each populated arrival history and copied site.
+
+An auxiliary clock controls the supplied exchange guide for $\pi$ guide ticks, using $H=(I-S)/2$ for the register exchange $S$. Its real fringe reads the difference between the zero and unit guide energy lines. Symmetric and antisymmetric reference preparations calibrate both clock quadratures at zero, half and full hold. The simultaneous intervals for all kick increments lie within **[0.13179, 0.15193] guide energy units**. The measured zero-kick charge fringe and independent reference phase predict the increment on separate cohorts. The guide and its unit gap are supplied in this simulation.
+
+On fresh cohorts the local reader records the occupied site and reads its calibrated internal rung. The later native reader records the sign and final address of a fixed retained comparison with a clear third port. Preserving the launch and each gateway history, the 99% upper bounds for any per-bin difference across kicks are **0.001493** for the local reader and **0.001614** for the onward reader, per original start. The independent decoder checks 2,731,476 scalar coordinates, within the declared $2^{22}$ family.
+
+## Finite implications and the open premise
+
+At the positive-quadrature exit, the two placement alternatives have a real positive exchange overlap $C$. A phase plate of angle $q$ therefore gives signed charge quadratures $C\cos q$ and $C\sin q$. The checked guide identity gives the increment $C(1-\cos q)/2$ for either sign. The local site-and-rung reader resolves orthogonal location alternatives, so multiplying either alternative by a unit phase preserves the probability of every local record. At the onward contact the old departure site is a spectator. In each final sector the kick is a common phase for all terms from the same placement, so it also preserves each onward sign-and-address probability. [Checked link identities](LinkRecoil.lean) · [Exact branch calculation](measure.py) · [Native occupation identity](../charged_recoil/ChargedRecoil.lean)
+
+These records establish a kick-even energy increment for the supplied two-site guide on the archived release. They also establish equality of the recorded local and native onward laws under the two gradients and zero. The phase plate supplies a link angle and the exchange guide supplies an energy scale. The finite mass theorem requires physical linear momentum $p$ and a nonzero free rest-to-moving energy increment $g$ for the same charge on a common Lorentz shell. On those premises it gives $m=(p^2-g^2)/(2g)$. A same-release calibration can compare emitted and returned wavelengths and frequencies, with the free branch, ranging, parked guide and cut coupling identified in the same experiment. OW-02 remains **Partial**. [Mass-shell implication](../charged_recoil/ChargedRecoil.lean) · [Optical recoil apparatus on a separate preparation](../../observer_metrology/mass/README.md)
+
+From the RER root run the count replay and independent receiver.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_02.gateway_recoil.measure
+.venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_02.gateway_recoil.verify
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/mamenas_visser/openwave/row_02/gateway_recoil/LinkRecoil.lean)
+~~~

@@ -1,0 +1,19 @@
+$ python -m model evaluate --check
+evaluation files are current
+exit 0
+
+$ python tools/check_private_links.py
+private links: 0 file(s)
+exit 0
+
+$ python tools/check_docs_policy.py
+docs policy OK: 19 files, 0 known violation(s) exempted
+exit 0
+
+$ python -B -m pytest -q -p no:cacheprovider model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser
+........................................................................ [ 28%]
+........................................................................ [ 56%]
+........................................................................ [ 85%]
+.....................................                                    [100%]
+253 passed in 23.41s
+exit 0

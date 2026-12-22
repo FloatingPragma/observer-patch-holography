@@ -1,0 +1,85 @@
+{
+  "source_sha256": "8ede1f7af5aec245a87a5ab8f0318ad59b0404b69dcc604fe6d105844dd8b268",
+  "previous_sha256": "8104c7f5de0c25a06f02476b29af3afa1d49331e5b11ffe4dc4369fc2faacd03",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.103,
+      "output": "Native writer, work receiver and all held separations pass the count read."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.flux_work.measure",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 3.403,
+      "output": "INPUT.json cd9c1804683c06f8d09773cea65464edf00a985e87f2fddbe1b4138ef0bbf3b5\nRECORDS.json 0effbae4739847719c57a30bad57b4f1f5e8a998d24baccb734df40f71fab135"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.flux_work.measure",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.528,
+      "output": "Parked native visitor rejected: observed 0 odd of 17179869184 original links."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.087,
+      "output": "Readout rejected: a material visitor did not write the measured link"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.237,
+      "output": "{\"729911\": {\"20\": [5, 0.9964375384704489, 1.0031210427983104, 1.534204271001568e-07], \"320\": [23, 0.9732809117007406, 1.025479072717257, 2.4548094077740243e-06], \"80\": [11, 0.9902408985085085, 1.0098768387746446, 6.136991988468063e-07]}, \"729937\": {\"20\": [5, 0.9967613600496863, 1.0034452927200705, 1.5342302532054212e-07], \"320\": [23, 0.9731865644946005, 1.0262785099829408, 2.454836245356772e-06], \"80\": [11, 0.9904630891032582, 1.0102182401679407, 6.137124927079578e-07]}}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.051,
+      "output": "Verified 34 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.538,
+      "output": "Native writer, work receiver and all held separations pass the count read."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Which spatial spin does the charged source show?",
+  "targets": [
+    "e"
+  ],
+  "question": "Can two observers separate spin ½ from other sources with the same full-turn sign, and does a negative charge reading fix the magnetic response?",
+  "readout": "On fresh copies of the tagged level-13 return, both stations compared a rotated path with an idle path. They used both lifts of every proper cell rotation, then a separate 36° spatial rotator. On other copies they independently reversed an electric loop and a local spin-control dial. Every refusal was retained.",
+  "result": "The real material gave a full-turn sign of +1. The supplied spinor and spin-3/2 both gave −1, but their 72° fringes were +0.809 and +0.250. A component of spin-11/2 matched every lifted cell rotation of the doublet. One additional 36° spatial turn distinguished them.",
+  "scope": "The chart, calibrated coherent arm routing, spin references and independently varied local magnetic dial are supplied. On the native triplet the physical proper rotations act as ordinary vectors. The spin tests use fixed level 13 on the same charged-family booking as the daughter experiment.",
+  "remaining": "Confirming an electron requires a match on a freely transported source. The charge-loop records leave its magnetic moment open. A common-field spin and cyclotron comparison or a signed electron-flavour current would address independent properties.",
+  "rows": [
+    {
+      "label": "Two half-integer spins",
+      "measurement": "A full turn returned −1 on both. At 72° the unpolarized spinor read +0.80912 / +0.80916 and spin-3/2 read +0.24989 / +0.24988.",
+      "interpretation": "The intermediate rotation distinguishes these two spin hypotheses."
+    },
+    {
+      "label": "A larger multiplet",
+      "measurement": "The selected spin-11/2 component matched the doublet on all the proper cell rotations and both lifts. At 36° it read −0.11476 / −0.11365 while the spinor read +0.95088 / +0.95097.",
+      "interpretation": "A complete finite cell rotation record can have more than one continuous spatial interpretation."
+    },
+    {
+      "label": "Reverse the local dial",
+      "measurement": "Both stations read one negative unit on the electric loop with either dial. The spin gains read approximately 0 with the dial disconnected and 1 with the supplied coupling.",
+      "interpretation": "The loop measures charge. A local spin response needs an independently calibrated field and orbital reference for comparison with the physical magnetic moment."
+    }
+  ]
+}

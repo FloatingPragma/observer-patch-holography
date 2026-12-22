@@ -1,0 +1,4077 @@
+{
+ "schema": "oph.mv.openwave.circulation_spin.v1",
+ "level_cell_mesh": [
+  13,
+  0,
+  64
+ ],
+ "material_excerpt_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+ "measured_contrast": 0.022081729585890518,
+ "ports": [
+  1,
+  2,
+  4,
+  10
+ ],
+ "shots_per_setting": 67108864,
+ "bookings": "One fresh AA, BB and AB pair at each contact; squared mismatch clipped to [0,2].",
+ "local_counts": "source-refusal is last bin. Near counts idle, active return, active deflection. Angular counts positive, zero, negative; spinor standard positive and negative half.",
+ "remote_counts": "For relay first, second active histories 00, 01, 10, 11 count remote signed Y positive, negative. Last bin is refusal.",
+ "new_simultaneous_coverage": 0.99,
+ "original_spatial_coverage": 0.99,
+ "max_new_scalar_intervals": 8192,
+ "spatial": {
+  "source_counts_sha256": "6b8c5a51515495630c1aed0edf4448f1bc6303d1acc0ebb115f735b6909802f2",
+  "shots": 1048576,
+  "summary": {
+   "turn_2pi": {
+    "canonical_vector": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.00700877968644119,
+      0.007838476341714628
+     ]
+    },
+    "scalar_phase": {
+     "channels": 32,
+     "X_envelope": [
+      -1,
+      -0.9945285433116057
+     ],
+     "Y_envelope": [
+      -0.009623754662027128,
+      0.007218588036050565
+     ]
+    },
+    "geometric_spinor": {
+     "channels": 32,
+     "X_envelope": [
+      -1,
+      -0.9945285433116057
+     ],
+     "Y_envelope": [
+      -0.007615316551675565,
+      0.00710033242081619
+     ]
+    },
+    "dephased_paths": {
+     "channels": 32,
+     "X_envelope": [
+      -0.007798422020425565,
+      0.006875265282144315
+     ],
+     "Y_envelope": [
+      -0.0074455625233552526,
+      0.00690196816300369
+     ]
+    }
+   },
+   "turn_4pi": {
+    "canonical_vector": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.007378805321206815,
+      0.006852377098550565
+     ]
+    },
+    "scalar_phase": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.007983434837808378,
+      0.007844198387613065
+     ]
+    },
+    "geometric_spinor": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.0075943357167146276,
+      0.00694774453019119
+     ]
+    },
+    "dephased_paths": {
+     "channels": 32,
+     "X_envelope": [
+      -0.008269537132730253,
+      0.007653463524331815
+     ],
+     "Y_envelope": [
+      -0.0075371152577302526,
+      0.007516134422769315
+     ]
+    }
+   },
+   "perpendicular_commutator": {
+    "canonical_vector": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.008515585106363065,
+      0.00739787880753494
+     ]
+    },
+    "scalar_phase": {
+     "channels": 32,
+     "X_envelope": [
+      0.9945285433116057,
+      1
+     ],
+     "Y_envelope": [
+      -0.007607687157144315,
+      0.0075981504139802526
+     ]
+    },
+    "geometric_spinor": {
+     "channels": 32,
+     "X_envelope": [
+      -1,
+      -0.9945285433116057
+     ],
+     "Y_envelope": [
+      -0.007416952293863065,
+      0.0074303037342927526
+     ]
+    },
+    "dephased_paths": {
+     "channels": 32,
+     "X_envelope": [
+      -0.0077240354237458776,
+      0.0077621823964021276
+     ],
+     "Y_envelope": [
+      -0.007884252708902128,
+      0.0074684507069490026
+     ]
+    }
+   }
+  }
+ },
+ "labs": [
+  {
+   "seed": 560711,
+   "sources": [
+    {
+     "port": 1,
+     "path": [
+      1,
+      0,
+      10
+     ],
+     "near": [
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12728698,
+        10224391,
+        347894,
+        43807881
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23306184,
+        0,
+        0,
+        43802680
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11648172,
+        11239154,
+        414815,
+        43806723
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12736407,
+        9419612,
+        1150774,
+        43802071
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23307161,
+        0,
+        0,
+        43801703
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11653321,
+        11105601,
+        548438,
+        43801504
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12732713,
+        9425021,
+        1150168,
+        43800962
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23304430,
+        0,
+        0,
+        43804434
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11654047,
+        11014599,
+        636461,
+        43803757
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12731454,
+        9684868,
+        889738,
+        43802804
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23301609,
+        0,
+        0,
+        43807255
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11651830,
+        11309146,
+        333502,
+        43814386
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12736454,
+        9748785,
+        821040,
+        43802585
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23306103,
+        0,
+        0,
+        43802761
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11654096,
+        11042783,
+        610487,
+        43801498
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12734522,
+        10228358,
+        347611,
+        43798373
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11651368,
+        11240915,
+        414580,
+        43802001
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23306270,
+        0,
+        0,
+        43802594
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12732269,
+        9423515,
+        1150006,
+        43803074
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11653819,
+        11093407,
+        547199,
+        43814439
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23304483,
+        0,
+        0,
+        43804381
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12730788,
+        9423337,
+        1151263,
+        43803476
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11652068,
+        11018816,
+        637391,
+        43800589
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23299250,
+        0,
+        0,
+        43809614
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12731726,
+        9684107,
+        889383,
+        43803648
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11649534,
+        11319785,
+        333993,
+        43805552
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23304501,
+        0,
+        0,
+        43804363
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12733756,
+        9751935,
+        822259,
+        43800914
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11652885,
+        11041163,
+        609314,
+        43805502
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23310328,
+        0,
+        0,
+        43798536
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        5176291,
+        5182335,
+        2586834,
+        2586320,
+        2588621,
+        2591797,
+        1295485,
+        1293988,
+        43807193
+       ],
+       "driven": [
+        6519709,
+        3837138,
+        3257186,
+        1920893,
+        3258856,
+        1921721,
+        1629482,
+        959933,
+        43803946
+       ]
+      },
+      "negative": {
+       "native": [
+        5178214,
+        5182101,
+        2590047,
+        2588234,
+        2589293,
+        2589565,
+        1296879,
+        1292773,
+        43801758
+       ],
+       "driven": [
+        3838974,
+        6520018,
+        1921950,
+        3261573,
+        1921117,
+        3257397,
+        959575,
+        1629173,
+        43799087
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        13883044,
+        39353980,
+        13871840,
+        0
+       ],
+       [
+        33027488,
+        1056875,
+        33024501,
+        0
+       ],
+       [
+        20206276,
+        26691077,
+        20211511,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        1897827,
+        16700031,
+        1899827,
+        46611179
+       ],
+       [
+        9180112,
+        2147170,
+        9182268,
+        46599314
+       ],
+       [
+        9423422,
+        1655394,
+        9421433,
+        46608615
+       ]
+      ],
+      "positive": [
+       [
+        55371,
+        2160602,
+        21091050,
+        43801841
+       ],
+       [
+        10207038,
+        10429435,
+        2666854,
+        43805537
+       ],
+       [
+        2987666,
+        10711638,
+        9607767,
+        43801793
+       ]
+      ],
+      "negative": [
+       [
+        21090356,
+        2161235,
+        55247,
+        43802026
+       ],
+       [
+        2665353,
+        10436471,
+        10208935,
+        43798105
+       ],
+       [
+        9603214,
+        10719538,
+        2988435,
+        43797677
+       ]
+      ]
+     }
+    },
+    {
+     "port": 2,
+     "path": [
+      2,
+      3,
+      8
+     ],
+     "near": [
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5997647,
+        4197612,
+        386237,
+        56527368
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10581583,
+        0,
+        0,
+        56527281
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5289844,
+        5139912,
+        152618,
+        56526490
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5999311,
+        4083044,
+        499204,
+        56527305
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10582802,
+        0,
+        0,
+        56526062
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5292565,
+        5003126,
+        284065,
+        56529108
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5995518,
+        4231422,
+        356286,
+        56525638
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10582619,
+        0,
+        0,
+        56526245
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5291574,
+        5006194,
+        283387,
+        56527709
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5998099,
+        4086246,
+        499139,
+        56525380
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10582933,
+        0,
+        0,
+        56525931
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5292888,
+        5065087,
+        225862,
+        56525027
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5995954,
+        4432952,
+        150900,
+        56529058
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10574922,
+        0,
+        0,
+        56533942
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5292500,
+        5072559,
+        218031,
+        56525774
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5997492,
+        4199728,
+        385940,
+        56525704
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5289023,
+        5137889,
+        153118,
+        56528834
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10578243,
+        0,
+        0,
+        56530621
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5992692,
+        4088425,
+        498544,
+        56529203
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5289358,
+        5006244,
+        283640,
+        56529622
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10580288,
+        0,
+        0,
+        56528576
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5994715,
+        4227366,
+        356458,
+        56530325
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5290571,
+        5008709,
+        282746,
+        56526838
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10578486,
+        0,
+        0,
+        56530378
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5999318,
+        4086255,
+        498138,
+        56525153
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5289198,
+        5065803,
+        225413,
+        56528450
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10575971,
+        0,
+        0,
+        56532893
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5994563,
+        4436720,
+        151088,
+        56526493
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5290139,
+        5068701,
+        216914,
+        56533110
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10581111,
+        0,
+        0,
+        56527753
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        2353697,
+        2349440,
+        1175312,
+        1175815,
+        1175255,
+        1177585,
+        586594,
+        587263,
+        56527903
+       ],
+       "driven": [
+        2958569,
+        1742671,
+        1479513,
+        872349,
+        1480681,
+        871678,
+        739202,
+        434693,
+        56529508
+       ]
+      },
+      "negative": {
+       "native": [
+        2351803,
+        2354206,
+        1175450,
+        1175037,
+        1173742,
+        1176870,
+        588018,
+        586423,
+        56527315
+       ],
+       "driven": [
+        1743184,
+        2959329,
+        870722,
+        1478136,
+        871923,
+        1479983,
+        436237,
+        740104,
+        56529246
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        4502672,
+        58103136,
+        4503056,
+        0
+       ],
+       [
+        31275855,
+        4550657,
+        31282352,
+        0
+       ],
+       [
+        31323177,
+        4460090,
+        31325597,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        6131489,
+        33680319,
+        6132406,
+        21164650
+       ],
+       [
+        18951838,
+        8048059,
+        18947684,
+        21161283
+       ],
+       [
+        20862288,
+        4224431,
+        20863245,
+        21158900
+       ]
+      ],
+      "positive": [
+       [
+        9114166,
+        1411720,
+        55121,
+        56527857
+       ],
+       [
+        893243,
+        4361140,
+        5325404,
+        56529077
+       ],
+       [
+        1285454,
+        4802832,
+        4491144,
+        56529434
+       ]
+      ],
+      "negative": [
+       [
+        54467,
+        1411170,
+        9117708,
+        56525519
+       ],
+       [
+        5323388,
+        4363376,
+        893643,
+        56528457
+       ],
+       [
+        4490050,
+        4806329,
+        1285550,
+        56526935
+       ]
+      ]
+     }
+    },
+    {
+     "port": 4,
+     "path": [
+      4,
+      2,
+      6
+     ],
+     "near": [
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6613690,
+        5356487,
+        654570,
+        54484117
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12631490,
+        0,
+        0,
+        54477374
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6311416,
+        5964584,
+        348644,
+        54484220
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617321,
+        5816074,
+        198945,
+        54476524
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12631567,
+        0,
+        0,
+        54477297
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6317490,
+        6147302,
+        170358,
+        54473714
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6615703,
+        5549845,
+        466907,
+        54476409
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12632771,
+        0,
+        0,
+        54476093
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6312854,
+        5995736,
+        320235,
+        54480039
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6614465,
+        5362062,
+        653763,
+        54478574
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12628606,
+        0,
+        0,
+        54480258
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6315839,
+        5990944,
+        328401,
+        54473680
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6622049,
+        5504547,
+        506727,
+        54475541
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12630435,
+        0,
+        0,
+        54478429
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6313266,
+        6132716,
+        184822,
+        54478060
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617595,
+        5355728,
+        653517,
+        54482024
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6321239,
+        5966093,
+        348854,
+        54472678
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12631620,
+        0,
+        0,
+        54477244
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6621070,
+        5817195,
+        197605,
+        54472994
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6318322,
+        6146562,
+        170772,
+        54473208
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12630073,
+        0,
+        0,
+        54478791
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617886,
+        5545679,
+        466812,
+        54478487
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6312340,
+        5995511,
+        319448,
+        54481565
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12634751,
+        0,
+        0,
+        54474113
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6619078,
+        5359300,
+        653021,
+        54477465
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6314058,
+        5985476,
+        329157,
+        54480173
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12635398,
+        0,
+        0,
+        54473466
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6618097,
+        5507004,
+        505982,
+        54477781
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6313675,
+        6130791,
+        185357,
+        54479041
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12630829,
+        0,
+        0,
+        54478035
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        2804058,
+        2809896,
+        1400964,
+        1404601,
+        1403396,
+        1404470,
+        701429,
+        702045,
+        54478005
+       ],
+       "driven": [
+        3534447,
+        2082388,
+        1765206,
+        1039606,
+        1767218,
+        1040756,
+        883240,
+        519977,
+        54476026
+       ]
+      },
+      "negative": {
+       "native": [
+        2805202,
+        2808431,
+        1402804,
+        1402346,
+        1403408,
+        1403782,
+        701287,
+        700277,
+        54481327
+       ],
+       "driven": [
+        2080126,
+        3535286,
+        1041363,
+        1764801,
+        1038687,
+        1765780,
+        520779,
+        884565,
+        54477477
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        3935550,
+        59238939,
+        3934375,
+        0
+       ],
+       [
+        32939274,
+        1219958,
+        32949632,
+        0
+       ],
+       [
+        30223621,
+        6649440,
+        30235803,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        2001467,
+        37841972,
+        2002750,
+        25262675
+       ],
+       [
+        20268710,
+        1319543,
+        20260982,
+        25259629
+       ],
+       [
+        19574873,
+        2688705,
+        19586014,
+        25259272
+       ]
+      ],
+      "positive": [
+       [
+        7690,
+        606708,
+        12018104,
+        54476362
+       ],
+       [
+        2135951,
+        6115524,
+        4379200,
+        54478189
+       ],
+       [
+        4961718,
+        5905100,
+        1758572,
+        54483474
+       ]
+      ],
+      "negative": [
+       [
+        12017600,
+        604918,
+        7678,
+        54478668
+       ],
+       [
+        4379474,
+        6118212,
+        2136065,
+        54475113
+       ],
+       [
+        1760144,
+        5909220,
+        4961718,
+        54477782
+       ]
+      ]
+     }
+    },
+    {
+     "port": 10,
+     "path": [
+      10,
+      0,
+      1
+     ],
+     "near": [
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22793888,
+        6904258,
+        841648,
+        36569070
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30546856,
+        0,
+        0,
+        36562008
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15272546,
+        15234744,
+        40808,
+        36560766
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22799450,
+        7142861,
+        601804,
+        36564749
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30540093,
+        0,
+        0,
+        36568771
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15271070,
+        14579441,
+        690797,
+        36567556
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22795386,
+        7456889,
+        286740,
+        36569849
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30539503,
+        0,
+        0,
+        36569361
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15272567,
+        14660361,
+        602679,
+        36573257
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22794188,
+        6905931,
+        841304,
+        36567441
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30551055,
+        0,
+        0,
+        36557809
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15264784,
+        14534442,
+        740741,
+        36568897
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22798619,
+        7540525,
+        201844,
+        36567876
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30542460,
+        0,
+        0,
+        36566404
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15267026,
+        14494917,
+        776648,
+        36570273
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22804275,
+        6900637,
+        840060,
+        36563892
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15262699,
+        15235801,
+        40245,
+        36570119
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30544810,
+        0,
+        0,
+        36564054
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22798695,
+        7140409,
+        601504,
+        36568256
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15267886,
+        14584129,
+        687529,
+        36569320
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30547979,
+        0,
+        0,
+        36560885
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22797947,
+        7455174,
+        287650,
+        36568093
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15269796,
+        14666712,
+        604403,
+        36567953
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30542304,
+        0,
+        0,
+        36566560
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22799707,
+        6902448,
+        842379,
+        36564330
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15271089,
+        14527126,
+        740555,
+        36570094
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30538696,
+        0,
+        0,
+        36570168
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22792095,
+        7546018,
+        202337,
+        36568414
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15268000,
+        14506653,
+        776030,
+        36558181
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30544146,
+        0,
+        0,
+        36564718
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        6783377,
+        6788894,
+        3396768,
+        3394668,
+        3393209,
+        3394542,
+        1696386,
+        1695651,
+        36565369
+       ],
+       "driven": [
+        8541857,
+        5032608,
+        4272385,
+        2517038,
+        4272903,
+        2514301,
+        2135782,
+        1256686,
+        36565304
+       ]
+      },
+      "negative": {
+       "native": [
+        6784388,
+        6781750,
+        3396675,
+        3394321,
+        3394631,
+        3393921,
+        1695481,
+        1697596,
+        36570101
+       ],
+       "driven": [
+        5029884,
+        8549766,
+        2517168,
+        4272511,
+        2516453,
+        4270701,
+        1258244,
+        2132804,
+        36561333
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        6843671,
+        53419272,
+        6845921,
+        0
+       ],
+       [
+        33116550,
+        877844,
+        33114470,
+        0
+       ],
+       [
+        27146807,
+        12820911,
+        27141146,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        2970059,
+        85737,
+        2970412,
+        61082656
+       ],
+       [
+        1279656,
+        3464946,
+        1279867,
+        61084395
+       ],
+       [
+        1774226,
+        2475566,
+        1774966,
+        61084106
+       ]
+      ],
+      "positive": [
+       [
+        5925334,
+        15056306,
+        9563885,
+        36563339
+       ],
+       [
+        445704,
+        6494127,
+        23602237,
+        36566796
+       ],
+       [
+        982936,
+        8993809,
+        20560586,
+        36571533
+       ]
+      ],
+      "negative": [
+       [
+        9567651,
+        15056220,
+        5924985,
+        36560008
+       ],
+       [
+        23604851,
+        6490318,
+        446729,
+        36566966
+       ],
+       [
+        20560584,
+        8996325,
+        983538,
+        36568417
+       ]
+      ]
+     }
+    }
+   ],
+   "spinor_standard": [
+    [
+     33553060,
+     33555804,
+     0
+    ],
+    [
+     33554334,
+     33554530,
+     0
+    ],
+    [
+     67108864,
+     0,
+     0
+    ]
+   ],
+   "summary": {
+    "real": {
+     "count": 20,
+     "lowest_lower": -0.0016757825106340218,
+     "highest_upper": 0.0017399871080463966,
+     "lowest_upper": 0.0009355934868510406,
+     "highest_lower": -0.000911331066383754
+    },
+    "matched": {
+     "count": 40,
+     "lowest_lower": 0,
+     "highest_upper": 0.0008225353257302255,
+     "lowest_upper": 0.00048392720676331333,
+     "highest_lower": 0
+    },
+    "opposite": {
+     "count": 40,
+     "lowest_lower": 0.0008338093841851156,
+     "highest_upper": 0.028368951929430418,
+     "lowest_upper": 0.001801858846451081,
+     "highest_lower": 0.026863338185047263
+    },
+    "remote_native": {
+     "count": 4,
+     "lowest_lower": -0.003725555824999338,
+     "highest_upper": 0.003693449163168272,
+     "lowest_upper": 0.00168711419870049,
+     "highest_lower": -0.0021849325268155084
+    },
+    "remote_driven": {
+     "count": 4,
+     "lowest_lower": 0.5139435889211361,
+     "highest_upper": 0.5205224516933311,
+     "lowest_upper": 0.5193103378403201,
+     "highest_lower": 0.5155316129302218
+    },
+    "casimir": {
+     "count": 16,
+     "lowest_lower": 1.996459237922689,
+     "highest_upper": 2.002997474737441,
+     "lowest_upper": 2.0008430058046374,
+     "highest_lower": 1.9991237497047394
+    }
+   }
+  },
+  {
+   "seed": 560712,
+   "sources": [
+    {
+     "port": 1,
+     "path": [
+      1,
+      0,
+      10
+     ],
+     "near": [
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12738588,
+        10226647,
+        348128,
+        43795501
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23300685,
+        0,
+        0,
+        43808179
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11653787,
+        11239685,
+        414988,
+        43800404
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12733704,
+        9422577,
+        1150029,
+        43802554
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23313199,
+        0,
+        0,
+        43795665
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11647579,
+        11105308,
+        547546,
+        43808431
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12732620,
+        9420772,
+        1149933,
+        43805539
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23304249,
+        0,
+        0,
+        43804615
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11649887,
+        11016306,
+        636661,
+        43806010
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12732453,
+        9686434,
+        888292,
+        43801685
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23308901,
+        0,
+        0,
+        43799963
+       ]
+      },
+      {
+       "target": 8,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11654353,
+        11317692,
+        335031,
+        43801788
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12734037,
+        9749636,
+        820843,
+        43804348
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        23311296,
+        0,
+        0,
+        43797568
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        11655192,
+        11047055,
+        610173,
+        43796444
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12733616,
+        10226419,
+        348174,
+        43800655
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11649800,
+        11238103,
+        414833,
+        43806128
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23311754,
+        0,
+        0,
+        43797110
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12727039,
+        9422671,
+        1149068,
+        43810086
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11654959,
+        11102825,
+        548139,
+        43802941
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23302625,
+        0,
+        0,
+        43806239
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12731944,
+        9426980,
+        1150579,
+        43799361
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11648778,
+        11020555,
+        636521,
+        43803010
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23301260,
+        0,
+        0,
+        43807604
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12735795,
+        9678018,
+        889741,
+        43805310
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11653753,
+        11317786,
+        334593,
+        43802732
+       ]
+      },
+      {
+       "target": 8,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23303191,
+        0,
+        0,
+        43805673
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        12730324,
+        9752545,
+        822625,
+        43803370
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        11655878,
+        11040019,
+        610218,
+        43802749
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        23309467,
+        0,
+        0,
+        43799397
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        5180896,
+        5176011,
+        2593303,
+        2592180,
+        2587191,
+        2589087,
+        1293909,
+        1295854,
+        43800433
+       ],
+       "driven": [
+        6516689,
+        3838394,
+        3261449,
+        1915865,
+        3259333,
+        1920159,
+        1630731,
+        959535,
+        43806709
+       ]
+      },
+      "negative": {
+       "native": [
+        5178918,
+        5179843,
+        2588795,
+        2589220,
+        2589108,
+        2589319,
+        1294105,
+        1292763,
+        43806793
+       ],
+       "driven": [
+        3834020,
+        6515439,
+        1922118,
+        3257287,
+        1919802,
+        3259091,
+        960545,
+        1629210,
+        43811352
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        13873270,
+        39358114,
+        13877480,
+        0
+       ],
+       [
+        33027968,
+        1053299,
+        33027597,
+        0
+       ],
+       [
+        20201420,
+        26704283,
+        20203161,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        1897095,
+        16695500,
+        1897441,
+        46618828
+       ],
+       [
+        9174450,
+        2145281,
+        9171187,
+        46617946
+       ],
+       [
+        9412977,
+        1652856,
+        9424994,
+        46618037
+       ]
+      ],
+      "positive": [
+       [
+        54998,
+        2160414,
+        21090830,
+        43802622
+       ],
+       [
+        10206782,
+        10432634,
+        2667598,
+        43801850
+       ],
+       [
+        2988849,
+        10713300,
+        9609187,
+        43797528
+       ]
+      ],
+      "negative": [
+       [
+        21083360,
+        2159787,
+        55794,
+        43809923
+       ],
+       [
+        2666714,
+        10429587,
+        10204165,
+        43808398
+       ],
+       [
+        9602069,
+        10713049,
+        2987484,
+        43806262
+       ]
+      ]
+     }
+    },
+    {
+     "port": 2,
+     "path": [
+      2,
+      3,
+      8
+     ],
+     "near": [
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5994432,
+        4194397,
+        385006,
+        56535029
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10580269,
+        0,
+        0,
+        56528595
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5290493,
+        5133537,
+        152941,
+        56531893
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5999594,
+        4085665,
+        497594,
+        56526011
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10582592,
+        0,
+        0,
+        56526272
+       ]
+      },
+      {
+       "target": 4,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5289386,
+        5003554,
+        283042,
+        56532882
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5995819,
+        4229285,
+        357016,
+        56526744
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10583637,
+        0,
+        0,
+        56525227
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5293649,
+        5006036,
+        283307,
+        56525872
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5997741,
+        4086833,
+        498024,
+        56526266
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10578947,
+        0,
+        0,
+        56529917
+       ]
+      },
+      {
+       "target": 10,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5288016,
+        5064167,
+        226123,
+        56530558
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5994592,
+        4433955,
+        150729,
+        56529588
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        10584982,
+        0,
+        0,
+        56523882
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        5291119,
+        5072543,
+        217287,
+        56527915
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5996985,
+        4196890,
+        386111,
+        56528878
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5290062,
+        5136778,
+        152777,
+        56529247
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10577568,
+        0,
+        0,
+        56531296
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5996613,
+        4087387,
+        498966,
+        56525898
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5288004,
+        5004810,
+        283865,
+        56532185
+       ]
+      },
+      {
+       "target": 4,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10576096,
+        0,
+        0,
+        56532768
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5999053,
+        4228697,
+        356970,
+        56524144
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5288986,
+        5006207,
+        282651,
+        56531020
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10579479,
+        0,
+        0,
+        56529385
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5996877,
+        4089260,
+        498698,
+        56524029
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5289089,
+        5068769,
+        224250,
+        56526756
+       ]
+      },
+      {
+       "target": 10,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10582927,
+        0,
+        0,
+        56525937
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        5995602,
+        4432203,
+        150603,
+        56530456
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        5288572,
+        5068662,
+        216689,
+        56534941
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        10582729,
+        0,
+        0,
+        56526135
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        2349798,
+        2351060,
+        1175724,
+        1174845,
+        1176314,
+        1175767,
+        588575,
+        586151,
+        56530630
+       ],
+       "driven": [
+        2959617,
+        1743360,
+        1479057,
+        871404,
+        1478829,
+        871873,
+        739312,
+        435460,
+        56529952
+       ]
+      },
+      "negative": {
+       "native": [
+        2352004,
+        2350058,
+        1175319,
+        1173190,
+        1177416,
+        1173824,
+        587654,
+        588495,
+        56530904
+       ],
+       "driven": [
+        1744607,
+        2959969,
+        872765,
+        1480067,
+        872651,
+        1480092,
+        435105,
+        739788,
+        56523820
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        4505055,
+        58100433,
+        4503376,
+        0
+       ],
+       [
+        31275086,
+        4547217,
+        31286561,
+        0
+       ],
+       [
+        31319841,
+        4460245,
+        31328778,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        6128898,
+        33681743,
+        6133280,
+        21164943
+       ],
+       [
+        18946735,
+        8048112,
+        18949034,
+        21164983
+       ],
+       [
+        20864862,
+        4225728,
+        20859000,
+        21159274
+       ]
+      ],
+      "positive": [
+       [
+        9113242,
+        1413689,
+        54589,
+        56527344
+       ],
+       [
+        893665,
+        4362280,
+        5323772,
+        56529147
+       ],
+       [
+        1284382,
+        4804448,
+        4491704,
+        56528330
+       ]
+      ],
+      "negative": [
+       [
+        54395,
+        1411118,
+        9111672,
+        56531679
+       ],
+       [
+        5326706,
+        4360700,
+        893837,
+        56527621
+       ],
+       [
+        4489065,
+        4804719,
+        1284454,
+        56530626
+       ]
+      ]
+     }
+    },
+    {
+     "port": 4,
+     "path": [
+      4,
+      2,
+      6
+     ],
+     "near": [
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6621353,
+        5358052,
+        655325,
+        54474134
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12630044,
+        0,
+        0,
+        54478820
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6313241,
+        5970243,
+        348737,
+        54476643
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617242,
+        5813295,
+        197659,
+        54480668
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12628086,
+        0,
+        0,
+        54480778
+       ]
+      },
+      {
+       "target": 3,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6318533,
+        6143641,
+        171169,
+        54475521
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6619567,
+        5546205,
+        465360,
+        54477732
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12632558,
+        0,
+        0,
+        54476306
+       ]
+      },
+      {
+       "target": 5,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6314940,
+        5992551,
+        319664,
+        54481709
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6616709,
+        5361578,
+        653703,
+        54476874
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12632080,
+        0,
+        0,
+        54476784
+       ]
+      },
+      {
+       "target": 9,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6316063,
+        5985587,
+        328616,
+        54478598
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617528,
+        5505544,
+        506789,
+        54479003
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        12629185,
+        0,
+        0,
+        54479679
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        6309249,
+        6131985,
+        185011,
+        54482619
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6619480,
+        5355609,
+        653767,
+        54480008
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6312660,
+        5966026,
+        349108,
+        54481070
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12631730,
+        0,
+        0,
+        54477134
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6617713,
+        5816058,
+        196930,
+        54478163
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6317515,
+        6144897,
+        171973,
+        54474479
+       ]
+      },
+      {
+       "target": 3,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12627449,
+        0,
+        0,
+        54481415
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6619141,
+        5546632,
+        466256,
+        54476835
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6318635,
+        5997379,
+        319697,
+        54473153
+       ]
+      },
+      {
+       "target": 5,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12634781,
+        0,
+        0,
+        54474083
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6620463,
+        5360391,
+        653763,
+        54474247
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6315808,
+        5987856,
+        327483,
+        54477717
+       ]
+      },
+      {
+       "target": 9,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12630891,
+        0,
+        0,
+        54477973
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        6618458,
+        5506036,
+        505150,
+        54479220
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        6313779,
+        6131644,
+        185539,
+        54477902
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        12623509,
+        0,
+        0,
+        54485355
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        2808758,
+        2809310,
+        1403915,
+        1403183,
+        1402151,
+        1403475,
+        701936,
+        700720,
+        54475416
+       ],
+       "driven": [
+        3535307,
+        2080480,
+        1765868,
+        1039342,
+        1768720,
+        1039888,
+        884496,
+        520351,
+        54474412
+       ]
+      },
+      "negative": {
+       "native": [
+        2806351,
+        2806337,
+        1401543,
+        1400753,
+        1404375,
+        1406161,
+        702554,
+        702155,
+        54478635
+       ],
+       "driven": [
+        2081102,
+        3533733,
+        1039020,
+        1766634,
+        1040480,
+        1768050,
+        520468,
+        883691,
+        54475686
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        3934294,
+        59239556,
+        3935014,
+        0
+       ],
+       [
+        32943062,
+        1219632,
+        32946170,
+        0
+       ],
+       [
+        30221861,
+        6654089,
+        30232914,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        2002371,
+        37839879,
+        2002841,
+        25263773
+       ],
+       [
+        20265048,
+        1320741,
+        20258685,
+        25264390
+       ],
+       [
+        19574994,
+        2687671,
+        19580256,
+        25265943
+       ]
+      ],
+      "positive": [
+       [
+        7667,
+        605376,
+        12017045,
+        54478776
+       ],
+       [
+        2136366,
+        6114673,
+        4380176,
+        54477649
+       ],
+       [
+        4962455,
+        5911969,
+        1762536,
+        54471904
+       ]
+      ],
+      "negative": [
+       [
+        12016572,
+        604672,
+        7603,
+        54480017
+       ],
+       [
+        4381567,
+        6115132,
+        2134136,
+        54478029
+       ],
+       [
+        1759113,
+        5909508,
+        4960361,
+        54479882
+       ]
+      ]
+     }
+    },
+    {
+     "port": 10,
+     "path": [
+      10,
+      0,
+      1
+     ],
+     "near": [
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22795228,
+        6900939,
+        842229,
+        36570468
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30539094,
+        0,
+        0,
+        36569770
+       ]
+      },
+      {
+       "target": 0,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15264420,
+        15224455,
+        41017,
+        36578972
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22796300,
+        7143014,
+        600008,
+        36569542
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30540706,
+        0,
+        0,
+        36568158
+       ]
+      },
+      {
+       "target": 2,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15270306,
+        14585202,
+        690557,
+        36562799
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22798390,
+        7457673,
+        285922,
+        36566879
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30541690,
+        0,
+        0,
+        36567174
+       ]
+      },
+      {
+       "target": 6,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15267066,
+        14661717,
+        604510,
+        36575571
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22795085,
+        6901209,
+        842870,
+        36569700
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30533735,
+        0,
+        0,
+        36575129
+       ]
+      },
+      {
+       "target": 7,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15281307,
+        14522648,
+        741546,
+        36563363
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22794800,
+        7547074,
+        201378,
+        36565612
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        30539705,
+        0,
+        0,
+        36569159
+       ]
+      },
+      {
+       "target": 11,
+       "source": "positive",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        15269929,
+        14494624,
+        775463,
+        36568848
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22797423,
+        6900494,
+        840965,
+        36569982
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15267262,
+        15228833,
+        40981,
+        36571788
+       ]
+      },
+      {
+       "target": 0,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30544287,
+        0,
+        0,
+        36564577
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22798976,
+        7139493,
+        601239,
+        36569156
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15272751,
+        14579733,
+        691652,
+        36564728
+       ]
+      },
+      {
+       "target": 2,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30539845,
+        0,
+        0,
+        36569019
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22799187,
+        7457081,
+        287197,
+        36565399
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15269890,
+        14668146,
+        604315,
+        36566513
+       ]
+      },
+      {
+       "target": 6,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30542781,
+        0,
+        0,
+        36566083
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22799379,
+        6903640,
+        842926,
+        36562919
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15273252,
+        14529464,
+        739445,
+        36566703
+       ]
+      },
+      {
+       "target": 7,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30545681,
+        0,
+        0,
+        36563183
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "real",
+       "idle_activehit_activemiss_refused": [
+        22795578,
+        7541207,
+        201303,
+        36570776
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "positive",
+       "idle_activehit_activemiss_refused": [
+        15272185,
+        14490656,
+        776036,
+        36569987
+       ]
+      },
+      {
+       "target": 11,
+       "source": "negative",
+       "probe": "negative",
+       "idle_activehit_activemiss_refused": [
+        30541040,
+        0,
+        0,
+        36567824
+       ]
+      }
+     ],
+     "remote": {
+      "positive": {
+       "native": [
+        6788818,
+        6791781,
+        3392355,
+        3392184,
+        3393177,
+        3394073,
+        1695271,
+        1696698,
+        36564507
+       ],
+       "driven": [
+        8546296,
+        5029324,
+        4272815,
+        2514271,
+        4269470,
+        2516573,
+        2135775,
+        1259227,
+        36565113
+       ]
+      },
+      "negative": {
+       "native": [
+        6784279,
+        6783176,
+        3392349,
+        3393152,
+        3396405,
+        3392690,
+        1696575,
+        1696860,
+        36573378
+       ],
+       "driven": [
+        5027776,
+        8541662,
+        2518498,
+        4270416,
+        2516420,
+        4272378,
+        1256084,
+        2135778,
+        36569852
+       ]
+      }
+     },
+     "spin": {
+      "raw": [
+       [
+        6850203,
+        53403714,
+        6854947,
+        0
+       ],
+       [
+        33115574,
+        880151,
+        33113139,
+        0
+       ],
+       [
+        27139185,
+        12818822,
+        27150857,
+        0
+       ]
+      ],
+      "axial": [
+       [
+        2970054,
+        85487,
+        2973308,
+        61080015
+       ],
+       [
+        1281003,
+        3462857,
+        1280067,
+        61084937
+       ],
+       [
+        1775611,
+        2475553,
+        1773554,
+        61084146
+       ]
+      ],
+      "positive": [
+       [
+        5923674,
+        15056277,
+        9563245,
+        36565668
+       ],
+       [
+        445530,
+        6490743,
+        23606021,
+        36566570
+       ],
+       [
+        985118,
+        8998859,
+        20555787,
+        36569100
+       ]
+      ],
+      "negative": [
+       [
+        9565085,
+        15056970,
+        5917318,
+        36569491
+       ],
+       [
+        23607369,
+        6489421,
+        446043,
+        36566031
+       ],
+       [
+        20560261,
+        8992813,
+        987136,
+        36568654
+       ]
+      ]
+     }
+    }
+   ],
+   "spinor_standard": [
+    [
+     33548420,
+     33560444,
+     0
+    ],
+    [
+     33553849,
+     33555015,
+     0
+    ],
+    [
+     67108864,
+     0,
+     0
+    ]
+   ],
+   "summary": {
+    "real": {
+     "count": 20,
+     "lowest_lower": -0.001773589971042329,
+     "highest_upper": 0.0016570431793124507,
+     "lowest_upper": 0.0009266962187510653,
+     "highest_lower": -0.0009262223824588259
+    },
+    "matched": {
+     "count": 40,
+     "lowest_lower": 0,
+     "highest_upper": 0.0008224896716782917,
+     "lowest_upper": 0.00048396977432687714,
+     "highest_lower": 0
+    },
+    "opposite": {
+     "count": 40,
+     "lowest_lower": 0.000857970032441655,
+     "highest_upper": 0.028398713532945288,
+     "lowest_upper": 0.0018260459486562077,
+     "highest_lower": 0.02689328758775719
+    },
+    "remote_native": {
+     "count": 4,
+     "lowest_lower": -0.0036902981964564985,
+     "highest_upper": 0.0030622281147555386,
+     "lowest_upper": 0.001646447312690369,
+     "highest_lower": -0.002113919309357337
+    },
+    "remote_driven": {
+     "count": 4,
+     "lowest_lower": 0.5135809056158305,
+     "highest_upper": 0.5210933776708025,
+     "lowest_upper": 0.5194770055475029,
+     "highest_lower": 0.515604974828012
+    },
+    "casimir": {
+     "count": 16,
+     "lowest_lower": 1.9968015886890687,
+     "highest_upper": 2.003339453420752,
+     "lowest_upper": 2.0008777404113802,
+     "highest_lower": 1.999112499328038
+    }
+   }
+  }
+ ]
+}

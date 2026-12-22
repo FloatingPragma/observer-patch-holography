@@ -1,0 +1,1356 @@
+{
+  "booking": {
+    "owner_row": 7961444,
+    "internal_ports": [
+      8,
+      9
+    ],
+    "sweep_1_and_2_internal_bytes": [
+      54,
+      78
+    ],
+    "intervening_gateway_ports": [
+      8,
+      10
+    ],
+    "intervening_gateway_byte": 42,
+    "archive_inputs": {
+      "donor_row_port": [
+        7961449,
+        10
+      ],
+      "receiver_row_port": [
+        7961444,
+        8
+      ],
+      "source_receipt_sha256": "4c6e24b9b8059bd1921f1f86474f14100731b3dc9fe2ead848e133bae7b62dfe",
+      "archive_shared_byte": 42,
+      "archived_click_words_donor_receiver": [
+        [
+          1371,
+          3739
+        ],
+        [
+          1231,
+          3310
+        ]
+      ],
+      "independent_archive_counts": {
+        "internal_bank_bytes": 60,
+        "shared_bank_bytes": 1,
+        "terminal_bits": 48
+      },
+      "first_receiving_seam_following_sweep": [
+        8,
+        9
+      ],
+      "marked_partner_port": 9,
+      "original_second_booking_byte": 78,
+      "second_sign_bank_sha256": "2e545bb566446ae450dea2e9937232e1f984df67c7dc9c9d270aaa97eeeac107"
+    }
+  },
+  "shots_per_bank": 16777216,
+  "bank_seeds": [
+    847301,
+    847309
+  ],
+  "calibration_probability_margin": 0.00057555676,
+  "joint_Bell_and_admission_probability_margin": 0.001151113521,
+  "held": [
+    {
+      "sweep": 501,
+      "archived_first_internal_and_gateway_bytes": [
+        62,
+        17
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7157621,
+              6386327
+            ],
+            [
+              1444629,
+              6772162
+            ],
+            [
+              8176571,
+              3621359
+            ],
+            [
+              7223657,
+              8376902
+            ],
+            [
+              8179910,
+              8090370
+            ],
+            [
+              3592645,
+              2417126
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1777030,
+                321545,
+                320064,
+                1775330,
+                12583247
+              ],
+              [
+                322097,
+                1777565,
+                1776638,
+                321260,
+                12579656
+              ],
+              [
+                2097136,
+                0,
+                0,
+                2097199,
+                12582881
+              ]
+            ],
+            "admission_probability": 0.249999999385,
+            "joint_Bell_probability_per_original_start": 0.211709300624,
+            "conditional_Bell_fidelity": 0.846837204582,
+            "conditional_fidelity_lower_bound": 0.838393232393,
+            "conditional_fidelity_upper_bound": 0.855397131335
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2097481,
+                0,
+                0,
+                2095687,
+                12584048
+              ],
+              [
+                0,
+                2096687,
+                2098741,
+                0,
+                12581788
+              ],
+              [
+                2097194,
+                0,
+                0,
+                2095418,
+                12584604
+              ]
+            ],
+            "admission_probability": 0.249999999385,
+            "joint_Bell_probability_per_original_start": 0.249999997711,
+            "conditional_Bell_fidelity": 0.999999993304,
+            "conditional_fidelity_lower_bound": 0.990832063638,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7159384,
+              6390713
+            ],
+            [
+              1444599,
+              6766241
+            ],
+            [
+              8175365,
+              3620457
+            ],
+            [
+              7225923,
+              8375984
+            ],
+            [
+              8177910,
+              8093504
+            ],
+            [
+              3589844,
+              2415200
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1775636,
+                321398,
+                321574,
+                1776011,
+                12582597
+              ],
+              [
+                320109,
+                1776522,
+                1776265,
+                321744,
+                12582576
+              ],
+              [
+                2099085,
+                0,
+                0,
+                2096063,
+                12582068
+              ]
+            ],
+            "admission_probability": 0.249999999408,
+            "joint_Bell_probability_per_original_start": 0.211709702534,
+            "conditional_Bell_fidelity": 0.846838812143,
+            "conditional_fidelity_lower_bound": 0.838391337091,
+            "conditional_fidelity_upper_bound": 0.855397196287
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2097665,
+                0,
+                0,
+                2096749,
+                12582802
+              ],
+              [
+                0,
+                2096498,
+                2097530,
+                0,
+                12583188
+              ],
+              [
+                2098784,
+                0,
+                0,
+                2094089,
+                12584343
+              ]
+            ],
+            "admission_probability": 0.249999999408,
+            "joint_Bell_probability_per_original_start": 0.249999994727,
+            "conditional_Bell_fidelity": 0.999999981277,
+            "conditional_fidelity_lower_bound": 0.990832141251,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 503,
+      "archived_first_internal_and_gateway_bytes": [
+        1,
+        131
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7318405,
+              5724054
+            ],
+            [
+              1217683,
+              6706194
+            ],
+            [
+              8242044,
+              4345008
+            ],
+            [
+              7040818,
+              8331698
+            ],
+            [
+              8175796,
+              8311338
+            ],
+            [
+              3702560,
+              2917982
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1539855,
+                557141,
+                556318,
+                1540399,
+                12583503
+              ],
+              [
+                557857,
+                1541297,
+                1537975,
+                558899,
+                12581188
+              ],
+              [
+                2096961,
+                0,
+                0,
+                2094763,
+                12585492
+              ]
+            ],
+            "admission_probability": 0.249999994599,
+            "joint_Bell_probability_per_original_start": 0.183551201777,
+            "conditional_Bell_fidelity": 0.734204822969,
+            "conditional_fidelity_lower_bound": 0.726158147321,
+            "conditional_fidelity_upper_bound": 0.742129555463
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2098453,
+                1,
+                4,
+                2100018,
+                12578740
+              ],
+              [
+                0,
+                2095371,
+                2098049,
+                1,
+                12583795
+              ],
+              [
+                2097463,
+                0,
+                0,
+                2096028,
+                12583725
+              ]
+            ],
+            "admission_probability": 0.249999994599,
+            "joint_Bell_probability_per_original_start": 0.249999851555,
+            "conditional_Bell_fidelity": 0.999999427823,
+            "conditional_fidelity_lower_bound": 0.990834382804,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7316556,
+              5723336
+            ],
+            [
+              1219084,
+              6711410
+            ],
+            [
+              8239535,
+              4346872
+            ],
+            [
+              7037267,
+              8331218
+            ],
+            [
+              8179907,
+              8315932
+            ],
+            [
+              3703635,
+              2920657
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1540830,
+                556066,
+                557453,
+                1540337,
+                12582530
+              ],
+              [
+                556281,
+                1540372,
+                1540351,
+                556894,
+                12583318
+              ],
+              [
+                2094814,
+                0,
+                0,
+                2095569,
+                12586833
+              ]
+            ],
+            "admission_probability": 0.249999995272,
+            "joint_Bell_probability_per_original_start": 0.183551202271,
+            "conditional_Bell_fidelity": 0.734204822969,
+            "conditional_fidelity_lower_bound": 0.726521958179,
+            "conditional_fidelity_upper_bound": 0.742499919546
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2095125,
+                0,
+                1,
+                2098655,
+                12583435
+              ],
+              [
+                0,
+                2096293,
+                2097111,
+                0,
+                12583812
+              ],
+              [
+                2097554,
+                0,
+                0,
+                2096648,
+                12583014
+              ]
+            ],
+            "admission_probability": 0.249999995272,
+            "joint_Bell_probability_per_original_start": 0.249999969414,
+            "conditional_Bell_fidelity": 0.99999989657,
+            "conditional_fidelity_lower_bound": 0.990832074798,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 505,
+      "archived_first_internal_and_gateway_bytes": [
+        200,
+        155
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7517374,
+              5125240
+            ],
+            [
+              960685,
+              6550221
+            ],
+            [
+              8296477,
+              5103876
+            ],
+            [
+              6781551,
+              8287236
+            ],
+            [
+              8194541,
+              8387916
+            ],
+            [
+              3800859,
+              3367589
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1281738,
+                816934,
+                815553,
+                1280745,
+                12582246
+              ],
+              [
+                817108,
+                1282273,
+                1281031,
+                815199,
+                12581605
+              ],
+              [
+                2098242,
+                0,
+                0,
+                2097313,
+                12581661
+              ]
+            ],
+            "admission_probability": 0.249999998217,
+            "joint_Bell_probability_per_original_start": 0.152739837229,
+            "conditional_Bell_fidelity": 0.610959353272,
+            "conditional_fidelity_lower_bound": 0.603524457158,
+            "conditional_fidelity_upper_bound": 0.618355656144
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2098959,
+                0,
+                0,
+                2095570,
+                12582687
+              ],
+              [
+                0,
+                2097329,
+                2095699,
+                0,
+                12584188
+              ],
+              [
+                2095963,
+                0,
+                0,
+                2095454,
+                12585799
+              ]
+            ],
+            "admission_probability": 0.249999998217,
+            "joint_Bell_probability_per_original_start": 0.249999996979,
+            "conditional_Bell_fidelity": 0.999999995049,
+            "conditional_fidelity_lower_bound": 0.990830442896,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7518158,
+              5125540
+            ],
+            [
+              963748,
+              6552708
+            ],
+            [
+              8297255,
+              5102500
+            ],
+            [
+              6777512,
+              8291086
+            ],
+            [
+              8188208,
+              8388306
+            ],
+            [
+              3798331,
+              3367427
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1281104,
+                816064,
+                817236,
+                1282295,
+                12580517
+              ],
+              [
+                816204,
+                1279374,
+                1283340,
+                816267,
+                12582031
+              ],
+              [
+                2096453,
+                0,
+                0,
+                2097594,
+                12583169
+              ]
+            ],
+            "admission_probability": 0.249999963157,
+            "joint_Bell_probability_per_original_start": 0.152736484429,
+            "conditional_Bell_fidelity": 0.610946027752,
+            "conditional_fidelity_lower_bound": 0.603402122961,
+            "conditional_fidelity_upper_bound": 0.618232433132
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2098804,
+                0,
+                0,
+                2095949,
+                12582463
+              ],
+              [
+                0,
+                2096025,
+                2097527,
+                1,
+                12583663
+              ],
+              [
+                2098484,
+                0,
+                0,
+                2096073,
+                12582659
+              ]
+            ],
+            "admission_probability": 0.249999963157,
+            "joint_Bell_probability_per_original_start": 0.249999886678,
+            "conditional_Bell_fidelity": 0.999999694082,
+            "conditional_fidelity_lower_bound": 0.990833145289,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 509,
+      "archived_first_internal_and_gateway_bytes": [
+        66,
+        10
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7160134,
+              6390608
+            ],
+            [
+              1443450,
+              6770140
+            ],
+            [
+              8177321,
+              3619505
+            ],
+            [
+              7220942,
+              8378283
+            ],
+            [
+              8178631,
+              8093581
+            ],
+            [
+              3591407,
+              2413971
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1776383,
+                320825,
+                321507,
+                1779388,
+                12579113
+              ],
+              [
+                320507,
+                1775733,
+                1777158,
+                321513,
+                12582305
+              ],
+              [
+                2097759,
+                0,
+                0,
+                2100283,
+                12579174
+              ]
+            ],
+            "admission_probability": 0.249999968628,
+            "joint_Bell_probability_per_original_start": 0.211710488482,
+            "conditional_Bell_fidelity": 0.846842060195,
+            "conditional_fidelity_lower_bound": 0.838532378827,
+            "conditional_fidelity_upper_bound": 0.85553052017
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2095912,
+                0,
+                0,
+                2097517,
+                12583787
+              ],
+              [
+                0,
+                2099433,
+                2094733,
+                0,
+                12583050
+              ],
+              [
+                2099072,
+                0,
+                0,
+                2095153,
+                12582991
+              ]
+            ],
+            "admission_probability": 0.249999968628,
+            "joint_Bell_probability_per_original_start": 0.249999960922,
+            "conditional_Bell_fidelity": 0.999999969175,
+            "conditional_fidelity_lower_bound": 0.990832507537,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7152877,
+              6392701
+            ],
+            [
+              1444857,
+              6765682
+            ],
+            [
+              8174573,
+              3617049
+            ],
+            [
+              7226599,
+              8376411
+            ],
+            [
+              8178125,
+              8089421
+            ],
+            [
+              3594121,
+              2416091
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1776366,
+                321219,
+                321058,
+                1775951,
+                12582622
+              ],
+              [
+                321134,
+                1775780,
+                1775735,
+                320682,
+                12583885
+              ],
+              [
+                2098767,
+                0,
+                0,
+                2097046,
+                12581403
+              ]
+            ],
+            "admission_probability": 0.249999932046,
+            "joint_Bell_probability_per_original_start": 0.211706976958,
+            "conditional_Bell_fidelity": 0.846828138015,
+            "conditional_fidelity_lower_bound": 0.838469640304,
+            "conditional_fidelity_upper_bound": 0.855477132153
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2097760,
+                5,
+                4,
+                2096633,
+                12582814
+              ],
+              [
+                9,
+                2097747,
+                2098504,
+                5,
+                12580951
+              ],
+              [
+                2094790,
+                0,
+                0,
+                2097449,
+                12584977
+              ]
+            ],
+            "admission_probability": 0.249999932046,
+            "joint_Bell_probability_per_original_start": 0.249999491738,
+            "conditional_Bell_fidelity": 0.99999823877,
+            "conditional_fidelity_lower_bound": 0.990830565886,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 513,
+      "archived_first_internal_and_gateway_bytes": [
+        89,
+        159
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7517034,
+              5128947
+            ],
+            [
+              962816,
+              6550678
+            ],
+            [
+              8296994,
+              5101513
+            ],
+            [
+              6782107,
+              8285451
+            ],
+            [
+              8188150,
+              8387217
+            ],
+            [
+              3797822,
+              3365420
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1283606,
+                816442,
+                813895,
+                1281144,
+                12582129
+              ],
+              [
+                816484,
+                1281923,
+                1283755,
+                815880,
+                12579174
+              ],
+              [
+                2095641,
+                0,
+                0,
+                2097991,
+                12583584
+              ]
+            ],
+            "admission_probability": 0.249999991207,
+            "joint_Bell_probability_per_original_start": 0.152738507559,
+            "conditional_Bell_fidelity": 0.610954051723,
+            "conditional_fidelity_lower_bound": 0.603792339957,
+            "conditional_fidelity_upper_bound": 0.618625276647
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2098369,
+                3,
+                1,
+                2096882,
+                12581961
+              ],
+              [
+                1,
+                2099142,
+                2096398,
+                0,
+                12581675
+              ],
+              [
+                2096990,
+                0,
+                0,
+                2097911,
+                12582315
+              ]
+            ],
+            "admission_probability": 0.249999991207,
+            "joint_Bell_probability_per_original_start": 0.249999904687,
+            "conditional_Bell_fidelity": 0.999999653919,
+            "conditional_fidelity_lower_bound": 0.990834725441,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7520784,
+              5122776
+            ],
+            [
+              960584,
+              6547713
+            ],
+            [
+              8296975,
+              5102116
+            ],
+            [
+              6782861,
+              8285922
+            ],
+            [
+              8192740,
+              8391735
+            ],
+            [
+              3798926,
+              3369613
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1279856,
+                815106,
+                818112,
+                1283768,
+                12580374
+              ],
+              [
+                816798,
+                1280413,
+                1281903,
+                815950,
+                12582152
+              ],
+              [
+                2096129,
+                0,
+                0,
+                2098733,
+                12582354
+              ]
+            ],
+            "admission_probability": 0.249999997912,
+            "joint_Bell_probability_per_original_start": 0.152738681518,
+            "conditional_Bell_fidelity": 0.610954731175,
+            "conditional_fidelity_lower_bound": 0.603405243036,
+            "conditional_fidelity_upper_bound": 0.618234591311
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2099145,
+                1,
+                3,
+                2099051,
+                12579016
+              ],
+              [
+                0,
+                2096579,
+                2096969,
+                0,
+                12583668
+              ],
+              [
+                2099894,
+                0,
+                0,
+                2096259,
+                12581063
+              ]
+            ],
+            "admission_probability": 0.249999997912,
+            "joint_Bell_probability_per_original_start": 0.249999900021,
+            "conditional_Bell_fidelity": 0.999999608434,
+            "conditional_fidelity_lower_bound": 0.990836441442,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 517,
+      "archived_first_internal_and_gateway_bytes": [
+        141,
+        2
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7075764,
+              7093236
+            ],
+            [
+              1586242,
+              6673001
+            ],
+            [
+              8113852,
+              3011389
+            ],
+            [
+              7318428,
+              8371785
+            ],
+            [
+              8195408,
+              7690256
+            ],
+            [
+              3488246,
+              1804515
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1972001,
+                126072,
+                126252,
+                1972198,
+                12580693
+              ],
+              [
+                125874,
+                1972306,
+                1971161,
+                126329,
+                12581546
+              ],
+              [
+                2099915,
+                0,
+                0,
+                2097797,
+                12579504
+              ]
+            ],
+            "admission_probability": 0.249999997723,
+            "joint_Bell_probability_per_original_start": 0.235015629089,
+            "conditional_Bell_fidelity": 0.940062524918,
+            "conditional_fidelity_lower_bound": 0.931002826358,
+            "conditional_fidelity_upper_bound": 0.94885754245
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2098409,
+                0,
+                0,
+                2094093,
+                12584714
+              ],
+              [
+                0,
+                2097293,
+                2094179,
+                0,
+                12585744
+              ],
+              [
+                2096384,
+                0,
+                0,
+                2098067,
+                12582765
+              ]
+            ],
+            "admission_probability": 0.249999997723,
+            "joint_Bell_probability_per_original_start": 0.2499999723,
+            "conditional_Bell_fidelity": 0.999999898309,
+            "conditional_fidelity_lower_bound": 0.990830044515,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7072459,
+              7095038
+            ],
+            [
+              1584555,
+              6674703
+            ],
+            [
+              8116489,
+              3009971
+            ],
+            [
+              7318286,
+              8373465
+            ],
+            [
+              8196265,
+              7693458
+            ],
+            [
+              3487900,
+              1805651
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1971109,
+                125416,
+                126002,
+                1972140,
+                12582549
+              ],
+              [
+                125113,
+                1970226,
+                1971061,
+                125746,
+                12585070
+              ],
+              [
+                2095527,
+                0,
+                0,
+                2096836,
+                12584853
+              ]
+            ],
+            "admission_probability": 0.24999998187,
+            "joint_Bell_probability_per_original_start": 0.235014839838,
+            "conditional_Bell_fidelity": 0.940059427526,
+            "conditional_fidelity_lower_bound": 0.931211317746,
+            "conditional_fidelity_upper_bound": 0.949083262339
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2099091,
+                0,
+                1,
+                2095272,
+                12582852
+              ],
+              [
+                0,
+                2093883,
+                2096675,
+                0,
+                12586658
+              ],
+              [
+                2098533,
+                0,
+                0,
+                2099473,
+                12579210
+              ]
+            ],
+            "admission_probability": 0.24999998187,
+            "joint_Bell_probability_per_original_start": 0.249999957556,
+            "conditional_Bell_fidelity": 0.999999902741,
+            "conditional_fidelity_lower_bound": 0.990833192425,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    },
+    {
+      "sweep": 521,
+      "archived_first_internal_and_gateway_bytes": [
+        113,
+        88
+      ],
+      "stations": [
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7316349,
+              5720740
+            ],
+            [
+              1216648,
+              6706048
+            ],
+            [
+              8239984,
+              4348852
+            ],
+            [
+              7040906,
+              8334014
+            ],
+            [
+              8175194,
+              8316273
+            ],
+            [
+              3706385,
+              2919402
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1539876,
+                558041,
+                556222,
+                1540715,
+                12582362
+              ],
+              [
+                557412,
+                1537431,
+                1540680,
+                558675,
+                12583018
+              ],
+              [
+                2097996,
+                0,
+                0,
+                2097017,
+                12582203
+              ]
+            ],
+            "admission_probability": 0.249999936302,
+            "joint_Bell_probability_per_original_start": 0.183551158975,
+            "conditional_Bell_fidelity": 0.734204822969,
+            "conditional_fidelity_lower_bound": 0.726198448596,
+            "conditional_fidelity_upper_bound": 0.742166914428
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2096170,
+                0,
+                1,
+                2096315,
+                12584730
+              ],
+              [
+                0,
+                2097889,
+                2098632,
+                1,
+                12580694
+              ],
+              [
+                2096051,
+                0,
+                0,
+                2095803,
+                12585362
+              ]
+            ],
+            "admission_probability": 0.249999936302,
+            "joint_Bell_probability_per_original_start": 0.249999898945,
+            "conditional_Bell_fidelity": 0.99999985057,
+            "conditional_fidelity_lower_bound": 0.990831575292,
+            "conditional_fidelity_upper_bound": 1
+          }
+        },
+        {
+          "six_analyzers_by_two_calibration_preparations": [
+            [
+              7319005,
+              5724188
+            ],
+            [
+              1217509,
+              6710931
+            ],
+            [
+              8240200,
+              4345705
+            ],
+            [
+              7040279,
+              8332368
+            ],
+            [
+              8176728,
+              8317846
+            ],
+            [
+              3701950,
+              2922047
+            ]
+          ],
+          "axial_only": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                1540000,
+                557338,
+                557589,
+                1541085,
+                12581204
+              ],
+              [
+                557447,
+                1539825,
+                1539718,
+                557370,
+                12582856
+              ],
+              [
+                2097028,
+                0,
+                0,
+                2096691,
+                12583497
+              ]
+            ],
+            "admission_probability": 0.249999997808,
+            "joint_Bell_probability_per_original_start": 0.183551204133,
+            "conditional_Bell_fidelity": 0.734204822969,
+            "conditional_fidelity_lower_bound": 0.726270914723,
+            "conditional_fidelity_upper_bound": 0.742240017767
+          },
+          "independent_phase_reference": {
+            "counts_by_axis_pp_pm_mp_mm_refused": [
+              [
+                2095893,
+                0,
+                0,
+                2097559,
+                12583764
+              ],
+              [
+                0,
+                2096700,
+                2097605,
+                0,
+                12582911
+              ],
+              [
+                2097505,
+                0,
+                0,
+                2097443,
+                12582268
+              ]
+            ],
+            "admission_probability": 0.249999997808,
+            "joint_Bell_probability_per_original_start": 0.24999998429,
+            "conditional_Bell_fidelity": 0.999999945928,
+            "conditional_fidelity_lower_bound": 0.990833149374,
+            "conditional_fidelity_upper_bound": 1
+          }
+        }
+      ]
+    }
+  ]
+}
