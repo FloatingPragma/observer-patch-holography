@@ -647,6 +647,24 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_unused_ticks():
+    from .openwave.radar import unused_ticks
+
+    r = unused_ticks.verify()
+    assert (r["selected"], r["transfers"], r["distance"]) == (22, 55, 3)
+    assert [i for i, t in enumerate(r["rows"]) if t is None] == [8, 11, 18, 20]
+    assert r["rows"][25]["route"] == (17, 7, 16, 11, 10, 11, 12, 17)
+    assert [(t["local"], t["relay"]) for t in r["scores"]] == [
+        (40, 56), (38, 55), (65, 56), (63, 56)
+    ]
+    held = r["scores"][3]
+    assert held["p"] == pytest.approx(0.704695822)
+    assert held["gain95"] == [0.748, 1.592] and held["double_p"] < 0.002
+    control = r["control"]
+    assert control["equal_p"] < 0.001 and control["double_p"] > 0.46
+    assert control["gain95"] == [1.248, 2.469]
+
+
 def test_radar_outside_order():
     from .openwave.radar import outside_order
 

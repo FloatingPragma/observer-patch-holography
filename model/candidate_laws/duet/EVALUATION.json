@@ -1349,6 +1349,13 @@
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   },
+  "unused_ticks": {
+   "title": "Timing a return on withheld contacts",
+   "why": "After accounting for each relay wait, does a sender retain positive mean travel time on independently chosen clocks?",
+   "status": "pass",
+   "detail": "Across 22 returns the held-out setting gives 63 sender ticks and 56 relay ticks. Mean excess after local price calibration is exactly zero under the free lottery. The measured relative exposure interval is [0.748, 1.592] at 95%.",
+   "source": "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
+  },
   "outside_order": {
    "title": "A nonparticipant listens near the meeting",
    "why": "Can 8 read the preparation order without any earlier journal or phase answers?",
@@ -2026,7 +2033,8 @@
       "model/candidate_laws/duet/openwave/radar/KICK.md",
       "model/candidate_laws/duet/openwave/radar/EMISSION.md",
       "model/candidate_laws/duet/openwave/radar/FLIGHT_LEGS.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
      ],
      "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open. With the three-turn calibration, a four-home mark and a shared sender align all twenty homes across independently renamed free releases."
     },
@@ -2915,7 +2923,8 @@
       "model/candidate_laws/duet/openwave/radar/SETTLED_WORDS.md",
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
       "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -3355,7 +3364,8 @@
       "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
       "model/candidate_laws/duet/openwave/radar/KICK.md",
-      "model/candidate_laws/duet/openwave/radar/FLIGHT_LEGS.md"
+      "model/candidate_laws/duet/openwave/radar/FLIGHT_LEGS.md",
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -3561,16 +3571,17 @@
       "model/candidate_laws/duet/openwave/radar/PARTITION.md",
       "model/candidate_laws/duet/openwave/radar/REWARD.md",
       "model/candidate_laws/duet/openwave/radar/FLIGHT_LEGS.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
      ],
-     "note": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports. At equal stored edge energies, release to a local reserve explains the full change in 15’s next ready probability. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
+     "note": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports. At equal stored edge energies, release to a local reserve explains the full change in 15’s next ready probability. On 22 identified returns, held-out clocks give 63 sender ticks against 56 at relays. On the free lottery local residence accounts for the entire mean after price calibration. The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
      "row_review": {
-      "reading": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports. At equal stored edge energies, release to a local reserve explains the full change in 15’s next ready probability.",
+      "reading": "Moving only stored edge energy leaves passive clocks unchanged. On 512 one-spare trips, assigning whole stays to local service bounds extra registered delay to 894 ticks in 10,628 payments at 99% confidence. In a separate preparation, three same-port return probabilities at 0 identify a stationary triplet at any of 16 remote homes. Independent gates predict all 48 mean times within 0.0084 ticks but miss the ordering of the ports. At equal stored edge energies, release to a local reserve explains the full change in 15’s next ready probability. On 22 identified returns, held-out clocks give 63 sender ticks against 56 at relays. On the free lottery local residence accounts for the entire mean after price calibration.",
       "limit": "The signal is a paid return. An independent lapse calibration and a light deflection or delay remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/BILL.md",
+      "source": "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -3690,7 +3701,8 @@
       "model/candidate_laws/duet/openwave/radar/SETTLED_WORDS.md",
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
       "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"

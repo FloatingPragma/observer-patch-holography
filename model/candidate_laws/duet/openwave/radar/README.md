@@ -1,5 +1,9 @@
 # What can a sender learn from a return?
 
+[Independent clocks at launch and at each relay](UNUSED_TICKS.md) time
+22 identified returns. Local holding accounts for the mean elapsed
+count on these clocks. A separate time in flight remains unresolved.
+
 **[Does the record of a meeting reach the opposite side?](FAR_FACE.md)**
 The [nearest listener](OUTSIDE_ORDER.md) can hear the order in five
 questions per copy. A remote observer can use [its own payments](FAR_PORTS.md)
