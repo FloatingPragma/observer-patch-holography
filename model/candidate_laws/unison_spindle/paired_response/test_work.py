@@ -1,5 +1,6 @@
 """Tests for noisy allocation, independently reversed and scored."""
 
+from collections import Counter
 from itertools import product
 from math import exp, sqrt
 
@@ -9,10 +10,11 @@ from scipy.integrate import quad
 from scipy.special import ndtr
 
 from ...chime import sphere
+from ...unison import observer
 from ...unison_loom import balance
 from ..electric_response.records import Panel
-from . import work, work_read, work_packets
-from .test_paired import deliveries
+from . import run, work, work_read, work_packets
+from .test_paired import deliveries, deposited
 
 
 def gaussian_rate(u, penalty=0.5):
@@ -41,13 +43,13 @@ def test_local_balance_and_derivative(u):
 
 
 def test_local_relabelling_and_order():
-    # A cycle with a spare load, walks in both directions and strict repairs.
-    pairs = [(0, 1), (2, 3), (1, 2), (0, 3)]
-    peers = [[1, 3], [0, 2], [3, 1], [2, 0]]
+    # Three contacts per home, with both orientations and strict repairs.
+    pairs = [(0, 1), (2, 3), (1, 2), (0, 3), (0, 2), (1, 3)]
+    peers = [[1, 3, 2], [0, 2, 3], [3, 1, 0], [2, 0, 1]]
     layers = [sphere._layers(pairs, peers, reverse=x) for x in (False, True)]
     rng = np.random.default_rng(763)
     for start in product(range(3), repeat=4):
-        lo, hi = rng.normal(size=(2, 4)) * 3
+        lo, hi = rng.normal(size=(2, len(pairs))) * 3
         runs = []
         for i, implementation in enumerate((work.advance, work.replay)):
             loads = np.asarray(start, dtype=np.uint8)
@@ -88,3 +90,63 @@ def test_work_packets_and_matched_prediction():
     diff = np.eye(t) - np.eye(t, k=-1)
     exact = 3 * np.sum((diff.T @ g) ** 2) + 39 / 25 * np.trace((g @ B) @ (g @ B).T)
     assert stats["noise"] == pytest.approx(exact)
+
+
+def test_packet_changes_rejected():
+    log, tape, book = run.settle(1, 231001, "spindle", "work")
+    items = list(observer.packets(log, tape, book))
+    with pytest.raises(ValueError, match="split disagrees"):
+        observer.unpack(items, corner_bundle=True)
+    work_packets.unpack(items[::-1])
+    with pytest.raises(ValueError, match="origin"):
+        work_packets.unpack(items[:-1])
+    broken = items[0]["close"].copy()
+    broken[0, 0] += 1
+    with pytest.raises(ValueError, match="Conflicting"):
+        work_packets.unpack([dict(items[0], close=broken), *items[1:]])
+    root = items[-1]["root"].copy()
+    root[0] ^= 1
+    with pytest.raises(ValueError, match="active record"):
+        work_packets.unpack([*items[:-1], dict(items[-1], root=root)])
+
+
+def test_deposited_work():
+    deposits = {hand: deposited(hand) for hand in run.HANDS}
+    signs = {}
+    effects = {key: Counter() for key in ("vacancy", "double")}
+    changes = {key: Counter() for key in ("positive", "negative")}
+    for level, seed, arm in run.cases("work"):
+        matched = []
+        for hand, deposit in deposits.items():
+            row = deposit[f"L{level}-{seed}-{hand}-{arm}"]
+            values = row["result"]
+            matched.append(
+                (
+                    row["files"]["home.json"],
+                    row["files"]["pass.npz"],
+                    {k: v for k, v in values.items() if "_" not in k},
+                )
+            )
+            if arm == "work":
+                for tag in effects:
+                    signs.setdefault((hand, tag), Counter()).update(
+                        values[f"{hand}_{tag}"]
+                    )
+        assert matched[0] == matched[1]
+        if arm == "work":
+            for tag, total in effects.items():
+                total.update(values[tag])
+        else:
+            changes[arm].update(values)
+    assert sum(r["n"] for r in effects.values()) == 54165
+    for total in effects.values():
+        s = work_read.estimate(total)
+        assert 0 < s["gain"][1] < 1 < s["gain"][2]
+        assert 0 < s["slope"][1] < s["moment"] < s["slope"][2]
+        assert min(s[k] for k in ("independence", "fair", "naive", "reverse")) > np.log(
+            1000
+        )
+    for v in signs.values():
+        assert min(v[k] for k in ("reverse", "omit", "other_hand")) > np.log(1000)
+    assert changes["positive"] == dict(contacts=5760, direct=97, propagated=249)
+    assert changes["negative"] == dict(contacts=5760, direct=74, propagated=206)

@@ -23,7 +23,7 @@ def deposited(hand):
     ]
     assert records[0] == dict(collider=run.PIN, services=run.SERVICE, hand=hand)
     bookings = {r["booking"]: r for r in records if "booking" in r}
-    assert len(bookings) == sum("booking" in r for r in records) == 100
+    assert len(bookings) == sum("booking" in r for r in records) == 144
     return bookings
 
 

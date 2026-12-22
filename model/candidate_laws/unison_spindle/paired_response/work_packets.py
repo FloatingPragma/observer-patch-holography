@@ -9,7 +9,30 @@ import numpy as np
 
 from ...chime import delivery, memory, sphere
 from ...unison import observer, versions
-from .work import WorkPanel
+from .work import replay as verify_offers
+
+
+def verify_contacts(info, slot, tape, codes):
+    """Rebuild the order and compare every contact, even in a one-write run."""
+    peers = info["partners"]
+    ranks = info["ballots"]
+    pairs = [(i, j) for i, row in enumerate(peers) for j in row if i < j]
+    pairs.sort(
+        key=lambda pair: sorted((ranks[i] for i in pair), reverse=True), reverse=True
+    )
+    edges = [slot[i, info["neighbors"][i].index(j)] for i, j in pairs]
+    layers = [
+        sphere._layers(pairs, peers, reverse=reverse) for reverse in (False, True)
+    ]
+    loads = np.array(info["initial_loads"], dtype=np.uint8)
+    for t in range(info["passes"]):
+        coin = verify_offers(
+            loads.copy(), layers, tape["lo"][t, edges], tape["hi"][t, edges]
+        )
+        if not np.array_equal(
+            sphere._pass(loads, layers[0], coin), codes[:, 3 * t : 3 * t + 3]
+        ):
+            raise ValueError("Wrong recorded work choice")
 
 
 def unpack(inbox):
@@ -74,7 +97,7 @@ def unpack(inbox):
     signs = np.stack(column("hand"), axis=1)
     if signs.shape != (T, n):
         raise ValueError("Invalid read count")
-    WorkPanel(info, tape, signs)
+    verify_contacts(info, slot, tape, codes)
     replay = versions.Versions(info, flags[0], signs)
     for t, flag in enumerate(flags):
         loads = np.array(initial) if t == 0 else codes[:, 3 * t - 1] // 3 % 3
