@@ -21,3 +21,13 @@ The single meter omits $X/v$. Sign feedback replaces the hyperbolic tangent by t
 ## 2b · Shared readings
 
 Require homes 0 and the last home to recover the same active digest. Reconstruct the two incident forces independently from the delivered corner reports. Compare the three load histories between hand choices at identical bookings. Check whether a next choice between a hold and a move follows the paired prediction for both signs of discrepancy. This measures a response of the proposed apparatus in record units. It supplies no identification with a particle of the Standard Model, no electric scale in physical units and no proper time.
+
+## Follow-up · Distinguish an impulse from an offset
+
+After the quiet comparison, freeze a second experiment on twelve new level 2 preparations with seeds $241002+1000k$ for $0\le k<12$. Run both hands on both arms of the paired instrument. Use the existing [corner circulation](../electric_response/apparatus.py) $J$ with alternating polarity starting positive. In the field arm apply it once after the first drift. In the meter arm add the same scalar shift only to the first closing meter before committing the record. Use matched draws in the two complete settlements. Report all stops.
+
+**2a · One observer.** On each delivery with a second visit compute $J\cdot(O_2-C_1+J/2)/6$ without the source label, where $O$ is the opening mean. Positive favours the field. Classify above $\log(1000)$ in absolute value, otherwise retain both. The score uses every seam, without selection on the second choice. Check both receivers. The source polarity and waveform are supplied.
+
+**2b · Matched calculation.** Predict identical first reports within rounding, identical transfers on the first two visits, shifts $J$ in the second opening mean and closing, and identical second loop reports. At the third visit predict every transfer word in the field arm using the meter arm, the shared preparation and the prescribed intervention. Report the changed contacts and those at which the two entering loads are identical in the two arms. In the latter group a change must oppose the applied direction. A propagated change in the entering loads requires separate reporting. This comparison uses shared random draws unavailable to a single observer.
+
+As a check on the earlier return analysis, pool the new records after the two disturbed writes. Use only returns whose previous move was at visit three or later. Compare the paired rule to omitting the previous move from the transported opening prediction, with all other readings retained. Report the two marks separately for each arm. The earlier vacancy and double results motivated this test. Count the two hands once.

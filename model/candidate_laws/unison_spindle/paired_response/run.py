@@ -13,12 +13,20 @@ from ...unison import versions
 from ...unison_loom import law as loom
 from .. import law, trial_booking
 from ..electric_response.apparatus import Experiment
-from .apparatus import Pair
+from .apparatus import Pair, Challenge
 
 PIN = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
 SERVICE = "327868e4e75a3be802fe01c2fd727ec5ba7f703b9778c0ff8e84d52f8325c782"
 HANDS = {"spindle": (law.Spindle, 638), "loom": (loom.Loom, 637)}
 ARMS = ("native", "sign", "pair")
+CHALLENGE = tuple((2, 241002 + 1000 * k) for k in range(12))
+SOURCES = ("field", "meter")
+
+
+def polarity(seed):
+    return 1 if seed // 1000 % 2 else -1
+
+
 BOOKINGS = tuple(
     (level, 231000 + 1000 * k + level) for level in (1, 2) for k in range(4)
 )
@@ -40,8 +48,10 @@ def check_kernel(root):
 
 def settle(level, seed, hand, arm, service=None):
     exchange, stream = HANDS[hand]
-    if arm == "pair":
-        experiment = Pair()
+    if arm == "pair" or arm in SOURCES:
+        experiment = (
+            Pair() if arm == "pair" else Challenge(arm == "field", polarity(seed))
+        )
         exchange = experiment.exchange(exchange)
     elif arm == "sign":
         experiment = Experiment(True, 0)
@@ -116,14 +126,14 @@ def trial(root, collider, level, seed, hand, arm):
     return name, dict(files=files, receipts=receipts)
 
 
-def run(root, collider, workers):
+def run(root, collider, workers, challenge=False):
     check_kernel(collider)
     root.mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=workers) as pool:
         jobs = [
             pool.submit(trial, root, collider, level, seed, hand, arm)
-            for level, seed in BOOKINGS
-            for arm in ARMS
+            for level, seed in (CHALLENGE if challenge else BOOKINGS)
+            for arm in (SOURCES if challenge else ARMS)
             for hand in HANDS
         ]
         manifest = dict(job.result() for job in jobs)
@@ -138,5 +148,6 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--challenge", action="store_true")
     args = parser.parse_args()
-    run(args.root, args.collider, args.workers)
+    run(args.root, args.collider, args.workers, args.challenge)

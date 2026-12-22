@@ -10,7 +10,7 @@ class Pair:
 
     def bind(self, info):
         mesh = Mesh(info)
-        self.lower, upper = mesh.ends.T
+        self.lower = mesh.ends[:, 0]
         peers = info["partners"]
         self.slot = [peers[i].index(j) for i, j in mesh.ends]
         corners = [[] for _ in mesh.ends]
@@ -44,6 +44,9 @@ class Pair:
         # The existing experiment interface calls this once. No external kick.
         return 0.0
 
+    def offset(self, close):
+        """Ordinary closing meter."""
+
     def exchange(self, base):
         instrument = self
 
@@ -53,7 +56,34 @@ class Pair:
                 instrument.bind(info)
 
             def repair(self, codes, lo, hi, rate, close, flag, lab=None):
+                instrument.offset(close)
                 super().repair(codes, lo, hi, rate, close, flag, lab)
                 instrument.remember(codes, lo, hi, rate)
 
         return Receiver
+
+
+class Challenge(Pair):
+    """Same first reading from either a field impulse or a meter offset."""
+
+    def __init__(self, field, polarity):
+        self.field = field
+        self.polarity = polarity
+        self.pending = None
+
+    def pulse(self, mesh):
+        from ..electric_response.apparatus import Experiment
+        from ...unison_loom.connection import central
+
+        impulse = Experiment(False, self.polarity).pulse(mesh)
+        if self.field:
+            return impulse
+        self.pending = central(impulse)
+        return 0.0
+
+    def offset(self, close):
+        # The generator passes a fresh meter sample before either endpoint
+        # commits it. The offset is part of the specified first detector.
+        if self.pending is not None:
+            close += self.pending
+            self.pending = None
