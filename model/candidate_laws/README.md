@@ -1,10 +1,10 @@
 # Repair laws
 
-**One law must explain quantum measurement, force the gauge symmetry, give observers a relativistic 3+1D geometry and recover Einstein gravity.** Start from what the same observers measure, compare and record on their own clocks.
+**One law must explain quantum measurement, force the gauge symmetry, and let observers recover quantum fields and curved 3+1D spacetime governed by Einstein gravity.** Start from what the same observers measure, compare and record on their own clocks after repair and delivery on a settled sphere.
 
 [One requirements list, starting with A1–A3](REQUIREMENTS.md) · [Default scorecard](SCORECARD.md) · [How to start a scorecard](../evaluation/README.md#one-scorecard-for-every-law)
 
-**Study the foundations before proposing a law.** Read the [three premises](../../docs/BASIS.md#the-three-premises), follow the [paper’s proof map](../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) to the intended prediction and inspect the [actual Lean hypotheses](../../Lean/README.md#what-a-law-has-to-establish). Explain what one primitive operation supplies for the complete port response, agreement on shared readings and constrained maximum randomness. Test the earliest doubtful implication before scaling up.
+**Study the foundations before proposing a law.** Start with the [three premises](../../docs/BASIS.md#the-three-premises) and [what OPH already proves](REQUIREMENTS.md#what-oph-already-proves) about Lorentz symmetry, gauge forcing, holographic stationarity and quantum measurement. Explain what one primitive operation supplies for the complete port response, agreement on shared readings and constrained maximum randomness. Test the earliest doubtful implication before scaling up.
 
 ## Current laws
 
@@ -14,11 +14,13 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
+The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
 
-Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH assessment closes, check all 31 [OpenWave criteria](REQUIREMENTS.md#one-list-for-every-candidate) on that law. Existing benchmark results retain their original scope.
+Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH assessment closes, check all 31 [OpenWave criteria](REQUIREMENTS.md#how-openwave-is-assessed) on that law. Existing benchmark results retain their original scope.
 
 ## How we search
 

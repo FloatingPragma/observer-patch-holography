@@ -1,11 +1,11 @@
 # Replaying the two restored laws
 
 [Interval Echo](candidate_laws/interval_echo/README.md) and
-[Mamenas–Visser](candidate_laws/mamenas_visser/README.md) are back in
-the [current collection](candidate_laws/README.md). Spindle remains the
-default replay, with Loom as its control. The two restored packages
-use their original entry points. The general experiment command lists
-only candidates with adapters for that interface.
+[Mamenas–Visser](candidate_laws/mamenas_visser/README.md) belong to the
+[archive of earlier experiments](archived_laws/README.md#earlier-experiments-retained-for-reproduction).
+Their packages keep their original paths and replay entry points. Spindle is the
+default replay, with Loom as its control. The general experiment command lists
+the laws with adapters for that interface.
 
 Install the [model requirements](../requirements.txt). From the root
 of this checkout, run either replay.
@@ -49,5 +49,5 @@ git worktree add --detach ../oph-december-17 archive-2026-12-17
 ```
 
 This creates a separate directory. Follow the instructions and
-dependency versions there. [Newer archived comparisons](archived_laws/README.md)
-have their own per-law downloads.
+dependency versions there. [Other archived comparisons](archived_laws/README.md)
+link to their original code and records.

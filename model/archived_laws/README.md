@@ -6,7 +6,7 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The following five experiments keep their original paths so published links, imports and replays continue to work. They sit outside the 38-law inventory. Before revisiting a proposal, check which input its experiment supplied and which alternative still fits the records.
+The following five archived laws keep their original paths so published links, imports and replays continue to work. The 38-law inventory covers a separate set of experiments. Before revisiting a proposal, check which input its experiment supplied and which alternatives fit the records.
 
 * [Unison](../candidate_laws/unison/README.md) · [Scorecard](../candidate_laws/unison/SCORECARD.md). Which readings did the instrument specify?
 * [Duet](../candidate_laws/duet/README.md) · [Scorecard](../candidate_laws/duet/SCORECARD.md). A [closed route](../candidate_laws/duet/openwave/frames/CHART.md#transport-is-a-separate-prediction) tests transport inferred from local turns. The measurement rule supplied the quantum probabilities.

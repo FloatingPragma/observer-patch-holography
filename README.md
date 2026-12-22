@@ -104,6 +104,8 @@ that check the proof. Most of these theorems hold for
 every repair law that meets their premises. The runs of the reference law
 discharge some of those premises on its own records, as
 [the chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) shows.
+The [repair-law requirements](model/candidate_laws/REQUIREMENTS.md) link the exact paper arguments and Lean inputs
+that a law must establish on its settled observer records, including those for quantum measurement and fields.
 
 ### One history from many observers
 
@@ -111,7 +113,7 @@ discharge some of those premises on its own records, as
 | --- | --- | --- |
 | However the cells order their repairs, every complete run ends in the same agreed state. | [Consensus paper](paper/reality_as_consensus_protocol.pdf), Theorem 4.1 | [AbstractRewriting](Lean/ObserverPatchHolography/AbstractRewriting.lean) |
 | After *k* rounds a journal holds exactly the cells within *k* contacts. News moves one contact per round, and that edge is the light cone. | Consensus paper, Theorem 7.1 | [ObserverReceiptShells](Lean/Geometry/ObserverReceiptShells.lean) |
-| Within *n* steps nothing more than *n* contacts away can change what a cell holds, and no action in one place sends a signal to another. | Consensus paper, Theorem 7.4 and Proposition 7.5 | [DependencyCone](Lean/ObserverPatchHolography/Locality/DependencyCone.lean), [NoSignalling](Lean/ObserverPatchHolography/Locality/NoSignalling.lean) |
+| Within *n* steps nothing more than *n* contacts away can change what a cell holds. A local action preserves the record marginal on a disjoint subsystem. | Consensus paper, Theorem 7.4 and Proposition 7.5 | [DependencyCone](Lean/ObserverPatchHolography/Locality/DependencyCone.lean), [NoSignalling](Lean/ObserverPatchHolography/Locality/NoSignalling.lean) |
 | Observers who pool their journals form one observer. | Consensus paper, Corollary 7.2 | [PatchObserver](Lean/Geometry/PatchObserver.lean) |
 | Separate histories fit into one order of cause and effect exactly when no chain of reads returns to its start, and the shared order is the least one. | Consensus paper, Theorem 8.2 | [ObserverProtocol](Lean/EventAlgebra/ObserverProtocol.lean) |
 
@@ -391,7 +393,7 @@ stage for a law that does is to check all 31 OpenWave criteria.
 
 | Path | What it holds |
 | --- | --- |
-| [model/](model/README.md) | The Unison Spindle law and its control, their records and experiments, and the other laws under investigation |
+| [model/](model/README.md) | The Unison Spindle reference, its Loom control, the law search and the archive of earlier trials |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | The papers |
 | [Lean/](Lean/) | The machine-checked proofs |
 | [code/](code/README.md) | Calculations behind the papers |

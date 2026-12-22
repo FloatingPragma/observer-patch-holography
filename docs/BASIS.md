@@ -28,8 +28,7 @@ the rules it keeps, its three premises, its numbers and what would refute it.
 triangle holds one native observer: an icosahedral cell with twelve ports, the
 echosahedron. Native observers are not conscious and do not think. Each one
 executes a single fixed repair rule. Two neighbours compare their loads of
-zero, one or two units and even them out. The Unison family of repair laws is
-the leading candidate family. In its reference law, the
+zero, one or two units and even them out. In the reference construction, the
 [Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), a fair
 coin made of two noisy readings of the same field component on a seam settles
 an odd unit, and every home carries a five-level quantum hand that it reads
@@ -38,9 +37,9 @@ when its load changes. Its control, the
 in the free turn of that hand. In these laws observers reconstruct effective
 field descriptions of their own records, a three-dimensional reconstruction
 with gravity is shown only conditionally, and holographic decoding into three
-dimensions is work in progress. Other laws are under investigation, and the
-final law, the one that unifies the theory and discharges all premises, has not
-been found. The sphere
+dimensions is work in progress. The [archive](../model/archived_laws/README.md)
+preserves earlier trials. The final law must unify these readings on one
+construction and discharge the theorem premises on its own records. The sphere
 starts from a random opening, which is to say from nothing, and the cells repair
 until nothing is left to repair. What their repairs leave standing are the laws
 of physics.

@@ -52,7 +52,8 @@ def section(assessments=None, *, template=False):
         f"and the [Lean hypotheses]({prefix}../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. "
         "Work back from the observer’s prediction to the first unproved hypotheses. "
         "Identify which of them the same primitive repair can establish together. "
-        "Related work suggests methods. Cite the law’s own evidence in the last column.",
+        "In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. "
+        "Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.",
         "",
         "| ID | What the law must establish | Status | Evidence or first open premise |",
         "|---|---|---|---|",
@@ -89,7 +90,7 @@ Record one law and version. Link its executable and memory rule. Name the prepar
 
 **Open** means the result remains unproved. **Conditional** means a needed input is supplied. **Partial** records an established part with an open implication. **Closed** requires every premise on the same construction and domain. **Deferred** keeps OpenWave for the second stage. These are local assessments. Only OpenWave awards official marks.
 
-Give the named observer’s prediction, the paper theorem and Lean declaration where available, a proof or actual run receipt, control, uncertainty and first missing premise. Identify what is proved, measured, calibrated, supplied, declared or open. Link longer evidence below the table. A complete finite implication earns its predicted reading even below direct resolution.
+Give the named observer’s prediction, the paper theorem and Lean declaration where available, the repair proof or delivered run receipt, control, uncertainty and first missing premise. Identify what is proved, measured, calibrated, supplied, declared or open. Link longer evidence below the table. A complete finite implication earns its predicted reading even below direct resolution.
 """
 
 
@@ -117,7 +118,7 @@ def main():
     actions = parser.add_mutually_exclusive_group(required=True)
     actions.add_argument("--new", metavar="LAW", help="create a scorecard in an existing law directory")
     actions.add_argument("--sync", action="store_true", help="refresh common wording, preserving grades and evidence")
-    actions.add_argument("--check", action="store_true", help="check the default and all current scorecards")
+    actions.add_argument("--check", action="store_true", help="check the default and all retained scorecards")
     args = parser.parse_args()
     if args.new:
         law = LAWS / args.new

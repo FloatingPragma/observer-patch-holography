@@ -6,7 +6,7 @@ The model runs a sphere of observers. Each observer has an icosahedral cell with
 
 **The repair law is exchangeable.** It specifies how neighbours compare their loads, share an indivisible unit, update memory and write a record. On the reference law, comparisons continue until the loads agree as closely as the total permits. Observers then finish exchanging and sealing their records. A proposed physical description must predict measurements in those records.
 
-**The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, relativistic 3+1D geometry and Einstein gravity.** For example, Spindle uses the Born rule to generate a clock reading. Replaying the reading checks the implementation. A complete law must also explain why observers infer that probability rule from the repairs and how the same exchanges give rise to gravity.
+**The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, quantum fields on a relativistic 3+1D geometry and Einstein gravity.** Spindle supplies the Born rule in its clock instrument. Replaying its reading checks that implementation. To establish the probability rule and the update, derive them from the delivered repair records on a settled sphere. Use those same records to establish the premises of the field, geometry and gravity theorems on that law.
 
 [**Repair laws, criteria and results →**](candidate_laws/README.md)
 
