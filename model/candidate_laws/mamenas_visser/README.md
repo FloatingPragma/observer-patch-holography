@@ -1,6 +1,8 @@
 # Mamenas-Visser law
 
-**Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A port on the 12-port cell can retain a public yes-or-no sector record while a phase inside that sector turns. In the combined clock, observers compare Interval Echo’s count of accepted repairs with an independent measurement of that phase at reunion. RER registers Mamenas-Visser as an experimental candidate. Interval Echo is the active candidate. [Specification](SPEC.md) · [Executable law](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate register](../CANDIDATE.md)
+[Current collection](../README.md) · [Replay and historical dependencies](../../RESTORED.md) · [Scorecard](SCORECARD.md)
+
+**Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A port on the 12-port cell can retain a public yes-or-no sector record while a phase inside that sector turns. In the combined clock, observers compare Interval Echo’s count of accepted repairs with an independent measurement of that phase at reunion. RER registers Mamenas-Visser as an experimental candidate. Interval Echo is the active candidate. [Specification](SPEC.md) · [Executable law](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate register](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/CANDIDATE.md)
 
 The latest particle tests isolate which parts of an identification come from the registered repair and which depend on an observer’s instrument. The law’s fresh bookings transmit a measurable two-hop signal. A second instrument can herald the transmission of a complementary neutral tag. On the charged source, recording address equality after every turn changes the number of resolved lines from two to three. [Six family comparisons and the held colour-reference experiment](../../experiments/mamenas_visser_family_measurements/family_discriminators/README.md)
 

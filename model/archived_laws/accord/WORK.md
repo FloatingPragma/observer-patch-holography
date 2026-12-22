@@ -1,6 +1,6 @@
 # A conserved work record changes the gravity test
 
-21 December 2026 · Conditional 2b · [Clock calculation](GRAVITY.md) · [Finite implications](Accord.lean)
+21 December 2026 · Conditional 2b · [Clock calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/accord/GRAVITY.md) · [Finite implications](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/accord/Accord.lean)
 
 **Decisive distinction.** A source price carried with a region can
 measure a change of its total work. A gravity test on the region
@@ -28,7 +28,7 @@ background density, dividing by the reference volume alone misses
 the second term.
 
 Take $c=4\pi G$, $h=\rho_0+p_0$, $L=-\Delta f$ on the reference.
-The scalar constraint from [weighted fixed-volume area](GRAVITY.md)
+The scalar constraint from [weighted fixed-volume area](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/accord/GRAVITY.md)
 has the **same residual**, including error, in either expression
 
 $$
@@ -40,7 +40,7 @@ comparison should give the **ordinary Poisson response** $L=cq$
 even on the round branch. A sufficient independent test of the
 cancellation would be a nonzero uniform dilation admitted at zero
 added work, with zero Laplacian and the same scalar constraint.
-The [Lean file](Accord.lean) checks the residual, this sufficient
+The [Lean file](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/accord/Accord.lean) checks the residual, this sufficient
 test, the equivalence and the two-mode incompatibility. An
 arbitrary additive constant in a graph potential does not
 demonstrate that a physical uniform dilation is admitted.

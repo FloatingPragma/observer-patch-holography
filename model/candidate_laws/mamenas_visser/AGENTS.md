@@ -19,7 +19,7 @@ identified; no evidence transfers without a proved connection.
 Use the material register as a design starting point in the common-law search.
 Specify the exchange, seam memory and observer instrument of any combination,
 then check the complete accessible current and five-level matter code on one
-cell. [Candidate selection programme](../CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
+cell. [Candidate selection programme](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/CANDIDATE.md#select-one-law-for-the-oph-theorem-chain)
 
 For gravity, the local laboratory may measure an overlap contribution. To infer macroscopic attraction, the finite chain must connect that same contribution to stress and geometry on the observer’s reconstructed balls with the coupling fixed on ordinary matter. A detector’s response to a source also depends on what the source emits. Keep the independently launched probe and the source-alone control with that comparison. [Law-level gravity results](GRAVITY.md) · [OpenWave research and replay rules](openwave/AGENTS.md) · [Repository guidance](../../../AGENTS.md#closing-a-physical-premise)
 
