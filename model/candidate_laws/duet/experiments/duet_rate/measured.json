@@ -1,0 +1,411 @@
+{
+  "sha256": "a5605625a4cdca5a90264c30fb0d1adba69f18d8138792e77d60f6b019e3448f",
+  "counts": [
+    {
+      "setting": "AA",
+      "home": 5,
+      "split": 0,
+      "waits": 276,
+      "odd": 0,
+      "crossing": 3111,
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.10009939342817754
+      ]
+    },
+    {
+      "setting": "AA",
+      "home": 5,
+      "split": 4,
+      "waits": 242,
+      "odd": 54,
+      "crossing": 3102,
+      "estimate": 0.2638796982801255,
+      "interval": [
+        0.20519902429753567,
+        0.3283391375751667
+      ]
+    },
+    {
+      "setting": "AA",
+      "home": 5,
+      "split": 8,
+      "waits": 238,
+      "odd": 277,
+      "crossing": 3127,
+      "estimate": 0.595258957710751,
+      "interval": [
+        0.5339590404204793,
+        0.6597926571579666
+      ]
+    },
+    {
+      "setting": "AB",
+      "home": 0,
+      "split": 0,
+      "waits": 266,
+      "odd": 0,
+      "crossing": 2948,
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.10283305479318047
+      ]
+    },
+    {
+      "setting": "AB",
+      "home": 0,
+      "split": 4,
+      "waits": 283,
+      "odd": 44,
+      "crossing": 2949,
+      "estimate": 0.2442974577858671,
+      "interval": [
+        0.18439588933030157,
+        0.3107059821734134
+      ]
+    },
+    {
+      "setting": "AB",
+      "home": 0,
+      "split": 8,
+      "waits": 258,
+      "odd": 274,
+      "crossing": 3071,
+      "estimate": 0.5974002071387464,
+      "interval": [
+        0.535534018118118,
+        0.6625538895600898
+      ]
+    },
+    {
+      "setting": "AA",
+      "home": 0,
+      "split": 0,
+      "waits": 313,
+      "odd": 0,
+      "crossing": 3030,
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.10143022798810548
+      ]
+    },
+    {
+      "setting": "AA",
+      "home": 0,
+      "split": 4,
+      "waits": 348,
+      "odd": 59,
+      "crossing": 3033,
+      "estimate": 0.2789457804554388,
+      "interval": [
+        0.21946765453267647,
+        0.3440583848922768
+      ]
+    },
+    {
+      "setting": "AA",
+      "home": 0,
+      "split": 8,
+      "waits": 328,
+      "odd": 300,
+      "crossing": 2915,
+      "estimate": 0.6416103240209146,
+      "interval": [
+        0.5777117733313524,
+        0.7088672516746347
+      ]
+    },
+    {
+      "setting": "strong",
+      "home": 13,
+      "split": 0,
+      "waits": 702,
+      "odd": 0,
+      "crossing": 1890,
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.12847721982316335
+      ]
+    },
+    {
+      "setting": "strong",
+      "home": 13,
+      "split": 4,
+      "waits": 667,
+      "odd": 27,
+      "crossing": 1927,
+      "estimate": 0.23673966047041445,
+      "interval": [
+        0.16350310346247443,
+        0.3202484706508835
+      ]
+    },
+    {
+      "setting": "strong",
+      "home": 13,
+      "split": 8,
+      "waits": 670,
+      "odd": 201,
+      "crossing": 1865,
+      "estimate": 0.6565814463647718,
+      "interval": [
+        0.5768585806538421,
+        0.7415166106696244
+      ]
+    }
+  ],
+  "pooled": [
+    {
+      "split": 0,
+      "odd": 0,
+      "crossing": 10979,
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.048283378851924214
+      ]
+    },
+    {
+      "split": 4,
+      "odd": 184,
+      "crossing": 11011,
+      "estimate": 0.2585386792347143,
+      "interval": [
+        0.23066058356501515,
+        0.2877432799905709
+      ]
+    },
+    {
+      "split": 8,
+      "odd": 1052,
+      "crossing": 10978,
+      "estimate": 0.6191220224663796,
+      "interval": [
+        0.5899946346608168,
+        0.6489658365829539
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "setting": "AA",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": -1.5159531410469698e-09
+      }
+    },
+    {
+      "setting": "AA",
+      "split": 4,
+      "gains": {
+        "zero": 275.8429146429482,
+        "reversed": 2167.624662491336,
+        "nominal": -2.1538104243344733
+      }
+    },
+    {
+      "setting": "AA",
+      "split": 8,
+      "gains": {
+        "zero": 2010.642669074639,
+        "reversed": 1852.537691243475,
+        "nominal": -20.71784768221486
+      }
+    },
+    {
+      "setting": "AB",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": 1.1355439917226905e-09
+      }
+    },
+    {
+      "setting": "AB",
+      "split": 4,
+      "gains": {
+        "zero": 249.2676456392351,
+        "reversed": 2164.747884356457,
+        "nominal": -4.4320750563281415
+      }
+    },
+    {
+      "setting": "AB",
+      "split": 8,
+      "gains": {
+        "zero": 1558.557927426681,
+        "reversed": 1775.17326170448,
+        "nominal": -36.007632189670474
+      }
+    },
+    {
+      "setting": "BA",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": -9.892487944996506e-10
+      }
+    },
+    {
+      "setting": "BA",
+      "split": 4,
+      "gains": {
+        "zero": 235.86258560318677,
+        "reversed": 2008.4278198077495,
+        "nominal": -3.0383395273732505
+      }
+    },
+    {
+      "setting": "BA",
+      "split": 8,
+      "gains": {
+        "zero": 1507.5633398575308,
+        "reversed": 1671.305814954124,
+        "nominal": -28.67143210175409
+      }
+    },
+    {
+      "setting": "BB",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": -4.0070036199774046e-10
+      }
+    },
+    {
+      "setting": "BB",
+      "split": 4,
+      "gains": {
+        "zero": 278.2507075286856,
+        "reversed": 2027.5604817130863,
+        "nominal": -4.59375383891576
+      }
+    },
+    {
+      "setting": "BB",
+      "split": 8,
+      "gains": {
+        "zero": 1402.386449448862,
+        "reversed": 1562.2952163674947,
+        "nominal": -36.46384979265608
+      }
+    },
+    {
+      "setting": "A2",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": -1.3553419500641055e-09
+      }
+    },
+    {
+      "setting": "A2",
+      "split": 4,
+      "gains": {
+        "zero": 267.5514037040945,
+        "reversed": 2182.881150411013,
+        "nominal": -6.958696699644796
+      }
+    },
+    {
+      "setting": "A2",
+      "split": 8,
+      "gains": {
+        "zero": 1921.5352747807938,
+        "reversed": 1809.4257829487265,
+        "nominal": -33.44422172997961
+      }
+    },
+    {
+      "setting": "B2",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": 5.381654009335902e-10
+      }
+    },
+    {
+      "setting": "B2",
+      "split": 4,
+      "gains": {
+        "zero": 283.07411359054896,
+        "reversed": 2191.8965057210053,
+        "nominal": -5.258057266192026
+      }
+    },
+    {
+      "setting": "B2",
+      "split": 8,
+      "gains": {
+        "zero": 1363.6500518772941,
+        "reversed": 1511.1142790553256,
+        "nominal": -45.98500464464612
+      }
+    },
+    {
+      "setting": "four",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": 1.0167957506839844e-09
+      }
+    },
+    {
+      "setting": "four",
+      "split": 4,
+      "gains": {
+        "zero": 179.27760359357993,
+        "reversed": 2133.4920094426084,
+        "nominal": -12.47818793590977
+      }
+    },
+    {
+      "setting": "four",
+      "split": 8,
+      "gains": {
+        "zero": 1657.4175174245038,
+        "reversed": 2582.2225418536455,
+        "nominal": -50.56268894451828
+      }
+    },
+    {
+      "setting": "strong",
+      "split": 0,
+      "gains": {
+        "zero": 0.0,
+        "reversed": 0.0,
+        "nominal": -1.221658333838491e-10
+      }
+    },
+    {
+      "setting": "strong",
+      "split": 4,
+      "gains": {
+        "zero": 210.52217673056634,
+        "reversed": 1481.9372508224126,
+        "nominal": -7.038373326439775
+      }
+    },
+    {
+      "setting": "strong",
+      "split": 8,
+      "gains": {
+        "zero": 1089.354728812236,
+        "reversed": 1515.252729214624,
+        "nominal": -8.53554758111951
+      }
+    }
+  ]
+}

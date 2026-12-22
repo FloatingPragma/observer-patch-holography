@@ -31,6 +31,12 @@ could not directly resolve it.
 
 ## 2a · What changes at fixed prices?
 
+In the [two returns to 0](echo/README.md), moving a settled writing
+at fixed prices leaves the neutral return distributions unchanged with the
+energy analyser. A different preparation with the native detector
+does change the local clock. A blank with the same hand populations
+reproduces that change. The two controls isolate different effects.
+
 In a separate [five-clock test](face_clocks/README.md), one opposing
 load moves from 12 to 16 in the preparation. The price of every
 home stays fixed until the traveller leaves or the five meet again.

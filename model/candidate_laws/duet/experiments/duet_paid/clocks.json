@@ -1,0 +1,134 @@
+[
+  {
+    "post": 0,
+    "home": 5,
+    "total": 17311,
+    "ready": 16918,
+    "interval": [
+      0.9735142520601928,
+      0.9806950970088242
+    ],
+    "expected": 0.9764098272813143,
+    "agrees": true
+  },
+  {
+    "post": 2,
+    "home": 5,
+    "total": 14826,
+    "ready": 14044,
+    "interval": [
+      0.9412380511440628,
+      0.9528505697676661
+    ],
+    "expected": 0.9463688550703567,
+    "agrees": true,
+    "ratio": [
+      0.9597662454058273,
+      0.9787741347917637
+    ],
+    "native": 0.9692332344763441,
+    "tests": [
+      {
+        "split": 4,
+        "compatible": true
+      },
+      {
+        "split": 8,
+        "compatible": true
+      }
+    ]
+  },
+  {
+    "post": 16,
+    "home": 5,
+    "total": 15099,
+    "ready": 9182,
+    "interval": [
+      0.5955486724500956,
+      0.6205913130071259
+    ],
+    "expected": 0.6110216567334271,
+    "agrees": true,
+    "ratio": [
+      0.6072719994894977,
+      0.6374753237498103
+    ],
+    "native": 0.6257840096045911,
+    "tests": [
+      {
+        "split": 4,
+        "compatible": false
+      },
+      {
+        "split": 8,
+        "compatible": false
+      }
+    ]
+  },
+  {
+    "post": 0,
+    "home": 19,
+    "total": 17311,
+    "ready": 16365,
+    "interval": [
+      0.9397123996984209,
+      0.9506341257561942
+    ],
+    "expected": 0.9463688550703567,
+    "agrees": true
+  },
+  {
+    "post": 2,
+    "home": 19,
+    "total": 14826,
+    "ready": 13605,
+    "interval": [
+      0.9103162864211092,
+      0.924580504721834
+    ],
+    "expected": 0.9172521464075163,
+    "agrees": true,
+    "ratio": [
+      0.9575884788450933,
+      0.9838973126443333
+    ],
+    "native": 0.9692332344763441,
+    "tests": [
+      {
+        "split": 4,
+        "compatible": true
+      },
+      {
+        "split": 8,
+        "compatible": true
+      }
+    ]
+  },
+  {
+    "post": 16,
+    "home": 19,
+    "total": 15099,
+    "ready": 8886,
+    "interval": [
+      0.5758531676635639,
+      0.601096966791169
+    ],
+    "expected": 0.592222496690834,
+    "agrees": true,
+    "ratio": [
+      0.6057568859160132,
+      0.6396605674077274
+    ],
+    "native": 0.6257840096045911,
+    "tests": [
+      {
+        "split": 4,
+        "compatible": false
+      },
+      {
+        "split": 8,
+        "compatible": false
+      }
+    ]
+  }
+]
