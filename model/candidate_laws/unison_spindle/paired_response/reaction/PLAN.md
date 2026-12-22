@@ -25,3 +25,7 @@ After revealing $Z$, invert the actual comparison on every favorable sign. Inter
 ## 2b · Observer comparison
 
 Require receivers 0 and the last home to reconstruct identical active records and verify their own seals. The common reading concerns a price in an allocation rule. A price can be supplied by an apparatus. It need not be energy held by a stable excitation. No identification with a particle, an absolute clock rate, a coupling or a cell area follows from the test.
+
+## Follow-up · Can ordinary moves and losses predict returns?
+
+This follow-up uses the same records after the aggregate results were known. Keep the contrast rank and a positive linear response to the signed opening. Hide the response slope, the common offset and both price labels from the estimator. Learn a range for each instrument separately from ordinary moves and losses on level 1 alone. Supply no return decisions. Predict level 2 return decisions from both current reports and the offer. Keep the entire compatible range and abstain if it straddles the decision. Compare with no offset for returns and with an offset of the same sign as the loss. Count wrong decisions and abstentions separately. This tests transfer between scales and directions on existing observations. It has no fresh holdout.
