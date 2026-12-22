@@ -1,0 +1,1188 @@
+{
+  "archives": [
+    {
+      "path": "frames/launch.json.gz",
+      "launches": 96,
+      "sha256": "3e662e452abf572dac6dc70e327d92c79f240586d53d0a1ed287a11b2da2de09"
+    },
+    {
+      "path": "frames/second.json.gz",
+      "launches": 48,
+      "sha256": "d39d5d0c0ba30746d5ce0d83288fc4a60de966b1735636b9ec5aef5583555063"
+    },
+    {
+      "path": "radar/fresh.json.gz",
+      "launches": 192,
+      "sha256": "c6c3bf748497aaf7574605170c58067ab8c1bb11b0af1e2e540f1843bcc725e8"
+    }
+  ],
+  "pooled": {
+    "launches": 336,
+    "questions": 87492,
+    "ready": 68787,
+    "steps": 10359,
+    "live_ticks": 64792,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 3441,
+          "onward": 6248,
+          "signed": -317.0
+        },
+        "hold_setting": {
+          "back": 3457,
+          "onward": 6231,
+          "signed": -341.5
+        },
+        "mean": -0.033983589,
+        "cluster_se": 0.00529535
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 1550,
+          "onward": 3087,
+          "signed": -6.5
+        },
+        "hold_setting": {
+          "back": 1563,
+          "onward": 3296,
+          "signed": 85.0
+        },
+        "mean": 0.008266639,
+        "cluster_se": 0.007282467
+      },
+      "strict": {
+        "move_setting": {
+          "back": 38,
+          "onward": 304,
+          "signed": 114.0
+        },
+        "hold_setting": {
+          "back": 42,
+          "onward": 286,
+          "signed": 101.0
+        },
+        "mean": 0.320895522,
+        "cluster_se": 0.017492612
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 46,
+          "onward": 525,
+          "signed": 216.5
+        },
+        "hold_setting": {
+          "back": 36,
+          "onward": 538,
+          "signed": 233.0
+        },
+        "mean": 0.392576419,
+        "cluster_se": 0.018981135
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 43817,
+        "odd": {
+          "back": 4742,
+          "onward": 8222,
+          "signed": -631.0
+        },
+        "waiting": {
+          "back": 2022,
+          "onward": 4317,
+          "signed": 136.5
+        },
+        "strict": {
+          "back": 55,
+          "onward": 429,
+          "signed": 159.5
+        },
+        "insufficient_reserve": {
+          "back": 45,
+          "onward": 979,
+          "signed": 444.5
+        },
+        "move": {
+          "back": 2366,
+          "onward": 4110,
+          "signed": -311.0
+        },
+        "intact": {
+          "back": 0,
+          "onward": 925,
+          "signed": 462.5
+        },
+        "rewritten": {
+          "back": 45,
+          "onward": 54,
+          "signed": -18.0
+        }
+      },
+      "refunded": {
+        "ticks": 20975,
+        "odd": {
+          "back": 2156,
+          "onward": 4257,
+          "signed": -27.5
+        },
+        "waiting": {
+          "back": 1091,
+          "onward": 2066,
+          "signed": -58.0
+        },
+        "strict": {
+          "back": 25,
+          "onward": 161,
+          "signed": 55.5
+        },
+        "insufficient_reserve": {
+          "back": 37,
+          "onward": 84,
+          "signed": 5.0
+        },
+        "move": {
+          "back": 1075,
+          "onward": 2138,
+          "signed": -6.0
+        },
+        "intact": {
+          "back": 37,
+          "onward": 78,
+          "signed": 2.0
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 6,
+          "signed": 3.0
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 7060,
+      "vetoes": 82,
+      "omit_faces": {
+        "false_veto": 4,
+        "missed_veto": 45
+      },
+      "omit_balances": {
+        "false_veto": 15,
+        "missed_veto": 45
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 82
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.027970164,
+        0.032859128
+      ],
+      "fair_gain_at_minus_05": 13.75995903,
+      "fair_gain_at_plus_05": 11.30844654
+    }
+  },
+  "early": {
+    "launches": 144,
+    "questions": 40124,
+    "ready": 31559,
+    "steps": 4734,
+    "live_ticks": 29910,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1579,
+          "onward": 2868,
+          "signed": -145.0
+        },
+        "hold_setting": {
+          "back": 1561,
+          "onward": 2912,
+          "signed": -105.0
+        },
+        "mean": -0.028026906,
+        "cluster_se": 0.007268644
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 734,
+          "onward": 1410,
+          "signed": -29.0
+        },
+        "hold_setting": {
+          "back": 740,
+          "onward": 1557,
+          "signed": 38.5
+        },
+        "mean": 0.002139158,
+        "cluster_se": 0.010060886
+      },
+      "strict": {
+        "move_setting": {
+          "back": 18,
+          "onward": 128,
+          "signed": 46.0
+        },
+        "hold_setting": {
+          "back": 16,
+          "onward": 125,
+          "signed": 46.5
+        },
+        "mean": 0.322299652,
+        "cluster_se": 0.026707034
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 18,
+          "onward": 234,
+          "signed": 99.0
+        },
+        "hold_setting": {
+          "back": 9,
+          "onward": 221,
+          "signed": 101.5
+        },
+        "mean": 0.415975104,
+        "cluster_se": 0.020610371
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 20234,
+        "odd": {
+          "back": 2140,
+          "onward": 3838,
+          "signed": -221.0
+        },
+        "waiting": {
+          "back": 972,
+          "onward": 2007,
+          "signed": 31.5
+        },
+        "strict": {
+          "back": 26,
+          "onward": 178,
+          "signed": 63.0
+        },
+        "insufficient_reserve": {
+          "back": 19,
+          "onward": 436,
+          "signed": 199.0
+        },
+        "move": {
+          "back": 1072,
+          "onward": 1899,
+          "signed": -122.5
+        },
+        "intact": {
+          "back": 0,
+          "onward": 406,
+          "signed": 203.0
+        },
+        "rewritten": {
+          "back": 19,
+          "onward": 30,
+          "signed": -4.0
+        }
+      },
+      "refunded": {
+        "ticks": 9676,
+        "odd": {
+          "back": 1000,
+          "onward": 1942,
+          "signed": -29.0
+        },
+        "waiting": {
+          "back": 502,
+          "onward": 960,
+          "signed": -22.0
+        },
+        "strict": {
+          "back": 8,
+          "onward": 75,
+          "signed": 29.5
+        },
+        "insufficient_reserve": {
+          "back": 8,
+          "onward": 19,
+          "signed": 1.5
+        },
+        "move": {
+          "back": 507,
+          "onward": 969,
+          "signed": -22.5
+        },
+        "intact": {
+          "back": 8,
+          "onward": 16,
+          "signed": 0.0
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 3,
+          "signed": 1.5
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3201,
+      "vetoes": 27,
+      "omit_faces": {
+        "false_veto": 2,
+        "missed_veto": 19
+      },
+      "omit_balances": {
+        "false_veto": 10,
+        "missed_veto": 10
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 27
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.054354343,
+        0.036927028
+      ],
+      "fair_gain_at_minus_05": 3.73574875,
+      "fair_gain_at_plus_05": 7.73770951
+    }
+  },
+  "later": {
+    "launches": 192,
+    "questions": 47368,
+    "ready": 37228,
+    "steps": 5625,
+    "live_ticks": 34882,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1862,
+          "onward": 3380,
+          "signed": -172.0
+        },
+        "hold_setting": {
+          "back": 1896,
+          "onward": 3319,
+          "signed": -236.5
+        },
+        "mean": -0.039064741,
+        "cluster_se": 0.007553133
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 816,
+          "onward": 1677,
+          "signed": 22.5
+        },
+        "hold_setting": {
+          "back": 823,
+          "onward": 1739,
+          "signed": 46.5
+        },
+        "mean": 0.013649852,
+        "cluster_se": 0.01053967
+      },
+      "strict": {
+        "move_setting": {
+          "back": 20,
+          "onward": 176,
+          "signed": 68.0
+        },
+        "hold_setting": {
+          "back": 26,
+          "onward": 161,
+          "signed": 54.5
+        },
+        "mean": 0.319843342,
+        "cluster_se": 0.02320934
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 28,
+          "onward": 291,
+          "signed": 117.5
+        },
+        "hold_setting": {
+          "back": 27,
+          "onward": 317,
+          "signed": 131.5
+        },
+        "mean": 0.375565611,
+        "cluster_se": 0.027527823
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 23583,
+        "odd": {
+          "back": 2602,
+          "onward": 4384,
+          "signed": -410.0
+        },
+        "waiting": {
+          "back": 1050,
+          "onward": 2310,
+          "signed": 105.0
+        },
+        "strict": {
+          "back": 29,
+          "onward": 251,
+          "signed": 96.5
+        },
+        "insufficient_reserve": {
+          "back": 26,
+          "onward": 543,
+          "signed": 245.5
+        },
+        "move": {
+          "back": 1294,
+          "onward": 2211,
+          "signed": -188.5
+        },
+        "intact": {
+          "back": 0,
+          "onward": 519,
+          "signed": 259.5
+        },
+        "rewritten": {
+          "back": 26,
+          "onward": 24,
+          "signed": -14.0
+        }
+      },
+      "refunded": {
+        "ticks": 11299,
+        "odd": {
+          "back": 1156,
+          "onward": 2315,
+          "signed": 1.5
+        },
+        "waiting": {
+          "back": 589,
+          "onward": 1106,
+          "signed": -36.0
+        },
+        "strict": {
+          "back": 17,
+          "onward": 86,
+          "signed": 26.0
+        },
+        "insufficient_reserve": {
+          "back": 29,
+          "onward": 65,
+          "signed": 3.5
+        },
+        "move": {
+          "back": 568,
+          "onward": 1169,
+          "signed": 16.5
+        },
+        "intact": {
+          "back": 29,
+          "onward": 62,
+          "signed": 2.0
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 3,
+          "signed": 1.5
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3859,
+      "vetoes": 55,
+      "omit_faces": {
+        "false_veto": 2,
+        "missed_veto": 26
+      },
+      "omit_balances": {
+        "false_veto": 5,
+        "missed_veto": 35
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 55
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.030973629,
+        0.054693957
+      ],
+      "fair_gain_at_minus_05": 10.02421027,
+      "fair_gain_at_plus_05": 3.57073703
+    }
+  },
+  "home_0": {
+    "launches": 336,
+    "questions": 44013,
+    "ready": 34415,
+    "steps": 5192,
+    "live_ticks": 32420,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1687,
+          "onward": 3170,
+          "signed": -102.0
+        },
+        "hold_setting": {
+          "back": 1762,
+          "onward": 3126,
+          "signed": -199.0
+        },
+        "mean": -0.030887635,
+        "cluster_se": 0.006908001
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 820,
+          "onward": 1565,
+          "signed": -37.5
+        },
+        "hold_setting": {
+          "back": 771,
+          "onward": 1653,
+          "signed": 55.5
+        },
+        "mean": 0.003742982,
+        "cluster_se": 0.010348635
+      },
+      "strict": {
+        "move_setting": {
+          "back": 21,
+          "onward": 150,
+          "signed": 54.0
+        },
+        "hold_setting": {
+          "back": 20,
+          "onward": 144,
+          "signed": 52.0
+        },
+        "mean": 0.31641791,
+        "cluster_se": 0.026899046
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 7,
+          "onward": 231,
+          "signed": 108.5
+        },
+        "hold_setting": {
+          "back": 4,
+          "onward": 220,
+          "signed": 106.0
+        },
+        "mean": 0.464285714,
+        "cluster_se": 0.011460096
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 22091,
+        "odd": {
+          "back": 2359,
+          "onward": 4226,
+          "signed": -246.0
+        },
+        "waiting": {
+          "back": 1030,
+          "onward": 2216,
+          "signed": 78.0
+        },
+        "strict": {
+          "back": 28,
+          "onward": 209,
+          "signed": 76.5
+        },
+        "insufficient_reserve": {
+          "back": 9,
+          "onward": 423,
+          "signed": 202.5
+        },
+        "move": {
+          "back": 1155,
+          "onward": 2114,
+          "signed": -98.0
+        },
+        "intact": {
+          "back": 0,
+          "onward": 408,
+          "signed": 204.0
+        },
+        "rewritten": {
+          "back": 9,
+          "onward": 15,
+          "signed": -1.5
+        }
+      },
+      "refunded": {
+        "ticks": 10329,
+        "odd": {
+          "back": 1090,
+          "onward": 2070,
+          "signed": -55.0
+        },
+        "waiting": {
+          "back": 561,
+          "onward": 1002,
+          "signed": -60.0
+        },
+        "strict": {
+          "back": 13,
+          "onward": 85,
+          "signed": 29.5
+        },
+        "insufficient_reserve": {
+          "back": 2,
+          "onward": 28,
+          "signed": 12.0
+        },
+        "move": {
+          "back": 532,
+          "onward": 1056,
+          "signed": -4.0
+        },
+        "intact": {
+          "back": 2,
+          "onward": 22,
+          "signed": 9.0
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 6,
+          "signed": 3.0
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3501,
+      "vetoes": 11,
+      "omit_faces": {
+        "false_veto": 4,
+        "missed_veto": 9
+      },
+      "omit_balances": {
+        "false_veto": 6,
+        "missed_veto": 4
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 11
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.027658018,
+        0.066239668
+      ],
+      "fair_gain_at_minus_05": 11.13812211,
+      "fair_gain_at_plus_05": 1.43140421
+    }
+  },
+  "home_13": {
+    "launches": 336,
+    "questions": 43479,
+    "ready": 34372,
+    "steps": 5167,
+    "live_ticks": 32372,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1754,
+          "onward": 3078,
+          "signed": -215.0
+        },
+        "hold_setting": {
+          "back": 1695,
+          "onward": 3105,
+          "signed": -142.5
+        },
+        "mean": -0.037115864,
+        "cluster_se": 0.007957072
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 730,
+          "onward": 1522,
+          "signed": 31.0
+        },
+        "hold_setting": {
+          "back": 792,
+          "onward": 1643,
+          "signed": 29.5
+        },
+        "mean": 0.012908044,
+        "cluster_se": 0.010371856
+      },
+      "strict": {
+        "move_setting": {
+          "back": 17,
+          "onward": 154,
+          "signed": 60.0
+        },
+        "hold_setting": {
+          "back": 22,
+          "onward": 142,
+          "signed": 49.0
+        },
+        "mean": 0.325373134,
+        "cluster_se": 0.026323852
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 39,
+          "onward": 294,
+          "signed": 108.0
+        },
+        "hold_setting": {
+          "back": 32,
+          "onward": 318,
+          "signed": 127.0
+        },
+        "mean": 0.344070278,
+        "cluster_se": 0.027250819
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 21726,
+        "odd": {
+          "back": 2383,
+          "onward": 3996,
+          "signed": -385.0
+        },
+        "waiting": {
+          "back": 992,
+          "onward": 2101,
+          "signed": 58.5
+        },
+        "strict": {
+          "back": 27,
+          "onward": 220,
+          "signed": 83.0
+        },
+        "insufficient_reserve": {
+          "back": 36,
+          "onward": 556,
+          "signed": 242.0
+        },
+        "move": {
+          "back": 1211,
+          "onward": 1996,
+          "signed": -213.0
+        },
+        "intact": {
+          "back": 0,
+          "onward": 517,
+          "signed": 258.5
+        },
+        "rewritten": {
+          "back": 36,
+          "onward": 39,
+          "signed": -16.5
+        }
+      },
+      "refunded": {
+        "ticks": 10646,
+        "odd": {
+          "back": 1066,
+          "onward": 2187,
+          "signed": 27.5
+        },
+        "waiting": {
+          "back": 530,
+          "onward": 1064,
+          "signed": 2.0
+        },
+        "strict": {
+          "back": 12,
+          "onward": 76,
+          "signed": 26.0
+        },
+        "insufficient_reserve": {
+          "back": 35,
+          "onward": 56,
+          "signed": -7.0
+        },
+        "move": {
+          "back": 543,
+          "onward": 1082,
+          "signed": -2.0
+        },
+        "intact": {
+          "back": 35,
+          "onward": 56,
+          "signed": -7.0
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 0,
+          "signed": 0.0
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3559,
+      "vetoes": 71,
+      "omit_faces": {
+        "false_veto": 0,
+        "missed_veto": 36
+      },
+      "omit_balances": {
+        "false_veto": 9,
+        "missed_veto": 41
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 71
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.059809363,
+        0.030807015
+      ],
+      "fair_gain_at_minus_05": 2.62183692,
+      "fair_gain_at_plus_05": 9.87704233
+    }
+  },
+  "double": {
+    "launches": 336,
+    "questions": 43649,
+    "ready": 34305,
+    "steps": 5072,
+    "live_ticks": 32340,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1675,
+          "onward": 3062,
+          "signed": -144.0
+        },
+        "hold_setting": {
+          "back": 1711,
+          "onward": 3067,
+          "signed": -177.5
+        },
+        "mean": -0.033788755,
+        "cluster_se": 0.007746419
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 755,
+          "onward": 1541,
+          "signed": 15.5
+        },
+        "hold_setting": {
+          "back": 819,
+          "onward": 1668,
+          "signed": 15.0
+        },
+        "mean": 0.006376751,
+        "cluster_se": 0.010032315
+      },
+      "strict": {
+        "move_setting": {
+          "back": 12,
+          "onward": 159,
+          "signed": 67.5
+        },
+        "hold_setting": {
+          "back": 15,
+          "onward": 149,
+          "signed": 59.5
+        },
+        "mean": 0.379104478,
+        "cluster_se": 0.022342333
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 25,
+          "onward": 290,
+          "signed": 120.0
+        },
+        "hold_setting": {
+          "back": 9,
+          "onward": 286,
+          "signed": 134.0
+        },
+        "mean": 0.416393443,
+        "cluster_se": 0.021463364
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 22175,
+        "odd": {
+          "back": 2343,
+          "onward": 4089,
+          "signed": -298.5
+        },
+        "waiting": {
+          "back": 1032,
+          "onward": 2219,
+          "signed": 77.5
+        },
+        "strict": {
+          "back": 20,
+          "onward": 225,
+          "signed": 92.5
+        },
+        "insufficient_reserve": {
+          "back": 19,
+          "onward": 537,
+          "signed": 249.5
+        },
+        "move": {
+          "back": 1145,
+          "onward": 2033,
+          "signed": -128.5
+        },
+        "intact": {
+          "back": 0,
+          "onward": 510,
+          "signed": 255.0
+        },
+        "rewritten": {
+          "back": 19,
+          "onward": 27,
+          "signed": -5.5
+        }
+      },
+      "refunded": {
+        "ticks": 10165,
+        "odd": {
+          "back": 1043,
+          "onward": 2040,
+          "signed": -23.0
+        },
+        "waiting": {
+          "back": 542,
+          "onward": 990,
+          "signed": -47.0
+        },
+        "strict": {
+          "back": 7,
+          "onward": 83,
+          "signed": 34.5
+        },
+        "insufficient_reserve": {
+          "back": 15,
+          "onward": 39,
+          "signed": 4.5
+        },
+        "move": {
+          "back": 530,
+          "onward": 1029,
+          "signed": -15.5
+        },
+        "intact": {
+          "back": 15,
+          "onward": 39,
+          "signed": 4.5
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 0,
+          "signed": 0.0
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3447,
+      "vetoes": 34,
+      "omit_faces": {
+        "false_veto": 0,
+        "missed_veto": 19
+      },
+      "omit_balances": {
+        "false_veto": 10,
+        "missed_veto": 20
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 34
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.036984991,
+        0.050597072
+      ],
+      "fair_gain_at_minus_05": 7.83018695,
+      "fair_gain_at_plus_05": 4.47723454
+    }
+  },
+  "vacancy": {
+    "launches": 336,
+    "questions": 43843,
+    "ready": 34482,
+    "steps": 5287,
+    "live_ticks": 32452,
+    "headings": {
+      "odd": {
+        "move_setting": {
+          "back": 1766,
+          "onward": 3186,
+          "signed": -173.0
+        },
+        "hold_setting": {
+          "back": 1746,
+          "onward": 3164,
+          "signed": -164.0
+        },
+        "mean": -0.034171568,
+        "cluster_se": 0.00717699
+      },
+      "waiting": {
+        "move_setting": {
+          "back": 795,
+          "onward": 1546,
+          "signed": -22.0
+        },
+        "hold_setting": {
+          "back": 744,
+          "onward": 1628,
+          "signed": 70.0
+        },
+        "mean": 0.010184596,
+        "cluster_se": 0.0107168
+      },
+      "strict": {
+        "move_setting": {
+          "back": 26,
+          "onward": 145,
+          "signed": 46.5
+        },
+        "hold_setting": {
+          "back": 27,
+          "onward": 137,
+          "signed": 41.5
+        },
+        "mean": 0.262686567,
+        "cluster_se": 0.029952548
+      },
+      "insufficient_reserve": {
+        "move_setting": {
+          "back": 21,
+          "onward": 235,
+          "signed": 96.5
+        },
+        "hold_setting": {
+          "back": 27,
+          "onward": 252,
+          "signed": 99.0
+        },
+        "mean": 0.365420561,
+        "cluster_se": 0.031845363
+      }
+    },
+    "arrivals": {
+      "paid": {
+        "ticks": 21642,
+        "odd": {
+          "back": 2399,
+          "onward": 4133,
+          "signed": -332.5
+        },
+        "waiting": {
+          "back": 990,
+          "onward": 2098,
+          "signed": 59.0
+        },
+        "strict": {
+          "back": 35,
+          "onward": 204,
+          "signed": 67.0
+        },
+        "insufficient_reserve": {
+          "back": 26,
+          "onward": 442,
+          "signed": 195.0
+        },
+        "move": {
+          "back": 1221,
+          "onward": 2077,
+          "signed": -182.5
+        },
+        "intact": {
+          "back": 0,
+          "onward": 415,
+          "signed": 207.5
+        },
+        "rewritten": {
+          "back": 26,
+          "onward": 27,
+          "signed": -12.5
+        }
+      },
+      "refunded": {
+        "ticks": 10810,
+        "odd": {
+          "back": 1113,
+          "onward": 2217,
+          "signed": -4.5
+        },
+        "waiting": {
+          "back": 549,
+          "onward": 1076,
+          "signed": -11.0
+        },
+        "strict": {
+          "back": 18,
+          "onward": 78,
+          "signed": 21.0
+        },
+        "insufficient_reserve": {
+          "back": 22,
+          "onward": 45,
+          "signed": 0.5
+        },
+        "move": {
+          "back": 545,
+          "onward": 1109,
+          "signed": 9.5
+        },
+        "intact": {
+          "back": 22,
+          "onward": 39,
+          "signed": -2.5
+        },
+        "rewritten": {
+          "back": 0,
+          "onward": 6,
+          "signed": 3.0
+        }
+      }
+    },
+    "veto": {
+      "joint_returns": 3613,
+      "vetoes": 48,
+      "omit_faces": {
+        "false_veto": 4,
+        "missed_veto": 26
+      },
+      "omit_balances": {
+        "false_veto": 5,
+        "missed_veto": 25
+      },
+      "omit_both": {
+        "false_veto": 0,
+        "missed_veto": 48
+      }
+    },
+    "setting_test": {
+      "interval": [
+        -0.044285006,
+        0.040756052
+      ],
+      "fair_gain_at_minus_05": 5.92977208,
+      "fair_gain_at_plus_05": 6.831212
+    }
+  }
+}

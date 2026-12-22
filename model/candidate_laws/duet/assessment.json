@@ -1149,6 +1149,18 @@
   "outside_collection": {
    "title": "An outside collector on a blank link",
    "why": "Can the collector distinguish a distant release from an ordinary supply of work?"
+  },
+  "heading_veto": {
+   "title": "The price of reversing direction",
+   "why": "Which return requests lose funding after a free crossing?"
+  },
+  "axial_motion": {
+   "title": "Six journeys and a stationary clock",
+   "why": "Does a trip leave a phase when local replies and prices agree?"
+  },
+  "axial_phase_bound": {
+   "title": "Extra phases with random sign",
+   "why": "Could random additional clock shifts be hidden by averaging over different waits?"
   }
  },
  "groups": [
@@ -1682,14 +1694,16 @@
       "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
       "model/candidate_laws/duet/openwave/radar/REWARD.md",
       "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
-      "model/candidate_laws/duet/openwave/radar/THRESHOLD_PROBE.md"
+      "model/candidate_laws/duet/openwave/radar/THRESHOLD_PROBE.md",
+      "model/candidate_laws/duet/openwave/velocity/HEADING.md",
+      "model/candidate_laws/duet/openwave/velocity/AXIAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
+     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop. In 336 free launches local payments and face changes explain all 82 funding refusals toward the previous holder. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
      "row_review": {
-      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop.",
+      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop. In 336 free launches local payments and face changes explain all 82 funding refusals toward the previous holder.",
       "limit": "The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
       "source": "model/candidate_laws/duet/openwave/radar/REWARD.md",
       "expected_mark": "🚧",
@@ -1783,14 +1797,16 @@
       "model/candidate_laws/duet/openwave/free_age/FREE_STOP.md",
       "model/candidate_laws/duet/openwave/free_age/STOP_SAMPLE.md",
       "model/candidate_laws/duet/openwave/free_age/FREE_GAPS.md",
-      "model/candidate_laws/duet/openwave/free_age/RETURNED.md"
+      "model/candidate_laws/duet/openwave/free_age/RETURNED.md",
+      "model/candidate_laws/duet/openwave/velocity/AXIAL.md",
+      "model/candidate_laws/duet/openwave/velocity/RESIDUAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval. The starts are selected. A portable oscillator still fits. The floor sample alone leaves a fitted question rate viable. The frequency at independently calibrated individual rest energy and the proper-time calibration remain open.",
+     "note": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval. Six guided round trips and a stationary sign give identical sharp readings at 4. The clock reaches the bound excluding random extra relative phase modulo full turns at fixed calibration. The starts are selected. A portable oscillator still fits. The floor sample alone leaves a fitted question rate viable. The frequency at independently calibrated individual rest energy and the proper-time calibration remain open.",
      "row_review": {
-      "reading": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval.",
+      "reading": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval. Six guided round trips and a stationary sign give identical sharp readings at 4. The clock reaches the bound excluding random extra relative phase modulo full turns at fixed calibration.",
       "limit": "The starts are selected. A portable oscillator still fits. The floor sample alone leaves a fitted question rate viable. The frequency at independently calibrated individual rest energy and the proper-time calibration remain open.",
       "source": "model/candidate_laws/duet/openwave/free_age/FREE_STOP.md",
       "expected_mark": "⚠️",
@@ -2578,7 +2594,10 @@
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
       "model/candidate_laws/duet/openwave/radar/KICK.md",
       "model/candidate_laws/duet/openwave/radar/FLIGHT_LEGS.md",
-      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md",
+      "model/candidate_laws/duet/openwave/velocity/HEADING.md",
+      "model/candidate_laws/duet/openwave/velocity/AXIAL.md",
+      "model/candidate_laws/duet/openwave/velocity/RESIDUAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L126"
@@ -3015,7 +3034,10 @@
       "model/candidate_laws/duet/openwave/radar/FORWARD.md",
       "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
       "model/candidate_laws/duet/openwave/radar/KICK.md",
-      "model/candidate_laws/duet/openwave/radar/BLIND_CLOCK.md"
+      "model/candidate_laws/duet/openwave/radar/BLIND_CLOCK.md",
+      "model/candidate_laws/duet/openwave/velocity/HEADING.md",
+      "model/candidate_laws/duet/openwave/velocity/AXIAL.md",
+      "model/candidate_laws/duet/openwave/velocity/RESIDUAL.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
