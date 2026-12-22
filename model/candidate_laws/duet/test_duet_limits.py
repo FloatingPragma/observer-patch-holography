@@ -647,6 +647,24 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_separation_and_recombination():
+    from .openwave.radar import pair_lock
+
+    result = pair_lock.verify()
+    assert result["words"] == 32
+    assert result["paired"]["completed"] == 3
+    assert result["separated"]["probes"]["1"] == [2, [True, False, False]]
+    assert 0 < result["pooled"]["upper"] < .25
+    p = result["pooled"]["table"]
+    assert p["whole"]["hi"] < p["half"]["lo"]
+    assert abs(p["pooled"]["rate"] - p["whole"]["rate"]) < 1e-14
+    assert result["quadratic"]["completed"] == 0
+    for case in result["branches"]:
+        for record in case["records"]:
+            assert sum(record["terminal"]) == -2
+            assert sorted(record["shares"]) == [0, 1]
+
+
 def test_radar_forward_signs():
     from .openwave.radar import forward
 

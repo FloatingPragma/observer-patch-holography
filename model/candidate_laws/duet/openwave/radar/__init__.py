@@ -11,6 +11,7 @@ def checks():
     from . import concave, erasure, neutral
     from . import attenuation, pair_phase, partition, polarity, sharp
     from . import forward, gradient_echo, reward
+    from . import pair_lock
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -52,6 +53,7 @@ def checks():
     fresh = forward.verify()["prediction"]
     echo_test = gradient_echo.verify()
     earned = reward.verify()
+    halves = pair_lock.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -87,6 +89,14 @@ def checks():
         )
 
     return {
+        "unlabelled_split": checked(
+            "PAIR_LOCK",
+            f"The joint wait probability is {halves['pooled']['table']['pooled']['rate']:.7f} against {halves['pooled']['table']['half']['rate']:.7f} for a fixed half split. Under common increasing costs the exact minimum forces whole routes. The conditional sample bounds the half fraction above by {halves['pooled']['upper']:.3f}.",
+        ),
+        "fractional_pair": checked(
+            "PAIR_LOCK",
+            f"Two gate readings select the correct recombination in {halves['words']} settings. A common price can allow adjacent halves while binding them to the same contact. With distinct half prices the control clears all {halves['separated']['completed']} contacts after separating the halves.",
+        ),
         "fresh_direction": checked(
             "FORWARD",
             f"Pooling fresh paths, the two signs’ next-ready probabilities differ by {fresh['ready_gap']:.9f}. Third move and hold probabilities shift equally by {fresh['move_gap']:.4g} per opening.",
