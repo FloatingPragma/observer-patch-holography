@@ -14,6 +14,10 @@ supplied detector. The final law remains open.
 
 [Plan](UNIFORM_PLAN.md) · [Certificate](uniform.json) · [Reused streams](uniform_replay.json) · [Primary study](README.md)
 
+[Allowing the first two exposures to vary](#releasing-the-first-two-exposures-under-a-staged-requirement)
+reduces the survey to **35,389,440 launches** when the first two stops
+must identify the first ten prices on their own.
+
 ## 2a · The optimization problem
 
 **Theorem, conditional on the apparatus and arithmetic specified here.**
@@ -262,6 +266,49 @@ tables conditional on retention. It does not assert 99% simultaneous
 success across all possible experiments, nor independent prospective
 validation after design exploration. The graph and rate rule remain
 supplied. No physical ranges, active-law change or OpenWave result follows.
+
+## Releasing the first two exposures under a staged requirement
+
+This extension was selected after the fixed-prefix search. Keep the
+same cost grid and count rule, allow all six positive exposures to vary,
+and require that a surviving target's first ten prices are uniquely
+identified by stops 1 and 2 alone. This is a stronger requirement than
+recovering them after all six stops. The [staged verifier](staged.py)
+and [receipt](staged.json) give the unique optimum for this class.
+
+| Stop | 1 | 2 | 4 | 6 | 9 | 11 |
+|---|---:|---:|---:|---:|---:|---:|
+| Units | 1 | 7 | 1 | 8 | 13 | 6 |
+| Launches | 65,536 | 458,752 | 65,536 | 524,288 | 851,968 | 393,216 |
+
+One unit at stop 1 is sufficient by the original argument. At stop 2
+the minimum cut difference over all 81 comparisons at seven units
+is 41 counts. The remaining four stops use exactly the same uniform
+certificate.
+
+For necessity take the two native choices coded (4698,57955) and
+(2511,58684). Among homes 0 through 9 they differ only at home 7.
+All stop 1 readings coincide. At stop 2 only listener 4 sees the
+difference. With six units its two count ranges are 66,101–68,053
+and 64,229–66,159. The certified ratio $S_N/(2\alpha)>1.70$ for that
+channel rules out all six or fewer units. Extra questions at stop 1
+cannot help. The seven suffix obstructions have equal first ten
+prices on each pair, so they apply at any early exposures. Combining
+these bounds proves the two cost minima and uniqueness.
+
+The replay uses 35,389,440 launches and 245,760,000 exchanges over the
+three openings, for a launch reduction factor of 32.94 against the
+historical schedule. It recovers all 60 prices and reproduces the sealed
+predictions. Run `python -B -m research.duet_face_inverse.staged`
+for the early certificate, appending the original run directory for
+the descriptive replay.
+
+If later readings may resolve an ambiguous prefix, the two early
+stops require at least one unit each by convention. The suffix lower
+bound therefore gives at least 30 units per listener and 238
+stop-weighted units. The corresponding upper bounds are 36 and 250.
+Closing these gaps requires handling competitors that differ before
+home 10.
 
 ## Reproduction
 

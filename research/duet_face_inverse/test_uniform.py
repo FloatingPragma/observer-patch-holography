@@ -114,3 +114,17 @@ def test_short_scan():
             stats,_,pairs,_ = uniform.run_scan(Path(os.environ["DUET_SCAN"]),targets,
                                                 uniform.OPTIMUM[2:],uniform.OPTIMUM[2:],2)
             assert stats[:2] == [2,5] and set(pairs) == direct
+
+
+def test_staged():
+    from .staged import early_certificate
+    row = receipt("staged")
+    replay = row.pop("replay")
+    assert json.loads(json.dumps(early_certificate())) == row
+    assert row["minimum_cut_difference"] == 41
+    assert row["launches"] == replay["launches"] == 35389440
+    assert row["exchanges"] == replay["exchanges"] == 245760000
+    assert len(replay["runs"]) == 3
+    for run in replay["runs"]:
+        assert run["matches_original"] and run["true_flags"] == []
+        assert run["survivor_count"] == 1 and not run["unresolved"]
