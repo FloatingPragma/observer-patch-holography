@@ -15,15 +15,18 @@ from .clock import HERE
 
 LAWS = HERE.parent
 SUPPORT = Path(consensus.__file__).resolve().parents[1]
+ARCHIVE = Path(observer.__file__).resolve().parents[1]
 
 
 def source_root(law):
-    """Keep the original receipt keys when opening the Rise comparison."""
+    """Resolve each collection on disk while keeping its original receipt keys."""
+    if law in ('unison', 'arc'):
+        return ARCHIVE
     return SUPPORT if law == 'rise' else LAWS
 
 
 def archives():
-    base = LAWS/'unison'
+    base = source_root('unison')/'unison'
     for key in ('0', '1', '2', '3', 'repeat', 'prospective'):
         yield 'unison', base/'records'/key
     for key in ('1801', '1802', '1803', '1804', '2804', '3804', 'series'):

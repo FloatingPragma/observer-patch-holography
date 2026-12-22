@@ -22,6 +22,15 @@ def test_archived_packages_replay_without_entering_discovery():
     assert laws.load().__name__ == "model.executable_model.spindle"
 
 
+def test_duet_relative_and_original_imports_share_opportunities():
+    from model.archived_laws.duet import candidate as archived
+    from model.archived_laws.duet.candidate import Opportunity
+    from model.candidate_laws.duet import candidate as original
+
+    assert archived is original
+    assert Opportunity("load", 22, 1) == original.Opportunity("load", 22, 1)
+
+
 def test_interval_echo_replay(capsys):
     assert interval_echo.run([]) == 0
     report = json.loads(capsys.readouterr().out)

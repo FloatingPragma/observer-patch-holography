@@ -20,10 +20,10 @@ def test_every_seal():
 
 
 def test_four_points():
-    for row in saved('centred_order').values():
+    for key, row in saved('centred_order').items():
         cert = row['obstruction']
         path = next(p for p in row['files'] if p.endswith('/home.json'))
-        base = order.SUPPORT if path.startswith('unison_rise/') else order.LAWS
+        base = order.source_root(key.split('/')[0])
         log = json.loads((base/path).read_bytes())
         nodes = cert['cycle']
         assert len(set(nodes)) == 4
@@ -46,7 +46,7 @@ def test_four_points():
 
 
 def test_exact_order_and_missing_records():
-    path = order.LAWS/'unison'/'records'/'0'
+    path = order.source_root('unison')/'unison'/'records'/'0'
     log, data, book = order.open_history('unison',path)
     packets = list(order.observer.packets(log,data,book))
     graph = order.packet_graph(list(reversed(packets)))
