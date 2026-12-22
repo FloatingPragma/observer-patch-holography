@@ -1033,6 +1033,30 @@
   "late_opposition": {
    "title": "After both phase tags are hidden",
    "why": "Can neutral payments or local clocks recover a joint comparison once the two signs have cancelled?"
+  },
+  "floor_pair": {
+   "title": "The whole reserve at two remote homes",
+   "why": "Can the disappearance of two signs account for two transferable units without drawing down prior field work?"
+  },
+  "emission_angles": {
+   "title": "Directions of the first two neutral payments",
+   "why": "Do the first funded offers after a meeting point in opposite directions?"
+  },
+  "passive_decision": {
+   "title": "A bound for the entire passive future",
+   "why": "Can any passive comparison after cancellation recover more than two local clocks?"
+  },
+  "payment_timing": {
+   "title": "Timing a full unit of work",
+   "why": "Can a change in the pairing alter the first payment probability and the mean ready count with fixed marginal polarizations?"
+  },
+  "payment_moments": {
+   "title": "Fifteen moments in the timing of a payment",
+   "why": "How much of a controlled two-hand preparation can a single face reader infer with the terminal tags and setting hidden?"
+  },
+  "free_inputs": {
+   "title": "Polarization from unscheduled motion",
+   "why": "Can free terminal outcomes predict both single and paired readings on later releases?"
   }
  },
  "groups": [
@@ -1099,7 +1123,8 @@
       "model/candidate_laws/duet/openwave/radar/WIDTH.md",
       "model/candidate_laws/duet/openwave/radar/VOLUME.md",
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
-      "model/candidate_laws/duet/openwave/radar/KICK.md"
+      "model/candidate_laws/duet/openwave/radar/KICK.md",
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md"
      ],
      "note": "With three neighbours at most, 30 reports at 5 force the map and recover the pulse bearings in its angular convention. Two bearings give a radius and a retained direction. Treating the port axes as geodesic launch directions would require a split radius of at least .9822, above the assigned .9342. The centre and independent ranges remain open. With the three-turn calibration, a four-home mark and a shared sender align all twenty homes across independently renamed free releases."
     },
@@ -1310,7 +1335,9 @@
       "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
       "model/candidate_laws/duet/openwave/radar/CONJUGATES.md",
-      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md"
      ],
      "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open. Separate readings at sixty contact ends recover the three local settings."
     },
@@ -1378,9 +1405,13 @@
       "model/candidate_laws/duet/openwave/radar/CONJUGATES.md",
       "model/candidate_laws/duet/openwave/radar/JOINT_SIGN.md",
       "model/candidate_laws/duet/openwave/radar/KICK.md",
-      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md",
+      "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md"
      ],
-     "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open. With settings hidden, two terminal records distinguish opposite turn responses from a common one on fresh moving pairs."
+     "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open. With settings hidden, two terminal records distinguish opposite turn responses from a common one on fresh moving pairs. With controlled holds, the timing of a neutral payment recovers all fifteen polarization moments at exact probability resolution. The unrestricted correlation fit to free samples overfits."
     }
    ]
   },
@@ -1539,7 +1570,8 @@
       "model/candidate_laws/duet/openwave/radar/PARTITION.md",
       "model/candidate_laws/duet/openwave/radar/FORWARD.md",
       "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
-      "model/candidate_laws/duet/openwave/radar/REWARD.md"
+      "model/candidate_laws/duet/openwave/radar/REWARD.md",
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
@@ -1696,7 +1728,10 @@
       "model/candidate_laws/duet/openwave/radar/CONJUGATES.md",
       "model/candidate_laws/duet/openwave/radar/JOINT_SIGN.md",
       "model/candidate_laws/duet/openwave/radar/KICK.md",
-      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1791,7 +1826,10 @@
       "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
       "model/candidate_laws/duet/openwave/radar/DIRECTIONS.md",
-      "model/candidate_laws/duet/openwave/radar/VECTOR.md"
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md",
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md",
+      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1941,16 +1979,22 @@
       "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md",
       "model/candidate_laws/duet/openwave/radar/CONJUGATES.md",
       "model/candidate_laws/duet/openwave/radar/JOINT_SIGN.md",
-      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md",
+      "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
+      "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them.",
+      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite.",
       "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
+      "source": "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2411,7 +2455,8 @@
       "model/candidate_laws/duet/openwave/EQUAL_RANGE.md",
       "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
       "model/candidate_laws/duet/openwave/radar/FRONT.md",
-      "model/candidate_laws/duet/openwave/radar/OFFSET.md"
+      "model/candidate_laws/duet/openwave/radar/OFFSET.md",
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
@@ -2701,7 +2746,11 @@
       "model/candidate_laws/duet/openwave/radar/CONE.md",
       "model/candidate_laws/duet/openwave/radar/PORT.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
-      "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
+      "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md",
+      "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
+      "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"

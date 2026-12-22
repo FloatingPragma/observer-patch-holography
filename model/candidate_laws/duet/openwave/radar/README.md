@@ -1,5 +1,14 @@
 # What can a sender learn from a return?
 
+**[What reaches a neutral observer after two signs meet?](PAYMENT_READER.md)**
+On the [two-unit release](FLOOR_PAIR.md), observer 1 can
+[time the first full payment](TIMED_PAIR.md). With controlled holds,
+the payment statistics recover fifteen polarization moments even with
+both terminal tags and the setting hidden. [Free samples](FREE_INPUTS.md)
+show the danger of overfitting. [Two clocks](SIGNAL_BOUND.md) approach
+the best possible passive decision on a single release. The first
+[two funded directions](EMISSION.md) need not be opposite.
+
 **[Two detectors identify opposite responses](CONJUGATES.md).**
 On 192 fresh releases the terminal pair distinguishes opposite
 turn responses from a common response even with all settings
