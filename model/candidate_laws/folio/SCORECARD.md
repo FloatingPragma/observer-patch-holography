@@ -2,9 +2,21 @@
 
 [Specification](SPEC.md) · [Measured records](measurements.json) · [Reader](readings.py) · [Geometry and open premises](GEOMETRY.md)
 
-The [first OpenWave comparisons](openwave/README.md) use additional
-20-home preparations. They give one local Partial for following a
-moving surplus to absorption. Nine other readings remain open.
+The [OpenWave comparisons](openwave/README.md) give one local Partial
+for following a moving surplus to absorption. Ten other readings
+remain open. The comparisons use additional 20-home and 80-home
+preparations of the same service.
+
+* **What survives a transfer?** The [second detector](openwave/MEMORY.md)
+  finds 6,594 repeated names in 79,092 pairs against 6,591 expected
+  from fresh draws. Swapping two round trips in 90 histories preserves
+  all later readings. The journal retains the order.
+* **What can be predicted from the payments?** A [mean relation](openwave/BALANCES.md)
+  connects the final differences between neighbouring payment counts
+  to activity and sender balances. An initial 3.17-standard-error
+  discrepancy falls within one standard error on 512 fresh launches.
+  [Two independent clock readings](openwave/LOSS.md) estimate a
+  comparison cost. Its identification with physical work remains open.
 
 The geometry comparisons below cover the four prepared level 1 spheres
 of Folio Coincidence. They assign no OpenWave grades. The final law
