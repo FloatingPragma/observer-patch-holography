@@ -20,6 +20,7 @@ SERVICE = "327868e4e75a3be802fe01c2fd727ec5ba7f703b9778c0ff8e84d52f8325c782"
 HANDS = {"spindle": (law.Spindle, 638), "loom": (loom.Loom, 637)}
 ARMS = ("native", "sign", "pair")
 CHALLENGE = tuple((2, 241002 + 1000 * k) for k in range(12))
+BOUNDARY = tuple((2, 281002 + 1000 * k) for k in range(12))
 SOURCES = ("field", "meter")
 
 
@@ -126,13 +127,16 @@ def trial(root, collider, level, seed, hand, arm):
     return name, dict(files=files, receipts=receipts)
 
 
-def run(root, collider, workers, challenge=False):
+def run(root, collider, workers, challenge=False, boundary=False):
+    if challenge and boundary:
+        raise ValueError("Choose one experiment")
+    bookings = CHALLENGE if challenge else BOUNDARY if boundary else BOOKINGS
     check_kernel(collider)
     root.mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=workers) as pool:
         jobs = [
             pool.submit(trial, root, collider, level, seed, hand, arm)
-            for level, seed in (CHALLENGE if challenge else BOOKINGS)
+            for level, seed in bookings
             for arm in (SOURCES if challenge else ARMS)
             for hand in HANDS
         ]
@@ -149,5 +153,6 @@ if __name__ == "__main__":
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--challenge", action="store_true")
+    parser.add_argument("--boundary", action="store_true")
     args = parser.parse_args()
-    run(args.root, args.collider, args.workers, args.challenge)
+    run(args.root, args.collider, args.workers, args.challenge, args.boundary)
