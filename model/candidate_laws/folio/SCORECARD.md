@@ -2,7 +2,13 @@
 
 [Specification](SPEC.md) · [Measured records](measurements.json) · [Reader](readings.py) · [Geometry and open premises](GEOMETRY.md)
 
-This scorecard covers the four prepared level 1 spheres of Folio Coincidence. It assigns no OpenWave grades. The final law remains open.
+The [first OpenWave comparisons](openwave/README.md) use additional
+20-home preparations. They give one local Partial for following a
+moving surplus to absorption. Nine other readings remain open.
+
+The geometry comparisons below cover the four prepared level 1 spheres
+of Folio Coincidence. They assign no OpenWave grades. The final law
+remains open.
 
 |Question|Evidence|Limit|
 |---|---|---|

@@ -1,0 +1,58 @@
+# Folio · First OpenWave comparisons
+
+**A surplus moves freely and remains identifiable until it reaches a
+deficit.** On first contact, three preparations leave zero, one and
+two units at the same receiver. Before contact the three preparations
+give the same path and clock words. The measurable memory of slowing
+stays at the accounts the surplus visited.
+
+[Release and clocks](RELEASE.md) · [Motion and selection](MOTION.md) ·
+[Rule](../SPEC.md) · [Geometry tests](../SCORECARD.md) ·
+[OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion)
+
+## Local assessment
+
+These results use additional preparations of the same Folio service
+on 20 homes. They do not borrow the 80-home clock calibration.
+The marks below are local assessments of these readings only.
+The other rows have yet to be examined on this comparison.
+
+| Row | Standing | What the observer can establish and what remains |
+|---|---|---|
+| 01 · Charge | Open | Units are whole by the account rule. The experiment lacks an independent electric probe of the separated signs. |
+| 03 · Matter clock | Open | First attempts distinguish a local visit count from a portable age. A recurring phase tied to rest energy remains unmeasured. |
+| 04 · Stability | **Partial** | Both recipients reconstruct the same moving unit. It survives 12 transfers with probability .98779 on this opening. The debit fixes the size. A moving activation of stationary memories also fits. |
+| 08 · Annihilation | Open | Joint cancellation is resolved against merger and passage. Absorption by a stationary deficit explains all three. An independently identified conjugate and outgoing energy in radiation remain open. |
+| 20 · Coulomb limit | Open | Changing the target sign gives no change in precontact motion on these paired launches. There is no independently calibrated electric separation or work. |
+| 21 · Lorentz covariance | Open | Three clocks estimate the same mean number of transfers. Their relation to moving frames and an invariant speed remains open. |
+| 26 · Newton limit | Open | Conditioning on the exit side produces an apparent drift even with equal offers. No independently weighed source predicts an inverse-square acceleration here. |
+| 27 · Local metric | Open | Matched transfers order the visits. The elapsed time of a probe between holders and its bent bearing have no independent calibration here. |
+| 29 · Electromagnetic waves | Open | The single pair leaves no later funded signal. Record delivery still occurs. A transverse propagation test needs independent source and field readings. |
+| 30 · Matter waves | Open | The tab signal has a real decay factor on the payment count. A massive phase relation on calibrated clocks and wavelengths remains open. |
+
+This gives one local Partial among ten comparisons. The amount in
+each transfer is declared. No external award or submission follows.
+Duet's [mobile-sign test](../../duet/openwave/row_04/MOBILE.md) has a
+stronger persistence comparison, including a separately detectable
+label. The comparison to make next on Folio is whether a *second*
+local detector follows the same moving surplus across new holders
+once local payment history is controlled.
+
+## Reproduce
+
+From the repository root, use the model environment.
+
+```sh
+python -m model.candidate_laws.folio.openwave.release
+python -m model.candidate_laws.folio.openwave.control
+python -m pytest -q model/candidate_laws/folio/openwave
+```
+
+The first command regenerates all opposite and like trials, checks both
+deliveries, and compares all results to [the stored record](release.json).
+The second adds the [empty-target comparisons](control.json) and
+reconstructs the three full deliveries of the [example](contact.json.gz).
+The first local detector counts a delayed first answer even in a
+counterfactual record that the native replay validator would reject.
+The tests include a deliberately delayed first visit and a change in
+service priority.
