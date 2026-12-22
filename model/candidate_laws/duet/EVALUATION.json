@@ -2020,6 +2020,34 @@
    "status": "pass",
    "detail": "For single loads, stable faces and any finite reserve, the stationary 65,536-mark correlation test at 1/16 radians has magnitude below 0.06355 when intervening reports are hidden. A supplied oscillator exceeds 0.499.",
    "source": "model/candidate_laws/duet/openwave/remote_time/LINE.md"
+  },
+  "free_stop_clock": {
+   "title": "A sharp launch with a free stop",
+   "why": "Can the receiver distinguish what advances the phase with no scheduled delay?",
+   "status": "pass",
+   "detail": "After a sharp 0→4 launch, nine count pairs at 4 and either detector at 7 recover 0.0625 radians per approval and zero per wait. All 32 withheld probabilities agree, as do 320 short histories on the full instrument.",
+   "source": "model/candidate_laws/duet/openwave/free_age/FREE_STOP.md"
+  },
+  "free_stop_score": {
+   "title": "Phase and competing exits",
+   "why": "Can a recalibrated rate per question explain the same terminal tag counts?",
+   "status": "pass",
+   "detail": "On the simulated reports conditional on launch, counting approvals beats the best constant question rate by 32.49 log units, or 10.83 allowing a rate per price. The floor alone is inconclusive.",
+   "source": "model/candidate_laws/duet/openwave/free_age/STOP_SAMPLE.md"
+  },
+  "free_stationary_gaps": {
+   "title": "Three stationary phase gaps",
+   "why": "Can one set of age bins predict other readings with all waits hidden?",
+   "status": "pass",
+   "detail": "With initial coherence supplied, three inferred frequencies predict 90 withheld tag probabilities within 2e-11 in the numerical check.",
+   "source": "model/candidate_laws/duet/openwave/free_age/FREE_GAPS.md"
+  },
+  "restored_refund": {
+   "title": "A restored writing and the next attempt",
+   "why": "Can a second expenditure identify a previous visit after both balances return?",
+   "status": "pass",
+   "detail": "The same restored writing and sign allow refund probabilities 0.953376 and 0.949969 on the next request. The single at 7 retains the difference.",
+   "source": "model/candidate_laws/duet/openwave/free_age/RETURNED.md"
   }
  },
  "requirements": [
@@ -2650,16 +2678,20 @@
       "model/candidate_laws/duet/openwave/count_phase/INVERSE.md",
       "model/candidate_laws/duet/openwave/remote_time/README.md",
       "model/candidate_laws/duet/openwave/remote_time/LINE.md",
-      "model/candidate_laws/duet/openwave/remote_time/PROOF.md"
+      "model/candidate_laws/duet/openwave/remote_time/PROOF.md",
+      "model/candidate_laws/duet/openwave/free_age/FREE_STOP.md",
+      "model/candidate_laws/duet/openwave/free_age/STOP_SAMPLE.md",
+      "model/candidate_laws/duet/openwave/free_age/FREE_GAPS.md",
+      "model/candidate_laws/duet/openwave/free_age/RETURNED.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
      ],
-     "note": "An oblique launch starts a beat. Two visits and the cancellation probabilities recover .0625 radians per ready answer and zero per wait. Independent payment directions calibrate a one-unit transition. In 2,048 guided stops, counts at 4 and a binary reading at 1 give .0615 radians per approval on the principal branch. The phase divided by the separately measured log price is .992. A portable oscillator still fits. On a settled sphere of singles, stationary correlations with intermediate reports hidden lose contrast for any finite reserve. A rigid frequency at independently calibrated inertial rest energy on a moving probe remains open.",
+     "note": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval. The starts are selected. A portable oscillator still fits. The floor sample alone leaves a fitted question rate viable. The frequency at independently calibrated individual rest energy and the proper-time calibration remain open.",
      "row_review": {
-      "reading": "An oblique launch starts a beat. Two visits and the cancellation probabilities recover .0625 radians per ready answer and zero per wait. Independent payment directions calibrate a one-unit transition. In 2,048 guided stops, counts at 4 and a binary reading at 1 give .0615 radians per approval on the principal branch. The phase divided by the separately measured log price is .992.",
-      "limit": "A portable oscillator still fits. On a settled sphere of singles, stationary correlations with intermediate reports hidden lose contrast for any finite reserve. A rigid frequency at independently calibrated inertial rest energy on a moving probe remains open.",
-      "source": "model/candidate_laws/duet/openwave/count_phase/README.md",
+      "reading": "A sharp sign moving 0→4 starts a beat. With ordinary offers after this launch, nine count pairs at 4 and either a tag or the next reply at 7 recover .0625 radians per approval and zero per wait at probability resolution. These readings predict a tenth count pair. A separate price reading gives the same step for a one-unit transition. On 131,072 simulated launches the approval rule gains 32.49 log units over the best common question rate. Guided stops give .0615 radians per approval.",
+      "limit": "The starts are selected. A portable oscillator still fits. The floor sample alone leaves a fitted question rate viable. The frequency at independently calibrated individual rest energy and the proper-time calibration remain open.",
+      "source": "model/candidate_laws/duet/openwave/free_age/FREE_STOP.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
