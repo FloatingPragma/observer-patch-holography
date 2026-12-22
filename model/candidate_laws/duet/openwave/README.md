@@ -1,5 +1,12 @@
 # Duet particle and field tests
 
+**Does motion add a phase to the clock?** At fixed prices and paired
+answers [six guided journeys](velocity/AXIAL.md) give the same
+sharp-clock reading as staying at home. A [two-setting comparison](velocity/RESIDUAL.md)
+also detects extra relative shifts of random sign. With an upper
+reference it reads a signed link phase. In [336 free releases](velocity/HEADING.md)
+changing balances and face repairs predict which returns are affordable.
+
 **Can a single rule predict all sixteen senders' clocks?** At
 [probability resolution](remote_time/README.md), five listeners
 locate a stationary lower hand. The order of neutral payments and

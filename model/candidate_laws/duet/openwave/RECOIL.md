@@ -1,5 +1,8 @@
 # Does an incoming phase bias the next direction?
 
+For the later movements, see [all free return opportunities](velocity/HEADING.md)
+and the [guided stationary comparison](velocity/AXIAL.md).
+
 **Observer 6 can distinguish the two incoming phases by how often it
 ticks. On its first tick after arrival the probability of sending the
 sign back to 0 is .07456239 for either phase.** Each onward neighbour

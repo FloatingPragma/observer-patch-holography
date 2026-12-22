@@ -57,6 +57,7 @@ from .openwave import (
     settled,
     calorimeter,
     free_age,
+    velocity,
     second_visit,
     face_clocks,
     face_signal,
@@ -1826,7 +1827,7 @@ def evaluate():
     }
     for suite in (
         free_signal, energy_clock, frames, radar, travelling, remote_time,
-        free_age, face_signal,
+        free_age, face_signal, velocity,
     ):
         added = suite.checks()
         if checks.keys() & added.keys():
