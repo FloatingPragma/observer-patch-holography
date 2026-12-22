@@ -2,6 +2,8 @@
 
 **The two clocks predicted all 360 later address counts within the stated uncertainty.** A rule that uses only the sending rate at each contact missed 108. When two deposits have the same total at different separations, the [lowest beat](gap/README.md) resolves their separation. The contact network explains that difference.
 
+On a [sphere with no opening spare](release/README.md), a fixed detector at home 5 measures the amount the repairs release and predicts what another recipient can spend.
+
 [Plan](PLAN.md) · [Rule and execution](run.py) · [Reading](reader.py) · [Checks](check.py) · [Published counts](contacts.gz)
 
 Duet Joint changes the reflection of [Duet Cycle](../duet_cycle/README.md). It keeps the five slots, reserve balance and [Duet Rate](../duet_rate/README.md) questions. It is an experiment on a level 0 sphere. The final law remains open. The observations of [guided journeys on ordinary Duet](../../openwave/velocity/AXIAL.md) belong to that law. Here both participants' approvals enter a new transmission rule.

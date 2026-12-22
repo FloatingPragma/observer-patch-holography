@@ -30,8 +30,8 @@ def limits(k, n):
     )
 
 
-def invert(books, stops, leak):
-    if not 0 <= leak < 1:
+def invert(books, stops, leak, *, absolute=0):
+    if not 0 <= leak < 1 or not 0 <= absolute < 1:
         raise ValueError("Invalid bound")
     intervals = [(0, pi / 2)]
     for n, (plus, minus) in zip(stops, np.asarray(books).sum(axis=0), strict=True):
@@ -40,8 +40,8 @@ def invert(books, stops, leak):
             if minus:
                 raise ValueError("Invalid launch")
             continue
-        a = asin(sqrt(max(0, (low - leak) / (1 - leak))))
-        b = asin(sqrt(min(1, high / (1 - leak))))
+        a = asin(sqrt(max(0, (low - absolute - leak) / (1 - leak))))
+        b = asin(sqrt(min(1, (high + absolute) / (1 - leak))))
         keep = []
         for start, end in intervals:
             for j in range(int(n * start / pi), int(n * end / pi) + 1):
