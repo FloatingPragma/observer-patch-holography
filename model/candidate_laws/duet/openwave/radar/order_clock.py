@@ -31,8 +31,12 @@ def increment(q, ready):
 def generate(index):
     arm, copy = divmod(index, COPIES)
     mode = ("long", "half")[arm]
-    sim = setup.opening(1, 4)
     rng = np.random.default_rng([SEED, arm, copy])
+    return release(setup.MATCH[mode], rng, lambda: 1, True)
+
+
+def release(word, rng, choose, follow):
+    sim = setup.opening(1, 4)
     rows = []
 
     def ask(op):
@@ -61,15 +65,15 @@ def generate(index):
                 assert r["outcome"] == outcome
                 return
 
-    for letter in setup.MATCH[mode]:
+    for letter in word:
         approved(event(sim, (0, 1 if letter == "A" else 4), 1), "odd")
     ask(law.Opportunity("face", 0, 2))
     approved(event(sim, (1, 2), 0, "reserve"), "transferred")
     approved(event(sim, (0, 4), 0), "odd")
     approved(event(sim, (2, 3), 1), "odd")
-    approved(event(sim, (3, 4), 1), "strict")
+    approved(event(sim, (3, 4), choose()), "strict")
     total = 0.0
-    while abs(total) < math.log(BOUND):
+    while follow and abs(total) < math.log(BOUND):
         op = law.proposal(rng, sim)
         actors = list(sim.actors(op))
         prices = sim.reserve2[3] / 2
@@ -130,20 +134,21 @@ def local_clock(stream, frame):
 
 
 def read(rows, arm):
+    return read_word(rows, setup.MATCH[("long", "half")[arm]], 1, True)
+
+
+def read_word(rows, word, setting, follow):
     # Check the preparation and each local register update independently
     # of the clock. No probability field is present in the archive.
     sim = setup.opening(1, 4)
-    plan = [
-        event(sim, (0, 1 if a == "A" else 4), 1)
-        for a in setup.MATCH[("long", "half")[arm]]
-    ]
+    plan = [event(sim, (0, 1 if a == "A" else 4), 1) for a in word]
     plan.extend(
         [
             law.Opportunity("face", 0, 2),
             event(sim, (1, 2), 0, "reserve"),
             event(sim, (0, 4), 0),
             event(sim, (2, 3), 1),
-            event(sim, (3, 4), 1),
+            event(sim, (3, 4), setting),
         ]
     )
     step = 0
@@ -170,6 +175,9 @@ def read(rows, arm):
             assert start is None and np.all(sim.load == 1) and sim.reserve2[3] == 7
             start = z + 1
     assert step == len(plan) and start
+    if not follow:
+        assert start == len(rows)
+        return None
     return local_clock(rows[start:], sim)
 
 

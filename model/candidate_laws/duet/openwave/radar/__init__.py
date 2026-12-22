@@ -19,7 +19,7 @@ def checks():
     from . import emission, floor_pair, signal_bound, timed_pair, timing_bound
     from . import free_inputs, payment_rank, payment_reader
     from . import matched_order, order_clock
-    from . import unused_ticks
+    from . import two_bits, unused_ticks
     from . import outside_order, flight_legs, settled_words, far_face, far_ports, far_order
 
     if not __debug__:
@@ -88,6 +88,7 @@ def checks():
     matched = matched_order.verify()
     stopped = order_clock.verify()
     withheld = unused_ticks.verify()
+    bits = two_bits.verify()
     held = withheld["scores"][3]
     outsider = outside_order.verify()["tests"]["5"]
     legs = flight_legs.verify()
@@ -132,6 +133,10 @@ def checks():
         )
 
     return {
+        "two_bits": checked(
+            "TWO_BITS",
+            f"With equal contact counts, home 3 reads a bit chosen after transport correctly {bits['hits']} times in {bits['trials']} trials. The one-bit bound is 75%. With free shared randomness three symbols reproduce the raw probabilities and one bit suffices for all later passive reports.",
+        ),
         "unused_ticks": checked(
             "UNUSED_TICKS",
             f"Across {withheld['selected']} returns the held-out setting gives {held['local']} sender ticks and {held['relay']} relay ticks. Mean excess after local price calibration is exactly zero under the free lottery. The measured relative exposure interval is {held['gain95']} at 95%.",

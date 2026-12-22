@@ -1093,6 +1093,10 @@
   "unused_ticks": {
    "title": "Timing a return on withheld contacts",
    "why": "After accounting for each relay wait, does a sender retain positive mean travel time on independently chosen clocks?"
+  },
+  "two_bits": {
+   "title": "A fresh question at the meeting",
+   "why": "How much information crosses the interval between a controlled preparation and an independent choice of measurement?"
   }
  },
  "groups": [
@@ -1459,7 +1463,8 @@
       "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md",
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
       "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
-      "model/candidate_laws/duet/openwave/radar/OUTSIDE_ORDER.md"
+      "model/candidate_laws/duet/openwave/radar/OUTSIDE_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open. With settings hidden, two terminal records distinguish opposite turn responses from a common one on fresh moving pairs. With controlled holds, the timing of a neutral payment recovers all fifteen polarization moments at exact probability resolution. The unrestricted correlation fit to free samples overfits."
     }
@@ -1710,7 +1715,8 @@
       "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
       "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md",
       "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1888,7 +1894,8 @@
       "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md",
       "model/candidate_laws/duet/openwave/radar/OUTSIDE_ORDER.md",
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
-      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md"
+      "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1929,7 +1936,8 @@
       "model/candidate_laws/duet/openwave/radar/REGISTRATION.md",
       "model/candidate_laws/duet/openwave/radar/INCIDENCES.md",
       "model/candidate_laws/duet/openwave/radar/TETRAHEDRON.md",
-      "model/candidate_laws/duet/openwave/radar/VECTOR.md"
+      "model/candidate_laws/duet/openwave/radar/VECTOR.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
@@ -2053,16 +2061,17 @@
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
       "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
       "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md",
-      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite. Only its own neutral payments are needed for 12 to infer the surviving sector at 3 on a sufficiently long record. In 26 short releases the listener at 8 tied at two hits per order. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite. Only its own neutral payments are needed for 12 to infer the surviving sector at 3 on a sufficiently long record. In 26 short releases the listener at 8 tied at two hits per order. With equal contact counts, 3 reads a bit chosen after the two moves correctly in 417 of 512 trials. One classical bit with shared randomness suffices for the later passive reports. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite. Only its own neutral payments are needed for 12 to infer the surviving sector at 3 on a sufficiently long record. In 26 short releases the listener at 8 tied at two hits per order.",
+      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. With all turn settings and signed labels hidden, joint detector answers distinguish opposite turn responses from a common one on 192 fresh pairs. This leaves the outgoing radiation test open. In a separate controlled comparison two later clocks distinguish the balanced responses with both phase tags hidden. A comparison of neutral payouts also distinguishes them. Starting at 0 and 2, over 4.21% of releases reach a meeting with no spare reserve and make two units transferable. A separate timing test recovers the paired polarization moments at probability resolution. The first funded receiver directions are not always opposite. Only its own neutral payments are needed for 12 to infer the surviving sector at 3 on a sufficiently long record. In 26 short releases the listener at 8 tied at two hits per order. With equal contact counts, 3 reads a bit chosen after the two moves correctly in 417 of 512 trials. One classical bit with shared randomness suffices for the later passive reports.",
       "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/TWO_BITS.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2831,7 +2840,8 @@
       "model/candidate_laws/duet/openwave/radar/FAR_FACE.md",
       "model/candidate_laws/duet/openwave/radar/FAR_PORTS.md",
       "model/candidate_laws/duet/openwave/radar/FAR_ORDER.md",
-      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md"
+      "model/candidate_laws/duet/openwave/radar/UNUSED_TICKS.md",
+      "model/candidate_laws/duet/openwave/radar/TWO_BITS.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
