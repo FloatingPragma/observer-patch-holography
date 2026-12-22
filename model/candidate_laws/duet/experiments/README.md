@@ -1,12 +1,18 @@
 # Duet experiments
 
+Watch, Joint and Gradient inherit Duet’s Born probabilities and hand
+updates. Watch and Joint also supply a coherent packet and square its
+amplitudes to predict detections. Their readings are conditional on these
+choices. See the [common requirements](../../REQUIREMENTS.md#quantum-measurement-and-memory)
+and the [test of a retained origin record](duet_joint/front/README.md#which-home-sent-the-packet).
+
 These comparisons vary one or more parts of [Duet](../README.md). Each
 variant has its own controls. The [scorecard](../SCORECARD.md) tracks
 the original rule.
 
 ## Paying for a signal
 
-Five variations test what happens when a receiver can spend a
+These variations test what happens when a receiver can spend a
 signal's payment. In [Duet Paid](duet_paid/README.md)
 clocks and signals slow by different factors. In
 [Duet Rate](duet_rate/README.md) earlier clock answers
@@ -18,8 +24,22 @@ a change of sign sets a local price that predicts a second signal.
 [Duet Cycle](duet_cycle/README.md) lets the payment set the resting
 beat. Home 0 measures a deposit by its returns and predicts the
 answers of home 13. Two cancellation trails separate work available
-for a signal from work that remains on the contacts. The final law
-remains open.
+for a signal from work that remains on the contacts.
+
+[Duet Watch](duet_watch/README.md) records clock answers on a journey.
+The [bare Cycle control](duet_watch/balance/README.md) measures the
+payment and the local rate separately. The [clock comparison](duet_watch/ruler/README.md)
+finds opposite rankings for the paid and unpaid beats.
+[Duet Joint](duet_joint/README.md) uses the approvals of both participants
+on each contact. A [probe beat](duet_joint/gap/README.md) distinguishes
+five separations of two deposits at fixed total work. The contact graph
+accounts for the shift. A [fixed receiver](duet_joint/release/README.md)
+and a [directional detector](duet_joint/current/README.md) both weigh
+the release. Angular curvature gives a smaller amount.
+[Duet Gradient](duet_gradient/README.md) tests the work in transit
+before cancellation. With [aligned clocks](duet_gradient/aligned/README.md)
+one price at each home predicts replies on different contacts.
+The final law remains open.
 
 ## Following a clock
 

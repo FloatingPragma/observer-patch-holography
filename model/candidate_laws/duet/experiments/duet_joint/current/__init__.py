@@ -1,0 +1,1 @@
+"""Direction without return timing."""
