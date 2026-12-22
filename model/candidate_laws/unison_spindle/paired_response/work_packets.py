@@ -35,7 +35,7 @@ def verify_contacts(info, slot, tape, codes):
             raise ValueError("Wrong recorded work choice")
 
 
-def unpack(inbox, *, reactions=None):
+def unpack(inbox, *, reactions=None, contacts=verify_contacts):
     items = sorted(inbox, key=lambda p: p["home"])
     n = len(items)
 
@@ -101,7 +101,7 @@ def unpack(inbox, *, reactions=None):
     if signs.shape != (T, n):
         raise ValueError("Invalid read count")
     if reactions is None:
-        verify_contacts(info, slot, tape, codes)
+        contacts(info, slot, tape, codes)
     else:
         reactions.verify_choices(info, tape)
     replay = versions.Versions(info, flags[0], signs)
@@ -120,9 +120,11 @@ def unpack(inbox, *, reactions=None):
     return info, tape, signs, sha256(replay.root.tobytes()).hexdigest()
 
 
-def delivered(log, tape, book, who, *, reactions=None):
+def delivered(log, tape, book, who, *, reactions=None, contacts=verify_contacts):
     inbox, routes = delivery.receive(log, list(observer.packets(log, tape, book)), who)
-    data, readings, signs, digest = unpack(inbox, reactions=reactions)
+    data, readings, signs, digest = unpack(
+        inbox, reactions=reactions, contacts=contacts
+    )
     T = data["passes"]
     arrives = T + routes[-1][1]
     if arrives + 1 != book["seal"][who]:
@@ -152,15 +154,19 @@ def delivered(log, tape, book, who, *, reactions=None):
     )
 
 
-def receive(folder, *, reactions=None):
+def receive(folder, *, reactions=None, contacts=verify_contacts):
     log = json.loads((folder / "home.json").read_bytes())
     with np.load(folder / "pass.npz", allow_pickle=False) as t, np.load(
         folder / "versions.npz", allow_pickle=False
     ) as b:
         tape, book = dict(t), dict(b)
     versions.audit(log, tape, book)
-    info, readings, signs, a = delivered(log, tape, book, 0, reactions=reactions)
-    b = delivered(log, tape, book, len(info["faces"]) - 1, reactions=reactions)[3]
+    info, readings, signs, a = delivered(
+        log, tape, book, 0, reactions=reactions, contacts=contacts
+    )
+    b = delivered(
+        log, tape, book, len(info["faces"]) - 1, reactions=reactions, contacts=contacts
+    )[3]
     if reactions is not None:
         for key in ("strict_repairs", "created_pairs", "pair_price"):
             if info[key] != log[key]:

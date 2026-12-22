@@ -10,6 +10,8 @@ The [boundary experiment](BOUNDARY.md) uses 72 more settlements. The paired cont
 
 The [work experiment](WORK.md) derives an alternative decision from the cost of the same unit that drives the field. It needs only the two current opening reports. On 88 fresh settlements observers can measure the effect in both directions. The original laws keep their fair allocation.
 
+The [first use experiment](first_use/README.md) lets a single use that decision once. A proof bounds the time to settlement in passes. On a new panel the earlier records predicted 1,683.02 exchanges and the receivers counted 1,683 with both current readings hidden during prediction.
+
 The [reaction experiment](reaction/README.md) lets two witnesses restore the pair they lost at their previous meeting. On 48 more settlements a calibration from ordinary moves and losses predicts returns on larger spheres. An inserted price is visible. The unpriced records remain compatible with zero.
 
 ## 1 · Substrate

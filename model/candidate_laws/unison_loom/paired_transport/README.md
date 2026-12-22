@@ -2,6 +2,8 @@
 
 **Yes for the specified controls.** In 16 fresh native Unison Loom runs, the reported transfer predicts a moving electrical contribution and the sign at the receiving home distinguishes the order of a port turn and a crossing. The hand, probability law, initial conditions, link evolution and readout are supplied. The final law remains open.
 
+The [first use experiment](../../unison_spindle/paired_response/first_use/README.md) also ran **modified Loom** with a single opportunity for each single to use the work comparison. The receivers at 0 and 79 on level 1 and at 0 and 319 on level 2 saw the same ordinary packets as with the modified Spindle rule on all 40 matched preparations. Count each pair once. The two manifest digests are `d76c5fb2bcd350a2540f4b0d55adc0fb8a67f597c586522f0dfa74dc1a26a3d7` and `61288d345ce1c1f41f53d984a48d5515d322858468a06404d91be231ca9577f1`.
+
 [Receipts](loom.jsonl) · [Trial design](../../unison_spindle/paired_response/PLAN.md#independent-check-on-the-unmodified-laws) · [Reader](../../unison_spindle/paired_response/native.py) · [Common derivation](../../unison_spindle/paired_response/NATIVE.md) · [Replay](../../unison_spindle/paired_response/README.md#replay)
 
 ## 1 · Substrate
