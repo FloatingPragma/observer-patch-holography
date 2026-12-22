@@ -6,7 +6,7 @@ the original rule.
 
 ## Paying for a signal
 
-Four variations test what happens when a receiver can spend a
+Five variations test what happens when a receiver can spend a
 signal's payment. In [Duet Paid](duet_paid/README.md)
 clocks and signals slow by different factors. In
 [Duet Rate](duet_rate/README.md) earlier clock answers
@@ -14,6 +14,12 @@ predict later arrivals. In [Duet Transit](duet_transit/README.md)
 the pattern of payments distinguishes two rest terms even when the
 total price stays fixed. In [Duet Alternating](duet_alternating/README.md)
 a change of sign sets a local price that predicts a second signal.
+
+[Duet Cycle](duet_cycle/README.md) lets the payment set the resting
+beat. Home 0 measures a deposit by its returns and predicts the
+answers of home 13. Two cancellation trails separate work available
+for a signal from work that remains on the contacts. The final law
+remains open.
 
 ## Following a clock
 
