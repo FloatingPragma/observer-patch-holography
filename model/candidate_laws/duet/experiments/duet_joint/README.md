@@ -108,7 +108,7 @@ Each home publishes the counts for every launch, both signs of each local ready 
 
 The last column keeps ties. Independent draws within each setting give exact binomial limits with tail $0.01/20000$ each. The 900 proportions used here have simultaneous coverage of at least 99%. The direct neighbour effect uses an explicit comparison. The longer response follows by repeated contact. This leaves open a geometric interpretation, independent moving clocks and a stable massive species.
 
-In a [release funded entirely by the repairs](front/README.md), arrival counts on unchanged contacts locate the deposit and predict when an inward current first appears. They also predict fresh personal clock answers at all twenty homes.
+In a [release funded entirely by the repairs](front/README.md), first arrivals locate the deposit. Counts between unchanged homes predict the work and reveal when an inward current first appears. The early readings also predict fresh personal clock answers at all twenty homes.
 
 ## Replay
 

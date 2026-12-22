@@ -79,6 +79,8 @@ The slower home releases less into **all** its ports. Conditional on leaving one
 
 In the [follow-up](CLOCK_PLAN.md) repeat all six preparations independently with the same assigned locations and payments. Ask each face 4096 questions after the debit. Every home keeps all 12288 personal answers on its three faces including partner waits. The five nonzero packets predicted all 100 personal rates within the exact binomial intervals. Using the ordinary rate everywhere misses the four changed homes. In each of those four preparations the changed home has a lower interval than every other home. We made no prediction for the zero packet. All six fresh withdrawals agree. The tail per side is 0.01/240 across all 120 rates.
 
+On [twenty different personal clocks](LATE.md) the funded home also has a lasting excess in its chance of collecting the packet. The limiting mean can be calculated from a six by six matrix.
+
 ### Replay
 
 The OPH Python extension ran from the [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72). The two decompressed SHA-256 values on both Windows and Linux are `3a2ee36f73081b32c6da05141e0c6c8d8787aaebdc65845888fb4a8a35e0c1ac` for the slot counts and `616f9ee47d57c08ff3d5ec58cf4966589a22dd50d7d5df0c690d0c8904fd7a0b` for the fresh clocks.
