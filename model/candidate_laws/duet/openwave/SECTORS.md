@@ -102,7 +102,7 @@ actual turn mixture. The bounds above also allow other neighbours.
 At every home the incident ports are 0, 1 and 5. Each signed pulse
 has distinct eigenvalues $1,e^{i\pi/6},e^{-i\pi/6}$ up to interchange.
 Its two nontrivial spectral projectors are the rank-one $P_i,Q_i$
-in [Chime](../../chime/ports.py). A subspace invariant under every
+in [Chime](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py). A subspace invariant under every
 signed turn must reduce each projector. Within each block the rays
 for these three ports have nonzero pairwise overlaps. Direct substitution
 gives

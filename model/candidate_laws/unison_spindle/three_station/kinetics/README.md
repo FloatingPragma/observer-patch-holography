@@ -64,7 +64,7 @@ cannot compare forward and reverse. Including holds gives
 Under the [unchanged comparison law](../../../unison_loom/law.py),
 the common electric mean cancels. The two independent Gaussian
 opening errors have a fair difference sign. Each odd contact uses
-its own sign once. The [integer split](../../../chime/sphere.py)
+its own sign once. The [integer split](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py)
 then moves the discrepancy with probability one half, irrespective
 of charge and entering direction. This statement uses ideal
 continuous draws. The implementation aborts on a tie. When the

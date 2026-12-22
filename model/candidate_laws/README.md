@@ -1,5 +1,7 @@
 # Candidate repair laws
 
+[Current laws](#current-laws) · [Repair law archive](../archived_laws/README.md) · [Evidence](EVIDENCE.md)
+
 ## Criteria for one law
 
 **Can an observer use its own recorded history to predict measurements in a growing 3+1D world with particles and gravity?** The same encounter should account for the phase a moving excitation carries, the gauge current and energy it exchanges, the time on an observer’s clock and the entropy and area response of the same source.
@@ -64,42 +66,23 @@ These are short descriptions. See the [individual tests and controls](REQUIREMEN
 |---|---|---|
 | Executable reference | [Unison Spindle](unison_spindle/README.md) | A five-level clock with two frequencies records signs as neighbours repair their loads. |
 | Matched control | [Unison Loom](unison_loom/README.md) | A simpler turn of the same clock isolates what the second frequency contributes. |
-| Finite work test | [Unison Reserve](unison_reserve/README.md) | A pair can pay for a field change. The split probabilities fail conditional fairness. |
-| Fair contact test | [Unison Ring](unison_ring/README.md) | Ring bounds the central electric cost while keeping the same ideal paths and hand signs. |
-| Recoil and clock test | [Unison Pair](unison_pair/README.md) | A new neutral packet gives three rest readings. Which signal sets the range remains open. |
-| Common charge | [Unison Balance](unison_balance/README.md) | Recoil and port readings agree on a restricted invariant. The phases give no independent duration. |
-| Signal delay | [Unison Fold](unison_fold/README.md) and [Unison Strip Relay](unison_strip_relay/README.md) | The first service misses an early field change. With local relays, echoes and recoil agree on a prepared line. |
-| Measured motion | [Unison Tally](unison_tally/README.md) | A repair starts a moving clock. A short echo can miss a winding. The field has no influence on the route. |
-| Field response | [Unison Pressure](unison_pressure/README.md) | The last electric readings can change the next flight. [Two frequencies](unison_pressure/fringes/README.md) distinguish readings that one frequency leaves tied. |
-| Rest frequency | [Return field](unison_return_field/README.md) | One comparison gives a common frequency on free links. [Charged returns](unison_return_field/current/README.md) source the electric record and lose the uniform rest setting. |
-| Timing a transfer | [Opposed triplets](unison_opposed/README.md) | Two interference readings predict the motion of the charge center in one exchange. Timing both directions together needs an extra comparison. |
-| Following overlapping clocks | [Unison Duplex](unison_duplex/README.md) | The total electric current reveals individual transfers and rest cycles. The oscillation drops out of the bid for motion. |
-| Weighing a guided signal | [Unison Counterflow](unison_counterflow/README.md) | Electric work and whole clock marks measure an inertial weight. It predicts transfers and clock phases on other trips. The taps help set the weight. |
-| Following charges from a repair | [Unison Aperture](unison_aperture/README.md) | Strict repairs release opposite charges. A receiver can weigh them from their motion. Three responses to port turns affect the clock. Their spatial meaning remains open. |
-| Timing a charge on a guide | [Unison Rail](unison_rail/README.md) | Transmission or reflection keeps two clocks in step with the measured transfer. Two voltages weigh the charge on release. This costs both transverse responses. |
-| Weighing by recoil | [Unison Anvil](unison_anvil/README.md) | A finite local instrument catches or deflects the charge. Pressure and power give separate weights. Its three response directions fail a shared flat space test around five homes. |
-| Research baseline | [Unison Thread](unison_thread/README.md) | A moving vacancy or double carries its phase until a later measurement. |
-| Small experiment | [Unison Induction](unison_induction/README.md) | A third home reads a phase change through the electric field. An isolated carrier follows the same route with its free turn disabled. |
-| Small experiment | [Unison Crossing](unison_crossing/README.md) | Splitting a transfer across the field update changes which home captures the carrier. Survival over seven transfers depends on the apparatus. |
-| Small experiment | [Unison Work](unison_work/README.md) | The electric energy change predicts a crossing. With the routing apparatus removed, the charged carrier often stops early. |
-| Small experiment | [Unison Carry](unison_carry/README.md) | Recording excess flux removes a transport failure for one double and one vacancy. A tag on the load predicts the same endpoint. |
-| Small experiment | [Unison Twin](unison_twin/README.md) | A returning clock can record more turns than the clock at home. Matching the visit order at both ends removes that reversal. Neither order measures time in flight. |
-| Small experiment | [Unison Reply](unison_reply/README.md) | The last reported sign changes which contact happens first on the next write. |
-| Small experiment | [Unison Relay](unison_relay/README.md) | A hand crosses on every transfer, including when a vacancy meets a double. The phase at one home can then change another home’s later current. |
-| Small experiment | [Unison Knot](unison_knot/README.md) | One joint sign lets two travelling hands retain a quantum correlation. A current measurement predicts its change on a selected route. |
-| Small experiment | [Unison Clasp](unison_clasp/README.md) | A powered comparison turns a hand and supplies a closing reading. The two readings resolve opposite changes in the probe on two routes. |
-| Small experiment | [Unison Latch](unison_latch/README.md) | One strict repair transfers a unit and correlates two hands. Both are read by the close. The measured impulse leaves a separate loop cost. |
 | Candidate | [Duet](duet/README.md) · [Scorecard](duet/SCORECARD.md) | A local work measurement sets the chance of a clock tick. Neighbours exchange a payment when both are ready. Can observers follow the resulting clock change after release? |
+| Candidate | [Folio](folio/README.md) · [Scorecard](folio/SCORECARD.md) | Four yeses move one unit. One observer can tell which group of clocks gains more ticks across all allowed alignments in three prepared examples. A physical return time remains open. |
+| Earlier construction | [Unison](unison/README.md) | Which measurements can two observers predict from the history they agree on? |
+| OpenWave baseline | [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | Follow signed loads and test which field and matter readings survive a change of detector. |
+| Seam experiment | [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | Compare repeated sector readings with a signed response across a seam. |
+
+The [repair law archive](../archived_laws/README.md) describes the mechanics, successes and limits of each earlier experiment. Its packages preserve the original code, controls and records. The [shared tools](common/) serve several laws.
 
 ## What we have learned
 
-* **A journal can arrive later than an effect.** [Latch’s five-write chart](unison_latch/CONES.md) reproduces the order of all 100 commitments in three spatial dimensions. A detector choice changes the opposite home’s next reading five imports away. A physical chart must account for the intervening appointments.
+* **A journal can arrive later than an effect.** [Latch’s five-write chart](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/CONES.md) reproduces the order of all 100 commitments in three spatial dimensions. A detector choice changes the opposite home’s next reading five imports away. A physical chart must account for the intervening appointments.
 
 * **Agreement is measurable.** On [Spindle’s replayed spheres](EVIDENCE.md#what-observers-record-and-how-it-joins-the-theorems), the first and last homes recover the same active history. Two frequencies rule out some faster clocks. [Timing a shared meeting](unison_spindle/contact_phase/README.md) still leaves its precise time open.
-* **A field can predict observations without fixing the geometry.** Measured transfers predict electric readings. A classical description also fits the tested low modes. [Two depth profiles](unison_thread/radial/CONES.md) fit the same eight components and predict different focusing.
-* **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
-* **A meter can respond before a journal copy arrives.** In [Relay’s paired controls](unison_relay/OPTICAL.md), two homes separated by two imports affected each other’s next recorded comparison. The timing constrains a static interior under a proposed field and clock calibration.
-* **A work measurement can predict a phase without identifying who pays.** At [one Knot crossing](unison_knot/PAYMENT.md), any fixed energy readings of the two hands and loads before and after the exchange miss some of the field work.
+* **A field can predict observations without fixing the geometry.** Measured transfers predict electric readings. A classical description also fits the tested low modes. [Two depth profiles](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/radial/CONES.md) fit the same eight components and predict different focusing.
+* **A measurement can change a later transfer.** On [one selected 20-home Reply experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_reply/README.md#a-deliberately-selected-control), home 16 stayed single in one arm and received a vacancy in the other. Both ordinary arms stayed single. A classical relay of the measured sign suffices.
+* **A meter can respond before a journal copy arrives.** In [Relay’s paired controls](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_relay/OPTICAL.md), two homes separated by two imports affected each other’s next recorded comparison. The timing constrains a static interior under a proposed field and clock calibration.
+* **A work measurement can predict a phase without identifying who pays.** At [one Knot crossing](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_knot/PAYMENT.md), any fixed energy readings of the two hands and loads before and after the exchange miss some of the field work.
 * **The missing comparison is physical.** Independently weigh the moving excitation and the cost of reset. Use that same source to predict a second body’s motion or a light return and test the [entropy and area balance](REQUIREMENTS.md#gravity).
 
 ### From consensus to spacetime
@@ -118,13 +101,3 @@ Start with a measurement. Suppose two neighbours share three units. One keeps th
 4. **Try to prove yourself wrong.** Change one rule or remove one memory. Check whether a simpler account predicts the same observations. Keep the failures and state which assumptions the experiment could distinguish. A counterexample to one of our criteria is valuable too.
 
 [Try the editable example](../executable_model/RUN.md#change-one-thing) or [share a new law](../executable_model/RUN.md#share-a-result). We welcome pull requests under `model/candidate_laws/` with a short explanation, a reproducible example and the comparison it tests. A contribution can settle just one question. The runner exports the observer’s readings without grading the law.
-
-## Laws and data
-
-Keep the records, code, failed predictions and controls for every law with the preparation and clock that produced them. An older law can isolate which change caused a later result.
-
-* **Unison family** · [Unison](unison/README.md) · [Arc](unison/round_screen/README.md) · [Tide](unison_tide/README.md) · [Rise](unison_rise/README.md) · [Weave](unison_weave/README.md) · [Dwell](unison_dwell/README.md) · [Shuttle](unison_shuttle/README.md) · [Current laws](#current-laws)
-* **Other candidates** · [Cadence](cadence/README.md) · [Chime](chime/README.md) · [Chime II](chime_v2/README.md) · [Hush](hush/README.md) · [Paired Seam](paired_seam/README.md) · [Phase Ledger](phase_ledger/README.md)
-* **Archives** · [Earlier laws including Interval Echo and Mamenas–Visser](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws) · [Reciprocal Seam v5](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-reciprocal-seam-final-2026-12-18/model/candidate_laws/reciprocal_seam_v5) · [v6 with its final experiments](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-reciprocal-seam-v6-2026-12-18/model/candidate_laws/reciprocal_seam_v6)
-
-[Executable model](../README.md) · [Evidence and theorem links](EVIDENCE.md) · [Six-law audit and warnings](EVIDENCE.md#record-audit-of-the-candidates) · [Simulation data](../../docs/research/LSS202_DATA.md)

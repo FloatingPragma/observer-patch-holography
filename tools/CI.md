@@ -47,7 +47,7 @@ The [archive arithmetic fixture](../model/candidate_laws/conftest.py) runs only 
 the test module requests it. It verifies the [kernel digest](../model/candidate_laws/unison_loom/archive_math.py)
 before starting Node. The Collider supplies the operation order of the original NumPy and
 Accelerate build for port rotations, loop products and seam updates. In ordinary
-[Shuttle and Thread replays](../model/candidate_laws/unison_shuttle/archive_draws.py),
+[Shuttle and Thread replays](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/archive_draws.py),
 NumPy and the Collider also draw the same normal errors from the same PCG64 state.
 The final state must agree exactly. Only the logarithm in the normal tail can change
 the accepted value. The replay rejects differences outside the tail or larger than
@@ -68,9 +68,9 @@ implementations return identical complete settlements for Level 0 seeds
 use their actual SHA-256. The stored receipts
 retain their original source identities and their complete content hashes.
 
-The [Latch replay fixture](../model/candidate_laws/unison_latch/conftest.py)
+The [Latch replay fixture](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/conftest.py)
 also selects the original arithmetic for complete settlements with ordinary
-and controlled draw streams. The [paired threshold replay](../model/candidate_laws/unison_latch/light/reciprocal/conftest.py)
+and controlled draw streams. The [paired threshold replay](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/light/reciprocal/conftest.py)
 checks the independently calculated detector rays against their recorded
 values within rounding tolerance and uses the exact recorded preparation
 to reproduce the full receipt. Numeric reports compare floating-point

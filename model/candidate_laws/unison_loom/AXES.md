@@ -26,7 +26,7 @@ Use \(t=-z\) in reverse. On the two-level block the opening turn is
  U_p(t)=\exp(-it\,m_p\cdot\sigma/2)
 \]
 
-uses the [registered axes](../chime/ports.py) and Pauli matrices.
+uses the [registered axes](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) and Pauli matrices.
 Let the ordered products of the first and last triples, latest turn
 on the left, be \(X\) and \(N^\dagger\) after removing these phases.
 Write \(X=x_0 I-i\mathbf x\cdot\sigma\) and likewise for \(N\).
@@ -53,7 +53,7 @@ the set of words is exactly all twelve words of the forms
 \(ABCABC\) and \(ABCBAC\). Every ring uses six distinct edges.
 Pentagons play no part.
 
-The [refinement](../chime/sphere.py) and [colour rule](../unison_weave/law.py)
+The [refinement](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) and [colour rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py)
 explain these orders. At an old corner the cyclic order, least home
 and choice of neighbour persist because children of each home form a
 consecutive group in address order. The edge to the new midpoint has

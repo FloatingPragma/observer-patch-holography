@@ -170,7 +170,7 @@ The [calculation](return_filter.py) uses the Duet comparison itself
 on supplied openings. Start with reserve 3.5 throughout, a double
 at 6 and singles elsewhere, with blank edges. Use coordinate ray 4
 at every home except 0. There prepare the unit vector
-$u=n_1\times(0,0,1)$ in the [Chime triplet](../../chime/ports.py),
+$u=n_1\times(0,0,1)$ in the [Chime triplet](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py),
 where $n_1$ is the direction of port 1. This specifies a ray inside
 the score-one plane without choosing an eigenvector convention.
 

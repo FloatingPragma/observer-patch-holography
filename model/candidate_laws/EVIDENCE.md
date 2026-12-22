@@ -4,89 +4,91 @@
 
 ## Experiments in the Unison family
 
-[Unison Reply](unison_reply/README.md) tests whether a sharp reading can affect another repair. The first three small settlements constrain a range of coefficients that predicts all 140 local appointment lists on the last three. Those three runs and their Thread controls give identical closing loads. [Measurements](unison_reply/FORECAST.md) · [A selected offer exchange](unison_reply/README.md#a-deliberately-selected-control) changes a second home’s load and meter after a recorded sign. A classical relay explains the response.
+The [current collection](README.md#current-laws) lists the laws being studied. The [archive](../archived_laws/README.md) preserves the earlier controls discussed below, including the comparison audit.
+
+[Unison Reply](../archived_laws/unison_reply/README.md) tests whether a sharp reading can affect another repair. The first three small settlements constrain a range of coefficients that predicts all 140 local appointment lists on the last three. Those three runs and their Thread controls give identical closing loads. [Measurements](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_reply/FORECAST.md) · [A selected offer exchange](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_reply/README.md#a-deliberately-selected-control) changes a second home’s load and meter after a recorded sign. A classical relay explains the response.
 
 **The reference law is the [Unison Spindle law](unison_spindle/README.md). Its control is the [Unison Loom law](unison_loom/README.md).** Other laws are under investigation. The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law is work in progress. That law must produce exactly the measured particle spectrum and meet all 31 criteria of [OpenWave](https://github.com/openwave-labs/openwave). On Spindle every reading attributed to an observer comes from packets that named homes received on a sphere that the law's own repair settled. [Spindle rule](unison_spindle/law.py) · [Loom rule](unison_loom/law.py) · [Settled spheres to download](../../docs/research/LSS202_DATA.md)
 
-**[Unison Shuttle](unison_shuttle/README.md)** tests one change to Spindle. The previous electric reading orders the next fair contacts. On small settled spheres, [the route taken by a disappearing pair](unison_shuttle/relay/README.md) can change where a third charge moves. Receivers also [distinguish equal-length paths](unison_shuttle/quiet/AMBIGUOUS.md) from later meters given the other transfers. The [localized current](unison_shuttle/current/README.md) fits the flux measurements in a supplied three-dimensional chart. Independent depth, a conserved energy source and gravity remain open.
+**[Unison Shuttle](../archived_laws/unison_shuttle/README.md)** tests one change to Spindle. The previous electric reading orders the next fair contacts. On small settled spheres, [the route taken by a disappearing pair](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/relay/README.md) can change where a third charge moves. Receivers also [distinguish equal-length paths](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/quiet/AMBIGUOUS.md) from later meters given the other transfers. The [localized current](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/current/README.md) fits the flux measurements in a supplied three-dimensional chart. Independent depth, a conserved energy source and gravity remain open.
 
-**[Unison Thread](unison_thread/README.md)** delays a sharp read while a vacancy or a double is moving. On [two L3 spheres](unison_thread/RESULTS.md) the release signs favour retained phase over a specified phase loss. Only the first comparison clears its threshold, and that model underpredicts the number of positive signs there. [A matched run](unison_thread/SOURCE.md) leaves every contact, electric reading and loop report unchanged. A reciprocal effect on another body remains open.
+**[Unison Thread](../archived_laws/unison_thread/README.md)** delays a sharp read while a vacancy or a double is moving. On [two L3 spheres](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/RESULTS.md) the release signs favour retained phase over a specified phase loss. Only the first comparison clears its threshold, and that model underpredicts the number of positive signs there. [A matched run](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/SOURCE.md) leaves every contact, electric reading and loop report unchanged. A reciprocal effect on another body remains open.
 
-On Thread's longer L3 history, [the next opening meters](unison_thread/radial/LIGHT.md) distinguish one moving vacancy from the remaining doubles. [Two depth profiles](unison_thread/radial/CONES.md) predict the same eight meter components and different light focusing. Both fail the remaining angular Einstein equations without distortion or extra stress. [A controlled repair](unison_thread/payment/README.md) also rules out pricing a lost pair from the first electric comparison alone. [Two home clocks](unison_thread/radial/RADAR.md) show why separating relay delay from light travel matters on both spheres. No physical range, particle mass or gravitational response has been inferred.
+On Thread's longer L3 history, [the next opening meters](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/radial/LIGHT.md) distinguish one moving vacancy from the remaining doubles. [Two depth profiles](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/radial/CONES.md) predict the same eight meter components and different light focusing. Both fail the remaining angular Einstein equations without distortion or extra stress. [A controlled repair](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/payment/README.md) also rules out pricing a lost pair from the first electric comparison alone. [Two home clocks](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/radial/RADAR.md) show why separating relay delay from light travel matters on both spheres. No physical range, particle mass or gravitational response has been inferred.
 
-On [nine fresh random Thread spheres](unison_thread/passage/PHASE.md)
+On [nine fresh random Thread spheres](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/passage/PHASE.md)
 the signed electric response estimated from opening meters predicts a
 pattern across 344 release signs. The L3 observer and the separate
 L2 panel each distinguish three specific omissions of current.
-[Uncertain electric gain](unison_thread/passage/RATE.md) still permits
-ordinary clock rates. [Guided returns](unison_thread/turnaround/README.md)
-time a hold, while [contact rankings](unison_thread/ordinal/README.md)
+[Uncertain electric gain](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/passage/RATE.md) still permits
+ordinary clock rates. [Guided returns](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/turnaround/README.md)
+time a hold, while [contact rankings](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ordinal/README.md)
 give no independent physical range. No gravitational clock effect
 has been identified.
 
-On [eleven further Thread spheres](unison_thread/compass/README.md),
+On [eleven further Thread spheres](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/compass/README.md),
 554 measured releases distinguish a turning triplet hand from one
 that stops during motion, with unknown electrical phases independent
 of the randomized pulse settings. On two larger histories **one
 receiver can distinguish two electrical costs** in the three
-lowest modes. A [small-ball bound](unison_thread/compass/LATE.md)
-uses a supplied harmonic interior. A [surface reading](unison_thread/compass/ACTION.md)
+lowest modes. A [small-ball bound](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/compass/LATE.md)
+uses a supplied harmonic interior. A [surface reading](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/compass/ACTION.md)
 still agrees exactly with one such interior. The observations
 leave physical depth, fixed-volume area response and gravity open.
 
-A [Thread relay](unison_thread/ranging/RELAY.md) can send a
+A [Thread relay](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ranging/RELAY.md) can send a
 clock reading in the opposite direction to the returning load.
 On three ordinary L3 histories we found [2,350 identifiable
-replies](unison_thread/ranging/DURATION.md). The relative phase
-can obscure the clock rate. [Controlled L1 settlements](unison_thread/caps/README.md)
+replies](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ranging/DURATION.md). The relative phase
+can obscure the clock rate. [Controlled L1 settlements](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/caps/README.md)
 separate a local electrical effect from a remote clock comparison.
 Both remote preparations admit the ordinary rate. Even ideal
-[optical timing](unison_thread/optical_order/AREA.md) leaves
+[optical timing](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/optical_order/AREA.md) leaves
 a fixed-volume area ambiguity in a specified class of geometries.
 
-A [new ordinary Thread sphere](unison_thread/signs/WAVE.md)
+A [new ordinary Thread sphere](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/signs/WAVE.md)
 distinguishes a predicted surface response from one shared
-waveform at the detectors. A [replication](unison_thread/signs/FRAME.md)
+waveform at the detectors. A [replication](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/signs/FRAME.md)
 rules out three common patterns on one of two meters under
-two electrical calibrations. [Joint probe entries](unison_thread/pair_motion/README.md)
+two electrical calibrations. [Joint probe entries](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/pair_motion/README.md)
 follow from local electrical steering. The entropy of a
-[terminal clock reading](unison_thread/pair_motion/STOCK.md)
+[terminal clock reading](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/pair_motion/STOCK.md)
 can change while the early electrical survey stays fixed.
-[Central diamond counts](unison_thread/nested_volume/RIM.md)
+[Central diamond counts](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/nested_volume/RIM.md)
 leave physical area undetermined without further calibration.
 
-On a controlled Thread sphere, [two released hands](unison_thread/paired_clock/README.md)
-distinguish leg durations. [Observer 247](unison_thread/paired_clock/ARRIVAL.md)
+On a controlled Thread sphere, [two released hands](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/paired_clock/README.md)
+distinguish leg durations. [Observer 247](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/paired_clock/ARRIVAL.md)
 can trace a later arrival whose conditional probability changes
 from 1/8 to zero with the electrical ranking. A clock report
 alone can misidentify that arrival.
-[A forecast using only the earlier local history](unison_thread/paired_clock/LOCAL.md)
-gives 5/64 in a specified laboratory mixture. [Two ordinary returns](unison_thread/transverse_area/README.md)
+[A forecast using only the earlier local history](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/paired_clock/LOCAL.md)
+gives 5/64 in a specified laboratory mixture. [Two ordinary returns](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/transverse_area/README.md)
 constrain delay but leave the physical range open.
 
-On a [new random L3 sphere](unison_thread/one_write/LARGE.md),
+On a [new random L3 sphere](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/one_write/LARGE.md),
 397 sees a return within two writes. A proposed round placement
 needs at least 3.789. Reversing the offer at 440 removes the
-arrival as predicted. A [shorter path](unison_thread/one_write/FORK.md)
+arrival as predicted. A [shorter path](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/one_write/FORK.md)
 can give 397 the same record at return. This constrains the
 placement of the contacts. Physical distance remains open.
 
-[Later loop readings at 397](unison_thread/ring_scale/ROUTE.md)
+[Later loop readings at 397](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ring_scale/ROUTE.md)
 distinguish two prepared routes with the direct answer covered.
 The local test is inconclusive on a fresh small sphere.
-[Measurements during the trip](unison_thread/ring_scale/README.md)
-constrain the proposed radius. [Two different interiors](unison_thread/ring_scale/GRAVITY.md)
+[Measurements during the trip](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ring_scale/README.md)
+constrain the proposed radius. [Two different interiors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/ring_scale/GRAVITY.md)
 give identical normalized travel times, leaving gravity open.
 
-On [three settled Thread spheres](unison_thread/clock_past/README.md)
+On [three settled Thread spheres](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/clock_past/README.md)
 a finite contact order among measured hand events needs and admits
 three spatial coordinates in a common flat light-cone chart.
-On a [fresh sphere](unison_thread/clock_past/fresh/README.md)
+On a [fresh sphere](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/clock_past/fresh/README.md)
 one chart covers 953 events including both complete active clocks.
-[Six comparisons](unison_thread/clock_past/fresh/CLOCK.md)
+[Six comparisons](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/clock_past/fresh/CLOCK.md)
 rule out treating every missing path between hand readings as
 spacelike under the stated proper-clock and metric assumptions.
-[Opposite tidal predictions](unison_thread/clock_past/CURVATURE.md)
+[Opposite tidal predictions](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/clock_past/CURVATURE.md)
 remain compatible with the earlier chart's comparisons.
 
 ## Unison Spindle, the reference law
@@ -157,9 +159,9 @@ The README of the law gives every result with its test design: prospective, stat
 
 An audit of 18 December covers the candidates below on ten criteria. The [current requirements](REQUIREMENTS.md#ten-criteria-for-comparing-candidates) treat the 2+1D continuum and two holographic channels as optional. The original grades report the tests attempted. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated 3+1D description across independent clocks, ranges and bearings.
 
-✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](audit_20261218/README.md)
+✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](../archived_laws/audit_20261218/README.md)
 
-| Criterion | [Cadence](audit_20261218/CADENCE_PHASE.md) | [Chime](audit_20261218/CHIME_HUSH.md) | [Chime II](audit_20261218/CHIME_HUSH.md) | [Hush](audit_20261218/CHIME_HUSH.md) | [Phase Ledger](audit_20261218/CADENCE_PHASE.md) | [Unison](audit_20261218/UNISON.md) |
+| Criterion | [Cadence](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CADENCE_PHASE.md) | [Chime](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CHIME_HUSH.md) | [Chime II](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CHIME_HUSH.md) | [Hush](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CHIME_HUSH.md) | [Phase Ledger](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CADENCE_PHASE.md) | [Unison](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/UNISON.md) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Fair repair | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Consensus under legal service orders | ✅ | ✅ | ✅ | ◐ | ✅ | ✅ |
@@ -174,27 +176,27 @@ An audit of 18 December covers the candidates below on ten criteria. The [curren
 
 **What a check covers.** Fairness concerns the local comparison. Legal schedules preserve the ballot, event dependencies and matched outcomes. Sharp conditioning applies to the specified projective read before any reset. A shared causal set covers identifiable events and their agreed dependencies. A version count alone gives no elapsed time.
 
-**What an observer can infer.** The field and spacetime rows ask which effective descriptions predict actual records. Unison's bound covers selected long waves and permits a classical alternative. Chime and Chime II monitor extra meters after load agreement. Chime II and Unison have exact entropy results relative to chosen references and budgets. The table keeps those assumptions visible. A finite approximation with a cutoff earns ◐ here. On a [new base Unison run](audit_20261218/UNISON.md#two-more-settlements), 52 answered forecasts improved long-wave error by 2.0% over zero, and four of seven frequency groups lost to zero.
+**What an observer can infer.** The field and spacetime rows ask which effective descriptions predict actual records. Unison's bound covers selected long waves and permits a classical alternative. Chime and Chime II monitor extra meters after load agreement. Chime II and Unison have exact entropy results relative to chosen references and budgets. The table keeps those assumptions visible. A finite approximation with a cutoff earns ◐ here. On a [new base Unison run](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/UNISON.md#two-more-settlements), 52 answered forecasts improved long-wave error by 2.0% over zero, and four of seven frequency groups lost to zero.
 
 ### Where the evidence breaks
 
 ⚠️ flags a specific misleading inference. It makes no judgment about intent. A failed test applies to the named comparison only.
 
-- **[Cadence v4](audit_20261218/CADENCE_PHASE.md)** returns curvature **0.9998** with every detector value withheld. The decoder supplies the response and clock factors. Only **1,712 of 6,144** terminal readings at corner 0 fit its proposed six-qubit sharp reader. The archived binary clicks exist. Their generation and the two derived polynomials do not establish the claimed single sharp experiment.
-- **[Hush](audit_20261218/CHIME_HUSH.md#hush)** reports simulated averages. A full patch and its two halves disagree by up to **0.063129** where a common journal would agree to rounding. This invalidates their use as one sampled history for the field, channels, sky and causal claims. The memory count also omits continuous registers.
-- **[Phase Ledger](audit_20261218/CADENCE_PHASE.md)** delivers real repair messages. Its propagation test needs a separate launch and independent detector ensembles. The field result cannot be attributed to the same settling journal.
+- **[Cadence v4](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CADENCE_PHASE.md)** returns curvature **0.9998** with every detector value withheld. The decoder supplies the response and clock factors. Only **1,712 of 6,144** terminal readings at corner 0 fit its proposed six-qubit sharp reader. The archived binary clicks exist. Their generation and the two derived polynomials do not establish the claimed single sharp experiment.
+- **[Hush](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CHIME_HUSH.md#hush)** reports simulated averages. A full patch and its two halves disagree by up to **0.063129** where a common journal would agree to rounding. This invalidates their use as one sampled history for the field, channels, sky and causal claims. The memory count also omits continuous registers.
+- **[Phase Ledger](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CADENCE_PHASE.md)** delivers real repair messages. Its propagation test needs a separate launch and independent detector ensembles. The field result cannot be attributed to the same settling journal.
 
-## Other laws under investigation
+## Other comparisons
 
 Each of these laws pairs load repair with a field detector. The timing of the readings matters. A measurement after cooling and a forecast made while loads are changing answer different questions.
 
 | Candidate | Where to start | What to check |
 | --- | --- | --- |
-| **Hush** | [Hush results](hush/README.md) · [Law](hush/law.py) · [Memory](hush/memory.py) · [Readings](hush/records.py) · [Approximate coin statistics](hush/coins.py) | Which measurements occur during settling, and which require a fresh preparation or release? |
-| **Unison Rise** | [Settlements and ten premises](unison_rise/README.md) · [Whole quiet history](unison_rise/JOINT.md) · [Two observers](unison_rise/BALL.md) | Which field measurements and echo times can each observer predict? How much of the growing survey is fixed by their common records? |
-| **Unison Weave** | [Settlements](unison_weave/README.md) · [Theorem premises](unison_weave/PAPERS.md) · [Twelve responses](unison_weave/RESPONSES.md) · [Propagation](unison_weave/TRANSPORT.md) | The sign detector distinguishes twelve generated local directions. A delayed scalar response survives. The direct Wilson link test fails on its named comparison. |
-| **Unison Dwell** | [Settlements](unison_dwell/README.md) · [Late clocks](unison_dwell/SATURATION.md) | Do changes in the measured rate leave a lasting difference in clock increments? |
-| **Unison Tide** | [Settlements](unison_tide/README.md) · [Shared order](unison_tide/ORDER.md) · [Drift test](unison_tide/DIRECTION.md) | Do clocks and field measurements support one metric? Which causes can an observer reconstruct from the contact records? |
+| **Hush** | [Hush results](../archived_laws/hush/README.md) · [Law](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/hush/law.py) · [Memory](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/hush/memory.py) · [Readings](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/hush/records.py) · [Approximate coin statistics](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/hush/coins.py) | Which measurements occur during settling, and which require a fresh preparation or release? |
+| **Unison Rise** | [Settlements and ten premises](../archived_laws/unison_rise/README.md) · [Whole quiet history](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/JOINT.md) · [Two observers](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/BALL.md) | Which field measurements and echo times can each observer predict? How much of the growing survey is fixed by their common records? |
+| **Unison Weave** | [Settlements](../archived_laws/unison_weave/README.md) · [Theorem premises](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/PAPERS.md) · [Twelve responses](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/RESPONSES.md) · [Propagation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/TRANSPORT.md) | The sign detector distinguishes twelve generated local directions. A delayed scalar response survives. The direct Wilson link test fails on its named comparison. |
+| **Unison Dwell** | [Settlements](../archived_laws/unison_dwell/README.md) · [Late clocks](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_dwell/SATURATION.md) | Do changes in the measured rate leave a lasting difference in clock increments? |
+| **Unison Tide** | [Settlements](../archived_laws/unison_tide/README.md) · [Shared order](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_tide/ORDER.md) · [Drift test](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_tide/DIRECTION.md) | Do clocks and field measurements support one metric? Which causes can an observer reconstruct from the contact records? |
 | **Unison** | [Records and forecasts](unison/README.md) · [Premises](unison/PREMISES.md) · [Two channels](unison/channels/README.md) | Can an observer predict later readings from the reports already delivered? Do the same histories fix a common scale for the two channels and an independent clock? |
 
 A field fit has a stated preparation, clock, class of measurements and error. To identify a physical 3+1D geometry, observers must also be able to distinguish it from alternatives using independently calibrated comparisons. That step is open on every law here.
@@ -205,13 +207,13 @@ The Hush coin sampler models pair averages with Gaussian errors. It cannot serve
 
 | Candidate | Starting point |
 | --- | --- |
-| [Cadence](cadence/SPEC.md) | [Settling and acquisition](cadence/engine.py) · [Decoder](cadence/decoder.py) · [Replay](cadence/replay.py) |
-| [Phase Ledger](phase_ledger/README.md) | [Law](phase_ledger/SPEC.md) · [Experiment record](phase_ledger/receipt.json) |
-| [Paired Seam](paired_seam/README.md) | [Preparation from one home](paired_seam/polarization/gauged/energy/settling/README.md) · [Vacancy transport with a monitored exterior](paired_seam/polarization/gauged/energy/settling/movement/ring/README.md) |
-| [Chime](chime/README.md) | [Comparison circuit](chime/SPEC.md) · [Field limit](chime/FIELD.md) |
-| [Chime II](chime_v2/README.md) | [Independent record check](chime_v2/WITNESS.md) · [Finite depth test](chime_v2/BAND.md) |
+| [Cadence](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/SPEC.md) | [Settling and acquisition](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/engine.py) · [Decoder](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/decoder.py) · [Replay](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/replay.py) |
+| [Phase Ledger](../archived_laws/phase_ledger/README.md) | [Law](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/phase_ledger/SPEC.md) · [Experiment record](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/phase_ledger/receipt.json) |
+| [Paired Seam](../archived_laws/paired_seam/README.md) | [Preparation from one home](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/paired_seam/polarization/gauged/energy/settling/README.md) · [Vacancy transport with a monitored exterior](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/paired_seam/polarization/gauged/energy/settling/movement/ring/README.md) |
+| [Chime](../archived_laws/chime/README.md) | [Comparison circuit](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/SPEC.md) · [Field limit](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/FIELD.md) |
+| [Chime II](../archived_laws/chime_v2/README.md) | [Independent record check](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/WITNESS.md) · [Finite depth test](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/BAND.md) |
 
-Cadence v4's [record manifest](cadence/records/MANIFEST.json) identifies three replayable tapes. The [transfer argument](cadence/TRANSFER_BOUND.md) is subject to the [terminal-reader counterexample](audit_20261218/CADENCE_PHASE.md).
+Cadence v4's [record manifest](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/records/MANIFEST.json) identifies three replayable tapes. The [transfer argument](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/TRANSFER_BOUND.md) is subject to the [terminal-reader counterexample](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/audit_20261218/CADENCE_PHASE.md).
 
 Results belong to the law, measurement protocol and preparation that produced them. An entry here records a candidate for study. It confers no benchmark grade.
 

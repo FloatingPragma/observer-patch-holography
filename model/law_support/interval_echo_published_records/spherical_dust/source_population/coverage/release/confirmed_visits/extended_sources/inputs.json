@@ -1,0 +1,322 @@
+{
+ "sources": {
+  "xcop-release.tar.gz": {
+   "url": "https://drive.switch.ch/index.php/s/j3WUOYXWgv9Jbnz/download?download=1",
+   "sha256": "0edf5038b419b70d070b73b22f4801e27f318b0854db61eec52142c27c140d94"
+  },
+  "clens": {
+   "url": "https://arxiv.org/src/1912.04414v1",
+   "sha256": "234a28ace97f0c0ac01804f2f4de97a782e1b9518833dd8e58735ea88c9d5cbc"
+  },
+  "xgas": {
+   "url": "https://arxiv.org/src/2401.17308v3",
+   "sha256": "8e0a030592d587031863a95e4645582f6463c9adb5495b804605447f663d46bf"
+  },
+  "dragon": {
+   "url": "https://arxiv.org/src/1802.02583v1",
+   "sha256": "e8d56900473c517878e900e7e6b9f1b81c2ddc73a89767a83f0b477f6bfe4eed"
+  },
+  "clump": {
+   "url": "https://arxiv.org/src/1606.05657v1",
+   "sha256": "4c455eb8c5320a57abefe17d915a22d05d0143c3dbbf6482b587e69d2535abeb"
+  },
+  "lensgal": {
+   "url": "https://arxiv.org/src/2406.09685v1",
+   "sha256": "4a3ae0518cefddcb2aae64bed7c4fdf0eff1f8d6bcccbb8a55327081f87959e0"
+  }
+ },
+ "optical_inventory": {
+  "radius_kpc": 30,
+  "outer_stellar_mass_msun": 140000000,
+  "quoted_error_msun": 20000000
+ },
+ "A2142_clumping": {
+  "inner_approx_sqrt_C": 1.1,
+  "R200_sqrt_C": [
+   1.18,
+   0.06
+  ]
+ },
+ "xcop_sample": [
+  "A1644",
+  "A1795",
+  "A2029",
+  "A2142",
+  "A2255",
+  "A2319",
+  "A3158",
+  "A3266",
+  "A644",
+  "A85",
+  "RXC1825",
+  "ZW1215"
+ ],
+ "lensing_apertures": [
+  "3C295",
+  "A1033",
+  "A1068",
+  "A1132",
+  "A115N",
+  "A115S",
+  "A119",
+  "A1234",
+  "A1246",
+  "A1285",
+  "A133",
+  "A1348",
+  "A1361",
+  "A1413",
+  "A1650",
+  "A1651",
+  "A1689",
+  "A1758",
+  "A1763",
+  "A1781",
+  "A1795",
+  "A1835",
+  "A1914",
+  "A1927",
+  "A1942",
+  "A1991",
+  "A2029",
+  "A2033",
+  "A2050",
+  "A2055",
+  "A2064",
+  "A2065",
+  "A2069",
+  "A209",
+  "A21",
+  "A2104",
+  "A2111",
+  "A2142",
+  "A2163",
+  "A2204",
+  "A2218",
+  "A2219",
+  "A222",
+  "A223N",
+  "A223S",
+  "A2259",
+  "A2261",
+  "A2390",
+  "A2420",
+  "A2426",
+  "A2440",
+  "A2443",
+  "A2495",
+  "A2537",
+  "A2597",
+  "A2627",
+  "A267",
+  "A2670",
+  "A2703",
+  "A370",
+  "A383",
+  "A520",
+  "A521",
+  "A586",
+  "A611",
+  "A646",
+  "A655",
+  "A68",
+  "A697",
+  "A7",
+  "A754",
+  "A780",
+  "A795",
+  "A85",
+  "A851",
+  "A959",
+  "A961",
+  "A963",
+  "A990",
+  "CL0024",
+  "MACS0717",
+  "MKW3S",
+  "MS0016",
+  "MS0440",
+  "MS0451",
+  "MS0906",
+  "MS1008",
+  "MS1224",
+  "MS1231",
+  "MS1358",
+  "MS1455",
+  "MS1512",
+  "MS1621",
+  "RXJ0132",
+  "RXJ0736",
+  "RXJ1347",
+  "RXJ1524",
+  "RXJ2344",
+  "ZW1215",
+  "ZWCL1023"
+ ],
+ "clusters": {
+  "A1795": {
+   "redshift": 0.062,
+   "ra_deg": 207.21870833333335,
+   "dec_deg": 26.593,
+   "radius_mpc": [
+    1.45,
+    0.11,
+    0.11
+   ],
+   "aperture_mass_1e14_msun": [
+    9.2,
+    2.3,
+    2.3
+   ],
+   "author_fields": [
+    "$1.45_{-0.11}^{+0.11}$",
+    "$9.2_{-2.3}^{+2.3}$"
+   ],
+   "density_member": "A1795/A1795_density_L1.fits",
+   "density_sha256": "e45a8f7bb1c28b3aaa0645684c8890d2471c717ed3454fed57c04fbfd5534e15"
+  },
+  "A2029": {
+   "redshift": 0.077,
+   "ra_deg": 227.7337083333333,
+   "dec_deg": 5.744805555555556,
+   "radius_mpc": [
+    1.52,
+    0.1,
+    0.07
+   ],
+   "aperture_mass_1e14_msun": [
+    10.8,
+    2.3,
+    1.9
+   ],
+   "author_fields": [
+    "$1.52_{-0.10}^{+0.07}$",
+    "$10.8_{-2.3}^{+1.9}$"
+   ],
+   "density_member": "A2029/A2029_density_L1.fits",
+   "density_sha256": "473594d299944c0f818a37f47f9810f50090de49cbc0e163cab26120f21fb84b"
+  },
+  "A2142": {
+   "redshift": 0.091,
+   "ra_deg": 239.58325,
+   "dec_deg": 27.233444444444444,
+   "radius_mpc": [
+    1.54,
+    0.09,
+    0.07
+   ],
+   "aperture_mass_1e14_msun": [
+    11.3,
+    2.2,
+    2.1
+   ],
+   "author_fields": [
+    "$1.54_{-0.09}^{+0.07}$",
+    "$11.3_{-2.2}^{+2.1}$"
+   ],
+   "density_member": "A2142/A2142_density_L1.fits",
+   "density_sha256": "f87274934034842c268f4da5e10ae7fd89310b8ea99a234b69dcb6b5b603f370"
+  },
+  "A85": {
+   "redshift": 0.055,
+   "ra_deg": 10.460166666666666,
+   "dec_deg": -9.303055555555556,
+   "radius_mpc": [
+    1.35,
+    0.14,
+    0.14
+   ],
+   "aperture_mass_1e14_msun": [
+    7.4,
+    2.3,
+    2.3
+   ],
+   "author_fields": [
+    "$1.35_{-0.14}^{+0.14}$",
+    "$7.4_{-2.3}^{+2.3}$"
+   ],
+   "density_member": "A85/A85_density_L1.fits",
+   "density_sha256": "ee0ec85ca23bb06cf0c54304004523e84002c3ba26530a4f76b29bf26bece085"
+  },
+  "ZW1215": {
+   "redshift": 0.075,
+   "ra_deg": 184.42137499999998,
+   "dec_deg": 3.6558888888888887,
+   "radius_mpc": [
+    1.32,
+    0.06,
+    0.12
+   ],
+   "aperture_mass_1e14_msun": [
+    7.0,
+    1.4,
+    2.4
+   ],
+   "author_fields": [
+    "$1.32_{-0.06}^{+0.12}$",
+    "$7.0_{-1.4}^{+2.4}$"
+   ],
+   "density_member": "ZW1215/ZW1215_density_L1.fits",
+   "density_sha256": "6f5bfffe166c4bfc547ec25a442c4113a66dd76d28faa136f1bc37ffa7b74458"
+  }
+ },
+ "cgm": {
+  "MW": {
+   "beta": [
+    0.43,
+    0.06,
+    0.1
+   ],
+   "core_kpc": [
+    6.0,
+    5.0,
+    9.0
+   ],
+   "median_stellar_mass_msun": 55000000000.0,
+   "redshift": 0.08,
+   "mean_virial_mass_msun": 1300000000000.0,
+   "stars_plus_hot_fraction": [
+    0.12,
+    0.06
+   ]
+  },
+  "M31": {
+   "beta": [
+    0.37,
+    0.02,
+    0.04
+   ],
+   "core_kpc": [
+    4.0,
+    3.0,
+    7.0
+   ],
+   "median_stellar_mass_msun": 130000000000.0,
+   "redshift": 0.12,
+   "mean_virial_mass_msun": 4200000000000.0,
+   "stars_plus_hot_fraction": [
+    0.07,
+    0.02
+   ]
+  },
+  "2M31": {
+   "beta": [
+    0.37,
+    0.01,
+    0.02
+   ],
+   "core_kpc": [
+    10.0,
+    3.0,
+    3.0
+   ],
+   "median_stellar_mass_msun": 220000000000.00003,
+   "redshift": 0.15,
+   "mean_virial_mass_msun": 12000000000000.0,
+   "stars_plus_hot_fraction": [
+    0.06,
+    0.01
+   ]
+  }
+ }
+}

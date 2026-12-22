@@ -297,7 +297,7 @@ projector and coupling to the clock. It assumes a controlled
 interval with no other kicks. The same x must apply at home
 and in the proposed free flights for a rate limit to transfer.
 
-The [available port](../chime/ports.py) has triplet projector
+The [available port](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) has triplet projector
 $P_0$ with $n_1^\dagger P_0 n_1=2/5$. Starting along $n_1$,
 only this ray and the orthogonal part of $P_0 n_1$ participate.
 In this basis the generator divided by $\pi$ has diagonal

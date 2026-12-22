@@ -164,7 +164,7 @@ home's ordered local contacts, whether the contacts exchanged
 hands, the opening differences and the sign readings in the
 first report. These orders themselves reveal incidence. They
 are reserved for the hand experiment. Test every placement
-of the Level 2 [pulse and analyzer design](../../unison_weave/law.py).
+of the Level 2 [pulse and analyzer design](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py).
 A crossing in this report applies the same pulse twice on
 the incoming hand. Trace the ordered contacts backwards to
 the initial preparation. Compare against a separate

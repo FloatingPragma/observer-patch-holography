@@ -156,7 +156,7 @@ Phase reversal is a changed instrument. There is a second check
 **using only Duet**. The contact rotation fixing 0 with
 $(1,4,6)\mapsto(6,1,4)$ sends 2 to 15. At that remote home the three
 quiet axes exchange 0 and 5 while 1 stays fixed. The
-[port vectors](../../../chime/ports.py) have equal pairwise dot
+[port vectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) have equal pairwise dot
 products $1/\sqrt5$. Reflection exchanging the two vectors fixes
 the score axis 1. For $P_n=(I-nn^\top-i[n]_\times)/2$, reflection
 together with complex conjugation sends $P_n$ to the corresponding

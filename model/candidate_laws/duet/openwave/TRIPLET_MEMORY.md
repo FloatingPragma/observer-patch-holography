@@ -51,7 +51,7 @@ nonaxial ports the ground weights are
 $(2-\sqrt3)(2/5)(1\mp1/\sqrt5)^2/4$. The factor $2/5$ is the
 overlap with the ground and $(1\mp1/\sqrt5)^2/4$ the overlap
 with the launch, both squared, of the turning ray. Both
-follow from the [port projectors](../../chime/ports.py).
+follow from the [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 The code sums the
 [branch operators](../quantum/instrument.py) and checks a direct
 native read at each receiving home. These are calculations of
@@ -125,7 +125,7 @@ $$
      =(2-\sqrt3)\frac6{25}.
 $$
 
-Indeed the [triplet projector](../../chime/ports.py) has ground
+Indeed the [triplet projector](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) has ground
 weight $(1-(n_1\cdot n_p)^2)/2=2/5$ for $p=0,5$. The ground is
 parallel to $n_1$ in the original triplet frame. The turn gives
 that projector phase $\pm\pi/6$.

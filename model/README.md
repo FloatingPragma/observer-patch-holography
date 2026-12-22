@@ -21,7 +21,9 @@ The [runner](executable_model/spindle.py) settles each sphere again and compares
 
 ```sh
 python -m model run --list
-python -m model run unison_reply --level 0 --observer 16
+python -m model run unison_spindle --level 0 --observer 16
+python -m model run unison_loom --level 0 --observer 16
+python -m model run folio --level 0 --observer 16
 python -m model run model/executable_model/example.py
 ```
 

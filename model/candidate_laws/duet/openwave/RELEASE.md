@@ -47,7 +47,7 @@ conditional probabilities. All unused outcomes sum to one because their
 effects on the transported upper doublet are scalar or act on the other hand.
 
 For a bound independent of numerical tolerance, the two rotation axes
-from the [port projectors](../../chime/ports.py) are $(a,-b,0)$ then
+from the [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) are $(a,-b,0)$ then
 $(0,a,-b)$, with $a^2=(1+1/\sqrt5)/2$, $b^2=(1-1/\sqrt5)/2$ and
 $a,b>0$. Put $c=\sqrt3/2$, $s=1/2$. The first rotation sends the positive
 $x$ axis to $v=(c+(1-c)a^2,-(1-c)ab,sb)$. The difference of the two

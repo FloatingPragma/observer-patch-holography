@@ -1,0 +1,67 @@
+# Repair law archive
+
+[Current laws](../candidate_laws/README.md) · [Checksums and inventory](manifest.json) · [Verification and extraction](restore.py)
+
+These 38 earlier laws and one comparison audit preserve the experiments behind the current choices. Each page explains the update rule, the observer comparison, the result and the limitation. Archiving records a research decision. A failed test applies to its stated preparation and detector.
+
+## Find an experiment
+
+| Law or audit | What to look for |
+|---|---|
+| [Accord](accord/README.md) | A transferred memory predicts ticks across the group, but the clocks disagree on the sign of a shift. |
+| [Observer record audit of 18 December 2026](audit_20261218/README.md) | Compare forecasts made before the next report arrives with those made after it. |
+| [Cadence](cadence/README.md) | Boundary size predicts mutual information on the tested cuts. |
+| [Chime](chime/README.md) | Two receivers reconstruct the same field record after settlement. |
+| [Chime II](chime_v2/README.md) | Recover the contact graph and test readings on another sphere. |
+| [Hush](hush/README.md) | Distinguish a predicted vacuum correlation from the run length needed to measure it. |
+| [Paired Seam](paired_seam/README.md) | Use one contact to calibrate loop readings on two different circuits. |
+| [Phase Ledger](phase_ledger/README.md) | Reconstruct completed repairs from the phase record. |
+| [Unison Anvil](unison_anvil/README.md) | Compare a pressure estimate with an independent reading of the weight. |
+| [Unison Aperture](unison_aperture/README.md) | Test what a narrow detector can infer when memory is removed. |
+| [Unison Balance](unison_balance/README.md) | Check whether recoil and a local intensity give the same charge. |
+| [Unison Carry](unison_carry/README.md) | Track an excess to capture without assigning elapsed time to the route. |
+| [Unison Clasp](unison_clasp/README.md) | Resolve opposite impulses on two powered routes. |
+| [Unison Counterflow](unison_counterflow/README.md) | Test the same crossing with two different hand dynamics. |
+| [Unison Crossing](unison_crossing/README.md) | Reverse the charge setting and compare received directions. |
+| [Unison Duplex](unison_duplex/README.md) | Separate a move and a complete oscillation in the same current. |
+| [Unison Dwell](unison_dwell/README.md) | Compare local clock variation and the cost of transfers. |
+| [Unison Fold](unison_fold/README.md) | Look for the earliest change in a remote corner reading. |
+| [Unison Induction](unison_induction/README.md) | Read the charge at launch and again at reception. |
+| [Unison Knot](unison_knot/README.md) | Test what the detector settings and their independence allow one to infer. |
+| [Unison Latch](unison_latch/README.md) | Check sign parity with and without a phase change. |
+| [Unison Opposed](unison_opposed/README.md) | Compare sign predictions at fixed incoming link phases. |
+| [Unison Pair](unison_pair/README.md) | Separate three beam readings and test which signal sets the range. |
+| [Unison Pressure](unison_pressure/README.md) | Check address and clock changes on matched tracks. |
+| [Unison Rail](unison_rail/README.md) | Estimate a weight from a pair of receivers. |
+| [Unison Relay](unison_relay/README.md) | Test when a measured sign can redirect a departing load. |
+| [Unison Reply](unison_reply/README.md) | Ask which earlier reports predict the next contacts. |
+| [Unison Reserve](unison_reserve/README.md) | Check whether field payments preserve conditional fairness. |
+| [Unison Return Field](unison_return_field/README.md) | Test one frequency against many return records. |
+| [Unison Ring](unison_ring/README.md) | Bound the central electric cost while retaining the path statistics. |
+| [Unison Rise](unison_rise/README.md) | Compare later arrivals against a calibration from one round trip. |
+| [Unison Shuttle](unison_shuttle/README.md) | Track what remains in the record after a pair disappears. |
+| [Unison Strip Relay](unison_strip_relay/README.md) | Check whether adjacency and unsigned counts already predict the readings. |
+| [Unison Tally](unison_tally/README.md) | Predict final counters on held-out tracks. |
+| [Unison Thread](unison_thread/README.md) | Compare a delayed phase measurement to erasure at the last moving contact. |
+| [Unison Tide](unison_tide/README.md) | Predict positions and signs on fresh spheres. |
+| [Unison Twin](unison_twin/README.md) | Compare a traveller's clock to a home clock using different time conventions. |
+| [Unison Weave](unison_weave/README.md) | Test a carried phase against erasure at an earlier contact. |
+| [Unison Work](unison_work/README.md) | Count failures as well as completed transfers when comparing signed work. |
+
+## Recover the original files
+
+Run the first command at the repository root to verify every package. The second verifies and extracts one law. The last reconstructs the full set of archived folders. Choose fresh output directories.
+
+```sh
+python model/archived_laws/restore.py
+python model/archived_laws/restore.py unison_latch --into latch-replay
+python model/archived_laws/restore.py --into all-replays
+```
+
+All 6,636 original files retain their paths under `model/candidate_laws/`, executable bits and contents. The packages include code, documentation, tests, measurements and controls as committed. The largest datasets use multiple independent tar files. The manifest identifies the source revision, compressed byte counts and SHA-256 digests. The per-law pages here are later summaries. Consult the original files to reproduce a result.
+
+Some runs import other laws, the common carrier, the Collider or external data. For comparisons that depend on the original layout, use a separate checkout of the source revision in the manifest, or put the extracted directories alongside the other laws in a separate copy of that version. The [support files](../law_support/README.md) let the current runners keep reading their historical controls.
+
+## Earlier archives
+
+The [December 17 snapshot](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws) preserves earlier rules and the original test environment for [Interval Echo](../candidate_laws/interval_echo/README.md) and [Mamenas–Visser](../candidate_laws/mamenas_visser/README.md). Both are back in the current collection. [Reciprocal Seam](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-reciprocal-seam-final-2026-12-18/model/candidate_laws) remains in its own historical snapshot.

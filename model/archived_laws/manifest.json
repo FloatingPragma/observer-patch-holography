@@ -1,0 +1,520 @@
+{
+  "source": "4d3146a12941fea80086e9f89e8f69ee3890fb17",
+  "laws": {
+    "accord": {
+      "files": 39,
+      "parts": [
+        {
+          "file": "accord.tgz",
+          "bytes": 138914,
+          "sha256": "b2ed82f6dd86ff330e534b5270163d665e0745026b3e4ce530d9e8c254f30b50"
+        }
+      ]
+    },
+    "audit_20261218": {
+      "files": 21,
+      "parts": [
+        {
+          "file": "audit_20261218.tgz",
+          "bytes": 19501473,
+          "sha256": "ddd442a657a08ec8b728ae76d3828280735dc2abdfa9c861adbf6e72f4efbecd"
+        }
+      ]
+    },
+    "cadence": {
+      "files": 22,
+      "parts": [
+        {
+          "file": "cadence.tgz",
+          "bytes": 32148106,
+          "sha256": "d78e5d2f09d140f4d7ab43e46d0b960819f57f3f542446ee60671ee308089b63"
+        }
+      ]
+    },
+    "chime": {
+      "files": 77,
+      "parts": [
+        {
+          "file": "chime.tgz",
+          "bytes": 28491183,
+          "sha256": "a76d8252d8818af05f2063b6fc9c1a2845e66c32cd6f53abf5f3144ac899b03c"
+        }
+      ]
+    },
+    "chime_v2": {
+      "files": 121,
+      "parts": [
+        {
+          "file": "chime_v2.tgz",
+          "bytes": 174920,
+          "sha256": "24a6d17d1b336723b46dc8f56c08b174ce5304e4a60ec83b6f140ac3701f3f14"
+        },
+        {
+          "file": "chime_v2.data-01.tgz",
+          "bytes": 46008408,
+          "sha256": "dd57bd786e0f12b156d826ea5717f8c6d1f009e169cfdc50ad6047f2daddfdfe"
+        },
+        {
+          "file": "chime_v2.data-02.tgz",
+          "bytes": 44922623,
+          "sha256": "eafce8a577d9b22c2b2311974158b8dd0c92f94f252653993740c4d1818f5ad1"
+        },
+        {
+          "file": "chime_v2.data-03.tgz",
+          "bytes": 34155874,
+          "sha256": "a56a9120b48fbf0762fcd73da3d159910c754c940dca508d07f1535dc5db224b"
+        }
+      ]
+    },
+    "hush": {
+      "files": 15,
+      "parts": [
+        {
+          "file": "hush.tgz",
+          "bytes": 48086,
+          "sha256": "be510c809755b18575d2084e70ae1214415e123de7e78f7d09eab11579a06378"
+        }
+      ]
+    },
+    "paired_seam": {
+      "files": 218,
+      "parts": [
+        {
+          "file": "paired_seam.tgz",
+          "bytes": 414643,
+          "sha256": "4e5e95123a90c7e3a144fd2f0bccbe27acef465baf0e27b9152856c5ecaf9afe"
+        }
+      ]
+    },
+    "phase_ledger": {
+      "files": 15,
+      "parts": [
+        {
+          "file": "phase_ledger.tgz",
+          "bytes": 96159,
+          "sha256": "497e5be35e72387b02bc16f74e345248e224d7b19022cc3bdc5809c138ebb05d"
+        }
+      ]
+    },
+    "unison_anvil": {
+      "files": 58,
+      "parts": [
+        {
+          "file": "unison_anvil.tgz",
+          "bytes": 108492,
+          "sha256": "34795d835ae48983dffa0adf51fc11923e3e3c0e251e86bc699e7d0dbf09f6b7"
+        }
+      ]
+    },
+    "unison_aperture": {
+      "files": 28,
+      "parts": [
+        {
+          "file": "unison_aperture.tgz",
+          "bytes": 61221,
+          "sha256": "ab4b692f9ee6849a6b6fef3ab4261362253959605714365703b6bb814a7ec4a8"
+        }
+      ]
+    },
+    "unison_balance": {
+      "files": 13,
+      "parts": [
+        {
+          "file": "unison_balance.tgz",
+          "bytes": 25289,
+          "sha256": "bf6d6b0a6fc22a265cb19170c1a8686d941a7e558cf93122c2365ddc662dcc98"
+        }
+      ]
+    },
+    "unison_carry": {
+      "files": 5,
+      "parts": [
+        {
+          "file": "unison_carry.tgz",
+          "bytes": 7267,
+          "sha256": "10f2820c6dc44715f640bbb021fe0a1726e77015bb6ece51f16fe0689d824644"
+        }
+      ]
+    },
+    "unison_clasp": {
+      "files": 19,
+      "parts": [
+        {
+          "file": "unison_clasp.tgz",
+          "bytes": 1082818,
+          "sha256": "7d3aaa871d6adbdcfda7567615f2881584d9ecd765490fda3eb22ec9728ba9b9"
+        }
+      ]
+    },
+    "unison_counterflow": {
+      "files": 14,
+      "parts": [
+        {
+          "file": "unison_counterflow.tgz",
+          "bytes": 29900,
+          "sha256": "d44042b3b588caa4fb62d460714610d08411a52f91c02673874b4302283472d6"
+        }
+      ]
+    },
+    "unison_crossing": {
+      "files": 7,
+      "parts": [
+        {
+          "file": "unison_crossing.tgz",
+          "bytes": 11855,
+          "sha256": "ac44c6d1b32ccf4307cccc63990806a0b4e565710a50bdc35e73621c62a293fc"
+        }
+      ]
+    },
+    "unison_duplex": {
+      "files": 12,
+      "parts": [
+        {
+          "file": "unison_duplex.tgz",
+          "bytes": 26868,
+          "sha256": "2499b2775702b848f7f05e4583e6fdf3a2f949dfc52bd7ed3a3bf20a537aff15"
+        }
+      ]
+    },
+    "unison_dwell": {
+      "files": 259,
+      "parts": [
+        {
+          "file": "unison_dwell.tgz",
+          "bytes": 34707087,
+          "sha256": "feb9c59004b1af85e4c94f83678e3b82059dd02dd7a343527a121bec35ce0f6b"
+        }
+      ]
+    },
+    "unison_fold": {
+      "files": 3,
+      "parts": [
+        {
+          "file": "unison_fold.tgz",
+          "bytes": 2754,
+          "sha256": "b52c3f5aa9d6a964552f699a49b780c27a2acd878e4acc4c0d0a0c840ba87b7b"
+        }
+      ]
+    },
+    "unison_induction": {
+      "files": 17,
+      "parts": [
+        {
+          "file": "unison_induction.tgz",
+          "bytes": 36640,
+          "sha256": "f9a9c7a18c5a44017830fb00c951d832f305a8170a2899784bd49fcc9e0774b6"
+        }
+      ]
+    },
+    "unison_knot": {
+      "files": 135,
+      "parts": [
+        {
+          "file": "unison_knot.tgz",
+          "bytes": 14220776,
+          "sha256": "8a2ab7220d61ff508a9ecdc351d598ba04e4aca572e18793bfb6fb62f6528d37"
+        }
+      ]
+    },
+    "unison_latch": {
+      "files": 371,
+      "parts": [
+        {
+          "file": "unison_latch.tgz",
+          "bytes": 587758,
+          "sha256": "28def9930e1273d53347090b06ab45db0849fbdbc0bd1ebca60b196e2ca85c39"
+        },
+        {
+          "file": "unison_latch.data-01.tgz",
+          "bytes": 45703888,
+          "sha256": "cd784338836d2c993bb5a570673a22fe306e0b426ea884e6aa19efbd6df1ed2b"
+        },
+        {
+          "file": "unison_latch.data-02.tgz",
+          "bytes": 29738326,
+          "sha256": "c4c3fae33a7c1d4500277a12f1a5e529feb30f4ae855209352cb5c0dbc48a89e"
+        }
+      ]
+    },
+    "unison_opposed": {
+      "files": 21,
+      "parts": [
+        {
+          "file": "unison_opposed.tgz",
+          "bytes": 52268,
+          "sha256": "fb21b088f5b9cbc77dc42865b5237a345c89687eed1dc05d50fc7ed896c4b4d1"
+        }
+      ]
+    },
+    "unison_pair": {
+      "files": 12,
+      "parts": [
+        {
+          "file": "unison_pair.tgz",
+          "bytes": 26719,
+          "sha256": "d234bc469dfc141fe2811fc96bf329779d6e311e8eafc67ca92de9fba6100b80"
+        }
+      ]
+    },
+    "unison_pressure": {
+      "files": 15,
+      "parts": [
+        {
+          "file": "unison_pressure.tgz",
+          "bytes": 26356,
+          "sha256": "80dd3a7a27b4d115570364b8a13fb5526cecb7a4696e47f8d1512ea57bf4aa68"
+        }
+      ]
+    },
+    "unison_rail": {
+      "files": 11,
+      "parts": [
+        {
+          "file": "unison_rail.tgz",
+          "bytes": 25461,
+          "sha256": "8e712cb3b67dc65f63ab17019b2ebfa6226825292c986a486a386db7277211c3"
+        }
+      ]
+    },
+    "unison_relay": {
+      "files": 589,
+      "parts": [
+        {
+          "file": "unison_relay.tgz",
+          "bytes": 829973,
+          "sha256": "e265f0d856c06a824d5ad744c9e7f4be6523d405e4986ffa5ba11653ba100f92"
+        },
+        {
+          "file": "unison_relay.data-01.tgz",
+          "bytes": 37741327,
+          "sha256": "b35194ccd9d78c508de0354f7d9adc82418cc01d4cdde1ef8854beda63c517b0"
+        },
+        {
+          "file": "unison_relay.data-02.tgz",
+          "bytes": 35364584,
+          "sha256": "4a164f71ab223fefd0081bf855c155c4eed4f017b29e154f1c508c78bf8a49b3"
+        },
+        {
+          "file": "unison_relay.data-03.tgz",
+          "bytes": 25163261,
+          "sha256": "716e458e60f5289aff8ca358d444216b173c34fefc3a174e493bf4675d684e24"
+        },
+        {
+          "file": "unison_relay.data-04.tgz",
+          "bytes": 22020111,
+          "sha256": "ea3537e67d2ae94bc0f5c5bc63ce4686b2dc9c639e7c7a7e47259b98e65ff8dd"
+        },
+        {
+          "file": "unison_relay.data-05.tgz",
+          "bytes": 28280027,
+          "sha256": "e764a3bf93280c11c22f3ed6e5539e665bcb3d04e35230557d660ac3c647ee47"
+        },
+        {
+          "file": "unison_relay.data-06.tgz",
+          "bytes": 9316332,
+          "sha256": "42d1a94befec34e410209c07d2d1d0e2cb00a56cdbea2bf12e7e817d0866cb84"
+        }
+      ]
+    },
+    "unison_reply": {
+      "files": 137,
+      "parts": [
+        {
+          "file": "unison_reply.tgz",
+          "bytes": 3428082,
+          "sha256": "7de316cb7f13481813ee0b38cf5d578372d552c332ed6f8983d614e0aaaa0069"
+        }
+      ]
+    },
+    "unison_reserve": {
+      "files": 7,
+      "parts": [
+        {
+          "file": "unison_reserve.tgz",
+          "bytes": 12379,
+          "sha256": "93b832a7df94db9d44f2ea9450c7f87ef90426e029cb9a97035241ca907e297c"
+        }
+      ]
+    },
+    "unison_return_field": {
+      "files": 16,
+      "parts": [
+        {
+          "file": "unison_return_field.tgz",
+          "bytes": 32024,
+          "sha256": "608e3145d88efe1905683308dfc3523dd1ca066ba8bbdd8b4b720c47cde9858d"
+        }
+      ]
+    },
+    "unison_ring": {
+      "files": 8,
+      "parts": [
+        {
+          "file": "unison_ring.tgz",
+          "bytes": 10699,
+          "sha256": "bbed8f6fb3691c27efb3f3f05d5961a25e8a902b80cc1d3a00b889e14089c1b4"
+        }
+      ]
+    },
+    "unison_rise": {
+      "files": 106,
+      "parts": [
+        {
+          "file": "unison_rise.tgz",
+          "bytes": 39614802,
+          "sha256": "26badd2d5997d6c0080af6ecfa320ebb4f4ff2bfe37bb34f48a8c9985b5e4fb4"
+        }
+      ]
+    },
+    "unison_shuttle": {
+      "files": 1458,
+      "parts": [
+        {
+          "file": "unison_shuttle.tgz",
+          "bytes": 1993902,
+          "sha256": "d3ee4237e294c00a9dfbbb274900031edf04e3690ec4622d43ce8d78423e72bb"
+        },
+        {
+          "file": "unison_shuttle.data-01.tgz",
+          "bytes": 43053301,
+          "sha256": "07c2867d2b8717c9ac54776199ce11e5efc5e6a9ecf1ff9ed92da910ea5a90c7"
+        },
+        {
+          "file": "unison_shuttle.data-02.tgz",
+          "bytes": 44618990,
+          "sha256": "824f6c8656c6b25ed299a60391633f76999caa53ff7d49ef887f278f0d0cbe7f"
+        },
+        {
+          "file": "unison_shuttle.data-03.tgz",
+          "bytes": 41434069,
+          "sha256": "11d03189694b967b06b76b68b7260643ae46992f27dc26c44507c0ec45279b79"
+        },
+        {
+          "file": "unison_shuttle.data-04.tgz",
+          "bytes": 46151374,
+          "sha256": "91a5ddeab6e02133c99328304995febae4b57cc63e2d2d2b51ae2aa34d37d99c"
+        },
+        {
+          "file": "unison_shuttle.data-05.tgz",
+          "bytes": 44726824,
+          "sha256": "0f0082b127b72d4a49f8369735e32ca70e181a482b560c32561e6c45f00540e4"
+        },
+        {
+          "file": "unison_shuttle.data-06.tgz",
+          "bytes": 44254460,
+          "sha256": "5a1523c665b2244ec23b0de98172c8778d973f7d85f1709b5ce9fd94ff872341"
+        },
+        {
+          "file": "unison_shuttle.data-07.tgz",
+          "bytes": 23040859,
+          "sha256": "8f5927dd5d553b1b398d8277c754538a7eba7c927313451051e5f7fa05b59367"
+        }
+      ]
+    },
+    "unison_strip_relay": {
+      "files": 13,
+      "parts": [
+        {
+          "file": "unison_strip_relay.tgz",
+          "bytes": 27212,
+          "sha256": "cb310094049a2849a36fd7318b53452cfd814da3480f45f4125954105df86c07"
+        }
+      ]
+    },
+    "unison_tally": {
+      "files": 17,
+      "parts": [
+        {
+          "file": "unison_tally.tgz",
+          "bytes": 30568,
+          "sha256": "698434bf2094cf94cc58537be0841fac6a7b6d076cbe0c4d70c3a26b46ff5b0b"
+        }
+      ]
+    },
+    "unison_thread": {
+      "files": 2565,
+      "parts": [
+        {
+          "file": "unison_thread.tgz",
+          "bytes": 4028935,
+          "sha256": "98fdf9e7425f2ed4c9dcb11deb9dc6d7b8de0eaf6f2543038fa142ea2e3babf3"
+        },
+        {
+          "file": "unison_thread.data-01.tgz",
+          "bytes": 38327165,
+          "sha256": "5918641a725ccf983bdff4ae27087092342bdf85415fa6b234d51cf7000e6fc9"
+        },
+        {
+          "file": "unison_thread.data-02.tgz",
+          "bytes": 38197994,
+          "sha256": "d6c772029fb0b438b4d95ce6e00a9a83cd1ed39f51af4a892449e7c39776c606"
+        },
+        {
+          "file": "unison_thread.data-03.tgz",
+          "bytes": 37527003,
+          "sha256": "a01b65f8c4aca19f2a01b583b22f661794baee4e453a89d1ca079beab12372c5"
+        },
+        {
+          "file": "unison_thread.data-04.tgz",
+          "bytes": 36215560,
+          "sha256": "53d306c8b1695fbb0d68876ef5453dc849a096c214c2749be7fd646bdc810625"
+        },
+        {
+          "file": "unison_thread.data-05.tgz",
+          "bytes": 41537304,
+          "sha256": "f343b5f95364d2211989984f56573d4adbbf1dbee9e3bb07aa9eff991179e835"
+        },
+        {
+          "file": "unison_thread.data-06.tgz",
+          "bytes": 35837303,
+          "sha256": "fefe94da4a8a5ad537d02166b74a2f83beb47b6daf0333ba0eb85222b904e4d9"
+        },
+        {
+          "file": "unison_thread.data-07.tgz",
+          "bytes": 15230666,
+          "sha256": "23b01d8fe47ff34bd59aa3c5b5edac34399ada0dca9ad51ef790e11ca41156d1"
+        }
+      ]
+    },
+    "unison_tide": {
+      "files": 84,
+      "parts": [
+        {
+          "file": "unison_tide.tgz",
+          "bytes": 20224706,
+          "sha256": "b247b4d5f2e583187a3ae322ef42406831a5f628d33483a68f1853724362bd06"
+        }
+      ]
+    },
+    "unison_twin": {
+      "files": 8,
+      "parts": [
+        {
+          "file": "unison_twin.tgz",
+          "bytes": 14243,
+          "sha256": "a133b19d8d5f8e5cd47c624556380301c38466d98a498b5933557808487f2801"
+        }
+      ]
+    },
+    "unison_weave": {
+      "files": 95,
+      "parts": [
+        {
+          "file": "unison_weave.tgz",
+          "bytes": 17418861,
+          "sha256": "be7c2a0f4fffc682620a19606b5825ab2156baafd8c12a81476e1bc09fcd105f"
+        }
+      ]
+    },
+    "unison_work": {
+      "files": 5,
+      "parts": [
+        {
+          "file": "unison_work.tgz",
+          "bytes": 7058,
+          "sha256": "4e4351dcf47f2198d6056fbbf5472073d86695a2e716e1c9e3193944b60e0592"
+        }
+      ]
+    }
+  }
+}

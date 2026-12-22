@@ -30,7 +30,7 @@ load words, stopping flags, electric means and loop means
 when the other settings are held fixed.
 
 After the terminal turns and possible exchange, both homes
-are measured. The [read](../../unison_weave/law.py) resets
+are measured. The [read](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py) resets
 the two hands independently of their answers. The changed
 rotations therefore have no later effect on those hands or
 on any other hand. This includes delivery through the local

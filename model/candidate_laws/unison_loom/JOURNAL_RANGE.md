@@ -63,7 +63,7 @@ whole ball at each step. In particular a start at any active \(b\)
 returns via that relay exactly when \(b+2d\le T\). Different contact
 interleavings respecting the local lists preserve these lags. This
 only describes previous-version references. Within-write operations
-have a [separate order](../unison_tide/ORDER.md).
+have a [separate order](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_tide/ORDER.md).
 
 **Independent clock convention.** At home 0 subtract the [intensity
 counter](TICK.md) at the start from its count at the return. For

@@ -109,7 +109,7 @@ one recorded sign carries both. Extra whole turns of a home's clock then change 
 recorded signs, where Loom's single phase is blind to them.
 
 [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
-[Port algebra](../model/candidate_laws/unison_weave/ALGEBRA.md) ·
+[Port algebra](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md) ·
 [Field response](../model/candidate_laws/unison_spindle/RECIPROCAL.md) ·
 [Clock](../model/candidate_laws/unison_spindle/CLOCK.md)
 

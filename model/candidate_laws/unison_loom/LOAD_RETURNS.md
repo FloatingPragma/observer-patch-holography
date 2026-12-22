@@ -48,7 +48,7 @@ cycles here. No private state or twin run enters the readings.
 
 Call 1 a single, 0 a vacancy and 2 a double. At a contact of
 a single with a discrepancy of sign k (−1 or +1), the
-[repair](../chime/sphere.py) sends the discrepancy across or
+[repair](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) sends the discrepancy across or
 leaves it in place. The combined load is conserved. The
 comparison sign alone decides the allocation. Its electric
 mean cancels in the opening difference. For the finite audit

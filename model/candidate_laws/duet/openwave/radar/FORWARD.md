@@ -73,7 +73,7 @@ The [independent beat](SHARP.md) tests that relation on another route.
 
 ### What survives the sum over ports
 
-Use the [port frame](../../../chime/ports.py) on the triplet.
+Use the [port frame](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) on the triplet.
 Write $g=N_1$ for the real ground direction in that frame and
 $P_u=(I-N_u N_u^\top-i[N_u]_\times)/2$ for the turning projector.
 A moving hand with sign $t$ receives $I+B_tP_u$ where

@@ -94,7 +94,7 @@ $$
 The two numbers use different active contacts and the same final
 one. Over all triples at all homes, the minimum maximum-component
 distance between distinct predictions is about **.03081098**.
-An independent calculation from the [upper projectors](../../../chime/ports.py)
+An independent calculation from the [upper projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 certifies a lower bound of .03081. For each final sign it checks
 all 351 pairs of triples with 160-bit ball arithmetic. It uses
 $U_p^n=I+(e^{-in\pi/6}-1)Q_p$ on the doublet, with one incoming

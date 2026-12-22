@@ -108,7 +108,7 @@ all link phases to the end leaves the map $U^\dagger F^{3+k}UF$,
 where $U$ is the first turn and $k=0$ on Direct, 1 otherwise.
 
 At port 0 the ground projection on the turning triplet ray has
-weight $2/5$ from the [port frame](../../../chime/ports.py).
+weight $2/5$ from the [port frame](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 The fraction outside the ground after the turn is therefore
 $\chi=12(1-\sqrt3/2)/25$ for either sense. The two other triplet
 levels have equal score 1. Put

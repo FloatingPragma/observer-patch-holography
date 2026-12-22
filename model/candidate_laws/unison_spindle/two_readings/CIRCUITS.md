@@ -17,7 +17,7 @@ Use the first active report of unpulsed Unison Spindle on a finite
 closed triangulation. Assume each corner has five or six incident
 contacts, each pair of corners shares at most one contact, and
 the circuit has distinct consecutive ports, including at the join.
-Use the [three registered ports](../../unison_weave/law.py). The
+Use the [three registered ports](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py). The
 four-colour construction preserves distinct colours on each
 triangle. On refinement the three new colours are the distinct
 nonzero pairwise XORs of the old ones. An old corner gets zero.
@@ -51,7 +51,7 @@ Detector errors are independent and centred. They drop out of M.
 
 Holding other contrasts fixed, every first trace is a linear
 combination of $1,\cos z,\sin z$ in a single incident contrast.
-This follows from the [two rank-one port projectors](../../chime/ports.py).
+This follows from the [two rank-one port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 The exponential generating function of the Hermite polynomials gives
 
 $$

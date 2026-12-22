@@ -14,6 +14,12 @@ from . import growing_view
 from .clock import HERE
 
 LAWS = HERE.parent
+SUPPORT = Path(consensus.__file__).resolve().parents[1]
+
+
+def source_root(law):
+    """Keep the original receipt keys when opening the Rise comparison."""
+    return SUPPORT if law == 'rise' else LAWS
 
 
 def archives():
@@ -23,7 +29,7 @@ def archives():
     for key in ('1801', '1802', '1803', '1804', '2804', '3804', 'series'):
         yield 'arc', base/'round_screen'/'records'/key
     for key in ('panel', 'reach', 'pair', 'duplex'):
-        yield 'rise', LAWS/'unison_rise'/'records'/key
+        yield 'rise', source_root('rise')/'unison_rise'/'records'/key
     for law in ('loom', 'spindle'):
         for extra in ('', 'clock_replica'):
             root = LAWS/('unison_'+law)/extra
@@ -167,7 +173,7 @@ def check(law, path, cache):
     hist = consensus.seals(d, T, root, book)
     if sum(hist.values()) != N:
         raise ValueError('missing seal')
-    return dict(files={p.relative_to(LAWS).as_posix():sha256(p.read_bytes()).hexdigest()
+    return dict(files={p.relative_to(source_root(law)).as_posix():sha256(p.read_bytes()).hexdigest()
                        for p in files(law, path)}, graph=signature, homes=N, corners=corners,
                 writes=T, diameter=int(d.max()), seals=hist, receivers=list(peers),
                 active_sha256=root, signs=int(np.count_nonzero(signs)), events=N*(T+1),

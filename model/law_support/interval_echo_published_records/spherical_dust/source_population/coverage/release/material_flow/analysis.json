@@ -1,0 +1,4640 @@
+{
+ "input_sha256": {
+  "records.json": "2687cc7cf82cad54cddc10ab269eeaf14b564839699a0504e30f9c4c03e14da1",
+  "matched.json": "9195ca92d6d78eeccd43714ec2b639df22316c26c8809bce1b914654335c265b"
+ },
+ "panels": {
+  "20/8": {
+   "binding": {
+    "wrong_contact_probability_by_word": [
+     0.016249526644851096,
+     0.016249526644851096,
+     0.014595851975299444,
+     0.017977525298139316
+    ],
+    "all_time_facing_excess": [
+     0.047373078027507044,
+     0.05061399009656973
+    ]
+   },
+   "comoving_order": {
+    "00": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 16.245827361889837
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 0.24579670877503546
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 0.24579670877503546
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 8.123577348401483
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 1349,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 16.245827361889837
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 0.24579670877503546
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998594507,
+         1.9999999987438337
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.49719079938666,
+         389.50427274903336
+        ],
+        "more_E": [
+         373.24853320457856,
+         373.2513634374968
+        ],
+        "tracer_separation": 1.2497054502347282e-09,
+        "energy_lower": 0.24579670877503546
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 8.123577348401483
+     }
+    },
+    "01": {
+     "original": {
+      "strict_comparisons": 145,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         8.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8908720925688525,
+         1.890873420794802
+        ],
+        "more_N": [
+         1.8940961868770945,
+         1.8940974953352518
+        ],
+        "fewer_E": [
+         368.2241902341644,
+         368.2290592471268
+        ],
+        "more_E": [
+         363.7991830535969,
+         363.8019772311569
+        ],
+        "tracer_separation": 0.0032227660822925497,
+        "energy_lower": 4.422213003007471
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.8776887168096443,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 2.2111065015037354
+     },
+     "combined": {
+      "strict_comparisons": 1332,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         8.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8908720925688525,
+         1.890873420794802
+        ],
+        "more_N": [
+         1.8940961868770945,
+         1.8940974953352518
+        ],
+        "fewer_E": [
+         368.2241902341644,
+         368.2290592471268
+        ],
+        "more_E": [
+         363.7991830535969,
+         363.8019772311569
+        ],
+        "tracer_separation": 0.0032227660822925497,
+        "energy_lower": 4.422213003007471
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.8776887168096443,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 2.2111065015037354
+     }
+    },
+    "10": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998587498,
+         1.9999999987372004
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.99653376510184,
+         390.0036202528585
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.2563388107622586e-09,
+        "energy_lower": 16.245434568232554
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998587498,
+         1.9999999987372004
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.99653376510184,
+         390.0036202528585
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.2563388107622586e-09,
+        "energy_lower": 0.24540446476325428
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998587498,
+         1.9999999987372004
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.99653376510184,
+         390.0036202528585
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.2563388107622586e-09,
+        "energy_lower": 0.24540446476325428
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 8.123211387264519
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 1348,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999998587498,
+         1.9999999987372004
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.99653376510184,
+         390.0036202528585
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.2563388107622586e-09,
+        "energy_lower": 16.245434568232554
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999981758248417,
+         1.9999981812539787
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.995913159179,
+         390.00299964129727
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.818739560510707e-06,
+        "energy_lower": 0.2454518752529804
+       },
+       "both": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999981758248417,
+         1.9999981812539787
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         389.995913159179,
+         390.00299964129727
+        ],
+        "more_E": [
+         373.74826706992405,
+         373.7510991968693
+        ],
+        "tracer_separation": 1.818739560510707e-06,
+        "energy_lower": 0.2454518752529804
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 8.123211387264519
+     }
+    },
+    "11": {
+     "original": {
+      "strict_comparisons": 145,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 559,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 1314,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     }
+    },
+    "facing/dense": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992778494,
+         1.9999999993844575
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49627241426043,
+         373.5032073729032
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 6.090816739856564e-10,
+        "energy_lower": 8.11950872310183
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992778494,
+         1.9999999993844575
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49627241426043,
+         373.5032073729032
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 6.090816739856564e-10,
+        "energy_lower": 0.11948455492288446
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992778494,
+         1.9999999993844575
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49627241426043,
+         373.5032073729032
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 6.090816739856564e-10,
+        "energy_lower": 0.11948455492288446
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060446802778415
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8067416680389865,
+         1.80674343559534
+        ],
+        "more_N": [
+         1.8087010094540958,
+         1.8087027680274685
+        ],
+        "fewer_E": [
+         336.2226585397107,
+         336.2273111681742
+        ],
+        "more_E": [
+         333.1734540850287,
+         333.17612806653347
+        ],
+        "tracer_separation": 0.0019575738587558345,
+        "energy_lower": 3.0465304731772562
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.8939702174904435,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.5232652365886281
+     },
+     "combined": {
+      "strict_comparisons": 1349,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999066330735,
+         1.9999990702144865
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49717465410674,
+         373.5041096211256
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 9.297790526385796e-07,
+        "energy_lower": 8.120410962948142
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999066330735,
+         1.9999990702144865
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49717465410674,
+         373.5041096211256
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 9.297790526385796e-07,
+        "energy_lower": 0.1207331572883934
+       },
+       "both": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999066330735,
+         1.9999990702144865
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49717465410674,
+         373.5041096211256
+        ],
+        "more_E": [
+         365.37396347255896,
+         365.3767636911586
+        ],
+        "tracer_separation": 9.297790526385796e-07,
+        "energy_lower": 0.1207331572883934
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060446802778415
+     }
+    },
+    "facing/sparse": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 8.120428123424915
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 0.1204105390087129
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 0.1204105390087129
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060321776619759
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 1349,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 8.120428123424915
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 0.1204105390087129
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999992697013,
+         1.9999999993769177
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         370.2595001913026,
+         370.26640503511857
+        ],
+        "more_E": [
+         362.13628428359914,
+         362.1390720678777
+        ],
+        "tracer_separation": 6.166214205904907e-10,
+        "energy_lower": 0.1204105390087129
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060321776619759
+     }
+    },
+    "reversed/dense": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         4.0,
+         3
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999679344647,
+         1.9999999686530996
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49584120301114,
+         373.50433476793347
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 3.134043957686572e-08,
+        "energy_lower": 8.119561564930677
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         4.0,
+         3
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999679344647,
+         1.9999999686530996
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49584120301114,
+         373.50433476793347
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 3.134043957686572e-08,
+        "energy_lower": 0.11953578545868737
+       },
+       "both": {
+        "fewer": [
+         4.0,
+         3
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999999679344647,
+         1.9999999686530996
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49584120301114,
+         373.50433476793347
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 3.134043957686572e-08,
+        "energy_lower": 0.11953578545868737
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060391110553979
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8067413574188917,
+         1.8067431249766657
+        ],
+        "more_N": [
+         1.8087009624109427,
+         1.8087027209845317
+        ],
+        "fewer_E": [
+         336.2225397767622,
+         336.22719240440387
+        ],
+        "more_E": [
+         333.17330132107,
+         333.17597530196167
+        ],
+        "tracer_separation": 0.001957837434277021,
+        "energy_lower": 3.0465644748005047
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.8939798946153376,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.5232822374002524
+     },
+     "combined": {
+      "strict_comparisons": 1349,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999990659365139,
+         1.9999990698210852
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49611266845636,
+         373.50304762561615
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 9.301724539501066e-07,
+        "energy_lower": 8.1198330303759
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999990659365139,
+         1.9999990698210852
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49611266845636,
+         373.50304762561615
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 9.301724539501066e-07,
+        "energy_lower": 0.12015114329282639
+       },
+       "both": {
+        "fewer": [
+         2.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.9999990659365139,
+         1.9999990698210852
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         373.49611266845636,
+         373.50304762561615
+        ],
+        "more_E": [
+         365.3734794213357,
+         365.37627963808046
+        ],
+        "tracer_separation": 9.301724539501066e-07,
+        "energy_lower": 0.12015114329282639
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060391110553979
+     }
+    },
+    "reversed/sparse": {
+     "original": {
+      "strict_comparisons": 154,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 8.120671614329922
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 0.12065487273118869
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 0.12065487273118869
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060675116204692
+     },
+     "held": {
+      "strict_comparisons": 567,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.799027750760085,
+         1.7990295532473641
+        ],
+        "more_N": [
+         1.8051474063857433,
+         1.8051491812177511
+        ],
+        "fewer_E": [
+         337.97622307734315,
+         337.98088782281707
+        ],
+        "more_E": [
+         335.7440999241236,
+         335.746784201509
+        ],
+        "tracer_separation": 0.006117853138379203,
+        "energy_lower": 2.2294388758341483
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.654195060949302,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.1147194379170742
+     },
+     "combined": {
+      "strict_comparisons": 1349,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 8.120671614329922
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 0.12065487273118869
+       },
+       "both": {
+        "fewer": [
+         1.0,
+         2
+        ],
+        "more": [
+         0.0,
+         0
+        ],
+        "fewer_N": [
+         1.999999999277141,
+         1.999999999383802
+        ],
+        "more_N": [
+         1.9999999999935392,
+         2
+        ],
+        "fewer_E": [
+         376.73430722709367,
+         376.7412721820248
+        ],
+        "more_E": [
+         368.6108230179409,
+         368.61363561276374
+        ],
+        "tracer_separation": 6.097371496593951e-10,
+        "energy_lower": 0.12065487273118869
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 4.060675116204692
+     }
+    }
+   },
+   "frozen": {},
+   "whole_board_at_12": {
+    "facing": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      0.04974565579445597,
+      0.049748632931394254
+     ],
+     "K": [
+      -0.05365627039698939,
+      -0.05332272133538574
+     ],
+     "E": [
+      -3.244981873715062,
+      -3.2271147653345906
+     ]
+    },
+    "reversed": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      -0.0497487604075561,
+      -0.04974606767002551
+     ],
+     "K": [
+      0.05333391102484164,
+      0.05366908964189587
+     ],
+     "E": [
+      3.2292293377257693,
+      3.2471740545497596
+     ]
+    }
+   },
+   "outside_at_12": {
+    "facing": {
+     "N": [
+      -0.030386507426362952,
+      -0.03037918927790262
+     ],
+     "B": [
+      -3.2931386434176257e-06,
+      2.6611239538343323e-06
+     ],
+     "K": [
+      -0.10706782058473907,
+      -0.10665620870174175
+     ],
+     "E": [
+      -5.969064641260161,
+      -5.946944611525737
+     ],
+     "surface": [
+      -0.019053241354049844,
+      -0.018961765563653366
+     ]
+    },
+    "reversed": {
+     "N": [
+      0.030379656511702935,
+      0.0303871076976443
+     ],
+     "B": [
+      -2.3769744064705556e-06,
+      3.008486259059584e-06
+     ],
+     "K": [
+      0.10666157481307392,
+      0.1070741167344531
+     ],
+     "E": [
+      5.949167533976038,
+      5.971337614939898
+     ],
+     "surface": [
+      0.01895315040316392,
+      0.01904718795843463
+     ]
+    }
+   }
+  },
+  "80/8": {
+   "binding": {
+    "wrong_contact_probability_by_word": [
+     0.017977525298139316,
+     0.016249526644851096,
+     0.016249526644851096,
+     0.017977525298139316
+    ],
+    "all_time_facing_excess": [
+     0.04729071727736336,
+     0.05070005252949718
+    ]
+   },
+   "comoving_order": {
+    "00": {
+     "original": {
+      "strict_comparisons": 539,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2329,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.828654144202944,
+         1.8286558085386777
+        ],
+        "more_N": [
+         1.8634429501541545,
+         1.8634444359568991
+        ],
+        "fewer_E": [
+         354.8837223031155,
+         354.8885023026834
+        ],
+        "more_E": [
+         351.3475918277972,
+         351.350337771669
+        ],
+        "tracer_separation": 0.0347871416154768,
+        "energy_lower": 3.5333845314465293
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.665310464326519,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.7666922657232647
+     },
+     "combined": {
+      "strict_comparisons": 5236,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.828654144202944,
+         1.8286558085386777
+        ],
+        "more_N": [
+         1.8634429501541545,
+         1.8634444359568991
+        ],
+        "fewer_E": [
+         354.8837223031155,
+         354.8885023026834
+        ],
+        "more_E": [
+         351.3475918277972,
+         351.350337771669
+        ],
+        "tracer_separation": 0.0347871416154768,
+        "energy_lower": 3.5333845314465293
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9499834447297985,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.7666922657232647
+     }
+    },
+    "01": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2326,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8990813326624778,
+         1.899082609953275
+        ],
+        "more_N": [
+         1.9160301157822937,
+         1.9160312808891637
+        ],
+        "fewer_E": [
+         369.6544682815274,
+         369.6593467415261
+        ],
+        "more_E": [
+         368.25467447264367,
+         368.25748570839016
+        ],
+        "tracer_separation": 0.016947505829018716,
+        "energy_lower": 1.3969825731372225
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.6106428217922157,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.6984912865686113
+     },
+     "combined": {
+      "strict_comparisons": 5170,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.987632569232504,
+         1.9876330163718947
+        ],
+        "more_N": [
+         1.9886289294618331,
+         1.988629358211512
+        ],
+        "fewer_E": [
+         387.01948133269764,
+         387.02710634859125
+        ],
+        "more_E": [
+         384.6828172031036,
+         384.68569046025584
+        ],
+        "tracer_separation": 0.000995913089938405,
+        "energy_lower": 2.3337908724417957
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9329158904579096,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.1668954362208979
+     }
+    },
+    "10": {
+     "original": {
+      "strict_comparisons": 509,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2294,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8985351443201064,
+         1.8985364250626964
+        ],
+        "more_N": [
+         1.91602993755266,
+         1.9160311026607664
+        ],
+        "fewer_E": [
+         369.64244292470136,
+         369.6473213053483
+        ],
+        "more_E": [
+         368.2551385275573,
+         368.25794976507507
+        ],
+        "tracer_separation": 0.01749351248996356,
+        "energy_lower": 1.3844931596262882
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.2912453029066892,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.6922465798131441
+     },
+     "combined": {
+      "strict_comparisons": 5108,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9878596690546853,
+         1.9878601120696917
+        ],
+        "more_N": [
+         1.988628932899187,
+         1.9886293616488013
+        ],
+        "fewer_E": [
+         387.047686631184,
+         387.0553119249191
+        ],
+        "more_E": [
+         384.68325227208135,
+         384.68612553085836
+        ],
+        "tracer_separation": 0.0007688208294953647,
+        "energy_lower": 2.3615611003256163
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9506972879326199,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.1807805501628081
+     }
+    },
+    "11": {
+     "original": {
+      "strict_comparisons": 450,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 1978,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 4406,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     }
+    },
+    "facing/dense": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2322,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9065614759605245,
+         1.9065627050032952
+        ],
+        "more_N": [
+         1.9238686511926997,
+         1.9238697605864703
+        ],
+        "fewer_E": [
+         354.793654179867,
+         354.798433572827
+        ],
+        "more_E": [
+         353.2127309747713,
+         353.21548419743465
+        ],
+        "tracer_separation": 0.01730594618940451,
+        "energy_lower": 1.578169982432371
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.4527064839958602,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.7890849912161855
+     },
+     "combined": {
+      "strict_comparisons": 5166,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9891214204264,
+         1.9891218397885184
+        ],
+        "more_N": [
+         1.989812206075975,
+         1.9898126119050241
+        ],
+        "fewer_E": [
+         371.0369832431058,
+         371.0444491576771
+        ],
+        "more_E": [
+         369.12020256498397,
+         369.1230171024778
+        ],
+        "tracer_separation": 0.0006903662874566674,
+        "energy_lower": 1.9139661406280197
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9443783699534986,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.9569830703140099
+     }
+    },
+    "facing/sparse": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2325,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9081059871254964,
+         1.9081072059680722
+        ],
+        "more_N": [
+         1.9254304269182245,
+         1.925431524873839
+        ],
+        "fewer_E": [
+         351.8340715372765,
+         351.83883095446953
+        ],
+        "more_E": [
+         350.2155922411739,
+         350.21833375794137
+        ],
+        "tracer_separation": 0.017323220950152374,
+        "energy_lower": 1.6157377793351202
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.5489639938108204,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.8078688896675601
+     },
+     "combined": {
+      "strict_comparisons": 5169,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.989395330727331,
+         1.9893957447762427
+        ],
+        "more_N": [
+         1.9900479429676503,
+         1.9900483440739343
+        ],
+        "fewer_E": [
+         367.85066451437774,
+         367.85809830293874
+        ],
+        "more_E": [
+         366.01919336457826,
+         366.02199605459367
+        ],
+        "tracer_separation": 0.0006521981914076047,
+        "energy_lower": 1.828668459784069
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9456205695013795,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.9143342298920345
+     }
+    },
+    "reversed/dense": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2323,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9065614470657828,
+         1.9065626761087435
+        ],
+        "more_N": [
+         1.9238689146302776,
+         1.923870024022129
+        ],
+        "fewer_E": [
+         354.79383475583404,
+         354.7986141500102
+        ],
+        "more_E": [
+         353.21223338960226,
+         353.2149866103264
+        ],
+        "tracer_separation": 0.017306238521534123,
+        "energy_lower": 1.5788481455076635
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.3842618479835905,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.7894240727538318
+     },
+     "combined": {
+      "strict_comparisons": 5167,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9891214055322577,
+         1.989121824894663
+        ],
+        "more_N": [
+         1.9898121829973172,
+         1.989812588826826
+        ],
+        "fewer_E": [
+         371.03702041358224,
+         371.04448632852746
+        ],
+        "more_E": [
+         369.1195921343451,
+         369.12240666951163
+        ],
+        "tracer_separation": 0.000690358102654276,
+        "energy_lower": 1.914613744070607
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9446986560813309,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.9573068720353035
+     }
+    },
+    "reversed/sparse": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2324,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.905016887158133,
+         1.9050181263176447
+        ],
+        "more_N": [
+         1.9223070606751151,
+         1.9223081813889735
+        ],
+        "fewer_E": [
+         357.7532100033553,
+         357.7580092887588
+        ],
+        "more_E": [
+         356.2095065438966,
+         356.21227142148655
+        ],
+        "tracer_separation": 0.017288934357470476,
+        "energy_lower": 1.5409385818687724
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.49212035565164086,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0.7704692909343862
+     },
+     "combined": {
+      "strict_comparisons": 5169,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9888473695033329,
+         1.9888477941148548
+        ],
+        "more_N": [
+         1.9895765502850766,
+         1.9895769607809624
+        ],
+        "fewer_E": [
+         374.22318542455844,
+         374.23068332632323
+        ],
+        "more_E": [
+         372.2201516579603,
+         372.2229779892455
+        ],
+        "tracer_separation": 0.0007287561702218337,
+        "energy_lower": 2.000207435312916
+       },
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.9436918373451103,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 1.000103717656458
+     }
+    }
+   },
+   "frozen": {
+    "00": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "01": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "10": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "11": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/dense": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/sparse": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/dense": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/sparse": {
+     "strict_comparisons": 0,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    }
+   },
+   "whole_board_at_12": {
+    "facing": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      0.049749513116805366,
+      0.04975249027666265
+     ],
+     "K": [
+      -0.053526916392430124,
+      -0.052875244530270926
+     ],
+     "E": [
+      -3.2576612742993234,
+      -3.2219388176620214
+     ]
+    },
+    "reversed": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      -0.04975234669650677,
+      -0.04974965395631262
+     ],
+     "K": [
+      0.05287540239350719,
+      0.053530391519417186
+     ],
+     "E": [
+      3.2187375883208347,
+      3.2546151699821735
+     ]
+    }
+   },
+   "outside_at_12": {
+    "facing": {
+     "N": [
+      -0.016731805545229017,
+      -0.016724640742116437
+     ],
+     "B": [
+      -3.15646948320647e-06,
+      2.79784412640649e-06
+     ],
+     "K": [
+      -0.05744096187947756,
+      -0.05671027264464046
+     ],
+     "E": [
+      -3.2292039699140105,
+      -3.1891668987864534
+     ],
+     "surface": [
+      0.061935259569117385,
+      0.06201052276304009
+     ]
+    },
+    "reversed": {
+     "N": [
+      0.016724464603730116,
+      0.01673170450487338
+     ],
+     "B": [
+      -2.5140604686668677e-06,
+      2.8714120782757924e-06
+     ],
+     "K": [
+      0.056698730637283035,
+      0.057432687316047115
+     ],
+     "E": [
+      3.1863088602263474,
+      3.226501358130207
+     ],
+     "surface": [
+      -0.06201764583825997,
+      -0.06193876073079019
+     ]
+    }
+   }
+  },
+  "80/0": {
+   "binding": null,
+   "comoving_order": {
+    "00": {
+     "original": {
+      "strict_comparisons": 539,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2328,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       },
+       "both": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.14903529141543514
+     },
+     "combined": {
+      "strict_comparisons": 5235,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       },
+       "both": {
+        "fewer": [
+         16.0,
+         0
+        ],
+        "more": [
+         10.0,
+         0
+        ],
+        "fewer_N": [
+         0.5930650710600773,
+         0.5930681674568304
+        ],
+        "more_N": [
+         0.6056853451738181,
+         0.6056884743423421
+        ],
+        "fewer_E": [
+         1.4791647810571145,
+         1.4791922265732773
+        ],
+        "more_E": [
+         1.1810696736628885,
+         1.1810941982262442
+        ],
+        "tracer_separation": 0.012617177716987671,
+        "energy_lower": 0.2980705828308703
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.14903529141543514
+     }
+    },
+    "01": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2327,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032960881196614,
+         1.9032973384536618
+        ],
+        "more_N": [
+         1.9151499908560408,
+         1.9151511620529975
+        ],
+        "fewer_E": [
+         5.202322040131571,
+         5.20241119028825
+        ],
+        "more_E": [
+         5.188134382903095,
+         5.188185783381926
+        ],
+        "tracer_separation": 0.011852652402378983,
+        "energy_lower": 0.01413625674964436
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032960881196614,
+         1.9032973384536618
+        ],
+        "more_N": [
+         1.9151499908560408,
+         1.9151511620529975
+        ],
+        "fewer_E": [
+         5.202322040131571,
+         5.20241119028825
+        ],
+        "more_E": [
+         5.188134382903095,
+         5.188185783381926
+        ],
+        "tracer_separation": 0.011852652402378983,
+        "energy_lower": 0.01413625674964436
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032960881196614,
+         1.9032973384536618
+        ],
+        "more_N": [
+         1.9151499908560408,
+         1.9151511620529975
+        ],
+        "fewer_E": [
+         5.202322040131571,
+         5.20241119028825
+        ],
+        "more_E": [
+         5.188134382903095,
+         5.188185783381926
+        ],
+        "tracer_separation": 0.011852652402378983,
+        "energy_lower": 0.01413625674964436
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.00706812837482218
+     },
+     "combined": {
+      "strict_comparisons": 5172,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9872641378615536,
+         1.9872645916123293
+        ],
+        "more_N": [
+         1.9890742567694508,
+         1.9890746770396528
+        ],
+        "fewer_E": [
+         5.4577850148473495,
+         5.457924497958474
+        ],
+        "more_E": [
+         5.433383971775295,
+         5.433436573103947
+        ],
+        "tracer_separation": 0.0018096651571215538,
+        "energy_lower": 0.02434844174340256
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9872641378615536,
+         1.9872645916123293
+        ],
+        "more_N": [
+         1.9890742567694508,
+         1.9890746770396528
+        ],
+        "fewer_E": [
+         5.4577850148473495,
+         5.457924497958474
+        ],
+        "more_E": [
+         5.433383971775295,
+         5.433436573103947
+        ],
+        "tracer_separation": 0.0018096651571215538,
+        "energy_lower": 0.02434844174340256
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9872641378615536,
+         1.9872645916123293
+        ],
+        "more_N": [
+         1.9890742567694508,
+         1.9890746770396528
+        ],
+        "fewer_E": [
+         5.4577850148473495,
+         5.457924497958474
+        ],
+        "more_E": [
+         5.433383971775295,
+         5.433436573103947
+        ],
+        "tracer_separation": 0.0018096651571215538,
+        "energy_lower": 0.02434844174340256
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.01217422087170128
+     }
+    },
+    "10": {
+     "original": {
+      "strict_comparisons": 509,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2295,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032382718091334,
+         1.9032395225168466
+        ],
+        "more_N": [
+         1.915149870952052,
+         1.9151510421498361
+        ],
+        "fewer_E": [
+         5.203135640961709,
+         5.203224798089245
+        ],
+        "more_E": [
+         5.188127754606765,
+         5.188179155052763
+        ],
+        "tracer_separation": 0.011910348435205442,
+        "energy_lower": 0.014956485908945716
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032382718091334,
+         1.9032395225168466
+        ],
+        "more_N": [
+         1.915149870952052,
+         1.9151510421498361
+        ],
+        "fewer_E": [
+         5.203135640961709,
+         5.203224798089245
+        ],
+        "more_E": [
+         5.188127754606765,
+         5.188179155052763
+        ],
+        "tracer_separation": 0.011910348435205442,
+        "energy_lower": 0.014956485908945716
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.9032382718091334,
+         1.9032395225168466
+        ],
+        "more_N": [
+         1.915149870952052,
+         1.9151510421498361
+        ],
+        "fewer_E": [
+         5.203135640961709,
+         5.203224798089245
+        ],
+        "more_E": [
+         5.188127754606765,
+         5.188179155052763
+        ],
+        "tracer_separation": 0.011910348435205442,
+        "energy_lower": 0.014956485908945716
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.007478242954472858
+     },
+     "combined": {
+      "strict_comparisons": 5109,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9880357328643747,
+         1.9880361726552513
+        ],
+        "more_N": [
+         1.9890742228721436,
+         1.9890746431429975
+        ],
+        "fewer_E": [
+         5.461054787270652,
+         5.461194312157411
+        ],
+        "more_E": [
+         5.433388036923522,
+         5.433440638271852
+        ],
+        "tracer_separation": 0.0010380502168922945,
+        "energy_lower": 0.02761414899879977
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9880357328643747,
+         1.9880361726552513
+        ],
+        "more_N": [
+         1.9890742228721436,
+         1.9890746431429975
+        ],
+        "fewer_E": [
+         5.461054787270652,
+         5.461194312157411
+        ],
+        "more_E": [
+         5.433388036923522,
+         5.433440638271852
+        ],
+        "tracer_separation": 0.0010380502168922945,
+        "energy_lower": 0.02761414899879977
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9880357328643747,
+         1.9880361726552513
+        ],
+        "more_N": [
+         1.9890742228721436,
+         1.9890746431429975
+        ],
+        "fewer_E": [
+         5.461054787270652,
+         5.461194312157411
+        ],
+        "more_E": [
+         5.433388036923522,
+         5.433440638271852
+        ],
+        "tracer_separation": 0.0010380502168922945,
+        "energy_lower": 0.02761414899879977
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.013807074499399885
+     }
+    },
+    "11": {
+     "original": {
+      "strict_comparisons": 481,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         12.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.995861869851625,
+         1.9958621284967601
+        ],
+        "more_N": [
+         1.9960155756266484,
+         1.996015829422777
+        ],
+        "fewer_E": [
+         4.98654238423164,
+         4.986675709781869
+        ],
+        "more_E": [
+         4.963713777066687,
+         4.963764053558047
+        ],
+        "tracer_separation": 0.00015344712988829556,
+        "energy_lower": 0.02277833067359314
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         12.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.995861869851625,
+         1.9958621284967601
+        ],
+        "more_N": [
+         1.9960155756266484,
+         1.996015829422777
+        ],
+        "fewer_E": [
+         4.98654238423164,
+         4.986675709781869
+        ],
+        "more_E": [
+         4.963713777066687,
+         4.963764053558047
+        ],
+        "tracer_separation": 0.00015344712988829556,
+        "energy_lower": 0.02277833067359314
+       },
+       "both": {
+        "fewer": [
+         12.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.995861869851625,
+         1.9958621284967601
+        ],
+        "more_N": [
+         1.9960155756266484,
+         1.996015829422777
+        ],
+        "fewer_E": [
+         4.98654238423164,
+         4.986675709781869
+        ],
+        "more_E": [
+         4.963713777066687,
+         4.963764053558047
+        ],
+        "tracer_separation": 0.00015344712988829556,
+        "energy_lower": 0.02277833067359314
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.01138916533679657
+     },
+     "held": {
+      "strict_comparisons": 2291,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "combined": {
+      "strict_comparisons": 5041,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         12.0,
+         1
+        ],
+        "more": [
+         3.0,
+         0
+        ],
+        "fewer_N": [
+         1.9489989142561082,
+         1.9489998222722225
+        ],
+        "more_N": [
+         1.9496520590921473,
+         1.9496529612752687
+        ],
+        "fewer_E": [
+         4.848525513547699,
+         4.848611578919315
+        ],
+        "more_E": [
+         4.816075371991444,
+         4.81612489514158
+        ],
+        "tracer_separation": 0.0006522368199248785,
+        "energy_lower": 0.032400618406119186
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         12.0,
+         1
+        ],
+        "more": [
+         3.0,
+         0
+        ],
+        "fewer_N": [
+         1.9489989142561082,
+         1.9489998222722225
+        ],
+        "more_N": [
+         1.9496520590921473,
+         1.9496529612752687
+        ],
+        "fewer_E": [
+         4.848525513547699,
+         4.848611578919315
+        ],
+        "more_E": [
+         4.816075371991444,
+         4.81612489514158
+        ],
+        "tracer_separation": 0.0006522368199248785,
+        "energy_lower": 0.032400618406119186
+       },
+       "both": {
+        "fewer": [
+         12.0,
+         1
+        ],
+        "more": [
+         3.0,
+         0
+        ],
+        "fewer_N": [
+         1.9489989142561082,
+         1.9489998222722225
+        ],
+        "more_N": [
+         1.9496520590921473,
+         1.9496529612752687
+        ],
+        "fewer_E": [
+         4.848525513547699,
+         4.848611578919315
+        ],
+        "more_E": [
+         4.816075371991444,
+         4.81612489514158
+        ],
+        "tracer_separation": 0.0006522368199248785,
+        "energy_lower": 0.032400618406119186
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.016200309203059593
+     }
+    },
+    "facing/dense": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2324,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987379736506167,
+         1.8987392531124558
+        ],
+        "more_N": [
+         1.9132112399626164,
+         1.913212424464446
+        ],
+        "fewer_E": [
+         4.946322466494893,
+         4.946409395515512
+        ],
+        "more_E": [
+         4.931006301566895,
+         4.931056412141356
+        ],
+        "tracer_separation": 0.0144719868501606,
+        "energy_lower": 0.015266054353537228
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987379736506167,
+         1.8987392531124558
+        ],
+        "more_N": [
+         1.9132112399626164,
+         1.913212424464446
+        ],
+        "fewer_E": [
+         4.946322466494893,
+         4.946409395515512
+        ],
+        "more_E": [
+         4.931006301566895,
+         4.931056412141356
+        ],
+        "tracer_separation": 0.0144719868501606,
+        "energy_lower": 0.015266054353537228
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987379736506167,
+         1.8987392531124558
+        ],
+        "more_N": [
+         1.9132112399626164,
+         1.913212424464446
+        ],
+        "fewer_E": [
+         4.946322466494893,
+         4.946409395515512
+        ],
+        "more_E": [
+         4.931006301566895,
+         4.931056412141356
+        ],
+        "tracer_separation": 0.0144719868501606,
+        "energy_lower": 0.015266054353537228
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.007633027176768614
+     },
+     "combined": {
+      "strict_comparisons": 5168,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.98769383896623,
+         1.987694284996651
+        ],
+        "more_N": [
+         1.9890442765008738,
+         1.9890446973472937
+        ],
+        "fewer_E": [
+         5.21098933157881,
+         5.211125624598489
+        ],
+        "more_E": [
+         5.182871253475087,
+         5.182922627875675
+        ],
+        "tracer_separation": 0.0013499915042227695,
+        "energy_lower": 0.028066703703135687
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.98769383896623,
+         1.987694284996651
+        ],
+        "more_N": [
+         1.9890442765008738,
+         1.9890446973472937
+        ],
+        "fewer_E": [
+         5.21098933157881,
+         5.211125624598489
+        ],
+        "more_E": [
+         5.182871253475087,
+         5.182922627875675
+        ],
+        "tracer_separation": 0.0013499915042227695,
+        "energy_lower": 0.028066703703135687
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.98769383896623,
+         1.987694284996651
+        ],
+        "more_N": [
+         1.9890442765008738,
+         1.9890446973472937
+        ],
+        "fewer_E": [
+         5.21098933157881,
+         5.211125624598489
+        ],
+        "more_E": [
+         5.182871253475087,
+         5.182922627875675
+        ],
+        "tracer_separation": 0.0013499915042227695,
+        "energy_lower": 0.028066703703135687
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.014033351851567843
+     }
+    },
+    "facing/sparse": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2324,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8978356922596302,
+         1.8978369774090684
+        ],
+        "more_N": [
+         1.9128249871684526,
+         1.9128261743031676
+        ],
+        "fewer_E": [
+         4.895236024145049,
+         4.895322503095143
+        ],
+        "more_E": [
+         4.879776522188532,
+         4.879826371777181
+        ],
+        "tracer_separation": 0.014988009759384191,
+        "energy_lower": 0.015409652367868176
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8978356922596302,
+         1.8978369774090684
+        ],
+        "more_N": [
+         1.9128249871684526,
+         1.9128261743031676
+        ],
+        "fewer_E": [
+         4.895236024145049,
+         4.895322503095143
+        ],
+        "more_E": [
+         4.879776522188532,
+         4.879826371777181
+        ],
+        "tracer_separation": 0.014988009759384191,
+        "energy_lower": 0.015409652367868176
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8978356922596302,
+         1.8978369774090684
+        ],
+        "more_N": [
+         1.9128249871684526,
+         1.9128261743031676
+        ],
+        "fewer_E": [
+         4.895236024145049,
+         4.895322503095143
+        ],
+        "more_E": [
+         4.879776522188532,
+         4.879826371777181
+        ],
+        "tracer_separation": 0.014988009759384191,
+        "energy_lower": 0.015409652367868176
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.007704826183934088
+     },
+     "combined": {
+      "strict_comparisons": 5168,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9877026003433818,
+         1.9877030462149983
+        ],
+        "more_N": [
+         1.9890383213147647,
+         1.989038742275549
+        ],
+        "fewer_E": [
+         5.161519765163303,
+         5.16165540971101
+        ],
+        "more_E": [
+         5.1329578124678745,
+         5.133008938891419
+        ],
+        "tracer_separation": 0.0013352750997663865,
+        "energy_lower": 0.028510826271883616
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9877026003433818,
+         1.9877030462149983
+        ],
+        "more_N": [
+         1.9890383213147647,
+         1.989038742275549
+        ],
+        "fewer_E": [
+         5.161519765163303,
+         5.16165540971101
+        ],
+        "more_E": [
+         5.1329578124678745,
+         5.133008938891419
+        ],
+        "tracer_separation": 0.0013352750997663865,
+        "energy_lower": 0.028510826271883616
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9877026003433818,
+         1.9877030462149983
+        ],
+        "more_N": [
+         1.9890383213147647,
+         1.989038742275549
+        ],
+        "fewer_E": [
+         5.161519765163303,
+         5.16165540971101
+        ],
+        "more_E": [
+         5.1329578124678745,
+         5.133008938891419
+        ],
+        "tracer_separation": 0.0013352750997663865,
+        "energy_lower": 0.028510826271883616
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.014255413135941808
+     }
+    },
+    "reversed/dense": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2325,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987380920463963,
+         1.8987393715074874
+        ],
+        "more_N": [
+         1.9132110677395437,
+         1.9132122522425485
+        ],
+        "fewer_E": [
+         4.946330488689951,
+         4.946417417781061
+        ],
+        "more_E": [
+         4.931011749731282,
+         4.931061860333426
+        ],
+        "tracer_separation": 0.014471696232056352,
+        "energy_lower": 0.015268628356524871
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987380920463963,
+         1.8987393715074874
+        ],
+        "more_N": [
+         1.9132110677395437,
+         1.9132122522425485
+        ],
+        "fewer_E": [
+         4.946330488689951,
+         4.946417417781061
+        ],
+        "more_E": [
+         4.931011749731282,
+         4.931061860333426
+        ],
+        "tracer_separation": 0.014471696232056352,
+        "energy_lower": 0.015268628356524871
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8987380920463963,
+         1.8987393715074874
+        ],
+        "more_N": [
+         1.9132110677395437,
+         1.9132122522425485
+        ],
+        "fewer_E": [
+         4.946330488689951,
+         4.946417417781061
+        ],
+        "more_E": [
+         4.931011749731282,
+         4.931061860333426
+        ],
+        "tracer_separation": 0.014471696232056352,
+        "energy_lower": 0.015268628356524871
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.007634314178262436
+     },
+     "combined": {
+      "strict_comparisons": 5169,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9876938994967204,
+         1.9876943455260445
+        ],
+        "more_N": [
+         1.9890443356105252,
+         1.98904475645581
+        ],
+        "fewer_E": [
+         5.210983985372558,
+         5.211120278322323
+        ],
+        "more_E": [
+         5.1828655801255445,
+         5.182916954498013
+        ],
+        "tracer_separation": 0.0013499900844806678,
+        "energy_lower": 0.02806703087454565
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9876938994967204,
+         1.9876943455260445
+        ],
+        "more_N": [
+         1.9890443356105252,
+         1.98904475645581
+        ],
+        "fewer_E": [
+         5.210983985372558,
+         5.211120278322323
+        ],
+        "more_E": [
+         5.1828655801255445,
+         5.182916954498013
+        ],
+        "tracer_separation": 0.0013499900844806678,
+        "energy_lower": 0.02806703087454565
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.9876938994967204,
+         1.9876943455260445
+        ],
+        "more_N": [
+         1.9890443356105252,
+         1.98904475645581
+        ],
+        "fewer_E": [
+         5.210983985372558,
+         5.211120278322323
+        ],
+        "more_E": [
+         5.1828655801255445,
+         5.182916954498013
+        ],
+        "tracer_separation": 0.0013499900844806678,
+        "energy_lower": 0.02806703087454565
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.014033515437272825
+     }
+    },
+    "reversed/sparse": {
+     "original": {
+      "strict_comparisons": 511,
+      "best": {
+       "symmetric": null,
+       "occupied_endpoint": null,
+       "both": null
+      },
+      "remaining_boundary_weights": [
+       0.0,
+       1.0
+      ],
+      "feasible_midpoint_fit_extra_energy_per_read": 0
+     },
+     "held": {
+      "strict_comparisons": 2325,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8996402314513612,
+         1.8996415052003548
+        ],
+        "more_N": [
+         1.9135972810594317,
+         1.9135984629239582
+        ],
+        "fewer_E": [
+         4.99739465264227,
+         4.997482029290522
+        ],
+        "more_E": [
+         4.982225396797363,
+         4.982275766951381
+        ],
+        "tracer_separation": 0.013955775859076924,
+        "energy_lower": 0.015118885690888817
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8996402314513612,
+         1.8996415052003548
+        ],
+        "more_N": [
+         1.9135972810594317,
+         1.9135984629239582
+        ],
+        "fewer_E": [
+         4.99739465264227,
+         4.997482029290522
+        ],
+        "more_E": [
+         4.982225396797363,
+         4.982275766951381
+        ],
+        "tracer_separation": 0.013955775859076924,
+        "energy_lower": 0.015118885690888817
+       },
+       "both": {
+        "fewer": [
+         10.0,
+         1
+        ],
+        "more": [
+         2.0,
+         0
+        ],
+        "fewer_N": [
+         1.8996402314513612,
+         1.8996415052003548
+        ],
+        "more_N": [
+         1.9135972810594317,
+         1.9135984629239582
+        ],
+        "fewer_E": [
+         4.99739465264227,
+         4.997482029290522
+        ],
+        "more_E": [
+         4.982225396797363,
+         4.982275766951381
+        ],
+        "tracer_separation": 0.013955775859076924,
+        "energy_lower": 0.015118885690888817
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.0075594428454444085
+     },
+     "combined": {
+      "strict_comparisons": 5169,
+      "best": {
+       "symmetric": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.987685150450069,
+         1.9876855966379183
+        ],
+        "more_N": [
+         1.9890502185575203,
+         1.9890506392897973
+        ],
+        "fewer_E": [
+         5.260488367312131,
+         5.260625306116504
+        ],
+        "more_E": [
+         5.232774169445059,
+         5.232825790579555
+        ],
+        "tracer_separation": 0.0013646219196019604,
+        "energy_lower": 0.02766257673257666
+       },
+       "occupied_endpoint": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.987685150450069,
+         1.9876855966379183
+        ],
+        "more_N": [
+         1.9890502185575203,
+         1.9890506392897973
+        ],
+        "fewer_E": [
+         5.260488367312131,
+         5.260625306116504
+        ],
+        "more_E": [
+         5.232774169445059,
+         5.232825790579555
+        ],
+        "tracer_separation": 0.0013646219196019604,
+        "energy_lower": 0.02766257673257666
+       },
+       "both": {
+        "fewer": [
+         14.0,
+         2
+        ],
+        "more": [
+         1.0,
+         0
+        ],
+        "fewer_N": [
+         1.987685150450069,
+         1.9876855966379183
+        ],
+        "more_N": [
+         1.9890502185575203,
+         1.9890506392897973
+        ],
+        "fewer_E": [
+         5.260488367312131,
+         5.260625306116504
+        ],
+        "more_E": [
+         5.232774169445059,
+         5.232825790579555
+        ],
+        "tracer_separation": 0.0013646219196019604,
+        "energy_lower": 0.02766257673257666
+       }
+      },
+      "remaining_boundary_weights": null,
+      "feasible_midpoint_fit_extra_energy_per_read": 0.01383128836628833
+     }
+    }
+   },
+   "frozen": {},
+   "whole_board_at_12": {
+    "facing": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      0.0018279523907261952,
+      0.0018297578798188857
+     ],
+     "K": [
+      -0.05013910587271919,
+      -0.049486621530060226
+     ],
+     "E": [
+      -0.050178974340463256,
+      -0.049526489476908964
+     ]
+    },
+    "reversed": {
+     "N": [
+      -6.460831869503636e-12,
+      6.460831869503636e-12
+     ],
+     "B": [
+      -0.0018298817774286408,
+      -0.0018280927395261382
+     ],
+     "K": [
+      0.049397981367831356,
+      0.05005356935035454
+     ],
+     "E": [
+      0.04953360523130179,
+      0.05018919042187786
+     ]
+    }
+   },
+   "outside_at_12": {
+    "facing": {
+     "N": [
+      0.00918575253207754,
+      0.009193505538958702
+     ],
+     "B": [
+      4.636909793562238e-06,
+      8.199019262064566e-06
+     ],
+     "K": [
+      -0.0005556852508119547,
+      0.0001715707280971479
+     ],
+     "E": [
+      -0.0005970387937432875,
+      0.00013021766990650718
+     ],
+     "surface": [
+      0.0,
+      0.0
+     ]
+    },
+    "reversed": {
+     "N": [
+      -0.009193133455653868,
+      -0.009185418869321227
+     ],
+     "B": [
+      -8.209876919768044e-06,
+      -4.681071904294454e-06
+     ],
+     "K": [
+      -0.0002525431431599223,
+      0.00047848923661053533
+     ],
+     "E": [
+      -0.0001249222696046992,
+      0.0006061073489713742
+     ],
+     "surface": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "matched": {
+  "15/8": {
+   "all_arms": {
+    "00": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "01": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        12.601547241210938,
+        1
+       ],
+       "more": [
+        2.3887786865234375,
+        0
+       ],
+       "fewer_N": [
+        1.8642767586559104,
+        1.8642771289710938
+       ],
+       "more_N": [
+        1.8710131220970359,
+        1.8710134831053225
+       ],
+       "fewer_E": [
+        362.49735318683753,
+        362.49856093232773
+       ],
+       "more_E": [
+        358.65670453707884,
+        358.6573981251161
+       ],
+       "tracer_separation": 0.006735993125942086,
+       "energy_lower": 3.8399550617214118
+      },
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.7540311477387776,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 1.9199775308607059
+    },
+    "10": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        12.601547241210938,
+        1
+       ],
+       "more": [
+        2.3887786865234375,
+        0
+       ],
+       "fewer_N": [
+        1.867215185494201,
+        1.867215551778761
+       ],
+       "more_N": [
+        1.8710131198293298,
+        1.8710134808376198
+       ],
+       "fewer_E": [
+        363.1709756749131,
+        363.17218454204703
+       ],
+       "more_E": [
+        358.65675312215865,
+        358.6574467102429
+       ],
+       "tracer_separation": 0.003797568050568856,
+       "energy_lower": 4.513528964670229
+      },
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.8699070548842681,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 2.2567644823351145
+    },
+    "11": {
+     "strict_comparisons": 5,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/dense": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/sparse": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/dense": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/sparse": {
+     "strict_comparisons": 5,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        12.603179931640625,
+        1
+       ],
+       "more": [
+        2.388336181640625,
+        0
+       ],
+       "fewer_N": [
+        1.8749695688223575,
+        1.8749699242508737
+       ],
+       "more_N": [
+        1.875029409001725,
+        1.875029764345176
+       ],
+       "fewer_E": [
+        351.58814688891016,
+        351.58933632230236
+       ],
+       "more_E": [
+        346.41471951421903,
+        346.4154011624188
+       ],
+       "tracer_separation": 5.9484750851268586e-05,
+       "energy_lower": 5.172745726491371
+      },
+      "occupied_endpoint": {
+       "fewer": [
+        12.603179931640625,
+        1
+       ],
+       "more": [
+        2.388336181640625,
+        0
+       ],
+       "fewer_N": [
+        1.8749695688223575,
+        1.8749699242508737
+       ],
+       "more_N": [
+        1.875029409001725,
+        1.875029764345176
+       ],
+       "fewer_E": [
+        351.58814688891016,
+        351.58933632230236
+       ],
+       "more_E": [
+        346.41471951421903,
+        346.4154011624188
+       ],
+       "tracer_separation": 5.9484750851268586e-05,
+       "energy_lower": 0.052793165886431126
+      },
+      "both": {
+       "fewer": [
+        12.603179931640625,
+        1
+       ],
+       "more": [
+        2.388336181640625,
+        0
+       ],
+       "fewer_N": [
+        1.8749695688223575,
+        1.8749699242508737
+       ],
+       "more_N": [
+        1.875029409001725,
+        1.875029764345176
+       ],
+       "fewer_E": [
+        351.58814688891016,
+        351.58933632230236
+       ],
+       "more_E": [
+        346.41471951421903,
+        346.4154011624188
+       ],
+       "tracer_separation": 5.9484750851268586e-05,
+       "energy_lower": 0.052793165886431126
+      }
+     },
+     "remaining_boundary_weights": null,
+     "feasible_midpoint_fit_extra_energy_per_read": 2.5863728632456855
+    }
+   },
+   "components": {
+    "N": [
+     -6.019552281855134e-05,
+     -5.9484750851268586e-05
+    ],
+    "B": [
+     -1.1466012220712196e-05,
+     -1.0830231343600394e-05
+    ],
+    "K": [
+     0.06446949595784623,
+     0.06450360345203521
+    ],
+    "surface": [
+     5.119930603309161,
+     5.11995256060494
+    ],
+    "E": [
+     5.172745726491371,
+     5.174616808083329
+    ],
+    "occupied_energy": [
+     0.052793165886431126,
+     0.054686204774167635
+    ]
+   },
+   "early": [
+    2.388336181640625,
+    0
+   ],
+   "late": [
+    12.603179931640625,
+    1
+   ],
+   "lower_optical_mass_change": 0.013263450580747104,
+   "lower_optical_mass_change_all_boundary_weights": 0.00013536709201649006
+  },
+  "31/16": {
+   "all_arms": {
+    "00": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "01": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        8.520050048828125,
+        1
+       ],
+       "more": [
+        1.846221923828125,
+        0
+       ],
+       "fewer_N": [
+        1.9297367441822277,
+        1.9297370106278011
+       ],
+       "more_N": [
+        1.9310956472122793,
+        1.9310959110687216
+       ],
+       "fewer_E": [
+        375.82367452073515,
+        375.8249042657216
+       ],
+       "more_E": [
+        371.58906316971775,
+        371.5897691516269
+       ],
+       "tracer_separation": 0.0013586365844782122,
+       "energy_lower": 4.233905369108243
+      },
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.9470045739585033,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 2.1169526845541213
+    },
+    "10": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        8.520050048828125,
+        1
+       ],
+       "more": [
+        1.846221923828125,
+        0
+       ],
+       "fewer_N": [
+        1.9294553236387304,
+        1.9294555906173587
+       ],
+       "more_N": [
+        1.9310956367214254,
+        1.9310959005778878
+       ],
+       "fewer_E": [
+        375.74757917677107,
+        375.74880879725447
+       ],
+       "more_E": [
+        371.5890834082945,
+        371.58978939022285
+       ],
+       "tracer_separation": 0.0016400461040666503,
+       "energy_lower": 4.157789786548221
+      },
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.9344279832597283,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 2.0788948932741107
+    },
+    "11": {
+     "strict_comparisons": 5,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/dense": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "facing/sparse": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/dense": {
+     "strict_comparisons": 6,
+     "best": {
+      "symmetric": null,
+      "occupied_endpoint": null,
+      "both": null
+     },
+     "remaining_boundary_weights": [
+      0.0,
+      1.0
+     ],
+     "feasible_midpoint_fit_extra_energy_per_read": 0
+    },
+    "reversed/sparse": {
+     "strict_comparisons": 5,
+     "best": {
+      "symmetric": {
+       "fewer": [
+        8.524063110351562,
+        1
+       ],
+       "more": [
+        1.8455657958984375,
+        0
+       ],
+       "fewer_N": [
+        1.9374697264464724,
+        1.9374699778026319
+       ],
+       "more_N": [
+        1.9375300868582026,
+        1.9375303380930156
+       ],
+       "fewer_E": [
+        364.2621969704433,
+        364.2634076523565
+       ],
+       "more_E": [
+        359.70107175771494,
+        359.7017663548418
+       ],
+       "tracer_separation": 6.0109055570745085e-05,
+       "energy_lower": 4.56043061560149
+      },
+      "occupied_endpoint": {
+       "fewer": [
+        8.524063110351562,
+        1
+       ],
+       "more": [
+        1.8455657958984375,
+        0
+       ],
+       "fewer_N": [
+        1.9374697264464724,
+        1.9374699778026319
+       ],
+       "more_N": [
+        1.9375300868582026,
+        1.9375303380930156
+       ],
+       "fewer_E": [
+        364.2621969704433,
+        364.2634076523565
+       ],
+       "more_E": [
+        359.70107175771494,
+        359.7017663548418
+       ],
+       "tracer_separation": 6.0109055570745085e-05,
+       "energy_lower": 0.02272622488578868
+      },
+      "both": {
+       "fewer": [
+        8.524063110351562,
+        1
+       ],
+       "more": [
+        1.8455657958984375,
+        0
+       ],
+       "fewer_N": [
+        1.9374697264464724,
+        1.9374699778026319
+       ],
+       "more_N": [
+        1.9375300868582026,
+        1.9375303380930156
+       ],
+       "fewer_E": [
+        364.2621969704433,
+        364.2634076523565
+       ],
+       "more_E": [
+        359.70107175771494,
+        359.7017663548418
+       ],
+       "tracer_separation": 6.0109055570745085e-05,
+       "energy_lower": 0.02272622488578868
+      }
+     },
+     "remaining_boundary_weights": null,
+     "feasible_midpoint_fit_extra_energy_per_read": 2.280215307800745
+    }
+   },
+   "components": {
+    "N": [
+     -6.061164654314055e-05,
+     -6.0109055570745085e-05
+    ],
+    "B": [
+     -1.2588423845827368e-05,
+     -1.1952630192851865e-05
+    ],
+    "K": [
+     0.03450515606642579,
+     0.03453986437123113
+    ],
+    "surface": [
+     4.5376872592070185,
+     4.537704390715701
+    ],
+    "E": [
+     4.56043061560149,
+     4.562335894641535
+    ],
+    "occupied_energy": [
+     0.02272622488578868,
+     0.024648635434516564
+    ]
+   },
+   "early": [
+    1.8455657958984375,
+    0
+   ],
+   "late": [
+    8.524063110351562,
+    1
+   ],
+   "lower_optical_mass_change": 0.011693411834875616,
+   "lower_optical_mass_change_all_boundary_weights": 5.827237150202226e-05
+  }
+ }
+}

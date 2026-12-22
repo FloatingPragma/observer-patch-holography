@@ -164,7 +164,7 @@ algebra is $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$.
 This statement counts reversible limits. The instrument also
 has nonunitary filters. It proves no absolute phase convention.
 
-One can choose the [twelve-port dictionary](../../../chime/ports.py)
+One can choose the [twelve-port dictionary](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 extending the three measured generators. The [current realization
 proof](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L532)
 then gives an invariant Gram matrix with eigenvalues 10, 2 and 2/5

@@ -1,0 +1,475 @@
+{
+ "owners": 20,
+ "starts": [
+  0,
+  12,
+  36
+ ],
+ "receivers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "slots": [
+  4,
+  3,
+  4
+ ],
+ "survey_steps": 32,
+ "clock_half_length": 23,
+ "ordinary": {
+  "per_site": 262144,
+  "hits": [
+   [
+    262144,
+    38523,
+    3297
+   ],
+   [
+    47603,
+    262144,
+    3179
+   ],
+   [
+    3095,
+    37068,
+    47735
+   ],
+   [
+    1791,
+    1992,
+    262144
+   ],
+   [
+    34196,
+    2134,
+    47800
+   ],
+   [
+    3392,
+    48194,
+    168
+   ]
+  ]
+ },
+ "stock": {
+  "per_site": 524288,
+  "filled": [
+   261881,
+   130887,
+   65582
+  ]
+ },
+ "native_contact": {
+  "enrolled": 524288,
+  "crossed": {
+   "redraw": 524288,
+   "single": 130954,
+   "double": 0
+  }
+ },
+ "one_appointment": {
+  "enrolled": 1048576,
+  "paid": [
+   434618,
+   185701,
+   232,
+   124788,
+   298,
+   219
+  ]
+ },
+ "pairs_order": [
+  "quiet quiet",
+  "quiet paid",
+  "paid quiet",
+  "paid paid"
+ ],
+ "arms": {
+  "redraw": {
+   "pairs": {
+    "1": [
+     720236,
+     507505,
+     509267,
+     360144
+    ],
+    "2": [
+     720876,
+     508656,
+     508648,
+     358972
+    ],
+    "4": [
+     720533,
+     508795,
+     509217,
+     358607
+    ]
+   },
+   "returns": [
+    {
+     "receiver": 0,
+     "enrolled": 65536,
+     "paid": 42244,
+     "appointments": 101969,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 41464
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 21114
+      }
+     ]
+    },
+    {
+     "receiver": 1,
+     "enrolled": 65536,
+     "paid": 27636,
+     "appointments": 156748,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 27073
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 13704
+      }
+     ]
+    },
+    {
+     "receiver": 2,
+     "enrolled": 65536,
+     "paid": 334,
+     "appointments": 1441551,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 327
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 169
+      }
+     ]
+    },
+    {
+     "receiver": 3,
+     "enrolled": 65536,
+     "paid": 22687,
+     "appointments": 189389,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 22238
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 11259
+      }
+     ]
+    },
+    {
+     "receiver": 4,
+     "enrolled": 65536,
+     "paid": 440,
+     "appointments": 1439589,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 433
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 209
+      }
+     ]
+    },
+    {
+     "receiver": 5,
+     "enrolled": 65536,
+     "paid": 304,
+     "appointments": 1451706,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 301
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 143
+      }
+     ]
+    }
+   ]
+  },
+  "single": {
+   "pairs": {
+    "1": [
+     765048,
+     463982,
+     463755,
+     404367
+    ],
+    "2": [
+     753825,
+     475476,
+     475199,
+     392652
+    ],
+    "4": [
+     739194,
+     489645,
+     490350,
+     377963
+    ]
+   },
+   "returns": [
+    {
+     "receiver": 0,
+     "enrolled": 65536,
+     "paid": 41684,
+     "appointments": 106195,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 40892
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 20632
+      }
+     ]
+    },
+    {
+     "receiver": 1,
+     "enrolled": 65536,
+     "paid": 25926,
+     "appointments": 179243,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 25407
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 12904
+      }
+     ]
+    },
+    {
+     "receiver": 2,
+     "enrolled": 65536,
+     "paid": 317,
+     "appointments": 1455346,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 309
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 170
+      }
+     ]
+    },
+    {
+     "receiver": 3,
+     "enrolled": 65536,
+     "paid": 20760,
+     "appointments": 228652,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 20373
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 10374
+      }
+     ]
+    },
+    {
+     "receiver": 4,
+     "enrolled": 65536,
+     "paid": 376,
+     "appointments": 1432711,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 368
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 199
+      }
+     ]
+    },
+    {
+     "receiver": 5,
+     "enrolled": 65536,
+     "paid": 279,
+     "appointments": 1446301,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 272
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 125
+      }
+     ]
+    }
+   ],
+   "double_report_control": [
+    32768,
+    0,
+    0,
+    0
+   ]
+  },
+  "double": {
+   "pairs": {
+    "1": [
+     781369,
+     447640,
+     448190,
+     419953
+    ],
+    "2": [
+     780876,
+     449259,
+     447967,
+     419050
+    ],
+    "4": [
+     780858,
+     448050,
+     448865,
+     419379
+    ]
+   },
+   "returns": [
+    {
+     "receiver": 0,
+     "enrolled": 65536,
+     "paid": 40384,
+     "appointments": 188662,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 39598
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 20166
+      }
+     ]
+    },
+    {
+     "receiver": 1,
+     "enrolled": 65536,
+     "paid": 21111,
+     "appointments": 624583,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 20748
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 10451
+      }
+     ]
+    },
+    {
+     "receiver": 2,
+     "enrolled": 65536,
+     "paid": 311,
+     "appointments": 1488888,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 304
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 155
+      }
+     ]
+    },
+    {
+     "receiver": 3,
+     "enrolled": 65536,
+     "paid": 14563,
+     "appointments": 941675,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 14277
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 7296
+      }
+     ]
+    },
+    {
+     "receiver": 4,
+     "enrolled": 65536,
+     "paid": 367,
+     "appointments": 1400323,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 364
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 188
+      }
+     ]
+    },
+    {
+     "receiver": 5,
+     "enrolled": 65536,
+     "paid": 309,
+     "appointments": 1465306,
+     "phase": [
+      {
+       "quiet_dark": 0,
+       "paid_dark": 308
+      },
+      {
+       "quiet_dark": 0,
+       "paid_dark": 160
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "joined": {
+  "receiver": 1,
+  "enrolled": 16384,
+  "paid": 6508,
+  "appointments": 44986,
+  "phase": [
+   {
+    "quiet_dark": 0,
+    "paid_dark": 6378
+   },
+   {
+    "quiet_dark": 0,
+    "paid_dark": 3192
+   }
+  ]
+ }
+}

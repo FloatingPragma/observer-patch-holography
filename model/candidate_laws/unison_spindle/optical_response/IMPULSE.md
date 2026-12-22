@@ -20,7 +20,7 @@ write would also use it to prepare a link, so it is excluded.
 
 The two assignments leave the same numbers of vacancies
 and doubles at the end of that active write. Therefore
-[consent](../../chime/sphere.py) admits the next active
+[consent](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) admits the next active
 label for both or for neither. Require that label alone.
 Any later route or stop can differ.
 

@@ -74,7 +74,7 @@ there is no hand exchange there. All earlier transport drops
 out. The [interaction](law.py) now requires just three
 ordered port turns per write. Each angle is the measured
 opening difference divided by $\sqrt{12}$ with the local sign
-of the contact. The [terminal operation](../unison_weave/law.py)
+of the contact. The [terminal operation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py)
 adds only central phase until the read.
 
 Starting with the reset components 0 and 3 equal to

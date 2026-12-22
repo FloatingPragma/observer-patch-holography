@@ -123,7 +123,7 @@ a product. Equivalently, expand $X,Y$ in an orthonormal operator
 basis on the untouched homes and minimize each coefficient separately.
 
 On $T$, $U_p=I+(e^{i\pi/6}-1)P_p$ with $P_p$ a rank-one
-[port projector](../../chime/ports.py). The ground overlap is
+[port projector](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py). The ground overlap is
 $\langle e_0,P_p e_0\rangle=2/5$. Use the opposite angle at the
 other endpoint and average the two sign choices. In a frame
 preserving the scores, the ray of $P_p$ can therefore be written

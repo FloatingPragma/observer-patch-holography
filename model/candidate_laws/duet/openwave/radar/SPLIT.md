@@ -113,7 +113,7 @@ a different basis at each home cannot change a closed return to 0.
 One can also bound how much the proposed eigenstates mix. Use the
 three neighbours 1, 4 and 6. The [measured axes](../frames/AXES.md)
 $m_j$ have pairwise dot product $-c$, where $c=1/\sqrt5$.
-The exact values follow from the [port rule](../../../chime/ports.py).
+The exact values follow from the [port rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 For a candidate Bloch direction $n$, the probability to flip between
 its two labels after $k$ identical trips is
 

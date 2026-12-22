@@ -119,7 +119,7 @@ on the executable.
 ### Which frequencies reach the detectors?
 
 On the triplet \(U\) is the identity plus a multiple of one projector
-of rank one, from [the port pulse](../../chime/ports.py). The ground
+of rank one, from [the port pulse](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py). The ground
 ray and its image span a two-dimensional space preserved by \(U\)
 and the diagonal score filters. On its four density coordinates,
 \(F\) has eigenvalues \(1,b,z,\overline z\), with \(b\) real.

@@ -118,7 +118,7 @@ matrix has each of their rays as an eigenray. Within a block their
 pairwise squared overlaps are nonzero. In T they equal
 $((1+1/\sqrt5)/2)^2$, in D they equal $(1-1/\sqrt5)/2$.
 Hence the three eigenvalues within each block coincide. The rays
-span their blocks. Substitution of the [port projectors](../../chime/ports.py)
+span their blocks. Substitution of the [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 with $c=1/\sqrt5$ gives determinants of the sums
 $(1-c)(3/10-c/2)>0$ in T and $3(1+c)/2>0$ in D.
 It follows that $H_i$ has just two scalar values for each load

@@ -17,7 +17,7 @@ CANDIDATES = Path(__file__).resolve().parents[1] / "candidate_laws"
 def candidates():
     """List entry points without executing contributors' code."""
     return sorted(
-        set(run_unison.NAMES)
+        {name for name in run_unison.NAMES if (CANDIDATES / name).is_dir()}
         | {
             p.parent.name
             for p in CANDIDATES.glob("*/runner.py")

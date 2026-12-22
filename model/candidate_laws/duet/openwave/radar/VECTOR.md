@@ -11,7 +11,7 @@ two arms. The same sign crosses the same contact at the same cost.
 
 ## 2a · The axis and the question
 
-Supply the real triplet frame of the [port rule](../../../chime/ports.py).
+Supply the real triplet frame of the [port rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 Take $g$ along port 1, the 0–1 contact. Put $a=(0,0,1)$ and
 $b=g\times a$. These three real vectors are orthonormal. Define
 the two circular polarizations

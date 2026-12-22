@@ -51,7 +51,7 @@ from the transaction words. The two homes can count the
 other homes' active records after delivery.
 
 A pair of readings would only supply two occasions. Under
-[Spindle](../law.py) the [reset](../../unison_weave/law.py)
+[Spindle](../law.py) the [reset](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py)
 prepares the same hand for both answers. The measured sign
 enters the journal. The [field step](../../unison_loom/law.py)
 uses the transaction gain independently of that answer. An

@@ -48,7 +48,7 @@ intervening offers outside those homes. They cannot change any pending
 input. Multiplying along each order and adding gives
 \(2197/821224687500\). Multiply by the five native conditional
 detector weights in the receipt. All are positive. On the upper
-doublet each [turn](../../chime/ports.py) has eigenphase separation
+doublet each [turn](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) has eigenphase separation
 \(\pi/6\), so the amplitude to retain \(e_4\) after at most two turns
 has modulus at least \(\cos(\pi/6)\). Work filtering there is scalar.
 

@@ -158,8 +158,8 @@ on these spans. No convergence claim for finer populations follows.
 ## Which relativistic checks remain?
 
 The [shared evaluation](../../evaluation/README.md) lists no Loom
-scorecard. The [Cadence](../cadence/SCORECARD.md) and
-[Phase Ledger](../phase_ledger/SCORECARD.md) scorecards name the
+scorecard. The [Cadence](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/cadence/SCORECARD.md) and
+[Phase Ledger](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/phase_ledger/SCORECARD.md) scorecards name the
 following requirements. Their grades belong to their own laws.
 
 | Question | Evidence on Loom and missing comparison |

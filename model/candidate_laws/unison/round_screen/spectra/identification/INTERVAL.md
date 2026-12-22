@@ -160,7 +160,7 @@ constant phase $\pi/6$ in every tested case.
 
 **2b · Arc levels 2 to 4.** Replace the pin calibration by a test of
 the optical step against the inferred uniform turn $\omega$. Use the
-[comparison without the round chart](../../../../unison_weave/RESTORING.md)
+[comparison without the round chart](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/RESTORING.md)
 on the same Arc deliveries. Take its spread restriction and common
 within-level gains. The [homogeneous response](RESTORING.md) gives
 $2\sin(\omega/2)=\sqrt{ab}$ for drift $a$ and restoring gain $b$.
@@ -192,7 +192,7 @@ These results use only the free-width window. For this calculation
 use five risks of $0.05/35$ per level on three levels and twelve sign
 tails of 0.0001 per history on twelve histories. The union bound gives
 at least 96.4% simultaneous coverage with the stated assumptions.
-The [calculation](../../../../unison_weave/test_weave_restoring.py)
+The [calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/test_weave_restoring.py)
 checks receiver pairs and record digests before taking ratios.
 The earlier result using the pin calibration retains its own scope.
 
