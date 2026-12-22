@@ -10,8 +10,9 @@ import subprocess
 
 import numpy as np
 
-from ...unison_loom import balance, law as loom
-from .. import law, trial_booking
+from ...unison_loom import archive_math, balance, law as loom
+from ...unison_shuttle.archive_draws import Draws
+from .. import clock, law, trial_booking
 from ..electric_response.records import Panel
 from .phase import compare, score
 from .returns import project, intervals
@@ -51,7 +52,29 @@ def settle(root, collider, seed, hand):
     again = law.settle(2, seed) if hand == "spindle" else loom.simulate(2, seed)
     if again[0] != log:
         raise ArithmeticError("Different load history")
-    np.testing.assert_array_equal(again[2]["hand"][: len(signs)], signs)
+    mismatch = again[2]["hand"][: len(signs)] != signs
+    if mismatch[: clock.STOP].any():
+        raise ArithmeticError("Host arithmetic changes a sign in the declared window")
+    # Keep the host result, then replay ALL writes with the portable
+    # link and stream arithmetic, including those outside the sign test.
+    exchange, stream = HANDS[hand]
+    with archive_math.arithmetic(collider / "docs/kernel"):
+        portable = loom.simulate(
+            2,
+            seed,
+            exchange=exchange,
+            hand_stream=stream,
+            draws=Draws(np.random.PCG64(seed)),
+        )
+    if portable[0] != log:
+        raise ArithmeticError("Portable load history differs")
+    for key, column in tape.items():
+        np.testing.assert_array_equal(portable[1][key], column)
+    with np.load(folder / "versions.npz", allow_pickle=False) as journal:
+        if set(journal) != set(portable[2]):
+            raise ValueError("Missing version columns")
+        for key in journal:
+            np.testing.assert_array_equal(portable[2][key], journal[key])
     print(hand, seed, len(signs), flush=True)
     return dict(
         files={
@@ -59,6 +82,10 @@ def settle(root, collider, seed, hand):
             for f in trial_booking.FILES
         },
         receipts=receipts,
+        host_sign_differences=int(mismatch.sum()),
+        first_difference=(
+            int(np.nonzero(mismatch)[0][0]) + 1 if mismatch.any() else None
+        ),
     )
 
 

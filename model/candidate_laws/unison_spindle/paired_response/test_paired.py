@@ -1,0 +1,115 @@
+"""Independent checks of the local forecasts and their controls."""
+
+import numpy as np
+import pytest
+
+from ...unison import versions, observer
+from ...unison_loom import balance
+from .. import clock
+from ..electric_response.records import Panel
+from . import challenge, phase, read, returns, run
+
+
+def deliveries(arm):
+    log, tape, book = run.settle(1, 231001, "spindle", arm)
+    versions.audit(log, tape, book)
+    first, second = [
+        observer.delivered(log, tape, book, who, corner_bundle=True) for who in (0, 79)
+    ]
+    assert first[3]["active_sha256"] == second[3]["active_sha256"]
+    return first[:3]
+
+
+def test_balanced_assignments_excluded():
+    info, _, _ = deliveries("native")
+    row = read.count(info)
+    table = np.array(row["table"])
+    strict = row["strict"]
+    assert strict > 0
+    assert table[0, 1] - table[1, 0] == table[2, 1] - table[1, 2] == strict
+    assert table[0, 2] == table[2, 0] == 0
+    with pytest.raises(ValueError):
+        read.count(dict(info, final_loads=[0, 2] + [1] * (len(info["faces"]) - 2)))
+
+
+def test_one_turn_and_response_from_two_routes():
+    info, tape, signs = deliveries("pair")
+    D, _, flow, q, delta, _, opening, closing, z, B = balance.observations(
+        info, tape, signs
+    )
+    # Divergence removes both loops, regardless of the changed controller.
+    np.testing.assert_allclose(D @ B, 0, atol=1.0e-14)
+    np.testing.assert_array_equal(flow @ D.T, delta)
+    predicted = read.predictors(opening, closing, flow, z, B)
+    # Reconstruct the binary conditional redraw with two Gaussian weights.
+    v = 3 + 3 * (13 / 25) * (B**2).sum(axis=1)
+    x = opening + flow - z @ B.T
+    weights = [
+        np.exp(-((closing - j) ** 2) / 6 - (x - j) ** 2 / (2 * v)) for j in (1, -1)
+    ]
+    np.testing.assert_allclose(
+        (weights[0] - weights[1]) / (weights[0] + weights[1]),
+        predicted["pair"],
+        atol=1.0e-12,
+    )
+    # An equal and opposite precision-weighted change has no effect.
+    changed = read.predictors(opening - v / 3, closing + 1, flow, z, B)
+    np.testing.assert_allclose(predicted["pair"], changed["pair"], atol=1.0e-12)
+    assert np.max(abs(predicted["single"] - changed["single"])) > 0.1
+    # In a noise-free opening the projection recovers exactly the supplied gain.
+    f = flow[:-1]
+    result = returns.project(D, opening[1:], q[1:], f)
+    assert result["norm"] > 0
+    ideal = np.linalg.lstsq(D, q[1:].T, rcond=None)[0].T
+    for gain in (0.0, 1.0, -1.0):
+        s = returns.project(D, ideal + (gain - 1) * f, q[1:], f)
+        np.testing.assert_allclose(returns.intervals(s)[0], gain, atol=1.0e-11)
+
+
+def test_same_first_report_then_different_opening():
+    field, meter = (Panel(*deliveries(arm)) for arm in run.SOURCES)
+    expected = challenge.compare(field, meter, run.polarity(231001))
+    assert expected["contacts"] == 120
+    drive = field.drive()
+    values = [
+        challenge.identify(p.opening[1], p.close[0], drive) for p in (field, meter)
+    ]
+    np.testing.assert_allclose(values[0] - values[1], drive @ drive / 6, atol=1.0e-10)
+    meter.tape["close"][0, 0] += 1
+    with pytest.raises(AssertionError):
+        challenge.compare(field, meter, 1)
+
+
+def test_prediction_without_hand_outcomes():
+    info, tape, signs = deliveries("pair")
+    k, dst, marks, pred = phase.compare(info, tape)
+    assert len(k) > 0
+    assert set(marks) <= {-1, 1}
+    mask = (signs != 0).astype(np.int8)
+    data = clock.design(info, tape["lo"] - tape["hi"], mask)
+    for i, angles in enumerate(((clock.LOW, clock.LOW * clock.RHO), (0.0, clock.LOW))):
+        probability = abs(clock.amplitude(data, *angles)) ** 2
+        table = np.zeros_like(signs, dtype=float)
+        table[data["write"] - 1, data["receiver"]] = probability
+        np.testing.assert_allclose(pred[:, 0, i], table[k, dst], atol=1.0e-7, rtol=0.0)
+    with pytest.raises(ValueError):
+        phase.score(pred, 0, np.zeros(len(k)))
+
+
+def test_turn_order_survives_independent_frame_changes():
+    rng = np.random.default_rng(4118)
+
+    def frame():
+        return np.linalg.qr(rng.normal(size=(5, 5)) + 1j * rng.normal(size=(5, 5)))[0]
+
+    a, b, u, t = frame(), frame(), frame(), frame()
+    # In the declared frames the two forward turns are the same matrix.
+    go, reverse = phase.carry(t, u, u)[:2]
+    moved = b @ u @ a.conj().T
+    np.testing.assert_allclose(
+        moved @ (a @ t @ a.conj().T), b @ go @ a.conj().T, atol=1.0e-14
+    )
+    np.testing.assert_allclose(
+        (b @ t @ b.conj().T) @ moved, b @ reverse @ a.conj().T, atol=1.0e-14
+    )
+    assert np.linalg.norm(go - reverse) > 0.1
