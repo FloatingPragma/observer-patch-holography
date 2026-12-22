@@ -6,6 +6,8 @@ Use the bare [Cycle](../../duet_cycle/README.md) control of [Watch](../README.md
 
 Try each payment in 0 through 32 once, in shuffled order. Start a new level 0 preparation for each. Give each home six halves plus a random 0 through 8. Prepare four disjoint pairs with loads 2 and 0, the other loads 1, blank seams and the upper hands aimed for the four transfers. Repeat with the payment added at each of ten launch homes in turn. Run all four strict repairs including waits. Check the same local prices after each debit for a given preparation. Keep the ten paired launches and both contacts per launch fixed across preparations. Start the random streams with 20261222 and 227.
 
+In a dry run outside the sample the launch failed when a strict repair carried the funds away. Fund the sender's partner before that repair if the sender belongs to a strict pair. The sender then has the payment at launch. This fixes the preparation before the comparison.
+
 ## 2a · Observer measurements and effective fields
 
 At each sender launch opposite equal amplitudes on the two prescribed contacts. Apply the full Cycle exchange without a twist. Draw $2^{21}$ collections after two exchanges on independent copies. Keep counts by home and slot, with the digest of all ordered detector indices. Check the complete credit and settlement at every address. Make only the forward and odd counts available to the estimator. Do not pass an amount, a rate, a preparation label, a price, any private simulator reading or a bill. Process each of the 660 readings separately.
