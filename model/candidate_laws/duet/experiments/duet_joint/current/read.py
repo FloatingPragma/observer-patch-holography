@@ -81,7 +81,10 @@ def forecast(counts):
     amount = 128 * np.sqrt(x / 3)
     rate = np.sqrt(3 / (x + y))[::-1]
     angular = amount * np.sqrt(y / (x + y))
-    return dict(amount=amount, rate=rate, angular=angular, fourth=bounds(fourth))
+    ratio = np.sqrt(y / (x[::-1] + y))
+    return dict(
+        amount=amount, rate=rate, angular=angular, fourth=bounds(fourth), ratio=ratio
+    )
 
 
 def audit(books, pred):

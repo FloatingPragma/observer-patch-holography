@@ -4,7 +4,7 @@
 
 This is a test of [Duet Joint](../README.md) at level 0. The final law remains open. The contact turns, source and detector are supplied. Work here means additional accepted offers after credit. The rule couples the payment to a field difference by design. A current on a prescribed ring supplies no physical momentum on its own.
 
-[Plan](PLAN.md) · [Run](run.py) · [Directed counts](currents.gz) · [Reader](read.py) · [Checks](test_current.py)
+[Plan](PLAN.md) · [Run](run.py) · [Directed counts](currents.gz) · [Reader](read.py) · [Checks](test_current.py) · [Independent test with two rest detectors](REST.md)
 
 ## 1 · Substrate
 
