@@ -973,6 +973,26 @@
   "unlabelled_split": {
    "title": "A common question after two crossings",
    "why": "Can a mixture of intermediate splits imitate the two probes when the routes are hidden?"
+  },
+  "conditional_restoration": {
+   "title": "Can holds and waits compensate the whole filter?",
+   "why": "Can selected records approximate every triplet and doublet rotation on a single intact hand?"
+  },
+  "cycle_yield": {
+   "title": "Probability of restoring a turn",
+   "why": "Can increasing fidelity preserve a nonzero fraction of charged hands across a cycle of three axes?"
+  },
+  "fixed_split": {
+   "title": "Can the upper hand carry a fixed electric split?",
+   "why": "Do zero-net-work round trips preserve any nondegenerate upper charge observable?"
+  },
+  "internal_interference": {
+   "title": "Phase when the axes nearly return",
+   "why": "Do the two orders give opposite interference and does repeating twice restore it with all waits kept?"
+  },
+  "moving_interference": {
+   "title": "The same question on moving signs",
+   "why": "Do retraced contacts preserve the interference prediction once the displaced single can remember a visit?"
   }
  },
  "groups": [
@@ -1219,6 +1239,7 @@
      "why": "The gauge algebra comes out of the twelve-port cell.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -1240,9 +1261,11 @@
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
       "model/candidate_laws/duet/openwave/flight/BILLS.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
      ],
-     "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
+     "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open."
     },
     {
      "id": "FT-GLOBAL",
@@ -1255,7 +1278,9 @@
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "note": "A closed trip and a later cancellation expose the phase from signed crossing work. Common phase shifts still cancel. The observed relative transformations do not select an absolute charge or a unique global gauge group."
     },
@@ -1282,6 +1307,7 @@
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md",
       "model/candidate_laws/duet/openwave/frames/FREE.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -1295,9 +1321,11 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
      ],
-     "note": "Four local tables predict the polarization response at cancellation after unrestricted travel. A carried internal orientation fits. Species, angular momentum and exchange statistics remain open."
+     "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open."
     }
    ]
   },
@@ -1387,7 +1415,8 @@
       "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
       "model/candidate_laws/duet/openwave/radar/NULL.md",
       "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
-      "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
+      "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -1604,7 +1633,8 @@
       "model/candidate_laws/duet/openwave/radar/CONE.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
-      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -1644,7 +1674,8 @@
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
-      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
@@ -1685,7 +1716,12 @@
       "model/candidate_laws/duet/openwave/flight/RETRY.md",
       "model/candidate_laws/duet/openwave/flight/LOCAL.md",
       "model/candidate_laws/duet/openwave/flight/DECODE.md",
-      "model/candidate_laws/duet/openwave/flight/RACE.md"
+      "model/candidate_laws/duet/openwave/flight/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -1717,16 +1753,20 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
-      "model/candidate_laws/duet/openwave/radar/PHASE.md"
+      "model/candidate_laws/duet/openwave/radar/PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
      ],
-     "note": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. A physical rotation reference or coherent exchange of alternatives remains open.",
+     "note": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. With every reply included, exchanging the order of two internal rotations gives a relative phase within .00115 radians of a sign reversal and then within .00018 of a return after two passes. A second test on 25 retraced trips resolves the reversal. A physical rotation reference or coherent exchange of alternatives remains open.",
      "row_review": {
-      "reading": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible.",
+      "reading": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. With every reply included, exchanging the order of two internal rotations gives a relative phase within .00115 radians of a sign reversal and then within .00018 of a return after two passes. A second test on 25 retraced trips resolves the reversal.",
       "limit": "A physical rotation reference or coherent exchange of alternatives remains open.",
-      "source": "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "source": "model/candidate_laws/duet/openwave/radar/RETRACES.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1930,16 +1970,18 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
      ],
-     "note": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
+     "note": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. Two orders of four round trips exclude a conserved nondegenerate electric split on the upper hand alone. A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
      "row_review": {
-      "reading": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign.",
+      "reading": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. Two orders of four round trips exclude a conserved nondegenerate electric split on the upper hand alone.",
       "limit": "A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
-      "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
+      "source": "model/candidate_laws/duet/openwave/radar/SPLIT.md",
       "expected_mark": "🚧",
       "assessed": true
      }

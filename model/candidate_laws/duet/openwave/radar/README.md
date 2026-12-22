@@ -1,5 +1,16 @@
 # What can a sender learn from a return?
 
+**[Two internal rotations reverse the phase](INTERFERENCE.md) and
+[the comparison survives a moving charge](RETRACES.md).** Observer 1
+sees the change after 25 out-and-back trips. On the second pass a
+remembered detector answer changes the prediction. A separate
+[test of a fixed charge split](SPLIT.md) uses only four trips.
+
+**[Selected histories can approach every block rotation](RESTORE.md).**
+The [cost of preserving all five levels](CYCLE.md) is severe.
+As fidelity tends to one the fraction of successful openings tends
+to zero at fixed budget for protocols touching the hand.
+
 **[Two probe gates predict which way to recombine a ring](PAIR_LOCK.md).**
 The test separates whole routes from a split that clears the same
 ring at equal total cost. In an enlarged class of repairs an

@@ -1349,6 +1349,258 @@
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   },
+  "conditional_restoration": {
+   "title": "Can holds and waits compensate the whole filter?",
+   "why": "Can selected records approximate every triplet and doublet rotation on a single intact hand?",
+   "status": "pass",
+   "detail": "At price 3.5, 243 words certify that selected histories approach every block unitary on the five levels. With only the axial port the filter imbalance grows.",
+   "source": "model/candidate_laws/duet/openwave/radar/RESTORE.md"
+  },
+  "cycle_yield": {
+   "title": "Probability of restoring a turn",
+   "why": "Can increasing fidelity preserve a nonzero fraction of charged hands across a cycle of three axes?",
+   "status": "pass",
+   "detail": "The best projective overlap with the axis cycle through seven signed pulses is 0.854575. Success probability tends to zero at perfect full-hand fidelity, even after pooling histories.",
+   "source": "model/candidate_laws/duet/openwave/radar/CYCLE.md"
+  },
+  "fixed_split": {
+   "title": "Can the upper hand carry a fixed electric split?",
+   "why": "Do zero-net-work round trips preserve any nondegenerate upper charge observable?",
+   "status": "pass",
+   "detail": "Reversing two blocks of paid retraces changes tag 4 by 0.508260 for the double and the opposite for the vacancy. Adding a hold before each leg erases the difference. A fixed conserved doublet split fails.",
+   "source": "model/candidate_laws/duet/openwave/radar/SPLIT.md"
+  },
+  "internal_interference": {
+   "title": "Phase when the axes nearly return",
+   "why": "Do the two orders give opposite interference and does repeating twice restore it with all waits kept?",
+   "status": "pass",
+   "detail": "On repeated offers the phase at 1 differs from a sign reversal by 0.001145 radian, then from a return by 0.000178. The rotations are internal.",
+   "source": "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
+  },
+  "moving_interference": {
+   "title": "The same question on moving signs",
+   "why": "Do retraced contacts preserve the interference prediction once the displaced single can remember a visit?",
+   "status": "pass",
+   "detail": "After 25 retraces the phase contrast changes from +0.070859 to -0.070951. On repeating twice the fixed-reference prediction misses by 2.76229e-05. Returning tags restore the prediction.",
+   "source": "model/candidate_laws/duet/openwave/radar/RETRACES.md"
+  },
+  "unlabelled_split": {
+   "title": "A common question after two crossings",
+   "why": "Can a mixture of intermediate splits imitate the two probes when the routes are hidden?",
+   "status": "pass",
+   "detail": "The joint wait probability is 0.0114458 against 0.0123141 for a fixed half split. Under common increasing costs the exact minimum forces whole routes. The conditional sample bounds the half fraction above by 0.244.",
+   "source": "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
+  },
+  "fractional_pair": {
+   "title": "Separating and recombining two halves",
+   "why": "Can two gates predict the remaining payments, and which real midpoint repairs permit a separated pair?",
+   "status": "pass",
+   "detail": "Two gate readings select the correct recombination in 32 settings. A common price can allow adjacent halves while binding them to the same contact. With distinct half prices the control clears all 12 contacts after separating the halves.",
+   "source": "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
+  },
+  "fresh_direction": {
+   "title": "Motion with the directions pooled",
+   "why": "Do the signs differ on a third fresh movement after removing the port names?",
+   "status": "pass",
+   "detail": "Pooling fresh paths, the two signs’ next-ready probabilities differ by -0.000003565. Third move and hold probabilities shift equally by -1.192e-11 per opening.",
+   "source": "model/candidate_laws/duet/openwave/radar/FORWARD.md"
+  },
+  "oblique_refund": {
+   "title": "A relative phase on the way back",
+   "why": "Can local clock and hold records detect an additional phase that would reverse on return?",
+   "status": "pass",
+   "detail": "Local clocks and holds predict 480 entries and 12 short tests. Two oblique returns resolve a 0.01 radian relative phase reversed on the way back. An axial return misses it.",
+   "source": "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md"
+  },
+  "owner_score": {
+   "title": "Forecasting clock ownership and payment",
+   "why": "What spending limits do the scores predict and can their sum measure net work?",
+   "status": "pass",
+   "detail": "Two clock scores predict 34 spending limits. The total score gains 0.88636 on a closed loop with no net reserve change. The same forecast loses to a fair guess of the payer at unequal funded prices.",
+   "source": "model/candidate_laws/duet/openwave/radar/REWARD.md"
+  },
+  "local_energy_split": {
+   "title": "What each home can weigh",
+   "why": "Can local clock payments and agreement on all inventory changes separate the two signs’ contributions?",
+   "status": "pass",
+   "detail": "From 140 clock bills the additive prices predict 208 more. On the half-unit grid 3,486,784,401 allocations preserve every home’s inventory changes. Even edge costs leave three. A real half transfer changes both replies.",
+   "source": "model/candidate_laws/duet/openwave/radar/PARTITION.md"
+  },
+  "terminal_clock": {
+   "title": "Reading a moving clock at cancellation",
+   "why": "Can terminal contrasts determine two tick angles and predict a separate payment?",
+   "status": "pass",
+   "detail": "The terminal contrasts give 0.1636271 and 0.1011271 radians per ready tick for either sign. The difference agrees with the log change 0.0625000 at 19, also seen with no contrast.",
+   "source": "model/candidate_laws/duet/openwave/radar/POLARITY.md"
+  },
+  "sharp_cancellation": {
+   "title": "A sharp probe with three possible first holds",
+   "why": "Does the payment predict a beat after transport with no initial superposition between levels?",
+   "status": "pass",
+   "detail": "After a first hold the sharp signs give 0.0625000 and 0.0625000 radians per ready tick at cancellation. Pooling the answers gives 0.0314426 per question. An axial hold alone gives zero signal.",
+   "source": "model/candidate_laws/duet/openwave/radar/SHARP.md"
+  },
+  "joint_writer_phase": {
+   "title": "Reading two signs in one encounter",
+   "why": "Do two probes with opposite work responses also show opposite writer phases relative to their ticks?",
+   "status": "pass",
+   "detail": "Opposite work responses on two visits. The joint orientation is positive in 4 panels and reverses if only the negative sign’s writer phase reverses.",
+   "source": "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md"
+  },
+  "logarithmic_range": {
+   "title": "Using the log of a neutral arrival score",
+   "why": "Can one positive mixture of log discounts predict the field work with a constant strength?",
+   "status": "pass",
+   "detail": "All common positive mixtures of log discounts give a strength ratio above 3/2. The second work would be below 1/18 against 1/12. Fitting an offset with four weights can reproduce all four intervals.",
+   "source": "model/candidate_laws/duet/openwave/radar/ATTENUATION.md"
+  },
+  "neutral_power": {
+   "title": "Measure the seam price exponent",
+   "why": "Can five local clock rates select a power and predict a third correction cycle?",
+   "status": "pass",
+   "detail": "Five neutral readings give power 2.000000 in a power family. A third lap gives 0.109550 against 0.080149 for a rival that agrees on the first two.",
+   "source": "model/candidate_laws/duet/openwave/radar/NEUTRAL.md"
+  },
+  "unit_erasure": {
+   "title": "Calibrate an intact charge by erasure",
+   "why": "Can an arbitrary mixture counterfeit a unit when the edge cost only increases with magnitude?",
+   "status": "pass",
+   "detail": "After a neutral correction the two bias readings agree at positive credit. The move and hold ratio saturates the unit bound for both probes. The upper limits on residual work in conditional draws are 0.206 and 0.174.",
+   "source": "model/candidate_laws/duet/openwave/radar/NULL.md"
+  },
+  "concave_range": {
+   "title": "Neutral arrival clocks and inverse range",
+   "why": "Could a different concave average of the same first arrivals give a constant strength?",
+   "status": "pass",
+   "detail": "All increasing concave scores of neutral first arrival fail a common inverse-range strength for the 4 work contrasts. A transform of the mean fitted to the field passes.",
+   "source": "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
+  },
+  "relative_mixture": {
+   "title": "A unit response or unresolved fractions",
+   "why": "Can half and three-half responses mimic both signed ratios and absolute receiver readings?",
+   "status": "pass",
+   "detail": "The two absolute receiver products agree across one and two laps. Equal effective half and three-half responses match both directional ratios but give a product ratio of 1.0029316 instead of one.",
+   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+  },
+  "relative_charge": {
+   "title": "Compare a moving probe to a neutral correction",
+   "why": "Do two neutral clock increments calibrate both probe signs without supplying the price slope?",
+   "status": "pass",
+   "detail": "Two neutral payments calibrate the signed response without supplying a price slope. The two path ratios 1.648721 and 0.606531 give +1 and −1. The conditional samples exclude half responses on both releases.",
+   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+  },
+  "sealed_release": {
+   "title": "Test movement at matched initial rates",
+   "why": "Which directional change after reversing the writer survives an accepted hold control?",
+   "status": "pass",
+   "detail": "Reversing the writer at 14 preserves all three first movement probabilities at 5. A single circuit gives the predicted ratio 1.284025. Accepted holds on the second question match the onward contrast.",
+   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
+  },
+  "odd_bill": {
+   "title": "Signed work from the next reply",
+   "why": "Can an unknown turn mimic a different odd bill on the same two settings?",
+   "status": "pass",
+   "detail": "With a common signed bill the move and hold clock comparison misses it by at most 0.979917 units, below one. The larger turn control crosses one. All 20 conditional samples identify the bill at simultaneous 99% coverage.",
+   "source": "model/candidate_laws/duet/openwave/radar/BILL.md"
+  },
+  "face_clock": {
+   "title": "Predict a neutral payment before probing",
+   "why": "Do equal stored energies force the same subsequent clock rate at 15?",
+   "status": "pass",
+   "detail": "Equal energy on every edge permits a release of three units or zero. Five probing contacts predict both. With every refusal and recipient on face 5, the next ready probability at 15 shifts from 0.419948634 to 0.419802566.",
+   "source": "model/candidate_laws/duet/openwave/radar/BILL.md"
+  },
+  "bill_resolution": {
+   "title": "Test the next reply on existing samples",
+   "why": "Can finite records decide the same odd integer as the exact probabilities?",
+   "status": "pass",
+   "detail": "All 3 flight groups admit more than one bill. In the native release records the two estimates round correctly and each leaves three possibilities under the exploratory test.",
+   "source": "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md"
+  },
+  "transit_clock": {
+   "title": "A clock on a moving sign",
+   "why": "Can one recover both bills on a trip of zero net cost and predict a later transfer?",
+   "status": "pass",
+   "detail": "At every stop the moving sign has the same .0625 phase magnitude. The two orders of a local question and a crossing give each debit and refund. Single questions predict 1296 joint entries. A subsequent move and hold have equal admission.",
+   "source": "model/candidate_laws/duet/openwave/radar/TRANSIT.md"
+  },
+  "transmitted_phase": {
+   "title": "Two transfers after an unreported answer",
+   "why": "Does a stationary calibration predict a comparison across a moving sign?",
+   "status": "pass",
+   "detail": "An unreported question at 0 changes a reading two transfers later. Two contrasts predict 4 withheld contrasts per sign with the stationary calibration. Erasing the transmitted phase removes the effect.",
+   "source": "model/candidate_laws/duet/openwave/radar/THROUGH.md"
+  },
+  "quiet_admission": {
+   "title": "Remote preparation after departure",
+   "why": "Does a change in return probability survive the accepted hold control?",
+   "status": "pass",
+   "detail": "Two quiet turns after departure change the mean seam cost on 6's next tick by 0.00057487. Accepted holds track the change in return probability. The axial control is null.",
+   "source": "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
+  },
+  "neutral_front": {
+   "title": "First possible neutral return",
+   "why": "Can a clock fix the minimum cost to reach a separation?",
+   "status": "pass",
+   "detail": "The earliest round trip on successive holder clocks takes two ticks per contact. At home 18 the first possible count is 10 and the minimum separating work at that distance is 4.",
+   "source": "model/candidate_laws/duet/openwave/radar/FRONT.md"
+  },
+  "separation_offset": {
+   "title": "Holding out the opening direction",
+   "why": "Does the same first return fix the minimum cost to reach a named home?",
+   "status": "pass",
+   "detail": "At 12 the same 6 ticks as at 2 require 4 units of separating work against a prediction of 2. The shell minimum loses the opening direction.",
+   "source": "model/candidate_laws/duet/openwave/radar/OFFSET.md"
+  },
+  "randomized_clock_price": {
+   "title": "Weighing the clock on the same visit",
+   "why": "Can two answers and a randomized payment direction calibrate the internal gap without selecting a sharp hand?",
+   "status": "pass",
+   "detail": "After a half payment, 2 answers ready with probability 0.865220 against 0.838600 when the reverse offer is blocked. The logarithmic ratio calibrates the triplet gap at one work unit.",
+   "source": "model/candidate_laws/duet/openwave/radar/SPENDING.md"
+  },
+  "payment_memory": {
+   "title": "Memory after returning to the same home",
+   "why": "Can the last arrival and directed crossing totals predict the next payment?",
+   "status": "pass",
+   "detail": "The same last payment and directed counts give next-port shares 0.30678537 and 0.30680662. Repeated returns force at least nine coordinates for a fixed linear predictor.",
+   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+  },
+  "payment_balance": {
+   "title": "Testing reversible explanations",
+   "why": "Can a reversible equilibrium process with hidden memory reproduce short trips from the same launch?",
+   "status": "pass",
+   "detail": "Four backtracks suffice to violate a positivity test for equilibrium reversible memory. Suppressing the readiness phase restores positivity on the same test.",
+   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+  },
+  "one_tick": {
+   "title": "One ready answer between payments",
+   "why": "Can the observers recover a phase without a phase setting in their reader, then predict an extra sequence of answers?",
+   "status": "pass",
+   "detail": "Twelve path probabilities give 0.0625 radians per ready answer. One-answer tables independently predict all 81 entries for ready, wait, ready. No independent rest energy enters the test.",
+   "source": "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+  },
+  "locate_clock": {
+   "title": "A clock at an unknown home",
+   "why": "Can a sender locate one stationary triplet from three probabilities and predict the return times on the same contacts?",
+   "status": "pass",
+   "detail": "Three same-port probabilities at 0 distinguish 16 locations even with an error of 0.000029 each. An independent gate predicts the mean times by launch port to within 0.008395 ticks.",
+   "source": "model/candidate_laws/duet/openwave/radar/LOCATE.md"
+  },
+  "ordered_reversal": {
+   "title": "Direction on balanced links",
+   "why": "Does moving the triplet reverse an ordered pair of port readings while every stationary payment current remains zero?",
+   "status": "pass",
+   "detail": "With the lower clock at 2 the conditional probability for 1 then 4 differs from the reverse by −1.682 × 10⁻¹¹. Moving it to 15 reverses the difference. Every link still has zero stationary current.",
+   "source": "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
+  },
+  "clock_memory": {
+   "title": "Memory on one sender list",
+   "why": "Do first returns in ready ticks and questions agree with independent gates calibrated by one answer?",
+   "status": "pass",
+   "detail": "Two counts at 0 and the ordered return probabilities violate the independent gate identity at four separations. For a clock at 2 the residual on a return through 1 after launch through 1 is −3.189 × 10⁻⁸ ticks.",
+   "source": "model/candidate_laws/duet/openwave/radar/THERMAL.md"
+  },
   "forced_contacts": {
    "title": "Contact map from unordered visits",
    "why": "Can one sender predict directions and electric work without the contact table or the order of visits?",
@@ -1418,6 +1670,20 @@
    "status": "pass",
    "detail": "Three return probabilities and the probe sign predict the signed deposit. With an angle calibrated at 9–18 this predicts all 16 withheld phase contrasts at 0–1. A different preparation reverses the contrast at unchanged timing.",
    "source": "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md"
+  },
+  "directional_return": {
+   "title": "Direction at a distant turn",
+   "why": "Is there a signal in the name on the returning payment, using only the sender's local record to score each trial?",
+   "status": "pass",
+   "detail": "On 512 returns the opposite direction test remains unresolved. Two steps away, 46/76 inward turns and 46/120 other turns lead to the selected port.",
+   "source": "model/candidate_laws/duet/openwave/radar/CONE.md"
+  },
+  "first_mark_direction": {
+   "title": "A delay bound on the return",
+   "why": "Does the matching rate vanish before a positive local deadline, and what changes if the sender reads only the time?",
+   "status": "pass",
+   "detail": "Timing alone gives identical distributions. The opposite home's first direction shifts a particular return port by 1.62856 times 10⁻¹⁷ at the next ready tick and 1/70 with no deadline.",
+   "source": "model/candidate_laws/duet/openwave/radar/PORT.md"
   },
   "phase_from_bills": {
    "title": "What the price labels determine",
@@ -1523,237 +1789,6 @@
    "status": "pass",
    "detail": "Three first-tick rates at 4 recover the internal polarization and predict 15 held rates. A bit at cancellation explains the full response.",
    "source": "model/candidate_laws/duet/openwave/flight/DECODE.md"
-  },
-  "directional_return": {
-   "title": "Direction at a distant turn",
-   "why": "Is there a signal in the name on the returning payment, using only the sender's local record to score each trial?",
-   "status": "pass",
-   "detail": "On 512 returns the opposite direction test remains unresolved. Two steps away, 46/76 inward turns and 46/120 other turns lead to the selected port.",
-   "source": "model/candidate_laws/duet/openwave/radar/CONE.md"
-  },
-  "first_mark_direction": {
-   "title": "A delay bound on the return",
-   "why": "Does the matching rate vanish before a positive local deadline, and what changes if the sender reads only the time?",
-   "status": "pass",
-   "detail": "Timing alone gives identical distributions. The opposite home's first direction shifts a particular return port by 1.62856 times 10⁻¹⁷ at the next ready tick and 1/70 with no deadline.",
-   "source": "model/candidate_laws/duet/openwave/radar/PORT.md"
-  },
-  "locate_clock": {
-   "title": "A clock at an unknown home",
-   "why": "Can a sender locate one stationary triplet from three probabilities and predict the return times on the same contacts?",
-   "status": "pass",
-   "detail": "Three same-port probabilities at 0 distinguish 16 locations even with an error of 0.000029 each. An independent gate predicts the mean times by launch port to within 0.008395 ticks.",
-   "source": "model/candidate_laws/duet/openwave/radar/LOCATE.md"
-  },
-  "ordered_reversal": {
-   "title": "Direction on balanced links",
-   "why": "Does moving the triplet reverse an ordered pair of port readings while every stationary payment current remains zero?",
-   "status": "pass",
-   "detail": "With the lower clock at 2 the conditional probability for 1 then 4 differs from the reverse by −1.682 × 10⁻¹¹. Moving it to 15 reverses the difference. Every link still has zero stationary current.",
-   "source": "model/candidate_laws/duet/openwave/radar/REVERSAL.md"
-  },
-  "clock_memory": {
-   "title": "Memory on one sender list",
-   "why": "Do first returns in ready ticks and questions agree with independent gates calibrated by one answer?",
-   "status": "pass",
-   "detail": "Two counts at 0 and the ordered return probabilities violate the independent gate identity at four separations. For a clock at 2 the residual on a return through 1 after launch through 1 is −3.189 × 10⁻⁸ ticks.",
-   "source": "model/candidate_laws/duet/openwave/radar/THERMAL.md"
-  },
-  "payment_memory": {
-   "title": "Memory after returning to the same home",
-   "why": "Can the last arrival and directed crossing totals predict the next payment?",
-   "status": "pass",
-   "detail": "The same last payment and directed counts give next-port shares 0.30678537 and 0.30680662. Repeated returns force at least nine coordinates for a fixed linear predictor.",
-   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
-  },
-  "payment_balance": {
-   "title": "Testing reversible explanations",
-   "why": "Can a reversible equilibrium process with hidden memory reproduce short trips from the same launch?",
-   "status": "pass",
-   "detail": "Four backtracks suffice to violate a positivity test for equilibrium reversible memory. Suppressing the readiness phase restores positivity on the same test.",
-   "source": "model/candidate_laws/duet/openwave/radar/MEMORY.md"
-  },
-  "one_tick": {
-   "title": "One ready answer between payments",
-   "why": "Can the observers recover a phase without a phase setting in their reader, then predict an extra sequence of answers?",
-   "status": "pass",
-   "detail": "Twelve path probabilities give 0.0625 radians per ready answer. One-answer tables independently predict all 81 entries for ready, wait, ready. No independent rest energy enters the test.",
-   "source": "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
-  },
-  "randomized_clock_price": {
-   "title": "Weighing the clock on the same visit",
-   "why": "Can two answers and a randomized payment direction calibrate the internal gap without selecting a sharp hand?",
-   "status": "pass",
-   "detail": "After a half payment, 2 answers ready with probability 0.865220 against 0.838600 when the reverse offer is blocked. The logarithmic ratio calibrates the triplet gap at one work unit.",
-   "source": "model/candidate_laws/duet/openwave/radar/SPENDING.md"
-  },
-  "transit_clock": {
-   "title": "A clock on a moving sign",
-   "why": "Can one recover both bills on a trip of zero net cost and predict a later transfer?",
-   "status": "pass",
-   "detail": "At every stop the moving sign has the same .0625 phase magnitude. The two orders of a local question and a crossing give each debit and refund. Single questions predict 1296 joint entries. A subsequent move and hold have equal admission.",
-   "source": "model/candidate_laws/duet/openwave/radar/TRANSIT.md"
-  },
-  "transmitted_phase": {
-   "title": "Two transfers after an unreported answer",
-   "why": "Does a stationary calibration predict a comparison across a moving sign?",
-   "status": "pass",
-   "detail": "An unreported question at 0 changes a reading two transfers later. Two contrasts predict 4 withheld contrasts per sign with the stationary calibration. Erasing the transmitted phase removes the effect.",
-   "source": "model/candidate_laws/duet/openwave/radar/THROUGH.md"
-  },
-  "quiet_admission": {
-   "title": "Remote preparation after departure",
-   "why": "Does a change in return probability survive the accepted hold control?",
-   "status": "pass",
-   "detail": "Two quiet turns after departure change the mean seam cost on 6's next tick by 0.00057487. Accepted holds track the change in return probability. The axial control is null.",
-   "source": "model/candidate_laws/duet/openwave/radar/ADMISSION.md"
-  },
-  "neutral_front": {
-   "title": "First possible neutral return",
-   "why": "Can a clock fix the minimum cost to reach a separation?",
-   "status": "pass",
-   "detail": "The earliest round trip on successive holder clocks takes two ticks per contact. At home 18 the first possible count is 10 and the minimum separating work at that distance is 4.",
-   "source": "model/candidate_laws/duet/openwave/radar/FRONT.md"
-  },
-  "separation_offset": {
-   "title": "Holding out the opening direction",
-   "why": "Does the same first return fix the minimum cost to reach a named home?",
-   "status": "pass",
-   "detail": "At 12 the same 6 ticks as at 2 require 4 units of separating work against a prediction of 2. The shell minimum loses the opening direction.",
-   "source": "model/candidate_laws/duet/openwave/radar/OFFSET.md"
-  },
-  "odd_bill": {
-   "title": "Signed work from the next reply",
-   "why": "Can an unknown turn mimic a different odd bill on the same two settings?",
-   "status": "pass",
-   "detail": "With a common signed bill the move and hold clock comparison misses it by at most 0.979917 units, below one. The larger turn control crosses one. All 20 conditional samples identify the bill at simultaneous 99% coverage.",
-   "source": "model/candidate_laws/duet/openwave/radar/BILL.md"
-  },
-  "face_clock": {
-   "title": "Predict a neutral payment before probing",
-   "why": "Do equal stored energies force the same subsequent clock rate at 15?",
-   "status": "pass",
-   "detail": "Equal energy on every edge permits a release of three units or zero. Five probing contacts predict both. With every refusal and recipient on face 5, the next ready probability at 15 shifts from 0.419948634 to 0.419802566.",
-   "source": "model/candidate_laws/duet/openwave/radar/BILL.md"
-  },
-  "bill_resolution": {
-   "title": "Test the next reply on existing samples",
-   "why": "Can finite records decide the same odd integer as the exact probabilities?",
-   "status": "pass",
-   "detail": "All 3 flight groups admit more than one bill. In the native release records the two estimates round correctly and each leaves three possibilities under the exploratory test.",
-   "source": "model/candidate_laws/duet/openwave/radar/BILL_ARCHIVE.md"
-  },
-  "relative_mixture": {
-   "title": "A unit response or unresolved fractions",
-   "why": "Can half and three-half responses mimic both signed ratios and absolute receiver readings?",
-   "status": "pass",
-   "detail": "The two absolute receiver products agree across one and two laps. Equal effective half and three-half responses match both directional ratios but give a product ratio of 1.0029316 instead of one.",
-   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
-  },
-  "relative_charge": {
-   "title": "Compare a moving probe to a neutral correction",
-   "why": "Do two neutral clock increments calibrate both probe signs without supplying the price slope?",
-   "status": "pass",
-   "detail": "Two neutral payments calibrate the signed response without supplying a price slope. The two path ratios 1.648721 and 0.606531 give +1 and −1. The conditional samples exclude half responses on both releases.",
-   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
-  },
-  "sealed_release": {
-   "title": "Test movement at matched initial rates",
-   "why": "Which directional change after reversing the writer survives an accepted hold control?",
-   "status": "pass",
-   "detail": "Reversing the writer at 14 preserves all three first movement probabilities at 5. A single circuit gives the predicted ratio 1.284025. Accepted holds on the second question match the onward contrast.",
-   "source": "model/candidate_laws/duet/openwave/radar/RELATIVE.md"
-  },
-  "neutral_power": {
-   "title": "Measure the seam price exponent",
-   "why": "Can five local clock rates select a power and predict a third correction cycle?",
-   "status": "pass",
-   "detail": "Five neutral readings give power 2.000000 in a power family. A third lap gives 0.109550 against 0.080149 for a rival that agrees on the first two.",
-   "source": "model/candidate_laws/duet/openwave/radar/NEUTRAL.md"
-  },
-  "unit_erasure": {
-   "title": "Calibrate an intact charge by erasure",
-   "why": "Can an arbitrary mixture counterfeit a unit when the edge cost only increases with magnitude?",
-   "status": "pass",
-   "detail": "After a neutral correction the two bias readings agree at positive credit. The move and hold ratio saturates the unit bound for both probes. The upper limits on residual work in conditional draws are 0.206 and 0.174.",
-   "source": "model/candidate_laws/duet/openwave/radar/NULL.md"
-  },
-  "concave_range": {
-   "title": "Neutral arrival clocks and inverse range",
-   "why": "Could a different concave average of the same first arrivals give a constant strength?",
-   "status": "pass",
-   "detail": "All increasing concave scores of neutral first arrival fail a common inverse-range strength for the 4 work contrasts. A transform of the mean fitted to the field passes.",
-   "source": "model/candidate_laws/duet/openwave/radar/CONCAVE.md"
-  },
-  "terminal_clock": {
-   "title": "Reading a moving clock at cancellation",
-   "why": "Can terminal contrasts determine two tick angles and predict a separate payment?",
-   "status": "pass",
-   "detail": "The terminal contrasts give 0.1636271 and 0.1011271 radians per ready tick for either sign. The difference agrees with the log change 0.0625000 at 19, also seen with no contrast.",
-   "source": "model/candidate_laws/duet/openwave/radar/POLARITY.md"
-  },
-  "sharp_cancellation": {
-   "title": "A sharp probe with three possible first holds",
-   "why": "Does the payment predict a beat after transport with no initial superposition between levels?",
-   "status": "pass",
-   "detail": "After a first hold the sharp signs give 0.0625000 and 0.0625000 radians per ready tick at cancellation. Pooling the answers gives 0.0314426 per question. An axial hold alone gives zero signal.",
-   "source": "model/candidate_laws/duet/openwave/radar/SHARP.md"
-  },
-  "joint_writer_phase": {
-   "title": "Reading two signs in one encounter",
-   "why": "Do two probes with opposite work responses also show opposite writer phases relative to their ticks?",
-   "status": "pass",
-   "detail": "Opposite work responses on two visits. The joint orientation is positive in 4 panels and reverses if only the negative sign’s writer phase reverses.",
-   "source": "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md"
-  },
-  "logarithmic_range": {
-   "title": "Using the log of a neutral arrival score",
-   "why": "Can one positive mixture of log discounts predict the field work with a constant strength?",
-   "status": "pass",
-   "detail": "All common positive mixtures of log discounts give a strength ratio above 3/2. The second work would be below 1/18 against 1/12. Fitting an offset with four weights can reproduce all four intervals.",
-   "source": "model/candidate_laws/duet/openwave/radar/ATTENUATION.md"
-  },
-  "local_energy_split": {
-   "title": "What each home can weigh",
-   "why": "Can local clock payments and agreement on all inventory changes separate the two signs’ contributions?",
-   "status": "pass",
-   "detail": "From 140 clock bills the additive prices predict 208 more. On the half-unit grid 3,486,784,401 allocations preserve every home’s inventory changes. Even edge costs leave three. A real half transfer changes both replies.",
-   "source": "model/candidate_laws/duet/openwave/radar/PARTITION.md"
-  },
-  "fresh_direction": {
-   "title": "Motion with the directions pooled",
-   "why": "Do the signs differ on a third fresh movement after removing the port names?",
-   "status": "pass",
-   "detail": "Pooling fresh paths, the two signs’ next-ready probabilities differ by -0.000003565. Third move and hold probabilities shift equally by -1.192e-11 per opening.",
-   "source": "model/candidate_laws/duet/openwave/radar/FORWARD.md"
-  },
-  "oblique_refund": {
-   "title": "A relative phase on the way back",
-   "why": "Can local clock and hold records detect an additional phase that would reverse on return?",
-   "status": "pass",
-   "detail": "Local clocks and holds predict 480 entries and 12 short tests. Two oblique returns resolve a 0.01 radian relative phase reversed on the way back. An axial return misses it.",
-   "source": "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md"
-  },
-  "owner_score": {
-   "title": "Forecasting clock ownership and payment",
-   "why": "What spending limits do the scores predict and can their sum measure net work?",
-   "status": "pass",
-   "detail": "Two clock scores predict 34 spending limits. The total score gains 0.88636 on a closed loop with no net reserve change. The same forecast loses to a fair guess of the payer at unequal funded prices.",
-   "source": "model/candidate_laws/duet/openwave/radar/REWARD.md"
-  },
-  "fractional_pair": {
-   "title": "Separating and recombining two halves",
-   "why": "Can two gates predict the remaining payments, and which real midpoint repairs permit a separated pair?",
-   "status": "pass",
-   "detail": "Two gate readings select the correct recombination in 32 settings. A common price can allow adjacent halves while binding them to the same contact. With distinct half prices the control clears all 12 contacts after separating the halves.",
-   "source": "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
-  },
-  "unlabelled_split": {
-   "title": "A common question after two crossings",
-   "why": "Can a mixture of intermediate splits imitate the two probes when the routes are hidden?",
-   "status": "pass",
-   "detail": "The joint wait probability is 0.0114458 against 0.0123141 for a fixed half split. Under common increasing costs the exact minimum forces whole routes. The conditional sample bounds the half fraction above by 0.244.",
-   "source": "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
   }
  },
  "requirements": [
@@ -2000,6 +2035,7 @@
      "why": "The gauge algebra comes out of the twelve-port cell.",
      "status": "partial",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
       "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -2021,9 +2057,11 @@
       "model/candidate_laws/duet/openwave/radar/ECHO_PHASE.md",
       "model/candidate_laws/duet/openwave/flight/BILLS.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
      ],
-     "note": "The relative maps on 25 coordinates recover a central circle and both simple factors in closure. Every finite comparison touching one full travelling hand retains unequal attenuation. Twelve independently reversible settings and the proper rotations remain open."
+     "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open."
     },
     {
      "id": "FT-GLOBAL",
@@ -2036,7 +2074,9 @@
       "model/candidate_laws/duet/openwave/CURRENT.md",
       "model/candidate_laws/duet/openwave/WORK_PHASE.md",
       "model/candidate_laws/duet/openwave/CENTRAL.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "note": "A closed trip and a later cancellation expose the phase from signed crossing work. Common phase shifts still cancel. The observed relative transformations do not select an absolute charge or a unique global gauge group."
     },
@@ -2063,6 +2103,7 @@
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "status": "open",
      "evidence": [
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md",
       "model/candidate_laws/duet/openwave/frames/FREE.md",
       "model/candidate_laws/duet/openwave/row_04/MOBILE.md",
       "model/candidate_laws/duet/openwave/CURRENT.md",
@@ -2076,9 +2117,11 @@
       "model/candidate_laws/duet/openwave/DELAYED_CHOICE.md",
       "model/candidate_laws/duet/openwave/COHERENT_TRANSFER.md",
       "model/candidate_laws/duet/openwave/ELECTRIC_IDENTITY.md",
-      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md"
+      "model/candidate_laws/duet/openwave/CLOCK_PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md"
      ],
-     "note": "Four local tables predict the polarization response at cancellation after unrestricted travel. A carried internal orientation fits. Species, angular momentum and exchange statistics remain open."
+     "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open."
     }
    ]
   },
@@ -2168,7 +2211,8 @@
       "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
       "model/candidate_laws/duet/openwave/radar/NULL.md",
       "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
-      "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md"
+      "model/candidate_laws/duet/openwave/radar/PAIR_LOCK.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L102"
@@ -2385,7 +2429,8 @@
       "model/candidate_laws/duet/openwave/radar/CONE.md",
       "model/candidate_laws/duet/openwave/radar/LOCATE.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
-      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L105"
@@ -2425,7 +2470,8 @@
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/radar/REVERSAL.md",
       "model/candidate_laws/duet/openwave/radar/THERMAL.md",
-      "model/candidate_laws/duet/openwave/radar/MEMORY.md"
+      "model/candidate_laws/duet/openwave/radar/MEMORY.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L106"
@@ -2466,7 +2512,12 @@
       "model/candidate_laws/duet/openwave/flight/RETRY.md",
       "model/candidate_laws/duet/openwave/flight/LOCAL.md",
       "model/candidate_laws/duet/openwave/flight/DECODE.md",
-      "model/candidate_laws/duet/openwave/flight/RACE.md"
+      "model/candidate_laws/duet/openwave/flight/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
@@ -2498,16 +2549,20 @@
       "model/candidate_laws/duet/openwave/frames/README.md",
       "model/candidate_laws/duet/openwave/frames/AXES.md",
       "model/candidate_laws/duet/openwave/frames/RELATIVE.md",
-      "model/candidate_laws/duet/openwave/radar/PHASE.md"
+      "model/candidate_laws/duet/openwave/radar/PHASE.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/CYCLE.md",
+      "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
      ],
-     "note": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. A physical rotation reference or coherent exchange of alternatives remains open.",
+     "note": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. With every reply included, exchanging the order of two internal rotations gives a relative phase within .00115 radians of a sign reversal and then within .00018 of a return after two passes. A second test on 25 retraced trips resolves the reversal. A physical rotation reference or coherent exchange of alternatives remains open.",
      "row_review": {
-      "reading": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible.",
+      "reading": "No finite word of the three native doublet turns restores every polarization with a minus sign. Exchanging recorded doubles leaves any whole-history sign invisible. With every reply included, exchanging the order of two internal rotations gives a relative phase within .00115 radians of a sign reversal and then within .00018 of a return after two passes. A second test on 25 retraced trips resolves the reversal.",
       "limit": "A physical rotation reference or coherent exchange of alternatives remains open.",
-      "source": "model/candidate_laws/duet/openwave/TURN_WORDS.md",
+      "source": "model/candidate_laws/duet/openwave/radar/RETRACES.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2711,16 +2766,18 @@
       "model/candidate_laws/duet/openwave/LOOP.md",
       "model/candidate_laws/duet/openwave/CHARGE_UNIT.md",
       "model/candidate_laws/duet/openwave/radar/MEMORY.md",
-      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md"
+      "model/candidate_laws/duet/openwave/radar/ONE_TICK.md",
+      "model/candidate_laws/duet/openwave/radar/RESTORE.md",
+      "model/candidate_laws/duet/openwave/radar/SPLIT.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L115"
      ],
-     "note": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
+     "note": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. Two orders of four round trips exclude a conserved nondegenerate electric split on the upper hand alone. A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
      "row_review": {
-      "reading": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign.",
+      "reading": "The triplet can carry internal phase while its overall link phase is invisible on a lone sign. Two orders of four round trips exclude a conserved nondegenerate electric split on the upper hand alone.",
       "limit": "A fractional electric reading on an identified constituent and its distant whole-charge comparison remain open.",
-      "source": "model/candidate_laws/duet/openwave/CARRIED_CURRENT.md",
+      "source": "model/candidate_laws/duet/openwave/radar/SPLIT.md",
       "expected_mark": "🚧",
       "assessed": true
      }
