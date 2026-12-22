@@ -47,6 +47,12 @@ contacts. To turn them into bearings they choose an angular calibration.
    and leaves the axis unchanged. Pairs with the same midpoint can
    move differently along and across this axis.
 
+[Duet Shared](experiments/duet_shared/README.md) changes how two
+observers draw their ready answers. On both rules the midpoint and
+two radial clocks can miss a difference in who receives the payment.
+[Keeping both signatures](experiments/duet_shared/SIGNATURES.md)
+makes the opening easier to recover.
+
 ## Where curvature enters
 
 A transfer from $i$ to $j$ moves the midpoint by $(n_j-n_i)/2$.
