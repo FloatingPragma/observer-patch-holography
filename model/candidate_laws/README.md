@@ -1,5 +1,7 @@
 # Repair laws
 
+**Quantum mechanics and curved 3+1D spacetime must both emerge from the same repair and memory law.** The test is what observers can predict from the histories they record on their own clocks.
+
 ## Current laws
 
 ### Reference · Unison Spindle
@@ -28,7 +30,7 @@ The [archive](../archived_laws/README.md) keeps the wider record, including code
 
 ## Criteria for one law
 
-One repair and memory law must explain both quantum measurement and curved 3+1D spacetime with gravity from the same observers’ records. No candidate has closed the full chain. The [research requirements](REQUIREMENTS.md) are the canonical criteria for every candidate.
+A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. The same standard applies to a reconstruction that assumes a metric or Einstein’s equation. No candidate has closed both chains. The [research requirements](REQUIREMENTS.md) give the criteria and the smallest tests.
 
 ## How we search
 
