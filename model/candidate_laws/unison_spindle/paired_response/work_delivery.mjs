@@ -17,7 +17,7 @@ const {sha256Hex, hex} = await load('docs/kernel/sha256.js');
 
 for (const [key, row] of Object.entries(JSON.parse(readFileSync(join(root, 'manifest.json'))))) {
   const {log, codes, tape, book} = loadRecord(join(root, 'records', key));
-  if (process.argv[4] === 'reaction') verifyReturns(log, codes, key);
+  if (['reaction','transfer'].includes(process.argv[4])) verifyReturns(log, codes, key);
   else verify(log, codes);
   const local = packets(log, codes, tape, book);
   const n = local.length, T = log.passes;

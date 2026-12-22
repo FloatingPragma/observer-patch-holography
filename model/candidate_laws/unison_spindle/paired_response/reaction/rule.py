@@ -10,6 +10,7 @@ from ....chime import sphere
 from ....unison_loom import reader
 
 PRICES = {"return": 0.0, "test": 0.25}
+TRANSFER = tuple((2, 341002 + 1000 * j) for j in range(4))
 BOOKINGS = tuple((l, 321000 + 1000 * j + l) for l in (1, 2) for j in range(4))
 
 

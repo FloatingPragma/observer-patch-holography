@@ -163,6 +163,7 @@ def cases(scope):
         return
     bookings, arms = {
         "reaction": (rule.BOOKINGS, rule.PRICES),
+        "transfer": (rule.TRANSFER, rule.PRICES),
         "challenge": (CHALLENGE, SOURCES),
         "boundary": (BOUNDARY, ARMS),
         "quiet": (BOOKINGS, ARMS),
@@ -187,7 +188,7 @@ def run(root, collider, workers, scope="quiet"):
     )
     audit = (
         Path(__file__).with_name("work_delivery.mjs")
-        if scope in ("work", "reaction")
+        if scope in ("work", "reaction", "transfer")
         else law.HERE / "delivery.mjs"
     )
     subprocess.run(["node", audit, collider, root, scope], check=True)
@@ -199,7 +200,7 @@ if __name__ == "__main__":
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
     group = parser.add_mutually_exclusive_group()
-    for scope in ("challenge", "boundary", "work", "reaction"):
+    for scope in ("challenge", "boundary", "work", "reaction", "transfer"):
         group.add_argument(
             "--" + scope, action="store_const", const=scope, dest="scope"
         )
