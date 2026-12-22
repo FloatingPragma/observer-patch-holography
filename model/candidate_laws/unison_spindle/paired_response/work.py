@@ -8,7 +8,6 @@ from scipy.special import erfc
 from ..electric_response.records import Panel
 
 # Model units. The opening mean and half-difference have variance three.
-SIGMA = math.sqrt(3)
 PULSES = {"work": 0, "positive": 1, "negative": -1}
 QUIET = tuple(
     (level, 301000 + 1000 * k + level)
