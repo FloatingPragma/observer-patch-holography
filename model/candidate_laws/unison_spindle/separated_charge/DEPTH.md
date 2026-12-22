@@ -36,6 +36,8 @@ $$
 
 The phase offset $\alpha_{ij}$ may differ across ordered pairs, remaining fixed across all their readings. Hold the contact pulses, reset, two free rates and detector law fixed. Moving here means at least one exchange, including a return in the same write. The comparison uses the first 52 active reports or all of them if fewer. These are report counts. They give no calibration of proper time.
 
+This is the central case of [conjugation of a based loop](../../../../Lean/Screen/HolonomyInterference.lean#L211). The same endpoint operation need not cancel between the two detector references on an open path.
+
 ## 2a · Observer measurements
 
 ### Bound every fixed phase without fitting signs
@@ -84,6 +86,14 @@ The [calculation](passive.py) groups nearly equal eigenvalues and includes the c
 | Loom | 77,679 | 7.501 | 0.481 |
 
 Both margins exceed 1.8585. Neither native residual exceeds the separate two-sided threshold 1.950 at risk 0.001. [Independent tests](test_passive.py) check direct solves on networks with several profiles, extrema inside the phase interval and the direction of the bound.
+
+### Why a finite archive cannot settle the large-screen question
+
+There is a counterexample if the conductance between layers has no independent lower bound. Keep the path and the same charge and hand couplings at the first layer, but give the vertical links a fixed conductance $0<\kappa<1$. Their contribution to the cost for prescribed currents is multiplied by $1/\kappa$. Thus the [spreading construction](COST.md#how-many-copies-suffice) still gives a bounded minimum for the two specified homes when $h$ grows at least as fast as $H_n$. The earlier upper bound divided by $\kappa$ suffices. The bound can be large.
+
+Conversely, an injection in mode $x>0$ sees a diagonal entry of $(xI+\kappa V)^{-1}$ for unit path Laplacian $V$. This entry lies between $1/(x+\kappa)$ and $1/x$. The lower bound follows by allowing the potential only on the first layer in the variational maximum $2u_0-u^\top(xI+\kappa V)u$. For the upper bound drop the vertical term. The retained fraction is at least $x/(x+\kappa)$ for **every** depth. A moving hand with contributions $m_j$ therefore has absolute phase discrepancy at most $\kappa\sum_j|m_j|/x_j$. Its probability discrepancy is at most this times $|z|$.
+
+On any finite set of these histories the sum of those coefficients over all sign readings is finite. Couple the two proposed sign streams using the same uniform draw at each read, with the specified resets independent of the answers. The union bound on any disagreement tends to zero with $\kappa$. All cut and loop predictions already agree. At any positive tolerance one can thus choose one sufficiently small **fixed** conductance for the full set and retain it along the larger screens. The two descriptions then differ arbitrarily little in the tested readings but give unbounded versus bounded minimum costs along that family. The finite comparison requires a lower bound on the coupling or another independently calibrated measurement to distinguish this limit. Choosing the conductance from the tolerance yields no independent prediction.
 
 ## 2b · Shared evidence
 

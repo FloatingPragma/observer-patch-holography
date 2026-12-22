@@ -11,7 +11,7 @@ from ...chime import sphere
 from ...unison_loom import balance, reader
 from .. import clock
 from . import passive
-from .measure import archives, HANDS
+from .measure import archives, HANDS, matched
 
 LIMIT = 64
 SLIP = 1e-6
@@ -171,14 +171,11 @@ def score(data):
     return out
 
 
-def measure(root):
+def measure(root, *, confirmation=False):
     data = []
     chart = None
-    for key, ((info, tape, a), (other, meter, b)) in archives(root):
-        if info != other:
-            raise ValueError("Different ordinary histories")
+    for _, info, tape, a, b in matched(archives(root, confirmation=confirmation)):
         contrast = tape["lo"] - tape["hi"]
-        np.testing.assert_array_equal(contrast, meter["lo"] - meter["hi"])
         d = balance.design(info)[0]
         if chart is None:
             chart = d, spectrum(d)
@@ -197,4 +194,7 @@ def measure(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("level2", type=Path)
-    print(json.dumps(measure(parser.parse_args().level2), indent=2, allow_nan=False))
+    parser.add_argument("--confirmation", action="store_true")
+    args = parser.parse_args()
+    result = measure(args.level2, confirmation=args.confirmation)
+    print(json.dumps(result, indent=2, allow_nan=False))

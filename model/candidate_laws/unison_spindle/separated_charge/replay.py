@@ -9,12 +9,12 @@ import subprocess
 
 from ...unison_loom import law as loom
 from .. import trial_booking
-from .measure import HANDS, L2, canonical
+from .measure import CONFIRM, HANDS, L2, canonical
 
 REVISION = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
 
 
-def generate(root, collider, workers):
+def generate(root, collider, workers, *, confirmation=False):
     rev = subprocess.check_output(
         ["git", "-C", collider, "rev-parse", "HEAD"], text=True
     ).strip()
@@ -35,6 +35,12 @@ def generate(root, collider, workers):
         check=True,
     )
     root.mkdir(exist_ok=False, parents=True)
+    seeds = (
+        range(22431002, 22494003, 1000)
+        if confirmation
+        else range(1431002, 1622003, 1000)
+    )
+    pins = CONFIRM if confirmation else L2
     for h in HANDS:
 
         def run(seed):
@@ -61,8 +67,8 @@ def generate(root, collider, workers):
             return key, dict(files=files, receipts=loom.receive(here)[3])
 
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            rows = dict(pool.map(run, range(1431002, 1622003, 1000)))
-        if canonical(rows) != L2[h]:
+            rows = dict(pool.map(run, seeds))
+        if canonical(rows) != pins[h]:
             raise ValueError("Different deliveries")
         (root / h / "manifest.json").write_bytes(
             (json.dumps(rows, indent=2) + "\n").encode()
@@ -74,5 +80,6 @@ if __name__ == "__main__":
     parser.add_argument("level2", type=Path)
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=2)
+    parser.add_argument("--confirmation", action="store_true")
     args = parser.parse_args()
-    generate(args.level2, args.collider, args.workers)
+    generate(args.level2, args.collider, args.workers, confirmation=args.confirmation)

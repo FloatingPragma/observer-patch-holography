@@ -110,6 +110,36 @@ def test_phase_nuisance_and_tail():
     assert correct["native"] == 0 and correct["margin"] > 0
 
 
+def test_two_layer_phase_against_actual_link_products(monkeypatch):
+    _, ((info, tape, _), _) = next(measure.archives())
+    d = balance.design(info)[0]
+    contrast = (tape["lo"] - tape["hi"])[: clock.STOP]
+    _, phase, _, rows, where, _, _ = depth.design(info, contrast, depth.spectrum(d))
+    words = sphere._codes(info).reshape(len(d), -1, 3)[:, : clock.STOP].astype(int)
+    ask = (words // 27 != words // 3 % 3).any(axis=2).T.astype(int)
+    q = (words[:, :, -1] // 3 % 3).T - words[:, 0, 0] // 27
+    # Change every drift before multiplying the actual 5 by 5 matrices.
+    # No phase formula and no origin map enter this reconstruction.
+    drift = reader.drift
+    changes = iter(q)
+
+    def first_layer(momentum):
+        row = next(changes)
+        missing = solve_stack(d, row, 1)[0] - solve_stack(d, row, 2)[0]
+        return drift(momentum - (missing @ d)[:, None, None] * reader.Y)
+
+    monkeypatch.setattr(reader, "drift", first_layer)
+    alternate = clock.design(info, contrast, ask)
+    alternate = alternate[~alternate["stay"]]
+    np.testing.assert_array_equal(alternate["write"] - 1, where[0])
+    np.testing.assert_array_equal(alternate["receiver"], where[1])
+    for h, (c, z) in zip(depth.HANDS, rows, strict=True):
+        direct = abs(clock.amplitude(alternate, *depth.ANGLES[h])) ** 2
+        expected = c + np.real(z * np.exp(1j * phase[:, 0]))
+        assert max(abs(direct - c - z.real)) > 0.01
+        np.testing.assert_allclose(direct, expected, rtol=0, atol=1.0e-8)
+
+
 def test_close_gradient_uses_preceding_reports():
     _, ((info, tape, _), _) = next(measure.archives())
     d = balance.design(info)[0]

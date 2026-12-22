@@ -16,6 +16,10 @@ L2 = {
     "spindle": "0745a0a245b182b8889b74079e804b87e5c7b9b24874bc92bc81b7540fd8a0f8",
     "loom": "fcac2af2f86a629d8495ba4f62db2bfda4e024adf14857eebe42149a16db73cd",
 }
+CONFIRM = {
+    "spindle": "04671377d4467db7c7407d42b2a79ea11d0897df5390946ca6de599336c9faea",
+    "loom": "2bf7903a357834f9476316cd3b7551c7f8b064254932ce73811c6e3f67c4fa32",
+}
 HANDS = ("spindle", "loom")
 
 
@@ -29,13 +33,15 @@ def canonical(rows):
     ).hexdigest()
 
 
-def archives(root=None):
+def archives(root=None, *, confirmation=False):
     if root is None:
+        if confirmation:
+            raise ValueError("Supply the new level 2 panel")
         roots = {"spindle": law.HERE, "loom": loom.HERE}
         pins = trial_booking.ARCHIVE
     else:
         roots = {h: root / h for h in HANDS}
-        pins = L2
+        pins = CONFIRM if confirmation else L2
     ledgers = {}
     for h in HANDS:
         raw = (roots[h] / "manifest.json").read_bytes()
@@ -71,9 +77,8 @@ def published(root):
         yield key, [larger.read(root, h, key)[:3] for h in HANDS]
 
 
-def read(panel):
-    charts = {}
-    rows = {}
+def matched(panel):
+    """Require the same active content except for the two columns of signs."""
     for key, ((info, tape, signs), (other, control, marks)) in panel:
         if (
             info != other
@@ -84,6 +89,13 @@ def read(panel):
         for field in tape:
             np.testing.assert_array_equal(tape[field], control[field], strict=True)
         np.testing.assert_array_equal(signs != 0, marks != 0)
+        yield key, info, tape, signs, marks
+
+
+def read(panel):
+    charts = {}
+    rows = {}
+    for key, info, tape, signs, _ in matched(panel):
         d, _, _, q, change, _, opening, closing, _, _ = balance.observations(
             info, tape, signs
         )

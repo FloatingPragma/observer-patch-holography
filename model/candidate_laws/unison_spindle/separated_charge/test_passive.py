@@ -49,3 +49,17 @@ def test_conservative_intervals():
     assert passive.score(c, z, c + hi, bounds, 0)["margin"] <= 0
     assert passive.score(c, z, c + z.real, bounds, 0)["native"] == 0
     assert passive.score(c, z, c, bounds * 0, 0)["unresolved"]
+
+
+@pytest.mark.parametrize("conductance", [1.0e-6, 1.0e-3, 0.01, 0.5])
+def test_weak_path_uniform_bound(conductance):
+    x = np.array([0.01, 0.07, 1.0, 2.0, 6.0])
+    for h in (2, 3, 7, 32):
+        v = np.diff(np.eye(h), axis=0)
+        lap = v.T @ v
+        for mode in x:
+            op = mode * np.eye(h) + conductance * lap
+            voltage = np.linalg.solve(op, np.eye(h)[0])
+            assert voltage[0] >= 1 / (mode + conductance) - 1.0e-11
+            assert voltage[0] <= 1 / mode + 1.0e-11
+            assert mode * voltage.sum() == pytest.approx(1.0)
