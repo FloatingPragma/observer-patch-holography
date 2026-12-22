@@ -18,7 +18,7 @@ added to the law.
 
 ## An exact check on the received packets
 
-Use only the [previous-prefix references](../unison/versions.py)
+Use only the [previous-prefix references](../../archived_laws/unison/versions.py)
 during active repair. Each edge of this dependency relation advances
 one receiving write. For an origin packet at local write 1, trace the
 first prefix containing it at a second named home and the first prefix
@@ -217,7 +217,7 @@ test excludes zero curvature.
 The comparison separates specified static families at the sampled
 events. Other Weyl factors can agree there and differ elsewhere.
 The paper's **thm:three-surveys** and
-[Overlap.lean](../unison/proofs/common/settled/scopes/Overlap.lean)
+[Overlap.lean](../../archived_laws/unison/proofs/common/settled/scopes/Overlap.lean)
 require round rulers on overlapping moving surveys. Neither that
 input nor independently calibrated proper clocks follows from
 the [loop detector](LAPSE.md), [written ticks](TICK.md) or the

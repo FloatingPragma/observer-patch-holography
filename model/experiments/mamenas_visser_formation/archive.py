@@ -37,9 +37,9 @@ def bundle(folder, sim):
             "executable_model/carrier.py",
             "executable_model/symmetry.py",
             "candidate_laws/__init__.py",
-            "candidate_laws/mamenas_visser/__init__.py",
-            "candidate_laws/mamenas_visser/candidate.py",
-            "candidate_laws/mamenas_visser/SPEC.md",
+            "archived_laws/mamenas_visser/__init__.py",
+            "archived_laws/mamenas_visser/candidate.py",
+            "archived_laws/mamenas_visser/SPEC.md",
         ]
     ]
     sources += [
@@ -50,7 +50,11 @@ def bundle(folder, sim):
         RER / "paper/screen_microphysics_and_observer_synchronization.tex",
         RER / "paper/screen_microphysics_and_observer_synchronization.pdf",
     ]
-    members = {"rer/" + str(p.relative_to(RER)): p for p in sources}
+    # Historical source bundles retain the import paths used by the readers.
+    members = {
+        "rer/" + p.relative_to(RER).as_posix().replace("model/archived_laws/", "model/candidate_laws/"): p
+        for p in sources
+    }
     members.update(
         {
             "sim/oph_model_sim/" + n: sim / "oph_model_sim" / n

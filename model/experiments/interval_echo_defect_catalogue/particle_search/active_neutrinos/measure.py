@@ -34,7 +34,7 @@ from .multiplicity import compare_multiplicities
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
-PACKET = ROOT / "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09"
+PACKET = ROOT / "model/archived_laws/interval_echo/openwave/submission_preparation/row_09"
 TAPE = PACKET / "clock_resolution/results.json.gz"
 HERALD = PACKET / "parent_preparation/records.json"
 LIGHT = PACKET / "full_band/results.json"

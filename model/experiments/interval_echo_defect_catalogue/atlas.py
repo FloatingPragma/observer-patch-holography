@@ -33,14 +33,14 @@ text{fill:#152e30;font-family:Inter,'Helvetica Neue',Arial,sans-serif}
 PATHS = {
     "catalogue": "model/experiments/interval_echo_defect_catalogue",
     "mass": "model/experiments/interval_echo_lepton_register/pole_meter",
-    "bands": "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound",
-    "colour": "model/candidate_laws/interval_echo/openwave/row_13_baryon",
-    "confined": "model/candidate_laws/interval_echo/openwave/row_04_compact",
+    "bands": "model/archived_laws/interval_echo/openwave/row_11_spectrum/mobile_bound",
+    "colour": "model/archived_laws/interval_echo/openwave/row_13_baryon",
+    "confined": "model/archived_laws/interval_echo/openwave/row_04_compact",
     "gauge": "code/defect_particle_classes",
-    "spin": "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain",
+    "spin": "model/archived_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain",
     "polar": "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring",
     "sphere": "model/candidate_laws/interval_echo_published_records/spherical_dust/source_population",
-    "records": "model/candidate_laws/interval_echo/SCORECARD.md",
+    "records": "model/archived_laws/interval_echo/SCORECARD.md",
 }
 
 

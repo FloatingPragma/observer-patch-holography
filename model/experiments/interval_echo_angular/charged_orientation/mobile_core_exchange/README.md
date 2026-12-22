@@ -21,7 +21,7 @@ contact-isolation and coherent-reference services.
 ## A selected spatial state, without an assigned exchange sign
 
 Each source starts with the actual three sharp ordinary loads on home
-face (1,8,9). The [arm-symmetry preparation](../../../../candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/README.md)
+face (1,8,9). The [arm-symmetry preparation](../../../../archived_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/README.md)
 uses ordinary native energy to select the simple line 100.8894585203.
 Four finite timing filters give source admission 8.36449%. Its spatial
 wave is alternating under interchange of the three native arms. No joint

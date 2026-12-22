@@ -19,7 +19,7 @@ Unison Loom is a candidate. The final law remains open.
 ## One clock for each settlement
 
 Take home 0's least numbered incident hexagonal corner. Use its
-two-block loop report \(b\) from the [active packet](../unison/observer.py).
+two-block loop report \(b\) from the [active packet](../../archived_laws/unison/observer.py).
 For each new report compute
 \[
  Q_k=(|b_k|^2-6)/4,\qquad S_k=S_{k-1}+Q_k,\qquad

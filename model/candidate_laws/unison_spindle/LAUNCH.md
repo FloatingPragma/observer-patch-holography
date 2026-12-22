@@ -209,7 +209,7 @@ interaction independently with binary answers.
 ## 2b · A receiver at the centre of its own view
 
 Restrict answers to [the receiver's three loops and three
-contacts](../unison/observer.py). For each receiver separately
+contacts](../../archived_laws/unison/observer.py). For each receiver separately
 select three disjoint triples with minimum distance $d\ge2$
 from its three corners, ranked by $S/d^2$. Erase all nine
 launch settings and predict the eight words of three bits.

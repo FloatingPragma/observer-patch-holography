@@ -6,13 +6,15 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The following five archived laws keep their original paths so published links, imports and replays continue to work. The 38-law inventory covers a separate set of experiments. Before revisiting a proposal, check which input its experiment supplied and which alternatives fit the records.
+These five packages include the source, tests, measurements and scorecards. Their Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
 
-* [Unison](../candidate_laws/unison/README.md) · [Scorecard](../candidate_laws/unison/SCORECARD.md). Which readings did the instrument specify?
-* [Duet](../candidate_laws/duet/README.md) · [Scorecard](../candidate_laws/duet/SCORECARD.md). A [closed route](../candidate_laws/duet/openwave/frames/CHART.md#transport-is-a-separate-prediction) tests transport inferred from local turns. The measurement rule supplied the quantum probabilities.
-* [Folio](../candidate_laws/folio/README.md) · [Scorecard](../candidate_laws/folio/SCORECARD.md). Clock differences also admit a fixed network with variable waits.
-* [Interval Echo](../candidate_laws/interval_echo/README.md) · [Scorecard](../candidate_laws/interval_echo/SCORECARD.md). The [union experiment](../experiments/interval_echo_consensus/inventory_effects/README.md#L32) tested a prediction with the trace weights supplied. Preserve the scope of its OpenWave baseline.
-* [Mamenas–Visser](../candidate_laws/mamenas_visser/README.md) · [Scorecard](../candidate_laws/mamenas_visser/SCORECARD.md). The [port experiment](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md#L13) resolved twelve directions only with an additional reference.
+| Law | What the observers compared | What remains open |
+|---|---|---|
+| [Unison](unison/README.md) · [Scorecard](unison/SCORECARD.md) | Neighbours compare two readings on each seam as they balance their loads. A long-wave model predicted later readings at home 0. | The clock and coherent memory are supplied. The [round trip tests](unison/round_screen/README.md) constrain the geometric interpretation. |
+| [Duet](duet/README.md) · [Scorecard](duet/SCORECARD.md) | Two ready homes advance their hands together. A [closed route](duet/openwave/frames/CHART.md#transport-is-a-separate-prediction) tests the transport inferred from local turns. | The detector supplies the Born probabilities and the change after each outcome. |
+| [Folio](folio/README.md) · [Scorecard](folio/SCORECARD.md) | Four approvals move a unit between accounts. A prepared imbalance changed the relative clock readings across the allowed alignments. | A fixed network with changing waits explains the same differences. |
+| [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | A memory on each seam changes when loads are repaired. The [union experiment](../experiments/interval_echo_consensus/inventory_effects/README.md#L32) compared combined outcomes. | The test supplies trace weights. The existing OpenWave baseline keeps its original scope. |
+| [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | A port records a sector while a phase turns within it. The [port experiment](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md#L13) resolved twelve response directions. | That resolution required an extra reference. |
 
 ## Find an experiment
 
@@ -70,4 +72,4 @@ The per-law pages link to the source for each experiment. Current runners use th
 
 ## Earlier archives
 
-The [December 17 snapshot](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws) preserves earlier rules and the original test environment for [Interval Echo](../candidate_laws/interval_echo/README.md) and [Mamenas–Visser](../candidate_laws/mamenas_visser/README.md). [Reciprocal Seam](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-reciprocal-seam-final-2026-12-18/model/candidate_laws) remains in its own historical snapshot.
+The [December 17 snapshot](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws) preserves earlier rules and the original test environment for [Interval Echo](interval_echo/README.md) and [Mamenas–Visser](mamenas_visser/README.md). [Reciprocal Seam](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-reciprocal-seam-final-2026-12-18/model/candidate_laws) remains in its own historical snapshot.

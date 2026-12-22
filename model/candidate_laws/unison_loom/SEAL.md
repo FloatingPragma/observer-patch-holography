@@ -53,7 +53,7 @@ on the preceding delivery write. Induction gives first arrival
 at graph distance d. The first write with no new origins is
 $D=1+\max d$. The receiver then seals. Verify its final sign,
 arrivals, active digest and local root with the [version
-check](../unison/versions.py). Changing its sign breaks the
+check](../../archived_laws/unison/versions.py). Changing its sign breaks the
 commitment. The tests also flood the packets separately at
 each receiver and compare the arrivals.
 

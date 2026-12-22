@@ -29,7 +29,7 @@ For $m$ terminal edges, only their $2m$ endpoint hands
 can have different answer laws on this write. The [hand
 interaction](../../unison_loom/law.py) is local to each pair.
 Each affected home has exhausted its contacts. Other hands
-have the same marginal law. A [read request](../../unison/versions.py)
+have the same marginal law. A [read request](../../../archived_laws/unison/versions.py)
 is determined by the transactions. A requested answer has
 two possibilities and an unrequested slot has one.
 Conditioning on all unchanged answers, either branch can

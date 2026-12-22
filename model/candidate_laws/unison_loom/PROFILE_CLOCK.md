@@ -66,7 +66,7 @@ on their own difference direction, subtracting the cumulative
 seam gains from data and both forecasts. The closing at t and
 the paired opening average at \(t+1\) measure the same residual.
 Use labels 1 to 43. Group by the angular separation of the
-corner from the masked opening on the [supplied round chart](../unison/round_screen/geometry.py).
+corner from the masked opening on the [supplied round chart](../../archived_laws/unison/round_screen/geometry.py).
 Collect the 18 sixfold classes beyond the incident ring. The
 [full loop table](profile_readings.json) includes all 23 angles.
 

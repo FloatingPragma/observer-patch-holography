@@ -39,7 +39,7 @@ again. The displayed source measurements stay fixed throughout.
 ## 1 · A bit that does not change later loads
 
 Use the [Loom rule](law.py) without modification. Read the
-[delivered records](../unison/observer.py) of homes 0 and 79 on
+[delivered records](../../archived_laws/unison/observer.py) of homes 0 and 79 on
 L1 or 0 and 319 on L2 after full settlement. Verify the manifest
 receipts, including the active commitment. The events use local
 origin write numbers. The start of write 1 at each origin is
@@ -193,7 +193,7 @@ through that t.
 
 ### Use the carrier for bearings and leave the depths free
 
-Use both the [round directions](../unison/round_screen/geometry.py)
+Use both the [round directions](../../archived_laws/unison/round_screen/geometry.py)
 and the [rank-three slow band](CARRIER.md), normalized to unit
 vectors. Assume either map locates the source within one of
 its two projected triangles and the detector along the supplied

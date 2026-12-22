@@ -47,7 +47,7 @@ measurement of either function on a family of shells.
 * Place the $F=320$ home reports on one round angular shell. Keep
   the **total** [gauge area](SPACING.md). Give each home the direction
   of the normalized sum of its three unit vertices in the
-  [round chart](../unison/round_screen/geometry.py). This replaces
+  [round chart](../../archived_laws/unison/round_screen/geometry.py). This replaces
   the earlier flat distance inside a parent face.
 * Let $P$ be the shell's local period. Equating areas gives
   $a=r/P=\sqrt{3\sqrt{3}F/(16\pi)}\,L/P$. The ordinary gauge

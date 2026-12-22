@@ -104,8 +104,8 @@ At that reference $S'=-\log m$ and $K'=\log m$ per unit change
 in $p$. [Lean](Stock.lean) checks the child rule, the distinction
 of exposed words, the derivatives in the OPH entropy definitions
 and the cancellation of a common price. Compare the existing
-[three-entry proof](../../unison/proofs/common/settled/relay/Fork.lean)
-and [five-entry proof](../../unison/proofs/common/settled/sky/Sky.lean).
+[three-entry proof](../../../archived_laws/unison/proofs/common/settled/relay/Fork.lean)
+and [five-entry proof](../../../archived_laws/unison/proofs/common/settled/sky/Sky.lean).
 The mapping from delivered packets to their hypotheses uses the
 selection argument above and the [exhaustive local checks](test_records.py).
 

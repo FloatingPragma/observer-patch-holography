@@ -52,7 +52,7 @@ six arm-permuting graph symmetries commute with the guarded Hamiltonian.
 The signed average K of these permutations is an exact projector. The
 source's certified spectral gap and K overlap put the exact line in its
 image. The finite timing-filter error is inherited from the owning
-[source certificate](../../../../candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/README.md).
+[source certificate](../../../../archived_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/README.md).
 
 For these six physical cell symmetries the sign of the permutation of
 the three arms equals the determinant of the spatial icosahedral map.

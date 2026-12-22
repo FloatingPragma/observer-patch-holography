@@ -12,7 +12,7 @@ from model.experiments.mamenas_visser.__main__ import overlap_records, rank_one
 
 HERE = Path(__file__).resolve().parent
 RECEIPT = HERE / "observer_histories.json"
-PAIR_RECORD = HERE.parents[2] / "candidate_laws/mamenas_visser/openwave/row_04/results.json"
+PAIR_RECORD = HERE.parents[2] / "archived_laws/mamenas_visser/openwave/row_04/results.json"
 WAITS = (0, 37, 150)
 BOOKING_SHOTS = 4096
 PROBE_SHOTS = 2**22

@@ -20,6 +20,10 @@ def load(name: str = NAME):
         return importlib.import_module('model.executable_model.spindle')
     if name == 'n4_register':
         name = 'mamenas_visser'
-    if name not in names():
+    # Retain explicit replay requests without adding archived laws to discovery.
+    archived = Path(__file__).resolve().parents[1] / 'archived_laws'
+    if name not in names() and not (
+        name.isidentifier() and (archived / name / 'candidate.py').is_file()
+    ):
         raise SystemExit(f'unknown law {name!r}; the model runs {NAME}')
     return importlib.import_module(f'model.candidate_laws.{name}.candidate')

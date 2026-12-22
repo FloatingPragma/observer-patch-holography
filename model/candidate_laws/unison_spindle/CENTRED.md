@@ -167,7 +167,7 @@ axis remains unresolved. This conditional result coexists with the
 ## 1 and 2b · Which history is common?
 
 [Reader](centred_order.py) · [File digests and certificates](centred_order.json)
-· [Delivery and pass theorems](../unison/Consensus.lean)
+· [Delivery and pass theorems](../../archived_laws/unison/Consensus.lean)
 
 Start with the original whole spheres, including the quiet and
 driven preparations listed in the results. Audit every stored
@@ -214,7 +214,7 @@ Each reference travels at most one hop. Conversely a shortest path
 followed by local copies supplies the reference. This proof is
 independent of any servicing order that respects the predecessors.
 The shared record itself also requires fixed local appointments
-and matched outcomes. The [consensus proof](../unison/Consensus.lean)
+and matched outcomes. The [consensus proof](../../archived_laws/unison/Consensus.lean)
 covers immutable journal entries and commuting disjoint comparisons.
 The seal verification supplies agreement on the realized histories.
 It does not equate independent random runs.
@@ -391,7 +391,7 @@ Keep Spindle as the main clock experiment and Loom as its simpler
 control. The extra hand frequency tests [clock ambiguities](CLOCK_TRIAL.md).
 It changes neither the order nor the analogue measurements on the
 paired runs. For those questions alone Loom gives the same evidence.
-[Arc](../unison/round_screen/README.md) and [Rise](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/BALL.md)
+[Arc](../../archived_laws/unison/round_screen/README.md) and [Rise](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/BALL.md)
 remain especially useful for testing actual returns. Rise measured
 alternating signs on two working clocks. The available two-station
 experiment by itself supplies no independent third direction.

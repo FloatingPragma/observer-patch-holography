@@ -24,7 +24,7 @@ On a five-port induced path crossing a native external seam, the check enumerate
 
 All three fair request orders agreed with a separate priority-sorted matching on each preparation. The changed readings in the last column distinguish the chosen local rule from the service order. Local native matrices were checked on every blank input and the entire occupied-collar subspace. The larger runs execute the resulting exact sharp transitions on the registered geometry. From the RER root run `python -m model.experiments.interval_echo_consensus.asynchronous`. [Executable and independent matching](asynchronous.py)
 
-Reading a private collar's orientation requires additional hardware. On the 320-cell runs, 354 of 768, 368 of 777 and 392 of 791 new writes had both intact endpoints and an incident vacant rail on a blank probe seam. For each such write the registered unwrite, rail read and rearm instrument recovers the sign on its own checkpoint copy. The complete terminal-array comparisons also include material signs outside that detector menu. [Native sign reader](../../candidate_laws/interval_echo/observations.py)
+Reading a private collar's orientation requires additional hardware. On the 320-cell runs, 354 of 768, 368 of 777 and 392 of 791 new writes had both intact endpoints and an incident vacant rail on a blank probe seam. For each such write the registered unwrite, rail read and rearm instrument recovers the sign on its own checkpoint copy. The complete terminal-array comparisons also include material signs outside that detector menu. [Native sign reader](../../archived_laws/interval_echo/observations.py)
 
 ## Coherent repairs with local precedence
 

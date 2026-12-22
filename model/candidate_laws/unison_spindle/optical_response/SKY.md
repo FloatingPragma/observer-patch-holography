@@ -30,7 +30,7 @@ Use real spherical harmonics orthonormal in $d\Omega/(4\pi)$.
 The three dipoles and five quadrupoles form a vector $Y$.
 Align each discrete multiplet by the closest orthogonal
 transformation to the corresponding weighted samples of $Y$
-in the [supplied round chart](../../unison/round_screen/geometry.py).
+in the [supplied round chart](../../../archived_laws/unison/round_screen/geometry.py).
 Fit a real function $k$ of angular degrees zero through four.
 No higher degrees enter products of two of these harmonics
 on the round sphere.

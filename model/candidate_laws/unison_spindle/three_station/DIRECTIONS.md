@@ -35,7 +35,7 @@ between the active and final comparisons invalidate that translation.
 
 ## 2a · Predict the third side
 
-Use the [supplied face centres](../../unison/round_screen/geometry.py)
+Use the [supplied face centres](../../../archived_laws/unison/round_screen/geometry.py)
 $n_i$ on the unit sphere. In a locally Euclidean assignment observer
 $i$ knows the reciprocal delay to each other station. Put the
 origin at $i$, use those delays as radial distances in packet

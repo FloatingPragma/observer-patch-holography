@@ -51,7 +51,7 @@ Only the holder, never both endpoints, contributes the forecast.
 The [selection issue](../../free_signal/README.md) matters even
 for one intervening hold.
 
-Use normalized face centres of the [supplied round chart](../../../unison/round_screen/geometry.py).
+Use normalized face centres of the [supplied round chart](../../../../archived_laws/unison/round_screen/geometry.py).
 Call an offer forward if the chord of the previous move has
 positive dot product with the proposed chord. On the observations
 that coincides exactly with offering a partner different from

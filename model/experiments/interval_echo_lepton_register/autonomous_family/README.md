@@ -37,7 +37,7 @@ Here $R$ is the oriented shift on that triangle. Its squared amplitude term has 
 
 ## Propagation and the weak current on the same modes
 
-Use the Weyl spinor and Dirac conventions of the [oriented-face field](../../../candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md). Attach the same Cartesian kinetic term to every face mode and to the conjugate charge. A squared Wilson term on this declared periodic chart raises the nonzero corners without changing the common recoil coefficient at rest. At spacing $a$ and $x=ap$, the squared free energy of a mass eigenvalue $m$ is
+Use the Weyl spinor and Dirac conventions of the [oriented-face field](../../../archived_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md). Attach the same Cartesian kinetic term to every face mode and to the conjugate charge. A squared Wilson term on this declared periodic chart raises the nonzero corners without changing the common recoil coefficient at rest. At spacing $a$ and $x=ap$, the squared free energy of a mass eigenvalue $m$ is
 
 $$
 E^2=a^{-2}\left(\sum_j\sin^2 x_j+(am+L^2)^2\right),\qquad L=\sum_j(1-\cos x_j).

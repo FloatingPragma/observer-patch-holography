@@ -51,7 +51,7 @@ difference and average independently, add the electric mean to the
 average and recover both reports. The difference determines the
 split, while the predicted link and electric values give Gaussian
 means for the trace and closing channels. Attach the resulting
-reports to the [versioned journals](../unison/versions.py). This
+reports to the [versioned journals](../../archived_laws/unison/versions.py). This
 constructs a joint law for any finite prefix. It uses classical real
 variables and histories alongside the finite hand space. It does
 not establish a finite dimension for the complete memory.

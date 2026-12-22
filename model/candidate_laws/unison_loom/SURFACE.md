@@ -46,7 +46,7 @@ Take the oriented edge by corner incidence C from the
 \]
 Here k is diagonal and positive. The constant mode has no circulation.
 Use the lowest three and next five modes. P has orthonormal columns in
-the kernel of home divergence. The [round chart](../unison/round_screen/geometry.py)
+the kernel of home divergence. The [round chart](../../archived_laws/unison/round_screen/geometry.py)
 uses only the mesh. Align each full multiplet to the sampled real
 spherical harmonics by an orthogonal change of basis. The smallest
 principal cosine for either subspace exceeds 0.999 on both layouts.

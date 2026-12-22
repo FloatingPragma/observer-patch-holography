@@ -4,7 +4,7 @@ On the 12-port cell, a measured contrast predicts a signed change in a local det
 
 ## Declared construction
 
-The replay uses the registered 12 ports, 30 seams and 20 faces. It sets $v_p$ to the unnormalized icosahedral coordinates in the carrier's labelling, takes $\hat v x=v\times x$, and applies $\sigma(\varphi)=1-\varphi$ to the golden coordinate. The observer experiments set $Q_p=0$. The channel audit also uses a seeded set of nonzero Hermitian $Q_p$ and an independent rank-2/rank-4 partition. The experiments use the two rank-three blocks as their sector projectors, the Hilbert–Schmidt contrast $s=\sqrt{\Phi}$, and the proposed $\theta=\pi/5$. The tests declare when they use a single probe, apply the same local operation at both ends, or route a probe around a face. All calibrations, preparations and detectors are supplied on the executable model. [Carrier](../../executable_model/carrier.py) · [Registered seam and observation domain](../../candidate_laws/mamenas_visser/README.md)
+The replay uses the registered 12 ports, 30 seams and 20 faces. It sets $v_p$ to the unnormalized icosahedral coordinates in the carrier's labelling, takes $\hat v x=v\times x$, and applies $\sigma(\varphi)=1-\varphi$ to the golden coordinate. The observer experiments set $Q_p=0$. The channel audit also uses a seeded set of nonzero Hermitian $Q_p$ and an independent rank-2/rank-4 partition. The experiments use the two rank-three blocks as their sector projectors, the Hilbert–Schmidt contrast $s=\sqrt{\Phi}$, and the proposed $\theta=\pi/5$. The tests declare when they use a single probe, apply the same local operation at both ends, or route a probe around a face. All calibrations, preparations and detectors are supplied on the executable model. [Carrier](../../executable_model/carrier.py) · [Registered seam and observation domain](../../archived_laws/mamenas_visser/README.md)
 
 ## Fixed contrast and mixture consistency
 
@@ -49,7 +49,7 @@ $$
 
 The exponent therefore changes the resolved turn, while any decrease of $\Phi$ in this update comes from pinching. In the two-triplet partition $W_s$ preserves each triplet for every $Q_p$. Two observers starting with uniform preparations in opposite triplets continue to read opposite sectors on every trial, with exact $\Phi=2/3$ both before and after. Two orthogonal preparations within the first triplet keep $\Phi=2$. Starting one port with the first uniform triplet and the other eleven with the second keeps the mean seam mismatch at $1/9$ through eight full sweeps in carrier order. [SWAP readings and paired records](results.json)
 
-Appending a common probabilistic swap to $\mathcal T_s\otimes\mathcal T_s$ is a separate control. Its marginal difference is $(1-2\lambda)\mathcal T_s(d)$ for any joint input, since the swap interchanges the marginals. Hence at swap probability $\lambda=1/4$ the opposite-triplet mismatch drops from $2/3$ to $1/6$. The first-sector frequencies move from $(1,0)$ to $(3/4,1/4)$. On each trial the two sector records are opposite. [Joint channel and swap](../../candidate_laws/mamenas_visser/candidate.py) · [Paired sector counts](results.json)
+Appending a common probabilistic swap to $\mathcal T_s\otimes\mathcal T_s$ is a separate control. Its marginal difference is $(1-2\lambda)\mathcal T_s(d)$ for any joint input, since the swap interchanges the marginals. Hence at swap probability $\lambda=1/4$ the opposite-triplet mismatch drops from $2/3$ to $1/6$. The first-sector frequencies move from $(1,0)$ to $(3/4,1/4)$. On each trial the two sector records are opposite. [Joint channel and swap](../../archived_laws/mamenas_visser/candidate.py) · [Paired sector counts](results.json)
 
 ## Committed records
 
@@ -77,4 +77,4 @@ python -B -O -m model.experiments.mamenas_visser.clock_bridge --output /tmp/n4-c
 python -m pytest -q -W error model/experiments/mamenas_visser
 ```
 
-The scorecard records the discrete cell channel, the local sector instrument and the repair counterexample. [Candidate evaluation](../../candidate_laws/mamenas_visser/EVALUATION.json)
+The scorecard records the discrete cell channel, the local sector instrument and the repair counterexample. [Candidate evaluation](../../archived_laws/mamenas_visser/EVALUATION.json)

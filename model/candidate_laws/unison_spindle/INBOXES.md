@@ -17,8 +17,8 @@ incompatible on this assignment.
 
 ## What did each observer receive?
 
-**1 · Settlement and 2a · measurements.** The [packet reader](../unison/observer.py)
-checks the active histories and the [local seals](../unison/versions.py).
+**1 · Settlement and 2a · measurements.** The [packet reader](../../archived_laws/unison/observer.py)
+checks the active histories and the [local seals](../../archived_laws/unison/versions.py).
 Each seal commits to the set of newly received origins at every
 delivery write. Recover the two arrivals from the verified
 [flood routes](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/delivery.py) and check the distances again

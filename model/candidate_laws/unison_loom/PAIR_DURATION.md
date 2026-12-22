@@ -25,7 +25,7 @@ The records leave physical time and motion open.
 
 Use the [Loom openings and complete deliveries](manifest.json)
 of L2-6093, 7093, 8093 and 9093. Receivers 0 and 319 compare
-the active records. We also [verify delivery](../unison/observer.py)
+the active records. We also [verify delivery](../../archived_laws/unison/observer.py)
 to 32 and 224, including their seals. Use the same initial loads,
 ballots and appointment lists. The event at zero on each home
 is its own opening commitment. The first hand reset there is a

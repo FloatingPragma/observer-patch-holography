@@ -145,7 +145,7 @@ and two reveal eleven. Their unconditioned masses at this opening sum
 to $2/2^5+4/2^7+2/2^9+2/2^{11}=101/1024$. The third run itself
 settles on write 4.
 
-The [settlement proof](../../unison/SPEC.md) needs a positive chance of
+The [settlement proof](../../../archived_laws/unison/SPEC.md) needs a positive chance of
 a strict contact within a bounded **sequence** of passes. With all other
 spare units held, one transfer shortens a shortest path, unless a strict
 contact has intervened. The disjoint routes are compatible with almost

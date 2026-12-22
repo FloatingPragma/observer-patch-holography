@@ -32,7 +32,10 @@ def custom(name):
         if not path.is_file():
             raise ValueError(f"no Python file at {path}")
         entry = runpy.run_path(str(path)).get("run")
-    elif name in candidates():
+    elif name in candidates() or (
+        name.isidentifier()
+        and (CANDIDATES.parent / "archived_laws" / name / "runner.py").is_file()
+    ):
         module = import_module(f"model.candidate_laws.{name}.runner")
         entry = getattr(module, "run", None)
     else:

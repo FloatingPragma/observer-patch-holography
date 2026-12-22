@@ -12,7 +12,7 @@ def test_shared_template_and_live_cards(monkeypatch):
     monkeypatch.setattr(sys, "argv", ["scorecard", "--check"])
     sc.main()
     sources = set()
-    for card in [sc.LAWS / "SCORECARD.md", *sc.LAWS.glob("*/SCORECARD.md")]:
+    for card in [sc.LAWS / "SCORECARD.md", *sc.cards()]:
         text = card.read_text(encoding="utf-8")
         block = text.split(sc.HEADING + "\n")[1].split("\n## ", 1)[0]
         for link in re.findall(r"\]\(([^)]+)\)", block):
@@ -41,12 +41,13 @@ def test_lean_links_land_on_the_named_declarations():
 def test_duet_report_matches_source():
     from model.candidate_laws.duet import evaluate_law
 
-    law = sc.LAWS / "duet"
+    law = sc.LAWS.parent / "archived_laws" / "duet"
+    assert evaluate_law.LAW == law
     assessment = json.loads((law / "assessment.json").read_text(encoding="utf-8"))
     report = json.loads((law / "EVALUATION.json").read_text(encoding="utf-8"))
     assert report["oph"] == assessment["oph"]
     assert report["requirements"] == assessment["groups"]
-    assert sc.section(report["oph"]) in (law / "SCORECARD.md").read_text(encoding="utf-8")
+    assert sc.section(report["oph"], archived=True) in (law / "SCORECARD.md").read_text(encoding="utf-8")
     for path, rendered in evaluate_law.outputs(report).items():
         assert path.read_text(encoding="utf-8") == rendered
 

@@ -229,7 +229,7 @@ def measured_candidates():
         inputs[path] = sha256(data).hexdigest()
         return json.loads(data)
 
-    publications = "model/candidate_laws/interval_echo/openwave/"
+    publications = "model/archived_laws/interval_echo/openwave/"
     directory = "model/experiments/interval_echo_lepton_register/pole_meter/"
     family = read(
         publications + "electron_field/lepton_family/arrival_spin/anchor_spectrum.json"

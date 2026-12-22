@@ -14,7 +14,7 @@ Both original producers ran successfully. The first reproduced six rays, clock t
 
 ### Repository checks
 
-From the RER root, `python -B -m model evaluate --check` returned “evaluation files are current”, `python tools/check_private_links.py` returned 0 files, and `python tools/check_docs_policy.py` returned 0 violations. A joint run of `python -B -m pytest -q model/candidate_laws/interval_echo/openwave/row_26_newton model/candidate_laws/interval_echo/openwave/row_27_metric model/candidate_laws/interval_echo_published_records/spherical_dust` passed all 78 focused acquisition and candidate tests. Neither proposed package changes the producer.
+From the RER root, `python -B -m model evaluate --check` returned “evaluation files are current”, `python tools/check_private_links.py` returned 0 files, and `python tools/check_docs_policy.py` returned 0 violations. A joint run of `python -B -m pytest -q model/archived_laws/interval_echo/openwave/row_26_newton model/archived_laws/interval_echo/openwave/row_27_metric model/candidate_laws/interval_echo_published_records/spherical_dust` passed all 78 focused acquisition and candidate tests. Neither proposed package changes the producer.
 
 ## Reciprocal Seam · 12 December 2026
 

@@ -7,7 +7,7 @@ Two simulated labs read a different precession frequency for a marked and an unm
 | Down, strange, bottom and their antiquarks | 0.44967 [0.44788, 0.45147] | 0.45133 [0.44954, 0.45313] | 0.23006 / 0.22748 |
 | Up, charm, top and their antiquarks | 0.17165 [0.16837, 0.17487] | 0.17224 [0.16897, 0.17545] | 0.83500 / 0.83378 |
 
-The frequency is the magnitude of relative precession between the pulsed constituent and the stationary conjugate-colour analyzer. The conjugate material-sign channel is measured separately. Positive charge, negative charge, weak flavour and physical rest mass each require an independent calibration. The intervals have at least 99% simultaneous counting coverage conditional on the clock tapes, apparatus and frozen public bookings. [Registered law](../../../candidate_laws/mamenas_visser/SPEC.md) · [Particle comparison](../../mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md)
+The frequency is the magnitude of relative precession between the pulsed constituent and the stationary conjugate-colour analyzer. The conjugate material-sign channel is measured separately. Positive charge, negative charge, weak flavour and physical rest mass each require an independent calibration. The intervals have at least 99% simultaneous counting coverage conditional on the clock tapes, apparatus and frozen public bookings. [Registered law](../../../archived_laws/mamenas_visser/SPEC.md) · [Particle comparison](../../mamenas_visser_defect_catalogue/particle_search/FIELD_CANDIDATES.md)
 
 ## What both labs compare
 

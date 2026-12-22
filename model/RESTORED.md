@@ -1,9 +1,9 @@
 # Replaying the two restored laws
 
-[Interval Echo](candidate_laws/interval_echo/README.md) and
-[Mamenas–Visser](candidate_laws/mamenas_visser/README.md) belong to the
+[Interval Echo](archived_laws/interval_echo/README.md) and
+[Mamenas–Visser](archived_laws/mamenas_visser/README.md) belong to the
 [archive of earlier experiments](archived_laws/README.md#earlier-experiments-retained-for-reproduction).
-Their packages keep their original paths and replay entry points. Spindle is the
+Their files live under `model/archived_laws/`. The original Python imports and replay entry points are supported. Spindle is the
 default replay, with Loom as its control. The general experiment command lists
 the laws with adapters for that interface.
 

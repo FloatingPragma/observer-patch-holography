@@ -71,7 +71,11 @@ def bundle(protocol, output):
             )
         ),
     ]
-    source = {name: ROOT / name for name in names}
+    # Resolve archived files locally, preserving the original bundle layout.
+    source = {
+        name: ROOT / name.replace(LAW + "/", "model/archived_laws/mamenas_visser/")
+        for name in names
+    }
     source["lss202_inputs/protocol.json"] = protocol
     manifest = json.dumps({name: sha(path) for name, path in source.items()}, indent=2)
     with (

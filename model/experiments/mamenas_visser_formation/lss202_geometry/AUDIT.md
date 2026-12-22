@@ -47,7 +47,7 @@ regular honeycomb patch, with its port labels certified on the sphere. The
 closed sphere has 12 fivefold triangulation vertices. The corresponding
 owner rings are pentagons, and the other owner rings around triangulation
 vertices are hexagons. These mesh corners are geometric features of the
-carrier. [Main run receipt](../../../candidate_laws/mamenas_visser/openwave/row_11/large_slice/aws_run.json)
+carrier. [Main run receipt](../../../archived_laws/mamenas_visser/openwave/row_11/large_slice/aws_run.json)
 
 ## Checks across root faces and corners
 
@@ -69,7 +69,7 @@ triangle gluings, including the links across root faces. Every one of those
 cuts reaches an unresolved gateway-port assignment. Among the 60 triangles
 directly incident to the 12 original vertices, 44 port assignments certify
 uniquely and 16 remain unresolved under the current rule. [Independent
-edge and density checks](../../../candidate_laws/mamenas_visser/openwave/row_11/long_slice/audit.py)
+edge and density checks](../../../archived_laws/mamenas_visser/openwave/row_11/long_slice/audit.py)
 
 ### Exact ambiguity with a clock consequence
 
@@ -93,7 +93,7 @@ readers. The bank-count law is the same in all four choices. Extending to
 the whole sphere requires a declared port choice at this symmetry or a
 record-invariance proof for the observable being claimed. The current
 simulator refuses the cut. [Registered rotation](../reference.py) ·
-[Native clock calibration](../../../candidate_laws/mamenas_visser/SPEC.md#time-read-from-local-seam-completions)
+[Native clock calibration](../../../archived_laws/mamenas_visser/SPEC.md#time-read-from-local-seam-completions)
 
 In a second comparison, each endpoint first runs its 30 registered internal
 services from the addressed preparation. Both arms then use the same
@@ -159,7 +159,7 @@ archive records service counts and polarization at booked sweeps. A native
 elapsed-time measurement uses calibrated material hands on the actual
 route. Some registered antipodal contacts give zero material rotation even
 when comparison signs fluctuate. [Silent level-202 gateway
-benchmark](../../../candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/README.md)
+benchmark](../../../archived_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/README.md)
 
 ## Readings at an open edge
 
@@ -183,8 +183,8 @@ settings. The finite internal-clock formula converts those settings to
 28.305 reference visits at $s_* = \sqrt{2}$. That duration estimate uses the
 recorded settings and the existing calibration. It would take a new
 spin-analyzer read to weigh the material hand independently in that arm.
-[Independent solver](../../../candidate_laws/mamenas_visser/openwave/row_11/long_slice/audit.py) ·
-[Internal clock calibration](../../../candidate_laws/mamenas_visser/SPEC.md#time-read-from-local-seam-completions)
+[Independent solver](../../../archived_laws/mamenas_visser/openwave/row_11/long_slice/audit.py) ·
+[Internal clock calibration](../../../archived_laws/mamenas_visser/SPEC.md#time-read-from-local-seam-completions)
 
 A second eight-sweep control puts the wall at radius two and compares it
 with the protected radius-ten layout. At the six edge owners, the same

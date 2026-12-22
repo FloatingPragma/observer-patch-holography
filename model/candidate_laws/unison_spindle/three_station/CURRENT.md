@@ -68,7 +68,7 @@ uses the other ground and solves for the corresponding edge noise.
 ## 2b · A construction with worldlines
 
 Here is one effective reading of this particular instrument. Give
-observer $a$ the origin. In the [supplied round chart](../../unison/round_screen/geometry.py)
+observer $a$ the origin. In the [supplied round chart](../../../archived_laws/unison/round_screen/geometry.py)
 write $n_i$ for the normalized sum of the three corner directions of
 home $i$. Assign the stations $X_i=\rho(n_i-n_a)$ in a flat core.
 A change of observer translates all positions together. In this common

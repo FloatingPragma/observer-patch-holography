@@ -71,7 +71,7 @@ orthonormal columns
 \]
 Align each multiplet with the real harmonics on home centres or
 corners using only the received triangles and the supplied
-[round chart](../unison/round_screen/geometry.py). Fix the common
+[round chart](../../archived_laws/unison/round_screen/geometry.py). Fix the common
 circulation sign by comparing the tangent vector along each dual
 edge with the vector harmonics below. The absolute normalized
 overlaps exceed 0.993 on both meshes. No electric outcome chooses

@@ -14,7 +14,7 @@ Use the [active clocks and two deliveries](README.md#the-count-in-the-transactio
 through write 24 or the earlier active stop. Omit write 1.
 Read the transactions on edges that are last for both homes.
 Require that each home changed load at some contact in the
-write. The [journal rule](../../unison/versions.py) then
+write. The [journal rule](../../../archived_laws/unison/versions.py) then
 requests both signs. This condition is read from the load
 words before reading the signs.
 

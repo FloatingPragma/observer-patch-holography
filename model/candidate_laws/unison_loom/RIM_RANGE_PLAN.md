@@ -28,7 +28,7 @@ record.
 **2b · Clock and range.** Test a round ball about D, with C
 outside at the epoch of D's completed record. Suppose the
 corresponding exterior multiplicity costs area on that rim.
-Use the lower inequality of the [capacity theorem](../unison/proofs/common/settled/relay/Capacity.lean)
+Use the lower inequality of the [capacity theorem](../../archived_laws/unison/proofs/common/settled/relay/Capacity.lean)
 and distinguish its role from the conclusion under saturation.
 Use one bit for a far outcome or a distinguishable pair,
 and a half bit as a sensitivity test. The conversion of

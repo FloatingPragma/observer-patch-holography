@@ -14,9 +14,9 @@ light ranges, even allowing a separate constant clock scale per home.
 
 Take home 0's first active commitment as the start. Exclude the
 initial header and all post-stop delivery and seal steps. Each
-[active commitment](../unison/versions.py) hashes its previous local
+[active commitment](../../archived_laws/unison/versions.py) hashes its previous local
 root, the three previous neighbour roots and the new local reports.
-The [two inboxes](../unison/observer.py) verify the endpoint copies,
+The [two inboxes](../../archived_laws/unison/observer.py) verify the endpoint copies,
 terminal commitments and receiver seals. The reader independently
 packs the active bytes and rebuilds the intermediate roots. Their
 terminal digest must match the manifest. Authentication here means

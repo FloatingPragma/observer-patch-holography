@@ -1,6 +1,6 @@
 # The same twelve pulse strengths on two physical carriers
 
-The registered one-load excitation and the two-load bound pair each have a twelve-dimensional current response. When exactly the same signed strength at each of the twelve addresses acts on both preparations, their joint connected response has **dimension 23**. A full central turn calibrated on the pair is exactly the identity there. It sends the one-load launch to ten other ports, disjoint from its two input ports. The two results follow from the existing Interval Echo current service at its common unit gain. [Current specification](../../../candidate_laws/interval_echo/CURRENTS.md) · [Executable proof and detector](measure.py) · [Complete records](results.json)
+The registered one-load excitation and the two-load bound pair each have a twelve-dimensional current response. When exactly the same signed strength at each of the twelve addresses acts on both preparations, their joint connected response has **dimension 23**. A full central turn calibrated on the pair is exactly the identity there. It sends the one-load launch to ten other ports, disjoint from its two input ports. The two results follow from the existing Interval Echo current service at its common unit gain. [Current specification](../../../archived_laws/interval_echo/CURRENTS.md) · [Executable proof and detector](measure.py) · [Complete records](results.json)
 
 ## The central turn as a physical test
 

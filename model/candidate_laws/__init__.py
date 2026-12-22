@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
-# Spindle, Loom and Duet still use readers and carrier operations from older
-# experiments. Keep their module names stable without listing them as candidates.
-__path__.append(str(Path(__file__).resolve().parents[1] / "law_support"))
+# Keep the original imports used by replays and the reference readers.
+# Candidate discovery scans the physical candidate directory only.
+_model = Path(__file__).resolve().parents[1]
+__path__.extend(str(_model / name) for name in ("law_support", "archived_laws"))

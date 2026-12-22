@@ -151,7 +151,7 @@ homes in units of \(R_e\).
 Suppose also that the unresolved choice costs k bits on
 this particular physical boundary with nonnegative overhead b.
 Apply only the lower inequality of the
-[capacity argument](../unison/proofs/common/settled/relay/Capacity.lean).
+[capacity argument](../../archived_laws/unison/proofs/common/settled/relay/Capacity.lean).
 With B bits on the horizon this gives
 
 \[

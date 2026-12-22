@@ -12,7 +12,7 @@ electric readings excluded from this search.
 Spindle is the reference law. Loom is its control. The final law has not been found.
 
 [Reader](charge_identity.py) · [Enumeration in a different order](test_charge_identity.py)
-· [Why the paths survive](../unison/CHARGE_IDENTITY.md)
+· [Why the paths survive](../../archived_laws/unison/CHARGE_IDENTITY.md)
 · [Electric instrument](../unison_loom/BALANCE.md)
 
 ## 1 · What is shared across the two preparations?
@@ -112,7 +112,7 @@ after the fifth write.
 
 ## 2a · Can the receivers predict a later measurement?
 
-Use a separate [sequential reading](../unison/CHARGE_IDENTITY.md)
+Use a separate [sequential reading](../../archived_laws/unison/CHARGE_IDENTITY.md)
 which has no access to later firings. Begin at the first determined
 map on each history. At level 1 this gives 42 next maps and uses
 77 extra comparisons to read their outcomes. At level 2 it gives

@@ -3,7 +3,7 @@
 **2a · The equilibrium reading fails on the four 320-home runs.**
 The observers see many removable pairs at opening and none after
 44 to 165 writes. No common stationary population in the
-[tested class](../unison/PAIR_INVENTORY.md) explains both readings
+[tested class](../../archived_laws/unison/PAIR_INVENTORY.md) explains both readings
 well. An independent comparison uses only contacts on each seam.
 Loom is a candidate. The final law is open.
 

@@ -19,19 +19,19 @@ RER = HERE.parents[3]
 CENSUS = HERE.parent / "catalogue.json"
 ANCHOR = (
     RER
-    / "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/anchor_spectrum.json"
+    / "model/archived_laws/interval_echo/openwave/electron_field/lepton_family/arrival_spin/anchor_spectrum.json"
 )
 GATE = (
     RER
-    / "model/candidate_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/measure.py"
+    / "model/archived_laws/interval_echo/openwave/row_11_spectrum/conjugate_flight/measure.py"
 )
 BANDS = (
     RER
-    / "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/results.json"
+    / "model/archived_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/results.json"
 )
 WALL = (
     RER
-    / "model/candidate_laws/interval_echo/openwave/quark_winding/written_junction/field.json"
+    / "model/archived_laws/interval_echo/openwave/quark_winding/written_junction/field.json"
 )
 DICTIONARY = RER / "code/defect_particle_classes/results.json"
 SHORTLIST = HERE / "elementary_candidates.json"
@@ -39,10 +39,10 @@ COLOUR_MULTIPLICITIES = WALL.with_name("multiplicity.json")
 BELT = WALL.parents[1] / "belt_walls"
 INTACT_COLOUR = BELT / "intact.json"
 WALL_TURN = BELT / "multiplets.json"
-NEUTRAL_GUIDE = RER / "model/candidate_laws/interval_echo/openwave/submission_preparation/row_09/full_band/results.json"
+NEUTRAL_GUIDE = RER / "model/archived_laws/interval_echo/openwave/submission_preparation/row_09/full_band/results.json"
 PHOTON = (
     RER
-    / "model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/results.json"
+    / "model/archived_laws/interval_echo/openwave/photon_identity/quantum_transfer/results.json"
 )
 SCALAR = (
     RER / "model/experiments/interval_echo_gauge/scalar_grammar/shell_line/results.json"
@@ -654,7 +654,7 @@ def candidate_report(result):
         )
     lines += [
         "",
-        "Each bound uses the counts of intact translated cores. Every excess can contribute at most two opposite bonds. The receipt includes all refusals, unresolved load patterns, per-original-start rates and the changed-contrast control. These coincidences distinguish both bound sources from the two specified spectator preparations. The central-excess trimer gives positive exchange in its separate eight-port experiment. A physical electron assignment would have to reproduce its fermionic exchange. [Native binding and free flight](../../../candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/README.md) · [Coincidence bounds](guide_coincidences.json) · [Trimer exchange](../../../candidate_laws/interval_echo/openwave/row_11_spectrum/composite_exchange/README.md)",
+        "Each bound uses the counts of intact translated cores. Every excess can contribute at most two opposite bonds. The receipt includes all refusals, unresolved load patterns, per-original-start rates and the changed-contrast control. These coincidences distinguish both bound sources from the two specified spectator preparations. The central-excess trimer gives positive exchange in its separate eight-port experiment. A physical electron assignment would have to reproduce its fermionic exchange. [Native binding and free flight](../../../archived_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/README.md) · [Coincidence bounds](guide_coincidences.json) · [Trimer exchange](../../../archived_laws/interval_echo/openwave/row_11_spectrum/composite_exchange/README.md)",
         "",
         "On the separate eight-site spin ring, the charge-and-spin gate accepts about one in a thousand original starts. A complete site census finds additional neutral pairs on 8.154% of accepted arrivals. The distant spin remains entangled with its source in both subsets. A preparation that records and forgets the number of pairs reproduces every terminal load and spin probability. On fresh copies a disjoint bond read detects interference that this preparation erases. With exactly one extra pair, the opposite charge neighbors the marked site on 41.84% of arrivals. Random placement preserving its distance to the other like-sign defect gives 28.82%. The parked charged preparation gives 51.59%, and the unpumped host also fluctuates. [Spin, charge, bond and host records](charged_leptons/extra_pairs/README.md)",
         "",

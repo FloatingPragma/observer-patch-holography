@@ -32,7 +32,7 @@ contraction. Use `--scalar-shake` to select the portable permutation.
 
 ```sh
 DATA='/Volumes/My Passport/OPH Universes/mamenas-visser-formation-20261129'
-DIR=model/candidate_laws/mamenas_visser/openwave/row_11/long_slice
+DIR=model/archived_laws/mamenas_visser/openwave/row_11/long_slice
 OWNER=$(jq -r '.level202.center' "$DIR/audit.json")
 export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 .venv/bin/python -B -m model.experiments.mamenas_visser_formation.lss202_cpu \

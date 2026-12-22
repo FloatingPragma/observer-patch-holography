@@ -61,7 +61,7 @@ means equal elapsed time. The range test adds a clock separately.
 
 ## 2a · Recognition with source labels hidden
 
-The public geometry is the supplied [round chart](../unison/round_screen/geometry.py).
+The public geometry is the supplied [round chart](../../archived_laws/unison/round_screen/geometry.py).
 Take the unit vector along the sum of the three vertex directions
 of each home. Use real spherical harmonics of degrees one through
 six on those directions, normalized to mean square one on the round

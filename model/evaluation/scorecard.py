@@ -33,7 +33,7 @@ def requirements():
     return rows
 
 
-def section(assessments=None, *, template=False):
+def section(assessments=None, *, template=False, archived=False):
     """Repeat the canonical rows. An absent assessment never earns credit."""
     assessments = {} if assessments is None else assessments
     unknown = set(assessments).difference(OPH, OPENWAVE)
@@ -41,11 +41,12 @@ def section(assessments=None, *, template=False):
         raise ValueError(f"Unknown requirements: {sorted(unknown)}")
     ready = all(assessments.get(key, ["Open"])[0] == "Closed" for key in OPH)
     prefix = "" if template else "../"
+    guide = "../../candidate_laws/" if archived else prefix
     decision = ("Assess all 31 OpenWave readings on this same law." if ready else
                 "OpenWave is deferred until every OPH row closes on this law.")
     lines = [
         HEADING, "",
-        f"[Requirements and evidence guide]({prefix}REQUIREMENTS.md) · {decision}",
+        f"[Requirements and evidence guide]({guide}REQUIREMENTS.md) · {decision}",
         "",
         f"**Start with [A1–A3]({prefix}../../docs/BASIS.md#the-three-premises).** "
         f"Read the [paper’s proof map]({prefix}../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) "
@@ -94,7 +95,7 @@ Give the named observer’s prediction, the paper theorem and Lean declaration w
 """
 
 
-def refreshed_card(text):
+def refreshed_card(text, *, archived=False):
     """Keep the assessments and supporting material when requirement wording changes."""
     if text.count(HEADING + "\n") != 1:
         raise ValueError("Expected one common scorecard")
@@ -103,14 +104,22 @@ def refreshed_card(text):
     entries = re.findall(r"^\| (A[123]|(?:OPH|OW)-\d+) \| [^|]+ \| ([^|]+) \| ([^|]*) \|$", block, re.M)
     if tuple(k for k, _, _ in entries) != OPH + OPENWAVE:
         raise ValueError("Review missing, duplicate or changed IDs before syncing")
-    expected = section({k: (s, n) for k, s, n in entries})
+    expected = section({k: (s, n) for k, s, n in entries}, archived=archived)
     newline = "\n" if block.endswith("\n") else ""
     return before + expected + newline + sep + after
 
 
-def check_card(text):
-    if refreshed_card(text) != text:
+def check_card(text, *, archived=False):
+    if refreshed_card(text, archived=archived) != text:
         raise ValueError("Stale or missing requirement, order or OpenWave decision")
+
+
+def cards():
+    """Require a card for each candidate and maintain existing archived cards."""
+    for law in sorted(LAWS.iterdir()):
+        if law.is_dir() and any((law / f).exists() for f in ("README.md", "SCORECARD.md")):
+            yield law / "SCORECARD.md"
+    yield from sorted((LAWS.parent / "archived_laws").glob("*/SCORECARD.md"))
 
 
 def main():
@@ -129,20 +138,19 @@ def main():
             f.write(card)
         return
     updates = {LAWS / "SCORECARD.md": template()}
-    for law in sorted(LAWS.iterdir()):
-        if not law.is_dir() or not any((law / f).exists() for f in ("README.md", "SCORECARD.md")):
-            continue
+    for card in cards():
         try:
-            card = law / "SCORECARD.md"
-            updates[card] = refreshed_card(card.read_text(encoding="utf-8"))
+            updates[card] = refreshed_card(
+                card.read_text(encoding="utf-8"), archived=card.parent.parent != LAWS
+            )
         except (OSError, ValueError) as exc:
-            parser.error(f"{law.name}: {exc}")
+            parser.error(f"{card.parent.name}: {exc}")
     for path, content in updates.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             if not args.sync:
-                parser.error(f"{path.relative_to(LAWS)} is stale")
+                parser.error(f"{path.relative_to(LAWS.parent)} is stale")
             path.write_text(content, encoding="utf-8")
-        print(f"{path.relative_to(LAWS)} matches the OPH requirements")
+        print(f"{path.relative_to(LAWS.parent)} matches the OPH requirements")
 
 
 if __name__ == "__main__":

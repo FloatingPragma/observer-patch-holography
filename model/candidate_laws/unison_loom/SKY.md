@@ -44,7 +44,7 @@ of receiver 0 from every origin by local version 35. For receiver
 each active reference exposed the underlying reports. The active
 hashes alone cannot do this.
 
-The [actual packet exchange](../unison/observer.py) relays complete
+The [actual packet exchange](../../archived_laws/unison/observer.py) relays complete
 journals after active write 87. The last packets arrived at local
 versions 110 and 108. Receivers sealed their records at 111 and
 109. The viewer uses these deliveries for a retrospective reading.

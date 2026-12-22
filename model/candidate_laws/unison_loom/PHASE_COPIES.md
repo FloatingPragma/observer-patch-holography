@@ -160,7 +160,7 @@ address a different question.
 ## 2b · Why the parent rule misses a detector effect
 
 A fresh comparison is made at two endpoints. Give both
-the choice. The [commitment rule](../unison/versions.py)
+the choice. The [commitment rule](../../archived_laws/unison/versions.py)
 imports from the three neighbours and the same home on the
 following write. If these paths bounded all effects, no
 holder outside both one-step neighbourhoods could respond.

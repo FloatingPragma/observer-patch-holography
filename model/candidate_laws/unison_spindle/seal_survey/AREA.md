@@ -98,7 +98,7 @@ inputs $\sigma_j x_j$ and the owner's parity detector after
 its recorded delivery lag. On a reset use the specified reset
 hand followed by the same delivery turns. The lag depends on
 the route of the final reports and is unchanged by the
-selected branch. See the [delivery rule](../../unison/versions.py)
+selected branch. See the [delivery rule](../../../archived_laws/unison/versions.py)
 and [all-owner seal check](../../unison_loom/seal_clock.py).
 
 **Seal answers are private.** Each of the 103 owners can score

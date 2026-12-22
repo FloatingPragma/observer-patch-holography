@@ -199,7 +199,7 @@ encore et encore. Chaque triangle abrite un *observateur natif*, un
 **échosaèdre** : une cellule icosaédrique à douze ports, dont trois mènent à ses
 voisins. Les observateurs natifs ne sont pas conscients et ne pensent pas. Chacun
 exécute une seule règle de réparation, toujours la même. La règle de référence est
-la **[loi Unison Arc](model/candidate_laws/unison/round_screen/README.md)**.
+la **[loi Unison Arc](model/archived_laws/unison/round_screen/README.md)**.
 
 Chaque cellule contient zéro, une ou deux unités, et chaque coin de l’écran porte
 une petite mémoire que partagent les cellules qui l’entourent. Sur chaque couture,
@@ -392,7 +392,7 @@ particules mesuré et satisfaire les 31 critères
 d’[OpenWave](https://github.com/openwave-labs/openwave), un simulateur à code
 source ouvert qui soumet chaque modèle de physique fondamentale aux mêmes tests. La
 loi de référence est la
-[loi Unison Arc](model/candidate_laws/unison/round_screen/README.md), membre de la
+[loi Unison Arc](model/archived_laws/unison/round_screen/README.md), membre de la
 famille Unison. D’autres lois sont à l’étude. La loi finale, celle qui unifie la
 théorie et décharge toutes les prémisses, n’a pas été trouvée.
 
@@ -415,21 +415,21 @@ Aucune lecture n’ouvre l’état interne du simulateur.
   la sphère sur les 156 suivantes à 0,027 % près. Un calcul sur la loi place les
   probabilités exactes de 1 152 lectures calmes à 0,00645 au plus de mesures sur un
   champ quantique en 2+1 dimensions.
-  [Spectres](model/candidate_laws/unison/round_screen/spectra/README.md) ·
-  [Calcul du champ](model/candidate_laws/unison/round_screen/FIELD.md)
+  [Spectres](model/archived_laws/unison/round_screen/spectra/README.md) ·
+  [Calcul du champ](model/archived_laws/unison/round_screen/FIELD.md)
 - **Des allers-retours sur l’horloge des registres.** Cinq allers-retours
   enregistrés entre deux cellules durent chacun six tics de l’horloge des
   registres, comme pour un réflecteur au repos dans la parcelle statique de de
   Sitter. Les registres de signes des aiguilles privées des cellules préfèrent cette
   horloge à une horloge logarithmique d’au moins 59 nats sur chacune de trois
   histoires.
-  [Allers-retours](model/candidate_laws/unison/round_screen/RADAR.md) ·
-  [Horloges](model/candidate_laws/unison/round_screen/STANDARD.md)
+  [Allers-retours](model/archived_laws/unison/round_screen/RADAR.md) ·
+  [Horloges](model/archived_laws/unison/round_screen/STANDARD.md)
 - **La pièce équitable au plafond d’entropie.** Un récepteur détient 39 903 840
   comparaisons des vingt sphères. Là où une unité est en trop, l’ordre est gardé
   390 964 fois et inversé 391 294 fois, et l’identité qui place chaque réparation
   au plafond d’entropie des théorèmes de la gravitation tient à 0,003 nat près.
-  [Comptage de la porte équitable](model/candidate_laws/unison/entropy/README.md)
+  [Comptage de la porte équitable](model/archived_laws/unison/entropy/README.md)
 
 ### Ce qui est ouvert
 
@@ -447,8 +447,8 @@ Aucune lecture n’ouvre l’état interne du simulateur.
 - **La troisième direction.** Sur l’écran rond, le prolongement des deux canaux
   dans la boule est un calcul qui fournit l’équation d’onde intérieure. Les
   registres bornent l’écart du champ au
-  [calme](model/candidate_laws/unison/round_screen/QUIET.md) et à
-  l’[isotropie](model/candidate_laws/unison/round_screen/MODES.md), et aucune
+  [calme](model/archived_laws/unison/round_screen/QUIET.md) et à
+  l’[isotropie](model/archived_laws/unison/round_screen/MODES.md), et aucune
   cellule n’a lu le champ à la profondeur que prédit le prolongement.
 - **L’espace de de Sitter.** Un aller-retour constant est ce que montre un
   réflecteur au repos dans la parcelle statique de de Sitter, et aussi dans
@@ -461,7 +461,7 @@ Aucune lecture n’ouvre l’état interne du simulateur.
   tardifs distinguent douze directions dans la réponse engendrée, et le
   [test d’une connexion qui voyage](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/TRANSPORT.md)
   échoue pour les rotations instantanées des coutures.
-  [Ports](model/candidate_laws/unison/ports/README.md)
+  [Ports](model/archived_laws/unison/ports/README.md)
 - **La gravitation.** Chaque pièce équitable de la loi se tient au plafond
   d’entropie des théorèmes de la gravitation
   ([article sur la matière noire](cosmology/oph_dark_matter_paper.pdf)). Aucun
@@ -486,7 +486,7 @@ séparément, un récepteur peut aussi
 Ces calibrations laissent ouvertes l’horloge propre et la métrique physique.
 [Comment les articles contraignent la loi de réparation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/PAPERS.md)
 
-Le [tableau des prémisses](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
+Le [tableau des prémisses](model/archived_laws/unison/round_screen/README.md#what-the-premises-support)
 donne chaque maillon avec son état. Viennent ensuite de nouvelles lois et des lois
 modifiées qui ferment ces maillons, des prédictions là où les champs reconstruits
 s’écartent de la relativité générale et du Modèle standard, fixées avant les
