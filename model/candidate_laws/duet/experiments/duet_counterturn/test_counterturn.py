@@ -130,3 +130,15 @@ def test_remote_source_and_contact_sensitivity():
     assert a[:2] == b[:2] and abs(a[2] - b[2]) < 1e-12
     assert a[0] == "insufficient_reserve" and c[0] == "odd"
     assert abs(a[2] - c[2]) > 0.001
+
+
+def test_source_placements():
+    from . import placements
+
+    result = placements.audit()
+    assert result["same_as_blank"] == 42 and len(result["visible"]) == 8
+    assert result["approval"] == pytest.approx(0.9533761508115)
+    for panel in result["preparations"].values():
+        assert panel["contacts"] == 40 and panel["witnesses"] == 408
+        low, high = panel["preparation_range"]
+        assert 0.044 < low < high < 0.061

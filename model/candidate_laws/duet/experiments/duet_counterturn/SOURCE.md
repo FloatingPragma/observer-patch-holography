@@ -1,5 +1,7 @@
 # Can stored work change a distant clock?
 
+[Follow-up on all 50 orientations](PLACEMENTS.md) · [Calculation](placements.py)
+
 On [Duet Counterturn](README.md) move one unit of stored work between two contacts. Keep the two incoming signs and the reserve prices fixed. In this opening **the entire law of the probe records through cancellation stays the same**. The result holds even for trips where a sign leaves its starting home. The final law remains open.
 
 ## 1 · Substrate
