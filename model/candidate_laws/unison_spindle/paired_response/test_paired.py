@@ -1,5 +1,9 @@
 """Independent checks of the local forecasts and their controls."""
 
+from collections import Counter
+import json
+from pathlib import Path
+
 import numpy as np
 import pytest
 
@@ -7,7 +11,85 @@ from ...unison import versions, observer
 from ...unison_loom import balance
 from .. import clock
 from ..electric_response.records import Panel
-from . import challenge, phase, read, returns, run
+from . import challenge, native, phase, read, returns, run
+
+
+def deposited(hand):
+    base = Path(__file__).parent
+    if hand == "loom":
+        base = base.parents[1] / "unison_loom" / "paired_transport"
+    records = [
+        json.loads(row) for row in (base / f"{hand}.jsonl").read_text().splitlines()
+    ]
+    assert records[0] == dict(collider=run.PIN, services=run.SERVICE, hand=hand)
+    bookings = {r["booking"]: r for r in records if "booking" in r}
+    assert len(bookings) == sum("booking" in r for r in records) == 64
+    return bookings
+
+
+def test_native_controls_share_the_same_exposures():
+    spindle, loom = deposited("spindle"), deposited("loom")
+    for seed in native.SEEDS:
+        key = f"L2-{seed}"
+        a, b = spindle[key], loom[key]
+        for name in ("home.json", "pass.npz"):
+            assert a["files"][name] == b["files"][name]
+        for mark in ("vacancy", "double"):
+            for name in ("n", "norm", "meter", "variance"):
+                assert a["result"][mark][name] == b["result"][mark][name]
+
+
+@pytest.mark.parametrize("hand", run.HANDS)
+def test_complete_deposit(hand):
+    bookings = deposited(hand)
+    for row in bookings.values():
+        a, b = row["receipts"]
+        assert [a["receiver"], b["receiver"]] == [
+            0,
+            79 if row["booking"].startswith("L1") else 319,
+        ]
+        assert a["active_sha256"] == b["active_sha256"]
+        assert a["last_repair"] == b["last_repair"]
+    original = [r for r in bookings.values() if "host_sign_differences" in r]
+    assert len(original) == 16
+    assert all(
+        r["first_difference"] is None or r["first_difference"] > clock.STOP
+        for r in original
+    )
+    assert (
+        sum(r["host_sign_differences"] for r in original)
+        == {"spindle": 353, "loom": 387}[hand]
+    )
+    for mark, count in (("vacancy", 1201), ("double", 781)):
+        sums = Counter()
+        for r in original:
+            sums.update(r["result"][mark])
+        assert sums["n"] == count
+        _, lo, hi = returns.intervals(sums)
+        assert 0 < lo < 1 < hi
+        assert min(sums[k] for k in ("reverse", "omit", "other_hand")) > np.log(1000)
+    matched = Counter()
+    for level, seed in run.CHALLENGE:
+        for arm in run.SOURCES:
+            r = bookings[f"L{level}-{seed}-{hand}-{arm}"]["result"]
+            if arm == "field":
+                assert r["score"] > np.log(1000)
+                matched.update(r["matched"])
+            else:
+                assert r["score"] < -np.log(1000)
+    assert matched == dict(contacts=5760, direct=67, propagated=187)
+    for arm in run.SOURCES:
+        for mark in ("vacancy", "double"):
+            trials = [
+                r["result"]["returns"][mark]
+                for name, r in bookings.items()
+                if name.endswith("-" + arm)
+            ]
+            assert len(trials) == 12
+            assert sum(r["paired"] - r["skip_transfer"] for r in trials) < np.log(1000)
+    for level, seed in run.BOOKINGS:
+        for arm in run.ARMS:
+            assert f"L{level}-{seed}-{hand}-{arm}" in bookings
 
 
 def deliveries(arm):
