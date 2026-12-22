@@ -1141,6 +1141,14 @@
   "restored_refund": {
    "title": "A restored writing and the next attempt",
    "why": "Can a second expenditure identify a previous visit after both balances return?"
+  },
+  "recoverable_work": {
+   "title": "Recoverable work on a stable path",
+   "why": "Can a returning probe recover all the excess and repay it on the original reserve budget?"
+  },
+  "outside_collection": {
+   "title": "An outside collector on a blank link",
+   "why": "Can the collector distinguish a distant release from an ordinary supply of work?"
   }
  },
  "groups": [
@@ -2602,14 +2610,15 @@
       "model/candidate_laws/duet/openwave/radar/RESPONSE.md",
       "model/candidate_laws/duet/openwave/radar/FRONT.md",
       "model/candidate_laws/duet/openwave/radar/OFFSET.md",
-      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
+      "model/candidate_laws/duet/openwave/face_signal/AVAILABLE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L127"
      ],
-     "note": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units. Colour charges, physical range and the Cornell slope remain open.",
+     "note": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units. On the stable seven-edge route a returning probe recovers the full four units above the minimum. Repayment restores the ledger. Colour charges, physical range and the Cornell slope remain open.",
      "row_review": {
-      "reading": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units.",
+      "reading": "The earliest neutral return on successive holder clocks predicts the minimum separating work at each tested contact distance. At homes 2 and 12 it takes six ticks in both cases but the respective endpoint minima are two and four units. On the stable seven-edge route a returning probe recovers the full four units above the minimum. Repayment restores the ledger.",
       "limit": "Colour charges, physical range and the Cornell slope remain open.",
       "source": "model/candidate_laws/duet/openwave/radar/OFFSET.md",
       "expected_mark": "🚧",
@@ -2911,7 +2920,8 @@
       "model/candidate_laws/duet/openwave/radar/TWO_BITS.md",
       "model/candidate_laws/duet/openwave/radar/DISPLACED.md",
       "model/candidate_laws/duet/openwave/radar/THRESHOLD_PROBE.md",
-      "model/candidate_laws/duet/openwave/radar/COMPETING.md"
+      "model/candidate_laws/duet/openwave/radar/COMPETING.md",
+      "model/candidate_laws/duet/openwave/face_signal/AVAILABLE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
