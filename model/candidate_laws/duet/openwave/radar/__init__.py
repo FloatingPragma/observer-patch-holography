@@ -18,6 +18,7 @@ def checks():
     from . import after_pair
     from . import emission, floor_pair, signal_bound, timed_pair, timing_bound
     from . import free_inputs, payment_rank, payment_reader
+    from . import matched_order, order_clock
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -82,6 +83,8 @@ def checks():
     inversion = payment_reader.verify()
     reader_rank = payment_rank.verify()
     estimates = free_inputs.verify()
+    matched = matched_order.verify()
+    stopped = order_clock.verify()
     pair_response = joint_sign.verify()
     displacement = kick.verify()["new"]["horizons"]
     location = remote["location"]
@@ -119,6 +122,14 @@ def checks():
         )
 
     return {
+        "matched_order": checked(
+            "MATCHED_ORDER",
+            f"Changing hold order at fixed prices and equal admission odds changes the phase miss at 3 from zero to {matched['arms']['1']['half']['zero']:.6f} on the positive opening with the undo setting. With the setting and every tag hidden, 1 can distinguish the orders with either error below {max(matched['errors']['first']):.4f} on 16,000 controlled copies.",
+        ),
+        "order_clock": checked(
+            "ORDER_CLOCK",
+            f"On two sets of 13 native copies with the undo setting, observer 3 identified the slower sector {stopped['counts'][0]} and {stopped['counts'][1]} times from its later prices and replies. Both arms paid on 12 first questions.",
+        ),
         "floor_pair": checked(
             "FLOOR_PAIR",
             f"On more than {100*floor['detour_lower']:.2f}% of free releases both units become available from a floor encounter. Observers 11 and 12 hold one unit each on a limiting fraction 1/{floor['placements']} of opposite-face questions.",

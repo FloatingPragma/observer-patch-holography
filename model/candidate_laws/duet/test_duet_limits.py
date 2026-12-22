@@ -647,6 +647,28 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_matched_order():
+    from .openwave.radar import matched_order
+
+    r = matched_order.verify()
+    assert r["weights"][2] == pytest.approx(4.296135534e-11, abs=1e-19)
+    assert 0 < r["weights"][26] < 4e-49
+    assert all(max(v) < .01 for v in r["errors"].values())
+    for arm in r["arms"].values():
+        assert arm["AB"]["zero"] < 1e-35 < .011 < arm["BA"]["zero"]
+        assert arm["half"]["first"] < .803 < .824 < arm["long"]["first"]
+        assert arm["half"]["ticks"] > 1.22 > arm["long"]["ticks"]
+
+
+def test_radar_order_clock():
+    from .openwave.radar import order_clock
+
+    r = order_clock.verify()
+    assert r["records"] == 31343 and r["counts"] == [0, 3]
+    assert max(r["error"]) < .01 and len(r["clocks"]) == 26
+    assert r["faces"] == [[12, 13], [12, 13]]
+
+
 def test_radar_whole_pair():
     from .openwave.radar import floor_pair
 
