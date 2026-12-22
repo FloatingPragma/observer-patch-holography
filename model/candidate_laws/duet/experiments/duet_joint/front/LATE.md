@@ -1,5 +1,7 @@
 # Does the inward excess last?
 
+Collection probabilities are conditional on the [Joint instrument](../README.md), its measurement updates and the Born detector.
+
 **The funded home retains a higher average chance of collection.** For every nontrivial integer split of twenty halves on Duet Joint at level 0, the limiting probability lies strictly between uniform occupancy and the prediction from waiting longer in proportion to the inverse clock rate. All twenty personal clocks resolve the excess on four finite preparations. The final law remains open.
 
 [First arrivals](README.md) · [Plan](LATE_PLAN.md) · [Average](mean.py) · [Finite flights](late.py) · [Records](late.gz) · [Checks](test_mean.py)

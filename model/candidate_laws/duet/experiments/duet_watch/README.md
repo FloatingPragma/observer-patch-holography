@@ -1,5 +1,7 @@
 # Can a clock travel with a payment?
 
+These predictions are conditional on the supplied Born probabilities and measurement updates of Duet and the coherent memory attached to the packet.
+
 **The fraction of ready answers can fall below the rate of every stationary clock.** One extra bit per answer restores calibration for these two prices. Recording a stay also changes the chance of arrival.
 
 [Plan](PLAN.md) · [Rule](memory.py) · [Execution](run.py) · [Predictions](reader.py) · [Records](packets.gz) · [Clock and ruler](ruler/README.md)

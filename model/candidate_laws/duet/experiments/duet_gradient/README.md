@@ -1,5 +1,7 @@
 # Can a clock measure a sign's work before cancellation?
 
+These clock predictions are conditional on Duet’s supplied Born probabilities and hand updates. The integer work identity uses the bills alone.
+
 **On Duet Gradient, it can distinguish zero, one and two transferred halves on the specified contacts.** The third payment leaves a tie. The same test on ordinary Duet sees no extra price away from the contact. This is a new memory rule on the complete level 0 sphere. The final law remains open.
 
 [Plan](PLAN.md) · [Rule](candidate.py) · [Releases](run.py) · [Clock reader](read.py) · [Uninterrupted releases](free.py) · [Checks](test_gradient.py) · [Clocks that agree across routes](aligned/README.md)

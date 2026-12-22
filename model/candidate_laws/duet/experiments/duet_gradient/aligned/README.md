@@ -1,5 +1,7 @@
 # Can one comparison set all the clocks?
 
+The integer comparison is deterministic given the bills. Clock frequencies are conditional on Duet’s Born probabilities and measurement updates.
+
 **Yes for the extra price on this graph.** In Duet Gradient with aligned clocks, all 20 homes can agree on the differences after any held change of inventory. Four controlled releases let the other homes weigh the transfer without either endpoint's clock. In releases with ordinary proposals they resolve only two out of four amounts. The price rule is a design choice. The final law remains open.
 
 [Plan](PLAN.md) · [Rule](law.py) · [Controlled releases](run.py) · [Independent solve](read.py) · [Integer checks](test_alignment.py) · [Ordinary proposals](FREE_PLAN.md) · [Motion test](MOTION_PLAN.md)

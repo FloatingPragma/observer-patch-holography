@@ -1,5 +1,7 @@
 # Can clocks at both ends predict a signal?
 
+The executable supplies the hand instruments, their Born probabilities and state updates, the coherent exchange and the squared-amplitude detector. The packet predictions are conditional on these choices.
+
 **The two clocks predicted all 360 later address counts within the stated uncertainty.** A rule that uses only the sending rate at each contact missed 108. When two deposits have the same total at different separations, the [lowest beat](gap/README.md) resolves their separation. The contact network explains that difference.
 
 On a [sphere with no opening spare](release/README.md), a fixed detector at home 5 measures the amount the repairs release and predicts what another recipient can spend.

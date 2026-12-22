@@ -1,5 +1,7 @@
 # Can a fixed receiver weigh work from the repairs?
 
+The return prediction is conditional on the [Joint instrument](../README.md), including its Born probabilities and measurement updates.
+
 **Home 5 read the spendable amount in all eleven preparations.** It used just the number of returns to one slot at each stop. The source had no spare reserve at the start. Each cancellation made two halves available and left two halves on a contact. Reversing the signs leaves this balance unchanged.
 
 [Plan](PLAN.md) · [Repair and instrument](run.py) · [Reader](read.py) · [Reports](returns.gz) · [Checks](test_release.py)

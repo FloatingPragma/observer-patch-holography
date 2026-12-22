@@ -1,5 +1,7 @@
 # When do unchanged clocks see a payment?
 
+The response is conditional on the [Joint instrument](../README.md). Duet supplies the quantum probabilities and measurement updates. The test below checks one consequence of retaining coherence.
+
 **A packet carries more work inwards than outwards at four successive depths.** The contact counts locate the deposit and predict when the difference first appears between homes whose own rates stayed fixed. The same counts predict the personal rates in a separate experiment. This is Duet Joint on the complete level 0 sphere. The final law remains open.
 
 [Plan](PLAN.md) · [Release](run.py) · [Arrivals](front.gz) · [Reader](read.py) · [Fresh clock plan](CLOCK_PLAN.md) · [Clock releases](clocks.py) · [Clock replies](clocks.gz) · [Checks](test_front.py)
@@ -74,6 +76,22 @@ For each stop the full distribution determines multinomial counts with the resol
 ### What distinguishes a clock from a direction of motion?
 
 The slower home releases less into **all** its ports. Conditional on leaving one particular ordinary neighbour on the first exchange, the port to the slower home actually has smaller weight than either ordinary port, by the factor $2r/(1+r)$. The inward current compares two directions across a contact. It does not show that an individual sign falls towards the deposit. A wave on this material network accounts for the complete effect. Independent ranging, a shared proper time and an inertial mass for a stable species remain open.
+
+### Which home sent the packet?
+
+A further control tests the memory during the launch. Suppose a pointer keeps perfectly distinguishable records of the twenty origin homes immediately after splitting. The later detector ignores that pointer. The first arrival probabilities stay unchanged and the packet still funds the same extra offers on collection. At one exchange the incoming slot specifies the launch home. At two exchanges different launch homes can feed the same slot.
+
+Use only contacts with both ends at depth at least two, or all contacts in the uniform control. Let $K$ and $H$ be the first and second probabilities per direction there. Write $a=p^2/6$, $b=(pm/2)^2$ and let $O=(1-2b)^2/20$ be the first probability of the odd idle slot per ordinary home. Without the record the recurrence gives $H/K=80 O$.
+
+With the record, three distinct origins contribute the three incident contact inputs to the second reflection. Their squared coefficients sum to $(2a-1)^2+8a^2$. Both idle inputs still come from the same home. Their joint coefficient in units of $\sqrt K$ is $2(1-3a-b)+(1-2b)$. Thus
+
+$$
+H_{\rm recorded}/K=1-4a+12a^2+(3-6a-4b)^2\ \ge\ 2/3+80O .
+$$
+
+Indeed $a\le1/6$ and the first three terms have minimum $2/3$. In a mixture that keeps this record on fraction $f$ of releases, $f\le 3(H/K-80O)/2$. The [reader](read.py) uses the recorded fractions for all three quantities. In every paid preparation the residual interval contains zero and the upper limit on $f$ is below 0.0045. The three extra bounds per preparation fit in the same budget of 1000. This retrospective test uses the same data. The [check](test_front.py) also propagates each of the twenty individual origin launches separately and adds their probabilities.
+
+The control excludes this specific loss of coherence within the assumed instrument. It leaves intact a classical wave with the same interference, an unused pointer coupled only after arrival, and other memory updates. The calculation does not establish equivalence or additivity on the full effect space required by [the operational Born theorem](../../../../../../Lean/EventAlgebra/OperationalBornBridge.lean).
 
 ### Fresh personal clocks
 

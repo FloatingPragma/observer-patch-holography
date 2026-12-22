@@ -1,5 +1,7 @@
 # Can an unpaid signal set the ruler?
 
+The measured ordering is conditional on the [Cycle](../../duet_cycle/README.md) detector and the supplied Born probabilities and hand updates.
+
 **The ordering reverses.** In units of the paid resting beat on each sphere, the first preparation gives a smaller unpaid beat and a larger paid beat. Changing the motion labels independently on each background cannot restore a common increasing relation between these readings.
 
 [Plan](PLAN.md) · [Instrument](run.py) · [Reader](read.py) · [Checks](test_ruler.py) · [Reports](beats.gz)

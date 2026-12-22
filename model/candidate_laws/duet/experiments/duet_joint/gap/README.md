@@ -1,5 +1,7 @@
 # Can a beat distinguish five separations at fixed total work?
 
+The beat inference is conditional on the [Joint instrument](../README.md) and its supplied Born probabilities and updates.
+
 **Yes, in the Duet Joint experiment at level 0.** The lowest beat rises with separation for both probe payments. The two shifts differ. A calculation using only the weighted contact graph accounts for every recorded sign fraction. These results concern a probe in a medium. The experiment leaves both deposits in place and measures no mutual acceleration. The final law remains open.
 
 [Plan](PLAN.md) · [Rule](../README.md) · [Execution](run.py) · [Records](beats.gz) · [Reader](reader.py) · [Bound](certificate.py) · [Independent prediction](network.py)

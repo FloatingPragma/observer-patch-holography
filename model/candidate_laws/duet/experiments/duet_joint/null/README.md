@@ -1,5 +1,7 @@
 # Weighing by cancelling a local change
 
+The balance uses the [Joint instrument](../README.md). Detecting its beat shift is conditional on the supplied Born rule and hand updates.
+
 **Home 5 recovered payments of 7, 32 and 20 halves by comparing the direction of a beat shift.** Four additional halves reached home 13. A turn on the contacts raised the lowest beat. Which effect won gave one bit about the payment at a time. Five comparisons per preparation resolved every withdrawal.
 
 [Plan](PLAN.md) · [Run](run.py) · [Reader](read.py) · [Reports](balance.gz) · [Checks](test_balance.py)

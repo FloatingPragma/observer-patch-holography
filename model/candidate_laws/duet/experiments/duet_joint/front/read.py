@@ -163,6 +163,29 @@ def remote_scale(slots):
     return site, np.sqrt(p2), 64 * np.sqrt(120 * k) / p2[::-1]
 
 
+def origin_record(slots, site):
+    """Upper bound on a complete origin reading mixed into the launch.
+
+    Only the first odd fraction and the first two remote contact fractions
+    enter this test. A source location specifies which contacts to omit.
+    """
+    ordinary = np.ones(20, bool)
+    if site is not None:
+        ordinary = distance(site) >= 2
+    links = ordinary[:, None] & ordinary[ADJ]
+    data = np.asarray(slots).transpose(1, 0, 2)
+    counts = [row[:, :3][links].sum() for row in data[:2]]
+    counts.append(data[0, ordinary, 4].sum())
+    lo, hi = bounds(counts)
+    if lo[0] <= 0:
+        raise ValueError("No reference arrivals")
+    residual = (
+        np.array([lo[1] / hi[0], hi[1] / lo[0]])
+        - 80 * np.array([hi[2], lo[2]]) / ordinary.sum()
+    )
+    return residual, 1.5 * residual[1]
+
+
 def check_clocks(setting, faces):
     from .clocks import REPEATS
 
@@ -208,6 +231,8 @@ if __name__ == "__main__":
         print(setting, len(checks), sum(int(pair[3].sum()) for pair in checks))
         if checks:
             print("remote", remote_scale(slots))
+        if setting[-1]:
+            print("origin", origin_record(slots, setting[0]))
         print("clocks", check_clocks(setting, [b["faces"] for b in survey["books"]]))
         for d, n, counts, _, plus, minus in checks:
             if plus or minus or n == d + 1:

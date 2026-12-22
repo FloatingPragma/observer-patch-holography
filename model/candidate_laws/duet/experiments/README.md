@@ -1,5 +1,11 @@
 # Duet experiments
 
+Watch, Joint and Gradient inherit Duet’s Born probabilities and hand
+updates. Watch and Joint also supply a coherent packet and square its
+amplitudes to predict detections. Their readings are conditional on these
+choices. See the [common requirements](../../REQUIREMENTS.md#quantum-measurement-and-memory)
+and the [test of a retained origin record](duet_joint/front/README.md#which-home-sent-the-packet).
+
 These comparisons vary one or more parts of [Duet](../README.md). Each
 variant has its own controls. The [scorecard](../SCORECARD.md) tracks
 the original rule.

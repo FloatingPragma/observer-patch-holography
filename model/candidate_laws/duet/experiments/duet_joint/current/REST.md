@@ -1,5 +1,7 @@
 # Can one clock conversion serve all three packets?
 
+The angular comparison is conditional on the [Joint instrument](../README.md), including coherent recombination and Born sampling.
+
 **No exact common factor survives the comparison.** On Duet Joint at level 0, the observers changed the background reserve and measured three different ratios of angular frequencies. The final law remains open. This test concerns the supplied detector family and two uniform backgrounds. It does not exclude other clocks.
 
 [Plan](PLAN.md) · [Run](rest.py) · [Reports](rest.gz) · [Checks](test_rest.py) · [Current prediction](README.md)

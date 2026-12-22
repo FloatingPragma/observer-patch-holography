@@ -1,5 +1,7 @@
 # Two counts separate the payment from the clock
 
+The clock and payment inference is conditional on the supplied [Cycle](../../duet_cycle/README.md) packet, Born probabilities and hand updates.
+
 **All twenty homes read all 33 payments.** For each preparation an independent recipient spent the predicted extra amount. The local rates and payments together predicted 99 later collection frequencies at home 13. The controls missed 61 and 89 of them.
 
 [Plan](PLAN.md) · [Repair and collection](run.py) · [Measurement](reader.py) · [Independent checks](check.py) · [Published counts](releases.gz)
