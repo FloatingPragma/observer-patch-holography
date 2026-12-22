@@ -78,11 +78,14 @@ def scores(info, tape, signs):
 
 
 def controls():
-    from model.experiments.observer_memory.archive import replay
-
     answer = {}
     for hand, registered in (("spindle", law), ("loom", loom)):
-        ledger = replay(registered.HERE)
+        manifest = registered.HERE / "manifest.json"
+        if sha256(manifest.read_bytes()).hexdigest() != trial_booking.ARCHIVE[hand]:
+            raise ValueError("Native archive changed")
+        ledger = loom.verify(registered.HERE / "records")
+        if ledger != json.loads(manifest.read_bytes()):
+            raise ValueError("Native replay failed")
         batch = {}
         for key, row in ledger.items():
             info, _, _, receipts = loom.receive(registered.HERE / "records" / key)
@@ -91,6 +94,24 @@ def controls():
             batch[key] = count(info)
         answer[hand] = batch
     return answer
+
+
+def delivery(folder, row, level, seed):
+    sizes = {
+        f: sha256((folder / f).read_bytes()).hexdigest() for f in trial_booking.FILES
+    }
+    if sizes != row["files"]:
+        raise ValueError("Record hash mismatch")
+    info, tape, signs, receipts = loom.receive(folder)
+    if (
+        receipts != row["receipts"]
+        or info["level"] != level
+        or [r["receiver"] for r in receipts] != [0, len(info["faces"]) - 1]
+    ):
+        raise ValueError("Wrong receipts")
+    if json.loads((folder / "home.json").read_bytes())["seed"] != seed:
+        raise ValueError("Wrong booking")
+    return info, tape, signs
 
 
 def read(root):
@@ -103,22 +124,8 @@ def read(root):
             for hand in HANDS:
                 name = f"L{l}-{seed}-{hand}-{arm}"
                 folder = root / "records" / name
-                row = ledger[name]
-                sizes = {
-                    f: sha256((folder / f).read_bytes()).hexdigest()
-                    for f in trial_booking.FILES
-                }
-                if sizes != row["files"]:
-                    raise ValueError("Record hash mismatch")
-                info, tape, signs, receipts = loom.receive(folder)
-                if (
-                    receipts != row["receipts"]
-                    or info["level"] != l
-                    or [r["receiver"] for r in receipts] != [0, len(info["faces"]) - 1]
-                ):
-                    raise ValueError("Wrong receipts")
-                if json.loads((folder / "home.json").read_bytes())["seed"] != seed:
-                    raise ValueError("Wrong booking")
+                info, tape, signs = delivery(folder, ledger[name], l, seed)
+                sizes = ledger[name]["files"]
                 records.append(
                     (
                         sizes["home.json"],

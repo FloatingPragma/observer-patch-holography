@@ -29,13 +29,14 @@ def project(D, opening, charge, f):
     return dict(norm=norm, meter=meter, variance=float(3 * np.sum(weights**2)))
 
 
-def tracks(info, tape, signs):
+def tracks(info, tape, signs, *, skip=0):
     p = Panel(info, tape, signs)
     D, _, flow, q, _, _, opening, closing, z, B = balance.observations(
         info, tape, signs
     )
     np.testing.assert_array_equal(p.flux, flow)
     clear = p.undisturbed()
+    clear[:skip] = False
     if np.any(clear & (p.winner[1:] != flow[:-1] + 2 * flow[1:])):
         raise ValueError("The previous mover has changed")
     x = opening[:-1] + flow[:-1] - z[:-1] @ B.T
@@ -73,8 +74,8 @@ def tracks(info, tape, signs):
     return out
 
 
-def summarise(rows):
-    for arm in ("native", "sign", "pair"):
+def summarise(rows, arms=("native", "sign", "pair")):
+    for arm in arms:
         for tag in ("vacancy", "double"):
             total = Counter()
             for name, row in rows.items():
@@ -87,7 +88,7 @@ def summarise(rows):
                 total["holds"],
                 round(total["expected"], 1),
                 "gain",
-                tuple(round(y, 4) for y in intervals(total)),
+                tuple(round(y, 4) for y in intervals(total) or ()),
                 "log ratios",
                 {
                     k: round(total["paired"] - total[k], 2)
