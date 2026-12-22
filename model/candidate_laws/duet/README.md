@@ -28,6 +28,15 @@ local events. Matching those reports tells other observers which events
 had to precede which. They can agree on that order while counting
 different numbers of ticks between the same events.
 
+Four variations test what happens when a receiver can spend a
+signal's payment. In [Duet Paid](experiments/duet_paid/README.md)
+clocks and signals slow by different factors. In
+[Duet Rate](experiments/duet_rate/README.md) earlier clock answers
+predict later arrivals. In [Duet Transit](experiments/duet_transit/README.md)
+the pattern of payments distinguishes two rest terms even when the
+total price stays fixed. In [Duet Alternating](experiments/duet_alternating/README.md)
+a change of sign sets a local price that predicts a second signal.
+
 ## How two bearings give depth
 
 Consider one extra half-unit of reserve at each of two homes. After the
