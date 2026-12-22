@@ -4,6 +4,8 @@
 
 On a [sphere with no opening spare](release/README.md), a fixed detector at home 5 measures the amount the repairs release and predicts what another recipient can spend.
 
+The [direction of arrival](current/README.md) gives a second measurement without timing the returns. It predicts all seven withdrawals. The curvature of the angular beat gives a smaller amount, with five differences resolved.
+
 [Plan](PLAN.md) · [Rule and execution](run.py) · [Reading](reader.py) · [Checks](check.py) · [Published counts](contacts.gz)
 
 Duet Joint changes the reflection of [Duet Cycle](../duet_cycle/README.md). It keeps the five slots, reserve balance and [Duet Rate](../duet_rate/README.md) questions. It is an experiment on a level 0 sphere. The final law remains open. The observations of [guided journeys on ordinary Duet](../../openwave/velocity/AXIAL.md) belong to that law. Here both participants' approvals enter a new transmission rule.

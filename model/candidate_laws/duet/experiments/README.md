@@ -6,7 +6,7 @@ the original rule.
 
 ## Paying for a signal
 
-Five variations test what happens when a receiver can spend a
+These variations test what happens when a receiver can spend a
 signal's payment. In [Duet Paid](duet_paid/README.md)
 clocks and signals slow by different factors. In
 [Duet Rate](duet_rate/README.md) earlier clock answers
@@ -27,7 +27,10 @@ finds opposite rankings for the paid and unpaid beats.
 [Duet Joint](duet_joint/README.md) uses the approvals of both participants
 on each contact. A [probe beat](duet_joint/gap/README.md) distinguishes
 five separations of two deposits at fixed total work. The contact graph
-accounts for the shift. The final law remains open.
+accounts for the shift. A [fixed receiver](duet_joint/release/README.md)
+and a [directional detector](duet_joint/current/README.md) both weigh
+the release. Angular curvature gives a smaller amount.
+The final law remains open.
 
 ## Following a clock
 
