@@ -1,6 +1,6 @@
 # The executable model
 
-**Before searching for a law, study the [OPH foundations](../docs/BASIS.md#the-three-premises), the [synthesis paper and its proof map](../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean theorem statements](../Lean/README.md#what-a-law-has-to-establish).** Start with what named observers can measure, compare and record as shared facts. Explain how one primitive repair realizes A1–A3 and which theorem turns its readings into a new prediction. Use the [one requirements list](candidate_laws/REQUIREMENTS.md) for every proposal.
+**Before searching for a law, study the [OPH foundations](../docs/BASIS.md#the-three-premises), the [synthesis paper and its proof map](../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean theorem statements](../Lean/README.md#what-a-law-has-to-establish).** Start with what named observers can measure, compare and record as shared facts. Explain how one primitive repair realizes A1–A3 and which theorem turns its readings into a new prediction. Use the [one requirements list](candidate_laws/REQUIREMENTS.md) to work back from each prediction to the paper argument and the exact Lean inputs. Look for the smallest repair that supplies the missing inputs together before running an experiment.
 
 The model runs a sphere of observers. Each observer has an icosahedral cell with twelve ports and three neighbours on the sphere. The [carrier](executable_model/README.md) fixes which comparisons are possible. The smallest complete sphere has 20 cells.
 
@@ -27,7 +27,6 @@ The [runner](executable_model/spindle.py) settles each sphere again and compares
 python -m model run --list
 python -m model run unison_spindle --level 0 --observer 16
 python -m model run unison_loom --level 0 --observer 16
-python -m model run folio --level 0 --observer 16
 python -m model run model/executable_model/example.py
 ```
 

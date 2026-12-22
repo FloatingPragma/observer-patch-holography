@@ -15,15 +15,20 @@ def requirements():
     """Read titles, order and exact wording from REQUIREMENTS.md only."""
     text = (LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
     lines = [line for line in text.splitlines() if line.startswith("|")]
-    if lines[:2] != ["| ID | What the law must establish |", "|---|---|"]:
+    if lines[:2] != ["| ID | What the law must establish | Sources and hypotheses |", "|---|---|---|"]:
         raise ValueError("Expected the requirements table")
     rows = []
     for line in lines[2:]:
-        row = re.fullmatch(r"\| (A[123]|(?:OPH|OW)-\d+|\*\*\d+\*\*) \| ([^|]+) \|", line)
+        row = re.fullmatch(r"\| (A[123]|(?:OPH|OW)-\d+|\*\*\d+\*\*) \| ([^|]+) \| ([^|]*) \|", line)
         if not row:
             raise ValueError(f"Unexpected requirement or extra table: {line}")
+        key, _, sources = row.groups()
+        if key in OPH and not all(f".{ext}#L" in sources for ext in ("tex", "lean")):
+            raise ValueError(f"{key} needs paper and Lean references")
+        if key in OPENWAVE and "MODELS.md" not in sources:
+            raise ValueError(f"{key} needs the published test")
         rows.append(row.groups())
-    if tuple(k for k, _ in rows if not k.startswith("*")) != OPH + OPENWAVE:
+    if tuple(k for k, _, _ in rows if not k.startswith("*")) != OPH + OPENWAVE:
         raise ValueError("Expected the OPH requirements followed by all 31 OpenWave criteria in order")
     return rows
 
@@ -45,12 +50,14 @@ def section(assessments=None, *, template=False):
         f"**Start with [A1–A3]({prefix}../../docs/BASIS.md#the-three-premises).** "
         f"Read the [paper’s proof map]({prefix}../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) "
         f"and the [Lean hypotheses]({prefix}../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. "
-        "Identify the primitive repair, the observer’s reading and the first hypothesis that still needs proof or measurement.",
+        "Work back from the observer’s prediction to the first unproved hypotheses. "
+        "Identify which of them the same primitive repair can establish together. "
+        "Related work suggests methods. Cite the law’s own evidence in the last column.",
         "",
         "| ID | What the law must establish | Status | Evidence or first open premise |",
         "|---|---|---|---|",
     ]
-    for key, statement in requirements():
+    for key, statement, sources in requirements():
         if key.startswith("*"):
             lines.append(f"| {key} | {statement} | | |")
             continue
@@ -63,7 +70,8 @@ def section(assessments=None, *, template=False):
             raise ValueError(f"{key} needs a single line of evidence")
         if status not in ("Open", "Deferred") and not re.search(r"\[[^]]+\]\([^)]+\)", note):
             raise ValueError(f"{key} needs an evidence link")
-        lines.append(f"| {key} | {statement} | {status} | {note} |")
+        sources = sources.replace("](../../", f"]({prefix}../../")
+        lines.append(f"| {key} | {statement}<br>{sources} | {status} | {note} |")
     return "\n".join(lines)
 
 

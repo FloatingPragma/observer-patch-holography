@@ -11,13 +11,31 @@ from model.evaluation import evaluate, scorecard as sc
 def test_shared_template_and_live_cards(monkeypatch):
     monkeypatch.setattr(sys, "argv", ["scorecard", "--check"])
     sc.main()
-    for card in sc.LAWS.glob("*/SCORECARD.md"):
+    sources = set()
+    for card in [sc.LAWS / "SCORECARD.md", *sc.LAWS.glob("*/SCORECARD.md")]:
         text = card.read_text(encoding="utf-8")
         block = text.split(sc.HEADING + "\n")[1].split("\n## ", 1)[0]
         for link in re.findall(r"\]\(([^)]+)\)", block):
+            if link.startswith("https://"):
+                sources.add(link)
+                continue
             file, sep, anchor = link.partition("#")
             path = (card.parent / file).resolve() if file else card
-            evaluate.check_source(path.relative_to(evaluate.ROOT).as_posix() + sep + anchor)
+            sources.add(path.relative_to(evaluate.ROOT).as_posix() + sep + anchor)
+    for source in sorted(sources):
+        evaluate.check_source(source)
+
+
+def test_lean_links_land_on_the_named_declarations():
+    for key, _, sources in sc.requirements():
+        if key not in sc.OPH:
+            continue
+        links = re.findall(r"\[`([^`]+)`\]\((\.\./\.\./Lean/[^)]+\.lean)#L(\d+)\)", sources)
+        assert links and len(links) == sources.count(".lean#L"), key
+        for name, file, number in links:
+            line = (sc.LAWS / file).read_text(encoding="utf-8").splitlines()[int(number) - 1]
+            assert re.search(r"\b(theorem|lemma|def|structure|abbrev|class|inductive)\s+"
+                             + re.escape(name) + r"(?=[\s(:{]|$)", line), (key, file, number, name, line)
 
 
 def test_duet_report_matches_source():
@@ -52,7 +70,8 @@ def test_extra_table_and_missing_row_cannot_go_unnoticed(monkeypatch, tmp_path):
     text = (sc.LAWS / "REQUIREMENTS.md").read_text(encoding="utf-8")
     monkeypatch.setattr(sc, "LAWS", tmp_path)
     for bad in (text + "\n| More | Tests |\n|---|---|\n", text.replace("OW-12", "OW-11"),
-                text.replace("OPH-04", "OPH-99")):
+                text.replace("OPH-04", "OPH-99"), text.replace(".lean#L", ".lean#"),
+                text.replace(".tex#L", ".tex#"), text.replace("MODELS.md", "README.md")):
         (tmp_path / "REQUIREMENTS.md").write_text(bad)
         with pytest.raises(ValueError):
             sc.requirements()

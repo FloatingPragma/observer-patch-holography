@@ -14,24 +14,6 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
-## Earlier experiments
-
-These comparisons remain available at their original paths for reproduction and as controls. The [archive](../archived_laws/README.md) preserves the earlier experiments and [historical evidence](../archived_laws/EVIDENCE.md).
-
-**[Unison](unison/README.md).** Its [scorecard](unison/SCORECARD.md) separates the specified instrument from what repair establishes.
-
-**[Duet](duet/README.md).** Neighbours compare their work reserves, record ready or wait on local clocks, and can exchange a payment when both are ready. Observers can follow a released reserve disturbance and measure phase in separate transport experiments. The executable supplies the quantum probabilities and the update after each answer. Independent clocks and ranges must still select a physical geometry. [Scorecard](duet/SCORECARD.md)
-
-**[Folio](folio/README.md).** Four yeses move one unit between accounts. One observer can use the delivered reports to bound how many more ticks one group of clocks gains than another over every alignment compatible with those reports. A fixed network with changing waiting times also fits the results. Independent round trips could distinguish that account from a changing geometry. [Scorecard](folio/SCORECARD.md)
-
-| Law | Standout result |
-| --- | --- |
-| [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | The OpenWave baseline. Its persistence and matter-wave experiments compare the same moving load under different preparations and detectors. |
-| [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | A port retains a public sector record while an internal phase turns. At reunion, observers can compare that phase with Interval Echo’s count of accepted repairs on the tested preparation. |
-| [Unison Thread](../archived_laws/unison_thread/README.md) | On selected readings from one sphere, retaining phase through earlier moves predicts the final signs better than erasing it at the last moving close. |
-| [Unison Latch](../archived_laws/unison_latch/README.md) | A vacancy meeting a double transfers a unit and correlates two clock hands. Removing the joint phase change brings the correlation close to zero in a separate detector scan. |
-| [Accord](../archived_laws/accord/README.md) | Moving memory with a changing load improves predictions across 20 homes. Resetting memory does slightly better on observer 0’s readings alone. |
-
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
@@ -40,4 +22,8 @@ Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH a
 
 ## How we search
 
-After the A1–A3 checks, start with one encounter and a reading a named observer could predict. Work backwards to the first open premise of the finite theorem that implies it. Establish that premise on the same construction and use a control that could give a different answer. A complete chain establishes its observable consequence on its proved domain, including when the final effect lies below detector resolution.
+**Work backwards from a prediction before proposing a rule.** For example, what change in the return time of a signal would a particular observer infer from a source measured independently? Find the [paper argument and Lean inputs](REQUIREMENTS.md#one-list-for-every-candidate) for that prediction. Follow each input back to the first missing comparison.
+
+Look for the simplest repair that supplies several of those comparisons together. Could the same exchange identify a quantum outcome, carry the measured current, mark a clock event and locate the source on a regional boundary? Derive what that exchange must preserve, what may change and what A3 leaves random. A proposed connection needs a proof that the readings refer to the same events and scales.
+
+Use [the gravity example](REQUIREMENTS.md#gravity) to see how a finite implication can save an experiment. Test only the open premise, with a control that could distinguish a rival explanation. A complete chain earns its observable consequence on the proved domain, even below direct detector resolution.
