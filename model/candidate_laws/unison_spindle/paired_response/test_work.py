@@ -1,8 +1,10 @@
 """Tests for noisy allocation, independently reversed and scored."""
 
 from collections import Counter
+import json
 from itertools import product
 from math import exp, sqrt
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -13,7 +15,7 @@ from ...chime import sphere
 from ...unison import observer
 from ...unison_loom import balance
 from ..electric_response.records import Panel
-from . import run, work, work_read, work_packets
+from . import accounts, run, work, work_read, work_packets
 from .test_paired import deliveries, deposited
 
 
@@ -150,3 +152,51 @@ def test_deposited_work():
         assert min(v[k] for k in ("reverse", "omit", "other_hand")) > np.log(1000)
     assert changes["positive"] == dict(contacts=5760, direct=97, propagated=249)
     assert changes["negative"] == dict(contacts=5760, direct=74, propagated=206)
+
+
+def test_cost_against_kinetic_differences():
+    p = work.WorkPanel(*deliveries("positive", work_packets.delivered))
+    *_, z, B = balance.observations(p.info, p.tape, p.signs)
+    # Construct exact meters on this path and verify both directions.
+    force = z @ B.T
+    before = np.sin(p.opening)
+    after = before + p.flux
+    delta = ((after**2 - before**2) / 12).sum(axis=1)
+    np.testing.assert_allclose(accounts.amounts(p.flux, before), delta, atol=1.0e-12)
+    recovered, variance = accounts.after(p.flux, after - force, z, B)
+    np.testing.assert_allclose(recovered, delta, atol=1.0e-12)
+    covariance = np.eye(len(B)) + (13 / 25) * (B @ B.T)
+    np.testing.assert_allclose(
+        variance, np.sum((p.flux @ covariance) * p.flux, axis=1) / 12, atol=1.0e-12
+    )
+    summary = accounts.summarize_panel(p)
+    loss = np.any((p.flux[2:] != 0) & ~p.odd[2:], axis=1)
+    for label, group in (("continuing", ~loss), ("ending", loss)):
+        weights = np.zeros_like(p.close)
+        weights[1:-1] += p.flux[2:] * group[:, None]
+        weights[2:] += p.flux[2:] * group[:, None]
+        mid = summary["mid_" + label]
+        assert mid["variance"] == pytest.approx(np.sum(weights**2) / 48)
+        assert mid["work"] == pytest.approx(np.sum(weights * p.close) / 12, abs=1.0e-12)
+
+
+def test_work_payments():
+    rows = json.loads(Path(__file__).with_name("accounts.json").read_bytes())
+    assert set(rows) == {
+        f"L2-{301002+1000*k}-" + ("negative" if k % 2 else "positive")
+        for k in range(12)
+    }
+    result = accounts.estimate(rows)
+    assert result["continuing"]["writes"] == 1300
+    assert result["ending"]["pairs"] == 254
+    for key in ("continuing", "post_continuing", "mid_continuing"):
+        assert result[key]["pairs"] == 0 and result[key]["lower"] > 0
+    for key in ("ending", "post_ending"):
+        row = result[key]
+        assert row["lower"] < 0 < row["upper"]
+        assert row["df"] == 165 and 0 < row["p"] < 0.001
+    assert result["mid_ending"]["lower"] > 0
+    for key in ("vacancy", "double"):
+        mark = result[key]
+        assert mark["opening"] < 0 < mark["previous"]
+        assert mark["opening"] + mark["hits"] / 6 > 0

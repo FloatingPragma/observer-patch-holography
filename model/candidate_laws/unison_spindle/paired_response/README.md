@@ -93,6 +93,7 @@ python -B -m "$p.run" boundary "$COLLIDER" --workers 3 --boundary
 python -B -m "$p.boundary" boundary
 python -B -m "$p.run" work "$COLLIDER" --workers 3 --work
 python -B -m "$p.work_read" work
+python -B -m "$p.accounts" work accounts.json
 python -B -m "$p.deposit" receipts quiet challenge native boundary work
 ~~~
 

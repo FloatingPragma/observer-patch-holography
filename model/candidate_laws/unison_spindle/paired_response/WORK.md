@@ -100,3 +100,37 @@ Level 1 alone leaves every reversal and other-hand comparison unresolved. The po
 **Delivery audit.** The original Python receiver rejected these experimental splits because it requires the larger raw reading to win. The [work receiver](work_packets.py) keeps the original unaltered reports. It reconstructs the choices in a second legal order, verifies both ends, all active commitments and the receiver's seal. The [Collider comparison](work_delivery.mjs) independently checks the allocations for conservation and allowed support, the arrivals, active roots and seals. The work threshold itself is checked in Python. Native runs still use the original comparators.
 
 The result gives one reversible source step inside an irreversible settlement with a conditional response of the carried hand. It leaves the global entropy principle, port code, quantum sampler, physical charge, proper time, and stable particle identity open. No result here changes the native laws' status.
+
+## Can disappearing pairs alone pay for the field work?
+
+**No.** During 1,300 writes with no pair loss, the source adds positive net kinetic work under two separate readings. The result excludes a specific account of the moving loads. It gives no rest mass.
+
+[Plan](PLAN.md#follow-up--what-pays-for-the-source-work) · [Reader](accounts.py) · [Sums by preparation](accounts.json) · [Related calculation for ordinary Loom](../../unison_loom/TRACK_WORK.md)
+
+**1 · Substrate.** Use the same level 2 preparations with pulses, one sign per booking in alternating order beginning positive. Exclude the first two writes already used in the matched calculation. At later writes neither opening has a new external pulse. Both hands have the same records for this test. Count them once. A strict repair replaces a vacancy and a double by two singles. Let $K_t$ be their number of lost pairs in a write. Test whether the work supplied by transfers in each write is $wK_t$ for one constant $w$.
+
+**2a · Observer measurements.** With $f$ the vector of all transfers at a write, use the source before the loop kick as in the local balance above. Denote the closing meters immediately before and after the write by $C_-$ and $C_+$. The first estimate and a subsequent control are
+
+$$
+W_-=\frac{2f^TC_-+\|f\|^2}{12},\qquad
+W_+=\frac{2f^T(C_++Bz)-\|f\|^2}{12}.
+$$
+
+The second undoes the loop kick. With exact meters both equal $(\|e+f\|^2-\|e\|^2)/12$. Conditional on the entire allocation and underlying fields the errors in each series are independent across writes. Their respective variances are $\|f\|^2/12$ and $(\|f\|^2+(13/25)\|B^Tf\|^2)/12$. The two series share readings at adjacent writes. Do not combine their significance.
+
+As a second control use the [midpoint work convention](../../unison_loom/BALANCE.md), $f^T(C_-+C_+)/12$. This changes which part of the loop interaction counts as source work. For a selected group put $g_t=f_t$ inside it and zero elsewhere. The variance of the midpoint total is $\sum_t\|g_t+g_{t+1}\|^2/48$, including both boundary readings.
+
+| Writes | Transfers | Pairs lost | Previous close | Later close and loops | Midpoint |
+|---|---:|---:|---:|---:|---:|
+| 1,300 | 11,141 | 0 | 314.8 [214.5, 415.1] | 315.4 [207.3, 423.5] | 323.0 [257.4, 388.7] |
+| 166 | 4,125 | 254 | 16.9 [−44.1, 77.9] | 51.0 [−14.9, 116.9] | 46.9 [5.4, 88.3] |
+
+These are totals and individual 99.9% normal intervals in kinetic units. The second row depends on the work convention. In those 166 writes fit $w$ by weighting each squared residual by the inverse of its meter variance. The minimum weighted sum under the hypothesis has a chi-square law with 165 degrees of freedom, since fitting one coefficient projects out one direction of a whitened normal vector. The previous closes give 227.30 ($p=0.000938$), just beyond the registered rejection threshold. The later check gives 228.80 ($p=0.000747$). The much stronger exclusion comes from the first row, where every price predicts exactly zero. The two planned intervals and price test together have nominal risk at most 0.003. The later and midpoint controls are follow-ups.
+
+**2b · Observer comparison.** A tempting shortcut even gets the direction wrong. Using $O$ in place of $C_-$ for all odd moves gives −486.5 for vacancies and −478.6 for doubles. The preceding closes give +175.2 and +148.0. The slope identity predicts the correction. Add $1/6$ per unsaturated move to the opening estimate. The corrected totals are +181.7 and +167.5. This identity concerns expectations before the current choice. It does not justify selecting just the writes that later lose a pair.
+
+### Why even an exact work meter leaves the rest energy open
+
+Give each vacancy and double constant internal costs $m_-$ and $m_+$. Every odd choice preserves both counts. Adding these costs to the two alternatives changes no odds. The only step sensitive in energy to $m_-+m_+$ has a forced outcome. The current rule ignores the price there. Holding everything else fixed therefore leaves every report, carried sign and seal identical for every assignment. Even a measured net payment without other work would identify only the sum. There is no independent measurement of the apparatus exchange here.
+
+There is a sharper design constraint. Applying the same finite positive balance ratio to the strict step and its reverse requires a positive chance of creation from two singles. The present balanced-output rule forbids that reverse event. A law retaining the forced step would instead need to identify an independently read recipient of the released energy. Neither the local transfer ratio nor the work exclusion is a proof against other mechanisms of inertia.
