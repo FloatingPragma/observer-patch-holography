@@ -1,5 +1,10 @@
 # Can observer 0 tell which route contains the stored work?
 
+Two further comparisons use these same reports. The
+[first incoming chain](ONSET.md) predicts the distribution of earliest
+round trips. [Successive pentagon readings](PAYMENT.md) test whether
+the payment current can source the measured field.
+
 **Two clocks can disagree about a real source even when a blank
 reproduces the entire timing distribution.** On the 20-home Duet
 candidate, 0 can locate the written contact by its signed receipt.
