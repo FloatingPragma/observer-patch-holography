@@ -31,8 +31,11 @@ class Panel:
         self.opening = (self.tape['lo']+self.tape['hi'])/2
         self.contrast = (self.tape['lo']-self.tape['hi'])/2
         if (np.any(right != 27*y+9*x+3*v+u) or np.any(x+y != u+v)
-                or np.any((np.sign(self.contrast) != self.winner) & self.odd)):
+                or np.any((self.expected_winner(x, y) != self.winner) & self.odd)):
             raise ValueError('incompatible contact records')
+
+    def expected_winner(self, x, y):
+        return np.sign(self.contrast)
 
     def drive(self):
         D = balance.design(self.info)[0]

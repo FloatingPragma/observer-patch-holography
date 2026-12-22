@@ -44,7 +44,7 @@ class Loom(Weave):
 
 
 def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, experiment=None,
-             draws=None, mesh_type=Mesh):
+             draws=None, mesh_type=Mesh, allocation=None):
     """A supplied draw stream sets the preparation and meter inputs only."""
     rng = np.random.default_rng(seed) if draws is None else draws
     faces = sphere.sphere(level).tolist()
@@ -88,7 +88,12 @@ def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None, expe
             hi += bias
         if np.any(lo == hi):
             raise ArithmeticError("unresolved comparator tie")
-        winner = (lo[ind] > hi[ind]).astype(np.uint8)
+        if allocation is None:
+            winner = (lo[ind] > hi[ind]).astype(np.uint8)
+        else:
+            # A different contact rule can see the reports and entering loads.
+            # It has no access to the field, hand, seed or future draws.
+            winner = allocation(loads.copy(), layers, lo[ind], hi[ind])
         codes = (sphere._pass(loads, layers[0], winner) if collider is None else
                  collider(order, visits, loads, winner))
         if not np.array_equal(codes, sphere._pass(check, layers[1], winner)):

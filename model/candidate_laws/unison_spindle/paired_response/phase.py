@@ -98,10 +98,10 @@ def forecasts(p, drive, *, check=False):
     return result
 
 
-def compare(info, tape, signal=None):
+def compare(info, tape, signal=None, *, panel=Panel):
     words = sphere._codes(info)
     ask = (words // 27 != words // 3 % 3).reshape(len(words), -1, 3).any(axis=2).T
-    p = Panel(info, tape, ask)
+    p = panel(info, tape, ask)
     k, dst, mark = arrivals(p)
     if not ask[k, dst].all() or len(set(zip(k, dst))) != len(k):
         raise ValueError("Missing or repeated sign")

@@ -13,6 +13,7 @@ from ...unison import versions
 from ...unison_loom import law as loom
 from .. import law, trial_booking
 from ..electric_response.apparatus import Experiment
+from . import work
 from .apparatus import Pair, Challenge
 
 PIN = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
@@ -49,7 +50,12 @@ def check_kernel(root):
 
 def settle(level, seed, hand, arm, service=None):
     exchange, stream = HANDS[hand]
-    if arm == "pair" or arm in SOURCES:
+    allocation = None
+    if arm in work.PULSES:
+        allocation = work.advance if service is not None else work.replay
+        pulse = work.PULSES[arm]
+        experiment = Experiment(False, pulse) if pulse else None
+    elif arm == "pair" or arm in SOURCES:
         experiment = (
             Pair() if arm == "pair" else Challenge(arm == "field", polarity(seed))
         )
@@ -67,6 +73,7 @@ def settle(level, seed, hand, arm, service=None):
         hand_stream=stream,
         experiment=experiment,
         collider=service,
+        allocation=allocation,
     )
 
 
@@ -127,17 +134,29 @@ def trial(root, collider, level, seed, hand, arm):
     return name, dict(files=files, receipts=receipts)
 
 
-def run(root, collider, workers, challenge=False, boundary=False):
-    if challenge and boundary:
-        raise ValueError("Choose one experiment")
-    bookings = CHALLENGE if challenge else BOUNDARY if boundary else BOOKINGS
+def cases(scope):
+    if scope == "work":
+        for level, seed in work.QUIET:
+            for arm in (work.PULSES if level == 2 else ("work",)):
+                yield level, seed, arm
+        return
+    bookings, arms = {
+        "challenge": (CHALLENGE, SOURCES),
+        "boundary": (BOUNDARY, ARMS),
+        "quiet": (BOOKINGS, ARMS),
+    }[scope]
+    for level, seed in bookings:
+        for arm in arms:
+            yield level, seed, arm
+
+
+def run(root, collider, workers, scope="quiet"):
     check_kernel(collider)
     root.mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=workers) as pool:
         jobs = [
             pool.submit(trial, root, collider, level, seed, hand, arm)
-            for level, seed in bookings
-            for arm in (SOURCES if challenge else ARMS)
+            for level, seed, arm in cases(scope)
             for hand in HANDS
         ]
         manifest = dict(job.result() for job in jobs)
@@ -152,7 +171,10 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
-    parser.add_argument("--challenge", action="store_true")
-    parser.add_argument("--boundary", action="store_true")
+    group = parser.add_mutually_exclusive_group()
+    for scope in ("challenge", "boundary", "work"):
+        group.add_argument(
+            "--" + scope, action="store_const", const=scope, dest="scope"
+        )
     args = parser.parse_args()
-    run(args.root, args.collider, args.workers, args.challenge, args.boundary)
+    run(args.root, args.collider, args.workers, args.scope or "quiet")
