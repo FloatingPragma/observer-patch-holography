@@ -5,9 +5,9 @@ name: Lean
 on:
   push:
     branches: [main]
-    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', '.github/workflows/lean.yml']
+    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
   pull_request:
-    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', '.github/workflows/lean.yml']
+    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
   workflow_dispatch:
 
 permissions:

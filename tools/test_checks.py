@@ -6,6 +6,7 @@ from pathlib import Path
 import check_custody
 import check_lean_library
 import check_links
+import historical_replay_checks
 
 
 def test_links_outside_code_must_lead_to_a_file(tmp_path: Path) -> None:
@@ -24,6 +25,19 @@ def test_historical_link_exception_only_applies_to_the_listed_source(tmp_path, m
     (tmp_path / "new.md").write_text("[new](missing.md)", encoding="utf-8")
     assert check_links.main() == 1
     assert capsys.readouterr().out.splitlines() == ["new.md: no file at missing.md"]
+
+
+def test_edited_historical_check_runs_in_current_ci(tmp_path, monkeypatch):
+    from hashlib import sha256
+
+    path = tmp_path / "test_replay.py"
+    original = b"def test_replay(): pass\n"
+    path.write_bytes(original)
+    checks = {path.name: sha256(original).hexdigest()}
+    monkeypatch.setattr(historical_replay_checks, "ROOT", tmp_path)
+    assert historical_replay_checks.is_frozen(path, checks)
+    path.write_bytes(original + b"\n")
+    assert not historical_replay_checks.is_frozen(path, checks)
 
 
 def test_lean_admissions_and_axioms_are_found_outside_comments(tmp_path: Path) -> None:

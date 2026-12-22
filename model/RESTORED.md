@@ -34,6 +34,11 @@ also depend on the old cosmology and Einstein-limit programs.
 Use the original checkout when reproducing these comparisons or
 checking the exact bytes of a historical package.
 
+Current CI verifies both public replay entry points. The [historical
+check inventory](../tools/historical_replay_checks.txt) identifies
+unchanged tests and experiment proofs that use the original checkout.
+New or edited tests and proofs run in current CI.
+
 The [historical link inventory](../tools/historical_links.txt) records
 relative references in the restored material whose destinations are
 absent from this checkout. CI checks other links against the current
