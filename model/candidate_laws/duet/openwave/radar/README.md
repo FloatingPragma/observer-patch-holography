@@ -1,5 +1,9 @@
 # What can a sender learn from a return?
 
+[Reading a bit chosen after the moves](TWO_BITS.md) distinguishes
+the meeting record from its later passive effects. With equal hold
+counts, home 3 gets 417 of 512 choices right at the meeting.
+
 [Independent clocks at launch and at each relay](UNUSED_TICKS.md) time
 22 identified returns. Local holding accounts for the mean elapsed
 count on these clocks. A separate time in flight remains unresolved.

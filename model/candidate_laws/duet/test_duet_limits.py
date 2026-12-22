@@ -647,6 +647,18 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_two_bits():
+    from .openwave.radar import two_bits
+
+    r = two_bits.verify()
+    assert (r["trials"], r["hits"], r["records"]) == (512, 417, 55388)
+    assert r["tail"] == pytest.approx(0.00031803403754)
+    assert r["predicted"] == pytest.approx(0.8386193145)
+    assert r["follow"] == dict(trials=32, raw=26, clock=21, slow=6)
+    assert r["balanced"]["settings"] == 21
+    assert r["balanced"]["min_T"] > 0.05 and r["balanced"]["symbols"] == 7
+
+
 def test_radar_unused_ticks():
     from .openwave.radar import unused_ticks
 
