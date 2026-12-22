@@ -40,7 +40,8 @@ def filters(projections, extra):
     return r, r + channel(wait)
 
 
-def contrasts(graph, b):
+def return_blocks(graph, b):
+    """Port and clock matrices plus the density summed over pre-return offers."""
     eye, _, turns, projections = geometric()
     identity = channel(eye)
     quiet = {p: (channel(u) + channel(v)) * arb("0.5") for p, (u, v) in turns.items()}
@@ -100,6 +101,12 @@ def contrasts(graph, b):
     # The terminal payment is itself one question and one ready tick.
     Q = P + (detector * (W - H) * source).transpose()
     R = P + (detector * (W * d - H) * source).transpose()
+    return P, Q, R, source
+
+
+def contrasts(graph, b):
+    P, Q, R, _ = return_blocks(graph, b)
+    d = ((arb(5).sqrt() - 3) / 32).exp()
     memory = R - Q * d - (P - P * P) * (1 - d)
     # Keep the three launch ports separate. Include every return in the mean.
     locator = dict(
