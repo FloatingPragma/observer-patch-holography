@@ -22,3 +22,5 @@ Use the next opening sum to measure the contribution of the move with other chan
 The matched Spindle trials have the same assignments. Their opening evidence counts once. The hand readings are specific to Loom. Portable arithmetic reproduced the complete Loom records and ordinary NumPy matched the signs in the declared window. Five longer Loom runs differed on 387 later signs in ordinary NumPy, starting at write 131. Preserve the portable replay for exact comparison.
 
 The result concerns the readout of the hand carried by the marked exchange. It establishes no feedback from the native field to the spare load. The [feedback trials](../../unison_spindle/paired_response/README.md) in the receipts change the apparatus. Keep those comparisons separate. The origin of the quantum detector, the identification with physical charge and the motion of a free particle remain open.
+
+The [work comparison](../../unison_spindle/paired_response/WORK.md) uses the Loom hand on a different allocation. Its 2,511 isolated arrivals distinguish both orders of the operations when levels are pooled. The measured source and motion in that comparison belong to the changed allocation.
