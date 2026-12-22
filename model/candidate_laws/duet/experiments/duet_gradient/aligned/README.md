@@ -82,6 +82,8 @@ The separate spatial test uses the recorded payment to fix a single prediction p
 
 The response is to **changes** since opening. A stock present from the beginning with no transfers gives zero extra delay. A material instrument reading the same reports explains all the clock comparisons. Physical distance, passive attraction and a common proper time for independent instruments each need a further comparison.
 
+The [motion comparison](MOTION.md) tests the missing direction. Among 726 departures from 5 after a payment, only 260 went to the slower home. The personal approval rule accounts for that preference.
+
 ## Replay
 
 The [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72) ran the OPH Python extension. Windows and Linux reproduced the same decompressed bytes. The [controlled books](aligned.gz) have SHA-256 `6d420403818d57bd72e4e6bce0f7a3771d8d2b91eca49f78e82c4d5d4ad5dde6`. The [ordinary releases](free.gz) have SHA-256 `a94e0f03f629756e6ea0fa18d736fea96007f99bde5a2bfa68104ad1ff64842c`. The latter retain the scored personal words and a digest over all twenty delivered books per release. The [generator](free.py) repeats every question including waits and checks the full delivery by that digest.
