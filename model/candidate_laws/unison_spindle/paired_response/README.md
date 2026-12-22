@@ -94,7 +94,10 @@ python -B -m "$p.boundary" boundary
 python -B -m "$p.run" work "$COLLIDER" --workers 3 --work
 python -B -m "$p.work_read" work
 python -B -m "$p.accounts" work accounts.json
-python -B -m "$p.deposit" receipts quiet challenge native boundary work
+python -B -m "$p.reaction.terminal" work terminal.json
+python -B -m "$p.run" reaction "$COLLIDER" --workers 3 --reaction
+python -B -m "$p.reaction.read" reaction
+python -B -m "$p.deposit" receipts quiet challenge native boundary work reaction
 ~~~
 
-Compare the law-specific JSON lines with the deposited receipts. They separate native, quiet, challenge, boundary and work experiments. Each booking includes file hashes, receiver receipts and sufficient scores. The quiet and challenge summaries retain both hand variants and shared transfer statistics. The observed charge is in load units. The transfer response in these controllers cannot identify the inverse electric coupling in the [OPH area equation](../../../../extra/fine_structure_constant_derivation.tex#L131-L149). The calibration of a physical influence, current, area and time remains open.
+Compare the law-specific JSON lines with the deposited receipts. They separate native, quiet, challenge, boundary, work and [reaction](reaction/README.md) experiments. Each booking includes file hashes, receiver receipts and sufficient scores. The quiet and challenge summaries retain both hand variants and shared transfer statistics. The observed charge is in load units. The transfer response in these controllers cannot identify the inverse electric coupling in the [OPH area equation](../../../../extra/fine_structure_constant_derivation.tex#L131-L149). The calibration of a physical influence, current, area and time remains open.
