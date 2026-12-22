@@ -30,6 +30,9 @@ five separations of two deposits at fixed total work. The contact graph
 accounts for the shift. A [fixed receiver](duet_joint/release/README.md)
 and a [directional detector](duet_joint/current/README.md) both weigh
 the release. Angular curvature gives a smaller amount.
+[Duet Gradient](duet_gradient/README.md) tests the work in transit
+before cancellation. With [aligned clocks](duet_gradient/aligned/README.md)
+one price at each home predicts replies on different contacts.
 The final law remains open.
 
 ## Following a clock
