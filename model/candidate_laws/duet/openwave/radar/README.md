@@ -1,5 +1,10 @@
 # What can a sender learn from a return?
 
+**[Two orders at the same price](MATCHED_ORDER.md).** Observer 3
+distinguishes the orders from its [own clock after cancellation](ORDER_CLOCK.md).
+On 26 new releases the first payment alone gave equal counts.
+The calibrated odds predict a difference on a larger controlled panel.
+
 **[What reaches a neutral observer after two signs meet?](PAYMENT_READER.md)**
 On the [two-unit release](FLOOR_PAIR.md), observer 1 can
 [time the first full payment](TIMED_PAIR.md). With controlled holds,

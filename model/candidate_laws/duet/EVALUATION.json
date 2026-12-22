@@ -1349,6 +1349,20 @@
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   },
+  "matched_order": {
+   "title": "Transport at matched exposure",
+   "why": "Does the order of two charged contacts change a later neutral payment even at identical admission odds with all tags hidden?",
+   "status": "pass",
+   "detail": "Changing hold order at fixed prices and equal admission odds changes the phase miss at 3 from zero to 0.612335 on the positive opening with the undo setting. With the setting and every tag hidden, 1 can distinguish the orders with either error below 0.0074 on 16,000 controlled copies.",
+   "source": "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md"
+  },
+  "order_clock": {
+   "title": "Reading the two paths after cancellation",
+   "why": "Can one endpoint distinguish the orders using only its own prices and replies after the pair is gone?",
+   "status": "pass",
+   "detail": "On two sets of 13 native copies with the undo setting, observer 3 identified the slower sector 0 and 3 times from its later prices and replies. Both arms paid on 12 first questions.",
+   "source": "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md"
+  },
   "floor_pair": {
    "title": "The whole reserve at two remote homes",
    "why": "Can the disappearance of two signs account for two transferable units without drawing down prior field work?",
@@ -2181,7 +2195,8 @@
       "model/candidate_laws/duet/openwave/radar/CONJUGATES.md",
       "model/candidate_laws/duet/openwave/radar/AFTER_PAIR.md",
       "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
-      "model/candidate_laws/duet/openwave/radar/EMISSION.md"
+      "model/candidate_laws/duet/openwave/radar/EMISSION.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md"
      ],
      "note": "Selected finite histories at price 3.5 approach exactly the twelve-dimensional group of block rotations up to common phase. At fixed budget the fraction of successful trials touching the hand tends to zero as full-hand fidelity tends to one. Twelve independently reversible settings and their physical turns remain open. Separate readings at sixty contact ends recover the three local settings."
     },
@@ -2253,7 +2268,9 @@
       "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
       "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md",
       "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
-      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md"
+      "model/candidate_laws/duet/openwave/radar/FLOOR_PAIR.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md"
      ],
      "note": "Four local tables predict polarization after unrestricted travel. On specified retraces reversing the order reverses the phase. An internal turn on approval fits. Species, spatial angular momentum and exchange statistics remain open. With settings hidden, two terminal records distinguish opposite turn responses from a common one on fresh moving pairs. With controlled holds, the timing of a neutral payment recovers all fifteen polarization moments at exact probability resolution. The unrestricted correlation fit to free samples overfits."
     }
@@ -2501,7 +2518,9 @@
       "model/candidate_laws/duet/openwave/radar/PARTITION.md",
       "model/candidate_laws/duet/openwave/radar/FORWARD.md",
       "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
-      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -2673,14 +2692,16 @@
       "model/candidate_laws/duet/openwave/radar/VECTOR.md",
       "model/candidate_laws/duet/openwave/radar/EMISSION.md",
       "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
-      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md"
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
+     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6. On 26 controlled releases a clock at 3 distinguishes two orders after cancellation. Adding arbitrary partner waits cannot rotate the upper polarization. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
      "row_review": {
-      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6.",
+      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. A pure axial rotation fits both transverse rays but misses a longitudinal phase sum by π/6. On 26 controlled releases a clock at 3 distinguishes two orders after cancellation. Adding arbitrary partner waits cannot rotate the upper polarization.",
       "limit": "The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
       "source": "model/candidate_laws/duet/openwave/radar/VECTOR.md",
       "expected_mark": "🚧",
@@ -2829,7 +2850,9 @@
       "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
       "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
       "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
-      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md"
+      "model/candidate_laws/duet/openwave/radar/FREE_INPUTS.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md",
+      "model/candidate_laws/duet/openwave/radar/ORDER_CLOCK.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
@@ -3594,7 +3617,8 @@
       "model/candidate_laws/duet/openwave/radar/EMISSION.md",
       "model/candidate_laws/duet/openwave/radar/SIGNAL_BOUND.md",
       "model/candidate_laws/duet/openwave/radar/TIMED_PAIR.md",
-      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md"
+      "model/candidate_laws/duet/openwave/radar/PAYMENT_READER.md",
+      "model/candidate_laws/duet/openwave/radar/MATCHED_ORDER.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L136"
