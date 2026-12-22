@@ -11,10 +11,15 @@ RINGS = ((0, 1, 2, 3, 4), (10, 11, 12, 13, 14), (5, 15, 6, 16, 7, 17, 8, 18, 9, 
 class Cycle(Rate):
     occupied = False
 
-    def debit(self, halves):
-        if self.occupied or halves not in range(33) or self.reserve2[5] < 6 + halves:
+    def debit(self, halves, home=5):
+        if (
+            self.occupied
+            or home not in range(20)
+            or halves not in range(33)
+            or self.reserve2[home] < 6 + halves
+        ):
             raise ValueError("Invalid launch")
-        self.reserve2[5] -= halves
+        self.reserve2[home] -= halves
         self.occupied, self.flying = True, halves
         self.check()
         self.budget_check()
