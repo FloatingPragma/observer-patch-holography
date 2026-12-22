@@ -82,19 +82,25 @@ def round_trip(p, compensate):
     return np.pad(combined, ((0, 25), (0, 0)))
 
 
+def propagate(word, maps, inputs, start):
+    """Advance the four input columns, keeping the three local tag registers."""
+    v = np.zeros((6, 6, 6, 25, 4), complex)
+    v[5, start, 5] = inputs
+    for p in word:
+        axis = "015".index(p)
+        v = v.swapaxes(axis, 2)
+        v = (maps[p] @ v.reshape(36, 150, 4)).reshape(v.shape)
+        v = v.swapaxes(axis, 2)
+    return v
+
+
 def observe(word, maps, terminal, u, cyclic=False, tag=5):
     # Carry the ground and upper populations plus their two coherences.
     rays = np.array([np.eye(5)[:, 0], phase.UPPER @ u])
     inputs = np.einsum("ia,jb->abij", rays, rays.conj()).reshape(25, 4)
     result = np.zeros((5, 4), complex)
     for start in range(5) if cyclic else [tag]:
-        v = np.zeros((6, 6, 6, 25, 4), complex)
-        v[5, start, 5] = inputs
-        for p in word:
-            axis = "015".index(p)
-            v = v.swapaxes(axis, 2)
-            v = (maps[p] @ v.reshape(36, 150, 4)).reshape(v.shape)
-            v = v.swapaxes(axis, 2)
+        v = propagate(word, maps, inputs, start)
         all_tags = terminal @ v.sum(axis=(0, 1, 2))
         phase.check(all_tags.sum(axis=0), [1, 0, 0, 1])
         # Uniform launch tag at 1. A different return tag scores zero.

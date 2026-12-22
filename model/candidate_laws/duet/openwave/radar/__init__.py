@@ -12,7 +12,7 @@ def checks():
     from . import attenuation, pair_phase, partition, polarity, sharp
     from . import forward, gradient_echo, reward
     from . import pair_lock
-    from . import cycle, interference, restore, retraces, split
+    from . import coincidence, cycle, interference, restore, retraces, split
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -60,6 +60,7 @@ def checks():
     split_test = split.verify()
     rotations = interference.verify()["panels"]
     paths = retraces.verify()["panels"]
+    window = coincidence.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -95,6 +96,10 @@ def checks():
         )
 
     return {
+        "clock_coincidence": checked(
+            "COINCIDENCE",
+            f"With 22 trips and both window tick counts fixed, three contrasts predict ten more at a step of {window['step']:.6f} radians per shifted coincidence. The shortest comparison changes the phase by {window['short_angle']:.6f} radians.",
+        ),
         "conditional_restoration": checked(
             "RESTORE",
             f"At price 3.5, {sum(row['words'] for row in banks)} words certify that selected histories approach every block unitary on the five levels. With only the axial port the filter imbalance grows.",

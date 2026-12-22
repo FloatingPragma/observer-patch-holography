@@ -1,5 +1,10 @@
 # What can a sender learn from a return?
 
+**[Keep the same route and the same clock totals](COINCIDENCE.md).**
+Moving a joint ready reply across a journey changes the phase at 1.
+Three readings predict ten more. The rarest matched windows have
+probability about $6\times10^{-14}$ under the supplied offers.
+
 **[Two internal rotations reverse the phase](INTERFERENCE.md) and
 [the comparison survives a moving charge](RETRACES.md).** Observer 1
 sees the change after 25 out-and-back trips. On the second pass a
