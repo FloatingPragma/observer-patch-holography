@@ -27,9 +27,9 @@ def history(row):
             keys[a].append([h, i, int(pos >= boundary)])
     if heads != list(map(len, pages)):
         raise ValueError("Missing question")
-    # Store only local references to the common records, no scheduler counts.
-    copies = run.publish([run.json.dumps(p).encode() for p in keys])
-    return [run.json.loads(copies[h]) for h in range(20)], pages, faces
+    # The generator checks this decoding against the references each home
+    # received directly. The reader needs no order between unrelated events.
+    return keys, pages, faces
 
 
 def merge(tapes, pages, faces, reverse):

@@ -70,9 +70,16 @@ def sample(job):
     ]
     pages = [[] for _ in range(20)]
     order = []
+    references = [[] for _ in range(20)]
+    clearing = False
 
     def store(homes, record):
         owner = homes[0]
+        if arm == "free":
+            # Every participant records the owner's local question number.
+            ref = [owner, len(pages[owner]), int(clearing)]
+            for h in homes:
+                references[h].append(ref)
         order.append(owner)
         pages[owner].append(record)
 
@@ -129,6 +136,7 @@ def sample(job):
 
     seal(sim)
     boundary = len(order)
+    clearing = True
     if arm != "ordinary":
         while True:
             start = sim.work.copy()
@@ -140,13 +148,21 @@ def sample(job):
     sim.budget_check()
     seal(sim)
     copies = publish([json.dumps(p, separators=(",", ":")).encode() for p in pages])
-    return [
+    result = [
         arm,
         trial,
         boundary,
         bytes(order).hex(),
         [json.loads(copies[h]) for h in range(20)],
     ]
+    if arm == "free":
+        from .free import history
+
+        delivered = publish([json.dumps(p).encode() for p in references])
+        decoded, _, _ = history(result)
+        if decoded != [json.loads(delivered[h]) for h in range(20)]:
+            raise ValueError("Compressed replay lost local references")
+    return result
 
 
 def save(workers, path=ARCHIVE):

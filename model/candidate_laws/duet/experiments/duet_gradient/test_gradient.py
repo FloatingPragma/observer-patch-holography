@@ -41,6 +41,8 @@ def test_free_replay_order_and_forecast():
     results = []
     for row in read.records():
         if row[0] == "free":
+            if row[1] == 0:
+                assert run.sample(("free", 0)) == row
             a, f, d = free.score(row)
             b, g, e = free.score(row, True)
             np.testing.assert_array_equal(f, g)
