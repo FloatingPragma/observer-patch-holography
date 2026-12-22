@@ -12,7 +12,7 @@ def load(path):
     return json.loads(path.read_bytes())
 
 
-def rows(hand, quiet, challenge, native, boundary, work, reaction):
+def rows(hand, quiet, challenge, native, boundary, work, reaction, transfer):
     yield {"collider": PIN, "services": SERVICE, "hand": hand}
     for scope, root in (
         ("native", native / hand),
@@ -21,6 +21,7 @@ def rows(hand, quiet, challenge, native, boundary, work, reaction):
         ("boundary", boundary),
         ("work", work),
         ("reaction", reaction),
+        ("transfer", transfer),
     ):
         paths = [root / "manifest.json", root / "report.json"]
         if scope in ("quiet", "challenge"):
@@ -37,7 +38,7 @@ def rows(hand, quiet, challenge, native, boundary, work, reaction):
                 if f"-{hand}-" not in key:
                     continue
                 tag, arm = key.split(f"-{hand}-")
-                if scope == "reaction":
+                if scope in ("reaction", "transfer"):
                     outcome = report["rows"][f"{tag}-{arm}"]
                 elif scope in ("boundary", "work"):
                     outcome = report[f"{tag}-{arm}"]
@@ -60,12 +61,14 @@ def rows(hand, quiet, challenge, native, boundary, work, reaction):
                     yield {"phase": key, **score}
 
 
-def save(folder, quiet, challenge, native, boundary, work, reaction):
+def save(folder, quiet, challenge, native, boundary, work, reaction, transfer):
     folder.mkdir(parents=True, exist_ok=False)
     for hand in HANDS:
         path = folder / f"{hand}.jsonl"
         with path.open("w", encoding="utf-8", newline="\n") as f:
-            for row in rows(hand, quiet, challenge, native, boundary, work, reaction):
+            for row in rows(
+                hand, quiet, challenge, native, boundary, work, reaction, transfer
+            ):
                 print(json.dumps(row, separators=(",", ":"), allow_nan=False), file=f)
 
 
@@ -79,6 +82,7 @@ if __name__ == "__main__":
         "boundary",
         "work",
         "reaction",
+        "transfer",
     ):
         parser.add_argument(name, type=Path)
     save(**vars(parser.parse_args()))

@@ -12,7 +12,7 @@ from ....chime import sphere
 from ....unison import observer
 from .. import run, work_packets
 from ..test_paired import deposited
-from . import read, rule, terminal
+from . import calibrate, read, rule, terminal, transfer
 
 
 def test_last_contacts():
@@ -132,3 +132,54 @@ def test_both_arms_and_hands():
             assert (lower <= 0) == (tag == "creation" and price == 0.25)
         assert result["loss"]["moves"] - result["creation"]["moves"] == 188
     assert rows["L1-323001-return"] == rows["L1-323001-test"]
+
+
+def test_hidden_meter_calibration():
+    # Generate decisions on a grid solely to check algebraic inversion.
+    cases = []
+    for kind, r, o in product(
+        (0, -1), np.linspace(0.1, 2.1, 14), np.linspace(-2, 6, 30)
+    ):
+        cases.append([kind, r, o, 3 * r - o > 1 + 1.5 * kind])
+    train = np.array(cases)
+    box = calibrate.calibrate(train)
+    for key, value in (
+        ("inverse_slope", 3),
+        ("loss", -0.5),
+        ("ordinary", 1),
+        ("opposite", 2.5),
+    ):
+        lo, hi = box[key]
+        assert lo <= value <= hi
+    with pytest.raises(ValueError, match="only"):
+        calibrate.calibrate(np.vstack((train, [1, 1, 1, 0])))
+    with pytest.raises(ValueError, match="Contradictory"):
+        calibrate.slope_range(np.array([[0, 1, 2, 1], [0, 1, 1, 0]]))
+    with pytest.raises(ValueError, match="Both choices"):
+        calibrate.slope_range(np.array([[0, 1, 2, 1]]))
+
+
+def test_frozen_calibration_and_each_fresh_receipt():
+    a, b = deposited("spindle"), deposited("loom")
+    rows = {}
+    for level, seed in rule.TRANSFER:
+        for label in rule.PRICES:
+            x, y = (
+                a[f"L{level}-{seed}-spindle-{label}"],
+                b[f"L{level}-{seed}-loom-{label}"],
+            )
+            assert x["result"] == y["result"]
+            assert x["files"]["pass.npz"] == y["files"]["pass.npz"]
+            rows[f"L{level}-{seed}-{label}"] = x["result"]
+    for label in rule.PRICES:
+        trials = [r for key, r in rows.items() if key.endswith("-" + label)]
+        assert all(t["calibration"] == trials[0]["calibration"] for t in trials)
+        scores = transfer.totals(rows, label)
+        assert scores["opposite"]["wrong"] == 0
+        if label == "return":
+            assert scores["ordinary"]["correct"] == 117
+            assert scores["loss"]["wrong"] == 0
+        else:
+            assert scores["opposite"] == dict(correct=88, wrong=0, abstain=5)
+            assert scores["ordinary"]["wrong"] == 17
+            assert scores["loss"]["wrong"] == 31

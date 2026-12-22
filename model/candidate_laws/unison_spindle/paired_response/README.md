@@ -10,6 +10,8 @@ The [boundary experiment](BOUNDARY.md) uses 72 more settlements. The paired cont
 
 The [work experiment](WORK.md) derives an alternative decision from the cost of the same unit that drives the field. It needs only the two current opening reports. On 88 fresh settlements observers can measure the effect in both directions. The original laws keep their fair allocation.
 
+The [reaction experiment](reaction/README.md) lets two witnesses restore the pair they lost at their previous meeting. On 48 more settlements a calibration from ordinary moves and losses predicts returns on larger spheres. An inserted price is visible. The unpriced records remain compatible with zero.
+
 ## 1 · Substrate
 
 **Which transfers actually survive?** At a meeting of a vacancy and a double, both become singles. Every other contact preserves each population in the pair. Across the original eight bookings of Spindle the two ends of the contacts give the following transition counts. Loom repeats the same loads.
@@ -97,7 +99,10 @@ python -B -m "$p.accounts" work accounts.json
 python -B -m "$p.reaction.terminal" work terminal.json
 python -B -m "$p.run" reaction "$COLLIDER" --workers 3 --reaction
 python -B -m "$p.reaction.read" reaction
-python -B -m "$p.deposit" receipts quiet challenge native boundary work reaction
+python -B -m "$p.reaction.calibrate" reaction
+python -B -m "$p.run" transfer "$COLLIDER" --workers 2 --transfer
+python -B -m "$p.reaction.transfer" reaction transfer
+python -B -m "$p.deposit" receipts quiet challenge native boundary work reaction transfer
 ~~~
 
 Compare the law-specific JSON lines with the deposited receipts. They separate native, quiet, challenge, boundary, work and [reaction](reaction/README.md) experiments. Each booking includes file hashes, receiver receipts and sufficient scores. The quiet and challenge summaries retain both hand variants and shared transfer statistics. The observed charge is in load units. The transfer response in these controllers cannot identify the inverse electric coupling in the [OPH area equation](../../../../extra/fine_structure_constant_derivation.tex#L131-L149). The calibration of a physical influence, current, area and time remains open.

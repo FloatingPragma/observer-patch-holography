@@ -24,3 +24,5 @@ The matched Spindle trials have the same assignments. Their opening evidence cou
 The result concerns the readout of the hand carried by the marked exchange. It establishes no feedback from the native field to the spare load. The [feedback trials](../../unison_spindle/paired_response/README.md) in the receipts change the apparatus. Keep those comparisons separate. The origin of the quantum detector, the identification with physical charge and the motion of a free particle remain open.
 
 The [work comparison](../../unison_spindle/paired_response/WORK.md) uses the Loom hand on a different allocation. Its 2,511 isolated arrivals distinguish both orders of the operations when levels are pooled. The measured source and motion in that comparison belong to the changed allocation.
+
+The [reaction comparison](../../unison_spindle/paired_response/reaction/README.md) adds one possible return after a loss. The Loom hand gives the same transfer readings as the Spindle hand at each setting. These records distinguish an inserted pair price. They leave the source of the payment open.
