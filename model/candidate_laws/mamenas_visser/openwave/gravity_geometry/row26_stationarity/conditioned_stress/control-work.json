@@ -1,0 +1,576 @@
+{
+  "calibration_starts": 134217728,
+  "event_order": [
+    [
+      "ordinary_veto",
+      0,
+      0
+    ],
+    [
+      "matched",
+      -1,
+      0
+    ],
+    [
+      "matched",
+      -1,
+      1
+    ],
+    [
+      "matched",
+      1,
+      0
+    ],
+    [
+      "matched",
+      1,
+      1
+    ],
+    [
+      "crossing",
+      -1,
+      0
+    ],
+    [
+      "crossing",
+      -1,
+      1
+    ],
+    [
+      "crossing",
+      1,
+      0
+    ],
+    [
+      "crossing",
+      1,
+      1
+    ]
+  ],
+  "laboratories": [
+    {
+      "receiver_energy_calibration": {
+        "gap": 0.06249154801,
+        "gap_interval": [
+          0.06244130164,
+          0.06254179438
+        ],
+        "plus": [
+          103379566,
+          123580337
+        ]
+      },
+      "seed": 302619,
+      "slopes": [
+        {
+          "absolute_source_strength": 0.015625,
+          "clock_volume_difference": [
+            0.003120320058,
+            0.00333939169
+          ],
+          "controls": [
+            {
+              "metered_control_work_difference": [
+                0.005678661256,
+                0.005694134257
+              ],
+              "negative_work_slope_bounds": [
+                -1.851446414,
+                -1.675592106
+              ]
+            },
+            {
+              "metered_control_work_difference": [
+                -0.005694125936,
+                -0.005679072036
+              ],
+              "negative_work_slope_bounds": [
+                1.675784523,
+                1.851518027
+              ]
+            }
+          ],
+          "store_work_difference": [
+            -8.320290094e-05,
+            8.297112377e-05
+          ]
+        },
+        {
+          "absolute_source_strength": 0.03125,
+          "clock_volume_difference": [
+            0.006350815901,
+            0.006569887635
+          ],
+          "controls": [
+            {
+              "metered_control_work_difference": [
+                0.01136074339,
+                0.01138536112
+              ],
+              "negative_work_slope_bounds": [
+                -1.80686111,
+                -1.715495
+              ]
+            },
+            {
+              "metered_control_work_difference": [
+                -0.01138509245,
+                -0.01136089423
+              ],
+              "negative_work_slope_bounds": [
+                1.715586887,
+                1.806890111
+              ]
+            }
+          ],
+          "store_work_difference": [
+            -9.013400004e-05,
+            8.968115097e-05
+          ]
+        }
+      ],
+      "sources": {
+        "-0.03125": {
+          "accepted": 62337631751,
+          "joint_gate_counts": [
+            150202689304,
+            7241181190,
+            18586315947,
+            23927662834,
+            12582292810,
+            12986952222,
+            12987090423,
+            18181789643,
+            18181932571
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2018410462,
+              "ratio_bounds": [
+                0.2018175105,
+                0.2018645829
+              ],
+              "receiver_rungs_gained": 12582292810,
+              "supply_rungs_lost": 12582292810
+            },
+            {
+              "per_emitted_word": 0.2981556313,
+              "ratio_bounds": [
+                0.2981302094,
+                0.2981810541
+              ],
+              "receiver_rungs_gained": 18586315947,
+              "supply_rungs_lost": 18586315947
+            }
+          ]
+        },
+        "-0.015625": {
+          "accepted": 62337757959,
+          "joint_gate_counts": [
+            150202480474,
+            10077550370,
+            15750152258,
+            21091030055,
+            15418810221,
+            12987117921,
+            12987050439,
+            18181970165,
+            18181745041
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2473430346,
+              "ratio_bounds": [
+                0.2473186078,
+                0.2473674623
+              ],
+              "receiver_rungs_gained": 15418810221,
+              "supply_rungs_lost": 15418810221
+            },
+            {
+              "per_emitted_word": 0.2526583049,
+              "ratio_bounds": [
+                0.2526337741,
+                0.2526828367
+              ],
+              "receiver_rungs_gained": 15750152258,
+              "supply_rungs_lost": 15750152258
+            }
+          ]
+        },
+        "0": {
+          "accepted": 62337704358,
+          "joint_gate_counts": [
+            150202418189,
+            12913779346,
+            12913926510,
+            18255091802,
+            18254954973,
+            12987008222,
+            12987072053,
+            18181905027,
+            18181750822
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2928397053,
+              "ratio_bounds": [
+                0.2928143876,
+                0.292865024
+              ],
+              "receiver_rungs_gained": 18254954973,
+              "supply_rungs_lost": 18254954973
+            },
+            {
+              "per_emitted_word": 0.2071607648,
+              "ratio_bounds": [
+                0.2071371249,
+                0.2071844056
+              ],
+              "receiver_rungs_gained": 12913926510,
+              "supply_rungs_lost": 12913926510
+            }
+          ]
+        },
+        "0.015625": {
+          "accepted": 62337741108,
+          "joint_gate_counts": [
+            150202640309,
+            15750193256,
+            10077547490,
+            15418469284,
+            21091205661,
+            12986935635,
+            12987055650,
+            18181927352,
+            18181932307
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.3383376633,
+              "ratio_bounds": [
+                0.3383114546,
+                0.338363873
+              ],
+              "receiver_rungs_gained": 21091205661,
+              "supply_rungs_lost": 21091205661
+            },
+            {
+              "per_emitted_word": 0.1616604534,
+              "ratio_bounds": [
+                0.1616377045,
+                0.1616832031
+              ],
+              "receiver_rungs_gained": 10077547490,
+              "supply_rungs_lost": 10077547490
+            }
+          ]
+        },
+        "0.03125": {
+          "accepted": 62337396133,
+          "joint_gate_counts": [
+            150203034782,
+            18586503194,
+            7241309221,
+            12582214402,
+            23927240332,
+            12986925247,
+            12987113487,
+            18181833186,
+            18181733093
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.3838344528,
+              "ratio_bounds": [
+                0.3838073529,
+                0.3838615537
+              ],
+              "receiver_rungs_gained": 23927240332,
+              "supply_rungs_lost": 23927240332
+            },
+            {
+              "per_emitted_word": 0.1161631648,
+              "ratio_bounds": [
+                0.1161413068,
+                0.1161850237
+              ],
+              "receiver_rungs_gained": 7241309221,
+              "supply_rungs_lost": 7241309221
+            }
+          ]
+        }
+      }
+    },
+    {
+      "receiver_energy_calibration": {
+        "gap": 0.06249399203,
+        "gap_interval": [
+          0.06244374566,
+          0.06254423841
+        ],
+        "plus": [
+          103375093,
+          123578229
+        ]
+      },
+      "seed": 302633,
+      "slopes": [
+        {
+          "absolute_source_strength": 0.015625,
+          "clock_volume_difference": [
+            0.003120320058,
+            0.00333939169
+          ],
+          "controls": [
+            {
+              "metered_control_work_difference": [
+                0.005679050601,
+                0.005694524155
+              ],
+              "negative_work_slope_bounds": [
+                -1.851636933,
+                -1.675723424
+              ]
+            },
+            {
+              "metered_control_work_difference": [
+                -0.005694203181,
+                -0.005679149255
+              ],
+              "negative_work_slope_bounds": [
+                1.675746383,
+                1.851527022
+              ]
+            }
+          ],
+          "store_work_difference": [
+            -8.31537234e-05,
+            8.317570833e-05
+          ]
+        },
+        {
+          "absolute_source_strength": 0.03125,
+          "clock_volume_difference": [
+            0.006350815901,
+            0.006569887635
+          ],
+          "controls": [
+            {
+              "metered_control_work_difference": [
+                0.0113612305,
+                0.01138584853
+              ],
+              "negative_work_slope_bounds": [
+                -1.806985359,
+                -1.715563658
+              ]
+            },
+            {
+              "metered_control_work_difference": [
+                -0.01138572078,
+                -0.01136152205
+              ],
+              "negative_work_slope_bounds": [
+                1.715636532,
+                1.806994722
+              ]
+            }
+          ],
+          "store_work_difference": [
+            -9.017003186e-05,
+            8.998281491e-05
+          ]
+        }
+      ],
+      "sources": {
+        "-0.03125": {
+          "accepted": 62337755879,
+          "joint_gate_counts": [
+            150202907262,
+            7241166961,
+            18586463102,
+            23927340972,
+            12582466566,
+            12987044158,
+            12987117004,
+            18181691712,
+            18181709207
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2018434316,
+              "ratio_bounds": [
+                0.2018198959,
+                0.2018669683
+              ],
+              "receiver_rungs_gained": 12582466566,
+              "supply_rungs_lost": 12582466566
+            },
+            {
+              "per_emitted_word": 0.2981573982,
+              "ratio_bounds": [
+                0.2981319763,
+                0.298182821
+              ],
+              "receiver_rungs_gained": 18586463102,
+              "supply_rungs_lost": 18586463102
+            }
+          ]
+        },
+        "-0.015625": {
+          "accepted": 62337580377,
+          "joint_gate_counts": [
+            150202274914,
+            10077524725,
+            15750059348,
+            21091384824,
+            15418782455,
+            12987295996,
+            12986981862,
+            18181846108,
+            18181756712
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2473432938,
+              "ratio_bounds": [
+                0.2473188669,
+                0.2473677215
+              ],
+              "receiver_rungs_gained": 15418782455,
+              "supply_rungs_lost": 15418782455
+            },
+            {
+              "per_emitted_word": 0.2526575342,
+              "ratio_bounds": [
+                0.2526330033,
+                0.2526820661
+              ],
+              "receiver_rungs_gained": 15750059348,
+              "supply_rungs_lost": 15750059348
+            }
+          ]
+        },
+        "0": {
+          "accepted": 62337652614,
+          "joint_gate_counts": [
+            150202450779,
+            12914011675,
+            12913707933,
+            18254934576,
+            18254985379,
+            12987090601,
+            12987132490,
+            18181766699,
+            18181826812
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.2928404361,
+              "ratio_bounds": [
+                0.2928151184,
+                0.2928657549
+              ],
+              "receiver_rungs_gained": 18254985379,
+              "supply_rungs_lost": 18254985379
+            },
+            {
+              "per_emitted_word": 0.2071574304,
+              "ratio_bounds": [
+                0.2071337906,
+                0.2071810712
+              ],
+              "receiver_rungs_gained": 12913707933,
+              "supply_rungs_lost": 12913707933
+            }
+          ]
+        },
+        "0.015625": {
+          "accepted": 62337354477,
+          "joint_gate_counts": [
+            150203385779,
+            15749882911,
+            10077581750,
+            15418752772,
+            21091257816,
+            12986950580,
+            12987091984,
+            18181580425,
+            18181422927
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.3383405984,
+              "ratio_bounds": [
+                0.3383143895,
+                0.3383668084
+              ],
+              "receiver_rungs_gained": 21091257816,
+              "supply_rungs_lost": 21091257816
+            },
+            {
+              "per_emitted_word": 0.1616620056,
+              "ratio_bounds": [
+                0.1616392566,
+                0.1616847555
+              ],
+              "receiver_rungs_gained": 10077581750,
+              "supply_rungs_lost": 10077581750
+            }
+          ]
+        },
+        "0.03125": {
+          "accepted": 62337656204,
+          "joint_gate_counts": [
+            150202671287,
+            18586413808,
+            7241266748,
+            12582500024,
+            23927531217,
+            12986926952,
+            12987069304,
+            18181738669,
+            18181788935
+          ],
+          "paid_arms": [
+            {
+              "per_emitted_word": 0.3838375177,
+              "ratio_bounds": [
+                0.3838104179,
+                0.3838646185
+              ],
+              "receiver_rungs_gained": 23927531217,
+              "supply_rungs_lost": 23927531217
+            },
+            {
+              "per_emitted_word": 0.1161619988,
+              "ratio_bounds": [
+                0.116140141,
+                0.1161838576
+              ],
+              "receiver_rungs_gained": 7241266748,
+              "supply_rungs_lost": 7241266748
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "source_record_sha256": "68aafbcbabd071f3aca28a003aee2d2ff4d6c4451fd88117a5cd31bea736f4ce",
+  "starts_per_bank": 274877906944,
+  "store_record_sha256": "040b775af336aad0794d2f6ca3fd8f89c1370114c2fc279f999a4c7580f434c5",
+  "volume_record_sha256": "82a5d41bec49bea788a7e2d63fc3f1600c6534ad6235f46fdf615d6a59fcb12d",
+  "work_flags": [
+    [
+      "matched",
+      1,
+      1
+    ],
+    [
+      "matched",
+      -1,
+      1
+    ]
+  ]
+}

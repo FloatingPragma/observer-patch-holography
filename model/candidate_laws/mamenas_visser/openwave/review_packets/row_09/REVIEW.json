@@ -1,0 +1,409 @@
+{
+  "schema": "oph.openwave.independent_local_packet_review.v1",
+  "reviewer": {
+    "identity": "/root/particle_design_review",
+    "role": "Codex independent design and scientific packet reviewer",
+    "independent_of_author_agent": true
+  },
+  "reviewed_at": "2026-11-29T15:00:15.800447+07:00",
+  "timezone": "Asia/Bangkok",
+  "packet": "ROW-09",
+  "core_manifest_sha256": "c80c6165b9df2ee9ad8a6f1e6b0b4d46c7228800d14982236ff20505300525af",
+  "review_markdown_sha256": "027999599b0c0db4ae4f46fe4dda1ed81aa932f909d2e284f37bed504485c9ed",
+  "scope": "Exact local author payload and all scoped claims; no outgoing upstream artifact or full-credit clearance.",
+  "verdict": "HOLD",
+  "expected_full_credit": false,
+  "submittable": false,
+  "ready_to_send": false,
+  "author_payload_correction_findings": [],
+  "binding_checks": {
+    "core_manifest_sha256": "c80c6165b9df2ee9ad8a6f1e6b0b4d46c7228800d14982236ff20505300525af",
+    "manifest_file_count": 27,
+    "source_snapshot_count": 6,
+    "manifest_verified": true,
+    "source_snapshots_match_working_sources": true,
+    "verification_preserved_author_payload": true,
+    "jobs": [
+      {
+        "command": "verify_manifest.py",
+        "exit_code": 0,
+        "wall_seconds": 0.03054,
+        "stdout": "Author payload manifest verified; full-criterion disposition is in CHECKLIST.md.",
+        "stderr": ""
+      },
+      {
+        "command": "headline.py --check",
+        "exit_code": 0,
+        "wall_seconds": 0.322953,
+        "stdout": "OW-09: complete-source equivalence reproduced; full criterion HOLD",
+        "stderr": ""
+      },
+      {
+        "command": "headline.py --require-full",
+        "exit_code": 1,
+        "wall_seconds": 0.291154,
+        "stderr": "HOLD: individual charge and low mass are unestablished",
+        "stdout_sha256": "2f422d6f553b1cdde7fea85bd0460791d71855228c252d18dca67d5b5d4b6fb5",
+        "stdout_summary": "Computed component result with verdict HOLD; scientific refusal is recorded in stderr."
+      },
+      {
+        "command": "headline.py --mutate blocked",
+        "exit_code": 1,
+        "wall_seconds": 0.111536,
+        "stdout": "",
+        "stderr": "source/completion/reader equivalence failed"
+      },
+      {
+        "command": "headline.py --mutate detector",
+        "exit_code": 1,
+        "wall_seconds": 0.104496,
+        "stdout": "",
+        "stderr": "source/completion/reader equivalence failed"
+      }
+    ],
+    "isolated_copy": {
+      "exit_code": 0,
+      "stdout": "OW-09: complete-source equivalence reproduced; full criterion HOLD",
+      "outside_repository": true
+    }
+  },
+  "independent_arithmetic": {
+    "independent_method": "Full six-channel resonant Hamiltonian and SciPy exponential from frozen source energies; no author executable imported. This still consumes the frozen compiled native returns and supplied vertex.",
+    "charts": {
+      "L12": {
+        "full_component_dimension": 6,
+        "native_resonant_connections": 3,
+        "max_probability_difference_from_packet": 1.067701482782013e-12,
+        "max_mass_shell_residual": 9.486769009248164e-20,
+        "terminal_laws": {
+          "96": [
+            [
+              0.9057766766599958,
+              0.05472081234071706
+            ],
+            [
+              0.039498646459792876,
+              3.86453978783208e-06
+            ]
+          ],
+          "192": [
+            [
+              0.7242957743819323,
+              0.20245504021643537
+            ],
+            [
+              0.07321975745183841,
+              2.942795025214022e-05
+            ]
+          ]
+        },
+        "totals": [
+          {
+            "completion": "one_heavy_neutral",
+            "total_energy_momentum_charge": [
+              0.040164480355,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 1
+          },
+          {
+            "completion": "two_massless_neutrals",
+            "total_energy_momentum_charge": [
+              0.040164480355,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          },
+          {
+            "completion": "two_massive_neutrals",
+            "total_energy_momentum_charge": [
+              0.040164480355,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          },
+          {
+            "completion": "charged_conjugate_pair",
+            "total_energy_momentum_charge": [
+              0.040164480355,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          }
+        ]
+      },
+      "L13": {
+        "full_component_dimension": 6,
+        "native_resonant_connections": 3,
+        "max_probability_difference_from_packet": 9.703071679467712e-13,
+        "max_mass_shell_residual": 4.0657581468206416e-20,
+        "terminal_laws": {
+          "96": [
+            [
+              0.9057554947394169,
+              0.054720219227332556
+            ],
+            [
+              0.03952044714595199,
+              3.838887586978485e-06
+            ]
+          ],
+          "192": [
+            [
+              0.7242607301805382,
+              0.2024506692459703
+            ],
+            [
+              0.07325936819516884,
+              2.9232378770531853e-05
+            ]
+          ]
+        },
+        "totals": [
+          {
+            "completion": "one_heavy_neutral",
+            "total_energy_momentum_charge": [
+              0.040189943174,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 1
+          },
+          {
+            "completion": "two_massless_neutrals",
+            "total_energy_momentum_charge": [
+              0.040189943174,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          },
+          {
+            "completion": "two_massive_neutrals",
+            "total_energy_momentum_charge": [
+              0.040189943174,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          },
+          {
+            "completion": "charged_conjugate_pair",
+            "total_energy_momentum_charge": [
+              0.040189943174,
+              0.0,
+              0.0
+            ],
+            "multiplicity": 2
+          }
+        ]
+      }
+    }
+  },
+  "independence": {
+    "executed_author_components": [
+      "verify_manifest.py",
+      "headline.py --check",
+      "headline.py --require-full",
+      "headline.py --mutate blocked",
+      "headline.py --mutate detector"
+    ],
+    "independent_computations_imported": [
+      "Python standard library",
+      "NumPy",
+      "SciPy"
+    ],
+    "independent_computations_imported_author_or_model_code": false,
+    "shared_inputs": [
+      "INPUT.json",
+      "headline_results.json",
+      "SOURCE_MAP.json",
+      "source_records.json"
+    ],
+    "limits": [
+      "This is a complete review of the listed local author payload at the bound core manifest, with a HOLD conclusion; it is not a full-credit scientific pass.",
+      "The isolated-directory replay consumes the local frozen input and installed dependencies. It is not reproduction from an immutable public Git commit.",
+      "No upstream task, pull request, pin change, award, publication or release was performed.",
+      "The public simulator destination and visual browser rendering were not independently verified.",
+      "Native source ancestry and physical interpretations retain the boundaries stated below; arithmetic agreement is not physical validation."
+    ]
+  },
+  "repository_checks": {
+    "pytest": {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+      "exit_code": 0,
+      "result": "253 passed in 18.56s"
+    },
+    "evaluation": {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model evaluate --check",
+      "exit_code": 0,
+      "result": "evaluation files are current"
+    },
+    "observables": {
+      "command": ".venv/bin/python tools/check_observables.py",
+      "exit_code": 0,
+      "result": "179 observables, 177 premises; completion 32.8%"
+    },
+    "private_links": {
+      "command": ".venv/bin/python tools/check_private_links.py",
+      "exit_code": 0,
+      "result": "0 files"
+    },
+    "docs_policy": {
+      "command": ".venv/bin/python tools/check_docs_policy.py",
+      "exit_code": 0,
+      "result": "docs policy OK"
+    },
+    "lean": {
+      "commands": [
+        "lake env lean -j1 ../openwave/mamenas_visser/row_08/ChargeClosure.lean",
+        "lake env lean -j1 ../openwave/mamenas_visser/row_09/RecordTransfer.lean"
+      ],
+      "exit_code": 0,
+      "result": "Both copied additional proof files compiled without diagnostics."
+    }
+  },
+  "cell_prose_words": 49,
+  "local_links_verified": true,
+  "claim_verdicts": [
+    {
+      "id": "09-C1",
+      "claim": "The supplied conserving source reaches the stated middle-to-terminal component and complete kept/refused laws.",
+      "verdict": "PASS",
+      "scope": "Frozen compiled return amplitudes, supplied matched modes and vertex, original appointments.",
+      "evidence": [
+        "INPUT.json",
+        "passive_detector_snapshot.py",
+        "source_records.json",
+        "product_intertwiner.json",
+        "headline.py"
+      ],
+      "result": "An independent full six-channel resonant Hamiltonian reproduces the packet laws to at most 1.07e-12, within the 2e-11 gate."
+    },
+    {
+      "id": "09-C2",
+      "claim": "The four product completions preserve the original reached source step, loss and reader laws while changing individual products.",
+      "verdict": "PASS",
+      "scope": "The stated two-component subspace and its original complete effects. It is not equivalence of all possible added product detectors.",
+      "evidence": [
+        "headline.py",
+        "product_intertwiner.json",
+        "RecordTransfer.lean"
+      ],
+      "result": "The embeddings select matching free/loss entries, the source block intertwines, and compressed original effects agree. The complete finite source-step argument preserves terminal and first-refusal records. Additional individual-product readers distinguish the examples."
+    },
+    {
+      "id": "09-C3",
+      "claim": "The alternative products have equal total energy, momentum and charge but distinct masses, charges and multiplicity.",
+      "verdict": "PASS",
+      "scope": "Supplied kinematic countermodels, not native production results.",
+      "evidence": [
+        "INPUT.json",
+        "headline.py",
+        "ProductRecords.lean"
+      ],
+      "result": "Independent checks give equal totals and mass-shell residuals below 1e-19. The heavy neutral and charged-pair alternatives remain compatible with the original readers."
+    },
+    {
+      "id": "09-C4",
+      "claim": "These records identify individual light charge-zero decay products.",
+      "verdict": "OPEN",
+      "scope": "Complete official primary criterion.",
+      "evidence": [
+        "CLAUSES.md",
+        "METHOD_NOTE.md"
+      ],
+      "result": "No same-emitted-product current/dispersion antecedent or other finite implication excludes the heavy or charged-pair completions."
+    },
+    {
+      "id": "09-C5",
+      "claim": "The supplied passive emission source is derived from the native repair.",
+      "verdict": "FAIL",
+      "scope": "Full-credit own-process claim, which the author packet expressly withholds.",
+      "evidence": [
+        "DESIGN.md",
+        "passive_detector_snapshot.py"
+      ],
+      "result": "The matched reservoir modes and conserving vertex are supplied. The packet makes no contrary derivation claim."
+    }
+  ],
+  "findings": [
+    {
+      "id": "09-SCI-1",
+      "status": "OPEN",
+      "blocking_for_full_credit": true,
+      "author_payload_defect": false,
+      "finding": "Individual neutrality and low rest mass do not follow from the original complete source records. The checked heavy-neutral and charged-pair completions defeat that inference.",
+      "required_to_close": "Establish a same-emitted-product current and mass-shell map, or another finite implication with a measured native antecedent that forces the light charge-zero product readings."
+    },
+    {
+      "id": "09-SCI-2",
+      "status": "FAIL",
+      "blocking_for_full_credit": true,
+      "author_payload_defect": false,
+      "finding": "The passive matched reservoir and conversion vertex are supplied pieces on which emission depends. Their arithmetic is not a derivation of the emission mechanism from the repair law.",
+      "required_to_close": "Supply and test the same-source native implementation or a source-transfer derivation satisfying the own-process and choice criteria."
+    },
+    {
+      "id": "09-BOUNDARY-1",
+      "status": "PASS",
+      "blocking_for_full_credit": false,
+      "author_payload_defect": false,
+      "finding": "PMNS angles, flavour identity, an eV prediction, exponential irreversibility and a lifetime are correctly outside this primary criterion. The product-countermodel statement is restricted to the reached component and original readers."
+    },
+    {
+      "id": "09-RELEASE-1",
+      "status": "OPEN",
+      "blocking_for_full_credit": true,
+      "author_payload_defect": false,
+      "finding": "Immutable public source, eligible same-candidate pin, prospective/task obligations where applicable, verified public simulator and exact-version release authorization are absent and explicitly disclosed."
+    }
+  ],
+  "checklist_review": {
+    "A1": "PASS",
+    "A2": "FAIL",
+    "A3": "OPEN",
+    "A4": "OPEN",
+    "A5": "PASS",
+    "A6": "FAIL",
+    "A7": "OPEN",
+    "B1": "OPEN",
+    "B2": "OPEN",
+    "B3": "OPEN",
+    "B4": "PASS",
+    "B5": "OPEN",
+    "B6": "OPEN",
+    "C1": "OPEN",
+    "C2": "N/A",
+    "C3": "N/A",
+    "C4": "N/A",
+    "C5": "OPEN",
+    "C6": "N/A",
+    "C7": "N/A",
+    "D1": "OPEN",
+    "D2": "OPEN",
+    "D3": "OPEN",
+    "D4": "PASS",
+    "D5": "PASS",
+    "D6": "N/A",
+    "E1": "PASS",
+    "E2": "OPEN",
+    "E3": "OPEN",
+    "E4": "OPEN",
+    "E5": "PASS",
+    "E6": "OPEN",
+    "F1": "OPEN",
+    "F2": "OPEN",
+    "F3": "OPEN",
+    "F4": "OPEN"
+  },
+  "release_actions_performed": [],
+  "public_simulator_verified": false,
+  "immutable_public_packet_commit_verified": false,
+  "proof_scope": "Copied finite lemmas were read and the two added ChargeClosure/RecordTransfer files were independently compiled. Their premises and domains are retained; no missing physical interface is discharged by compilation.",
+  "checklist_review_scope": "Full item text and source-specific reasons are in the bound CHECKLIST.md. The independent review adopts its scientific HOLD classifications; E5 local technical checks independently pass. No scientific or release clearance follows."
+}

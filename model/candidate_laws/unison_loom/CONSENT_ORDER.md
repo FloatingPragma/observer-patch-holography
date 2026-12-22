@@ -16,7 +16,7 @@ a decision leaves a large [clock discrepancy](MOVING_HAND.md).
 Use the same four [320-home histories](manifest.json).
 Receivers 0 and 319 can compare every load word, active
 flag and sign after settlement. The [repair](law.py) calls
-the [consent operation](../chime/sphere.py#L126). Each
+the [consent operation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py#L126). Each
 home reports whether it has zero load or double load.
 Relay the bitwise union of the local and three neighbouring
 reports. After h rounds, induction gives exactly the union

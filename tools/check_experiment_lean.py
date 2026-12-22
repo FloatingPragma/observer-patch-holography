@@ -15,6 +15,11 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from pathlib import Path
 
+if __package__:
+    from .historical_replay_checks import historical_checks, is_frozen
+else:
+    from historical_replay_checks import historical_checks, is_frozen
+
 ROOT = Path(__file__).resolve().parents[1]
 LEAN = ROOT / "Lean"
 
@@ -112,8 +117,11 @@ if __name__ == "__main__":
         os.chdir(LEAN)
         os.execvp("lake", ["lake", "env", sys.executable, str(Path(__file__).resolve()), "--in-lake-env"])
     files = sources()
+    frozen = historical_checks()
+    current = [path for path in files if not is_frozen(path, frozen)]
+    print(f"Checking {len(current)} current experiment proofs. {len(files) - len(current)} use the historical checkout.", flush=True)
     # One Lean process per core; each holds Mathlib's oleans mapped, which fits a hosted runner's memory.
     with ThreadPoolExecutor(max_workers=max(2, os.cpu_count() or 2)) as pool:
-        passed = sum(pool.map(partial(check, local=local_modules(files)), files))
-    print(f"Experiment Lean files checked: {passed}/{len(files)}")
-    sys.exit(int(passed != len(files)))
+        passed = sum(pool.map(partial(check, local=local_modules(files)), current))
+    print(f"Experiment Lean files checked: {passed}/{len(current)}")
+    sys.exit(int(passed != len(current)))

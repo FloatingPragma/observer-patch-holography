@@ -1,0 +1,2563 @@
+{
+  "schema": "mv.row04.two-product-readings.1",
+  "kind": "Finite-model outcome probabilities evaluated to 12 decimals; no detector draws",
+  "nominated_source": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "sha256": {
+    "candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "independent_release/channel.py": "eea66eb704e869b1002ead3ded9256a1695f1ca40d0f44f92e5633e0ec7a6a60",
+    "independent_release/ReleaseBound.lean": "1848f408451deae6a0205f8ee21cc7e62202c6721f0be7affa5f68d63d701d8c",
+    "independent_release/records.json": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+    "independent_release/flight.py": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+    "two_readings/DESIGN.md": "e9bee065669bb8118c38f3e79978439b546b9c5b3975f5ec162191b7337feb11"
+  },
+  "ordered_native_settings": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        0
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        0
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        5
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        5
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        0
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        0
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        7
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        7
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        0
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        0
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        10
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        10
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        0
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        0
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        11
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        0,
+        11
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        0
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        0
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        5
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        5
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        1
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        1
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        7
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        7
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        1
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        1
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        8
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        8
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        1
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        1
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        9
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        1,
+        9
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        1
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        1
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        2
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        2
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        4
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        4
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        2
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        2
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        6
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        6
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        2
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        2
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        10
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        10
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        2
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        2
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        11
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        2,
+        11
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        2
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        2
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        3
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        3
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        6
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        6
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        3
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        3
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        8
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        8
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        3
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        3
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        9
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        3,
+        9
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        3
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        3
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        4
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        4
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        9
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        9
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        4
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        4
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        11
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        4,
+        11
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        4
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        4
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        9
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        9
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        5
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        5
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        11
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        5,
+        11
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        5
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        5
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        7
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        7
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        6
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        6
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        8
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        8
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        6
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        6
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        10
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        6,
+        10
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        6
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        6
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        8
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        8
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        7
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        7
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        10
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        7,
+        10
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        7
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        7
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        9
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        8,
+        9
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        8
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        9,
+        8
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        11
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        10,
+        11
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        10
+      ],
+      "active": false,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    },
+    {
+      "edge": [
+        11,
+        10
+      ],
+      "active": true,
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 1.0
+    }
+  ],
+  "control_setting": {
+    "edge": [
+      0,
+      1
+    ],
+    "active": true
+  },
+  "controls": {
+    "address_swap": {
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "uniform_pair_return": 0.333333333333,
+      "both_flat_click": 1.0
+    },
+    "one_joint_label_phase": {
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "uniform_pair_return": 1.0,
+      "both_flat_click": 0.604938271605
+    },
+    "left_sector_transfer": {
+      "both_labels_return_given_launch_lexicographic": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uniform_pair_return": 0.0,
+      "both_flat_click": 0.0
+    },
+    "quarter_exchange": {
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        0.75,
+        0.75,
+        0.75,
+        1.0,
+        0.75,
+        0.75,
+        0.75,
+        1.0
+      ],
+      "uniform_pair_return": 0.833333333333,
+      "both_flat_click": 1.0
+    },
+    "coherent_half_exchange": {
+      "both_labels_return_given_launch_lexicographic": [
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "uniform_pair_return": 0.666666666667,
+      "both_flat_click": 1.0
+    },
+    "sector_erasure": {
+      "both_labels_return_given_launch_lexicographic": [
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111,
+        0.111111111111
+      ],
+      "uniform_pair_return": 0.111111111111,
+      "both_flat_click": 0.111111111111
+    }
+  },
+  "finite_count_forecast": {
+    "kind": "Design calculation conditional on zero failures; no trials acquired",
+    "familywise_confidence": 0.99,
+    "settings": 120,
+    "banks_per_setting": 2,
+    "hypothetical_iid_trials_per_bank": 8589934592,
+    "upper_miss_in_each_bank": 1.1741427126583868e-09,
+    "one_contact_half_diamond_upper": 0.0005139864885030019,
+    "two_copy_drift_through_150": 0.15419594655090055,
+    "ideal_launch_home_lower": 0.8458040534490995,
+    "ideal_launch_host_upper": 0.8208626132175671
+  },
+  "archived_launch_count_forecast": {
+    "kind": "Archived simulated launches; all new contact banks hypothetical, conditional on zero misses",
+    "lots": 120,
+    "contact_banks": 480,
+    "bookings": 150,
+    "familywise_risk": {
+      "launch_and_terminal_scans": 0.005,
+      "source_sector": 0.001,
+      "contact_returns": 0.004
+    },
+    "launch_home_lower_including_sector_allowance": 0.9887248024984426,
+    "launch_host_upper_including_sector_allowance": 0.6837300314859324,
+    "at_two_to_33": {
+      "trials_per_bank": 8589934592,
+      "one_sided_miss_upper": 1.361505944957329e-09,
+      "worst_home_lower": 0.8226811474336893,
+      "worst_host_upper": 0.8497736865506857
+    },
+    "smallest_equal_size_for_this_bound": {
+      "trials_per_bank": 10581617748,
+      "one_sided_miss_upper": 1.105241872634421e-09,
+      "worst_home_lower": 0.8391215006562578,
+      "worst_host_upper": 0.8333333333281172
+    },
+    "one_trial_below": {
+      "trials_per_bank": 10581617747,
+      "one_sided_miss_upper": 1.1052418727388703e-09,
+      "worst_home_lower": 0.8391215006491888,
+      "worst_host_upper": 0.8333333333351862
+    },
+    "first_sufficient_power_of_two": {
+      "trials_per_bank": 17179869184,
+      "one_sided_miss_upper": 6.807529727103769e-10,
+      "worst_home_lower": 0.8713142080111718,
+      "worst_host_upper": 0.8011406259732032
+    }
+  }
+}

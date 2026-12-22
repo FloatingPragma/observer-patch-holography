@@ -1,0 +1,2124 @@
+{
+  "scope": "Ordinary parity and one-head preparation variations on the same eighty-cell source; the collar is withheld from every coefficient calibration.",
+  "uniform_variation": {
+    "action": "H_s=s*B+S, with separately stated parked term held fixed or included explicitly.",
+    "stretch_scale": "3/4",
+    "compression_scale": "4/3",
+    "exact_mean_work_difference_normalization": "7/12",
+    "readout": "Fresh-copy local contact energy means are summed at the fixed quarter-time appointment. The two-sided mean energy difference gives B exactly; no joint two-projective-measurement work distribution is asserted."
+  },
+  "cases": {
+    "fixed_readable_score": {
+      "uniform_action": {
+        "native_column_order": [
+          "all_exchange",
+          "site_reference",
+          "parked_parity_energy"
+        ],
+        "calibration_controls": [
+          "parity_energy",
+          "parity1_one_head_axis4",
+          "parity1_one_head_axis12"
+        ],
+        "complete_entropy_semantic_halfwidths": {
+          "parity_energy": 0,
+          "parity0_one_head_axis1": 0,
+          "parity0_one_head_axis2": 0,
+          "parity0_one_head_axis3": 0,
+          "parity0_one_head_axis4": 0,
+          "parity0_one_head_axis8": 0,
+          "parity0_one_head_axis12": 0,
+          "parity1_one_head_axis1": 0,
+          "parity1_one_head_axis2": 0,
+          "parity1_one_head_axis3": 0,
+          "parity1_one_head_axis4": 0,
+          "parity1_one_head_axis8": 0,
+          "parity1_one_head_axis12": 0
+        },
+        "selected_control_column_intervals": [
+          [
+            [
+              0.0008961713720956348,
+              0.000896171372095635
+            ],
+            [
+              0.00027383094587135625,
+              0.00027383094587135636
+            ],
+            [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          ],
+          [
+            [
+              0.08459722817623017,
+              0.0845972281762302
+            ],
+            [
+              -0.06477304369994707,
+              -0.06477304369994705
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              -0.11030377261416643,
+              -0.1103037726141664
+            ],
+            [
+              0.008090571189589668,
+              0.008090571189589672
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "selected_control_response_intervals": [
+          [
+            1.3724238615552973,
+            1.3725884401750015
+          ],
+          [
+            -0.01749218903434315,
+            -0.01732756572515324
+          ],
+          [
+            0.03507819819127131,
+            0.035242821500461236
+          ]
+        ],
+        "held_native_column_intervals": [
+          [
+            -6.475081915445791e-06,
+            -6.4747782829236005e-06
+          ],
+          [
+            1.5414057854977632e-06,
+            1.541471596502915e-06
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "response_formula": "Sum of coefficient_j times native_column_j. Each coefficient box encloses every combination compatible with the selected ordinary control intervals.",
+        "coefficient_intervals": [
+          [
+            -0.3316571164240947,
+            -0.32980037557095
+          ],
+          [
+            -0.1656508080568349,
+            -0.1606842599322988
+          ],
+          [
+            1.3727634195307787,
+            1.3729310221080424
+          ]
+        ],
+        "coefficient_certificate": {
+          "neumann_norm_upper": 1.0911858504416003e-12,
+          "coefficient_repair_halfwidth": 2.4981229049555436e-12
+        },
+        "unused_ordinary_residuals": {
+          "parity0_one_head_axis1": [
+            -0.006784101555866207,
+            -0.0066195651077077715
+          ],
+          "parity0_one_head_axis2": [
+            -0.002697303387979034,
+            -0.002532768013358086
+          ],
+          "parity0_one_head_axis3": [
+            -0.014134917484141935,
+            -0.01396970066570992
+          ],
+          "parity0_one_head_axis4": [
+            0.014406318595085774,
+            0.0150214993295952
+          ],
+          "parity0_one_head_axis8": [
+            -0.006402448255718064,
+            -0.006046600858728763
+          ],
+          "parity0_one_head_axis12": [
+            -0.01685697319173797,
+            -0.016501041624302017
+          ],
+          "parity1_one_head_axis1": [
+            -0.006831930075902499,
+            -0.006667304272711264
+          ],
+          "parity1_one_head_axis2": [
+            -0.0023734723869454416,
+            -0.0022088476342779777
+          ],
+          "parity1_one_head_axis3": [
+            -0.02531574240936748,
+            -0.025150445760570295
+          ],
+          "parity1_one_head_axis8": [
+            -0.01103191475080979,
+            -0.010679617220339397
+          ]
+        },
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis2",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis4",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis2",
+          "parity1_one_head_axis3",
+          "parity1_one_head_axis8"
+        ],
+        "held_collar_prediction": [
+          1.8800372938894666e-06,
+          1.899828348788483e-06
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.035319945565497016,
+          -0.033886357363003446
+        ],
+        "acquisition": {
+          "parity_energy": {
+            "estimate": 1.3725061508651493,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.902985132720147e-06,
+            "interval": [
+              1.3724238615552975,
+              1.3725884401750013
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153415635997017412864,
+                "score_minus": 141732269182335412992,
+                "seed": 3123988006
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416901910502641152,
+                "score_minus": 141731003268850184704,
+                "seed": 2581202591
+              }
+            ]
+          },
+          "parity0_one_head_axis1": {
+            "estimate": -0.006701825832067243,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.006784092796430207,
+              -0.006619558867704279
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272024012588032,
+                "score_minus": 141731633155340237824,
+                "seed": 3536503089
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265842669290496,
+                "score_minus": 141731639336683535360,
+                "seed": 2721647944
+              }
+            ]
+          },
+          "parity0_one_head_axis2": {
+            "estimate": -0.0026148567755512886,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0026971237399142515,
+              -0.0025325898111883257
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270155128204544,
+                "score_minus": 141731635024224621312,
+                "seed": 391801763
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267743348527360,
+                "score_minus": 141731637436004298496,
+                "seed": 3864173335
+              }
+            ]
+          },
+          "parity0_one_head_axis3": {
+            "estimate": -0.01412800074263032,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.014210267706993284,
+              -0.014045733778267356
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416275455378482176,
+                "score_minus": 141731629723974343680,
+                "seed": 3378066649
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416262424597806080,
+                "score_minus": 141731642754755019776,
+                "seed": 4206029291
+              }
+            ]
+          },
+          "parity0_one_head_axis4": {
+            "estimate": -0.0034290438577500026,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0035113108221129655,
+              -0.00334677689338704
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270524090524928,
+                "score_minus": 141731634655262300928,
+                "seed": 2226415258
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267361355778560,
+                "score_minus": 141731637817997047296,
+                "seed": 2007141474
+              }
+            ]
+          },
+          "parity0_one_head_axis8": {
+            "estimate": 0.005210769984387298,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.005128503020024334,
+              0.005293036948750262
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416266539558529024,
+                "score_minus": 141731638639794296832,
+                "seed": 368735047
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416271345645548544,
+                "score_minus": 141731633833707277312,
+                "seed": 3100214938
+              }
+            ]
+          },
+          "parity0_one_head_axis12": {
+            "estimate": 0.012868429877244125,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.012786162912881162,
+              0.012950696841607089
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416263016867183360,
+                "score_minus": 141731642162485642496,
+                "seed": 471145217
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416274885898784256,
+                "score_minus": 141731630293454041600,
+                "seed": 691417605
+              }
+            ]
+          },
+          "parity1_one_head_axis1": {
+            "estimate": -0.006749610612644119,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.006831922267239067,
+              -0.006667298958049172
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272055449437952,
+                "score_minus": 141731633123903387904,
+                "seed": 2483932113
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265830032486656,
+                "score_minus": 141731639349320339200,
+                "seed": 3240629289
+              }
+            ]
+          },
+          "parity1_one_head_axis2": {
+            "estimate": -0.002290981022667893,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.00237329267726284,
+              -0.0022086693680729457
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270004634087680,
+                "score_minus": 141731635174718738176,
+                "seed": 3536062221
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267891577067776,
+                "score_minus": 141731637287775758080,
+                "seed": 2070422110
+              }
+            ]
+          },
+          "parity1_one_head_axis3": {
+            "estimate": -0.02530787853061156,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.025390190185206513,
+              -0.025225566876016608
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416280623733571840,
+                "score_minus": 141731624555619254016,
+                "seed": 3131153197
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416257281335649792,
+                "score_minus": 141731647898017176064,
+                "seed": 1469586992
+              }
+            ]
+          },
+          "parity1_one_head_axis4": {
+            "estimate": -0.017409877379748195,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.017492189034343148,
+              -0.017327565725153243
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416276970360144128,
+                "score_minus": 141731628208992681728,
+                "seed": 284797762
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416260912582525696,
+                "score_minus": 141731644266770300160,
+                "seed": 3112008637
+              }
+            ]
+          },
+          "parity1_one_head_axis8": {
+            "estimate": 0.000395069754688393,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.00031275810009344634,
+              0.00047738140928333967
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416268766261933056,
+                "score_minus": 141731636413090892800,
+                "seed": 1420287013
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416269130649478912,
+                "score_minus": 141731636048703346944,
+                "seed": 920537708
+              }
+            ]
+          },
+          "parity1_one_head_axis12": {
+            "estimate": 0.03516050984586627,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.035078198191271316,
+              0.03524282150046123
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416252728224155648,
+                "score_minus": 141731652451128670208,
+                "seed": 4130866556
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416285158070483712,
+                "score_minus": 141731620021282342144,
+                "seed": 1782684268
+              }
+            ]
+          }
+        }
+      },
+      "with_registered_volume": {
+        "native_column_order": [
+          "all_exchange",
+          "site_reference",
+          "parked_parity_energy",
+          "registered_volume"
+        ],
+        "calibration_controls": [
+          "parity_energy",
+          "parity1_one_head_axis3",
+          "parity1_one_head_axis4",
+          "parity1_one_head_axis12"
+        ],
+        "complete_entropy_semantic_halfwidths": {
+          "parity_energy": 0,
+          "parity0_one_head_axis1": 0,
+          "parity0_one_head_axis2": 0,
+          "parity0_one_head_axis3": 0,
+          "parity0_one_head_axis4": 0,
+          "parity0_one_head_axis8": 0,
+          "parity0_one_head_axis12": 0,
+          "parity1_one_head_axis1": 0,
+          "parity1_one_head_axis2": 0,
+          "parity1_one_head_axis3": 0,
+          "parity1_one_head_axis4": 0,
+          "parity1_one_head_axis8": 0,
+          "parity1_one_head_axis12": 0
+        },
+        "selected_control_column_intervals": [
+          [
+            [
+              0.0008961713720956348,
+              0.000896171372095635
+            ],
+            [
+              0.00027383094587135625,
+              0.00027383094587135636
+            ],
+            [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            [
+              -0.08597760872193408,
+              -0.08597760174974474
+            ]
+          ],
+          [
+            [
+              0.00024737983823103617,
+              0.0002473798382310363
+            ],
+            [
+              -4.309177119011842e-05,
+              -4.309177119011841e-05
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.006954689899087711,
+              0.00695469160905796
+            ]
+          ],
+          [
+            [
+              0.08459722817623017,
+              0.0845972281762302
+            ],
+            [
+              -0.06477304369994707,
+              -0.06477304369994705
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.007224819640242344,
+              0.007224820492373806
+            ]
+          ],
+          [
+            [
+              -0.11030377261416643,
+              -0.1103037726141664
+            ],
+            [
+              0.008090571189589668,
+              0.008090571189589672
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.011143060645871858,
+              -0.011143055826251403
+            ]
+          ]
+        ],
+        "selected_control_response_intervals": [
+          [
+            1.3724238615552973,
+            1.3725884401750015
+          ],
+          [
+            -0.025390190185206517,
+            -0.025225566876016604
+          ],
+          [
+            -0.01749218903434315,
+            -0.01732756572515324
+          ],
+          [
+            0.03507819819127131,
+            0.035242821500461236
+          ]
+        ],
+        "held_native_column_intervals": [
+          [
+            -6.475081915445791e-06,
+            -6.4747782829236005e-06
+          ],
+          [
+            1.5414057854977632e-06,
+            1.541471596502915e-06
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.007574678779658742,
+            -0.007574308019499388
+          ]
+        ],
+        "response_formula": "Sum of coefficient_j times native_column_j. Each coefficient box encloses every combination compatible with the selected ordinary control intervals.",
+        "coefficient_intervals": [
+          [
+            0.040965700136483076,
+            0.045265982352370226
+          ],
+          [
+            -0.08377682137371345,
+            -0.07827266025844168
+          ],
+          [
+            1.0583370401922139,
+            1.0605532633171482
+          ],
+          [
+            -3.652906406613993,
+            -3.629095601945938
+          ]
+        ],
+        "coefficient_certificate": {
+          "neumann_norm_upper": 1.2406381121307928e-07,
+          "coefficient_repair_halfwidth": 4.5319449080908664e-07
+        },
+        "unused_ordinary_residuals": {
+          "parity0_one_head_axis1": [
+            0.003269864077350378,
+            0.0035003670311189393
+          ],
+          "parity0_one_head_axis2": [
+            0.0005903985312120713,
+            0.000776505175062198
+          ],
+          "parity0_one_head_axis3": [
+            -0.004226045367957853,
+            -0.003994583858213323
+          ],
+          "parity0_one_head_axis4": [
+            -0.002117095206003978,
+            -0.0011977927450968337
+          ],
+          "parity0_one_head_axis8": [
+            0.0052964104159492565,
+            0.005796423242667958
+          ],
+          "parity0_one_head_axis12": [
+            0.006922538276451236,
+            0.007569203398391544
+          ],
+          "parity1_one_head_axis1": [
+            0.0036307473402899036,
+            0.0038640212729391527
+          ],
+          "parity1_one_head_axis2": [
+            0.0005282077581729149,
+            0.0007118710344730405
+          ],
+          "parity1_one_head_axis8": [
+            0.010972069338465429,
+            0.01149150534919269
+          ]
+        },
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis2",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis4",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis2",
+          "parity1_one_head_axis8"
+        ],
+        "held_collar_prediction": [
+          0.027487465679814766,
+          0.02766920674950152
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.007834359922976132,
+          -0.006219050441850721
+        ],
+        "acquisition": {
+          "parity_energy": {
+            "estimate": 1.3725061508651493,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.902985132720147e-06,
+            "interval": [
+              1.3724238615552975,
+              1.3725884401750013
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153415635997017412864,
+                "score_minus": 141732269182335412992,
+                "seed": 3123988006
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416901910502641152,
+                "score_minus": 141731003268850184704,
+                "seed": 2581202591
+              }
+            ]
+          },
+          "parity0_one_head_axis1": {
+            "estimate": -0.006701825832067243,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.006784092796430207,
+              -0.006619558867704279
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272024012588032,
+                "score_minus": 141731633155340237824,
+                "seed": 3536503089
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265842669290496,
+                "score_minus": 141731639336683535360,
+                "seed": 2721647944
+              }
+            ]
+          },
+          "parity0_one_head_axis2": {
+            "estimate": -0.0026148567755512886,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0026971237399142515,
+              -0.0025325898111883257
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270155128204544,
+                "score_minus": 141731635024224621312,
+                "seed": 391801763
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267743348527360,
+                "score_minus": 141731637436004298496,
+                "seed": 3864173335
+              }
+            ]
+          },
+          "parity0_one_head_axis3": {
+            "estimate": -0.01412800074263032,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.014210267706993284,
+              -0.014045733778267356
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416275455378482176,
+                "score_minus": 141731629723974343680,
+                "seed": 3378066649
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416262424597806080,
+                "score_minus": 141731642754755019776,
+                "seed": 4206029291
+              }
+            ]
+          },
+          "parity0_one_head_axis4": {
+            "estimate": -0.0034290438577500026,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0035113108221129655,
+              -0.00334677689338704
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270524090524928,
+                "score_minus": 141731634655262300928,
+                "seed": 2226415258
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267361355778560,
+                "score_minus": 141731637817997047296,
+                "seed": 2007141474
+              }
+            ]
+          },
+          "parity0_one_head_axis8": {
+            "estimate": 0.005210769984387298,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.005128503020024334,
+              0.005293036948750262
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416266539558529024,
+                "score_minus": 141731638639794296832,
+                "seed": 368735047
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416271345645548544,
+                "score_minus": 141731633833707277312,
+                "seed": 3100214938
+              }
+            ]
+          },
+          "parity0_one_head_axis12": {
+            "estimate": 0.012868429877244125,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.012786162912881162,
+              0.012950696841607089
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416263016867183360,
+                "score_minus": 141731642162485642496,
+                "seed": 471145217
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416274885898784256,
+                "score_minus": 141731630293454041600,
+                "seed": 691417605
+              }
+            ]
+          },
+          "parity1_one_head_axis1": {
+            "estimate": -0.006749610612644119,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.006831922267239067,
+              -0.006667298958049172
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272055449437952,
+                "score_minus": 141731633123903387904,
+                "seed": 2483932113
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265830032486656,
+                "score_minus": 141731639349320339200,
+                "seed": 3240629289
+              }
+            ]
+          },
+          "parity1_one_head_axis2": {
+            "estimate": -0.002290981022667893,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.00237329267726284,
+              -0.0022086693680729457
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270004634087680,
+                "score_minus": 141731635174718738176,
+                "seed": 3536062221
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267891577067776,
+                "score_minus": 141731637287775758080,
+                "seed": 2070422110
+              }
+            ]
+          },
+          "parity1_one_head_axis3": {
+            "estimate": -0.02530787853061156,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.025390190185206513,
+              -0.025225566876016608
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416280623733571840,
+                "score_minus": 141731624555619254016,
+                "seed": 3131153197
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416257281335649792,
+                "score_minus": 141731647898017176064,
+                "seed": 1469586992
+              }
+            ]
+          },
+          "parity1_one_head_axis4": {
+            "estimate": -0.017409877379748195,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.017492189034343148,
+              -0.017327565725153243
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416276970360144128,
+                "score_minus": 141731628208992681728,
+                "seed": 284797762
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416260912582525696,
+                "score_minus": 141731644266770300160,
+                "seed": 3112008637
+              }
+            ]
+          },
+          "parity1_one_head_axis8": {
+            "estimate": 0.000395069754688393,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.00031275810009344634,
+              0.00047738140928333967
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416268766261933056,
+                "score_minus": 141731636413090892800,
+                "seed": 1420287013
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416269130649478912,
+                "score_minus": 141731636048703346944,
+                "seed": 920537708
+              }
+            ]
+          },
+          "parity1_one_head_axis12": {
+            "estimate": 0.03516050984586627,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.035078198191271316,
+              0.03524282150046123
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416252728224155648,
+                "score_minus": 141731652451128670208,
+                "seed": 4130866556
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416285158070483712,
+                "score_minus": 141731620021282342144,
+                "seed": 1782684268
+              }
+            ]
+          }
+        }
+      }
+    },
+    "complete_entropy": {
+      "uniform_action": {
+        "native_column_order": [
+          "all_exchange",
+          "site_reference",
+          "parked_parity_energy"
+        ],
+        "calibration_controls": [
+          "parity_energy",
+          "parity1_one_head_axis4",
+          "parity1_one_head_axis12"
+        ],
+        "complete_entropy_semantic_halfwidths": {
+          "parity_energy": 0.0013641763708967865,
+          "parity0_one_head_axis1": 0.001332516854162581,
+          "parity0_one_head_axis2": 0.001332516854162581,
+          "parity0_one_head_axis3": 0.001332516854162581,
+          "parity0_one_head_axis4": 0.001332516854162581,
+          "parity0_one_head_axis8": 0.001332516854162581,
+          "parity0_one_head_axis12": 0.001332516854162581,
+          "parity1_one_head_axis1": 0.0013958358876309924,
+          "parity1_one_head_axis2": 0.0013958358876309924,
+          "parity1_one_head_axis3": 0.0013958358876309924,
+          "parity1_one_head_axis4": 0.0013958358876309924,
+          "parity1_one_head_axis8": 0.0013958358876309924,
+          "parity1_one_head_axis12": 0.0013958358876309924
+        },
+        "selected_control_column_intervals": [
+          [
+            [
+              0.0008961713720956348,
+              0.000896171372095635
+            ],
+            [
+              0.00027383094587135625,
+              0.00027383094587135636
+            ],
+            [
+              0.9999999999999999,
+              1.0000000000000002
+            ]
+          ],
+          [
+            [
+              0.08459722817623017,
+              0.0845972281762302
+            ],
+            [
+              -0.06477304369994707,
+              -0.06477304369994705
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              -0.11030377261416643,
+              -0.1103037726141664
+            ],
+            [
+              0.008090571189589668,
+              0.008090571189589672
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "selected_control_response_intervals": [
+          [
+            1.3710596851844004,
+            1.3739526165458982
+          ],
+          [
+            -0.018888024921974143,
+            -0.015931729837522245
+          ],
+          [
+            0.033682362303640315,
+            0.03663865738809222
+          ]
+        ],
+        "held_native_column_intervals": [
+          [
+            -6.475081915445791e-06,
+            -6.4747782829236005e-06
+          ],
+          [
+            1.5414057854977632e-06,
+            1.541471596502915e-06
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "response_formula": "Sum of coefficient_j times native_column_j. Each coefficient box encloses every combination compatible with the selected ordinary control intervals.",
+        "coefficient_intervals": [
+          [
+            -0.34740036397894747,
+            -0.3140571280160971
+          ],
+          [
+            -0.20776201416132672,
+            -0.11857305382780696
+          ],
+          [
+            1.3713736031607184,
+            1.3743208384781025
+          ]
+        ],
+        "coefficient_certificate": {
+          "neumann_norm_upper": 1.0911858504416003e-12,
+          "coefficient_repair_halfwidth": 2.4996394529132652e-12
+        },
+        "unused_ordinary_residuals": {
+          "parity0_one_head_axis1": [
+            -0.008116639755260203,
+            -0.005287026908313774
+          ],
+          "parity0_one_head_axis2": [
+            -0.0040298324848823,
+            -0.0012002389164548208
+          ],
+          "parity0_one_head_axis3": [
+            -0.015473224521784682,
+            -0.012631393628067172
+          ],
+          "parity0_one_head_axis4": [
+            0.009252781598256505,
+            0.02017503632642446
+          ],
+          "parity0_one_head_axis8": [
+            -0.00935710600138245,
+            -0.003091943113064374
+          ],
+          "parity0_one_head_axis12": [
+            -0.019812344614758413,
+            -0.013545670201281565
+          ],
+          "parity1_one_head_axis1": [
+            -0.008227787093134825,
+            -0.005271447255478938
+          ],
+          "parity1_one_head_axis2": [
+            -0.0037693204968196102,
+            -0.0008129995244038097
+          ],
+          "parity1_one_head_axis3": [
+            -0.02671728750548982,
+            -0.02374890066444796
+          ],
+          "parity1_one_head_axis8": [
+            -0.014019034468696838,
+            -0.007692497502452346
+          ]
+        },
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis2",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis4",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis2",
+          "parity1_one_head_axis3",
+          "parity1_one_head_axis8"
+        ],
+        "held_collar_prediction": [
+          1.7131900284140606e-06,
+          2.066677623045049e-06
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.03532011241276249,
+          -0.03388619051372919
+        ],
+        "acquisition": {
+          "parity_energy": {
+            "estimate": 1.3725061508651493,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.902985132720147e-06,
+            "interval": [
+              1.3724238615552975,
+              1.3725884401750013
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153415635997017412864,
+                "score_minus": 141732269182335412992,
+                "seed": 3123988006
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416901910502641152,
+                "score_minus": 141731003268850184704,
+                "seed": 2581202591
+              }
+            ]
+          },
+          "parity0_one_head_axis1": {
+            "estimate": -0.006701825832067243,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.006784092796430207,
+              -0.006619558867704279
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272024012588032,
+                "score_minus": 141731633155340237824,
+                "seed": 3536503089
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265842669290496,
+                "score_minus": 141731639336683535360,
+                "seed": 2721647944
+              }
+            ]
+          },
+          "parity0_one_head_axis2": {
+            "estimate": -0.0026148567755512886,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0026971237399142515,
+              -0.0025325898111883257
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270155128204544,
+                "score_minus": 141731635024224621312,
+                "seed": 391801763
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267743348527360,
+                "score_minus": 141731637436004298496,
+                "seed": 3864173335
+              }
+            ]
+          },
+          "parity0_one_head_axis3": {
+            "estimate": -0.01412800074263032,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.014210267706993284,
+              -0.014045733778267356
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416275455378482176,
+                "score_minus": 141731629723974343680,
+                "seed": 3378066649
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416262424597806080,
+                "score_minus": 141731642754755019776,
+                "seed": 4206029291
+              }
+            ]
+          },
+          "parity0_one_head_axis4": {
+            "estimate": -0.0034290438577500026,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0035113108221129655,
+              -0.00334677689338704
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270524090524928,
+                "score_minus": 141731634655262300928,
+                "seed": 2226415258
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267361355778560,
+                "score_minus": 141731637817997047296,
+                "seed": 2007141474
+              }
+            ]
+          },
+          "parity0_one_head_axis8": {
+            "estimate": 0.005210769984387298,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.005128503020024334,
+              0.005293036948750262
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416266539558529024,
+                "score_minus": 141731638639794296832,
+                "seed": 368735047
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416271345645548544,
+                "score_minus": 141731633833707277312,
+                "seed": 3100214938
+              }
+            ]
+          },
+          "parity0_one_head_axis12": {
+            "estimate": 0.012868429877244125,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.012786162912881162,
+              0.012950696841607089
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416263016867183360,
+                "score_minus": 141731642162485642496,
+                "seed": 471145217
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416274885898784256,
+                "score_minus": 141731630293454041600,
+                "seed": 691417605
+              }
+            ]
+          },
+          "parity1_one_head_axis1": {
+            "estimate": -0.006749610612644119,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.006831922267239067,
+              -0.006667298958049172
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272055449437952,
+                "score_minus": 141731633123903387904,
+                "seed": 2483932113
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265830032486656,
+                "score_minus": 141731639349320339200,
+                "seed": 3240629289
+              }
+            ]
+          },
+          "parity1_one_head_axis2": {
+            "estimate": -0.002290981022667893,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.00237329267726284,
+              -0.0022086693680729457
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270004634087680,
+                "score_minus": 141731635174718738176,
+                "seed": 3536062221
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267891577067776,
+                "score_minus": 141731637287775758080,
+                "seed": 2070422110
+              }
+            ]
+          },
+          "parity1_one_head_axis3": {
+            "estimate": -0.02530787853061156,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.025390190185206513,
+              -0.025225566876016608
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416280623733571840,
+                "score_minus": 141731624555619254016,
+                "seed": 3131153197
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416257281335649792,
+                "score_minus": 141731647898017176064,
+                "seed": 1469586992
+              }
+            ]
+          },
+          "parity1_one_head_axis4": {
+            "estimate": -0.017409877379748195,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.017492189034343148,
+              -0.017327565725153243
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416276970360144128,
+                "score_minus": 141731628208992681728,
+                "seed": 284797762
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416260912582525696,
+                "score_minus": 141731644266770300160,
+                "seed": 3112008637
+              }
+            ]
+          },
+          "parity1_one_head_axis8": {
+            "estimate": 0.000395069754688393,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.00031275810009344634,
+              0.00047738140928333967
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416268766261933056,
+                "score_minus": 141731636413090892800,
+                "seed": 1420287013
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416269130649478912,
+                "score_minus": 141731636048703346944,
+                "seed": 920537708
+              }
+            ]
+          },
+          "parity1_one_head_axis12": {
+            "estimate": 0.03516050984586627,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.035078198191271316,
+              0.03524282150046123
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416252728224155648,
+                "score_minus": 141731652451128670208,
+                "seed": 4130866556
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416285158070483712,
+                "score_minus": 141731620021282342144,
+                "seed": 1782684268
+              }
+            ]
+          }
+        }
+      },
+      "with_registered_volume": {
+        "native_column_order": [
+          "all_exchange",
+          "site_reference",
+          "parked_parity_energy",
+          "registered_volume"
+        ],
+        "calibration_controls": [
+          "parity_energy",
+          "parity1_one_head_axis3",
+          "parity1_one_head_axis4",
+          "parity1_one_head_axis12"
+        ],
+        "complete_entropy_semantic_halfwidths": {
+          "parity_energy": 0.0013641763708967865,
+          "parity0_one_head_axis1": 0.001332516854162581,
+          "parity0_one_head_axis2": 0.001332516854162581,
+          "parity0_one_head_axis3": 0.001332516854162581,
+          "parity0_one_head_axis4": 0.001332516854162581,
+          "parity0_one_head_axis8": 0.001332516854162581,
+          "parity0_one_head_axis12": 0.001332516854162581,
+          "parity1_one_head_axis1": 0.0013958358876309924,
+          "parity1_one_head_axis2": 0.0013958358876309924,
+          "parity1_one_head_axis3": 0.0013958358876309924,
+          "parity1_one_head_axis4": 0.0013958358876309924,
+          "parity1_one_head_axis8": 0.0013958358876309924,
+          "parity1_one_head_axis12": 0.0013958358876309924
+        },
+        "selected_control_column_intervals": [
+          [
+            [
+              0.0008961713720956348,
+              0.000896171372095635
+            ],
+            [
+              0.00027383094587135625,
+              0.00027383094587135636
+            ],
+            [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            [
+              -0.08597760872193408,
+              -0.08597760174974474
+            ]
+          ],
+          [
+            [
+              0.00024737983823103617,
+              0.0002473798382310363
+            ],
+            [
+              -4.309177119011842e-05,
+              -4.309177119011841e-05
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.006954689899087711,
+              0.00695469160905796
+            ]
+          ],
+          [
+            [
+              0.08459722817623017,
+              0.0845972281762302
+            ],
+            [
+              -0.06477304369994707,
+              -0.06477304369994705
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.007224819640242344,
+              0.007224820492373806
+            ]
+          ],
+          [
+            [
+              -0.11030377261416643,
+              -0.1103037726141664
+            ],
+            [
+              0.008090571189589668,
+              0.008090571189589672
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.011143060645871858,
+              -0.011143055826251403
+            ]
+          ]
+        ],
+        "selected_control_response_intervals": [
+          [
+            1.3710596851844004,
+            1.3739526165458982
+          ],
+          [
+            -0.026786026072837508,
+            -0.02382973098838561
+          ],
+          [
+            -0.018888024921974143,
+            -0.015931729837522245
+          ],
+          [
+            0.033682362303640315,
+            0.03663865738809222
+          ]
+        ],
+        "held_native_column_intervals": [
+          [
+            -6.475081915445791e-06,
+            -6.4747782829236005e-06
+          ],
+          [
+            1.5414057854977632e-06,
+            1.541471596502915e-06
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.007574678779658742,
+            -0.007574308019499388
+          ]
+        ],
+        "response_formula": "Sum of coefficient_j times native_column_j. Each coefficient box encloses every combination compatible with the selected ordinary control intervals.",
+        "coefficient_intervals": [
+          [
+            0.004511401979288759,
+            0.08172028050956456
+          ],
+          [
+            -0.1304387710499531,
+            -0.03161071058220202
+          ],
+          [
+            1.0395846944539107,
+            1.0793056090554514
+          ],
+          [
+            -3.8547898141675216,
+            -3.4272121943924088
+          ]
+        ],
+        "coefficient_certificate": {
+          "neumann_norm_upper": 1.2406381121307928e-07,
+          "coefficient_repair_halfwidth": 4.782409157708611e-07
+        },
+        "unused_ordinary_residuals": {
+          "parity0_one_head_axis1": [
+            0.0013780287418043314,
+            0.005392202429071169
+          ],
+          "parity0_one_head_axis2": [
+            -0.000925023214051821,
+            0.002291926936779839
+          ],
+          "parity0_one_head_axis3": [
+            -0.006125988675993475,
+            -0.0020946403739706253
+          ],
+          "parity0_one_head_axis4": [
+            -0.00984813807419008,
+            0.0065332502064368095
+          ],
+          "parity0_one_head_axis8": [
+            0.0011199008682778024,
+            0.009972932769094167
+          ],
+          "parity0_one_head_axis12": [
+            0.00150283443268247,
+            0.012988907022734175
+          ],
+          "parity1_one_head_axis1": [
+            0.0016528569398756975,
+            0.005841911737682566
+          ],
+          "parity1_one_head_axis2": [
+            -0.0010290589428044586,
+            0.0022691377506096834
+          ],
+          "parity1_one_head_axis8": [
+            0.006568314531386752,
+            0.015895260214842583
+          ]
+        },
+        "excluded_ordinary_controls": [
+          "parity0_one_head_axis1",
+          "parity0_one_head_axis3",
+          "parity0_one_head_axis8",
+          "parity0_one_head_axis12",
+          "parity1_one_head_axis1",
+          "parity1_one_head_axis8"
+        ],
+        "held_collar_prediction": [
+          0.025958030594341406,
+          0.029198716671159655
+        ],
+        "held_collar_target": [
+          0.033888257191352245,
+          0.0353218256027909
+        ],
+        "held_prediction_minus_target": [
+          -0.009363795008449494,
+          -0.0046895405201925885
+        ],
+        "acquisition": {
+          "parity_energy": {
+            "estimate": 1.3725061508651493,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.902985132720147e-06,
+            "interval": [
+              1.3724238615552975,
+              1.3725884401750013
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153415635997017412864,
+                "score_minus": 141732269182335412992,
+                "seed": 3123988006
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416901910502641152,
+                "score_minus": 141731003268850184704,
+                "seed": 2581202591
+              }
+            ]
+          },
+          "parity0_one_head_axis1": {
+            "estimate": -0.006701825832067243,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.006784092796430207,
+              -0.006619558867704279
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272024012588032,
+                "score_minus": 141731633155340237824,
+                "seed": 3536503089
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265842669290496,
+                "score_minus": 141731639336683535360,
+                "seed": 2721647944
+              }
+            ]
+          },
+          "parity0_one_head_axis2": {
+            "estimate": -0.0026148567755512886,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0026971237399142515,
+              -0.0025325898111883257
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270155128204544,
+                "score_minus": 141731635024224621312,
+                "seed": 391801763
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267743348527360,
+                "score_minus": 141731637436004298496,
+                "seed": 3864173335
+              }
+            ]
+          },
+          "parity0_one_head_axis3": {
+            "estimate": -0.01412800074263032,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.014210267706993284,
+              -0.014045733778267356
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416275455378482176,
+                "score_minus": 141731629723974343680,
+                "seed": 3378066649
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416262424597806080,
+                "score_minus": 141731642754755019776,
+                "seed": 4206029291
+              }
+            ]
+          },
+          "parity0_one_head_axis4": {
+            "estimate": -0.0034290438577500026,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              -0.0035113108221129655,
+              -0.00334677689338704
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270524090524928,
+                "score_minus": 141731634655262300928,
+                "seed": 2226415258
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267361355778560,
+                "score_minus": 141731637817997047296,
+                "seed": 2007141474
+              }
+            ]
+          },
+          "parity0_one_head_axis8": {
+            "estimate": 0.005210769984387298,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.005128503020024334,
+              0.005293036948750262
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416266539558529024,
+                "score_minus": 141731638639794296832,
+                "seed": 368735047
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416271345645548544,
+                "score_minus": 141731633833707277312,
+                "seed": 3100214938
+              }
+            ]
+          },
+          "parity0_one_head_axis12": {
+            "estimate": 0.012868429877244125,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.880640016728215e-06,
+            "interval": [
+              0.012786162912881162,
+              0.012950696841607089
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416263016867183360,
+                "score_minus": 141731642162485642496,
+                "seed": 471145217
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416274885898784256,
+                "score_minus": 141731630293454041600,
+                "seed": 691417605
+              }
+            ]
+          },
+          "parity1_one_head_axis1": {
+            "estimate": -0.006749610612644119,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.006831922267239067,
+              -0.006667298958049172
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416272055449437952,
+                "score_minus": 141731633123903387904,
+                "seed": 2483932113
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416265830032486656,
+                "score_minus": 141731639349320339200,
+                "seed": 3240629289
+              }
+            ]
+          },
+          "parity1_one_head_axis2": {
+            "estimate": -0.002290981022667893,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.00237329267726284,
+              -0.0022086693680729457
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416270004634087680,
+                "score_minus": 141731635174718738176,
+                "seed": 3536062221
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416267891577067776,
+                "score_minus": 141731637287775758080,
+                "seed": 2070422110
+              }
+            ]
+          },
+          "parity1_one_head_axis3": {
+            "estimate": -0.02530787853061156,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.025390190185206513,
+              -0.025225566876016608
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416280623733571840,
+                "score_minus": 141731624555619254016,
+                "seed": 3131153197
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416257281335649792,
+                "score_minus": 141731647898017176064,
+                "seed": 1469586992
+              }
+            ]
+          },
+          "parity1_one_head_axis4": {
+            "estimate": -0.017409877379748195,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              -0.017492189034343148,
+              -0.017327565725153243
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416276970360144128,
+                "score_minus": 141731628208992681728,
+                "seed": 284797762
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416260912582525696,
+                "score_minus": 141731644266770300160,
+                "seed": 3112008637
+              }
+            ]
+          },
+          "parity1_one_head_axis8": {
+            "estimate": 0.000395069754688393,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.00031275810009344634,
+              0.00047738140928333967
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416268766261933056,
+                "score_minus": 141731636413090892800,
+                "seed": 1420287013
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416269130649478912,
+                "score_minus": 141731636048703346944,
+                "seed": 920537708
+              }
+            ]
+          },
+          "parity1_one_head_axis12": {
+            "estimate": 0.03516050984586627,
+            "sampling_halfwidth": 7.738622334623449e-05,
+            "native_operator_halfwidth": 4.925330248712127e-06,
+            "interval": [
+              0.035078198191271316,
+              0.03524282150046123
+            ],
+            "records": [
+              {
+                "source_sign": -1,
+                "score_plus": 153416252728224155648,
+                "score_minus": 141731652451128670208,
+                "seed": 4130866556
+              },
+              {
+                "source_sign": 1,
+                "score_plus": 153416285158070483712,
+                "score_minus": 141731620021282342144,
+                "seed": 1782684268
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "fixed_material_models": {
+    "all_contacts": {
+      "ordinary_work_interval": [
+        -7.611367888869039e-05,
+        -7.61117894668426e-05
+      ],
+      "held_work_interval": [
+        -1.541470596502915e-06,
+        -1.541406785497763e-06
+      ],
+      "ordinary_only_gain": [
+        -5371.006329953872,
+        -5353.551337150364
+      ],
+      "held_entropy_prediction": [
+        0.008252000356602444,
+        0.008279248332246652
+      ],
+      "prediction_minus_observation": [
+        -0.027069825246188454,
+        -0.02560900885910559
+      ]
+    },
+    "contacts_plus_parked": {
+      "ordinary_work_interval": [
+        0.2974867684597064,
+        0.2974873339962119
+      ],
+      "held_work_interval": [
+        -1.541470596502915e-06,
+        -1.541406785497763e-06
+      ],
+      "ordinary_only_gain": [
+        1.3697339040161303,
+        1.3741683541999223
+      ],
+      "held_entropy_prediction": [
+        -2.118241112641865e-06,
+        -2.1113161339789164e-06
+      ],
+      "prediction_minus_observation": [
+        -0.03532394384390355,
+        -0.03389036850748622
+      ]
+    },
+    "total_action_plus_parked": {
+      "ordinary_work_interval": [
+        0.29756288111800017,
+        0.29756344680627367
+      ],
+      "held_work_interval": [
+        0.0,
+        0.0
+      ],
+      "ordinary_only_gain": [
+        1.369383544126196,
+        1.3738168600687042
+      ],
+      "held_entropy_prediction": [
+        -1.0000000000000002e-12,
+        1.0000000000000002e-12
+      ],
+      "prediction_minus_observation": [
+        -0.03532182560379091,
+        -0.03388825719035224
+      ]
+    }
+  },
+  "work_basis": [
+    "all exchange",
+    "site reference",
+    "parked parity energy"
+  ],
+  "volume_scope": "Derivative of the declared six-unit-deadline four-station projected radar tetrahedron on the same parked source; not asserted to be proper geodesic volume.",
+  "source_step": 0.0001,
+  "binary_score_readout": {
+    "bound": 32.0,
+    "trials_per_source_sign": 295147905179352825856,
+    "simultaneous_sampling_coverage": 0.99,
+    "construction": "Each trial reads the frozen native complete-record score a and outputs plus with probability(1+a/B)/2. Outside/overflow/receiving zero scores yield fair signs; no trial is postselected. This is a linear-score meter, not the entropy of its binary output.",
+    "provenance": "Synthetic binomial cohorts from the certified native pullback of the established score instrument; no physical acquisition claimed."
+  },
+  "comparison_uncertainty": "Operator pullback errors, simultaneous count intervals, fixed-point action tails, source uncertainty in the held product direction, and registered-volume source boxes are propagated. Complete-entropy cases additionally allow the full reference-log and rare-output semantic envelope for every calibration/control direction.",
+  "comparison_coverage": "The new ordinary binary-score cohorts have simultaneous0.99 coverage. Combined with the separately frozen reference/held0.99 event, comparisons have coverage>=0.98 by a union bound. Native/action/volume/rare enclosures are deterministic under their declared assumptions.",
+  "action_column_provenance": "Certified native population responses of the declared local seam/site/parked readouts under each source control. This package does not generate an additional action-detector count tape; its new event tapes are the modular sign-reader cohorts.",
+  "source_hashes": {
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/calibration.py": "2a0160c4245f3ad70f236ebaf87537f4d8902aec0535aeed558af8559f5bee80",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/experiment.py": "515144447d4db11cb61c254cc3d85ca61547a4ca0852a6a6003b0a79227dd3fa",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/score_effects.json": "4b6b0bb89e2df0d8cf6c9286daba8f3d272a3d138e6d56c9471d3d9708601134",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/volume.json": "1e684066aea7fa139a3460d321af6bce35df70421c46a9dd5bfa3287832a4677",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/rare.json": "9926fa1c7afddeebc00421903a19ff973d608b5c195fe6f5cc4cd8f067535f57",
+    "code/matched_einstein_limit/native_overlap_stress/physical_attachment/modular_score/results.json": "05e7ac3715105744b7069fba527850e72bb79c3a5109f467865e8cdde12535a1"
+  }
+}

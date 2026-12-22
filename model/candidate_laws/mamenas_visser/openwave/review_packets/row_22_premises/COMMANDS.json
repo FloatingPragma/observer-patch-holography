@@ -1,0 +1,57 @@
+{
+  "headline": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/colour_contact.py"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/headline.py"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/read_contour.py"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.trail_calorimetry.source_check"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.wilson_contour.measure"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+    ],
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+    ]
+  ],
+  "mutations": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/colour_contact.py",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/headline.py",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/wilson_contour/read_contour.py",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/trail_calorimetry/review/audit_check.py"
+    ]
+  ]
+}

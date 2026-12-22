@@ -16,7 +16,7 @@ At home 0 the three partners 6, 1 and 4 correspond to ports 0, 1 and 5.
 Require the action sending the first hold to the second by conjugation,
 the second to the third, and the third to the first. The cyclic coordinate
 map $(x,y,z)\mapsto(y,z,x)$ does this on both
-[port triples](../../../chime/ports.py). It is a proper turn of order
+[port triples](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py). It is a proper turn of order
 three. The question concerns a rotation of these internal responses.
 
 Use the [upper-hand experiment](../frames/AXES.md) at home 0. Start

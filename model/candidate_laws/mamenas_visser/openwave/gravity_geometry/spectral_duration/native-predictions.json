@@ -1,0 +1,1242 @@
+{
+  "design_sha256": "099eccd3c04711e1dbeb245cab95230fec430dd59b201b8c073253349f2c73ea",
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "source_standards": [
+    {
+      "port": 0,
+      "sector": 0,
+      "seam": [
+        0,
+        1
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.81201682961,
+      "duration_active_ticks": 4.8022848216,
+      "duration_axis": [
+        -4.7166615874e-17,
+        0.52573111212,
+        0.85065080835
+      ],
+      "duration_marker_contrast": [
+        0.8444019185,
+        0.23927539903
+      ]
+    },
+    {
+      "port": 0,
+      "sector": 1,
+      "seam": [
+        0,
+        1
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95430492283,
+      "duration_active_ticks": 21.380297926,
+      "duration_axis": [
+        -6.8647235412e-16,
+        0.85065080835,
+        -0.52573111212
+      ],
+      "duration_marker_contrast": [
+        0.39398523224,
+        -0.39831506262
+      ]
+    },
+    {
+      "port": 1,
+      "sector": 0,
+      "seam": [
+        0,
+        1
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.8390829792,
+      "duration_active_ticks": 5.6997700318,
+      "duration_axis": [
+        0.22566172636,
+        0.96479711001,
+        -0.13506784135
+      ],
+      "duration_marker_contrast": [
+        0.16478442929,
+        0.12473084637
+      ]
+    },
+    {
+      "port": 1,
+      "sector": 1,
+      "seam": [
+        0,
+        1
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96176029217,
+      "duration_active_ticks": 25.647578329,
+      "duration_axis": [
+        -0.56342043618,
+        0.73729446398,
+        0.37276572466
+      ],
+      "duration_marker_contrast": [
+        -0.090587602649,
+        -0.81799479965
+      ]
+    },
+    {
+      "port": 2,
+      "sector": 0,
+      "seam": [
+        2,
+        3
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.81201682961,
+      "duration_active_ticks": 4.8022848216,
+      "duration_axis": [
+        0.52573111212,
+        0.85065080835,
+        8.1642274864e-17
+      ],
+      "duration_marker_contrast": [
+        -0.20572613197,
+        -0.83590866514
+      ]
+    },
+    {
+      "port": 2,
+      "sector": 1,
+      "seam": [
+        2,
+        3
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95430492283,
+      "duration_active_ticks": 21.380297926,
+      "duration_axis": [
+        0.85065080835,
+        -0.52573111212,
+        -8.2102916191e-17
+      ],
+      "duration_marker_contrast": [
+        0.31223414967,
+        0.14632038692
+      ]
+    },
+    {
+      "port": 3,
+      "sector": 0,
+      "seam": [
+        2,
+        3
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.8390829792,
+      "duration_active_ticks": 5.6997700318,
+      "duration_axis": [
+        -0.29458001898,
+        0.64327002902,
+        0.70670098499
+      ],
+      "duration_marker_contrast": [
+        -0.79679154897,
+        -0.33492173257
+      ]
+    },
+    {
+      "port": 3,
+      "sector": 1,
+      "seam": [
+        2,
+        3
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96176029217,
+      "duration_active_ticks": 25.647578329,
+      "duration_axis": [
+        0.19958258929,
+        -0.49727036474,
+        0.84432752792
+      ],
+      "duration_marker_contrast": [
+        0.72404085956,
+        0.6803099934
+      ]
+    },
+    {
+      "port": 4,
+      "sector": 0,
+      "seam": [
+        2,
+        4
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.87263449643,
+      "duration_active_ticks": 7.340069816,
+      "duration_axis": [
+        -0.22476790362,
+        0.88299543494,
+        -0.41206607647
+      ],
+      "duration_marker_contrast": [
+        -0.60200952352,
+        -0.32049969804
+      ]
+    },
+    {
+      "port": 4,
+      "sector": 1,
+      "seam": [
+        2,
+        4
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95762093037,
+      "duration_active_ticks": 23.092945388,
+      "duration_axis": [
+        0.67880945169,
+        0.72223964716,
+        -0.13261832588
+      ],
+      "duration_marker_contrast": [
+        0.55142258944,
+        -0.14685405209
+      ]
+    },
+    {
+      "port": 5,
+      "sector": 0,
+      "seam": [
+        0,
+        5
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.82313364057,
+      "duration_active_ticks": 5.1377769579,
+      "duration_axis": [
+        0.94608660033,
+        0.048474150488,
+        0.32026614153
+      ],
+      "duration_marker_contrast": [
+        -0.14228472096,
+        0.31138920895
+      ]
+    },
+    {
+      "port": 5,
+      "sector": 1,
+      "seam": [
+        0,
+        5
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96861945188,
+      "duration_active_ticks": 31.364217953,
+      "duration_axis": [
+        -0.11057344166,
+        -0.54403759975,
+        0.83174311182
+      ],
+      "duration_marker_contrast": [
+        0.69626796261,
+        0.071294266709
+      ]
+    },
+    {
+      "port": 6,
+      "sector": 0,
+      "seam": [
+        2,
+        6
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.87263449643,
+      "duration_active_ticks": 7.340069816,
+      "duration_axis": [
+        0.49600335086,
+        -0.17289181512,
+        0.85093424905
+      ],
+      "duration_marker_contrast": [
+        -0.82260408817,
+        -0.5284869662
+      ]
+    },
+    {
+      "port": 6,
+      "sector": 1,
+      "seam": [
+        2,
+        6
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95762093037,
+      "duration_active_ticks": 23.092945388,
+      "duration_axis": [
+        -0.6781739595,
+        0.20391810626,
+        0.70604354441
+      ],
+      "duration_marker_contrast": [
+        0.55484210228,
+        -0.25327781568
+      ]
+    },
+    {
+      "port": 7,
+      "sector": 0,
+      "seam": [
+        0,
+        7
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.82313364057,
+      "duration_active_ticks": 5.1377769579,
+      "duration_axis": [
+        -0.64219538212,
+        0.74712338768,
+        0.17144017842
+      ],
+      "duration_marker_contrast": [
+        0.22716997407,
+        0.089165579761
+      ]
+    },
+    {
+      "port": 7,
+      "sector": 1,
+      "seam": [
+        0,
+        7
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96861945188,
+      "duration_active_ticks": 31.364217953,
+      "duration_axis": [
+        0.97908218489,
+        -0.12782618644,
+        0.15829889858
+      ],
+      "duration_marker_contrast": [
+        -0.73984967314,
+        -0.58948636346
+      ]
+    },
+    {
+      "port": 8,
+      "sector": 0,
+      "seam": [
+        1,
+        8
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.8390829792,
+      "duration_active_ticks": 5.6997700318,
+      "duration_axis": [
+        0.05155341637,
+        -0.24169065497,
+        0.96898290623
+      ],
+      "duration_marker_contrast": [
+        0.39411285601,
+        -0.19689900554
+      ]
+    },
+    {
+      "port": 8,
+      "sector": 1,
+      "seam": [
+        1,
+        8
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96176029217,
+      "duration_active_ticks": 25.647578329,
+      "duration_axis": [
+        -0.39551920036,
+        0.64288149674,
+        0.65594812546
+      ],
+      "duration_marker_contrast": [
+        -0.28870263897,
+        -0.28410338454
+      ]
+    },
+    {
+      "port": 9,
+      "sector": 0,
+      "seam": [
+        1,
+        9
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.81201682961,
+      "duration_active_ticks": 4.8022848216,
+      "duration_axis": [
+        0.85065080835,
+        5.2642896717e-17,
+        -0.52573111212
+      ],
+      "duration_marker_contrast": [
+        0.11233718849,
+        -0.10394509409
+      ]
+    },
+    {
+      "port": 9,
+      "sector": 1,
+      "seam": [
+        1,
+        9
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95430492283,
+      "duration_active_ticks": 21.380297926,
+      "duration_axis": [
+        0.52573111212,
+        -4.5016242184e-16,
+        0.85065080835
+      ],
+      "duration_marker_contrast": [
+        -0.85302437623,
+        -0.23251894473
+      ]
+    },
+    {
+      "port": 10,
+      "sector": 0,
+      "seam": [
+        0,
+        10
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.8390829792,
+      "duration_active_ticks": 5.6997700318,
+      "duration_axis": [
+        0.69595418214,
+        -0.22029444776,
+        -0.68346041044
+      ],
+      "duration_marker_contrast": [
+        -0.016139812451,
+        -0.10281284355
+      ]
+    },
+    {
+      "port": 10,
+      "sector": 1,
+      "seam": [
+        0,
+        10
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.96176029217,
+      "duration_active_ticks": 25.647578329,
+      "duration_axis": [
+        0.84661712528,
+        0.087010278039,
+        0.52504157425
+      ],
+      "duration_marker_contrast": [
+        0.1470287005,
+        -0.0091959795724
+      ]
+    },
+    {
+      "port": 11,
+      "sector": 0,
+      "seam": [
+        0,
+        11
+      ],
+      "gap_rad": 0.88043670603,
+      "decay_per_active_tick": 0.81201682961,
+      "duration_active_ticks": 4.8022848216,
+      "duration_axis": [
+        -1.5662426462e-16,
+        -0.52573111212,
+        0.85065080835
+      ],
+      "duration_marker_contrast": [
+        -2.11883419e-16,
+        0.71902477275
+      ]
+    },
+    {
+      "port": 11,
+      "sector": 1,
+      "seam": [
+        0,
+        11
+      ],
+      "gap_rad": 0.33629689676,
+      "decay_per_active_tick": 0.95430492283,
+      "duration_active_ticks": 21.380297926,
+      "duration_axis": [
+        8.9306834176e-16,
+        0.85065080835,
+        0.52573111212
+      ],
+      "duration_marker_contrast": [
+        -7.7118400443e-16,
+        -0.81612978277
+      ]
+    }
+  ],
+  "populations": [
+    {
+      "level": 0,
+      "files": {
+        "L0.gates": "42284d16dc7cc35fd549ed71c90cd22f6f49c46cf093483fc258035131cf5a7f",
+        "L0.internal": "d386b209bc9c59aa25efe00c763eccc73c15a346d46ed4e180fdaa6b8fb1bf19"
+      },
+      "ncells": 20,
+      "stationary_clocks": 16,
+      "minimum_positive_clock": 0.038837637602,
+      "results": [
+        {
+          "sector": 0,
+          "counts": {
+            "total": 60,
+            "silent_clock": 20,
+            "both_clocks_run": 40,
+            "one_step_above_gain_floor": 44,
+            "both_clocks_and_gain": 30,
+            "two_step_clocks_and_gain": 13,
+            "red": 5,
+            "blue": 5,
+            "zero_shift": 20,
+            "near_one": 1
+          },
+          "near_one_Q_min_median_max": [
+            3.6139368014,
+            3.6139368014,
+            3.6139368014
+          ],
+          "positive_s_min_median_max": [
+            0.0092764764675,
+            0.16513747828,
+            0.97300310649
+          ],
+          "positive_Q_min_median_max": [
+            1.0048704097,
+            1.9119029991,
+            3.6139368014
+          ]
+        },
+        {
+          "sector": 1,
+          "counts": {
+            "total": 60,
+            "silent_clock": 20,
+            "both_clocks_run": 40,
+            "one_step_above_gain_floor": 44,
+            "both_clocks_and_gain": 30,
+            "two_step_clocks_and_gain": 0,
+            "red": 5,
+            "blue": 5,
+            "zero_shift": 20,
+            "near_one": 0
+          },
+          "near_one_Q_min_median_max": null,
+          "positive_s_min_median_max": [
+            0.013583979798,
+            0.42851342044,
+            2.7208059217
+          ],
+          "positive_Q_min_median_max": [
+            1.0014027161,
+            1.4063806326,
+            2.7096584663
+          ]
+        }
+      ],
+      "selected_experiments": {
+        "0_visible": {
+          "level": 0,
+          "cell": 1,
+          "peer": 5,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            1
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.5,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "0_red": {
+          "level": 0,
+          "cell": 3,
+          "peer": 2,
+          "slot": 0,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": false,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.12284619006,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "0_near_one": {
+          "level": 0,
+          "cell": 8,
+          "peer": 17,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 2,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            1,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.038837637602,
+          "p_receiver": 0.47203941579,
+          "two_step": false,
+          "matched": false
+        },
+        "0_two_step": {
+          "level": 0,
+          "cell": 1,
+          "peer": 5,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            1
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.5,
+          "p_receiver": 0.5,
+          "two_step": true,
+          "matched": false
+        },
+        "0_matched_clock": {
+          "level": 0,
+          "cell": 0,
+          "peer": 6,
+          "slot": 1,
+          "source_port": 1,
+          "receiver_port": 10,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.0,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": true
+        },
+        "0_no_terminal_transfer": {
+          "level": 0,
+          "cell": 3,
+          "peer": 4,
+          "slot": 2,
+          "source_port": 1,
+          "receiver_port": 2,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.12284619006,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_visible": {
+          "level": 0,
+          "cell": 1,
+          "peer": 5,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            1
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.5,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_red": {
+          "level": 0,
+          "cell": 3,
+          "peer": 2,
+          "slot": 0,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": false,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.12284619006,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_matched_clock": {
+          "level": 0,
+          "cell": 0,
+          "peer": 6,
+          "slot": 1,
+          "source_port": 1,
+          "receiver_port": 10,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.0,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": true
+        },
+        "1_no_terminal_transfer": {
+          "level": 0,
+          "cell": 3,
+          "peer": 4,
+          "slot": 2,
+          "source_port": 1,
+          "receiver_port": 2,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.12284619006,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        }
+      }
+    },
+    {
+      "level": 1,
+      "files": {
+        "L1.gates": "edb022b22f5bbd6f357d5206515b45055816069a4ffc4df89af8e7b63c692c15",
+        "L1.internal": "9bf3642f802aa527c9424e67356f7ba9502b157082f8f01e06897ab8eade9d09"
+      },
+      "ncells": 80,
+      "stationary_clocks": 77,
+      "minimum_positive_clock": 8.425684686e-05,
+      "results": [
+        {
+          "sector": 0,
+          "counts": {
+            "total": 240,
+            "silent_clock": 18,
+            "both_clocks_run": 222,
+            "one_step_above_gain_floor": 112,
+            "both_clocks_and_gain": 104,
+            "two_step_clocks_and_gain": 29,
+            "red": 39,
+            "blue": 39,
+            "zero_shift": 26,
+            "near_one": 4
+          },
+          "near_one_Q_min_median_max": [
+            3.0267125783,
+            3.2269536976,
+            3.5907303034
+          ],
+          "positive_s_min_median_max": [
+            0.0005962577355,
+            0.38563722873,
+            1.1960547378
+          ],
+          "positive_Q_min_median_max": [
+            1.0003007791,
+            1.5745027671,
+            20.943612733
+          ]
+        },
+        {
+          "sector": 1,
+          "counts": {
+            "total": 240,
+            "silent_clock": 18,
+            "both_clocks_run": 222,
+            "one_step_above_gain_floor": 112,
+            "both_clocks_and_gain": 104,
+            "two_step_clocks_and_gain": 0,
+            "red": 39,
+            "blue": 39,
+            "zero_shift": 26,
+            "near_one": 3
+          },
+          "near_one_Q_min_median_max": [
+            1.150788828,
+            1.1565510077,
+            2.5011516211
+          ],
+          "positive_s_min_median_max": [
+            0.00086931618162,
+            0.8426390751,
+            3.6294745583
+          ],
+          "positive_Q_min_median_max": [
+            1.0000858729,
+            1.2221585971,
+            31.249901938
+          ]
+        }
+      ],
+      "selected_experiments": {}
+    },
+    {
+      "level": 2,
+      "files": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "ncells": 320,
+      "stationary_clocks": 307,
+      "minimum_positive_clock": 0.00057011039109,
+      "results": [
+        {
+          "sector": 0,
+          "counts": {
+            "total": 960,
+            "silent_clock": 76,
+            "both_clocks_run": 884,
+            "one_step_above_gain_floor": 344,
+            "both_clocks_and_gain": 316,
+            "two_step_clocks_and_gain": 104,
+            "red": 120,
+            "blue": 120,
+            "zero_shift": 76,
+            "near_one": 17
+          },
+          "near_one_Q_min_median_max": [
+            2.9157430219,
+            3.2910732907,
+            14.56440148
+          ],
+          "positive_s_min_median_max": [
+            0.00023093139925,
+            0.4929501772,
+            1.1727288937
+          ],
+          "positive_Q_min_median_max": [
+            1.0001203773,
+            1.7313778183,
+            14.56440148
+          ]
+        },
+        {
+          "sector": 1,
+          "counts": {
+            "total": 960,
+            "silent_clock": 76,
+            "both_clocks_run": 884,
+            "one_step_above_gain_floor": 344,
+            "both_clocks_and_gain": 316,
+            "two_step_clocks_and_gain": 0,
+            "red": 120,
+            "blue": 120,
+            "zero_shift": 76,
+            "near_one": 2
+          },
+          "near_one_Q_min_median_max": [
+            1.1604694684,
+            1.1604694684,
+            1.1604694684
+          ],
+          "positive_s_min_median_max": [
+            0.00033662546284,
+            1.1243244262,
+            3.519506129
+          ],
+          "positive_Q_min_median_max": [
+            1.0000345613,
+            1.3113599075,
+            20.194551814
+          ]
+        }
+      ],
+      "selected_experiments": {
+        "0_visible": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "0_red": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "0_near_one": {
+          "level": 2,
+          "cell": 11,
+          "peer": 10,
+          "slot": 1,
+          "source_port": 1,
+          "receiver_port": 10,
+          "forward": false,
+          "sector": 0,
+          "source_clock_edge": [
+            3,
+            4
+          ],
+          "receiver_clock_edge": [
+            0,
+            5
+          ],
+          "p_source": 0.00057011039109,
+          "p_receiver": 0.44490547255,
+          "two_step": false,
+          "matched": false
+        },
+        "0_two_step": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": true,
+          "matched": false
+        },
+        "0_matched_clock": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": true
+        },
+        "0_no_terminal_transfer": {
+          "level": 2,
+          "cell": 0,
+          "peer": 64,
+          "slot": 0,
+          "source_port": 3,
+          "receiver_port": 0,
+          "forward": true,
+          "sector": 0,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_visible": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_red": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_near_one": {
+          "level": 2,
+          "cell": 53,
+          "peer": 55,
+          "slot": 1,
+          "source_port": 10,
+          "receiver_port": 3,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.20982142703,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        },
+        "1_matched_clock": {
+          "level": 2,
+          "cell": 0,
+          "peer": 16,
+          "slot": 2,
+          "source_port": 10,
+          "receiver_port": 8,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": true
+        },
+        "1_no_terminal_transfer": {
+          "level": 2,
+          "cell": 0,
+          "peer": 64,
+          "slot": 0,
+          "source_port": 3,
+          "receiver_port": 0,
+          "forward": true,
+          "sector": 1,
+          "source_clock_edge": [
+            0,
+            5
+          ],
+          "receiver_clock_edge": [
+            1,
+            5
+          ],
+          "p_source": 0.26175675235,
+          "p_receiver": 0.5,
+          "two_step": false,
+          "matched": false
+        }
+      }
+    },
+    {
+      "level": 6,
+      "files": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "ncells": 81920,
+      "stationary_clocks": 77686,
+      "minimum_positive_clock": 8.425684686e-05,
+      "results": [
+        {
+          "sector": 0,
+          "counts": {
+            "total": 245760,
+            "silent_clock": 24796,
+            "both_clocks_run": 220964,
+            "one_step_above_gain_floor": 53096,
+            "both_clocks_and_gain": 47730,
+            "two_step_clocks_and_gain": 22891,
+            "red": 17184,
+            "blue": 17184,
+            "zero_shift": 13362,
+            "near_one": 2066
+          },
+          "near_one_Q_min_median_max": [
+            2.7193829413,
+            3.2910732907,
+            20.028604473
+          ],
+          "positive_s_min_median_max": [
+            3.7165333722e-07,
+            0.44798385718,
+            1.1960547378
+          ],
+          "positive_Q_min_median_max": [
+            1.0000001937,
+            1.5413842013,
+            20.943612733
+          ]
+        },
+        {
+          "sector": 1,
+          "counts": {
+            "total": 245760,
+            "silent_clock": 24796,
+            "both_clocks_run": 220964,
+            "one_step_above_gain_floor": 53096,
+            "both_clocks_and_gain": 47730,
+            "two_step_clocks_and_gain": 0,
+            "red": 17184,
+            "blue": 17184,
+            "zero_shift": 13362,
+            "near_one": 760
+          },
+          "near_one_Q_min_median_max": [
+            1.1480547414,
+            1.1604694684,
+            24.776072401
+          ],
+          "positive_s_min_median_max": [
+            5.416910811e-07,
+            0.96964830522,
+            3.6294745583
+          ],
+          "positive_Q_min_median_max": [
+            1.0000000556,
+            1.2589723784,
+            31.249901938
+          ]
+        }
+      ],
+      "selected_experiments": {}
+    }
+  ]
+}

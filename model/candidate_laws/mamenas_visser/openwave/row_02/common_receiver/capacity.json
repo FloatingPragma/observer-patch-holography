@@ -1,0 +1,2826 @@
+{
+ "schema": "mv.common.receiver.capacity.v1",
+ "shots": 1048576,
+ "seeds": [
+  725211,
+  725212
+ ],
+ "loads": [
+  "00",
+  "01",
+  "02",
+  "10",
+  "11",
+  "12",
+  "20",
+  "21",
+  "22",
+  "0L",
+  "L0",
+  "LL"
+ ],
+ "source_inputs_rungs": {
+  "1": {
+   "0": -5.043404596376141e-17,
+   "1": 0.9999999999999992,
+   "2": 2.0000000000000018,
+   "L": 0.9999999999999999
+  },
+  "2": {
+   "0": 4.8666388360252615e-17,
+   "1": 1.0000000000000004,
+   "2": 2.0000000000000036,
+   "L": 1.0000000000000004
+  },
+  "4": {
+   "0": 1.4772303228278738e-16,
+   "1": 1.0000000000000004,
+   "2": 2.000000000000003,
+   "L": 1.0000000000000004
+  },
+  "10": {
+   "0": -6.529647734179004e-17,
+   "1": 0.9999999999999996,
+   "2": 1.999999999999999,
+   "L": 0.9999999999999996
+  }
+ },
+ "receiver_radius": 0.004772605331420676,
+ "total_radius": 0.014317815994262028,
+ "compressed_layout": "sparse original counts, nonnegative flat indices",
+ "counts_sha256_uncompressed": "32225d4cb809f8dc208400975b5d32fbff22ecec1aeb90e7f1a9cffcc3c9acd4",
+ "labs": [
+  {
+   "1": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.5136480331,
+      "predicted_receiver": 0.5135948504,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0270595551,
+      "predicted_total_minus_input": 0.0271897007
+     },
+     "02": {
+      "receiver": 0.9988193512,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0002126694,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.264122963,
+      "predicted_receiver": 0.2644996033,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0380620956,
+      "predicted_total_minus_input": 0.0379803924
+     },
+     "11": {
+      "receiver": 0.7608737946,
+      "predicted_receiver": 0.7611659202,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0312185287,
+      "predicted_total_minus_input": 0.0313130262
+     },
+     "12": {
+      "receiver": 1.2483081818,
+      "predicted_receiver": 1.2478740085,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0047245026,
+      "predicted_total_minus_input": 0.0047292027
+     },
+     "20": {
+      "receiver": 0.4978427887,
+      "predicted_receiver": 0.4969692555,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0063228607,
+      "predicted_total_minus_input": -0.006061489
+     },
+     "21": {
+      "receiver": 0.9999160767,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 4.57764e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5040922165,
+      "predicted_receiver": 1.5030307445,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0063714981,
+      "predicted_total_minus_input": 0.006061489
+     },
+     "0L": {
+      "receiver": 0.4717817307,
+      "predicted_receiver": 0.470855151,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0572032928,
+      "predicted_total_minus_input": -0.058289698
+     },
+     "L0": {
+      "receiver": 0.2237167358,
+      "predicted_receiver": 0.2237422776,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0789175034,
+      "predicted_total_minus_input": -0.0796663092
+     },
+     "LL": {
+      "receiver": 0.7225418091,
+      "predicted_receiver": 0.7221423741,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0833435059,
+      "predicted_total_minus_input": -0.0828661162
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.4997854233,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.99958992,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2493238449,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7499923706,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 1.2503767014,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.4993782043,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.0003204346,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.4994411469,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.4997224808,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0004787445,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.2493543625,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0005016327,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7494487762,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.001868248,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2653675079,
+      "predicted_receiver": 0.2650239532,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.043680191,
+      "predicted_total_minus_input": 0.0436427567
+     },
+     "02": {
+      "receiver": 0.4955615997,
+      "predicted_receiver": 0.4964905808,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0068655014,
+      "predicted_total_minus_input": -0.0070188383
+     },
+     "10": {
+      "receiver": 0.509604454,
+      "predicted_receiver": 0.5089811858,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0182723999,
+      "predicted_total_minus_input": 0.0179623716
+     },
+     "11": {
+      "receiver": 0.7604036331,
+      "predicted_receiver": 0.7611659202,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0354785919,
+      "predicted_total_minus_input": 0.0359266908
+     },
+     "12": {
+      "receiver": 0.999876976,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0004205704,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0004997253,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0002088547,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2544794083,
+      "predicted_receiver": 1.2525333482,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0185260773,
+      "predicted_total_minus_input": 0.0186615468
+     },
+     "22": {
+      "receiver": 1.5029525757,
+      "predicted_receiver": 1.5035094192,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0071153641,
+      "predicted_total_minus_input": 0.0070188383
+     },
+     "0L": {
+      "receiver": 0.2232713699,
+      "predicted_receiver": 0.2228918724,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0829191208,
+      "predicted_total_minus_input": -0.0833611042
+     },
+     "L0": {
+      "receiver": 0.4716081619,
+      "predicted_receiver": 0.4728491356,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0558128357,
+      "predicted_total_minus_input": -0.0543017288
+     },
+     "LL": {
+      "receiver": 0.722202301,
+      "predicted_receiver": 0.7221405134,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0835180283,
+      "predicted_total_minus_input": -0.0848638221
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2503433228,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.4986095428,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.5002603531,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.749712944,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 1.0006961823,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0002193451,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2487916946,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5015048981,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.2506322861,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0008850098,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.4986896515,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003099442,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7500267029,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0006866455,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   },
+   "2": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.513420105,
+      "predicted_receiver": 0.5131511438,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0263471603,
+      "predicted_total_minus_input": 0.0263022876
+     },
+     "02": {
+      "receiver": 1.000166893,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0001716614,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2644014359,
+      "predicted_receiver": 0.2640365696,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0355367661,
+      "predicted_total_minus_input": 0.0353451139
+     },
+     "11": {
+      "receiver": 0.7605228424,
+      "predicted_receiver": 0.7601159245,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0273990631,
+      "predicted_total_minus_input": 0.0275038237
+     },
+     "12": {
+      "receiver": 1.2473526001,
+      "predicted_receiver": 1.247212502,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0015506744,
+      "predicted_total_minus_input": 0.0016969788
+     },
+     "20": {
+      "receiver": 0.4968881607,
+      "predicted_receiver": 0.4963270763,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0071392059,
+      "predicted_total_minus_input": -0.0073458474
+     },
+     "21": {
+      "receiver": 1.0008296967,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0001163483,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5054712296,
+      "predicted_receiver": 1.5036729237,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0072040558,
+      "predicted_total_minus_input": 0.0073458474
+     },
+     "0L": {
+      "receiver": 0.5047502518,
+      "predicted_receiver": 0.5055319658,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0101051331,
+      "predicted_total_minus_input": 0.0110639316
+     },
+     "L0": {
+      "receiver": 0.2533388138,
+      "predicted_receiver": 0.2537431335,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003471375,
+      "predicted_total_minus_input": 0.0003600928
+     },
+     "LL": {
+      "receiver": 0.7504367828,
+      "predicted_receiver": 0.7491296115,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0074748993,
+      "predicted_total_minus_input": -0.0088669513
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.4994974136,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 1.0011787415,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2497816086,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.7503852844,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.2495098114,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.5007991791,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.0004673004,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5001411438,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.5005998611,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0004615784,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.2496891022,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0004281998,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7501726151,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0014734268,
+      "predicted_total_minus_input": 0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2642326355,
+      "predicted_receiver": 0.2643369534,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0417327881,
+      "predicted_total_minus_input": 0.0418250506
+     },
+     "02": {
+      "receiver": 0.4957561493,
+      "predicted_receiver": 0.496081679,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0079174042,
+      "predicted_total_minus_input": -0.0078366419
+     },
+     "10": {
+      "receiver": 0.5067949295,
+      "predicted_receiver": 0.5072719747,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0144090652,
+      "predicted_total_minus_input": 0.0145439495
+     },
+     "11": {
+      "receiver": 0.7599906921,
+      "predicted_receiver": 0.7601159245,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0334339142,
+      "predicted_total_minus_input": 0.0333829928
+     },
+     "12": {
+      "receiver": 0.9991912842,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001039505,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.999379158,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0001430511,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2532596588,
+      "predicted_receiver": 1.2531466577,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0195789337,
+      "predicted_total_minus_input": 0.0194444592
+     },
+     "22": {
+      "receiver": 1.5026931763,
+      "predicted_receiver": 1.503918321,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.007853508,
+      "predicted_total_minus_input": 0.0078366419
+     },
+     "0L": {
+      "receiver": 0.2504196167,
+      "predicted_receiver": 0.251073719,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0074014664,
+      "predicted_total_minus_input": 0.0076794038
+     },
+     "L0": {
+      "receiver": 0.4918689728,
+      "predicted_receiver": 0.4928738258,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0146751404,
+      "predicted_total_minus_input": -0.0142523484
+     },
+     "LL": {
+      "receiver": 0.7489347458,
+      "predicted_receiver": 0.7492469042,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.004201889,
+      "predicted_total_minus_input": 0.0040257742
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2495889664,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.4987030029,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.500038147,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.7494678497,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.0004796982,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.9996795654,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2516508102,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5006790161,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.2502632141,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0009298325,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.4999570847,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003004074,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7504339218,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -9.63211e-05,
+      "predicted_total_minus_input": 0.0
+     }
+    }
+   },
+   "4": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.5123071671,
+      "predicted_receiver": 0.5126388263,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0253572464,
+      "predicted_total_minus_input": 0.0252776525
+     },
+     "02": {
+      "receiver": 1.0011291504,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 5.722e-06,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2658977509,
+      "predicted_receiver": 0.2663333241,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0464143753,
+      "predicted_total_minus_input": 0.0466708406
+     },
+     "11": {
+      "receiver": 0.7628602982,
+      "predicted_receiver": 0.7631445127,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0402765274,
+      "predicted_total_minus_input": 0.0402932177
+     },
+     "12": {
+      "receiver": 1.2501745224,
+      "predicted_receiver": 1.2509464664,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0160293579,
+      "predicted_total_minus_input": 0.0158971251
+     },
+     "20": {
+      "receiver": 0.4974737167,
+      "predicted_receiver": 0.4972519685,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0055494308,
+      "predicted_total_minus_input": -0.005496063
+     },
+     "21": {
+      "receiver": 0.999007225,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -7.15256e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5036334991,
+      "predicted_receiver": 1.5027480315,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0060863495,
+      "predicted_total_minus_input": 0.005496063
+     },
+     "0L": {
+      "receiver": 0.5319347382,
+      "predicted_receiver": 0.5308766947,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0623016357,
+      "predicted_total_minus_input": 0.0617533893
+     },
+     "L0": {
+      "receiver": 0.290104866,
+      "predicted_receiver": 0.2898521265,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.1284065247,
+      "predicted_total_minus_input": 0.1281257949
+     },
+     "LL": {
+      "receiver": 0.7895116806,
+      "predicted_receiver": 0.7892189371,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.1279907227,
+      "predicted_total_minus_input": 0.1268594161
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.5000991821,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 1.0004024506,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2506570816,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.7500686646,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.2499322891,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.4995269775,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 0.9999227524,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.4999847412,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.4996891022,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0002708435,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.2501039505,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0010318756,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7508602142,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0007200241,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2653999329,
+      "predicted_receiver": 0.2657509537,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.044084549,
+      "predicted_total_minus_input": 0.0441407337
+     },
+     "02": {
+      "receiver": 0.4976511002,
+      "predicted_receiver": 0.4978105554,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0042533875,
+      "predicted_total_minus_input": -0.0043788893
+     },
+     "10": {
+      "receiver": 0.514131546,
+      "predicted_receiver": 0.5140041923,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0279960632,
+      "predicted_total_minus_input": 0.0280083846
+     },
+     "11": {
+      "receiver": 0.7625846863,
+      "predicted_receiver": 0.7631445127,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0388708115,
+      "predicted_total_minus_input": 0.0389278517
+     },
+     "12": {
+      "receiver": 1.0006504059,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 3.43323e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.9995098114,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -3.05176e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2479410172,
+      "predicted_receiver": 1.2495573168,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0116138458,
+      "predicted_total_minus_input": 0.0117534598
+     },
+     "22": {
+      "receiver": 1.5017347336,
+      "predicted_receiver": 1.5021894446,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0042514801,
+      "predicted_total_minus_input": 0.0043788893
+     },
+     "0L": {
+      "receiver": 0.2900800705,
+      "predicted_receiver": 0.2897738217,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.1094102859,
+      "predicted_total_minus_input": 0.110424338
+     },
+     "L0": {
+      "receiver": 0.5493707657,
+      "predicted_receiver": 0.548421542,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0978279114,
+      "predicted_total_minus_input": 0.096843084
+     },
+     "LL": {
+      "receiver": 0.7880001068,
+      "predicted_receiver": 0.7890086654,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.1080236435,
+      "predicted_total_minus_input": 0.1088940254
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2502336502,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.5003700256,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.4995536804,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.749994278,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 0.9997215271,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0008563995,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2497081757,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.4995880127,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.2504806519,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0004205704,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.5005207062,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0005626678,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7504577637,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.000462532,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   },
+   "10": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.5102586746,
+      "predicted_receiver": 0.5097994522,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.019613266,
+      "predicted_total_minus_input": 0.0195989044
+     },
+     "02": {
+      "receiver": 1.0003757477,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0002069473,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.2548103333,
+      "predicted_receiver": 0.2548384113,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0102272034,
+      "predicted_total_minus_input": 0.0103437048
+     },
+     "11": {
+      "receiver": 0.7552614212,
+      "predicted_receiver": 0.7552266321,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0110836029,
+      "predicted_total_minus_input": 0.0111201465
+     },
+     "12": {
+      "receiver": 1.2460947037,
+      "predicted_receiver": 1.2454397229,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0087862015,
+      "predicted_total_minus_input": -0.008453672
+     },
+     "20": {
+      "receiver": 0.4997253418,
+      "predicted_receiver": 0.5004007638,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0008192062,
+      "predicted_total_minus_input": 0.0008015276
+     },
+     "21": {
+      "receiver": 1.000084877,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001592636,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.4993648529,
+      "predicted_receiver": 1.4995992362,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0008335114,
+      "predicted_total_minus_input": -0.0008015276
+     },
+     "0L": {
+      "receiver": 0.484790802,
+      "predicted_receiver": 0.4852790347,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0287828445,
+      "predicted_total_minus_input": -0.0294419307
+     },
+     "L0": {
+      "receiver": 0.2413253784,
+      "predicted_receiver": 0.2419860628,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0162115097,
+      "predicted_total_minus_input": -0.0160904784
+     },
+     "LL": {
+      "receiver": 0.742726326,
+      "predicted_receiver": 0.7428127787,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0154600143,
+      "predicted_total_minus_input": -0.0144370467
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.4992895126,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.998922348,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.2507133484,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7506284714,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 1.2498607635,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 0.5011043549,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.0001850128,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.4995937347,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "0L": {
+      "receiver": 0.4996099472,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.000369072,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.2500581741,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0004053116,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.74949646,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0008077621,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2540054321,
+      "predicted_receiver": 0.2543148808,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0181312561,
+      "predicted_total_minus_input": 0.0184292138
+     },
+     "02": {
+      "receiver": 0.5017471313,
+      "predicted_receiver": 0.5009064643,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0016546249,
+      "predicted_total_minus_input": 0.0018129287
+     },
+     "10": {
+      "receiver": 0.5001316071,
+      "predicted_receiver": 0.5006668822,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.001367569,
+      "predicted_total_minus_input": 0.0013337645
+     },
+     "11": {
+      "receiver": 0.7554283142,
+      "predicted_receiver": 0.7552266321,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.019985199,
+      "predicted_total_minus_input": 0.0202527165
+     },
+     "12": {
+      "receiver": 0.9999952316,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0001792908,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 1.0006475449,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -1.52588e-05,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.2550706863,
+      "predicted_receiver": 1.2545544629,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.018860817,
+      "predicted_total_minus_input": 0.0189083779
+     },
+     "22": {
+      "receiver": 1.4992513657,
+      "predicted_receiver": 1.4990935357,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0016326904,
+      "predicted_total_minus_input": -0.0018129287
+     },
+     "0L": {
+      "receiver": 0.2420759201,
+      "predicted_receiver": 0.2431271301,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0275678635,
+      "predicted_total_minus_input": -0.0284667052
+     },
+     "L0": {
+      "receiver": 0.5005702972,
+      "predicted_receiver": 0.4999373959,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0010414124,
+      "predicted_total_minus_input": -0.0001252082
+     },
+     "LL": {
+      "receiver": 0.7420530319,
+      "predicted_receiver": 0.7426086472,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0292291641,
+      "predicted_total_minus_input": -0.0295036709
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2501506805,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.4989032745,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.4999256134,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.750295639,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 0.9997844696,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 0.9998207092,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.2511329651,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.4992637634,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "0L": {
+      "receiver": 0.2506685257,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0005302429,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.5010881424,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0020694733,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7501373291,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0008764267,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   }
+  },
+  {
+   "1": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.5137863159,
+      "predicted_receiver": 0.5135948504,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0273923874,
+      "predicted_total_minus_input": 0.0271897007
+     },
+     "02": {
+      "receiver": 0.9987020493,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -5.43594e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2644577026,
+      "predicted_receiver": 0.2644996033,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0378484726,
+      "predicted_total_minus_input": 0.0379803924
+     },
+     "11": {
+      "receiver": 0.7607240677,
+      "predicted_receiver": 0.7611659202,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0313930511,
+      "predicted_total_minus_input": 0.0313130262
+     },
+     "12": {
+      "receiver": 1.2473134995,
+      "predicted_receiver": 1.2478740085,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0045022964,
+      "predicted_total_minus_input": 0.0047292027
+     },
+     "20": {
+      "receiver": 0.4958553314,
+      "predicted_receiver": 0.4969692555,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0056810379,
+      "predicted_total_minus_input": -0.006061489
+     },
+     "21": {
+      "receiver": 1.0007343292,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.000497818,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5031776428,
+      "predicted_receiver": 1.5030307445,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0061225891,
+      "predicted_total_minus_input": 0.006061489
+     },
+     "0L": {
+      "receiver": 0.4706916809,
+      "predicted_receiver": 0.470855151,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0579919815,
+      "predicted_total_minus_input": -0.058289698
+     },
+     "L0": {
+      "receiver": 0.2238330841,
+      "predicted_receiver": 0.2237422776,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0796670914,
+      "predicted_total_minus_input": -0.0796663092
+     },
+     "LL": {
+      "receiver": 0.7214956284,
+      "predicted_receiver": 0.7221423741,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0832061768,
+      "predicted_total_minus_input": -0.0828661162
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.4997320175,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 1.0007896423,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2494840622,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7501630783,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 1.2502012253,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.4998245239,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 0.9998226166,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.4993171692,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.5008468628,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.001335144,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.2507152557,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.000629425,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7497825623,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0008468628,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2646636963,
+      "predicted_receiver": 0.2650239532,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0438776016,
+      "predicted_total_minus_input": 0.0436427567
+     },
+     "02": {
+      "receiver": 0.4966192245,
+      "predicted_receiver": 0.4964905808,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0068225861,
+      "predicted_total_minus_input": -0.0070188383
+     },
+     "10": {
+      "receiver": 0.5088949203,
+      "predicted_receiver": 0.5089811858,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0179901123,
+      "predicted_total_minus_input": 0.0179623716
+     },
+     "11": {
+      "receiver": 0.7611503601,
+      "predicted_receiver": 0.7611659202,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0357437134,
+      "predicted_total_minus_input": 0.0359266908
+     },
+     "12": {
+      "receiver": 1.0006198883,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0002479553,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.9989280701,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 2.28882e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2534627914,
+      "predicted_receiver": 1.2525333482,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0189151764,
+      "predicted_total_minus_input": 0.0186615468
+     },
+     "22": {
+      "receiver": 1.503663063,
+      "predicted_receiver": 1.5035094192,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.007191658,
+      "predicted_total_minus_input": 0.0070188383
+     },
+     "0L": {
+      "receiver": 0.2236223221,
+      "predicted_receiver": 0.2228918724,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0836963654,
+      "predicted_total_minus_input": -0.0833611042
+     },
+     "L0": {
+      "receiver": 0.4705247879,
+      "predicted_receiver": 0.4728491356,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0558185577,
+      "predicted_total_minus_input": -0.0543017288
+     },
+     "LL": {
+      "receiver": 0.7214097977,
+      "predicted_receiver": 0.7221405134,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0861730576,
+      "predicted_total_minus_input": -0.0848638221
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2490911484,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.4995422363,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.5001449585,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7498054504,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 0.999756813,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.9995174408,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2498626709,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.4997501373,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.2498588562,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0002307892,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.50050354,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0002641678,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7494573593,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0003118515,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   },
+   "2": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.5139341354,
+      "predicted_receiver": 0.5131511438,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0262517929,
+      "predicted_total_minus_input": 0.0263022876
+     },
+     "02": {
+      "receiver": 1.0006999969,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0002946854,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2636194229,
+      "predicted_receiver": 0.2640365696,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0350942612,
+      "predicted_total_minus_input": 0.0353451139
+     },
+     "11": {
+      "receiver": 0.7596549988,
+      "predicted_receiver": 0.7601159245,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0275192261,
+      "predicted_total_minus_input": 0.0275038237
+     },
+     "12": {
+      "receiver": 1.2480669022,
+      "predicted_receiver": 1.247212502,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0018558502,
+      "predicted_total_minus_input": 0.0016969788
+     },
+     "20": {
+      "receiver": 0.4969043732,
+      "predicted_receiver": 0.4963270763,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0073223114,
+      "predicted_total_minus_input": -0.0073458474
+     },
+     "21": {
+      "receiver": 1.0000782013,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001544952,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5028591156,
+      "predicted_receiver": 1.5036729237,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0073051453,
+      "predicted_total_minus_input": 0.0073458474
+     },
+     "0L": {
+      "receiver": 0.5052499771,
+      "predicted_receiver": 0.5055319658,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0101833344,
+      "predicted_total_minus_input": 0.0110639316
+     },
+     "L0": {
+      "receiver": 0.2536315918,
+      "predicted_receiver": 0.2537431335,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0002250671,
+      "predicted_total_minus_input": 0.0003600928
+     },
+     "LL": {
+      "receiver": 0.749786377,
+      "predicted_receiver": 0.7491296115,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0095920563,
+      "predicted_total_minus_input": -0.0088669513
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.4996213913,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.9994449615,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.251083374,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.7505149841,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.2492351532,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.5009403229,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 0.9999656677,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5000591278,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.5001411438,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0002851486,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.2493867874,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0011825562,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7501001358,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0002155304,
+      "predicted_total_minus_input": 0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2646474838,
+      "predicted_receiver": 0.2643369534,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0420131683,
+      "predicted_total_minus_input": 0.0418250506
+     },
+     "02": {
+      "receiver": 0.4964256287,
+      "predicted_receiver": 0.496081679,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0076570511,
+      "predicted_total_minus_input": -0.0078366419
+     },
+     "10": {
+      "receiver": 0.5074739456,
+      "predicted_receiver": 0.5072719747,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0145530701,
+      "predicted_total_minus_input": 0.0145439495
+     },
+     "11": {
+      "receiver": 0.7611246109,
+      "predicted_receiver": 0.7601159245,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0333118439,
+      "predicted_total_minus_input": 0.0333829928
+     },
+     "12": {
+      "receiver": 0.9996910095,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001268387,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.9989938736,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0001420975,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2522706985,
+      "predicted_receiver": 1.2531466577,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0192871094,
+      "predicted_total_minus_input": 0.0194444592
+     },
+     "22": {
+      "receiver": 1.50461483,
+      "predicted_receiver": 1.503918321,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0076847076,
+      "predicted_total_minus_input": 0.0078366419
+     },
+     "0L": {
+      "receiver": 0.251335144,
+      "predicted_receiver": 0.251073719,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0082120895,
+      "predicted_total_minus_input": 0.0076794038
+     },
+     "L0": {
+      "receiver": 0.4929599762,
+      "predicted_receiver": 0.4928738258,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0133743286,
+      "predicted_total_minus_input": -0.0142523484
+     },
+     "LL": {
+      "receiver": 0.7492313385,
+      "predicted_receiver": 0.7492469042,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0037641525,
+      "predicted_total_minus_input": 0.0040257742
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2505149841,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.4995250702,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.4999513626,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.7503204346,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 0.9998636246,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0000267029,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.250128746,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.501335144,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.250005722,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0009860992,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.498884201,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003108978,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7498369217,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0002994537,
+      "predicted_total_minus_input": 0.0
+     }
+    }
+   },
+   "4": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.5130300522,
+      "predicted_receiver": 0.5126388263,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.025094986,
+      "predicted_total_minus_input": 0.0252776525
+     },
+     "02": {
+      "receiver": 0.9999599457,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -2.19345e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2657089233,
+      "predicted_receiver": 0.2663333241,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0469083786,
+      "predicted_total_minus_input": 0.0466708406
+     },
+     "11": {
+      "receiver": 0.7624330521,
+      "predicted_receiver": 0.7631445127,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0405082703,
+      "predicted_total_minus_input": 0.0402932177
+     },
+     "12": {
+      "receiver": 1.2508745193,
+      "predicted_receiver": 1.2509464664,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0159006119,
+      "predicted_total_minus_input": 0.0158971251
+     },
+     "20": {
+      "receiver": 0.497133255,
+      "predicted_receiver": 0.4972519685,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0056095123,
+      "predicted_total_minus_input": -0.005496063
+     },
+     "21": {
+      "receiver": 0.9999723434,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0003318787,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5032405853,
+      "predicted_receiver": 1.5027480315,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0057172775,
+      "predicted_total_minus_input": 0.005496063
+     },
+     "0L": {
+      "receiver": 0.5309123993,
+      "predicted_receiver": 0.5308766947,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0618429184,
+      "predicted_total_minus_input": 0.0617533893
+     },
+     "L0": {
+      "receiver": 0.2899675369,
+      "predicted_receiver": 0.2898521265,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.1269769669,
+      "predicted_total_minus_input": 0.1281257949
+     },
+     "LL": {
+      "receiver": 0.7886505127,
+      "predicted_receiver": 0.7892189371,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.1264724731,
+      "predicted_total_minus_input": 0.1268594161
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.5002031326,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.998046875,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.2501735687,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.750705719,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.2501821518,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 0.4994411469,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 0.9995927811,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5012207031,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.499455452,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003938675,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.249578476,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0002269745,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7498531342,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0003204346,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2654495239,
+      "predicted_receiver": 0.2657509537,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0443916321,
+      "predicted_total_minus_input": 0.0441407337
+     },
+     "02": {
+      "receiver": 0.496134758,
+      "predicted_receiver": 0.4978105554,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0043973923,
+      "predicted_total_minus_input": -0.0043788893
+     },
+     "10": {
+      "receiver": 0.5148553848,
+      "predicted_receiver": 0.5140041923,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.027923584,
+      "predicted_total_minus_input": 0.0280083846
+     },
+     "11": {
+      "receiver": 0.7627897263,
+      "predicted_receiver": 0.7631445127,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0389232635,
+      "predicted_total_minus_input": 0.0389278517
+     },
+     "12": {
+      "receiver": 0.9997024536,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001916885,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0000867844,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 2.38419e-05,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2499065399,
+      "predicted_receiver": 1.2495573168,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.011387825,
+      "predicted_total_minus_input": 0.0117534598
+     },
+     "22": {
+      "receiver": 1.5016880035,
+      "predicted_receiver": 1.5021894446,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0043907166,
+      "predicted_total_minus_input": 0.0043788893
+     },
+     "0L": {
+      "receiver": 0.2910661697,
+      "predicted_receiver": 0.2897738217,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.1117935181,
+      "predicted_total_minus_input": 0.110424338
+     },
+     "L0": {
+      "receiver": 0.5476522446,
+      "predicted_receiver": 0.548421542,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0954151154,
+      "predicted_total_minus_input": 0.096843084
+     },
+     "LL": {
+      "receiver": 0.7888326645,
+      "predicted_receiver": 0.7890086654,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.1084289551,
+      "predicted_total_minus_input": 0.1088940254
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": 0.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "01": {
+      "receiver": 0.2494602203,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "02": {
+      "receiver": 0.4982528687,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "10": {
+      "receiver": 0.4996728897,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "11": {
+      "receiver": 0.749879837,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "12": {
+      "receiver": 1.0001773834,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "20": {
+      "receiver": 1.0006046295,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "21": {
+      "receiver": 1.2495174408,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "22": {
+      "receiver": 1.5009021759,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0,
+      "predicted_total_minus_input": -0.0
+     },
+     "0L": {
+      "receiver": 0.2505245209,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -8.7738e-05,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.4997367859,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0002260208,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7492351532,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0002908707,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   },
+   "10": {
+    "forward/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.5103559494,
+      "predicted_receiver": 0.5097994522,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0195608139,
+      "predicted_total_minus_input": 0.0195989044
+     },
+     "02": {
+      "receiver": 1.0006408691,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0001001358,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.2545881271,
+      "predicted_receiver": 0.2548384113,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0104026794,
+      "predicted_total_minus_input": 0.0103437048
+     },
+     "11": {
+      "receiver": 0.7560052872,
+      "predicted_receiver": 0.7552266321,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0110349655,
+      "predicted_total_minus_input": 0.0111201465
+     },
+     "12": {
+      "receiver": 1.2447137833,
+      "predicted_receiver": 1.2454397229,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0080518723,
+      "predicted_total_minus_input": -0.008453672
+     },
+     "20": {
+      "receiver": 0.5004768372,
+      "predicted_receiver": 0.5004007638,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0004911423,
+      "predicted_total_minus_input": 0.0008015276
+     },
+     "21": {
+      "receiver": 1.0003385544,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -9.537e-07,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.4997940063,
+      "predicted_receiver": 1.4995992362,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.0007867813,
+      "predicted_total_minus_input": -0.0008015276
+     },
+     "0L": {
+      "receiver": 0.4856309891,
+      "predicted_receiver": 0.4852790347,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0306282043,
+      "predicted_total_minus_input": -0.0294419307
+     },
+     "L0": {
+      "receiver": 0.2431640625,
+      "predicted_receiver": 0.2419860628,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0146665573,
+      "predicted_total_minus_input": -0.0160904784
+     },
+     "LL": {
+      "receiver": 0.7424468994,
+      "predicted_receiver": 0.7428127787,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0145130157,
+      "predicted_total_minus_input": -0.0144370467
+     }
+    },
+    "forward/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.500544548,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 1.0018386841,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.2496261597,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7506122589,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 1.2504253387,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 0.4994735718,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.0001583099,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.4999847412,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "0L": {
+      "receiver": 0.5014715195,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0010566711,
+      "predicted_total_minus_input": 0.0
+     },
+     "L0": {
+      "receiver": 0.2500162125,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0003223419,
+      "predicted_total_minus_input": -0.0
+     },
+     "LL": {
+      "receiver": 0.7498760223,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0006666183,
+      "predicted_total_minus_input": -0.0
+     }
+    },
+    "reverse/native": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2540388107,
+      "predicted_receiver": 0.2543148808,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.018404007,
+      "predicted_total_minus_input": 0.0184292138
+     },
+     "02": {
+      "receiver": 0.5004281998,
+      "predicted_receiver": 0.5009064643,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0019216537,
+      "predicted_total_minus_input": 0.0018129287
+     },
+     "10": {
+      "receiver": 0.5006217957,
+      "predicted_receiver": 0.5006668822,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0013608932,
+      "predicted_total_minus_input": 0.0013337645
+     },
+     "11": {
+      "receiver": 0.7553281784,
+      "predicted_receiver": 0.7552266321,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0203504562,
+      "predicted_total_minus_input": 0.0202527165
+     },
+     "12": {
+      "receiver": 0.9994344711,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": -0.0001659393,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 1.0001573563,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 8.39233e-05,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.2547283173,
+      "predicted_receiver": 1.2545544629,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0188245773,
+      "predicted_total_minus_input": 0.0189083779
+     },
+     "22": {
+      "receiver": 1.496711731,
+      "predicted_receiver": 1.4990935357,
+      "input_expected_total": 4.0,
+      "total_minus_input": -0.001294136,
+      "predicted_total_minus_input": -0.0018129287
+     },
+     "0L": {
+      "receiver": 0.243555069,
+      "predicted_receiver": 0.2431271301,
+      "input_expected_total": 1.0,
+      "total_minus_input": -0.0277318954,
+      "predicted_total_minus_input": -0.0284667052
+     },
+     "L0": {
+      "receiver": 0.4999237061,
+      "predicted_receiver": 0.4999373959,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0004024506,
+      "predicted_total_minus_input": -0.0001252082
+     },
+     "LL": {
+      "receiver": 0.7416267395,
+      "predicted_receiver": 0.7426086472,
+      "input_expected_total": 2.0,
+      "total_minus_input": -0.0320768356,
+      "predicted_total_minus_input": -0.0295036709
+     }
+    },
+    "reverse/parked_turn": {
+     "00": {
+      "receiver": 0.0,
+      "predicted_receiver": 0.0,
+      "input_expected_total": -0.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "01": {
+      "receiver": 0.2502298355,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "02": {
+      "receiver": 0.5004367828,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "10": {
+      "receiver": 0.5004758835,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "11": {
+      "receiver": 0.7498197556,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "12": {
+      "receiver": 0.9996147156,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "20": {
+      "receiver": 1.0012893677,
+      "predicted_receiver": 1.0,
+      "input_expected_total": 2.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "21": {
+      "receiver": 1.2503194809,
+      "predicted_receiver": 1.25,
+      "input_expected_total": 3.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "22": {
+      "receiver": 1.499382019,
+      "predicted_receiver": 1.5,
+      "input_expected_total": 4.0,
+      "total_minus_input": 0.0,
+      "predicted_total_minus_input": 0.0
+     },
+     "0L": {
+      "receiver": 0.2495622635,
+      "predicted_receiver": 0.25,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0009183884,
+      "predicted_total_minus_input": -0.0
+     },
+     "L0": {
+      "receiver": 0.5020999908,
+      "predicted_receiver": 0.5,
+      "input_expected_total": 1.0,
+      "total_minus_input": 0.0022277832,
+      "predicted_total_minus_input": 0.0
+     },
+     "LL": {
+      "receiver": 0.7485198975,
+      "predicted_receiver": 0.75,
+      "input_expected_total": 2.0,
+      "total_minus_input": -4.29153e-05,
+      "predicted_total_minus_input": -0.0
+     }
+    }
+   }
+  }
+ ]
+}

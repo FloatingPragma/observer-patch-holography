@@ -134,7 +134,7 @@ $9w_3+5w_{3.5}+2w_4+4h=0$. Every wait and handoff has zero duration
 in this class and all three ready rates are one.
 
 For a flat inertial home, a returning timelike traveller reaching
-distance $R$ obeys [the finite return bound](../../unison_thread/seat_twin/Twin.lean#L22)
+distance $R$ obeys [the finite return bound](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/seat_twin/Twin.lean#L22)
 $\tau^2+4R^2\le D^2$ with $c=1$, where $D$ is home duration.
 The early arm forces $R=0$. The late arm violates the bound even
 there. Independent relative tolerances on 3 and 2 would have to

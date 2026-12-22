@@ -1,0 +1,417 @@
+{
+  "seed": 190127035,
+  "ordinary_overlaps": [
+    {
+      "r": 0,
+      "ordinary_calibration_negative": 8388599,
+      "held_negative": 8388790,
+      "reads": 16777216,
+      "frozen_score": [
+        0.0,
+        0.0
+      ],
+      "held_excess": 0.0,
+      "exact": 0.0,
+      "simultaneous_99": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "r": 0.0625,
+      "ordinary_calibration_negative": 7863763,
+      "held_negative": 7860649,
+      "reads": 16777216,
+      "frozen_score": [
+        0.0606246218164,
+        -0.0645385211376
+      ],
+      "held_excess": 0.00198178533521,
+      "exact": 0.00195439855674,
+      "simultaneous_99": [
+        0.00190418149079,
+        0.00205938917962
+      ]
+    },
+    {
+      "r": 0.25,
+      "ordinary_calibration_negative": 6288844,
+      "held_negative": 6292393,
+      "reads": 16777216,
+      "frozen_score": [
+        0.223143551314,
+        -0.287682072452
+      ],
+      "held_excess": 0.0315554130196,
+      "exact": 0.031583942402,
+      "simultaneous_99": [
+        0.0312386901307,
+        0.0318721359086
+      ]
+    },
+    {
+      "r": 0.5,
+      "ordinary_calibration_negative": 4192854,
+      "held_negative": 4193438,
+      "reads": 16777216,
+      "frozen_score": [
+        0.405465108108,
+        -0.69314718056
+      ],
+      "held_excess": 0.130868743695,
+      "exact": 0.130812035941,
+      "simultaneous_99": [
+        0.130187580414,
+        0.131549906976
+      ]
+    },
+    {
+      "r": 0.75,
+      "ordinary_calibration_negative": 2095900,
+      "held_negative": 2097460,
+      "reads": 16777216,
+      "frozen_score": [
+        0.559615787935,
+        -1.38629436112
+      ],
+      "held_excess": 0.316341295836,
+      "exact": 0.316377019304,
+      "simultaneous_99": [
+        0.315134789633,
+        0.31754780204
+      ]
+    },
+    {
+      "r": 0.9375,
+      "ordinary_calibration_negative": 523320,
+      "held_negative": 523787,
+      "reads": 16777216,
+      "frozen_score": [
+        0.661398482245,
+        -2.77258872224
+      ],
+      "held_excess": 0.554188927581,
+      "exact": 0.554086382105,
+      "simultaneous_99": [
+        0.552059781552,
+        0.556318073609
+      ]
+    },
+    {
+      "r": 1,
+      "ordinary_calibration_negative": 0,
+      "held_negative": 0,
+      "reads": 16777216,
+      "frozen_score": [
+        0.69314718056,
+        0.0
+      ],
+      "held_excess": 0.69314718056,
+      "exact": 0.69314718056,
+      "simultaneous_99": [
+        0.69314718056,
+        0.69314718056
+      ]
+    }
+  ],
+  "common_spectral_bands": [
+    {
+      "ordinary_A": [
+        0,
+        1
+      ],
+      "ordinary_B": [
+        0,
+        1
+      ],
+      "coincidence": "5/9",
+      "relative_to_fair": 0.385081766978,
+      "matched_rate_information": 0.221640785475
+    },
+    {
+      "ordinary_A": [
+        0,
+        1
+      ],
+      "ordinary_B": [
+        1,
+        2
+      ],
+      "coincidence": "2/9",
+      "relative_to_fair": 0.154032706791,
+      "matched_rate_information": 0.129134003896
+    },
+    {
+      "ordinary_A": [
+        0,
+        1
+      ],
+      "ordinary_B": [
+        0,
+        2
+      ],
+      "coincidence": "8/15",
+      "relative_to_fair": 0.369678496299,
+      "matched_rate_information": 0.219804097076
+    },
+    {
+      "ordinary_A": [
+        0,
+        1
+      ],
+      "ordinary_B": [
+        0,
+        1,
+        2
+      ],
+      "coincidence": "10/21",
+      "relative_to_fair": 0.330070085981,
+      "matched_rate_information": 0.211962729899
+    },
+    {
+      "ordinary_A": [
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1
+      ],
+      "coincidence": "2/9",
+      "relative_to_fair": 0.154032706791,
+      "matched_rate_information": 0.129134003896
+    },
+    {
+      "ordinary_A": [
+        1,
+        2
+      ],
+      "ordinary_B": [
+        1,
+        2
+      ],
+      "coincidence": "5/9",
+      "relative_to_fair": 0.385081766978,
+      "matched_rate_information": 0.221640785475
+    },
+    {
+      "ordinary_A": [
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        2
+      ],
+      "coincidence": "1/15",
+      "relative_to_fair": 0.0462098120373,
+      "matched_rate_information": 0.0439859407912
+    },
+    {
+      "ordinary_A": [
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1,
+        2
+      ],
+      "coincidence": "5/21",
+      "relative_to_fair": 0.16503504299,
+      "matched_rate_information": 0.136416301085
+    },
+    {
+      "ordinary_A": [
+        0,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1
+      ],
+      "coincidence": "8/15",
+      "relative_to_fair": 0.369678496299,
+      "matched_rate_information": 0.219804097076
+    },
+    {
+      "ordinary_A": [
+        0,
+        2
+      ],
+      "ordinary_B": [
+        1,
+        2
+      ],
+      "coincidence": "1/15",
+      "relative_to_fair": 0.0462098120373,
+      "matched_rate_information": 0.0439859407912
+    },
+    {
+      "ordinary_A": [
+        0,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        2
+      ],
+      "coincidence": "17/25",
+      "relative_to_fair": 0.471340082781,
+      "matched_rate_information": 0.217862781622
+    },
+    {
+      "ordinary_A": [
+        0,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1,
+        2
+      ],
+      "coincidence": "17/35",
+      "relative_to_fair": 0.336671487701,
+      "matched_rate_information": 0.213571477642
+    },
+    {
+      "ordinary_A": [
+        0,
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1
+      ],
+      "coincidence": "10/21",
+      "relative_to_fair": 0.330070085981,
+      "matched_rate_information": 0.211962729899
+    },
+    {
+      "ordinary_A": [
+        0,
+        1,
+        2
+      ],
+      "ordinary_B": [
+        1,
+        2
+      ],
+      "coincidence": "5/21",
+      "relative_to_fair": 0.16503504299,
+      "matched_rate_information": 0.136416301085
+    },
+    {
+      "ordinary_A": [
+        0,
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        2
+      ],
+      "coincidence": "17/35",
+      "relative_to_fair": 0.336671487701,
+      "matched_rate_information": 0.213571477642
+    },
+    {
+      "ordinary_A": [
+        0,
+        1,
+        2
+      ],
+      "ordinary_B": [
+        0,
+        1,
+        2
+      ],
+      "coincidence": "3/7",
+      "relative_to_fair": 0.297063077383,
+      "matched_rate_information": 0.202185485408
+    }
+  ],
+  "disjoint_sectors": {
+    "relative_to_fair": 0,
+    "matched_rate_information": 0
+  },
+  "archive": [
+    {
+      "level": 0,
+      "seen": 20,
+      "source_counts": [
+        9,
+        6,
+        5
+      ],
+      "fair_comparator_nats": 0.311916231252,
+      "mark_only_nats": 0.130812035941,
+      "source_information_nats": 0.181104195311
+    },
+    {
+      "level": 1,
+      "seen": 80,
+      "source_counts": [
+        37,
+        21,
+        22
+      ],
+      "fair_comparator_nats": 0.320580571009,
+      "mark_only_nats": 0.103346728724,
+      "source_information_nats": 0.217233842285
+    },
+    {
+      "level": 2,
+      "seen": 320,
+      "source_counts": [
+        166,
+        88,
+        66
+      ],
+      "fair_comparator_nats": 0.359570099915,
+      "mark_only_nats": 0.17887632357,
+      "source_information_nats": 0.180693776345
+    },
+    {
+      "level": 6,
+      "seen": 81920,
+      "source_counts": [
+        41075,
+        20428,
+        20417
+      ],
+      "fair_comparator_nats": 0.347546636249,
+      "mark_only_nats": 0.131656915997,
+      "source_information_nats": 0.215889720252
+    },
+    {
+      "level": 12,
+      "seen": 5242880,
+      "source_counts": [
+        2622097,
+        1310875,
+        1309908
+      ],
+      "fair_comparator_nats": 0.346660450498,
+      "mark_only_nats": 0.130982185397,
+      "source_information_nats": 0.215678265101
+    },
+    {
+      "level": 13,
+      "seen": 5242880,
+      "source_counts": [
+        2620504,
+        1312204,
+        1310172
+      ],
+      "fair_comparator_nats": 0.346449844217,
+      "mark_only_nats": 0.130926865869,
+      "source_information_nats": 0.215522978347
+    }
+  ],
+  "archive_exact": {
+    "relative_to_fair": 0.34657359028,
+    "source_information": 0.215761554339
+  }
+}

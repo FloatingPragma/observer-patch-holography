@@ -1,0 +1,7 @@
+# OW-22 observable and evidence design
+
+The target is “linear inter-charge potential, ~1 GeV/fm (Cornell)”. The named law, exact preparations, native services, public choices, observer outcomes, failure categories and falsifiers appear in the two original protocols included in the source. The previous results and physical comparators were known in advance. The follow-up is exploratory. The original protocol digests and retrospective additions are recorded with the local versions. [Study design](reading/row_design.md) · [Exchange instrument design](reading/bank_design.md) · [Chronology](PREREG.json)
+
+The persistent material, reference basis, stationary replenished pair, tile singlet filters, two-direction routes, phase standard, pure polarization pins and calibrated parity cost are supplied. The local cost is fixed by the measured exchange generator. Respectively renewing the material, crossing two clouds and varying the pin separation change the readings. Nothing in the source commissions an unscreened fundamental pair or a physical string tension.
+
+Renewing the interior removes the stationary-source differences. Opening a seam between two admitted local singlets reduces joint survival from one to 5/9. Reversing or parking the separate exchange hand respectively reverses or erases its measured interference. The checked lower and upper work bounds cross between one and ten hops. [Replays](VALIDATION.json)

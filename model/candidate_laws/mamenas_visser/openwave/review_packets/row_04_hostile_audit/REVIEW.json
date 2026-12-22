@@ -1,0 +1,146 @@
+{
+  "schema": "oph.mv.ow04.hostile_audit.v1",
+  "review_date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "reviewers": [
+    "Codex /root",
+    "Codex /root/hostile_ow04 (independent scientific reviewer)"
+  ],
+  "source_head_at_audit": "5678affbc58c4e9fae036ffa48caae817c6e42ff",
+  "historical_candidate_source": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+  "prepared_source_pin": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "input_sha256": {
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/SOURCE.sha256": "8d0b05591cdd169370c63960abcf21c4970e1db47702a456f2bae117dde44263",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/REVIEW.json": "81fbf9368d3a994ceebef75124234eec9b81bb3bd68df070c35f7ec93affe6af",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/INDEPENDENT_REVIEW.md": "ee6542491defd68ae492e678737490aada82005f6d5fb8e1d1a8932f120be845",
+    "model/candidate_laws/mamenas_visser/openwave/release/row_04/CHECKLIST.md": "8a7f5e8a9563e9d40251acc882538802a9a3e187e0f5357dcefe71bae1d8388c",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/submission/REVIEW.json": "d9d9b6b927590754b8509c0b8e1c9b8755894c2450f22d4a2b0c663a3e00e54d",
+    "model/candidate_laws/mamenas_visser/openwave/electron_transport/reviews/stability.md": "4702652bea829ac38f3b3b75f3507781c5cc027f9b751b32510518731718d1dd"
+  },
+  "local_finite_assessment": "demonstrated",
+  "finite_observation": "PASS on the declared12port matched-history polarization release; later number/sign/source constructions are separately scoped",
+  "full_credit_expected": false,
+  "filing_verdict": "HOLD",
+  "submittable": false,
+  "new_mathematical_blocker": false,
+  "findings": [
+    {
+      "id": "H4-01",
+      "priority": "high",
+      "status": "OPEN",
+      "items": [
+        "A6",
+        "C7",
+        "D6",
+        "G8"
+      ],
+      "finding": "Independent provenance of the outcome-deciding paired mixed-endpoint completion is unestablished. Later operational calibration discharges the finite premise on that implementation but does not date its design choice.",
+      "resolution": "Original independent constraint/source selecting the relevant paired rule, or a proved independently justified domain making the claimed conclusion insensitive to this choice."
+    },
+    {
+      "id": "H4-02",
+      "priority": "scope",
+      "status": "VERIFIED boundary",
+      "items": [
+        "A4",
+        "A7",
+        "B2",
+        "B6",
+        "D1"
+      ],
+      "finding": "Matched-history home localization, separate-history frame-adjusted readout and survival of a mobile mark are distinct. Full exchange preserves a mobile mark but gives3/60 and5/60homeat150; original unadjusted separate-history detector gives12/60. No broader failure of particle survival inferred."
+    },
+    {
+      "id": "H4-03",
+      "priority": "scope",
+      "status": "VERIFIED boundary",
+      "items": [
+        "A5",
+        "B4",
+        "D2",
+        "D5"
+      ],
+      "finding": "Retained-negative number protection requires its exact common-service, material-parity, branch-order and environment premises. Seam-dependent covariant and auxiliary/parity controls remain counterexamples to broader statements."
+    },
+    {
+      "id": "H4-04",
+      "priority": "filing",
+      "status": "UNFULFILLED historical G1/D3",
+      "items": [
+        "G1",
+        "D3",
+        "F2",
+        "F3",
+        "F4",
+        "G9"
+      ],
+      "finding": "Historical pilot/prediction were known; no cited public pre-draw/upstream registration supports prospective standing. Prepared held-history streams were not executed by this audit. Public source/pin/version checks and owner release remain distinct."
+    }
+  ],
+  "checks": {
+    "source_manifest_entries": 27,
+    "source_manifest_matches": 27,
+    "root_row_and_release_tests_passed": 35,
+    "independent_reviewer_focused_tests_passed": 15,
+    "test_counts_are_overlapping_not_summed": true,
+    "historical_archive_replays": [
+      {
+        "path": "openwave/mamenas_visser/row_04/OW-04.zip",
+        "sha256": "26526001c12a459965c1fc9bcc94fe03a34ba2ebf4f1c369a114e11c6a44e908",
+        "bytes": 233179,
+        "files": 33
+      },
+      {
+        "path": "openwave/mamenas_visser/row_04/transport_01/OW-04.zip",
+        "sha256": "109d0b245604fd8d43199588598a0845591f336414bd94fd953594e05ba6bb3d",
+        "bytes": 2024060,
+        "files": 192
+      }
+    ],
+    "scientific_reader_mutations": "MUTATIONS.json",
+    "provenance_and_archival_Lean_replays": "SCOPE_CHECKS.json",
+    "independent_alternative": "scientific/MATCHED_CONTROLS.json"
+  },
+  "original_sources_and_packets_preserved": true,
+  "held_streams_executed": false,
+  "observer_atlas_priority_review": {
+    "path": "model/candidate_laws/mamenas_visser/openwave/observer_atlas/priorities.json",
+    "sha256": "7e62c972bcc7c3b492655cb0eb021ea05ba642058e99273b37bd93a48ed34a3d",
+    "retained_order": [
+      20,
+      22,
+      26,
+      2
+    ],
+    "decision": "Unchanged. Existing measured source/force/energy/gravity decisions retain priority. Additional simulation cannot establish missing historical endpoint-choice provenance; the finite measurement/theorem precursor is already demonstrated at its declared scope."
+  },
+  "active_status_correction": "Retain localDemonstrated finite record; add official IntervalEcho partial and explicit A6/C7/D6 full-creditHOLD to scorecard and audit links. No modelgrade promoted or upstreamaward asserted.",
+  "upstream": {
+    "recorded_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+    "official_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea Interval Echo",
+    "official_row04_mark": "partial",
+    "read_web_pages": [
+      "https://github.com/openwave-labs/openwave/pulls",
+      "https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md"
+    ],
+    "open_PRs_seen": 0,
+    "exact_default_HEAD_refreshed": false,
+    "qualification": "Rendered current pages were read; exact defaultHEAD and source/pin/canonical links need refresh before a filing. No current release authorization or pin change is inferred."
+  },
+  "owner_instruction": "No PRs or pushes",
+  "external_mutations": [],
+  "report_sha256": "2022fbb416c431556beb238cea8beab751861fb0c7d943d1b41a14f608972986",
+  "scientific_report_sha256": "3e58d6c29f43536651ef7f94aee05e13dc8acc5b33a9e2d3b5b05561b3746f2a",
+  "final_validation": {
+    "path": "FINAL_CHECKS.json",
+    "sha256": "fd9fd150cf07225091e034252bd5a68a37c789fd2a0dbb9f528b4d6a63f9056f",
+    "evaluation_exit": 0,
+    "private_links_exit": 0,
+    "docs_policy_exit": 0,
+    "particle_packet_tests_passed": 598
+  }
+}

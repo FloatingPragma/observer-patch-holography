@@ -6,7 +6,7 @@ From the repository root, install [the dependencies](../../requirements.txt) wit
 python -m model run --list
 python -m model run unison_spindle --seed 1990003 --observer 16
 python -m model run unison_loom --seed 1990003 --observer 16
-python -m model run unison_relay --seed 2025012 --observer 5
+python -m model run folio --seed 1990003 --observer 16
 ~~~
 
 Default settings are `--level 0 --seed 1990003 --observer 0`. Levels 0, 1 and 2 have 20, 80 and 320 homes. Homes are numbered from zero. Use `--output reading.json` for a new file or omit it for JSON on standard output. The seed and level describe the run. They are outside the observer's records.
@@ -38,10 +38,14 @@ The runner performs input and output checks. It cannot certify that a custom pro
 
 ## Compare existing laws
 
-[The Unison adapters](../candidate_laws/common/run_unison.py) call the native Python settlement and delivery code for Spindle, Loom, Thread and Reply. They export the selected home's own active writes from its verified delivery. A run of this command is a native calculation. The [Collider](https://github.com/muellerberndt/large-defect-collider) and the individual candidates' replay instructions provide the independent forward execution used in published experiments.
+[The Unison adapters](../candidate_laws/common/run_unison.py) call the native Python settlement and delivery code for Spindle and Loom. They export the selected home's own active writes from its verified delivery. The [Collider](https://github.com/muellerberndt/large-defect-collider) and the individual candidates' replay instructions provide the independent forward execution used in published experiments.
 
 Each active record has a local version, three contacts in visit order, a hand sign (zero for no read) and the corner readings. Each contact gives the peer, its recorded word, the two loads before and after in local-first order, the offers `lo` and `hi` ordered by home number, and the closing meter. Match contacts at two receivers before comparing clocks. A local version number alone supplies no physical duration.
 
+Folio returns one record for each of the selected home's twelve accounts, called tabs. Compare the number of attempts, approvals and payments on each tab. For a clock comparison across 80 homes, run `python -m model run folio --level 1 --seed 20270714 --observer 0`.
+
 ## Share a result
+
+The [search](../candidate_laws/README.md#criteria-for-one-law) asks how both quantum mechanics and curved 3+1D spacetime emerge from the same records. Tell readers which probabilities, memory updates and geometry you supplied, which ones follow from repair, and what further reading your explanation predicts. A contribution can address just one of these questions.
 
 [Pull requests](https://github.com/FloatingPragma/observer-patch-holography/compare) adding interesting laws are welcome. Give the rule, what memory survives a contact, one command, the preparation, and a reading someone else can check. Include failures, controls and any assumptions the observer needs. A counterexample to a [proposed test](../candidate_laws/REQUIREMENTS.md) is useful research too. The runner assigns no grade.

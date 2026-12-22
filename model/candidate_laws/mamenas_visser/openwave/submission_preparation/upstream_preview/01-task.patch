@@ -1,0 +1,81 @@
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 245d49d772bcc26a060133013fa2a91a871eee5e..57f5361ae0d076e46240906c1ef60b2b03f74a0e 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -17,6 +17,7 @@
+ 
+ | TaskID | Title | Description | Gated By |
+ | --- | --- | --- | --- |
++| 🚧 M10.5 | [Gravity and horizon evidence](tasks/m10_5_task_details.md) | Reproduce four local Mamenas–Visser component measurements and retain their limits. | Owner nomination and scientifically complete criteria |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..451773bd02d6b02c9cd044c2f67b7a4f11149387
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_5_task_details.md
+@@ -0,0 +1,63 @@
++# M10.5 · Mamenas–Visser gravity and horizon evidence
++
++This is an unfiled local layout preview against OpenWave 88bc2174. M10.5 is the first unused slot at that base. No number was allocated upstream, the results were known beforehand, and the owner has proposed no replacement for the Interval Echo pin.
++
++**Scope**: Reproduce the specified overlap, entropy, metric and screen comparisons on the local Mamenas–Visser research source. The four complete criteria stay open. No matrix change or pin move is requested.
++
++## OW-19
++
++Observers changed a fixed-marginal overlap charge by +0.05770 nats. Four pure-pair controls predicted the remote reception change and the response of a separately launched probe.
++
++Identify the same conserved overlap stress on proper balls, its positive active sign at ordinary coupling, and a radial distribution predicted before orbital or lensing measurements. A literal state claim additionally needs stability, neutrality and mass of one object.
++
++The local reproduction uses these already examined inputs and code.
++
++| File | SHA-256 |
++| --- | --- |
++| `inputs-sparc.json.gz` | `f139e950237b9f2babca03420ba67dc641c647cdb377eef4f43931c7cf2430f1` |
++| `inputs.json` | `9feb60f469161b1a1187b8efabc3c7ce0e6f44b04d767a1c3e023f5f773e4e84` |
++| `headline.py` | `d42d3b88bb56329e27a659d8f033fb1d68cd5f4f0b9502c66ca96572dbe07ecb` |
++
++## OW-26
++
++A weak source inside a whole cell changed the exterior entropy score by 0.255986 against 0.255843 predicted. Three ordinary sources exclude a common additive price for the two measured repair-energy bands.
++
++Jointly identify area, conserved ordinary stress and coupling on a nested family of the same sources. Test the resulting held two-mass response in the weak-field limit.
++
++The local reproduction uses these already examined inputs and code.
++
++| File | SHA-256 |
++| --- | --- |
++| `inputs.json` | `d9f8d70a79cc2e8a59ba55eb4f8da53dc00a4ec7ba9164869fe693677fb092f6` |
++| `headline.py` | `1b5bbc18b42d25d7d911bb364abed589e2c59fd1d4508b4d17dd35a33ba960f4` |
++
++## OW-27
++
++Two calibrated rulers give opposite signed area derivatives on one regional entropy transfer. Pure-source controls account for the detection change on an independent twelve-link probe.
++
++Identify a clock and a light signal on the same source-bearing geometry, then predict a deflection and a gravitational timing shift that survives the measured source background.
++
++The local reproduction uses these already examined inputs and code.
++
++| File | SHA-256 |
++| --- | --- |
++| `inputs.json` | `3f4cda79e91e9710d5f3c64bc80ec4018429db60a97581834323e393e243d65a` |
++| `headline.py` | `6dc364f27b5b943e2c01c63346022ad39e52894983ed046e3696f484a5899a65` |
++
++## OW-28
++
++Assuming a complete de Sitter horizon with the canonical cell price, level 202 gives Λ = 1.070822795 × 10⁻⁵² m⁻². Level 212 lowers the result by 1,048,576. The level-202 prediction lies 4.28 posterior standard deviations below the released flat-ΛCDM BAO+CMB mean.
++
++Derive the accessible physical horizon and its level without the sky amplitude. Test a clock-and-distance expansion history, including any proposed correction, on independent records.
++
++The local reproduction uses these already examined inputs and code.
++
++| File | SHA-256 |
++| --- | --- |
++| `inputs-desi.txt.gz` | `4068590852fb763e917e914160174cde451e57d4468f9f4febb8b1ff9a18ecc4` |
++| `inputs.json` | `6d0a16a65f9d93fd7543f4f4ccf52c80399268f10aaf46504586da7de21aa3c7` |
++| `headline.py` | `4bba5abf353edf5552f60b13365e949bb0f30778012824d9c6eb21e817d86b7f` |
++
++## Source and governance
++
++The public ancestor is RER `6bf94c39e82f255cdcab6e01a8593a3ba70c69d3`. The local science bundle supplies `70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555`. Production and independent reviewer calculations are separate. An award request would require physical and prospective evidence, an accessible source and owner release. [Published current law](../m10_theory_canonical.md)

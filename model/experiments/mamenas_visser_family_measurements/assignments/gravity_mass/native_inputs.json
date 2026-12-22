@@ -1,0 +1,846 @@
+{
+  "raw_sha256": {
+    "clock-transfer.json": "327e8a25f214e782fc31f4cc5a38ce2894288dc2b60da59ace5c451876dc7389",
+    "geometry.json": "731c7f37ecd7fef1702a8f2bda85b821400099ac7782f6239874a104bfae99d2",
+    "row26_stationarity/receipts.json": "ea19015b75f4897db5ed50849a7dc79fb2d5e4452863e2e6f1de9d79d44ffd2b"
+  },
+  "origin": "oph-meta/temp/mamenas_visser_gravity",
+  "clock": {
+    "trains_per_gate": 131072,
+    "arms": [
+      {
+        "source_z_probability": 0.0,
+        "hand": "xy",
+        "port_banks": [
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1049254,
+            "independent_spin_hits": 623814,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249246072554,
+              0.251132865175
+            ]
+          },
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1048782,
+            "independent_spin_hits": 623300,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249040247552,
+              0.250926398575
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "direction": "A to B",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4326112,
+                "receiver_ticks_squared": 151383186
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16911893,
+                "receiver_ticks_squared": 2215825391
+              }
+            ]
+          },
+          {
+            "direction": "B to A",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4326992,
+                "receiver_ticks_squared": 151394268
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16904442,
+                "receiver_ticks_squared": 2213622252
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_z_probability": 0.0,
+        "hand": "xz",
+        "port_banks": [
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1047688,
+            "independent_spin_hits": 622481,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.248712289495,
+              0.25059741729
+            ]
+          },
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1049401,
+            "independent_spin_hits": 624201,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249401042107,
+              0.251288317509
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "direction": "A to B",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4326188,
+                "receiver_ticks_squared": 151373864
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16914298,
+                "receiver_ticks_squared": 2216708116
+              }
+            ]
+          },
+          {
+            "direction": "B to A",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4328446,
+                "receiver_ticks_squared": 151526440
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16905002,
+                "receiver_ticks_squared": 2214158524
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_z_probability": 0.25,
+        "hand": "xy",
+        "port_banks": [
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1308792,
+            "independent_spin_hits": 778497,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.311196132595,
+              0.313257711491
+            ]
+          },
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1048178,
+            "independent_spin_hits": 623632,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249173192858,
+              0.25105975835
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "direction": "A to B",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 3485336,
+                "receiver_ticks_squared": 98888458
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 13550861,
+                "receiver_ticks_squared": 1425262427
+              }
+            ]
+          },
+          {
+            "direction": "B to A",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 5408189,
+                "receiver_ticks_squared": 235316197
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 21140493,
+                "receiver_ticks_squared": 3457265479
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_z_probability": 0.25,
+        "hand": "xz",
+        "port_banks": [
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1048825,
+            "independent_spin_hits": 623371,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249068678619,
+              0.250954918293
+            ]
+          },
+          {
+            "bookings": 4194304,
+            "recorded_ticks": 1049735,
+            "independent_spin_hits": 624430,
+            "spin_click_given_tick": 0.594467296237,
+            "spin_tick_rate_99": [
+              0.249492742496,
+              0.251380303456
+            ]
+          }
+        ],
+        "routes": [
+          {
+            "direction": "A to B",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4327501,
+                "receiver_ticks_squared": 151442885
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16899062,
+                "receiver_ticks_squared": 2212608114
+              }
+            ]
+          },
+          {
+            "direction": "B to A",
+            "gates": [
+              {
+                "sender_ticks": 32,
+                "total_receiver_ticks": 4328456,
+                "receiver_ticks_squared": 151548246
+              },
+              {
+                "sender_ticks": 128,
+                "total_receiver_ticks": 16908369,
+                "receiver_ticks_squared": 2215078295
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allowed_rate_rectangle": [
+      0.2,
+      0.4
+    ]
+  },
+  "screen_conformal_control": {
+    "conformal_log": "a*(x^2+y^2+z^2-1)^2/4",
+    "screen": "x^2+y^2+z^2=1",
+    "station_point": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "ricci_scalar": "-12*a",
+    "einstein_diagonal": [
+      "-4*a",
+      "4*a",
+      "4*a",
+      "0"
+    ],
+    "schwarzschild_or_friedmann_assumptions": "none",
+    "elapsed_proper_time_on_screen": "same dt for each stationary observer",
+    "null_observations": "same unparametrized light rays and endpoints; affine parametrization away from screen need not agree"
+  },
+  "cell": {
+    "source_chambers": {
+      "-0.125": {
+        "0-1": {
+          "trials": 524288,
+          "ticks": 1049076,
+          "distance_interval": [
+            0.99438577132,
+            1.0066061749
+          ],
+          "exact_distance": 1.0
+        },
+        "0-5": {
+          "trials": 524288,
+          "ticks": 1051050,
+          "distance_interval": [
+            0.99625972612,
+            1.0084973743
+          ],
+          "exact_distance": 1.0
+        },
+        "0-7": {
+          "trials": 524288,
+          "ticks": 1050842,
+          "distance_interval": [
+            0.9960622678,
+            1.0082980991
+          ],
+          "exact_distance": 1.0
+        },
+        "0-10": {
+          "trials": 524288,
+          "ticks": 1048082,
+          "distance_interval": [
+            0.9934421492,
+            1.0056538683
+          ],
+          "exact_distance": 1.0
+        },
+        "0-11": {
+          "trials": 524288,
+          "ticks": 1046674,
+          "distance_interval": [
+            0.99210551,
+            1.0043049264
+          ],
+          "exact_distance": 1.0
+        },
+        "1-5": {
+          "trials": 524288,
+          "ticks": 1047414,
+          "distance_interval": [
+            0.99280800495,
+            1.0050138874
+          ],
+          "exact_distance": 1.0
+        },
+        "1-7": {
+          "trials": 524288,
+          "ticks": 1048760,
+          "distance_interval": [
+            0.99408578678,
+            1.0063034296
+          ],
+          "exact_distance": 1.0
+        },
+        "1-8": {
+          "trials": 524288,
+          "ticks": 1047796,
+          "distance_interval": [
+            0.99317064431,
+            1.0053798645
+          ],
+          "exact_distance": 1.0
+        },
+        "1-9": {
+          "trials": 524288,
+          "ticks": 1051182,
+          "distance_interval": [
+            0.99638503621,
+            1.0086238374
+          ],
+          "exact_distance": 1.0
+        },
+        "2-3": {
+          "trials": 524288,
+          "ticks": 1309481,
+          "distance_interval": [
+            1.2416028967,
+            1.2560785038
+          ],
+          "exact_distance": 1.25
+        },
+        "2-4": {
+          "trials": 524288,
+          "ticks": 1312273,
+          "distance_interval": [
+            1.2442535901,
+            1.2587531957
+          ],
+          "exact_distance": 1.25
+        },
+        "2-6": {
+          "trials": 524288,
+          "ticks": 1312349,
+          "distance_interval": [
+            1.2443257436,
+            1.2588260025
+          ],
+          "exact_distance": 1.25
+        },
+        "2-10": {
+          "trials": 524288,
+          "ticks": 1308219,
+          "distance_interval": [
+            1.2404047686,
+            1.2548695272
+          ],
+          "exact_distance": 1.25
+        },
+        "2-11": {
+          "trials": 524288,
+          "ticks": 1310525,
+          "distance_interval": [
+            1.2425940583,
+            1.2570786395
+          ],
+          "exact_distance": 1.25
+        },
+        "3-4": {
+          "trials": 524288,
+          "ticks": 1313750,
+          "distance_interval": [
+            1.2456558379,
+            1.2601681377
+          ],
+          "exact_distance": 1.25
+        },
+        "3-6": {
+          "trials": 524288,
+          "ticks": 1312821,
+          "distance_interval": [
+            1.2447738553,
+            1.2592781709
+          ],
+          "exact_distance": 1.25
+        },
+        "3-8": {
+          "trials": 524288,
+          "ticks": 1311902,
+          "distance_interval": [
+            1.2439013667,
+            1.2583977837
+          ],
+          "exact_distance": 1.25
+        },
+        "3-9": {
+          "trials": 524288,
+          "ticks": 1308798,
+          "distance_interval": [
+            1.2409544644,
+            1.2554242003
+          ],
+          "exact_distance": 1.25
+        },
+        "4-5": {
+          "trials": 524288,
+          "ticks": 1314958,
+          "distance_interval": [
+            1.2468027004,
+            1.2613253818
+          ],
+          "exact_distance": 1.25
+        },
+        "4-9": {
+          "trials": 524288,
+          "ticks": 1306707,
+          "distance_interval": [
+            1.2389692939,
+            1.253421054
+          ],
+          "exact_distance": 1.25
+        },
+        "4-11": {
+          "trials": 524288,
+          "ticks": 1312397,
+          "distance_interval": [
+            1.2443713143,
+            1.2588719857
+          ],
+          "exact_distance": 1.25
+        },
+        "5-9": {
+          "trials": 524288,
+          "ticks": 1314003,
+          "distance_interval": [
+            1.2458960334,
+            1.2604105076
+          ],
+          "exact_distance": 1.25
+        },
+        "5-11": {
+          "trials": 524288,
+          "ticks": 1311712,
+          "distance_interval": [
+            1.2437209828,
+            1.2582157667
+          ],
+          "exact_distance": 1.25
+        },
+        "6-7": {
+          "trials": 524288,
+          "ticks": 1313261,
+          "distance_interval": [
+            1.2451915865,
+            1.2596996837
+          ],
+          "exact_distance": 1.25
+        },
+        "6-8": {
+          "trials": 524288,
+          "ticks": 1312347,
+          "distance_interval": [
+            1.2443238448,
+            1.2588240865
+          ],
+          "exact_distance": 1.25
+        },
+        "6-10": {
+          "trials": 524288,
+          "ticks": 1309922,
+          "distance_interval": [
+            1.242021577,
+            1.2565009749
+          ],
+          "exact_distance": 1.25
+        },
+        "7-8": {
+          "trials": 524288,
+          "ticks": 1309340,
+          "distance_interval": [
+            1.2414690329,
+            1.255943428
+          ],
+          "exact_distance": 1.25
+        },
+        "7-10": {
+          "trials": 524288,
+          "ticks": 1309562,
+          "distance_interval": [
+            1.2416797972,
+            1.2561561005
+          ],
+          "exact_distance": 1.25
+        },
+        "8-9": {
+          "trials": 524288,
+          "ticks": 1310114,
+          "distance_interval": [
+            1.2422038596,
+            1.2566849079
+          ],
+          "exact_distance": 1.25
+        },
+        "10-11": {
+          "trials": 524288,
+          "ticks": 1308171,
+          "distance_interval": [
+            1.240359198,
+            1.2548235439
+          ],
+          "exact_distance": 1.25
+        }
+      },
+      "0.125": {
+        "0-1": {
+          "trials": 524288,
+          "ticks": 1049703,
+          "distance_interval": [
+            0.9949809939,
+            1.0072068752
+          ],
+          "exact_distance": 1.0
+        },
+        "0-5": {
+          "trials": 524288,
+          "ticks": 1048750,
+          "distance_interval": [
+            0.9940762936,
+            1.006293849
+          ],
+          "exact_distance": 1.0
+        },
+        "0-7": {
+          "trials": 524288,
+          "ticks": 1048092,
+          "distance_interval": [
+            0.99345164238,
+            1.0056634488
+          ],
+          "exact_distance": 1.0
+        },
+        "0-10": {
+          "trials": 524288,
+          "ticks": 1048317,
+          "distance_interval": [
+            0.9936652389,
+            1.0058790112
+          ],
+          "exact_distance": 1.0
+        },
+        "0-11": {
+          "trials": 524288,
+          "ticks": 1046222,
+          "distance_interval": [
+            0.99167641859,
+            1.0038718852
+          ],
+          "exact_distance": 1.0
+        },
+        "1-5": {
+          "trials": 524288,
+          "ticks": 1049153,
+          "distance_interval": [
+            0.99445886882,
+            1.0066799451
+          ],
+          "exact_distance": 1.0
+        },
+        "1-7": {
+          "trials": 524288,
+          "ticks": 1051466,
+          "distance_interval": [
+            0.9966546428,
+            1.0088959248
+          ],
+          "exact_distance": 1.0
+        },
+        "1-8": {
+          "trials": 524288,
+          "ticks": 1047113,
+          "distance_interval": [
+            0.99252226036,
+            1.0047255127
+          ],
+          "exact_distance": 1.0
+        },
+        "1-9": {
+          "trials": 524288,
+          "ticks": 1049772,
+          "distance_interval": [
+            0.99504649687,
+            1.0072729809
+          ],
+          "exact_distance": 1.0
+        },
+        "2-3": {
+          "trials": 524288,
+          "ticks": 1306842,
+          "distance_interval": [
+            1.2390974613,
+            1.2535503819
+          ],
+          "exact_distance": 1.25
+        },
+        "2-4": {
+          "trials": 524288,
+          "ticks": 1308966,
+          "distance_interval": [
+            1.2411139617,
+            1.2555851417
+          ],
+          "exact_distance": 1.25
+        },
+        "2-6": {
+          "trials": 524288,
+          "ticks": 1311848,
+          "distance_interval": [
+            1.2438500997,
+            1.2583460525
+          ],
+          "exact_distance": 1.25
+        },
+        "2-10": {
+          "trials": 524288,
+          "ticks": 1309143,
+          "distance_interval": [
+            1.2412820034,
+            1.255754705
+          ],
+          "exact_distance": 1.25
+        },
+        "2-11": {
+          "trials": 524288,
+          "ticks": 1311740,
+          "distance_interval": [
+            1.2437475657,
+            1.2582425902
+          ],
+          "exact_distance": 1.25
+        },
+        "3-4": {
+          "trials": 524288,
+          "ticks": 1314147,
+          "distance_interval": [
+            1.2460327455,
+            1.2605484572
+          ],
+          "exact_distance": 1.25
+        },
+        "3-6": {
+          "trials": 524288,
+          "ticks": 1310808,
+          "distance_interval": [
+            1.2428627353,
+            1.257349749
+          ],
+          "exact_distance": 1.25
+        },
+        "3-8": {
+          "trials": 524288,
+          "ticks": 1309659,
+          "distance_interval": [
+            1.2417718878,
+            1.256249025
+          ],
+          "exact_distance": 1.25
+        },
+        "3-9": {
+          "trials": 524288,
+          "ticks": 1310627,
+          "distance_interval": [
+            1.242690896,
+            1.2571763539
+          ],
+          "exact_distance": 1.25
+        },
+        "4-5": {
+          "trials": 524288,
+          "ticks": 1310007,
+          "distance_interval": [
+            1.242102275,
+            1.2565824036
+          ],
+          "exact_distance": 1.25
+        },
+        "4-9": {
+          "trials": 524288,
+          "ticks": 1311488,
+          "distance_interval": [
+            1.2435083197,
+            1.2580011783
+          ],
+          "exact_distance": 1.25
+        },
+        "4-11": {
+          "trials": 524288,
+          "ticks": 1311549,
+          "distance_interval": [
+            1.2435662325,
+            1.2580596153
+          ],
+          "exact_distance": 1.25
+        },
+        "5-9": {
+          "trials": 524288,
+          "ticks": 1309382,
+          "distance_interval": [
+            1.2415089072,
+            1.2559836633
+          ],
+          "exact_distance": 1.25
+        },
+        "5-11": {
+          "trials": 524288,
+          "ticks": 1312222,
+          "distance_interval": [
+            1.2442051712,
+            1.2587043385
+          ],
+          "exact_distance": 1.25
+        },
+        "6-7": {
+          "trials": 524288,
+          "ticks": 1312308,
+          "distance_interval": [
+            1.2442868187,
+            1.2587867251
+          ],
+          "exact_distance": 1.25
+        },
+        "6-8": {
+          "trials": 524288,
+          "ticks": 1311760,
+          "distance_interval": [
+            1.2437665535,
+            1.2582617499
+          ],
+          "exact_distance": 1.25
+        },
+        "6-10": {
+          "trials": 524288,
+          "ticks": 1309773,
+          "distance_interval": [
+            1.2418801181,
+            1.2563582352
+          ],
+          "exact_distance": 1.25
+        },
+        "7-8": {
+          "trials": 524288,
+          "ticks": 1310282,
+          "distance_interval": [
+            1.2423633569,
+            1.2568458493
+          ],
+          "exact_distance": 1.25
+        },
+        "7-10": {
+          "trials": 524288,
+          "ticks": 1310313,
+          "distance_interval": [
+            1.242392788,
+            1.2568755468
+          ],
+          "exact_distance": 1.25
+        },
+        "8-9": {
+          "trials": 524288,
+          "ticks": 1306858,
+          "distance_interval": [
+            1.2391126515,
+            1.2535657097
+          ],
+          "exact_distance": 1.25
+        },
+        "10-11": {
+          "trials": 524288,
+          "ticks": 1310152,
+          "distance_interval": [
+            1.2422399364,
+            1.2567213113
+          ],
+          "exact_distance": 1.25
+        }
+      }
+    },
+    "probe_change_link_2_3": {
+      "trials": 524288,
+      "ticks": 1050315,
+      "distance_interval": [
+        0.99556197683,
+        1.0077932045
+      ],
+      "exact_distance": 1.0
+    },
+    "source_entropy_slopes": {
+      "xy": {
+        "exact": 0.36620409622,
+        "from_external_spin": 0.36772403141,
+        "simultaneous_99": [
+          0.32811826135,
+          0.40786523545
+        ]
+      },
+      "yx": {
+        "exact": -0.36620409622,
+        "from_external_spin": -0.37215874998,
+        "simultaneous_99": [
+          -0.3956815282,
+          -0.34886617909
+        ]
+      }
+    },
+    "regional_seed": 260419,
+    "joint_risk": 0.01
+  }
+}

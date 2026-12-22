@@ -1,0 +1,338 @@
+{
+  "source_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "level202_chronometer_windows.py": "38e1135e0060e2f4b638a4e8730231ce210c0aed265f63a2f2c7cb26fd0abff1",
+    "level202_chronometers.py": "c6d91cc883cdb1ae5d7580929f85d9083867068e21678c5c975321fcb612c8b5"
+  },
+  "H_Lambda_level202": 55.26744969,
+  "nominal_drag_Mpc": 147.09,
+  "DES_supernova_width": {
+    "exponent": 1.003,
+    "statistical": 0.005,
+    "systematic": 0.01
+  },
+  "fixed_readout": {
+    "parameters": {
+      "mu": 0.486613482,
+      "rd": 147.09,
+      "b": 1.0
+    },
+    "H0_km_s_Mpc": 67.38581078,
+    "total_chi2": 21.46585313,
+    "BAO_chi2": 21.46585313,
+    "BAO_readings": [
+      8.026988422,
+      13.4402053,
+      22.5462789,
+      17.59990294,
+      19.95265119,
+      21.8435448,
+      17.34581361,
+      27.84617464,
+      13.85543337,
+      30.00675329,
+      12.6802262,
+      8.467384107,
+      38.76693933
+    ],
+    "SN_width_displacement_in_reported_sigma": -0.2683281573,
+    "galaxy_age_window_predictions_km_s_Mpc": [
+      84.1129107,
+      100.34445,
+      118.0192548
+    ],
+    "age_chi2_at_BAO_parameters": 6.608588167
+  },
+  "free_drag": {
+    "parameters": {
+      "mu": 0.4234101827,
+      "rd": 153.9932661,
+      "b": 1.0
+    },
+    "H0_km_s_Mpc": 65.93780089,
+    "total_chi2": 10.271041,
+    "BAO_chi2": 10.271041,
+    "BAO_readings": [
+      7.90245835,
+      13.25672603,
+      22.46870281,
+      17.41429965,
+      19.9989135,
+      21.67901846,
+      17.4756073,
+      27.74506663,
+      14.04057871,
+      29.93639418,
+      12.87125932,
+      8.636543645,
+      38.85223808
+    ],
+    "SN_width_displacement_in_reported_sigma": -0.2683281573,
+    "galaxy_age_window_predictions_km_s_Mpc": [
+      80.84512791,
+      95.68596544,
+      111.99189
+    ],
+    "age_chi2_at_BAO_parameters": 6.461709076,
+    "rd_profile_68": [
+      151.9603199,
+      156.0023206
+    ],
+    "rd_profile_95": [
+      149.9850854,
+      157.9095968
+    ]
+  },
+  "spectral_remap": {
+    "parameters": {
+      "mu": 0.4478008639,
+      "rd": 147.09,
+      "b": 0.9702643024
+    },
+    "H0_km_s_Mpc": 66.5003361,
+    "total_chi2": 9.560744242,
+    "BAO_chi2": 9.560744242,
+    "BAO_readings": [
+      7.919703274,
+      13.27660561,
+      22.41694199,
+      17.42274372,
+      19.93818199,
+      21.67457526,
+      17.42555095,
+      27.72722111,
+      14.02181337,
+      29.91651685,
+      12.86487156,
+      8.670981914,
+      38.8468481
+    ],
+    "SN_width_displacement_in_reported_sigma": -2.927969805,
+    "galaxy_age_window_predictions_km_s_Mpc": [
+      83.88354846,
+      98.9511677,
+      115.3916675
+    ],
+    "age_chi2_at_BAO_parameters": 6.693139487,
+    "b_profile_68": [
+      0.961966662,
+      0.9787033185
+    ],
+    "b_profile_95": [
+      0.9541312777,
+      0.9869404531
+    ]
+  },
+  "remap_constrained_by_supernova_width": {
+    "parameters": {
+      "mu": 0.4634098646,
+      "rd": 147.09,
+      "b": 0.9822913477
+    },
+    "H0_km_s_Mpc": 66.8578511,
+    "total_chi2": 15.00816643,
+    "BAO_chi2": 11.5773802,
+    "BAO_readings": [
+      7.963820602,
+      13.34403867,
+      22.47184982,
+      17.49612874,
+      19.94616369,
+      21.74504981,
+      17.39468232,
+      27.77776163,
+      13.95471758,
+      29.95544241,
+      12.79000344,
+      8.587419163,
+      38.81626915
+    ],
+    "SN_width_displacement_in_reported_sigma": -1.852238168,
+    "galaxy_age_window_predictions_km_s_Mpc": [
+      83.96606485,
+      99.50119221,
+      116.4371522
+    ],
+    "age_chi2_at_BAO_parameters": 6.638425182,
+    "b_profile_68": [
+      0.9754658309,
+      0.9891757424
+    ],
+    "b_profile_95": [
+      0.9689690263,
+      0.9958398221
+    ]
+  },
+  "comparing_clock_experiments": {
+    "ratio_at_s1_BAO_best": 0.9795997443,
+    "ratio_at_s1_joint_best": 0.9878003245,
+    "joint_minus_separate_min_chi2": 5.44742219,
+    "bounded_population_bias": {
+      "parameters": {
+        "mu": 0.4698674188,
+        "rd": 147.09,
+        "b": 0.9872395755
+      },
+      "joint_chi2": 14.86619432,
+      "joint_minus_separate_min_chi2": 5.305450081
+    },
+    "age_radial_width_identity_max_errors": [
+      4.952105392e-11,
+      3.939026882e-11,
+      3.572064866e-11
+    ],
+    "equivalent_standard_redshift_expansion": {
+      "radial_and_transverse_max_absolute_error_DM_DH": [
+        2.842170943e-14,
+        3.552713679e-15
+      ],
+      "H0_effective_over_H0_metric": 1.030647008
+    },
+    "native_two_tag_comparison": {
+      "raw_sha256": "d3b5ef674996ae806fb0cabdb7d49161e3f9f9194d2cd3ed513b6650de50e90a",
+      "two_return_scales": [
+        0.9979208561,
+        1.011861834
+      ],
+      "ratio_of_scales": 0.9862224489,
+      "simultaneous_99": [
+        0.9853401097,
+        0.9871055784
+      ],
+      "finite_expected": 0.9862514095
+    }
+  },
+  "supernova_central_prediction": {
+    "parameters": {
+      "mu": 0.4905697106,
+      "rd": 147.09,
+      "b": 1.003
+    },
+    "BAO_chi2": 23.90538286
+  },
+  "known_frame_offset": {
+    "sample": "BGS",
+    "observed_bin": 0.295,
+    "assumed_absolute_shift": 0.0002,
+    "required_mapping_shift_in_units_of_frame_offset": 49.58248385,
+    "predicted_DV_over_rd_changes": [
+      -0.004828907065,
+      0.004828086577
+    ],
+    "maximum_fraction_of_distance": 0.000601583908,
+    "maximum_fraction_of_reported_distance_error": 0.06346145978
+  },
+  "required_spectral_map": {
+    "z_spectral": [
+      0.295,
+      0.51,
+      0.706,
+      0.934,
+      1.321,
+      1.484,
+      2.33
+    ],
+    "z_geometric": [
+      0.2850835032,
+      0.4916088207,
+      0.6791170388,
+      0.8964372919,
+      1.263609641,
+      1.417694838,
+      2.212987158
+    ],
+    "geometric_minus_spectral": [
+      -0.00991649677,
+      -0.01839117932,
+      -0.02688296121,
+      -0.03756270807,
+      -0.0573903586,
+      -0.06630516178,
+      -0.1170128417
+    ],
+    "log_spectral_period_over_geometric_period": [
+      0.007686995858,
+      0.01225436796,
+      0.01588336596,
+      0.01961338059,
+      0.02503740169,
+      0.02705562405,
+      0.03577122065
+    ]
+  },
+  "low_to_high": {
+    "identity": {
+      "training_parameters": {
+        "mu": 0.4980784506,
+        "rd": 147.09,
+        "b": 1.0
+      },
+      "held_readings": [
+        27.64484911,
+        13.71734351,
+        29.78360517,
+        12.55052647,
+        8.374446653,
+        38.45057534
+      ],
+      "max_absolute_train_held_covariance": 0.0,
+      "held_chi2_frozen": 18.83978548,
+      "held_chi2_with_linear_training_uncertainty": 11.25066626
+    },
+    "drag": {
+      "training_parameters": {
+        "mu": 0.4483967706,
+        "rd": 151.6975497,
+        "b": 1.0
+      },
+      "held_readings": [
+        27.68554926,
+        13.91197088,
+        29.8560153,
+        12.74427945,
+        8.533774827,
+        38.67391221
+      ],
+      "max_absolute_train_held_covariance": 0.0,
+      "held_chi2_frozen": 4.779055734,
+      "held_chi2_with_linear_training_uncertainty": 1.772396224
+    },
+    "spectral": {
+      "training_parameters": {
+        "mu": 0.4537612112,
+        "rd": 147.09,
+        "b": 0.9731587609
+      },
+      "held_readings": [
+        27.69900387,
+        13.976908,
+        29.88094341,
+        12.81965179,
+        8.630883137,
+        38.77473665
+      ],
+      "max_absolute_train_held_covariance": 0.0,
+      "held_chi2_frozen": 1.888759762,
+      "held_chi2_with_linear_training_uncertainty": 1.449183061
+    }
+  },
+  "integration_and_radial_derivative_max_errors": [
+    [
+      3.552713679e-14,
+      4.305888979e-10
+    ],
+    [
+      2.131628207e-14,
+      2.648192776e-10
+    ],
+    [
+      2.842170943e-14,
+      3.42259554e-10
+    ],
+    [
+      3.552713679e-14,
+      6.380727058e-10
+    ]
+  ]
+}

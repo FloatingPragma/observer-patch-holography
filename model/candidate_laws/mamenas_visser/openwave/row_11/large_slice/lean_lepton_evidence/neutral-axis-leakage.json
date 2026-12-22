@@ -1,0 +1,799 @@
+{
+  "booking": {
+    "owner_row": 7961444,
+    "internal_ports": [
+      8,
+      9
+    ],
+    "sweep_1_and_2_internal_bytes": [
+      54,
+      78
+    ],
+    "intervening_gateway_ports": [
+      8,
+      10
+    ],
+    "intervening_gateway_byte": 42,
+    "archive_inputs": {
+      "donor_row_port": [
+        7961449,
+        10
+      ],
+      "receiver_row_port": [
+        7961444,
+        8
+      ],
+      "source_receipt_sha256": "4c6e24b9b8059bd1921f1f86474f14100731b3dc9fe2ead848e133bae7b62dfe",
+      "archive_shared_byte": 42,
+      "archived_click_words_donor_receiver": [
+        [
+          1371,
+          3739
+        ],
+        [
+          1231,
+          3310
+        ]
+      ],
+      "independent_archive_counts": {
+        "internal_bank_bytes": 60,
+        "shared_bank_bytes": 1,
+        "terminal_bits": 48
+      },
+      "first_receiving_seam_following_sweep": [
+        8,
+        9
+      ],
+      "marked_partner_port": 9,
+      "original_second_booking_byte": 78,
+      "second_sign_bank_sha256": "2e545bb566446ae450dea2e9937232e1f984df67c7dc9c9d270aaa97eeeac107"
+    }
+  },
+  "shots_per_bank_and_setting": 33554432,
+  "bank_seeds": [
+    845021,
+    845023
+  ],
+  "simultaneous_99_phase_pair_score_margin": 0.00155564503,
+  "simultaneous_99_axial_probability_margin": 0.000361378708,
+  "phase_pair_order": [
+    "real_quadrature",
+    "imaginary_quadrature"
+  ],
+  "count_order": [
+    -1,
+    0,
+    1
+  ],
+  "calibration": {
+    "sweep": 1,
+    "internal_and_gateway_bytes": [
+      54,
+      42
+    ],
+    "circular_input_axial_click_probability": 0.0,
+    "axial_click_counts_by_station": [
+      0,
+      0
+    ],
+    "axial_resolved_at_both": false,
+    "exact_score_by_input_phase_pair": [
+      [
+        0.477022765094,
+        0.477022765094
+      ],
+      [
+        0.477022765094,
+        0.477022765094
+      ]
+    ],
+    "counts_by_station_phase_setting_and_score": [
+      [
+        [
+          [
+            384906,
+            16778323,
+            16391203
+          ],
+          [
+            384978,
+            16772840,
+            16396614
+          ]
+        ],
+        [
+          [
+            385446,
+            16776044,
+            16392942
+          ],
+          [
+            385252,
+            16774437,
+            16394743
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            386209,
+            16777343,
+            16390880
+          ],
+          [
+            385951,
+            16781056,
+            16387425
+          ]
+        ],
+        [
+          [
+            385240,
+            16779088,
+            16390104
+          ],
+          [
+            384901,
+            16778476,
+            16391055
+          ]
+        ]
+      ]
+    ],
+    "phase_pair_score_differences_by_station": [
+      [
+        -0.00015911459922790527,
+        -5.945563316345215e-05
+      ],
+      [
+        9.527802467346191e-05,
+        -3.844499588012695e-05
+      ]
+    ],
+    "resolved_at_both": [
+      false,
+      false
+    ]
+  },
+  "held": [
+    {
+      "sweep": 501,
+      "internal_and_gateway_bytes": [
+        62,
+        17
+      ],
+      "circular_input_axial_click_probability": 0.00081174334,
+      "axial_click_counts_by_station": [
+        27044,
+        27307
+      ],
+      "axial_resolved_at_both": true,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.486673858026,
+          0.484586829485
+        ],
+        [
+          0.48710451012,
+          0.484156177391
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              223950,
+              16772842,
+              16557640
+            ],
+            [
+              259342,
+              16780103,
+              16514987
+            ]
+          ],
+          [
+            [
+              216442,
+              16775621,
+              16562369
+            ],
+            [
+              266114,
+              16776153,
+              16512165
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              223613,
+              16774854,
+              16555965
+            ],
+            [
+              257847,
+              16775886,
+              16520699
+            ]
+          ],
+          [
+            [
+              215882,
+              16774383,
+              16564167
+            ],
+            [
+              265742,
+              16776840,
+              16511850
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          0.0023259222507476807,
+          0.002976536750793457
+        ],
+        [
+          0.0020712614059448242,
+          0.003045111894607544
+        ]
+      ],
+      "resolved_at_both": [
+        true,
+        true
+      ]
+    },
+    {
+      "sweep": 503,
+      "internal_and_gateway_bytes": [
+        1,
+        131
+      ],
+      "circular_input_axial_click_probability": 0.0,
+      "axial_click_counts_by_station": [
+        0,
+        0
+      ],
+      "axial_resolved_at_both": false,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.477022765094,
+          0.477022765094
+        ],
+        [
+          0.477022765094,
+          0.477022765094
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              385563,
+              16776638,
+              16392231
+            ],
+            [
+              385729,
+              16775721,
+              16392982
+            ]
+          ],
+          [
+            [
+              386253,
+              16780235,
+              16387944
+            ],
+            [
+              385147,
+              16781238,
+              16388047
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              385230,
+              16779289,
+              16389913
+            ],
+            [
+              385711,
+              16779830,
+              16388891
+            ]
+          ],
+          [
+            [
+              386115,
+              16777110,
+              16391207
+            ],
+            [
+              385559,
+              16778667,
+              16390206
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          -1.7434358596801758e-05,
+          -3.603100776672363e-05
+        ],
+        [
+          4.4792890548706055e-05,
+          1.3262033462524414e-05
+        ]
+      ],
+      "resolved_at_both": [
+        false,
+        false
+      ]
+    },
+    {
+      "sweep": 505,
+      "internal_and_gateway_bytes": [
+        200,
+        155
+      ],
+      "circular_input_axial_click_probability": 0.001125732563,
+      "axial_click_counts_by_station": [
+        37726,
+        37914
+      ],
+      "axial_resolved_at_both": true,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.464910757882,
+          0.467759670624
+        ],
+        [
+          0.464322893263,
+          0.468347535243
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              588382,
+              16776560,
+              16189490
+            ],
+            [
+              539844,
+              16777832,
+              16236756
+            ]
+          ],
+          [
+            [
+              599338,
+              16782614,
+              16172480
+            ],
+            [
+              530416,
+              16775196,
+              16248820
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              588589,
+              16774343,
+              16191500
+            ],
+            [
+              541347,
+              16779137,
+              16233948
+            ]
+          ],
+          [
+            [
+              598337,
+              16780789,
+              16175306
+            ],
+            [
+              529602,
+              16779440,
+              16245390
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          -0.0028551816940307617,
+          -0.0043291449546813965
+        ],
+        [
+          -0.0026729702949523926,
+          -0.004137128591537476
+        ]
+      ],
+      "resolved_at_both": [
+        true,
+        true
+      ]
+    },
+    {
+      "sweep": 509,
+      "internal_and_gateway_bytes": [
+        66,
+        10
+      ],
+      "circular_input_axial_click_probability": 0.00081174334,
+      "axial_click_counts_by_station": [
+        27087,
+        27311
+      ],
+      "axial_resolved_at_both": true,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.486673858026,
+          0.484586829485
+        ],
+        [
+          0.48710451012,
+          0.484156177391
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              223916,
+              16776030,
+              16554486
+            ],
+            [
+              258536,
+              16776079,
+              16519817
+            ]
+          ],
+          [
+            [
+              216413,
+              16776551,
+              16561468
+            ],
+            [
+              265724,
+              16780126,
+              16508582
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              223199,
+              16776885,
+              16554348
+            ],
+            [
+              258408,
+              16772424,
+              16523600
+            ]
+          ],
+          [
+            [
+              216142,
+              16777459,
+              16560831
+            ],
+            [
+              266747,
+              16780695,
+              16506990
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          0.0020649731159210205,
+          0.003045707941055298
+        ],
+        [
+          0.0019656717777252197,
+          0.0031127333641052246
+        ]
+      ],
+      "resolved_at_both": [
+        true,
+        true
+      ]
+    },
+    {
+      "sweep": 513,
+      "internal_and_gateway_bytes": [
+        89,
+        159
+      ],
+      "circular_input_axial_click_probability": 0.001125732563,
+      "axial_click_counts_by_station": [
+        38046,
+        38104
+      ],
+      "axial_resolved_at_both": true,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.464910757882,
+          0.467759670624
+        ],
+        [
+          0.464322893263,
+          0.468347535243
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              588674,
+              16776881,
+              16188877
+            ],
+            [
+              540987,
+              16776599,
+              16236846
+            ]
+          ],
+          [
+            [
+              598567,
+              16778190,
+              16177675
+            ],
+            [
+              531950,
+              16781006,
+              16241476
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              587680,
+              16773380,
+              16193372
+            ],
+            [
+              540882,
+              16769018,
+              16244532
+            ]
+          ],
+          [
+            [
+              597953,
+              16774765,
+              16181714
+            ],
+            [
+              530916,
+              16778030,
+              16245486
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          -0.002850770950317383,
+          -0.0038867592811584473
+        ],
+        [
+          -0.0029193758964538574,
+          -0.003898411989212036
+        ]
+      ],
+      "resolved_at_both": [
+        true,
+        true
+      ]
+    },
+    {
+      "sweep": 517,
+      "internal_and_gateway_bytes": [
+        141,
+        2
+      ],
+      "circular_input_axial_click_probability": 0.002169263424,
+      "axial_click_counts_by_station": [
+        72575,
+        73006
+      ],
+      "axial_resolved_at_both": true,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.494062073171,
+          0.491341626817
+        ],
+        [
+          0.494623429135,
+          0.490780270853
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              99347,
+              16775407,
+              16679678
+            ],
+            [
+              145142,
+              16780790,
+              16628500
+            ]
+          ],
+          [
+            [
+              90055,
+              16778813,
+              16685564
+            ],
+            [
+              154522,
+              16777949,
+              16621961
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              99913,
+              16776008,
+              16678511
+            ],
+            [
+              144932,
+              16770993,
+              16638507
+            ]
+          ],
+          [
+            [
+              90591,
+              16780742,
+              16683099
+            ],
+            [
+              154245,
+              16773493,
+              16626694
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          0.0028900206089019775,
+          0.0038167834281921387
+        ],
+        [
+          0.0025338828563690186,
+          0.0035780370235443115
+        ]
+      ],
+      "resolved_at_both": [
+        true,
+        true
+      ]
+    },
+    {
+      "sweep": 521,
+      "internal_and_gateway_bytes": [
+        113,
+        88
+      ],
+      "circular_input_axial_click_probability": 0.0,
+      "axial_click_counts_by_station": [
+        0,
+        0
+      ],
+      "axial_resolved_at_both": false,
+      "exact_score_by_input_phase_pair": [
+        [
+          0.477022765094,
+          0.477022765094
+        ],
+        [
+          0.477022765094,
+          0.477022765094
+        ]
+      ],
+      "counts_by_station_phase_setting_and_score": [
+        [
+          [
+            [
+              385539,
+              16773964,
+              16394929
+            ],
+            [
+              386251,
+              16779494,
+              16388687
+            ]
+          ],
+          [
+            [
+              385790,
+              16782042,
+              16386600
+            ],
+            [
+              385939,
+              16778660,
+              16389833
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              385212,
+              16777838,
+              16391382
+            ],
+            [
+              384749,
+              16775873,
+              16393810
+            ]
+          ],
+          [
+            [
+              386050,
+              16779646,
+              16388736
+            ],
+            [
+              385100,
+              16773408,
+              16395924
+            ]
+          ]
+        ]
+      ],
+      "phase_pair_score_differences_by_station": [
+        [
+          0.0002072453498840332,
+          -9.191036224365234e-05
+        ],
+        [
+          -8.615851402282715e-05,
+          -0.00024253129959106445
+        ]
+      ],
+      "resolved_at_both": [
+        false,
+        false
+      ]
+    }
+  ],
+  "matched_closure_control": "Retained return, all nine terminal local counts; all offered starts included"
+}

@@ -1,0 +1,188 @@
+{
+  "verdict": "HOLD",
+  "max_equivalence_residual_below": 2e-11,
+  "max_equivalence_residual_scientific": "7.56728014e-13",
+  "charts": {
+    "L12": {
+      "terminal_kept_refused_laws": {
+        "96": [
+          [
+            0.90577667666,
+            0.054720812341
+          ],
+          [
+            0.03949864646,
+            3.86454e-06
+          ]
+        ],
+        "192": [
+          [
+            0.724295774383,
+            0.202455040216
+          ],
+          [
+            0.073219757452,
+            2.942795e-05
+          ]
+        ]
+      },
+      "completions": {
+        "one_heavy_neutral": {
+          "conditional_product_count": 1,
+          "individual_rest_masses": [
+            0.040164480355
+          ],
+          "individual_electric_charges": [
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040164480355,
+            0.0,
+            0.0
+          ]
+        },
+        "two_massless_neutrals": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.0,
+            0.0
+          ],
+          "individual_electric_charges": [
+            0.0,
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040164480355,
+            0.0,
+            0.0
+          ]
+        },
+        "two_massive_neutrals": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.010041120089,
+            0.010041120089
+          ],
+          "individual_electric_charges": [
+            0.0,
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040164480355,
+            0.0,
+            0.0
+          ]
+        },
+        "charged_conjugate_pair": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.010041120089,
+            0.010041120089
+          ],
+          "individual_electric_charges": [
+            1.0,
+            -1.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040164480355,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "L13": {
+      "terminal_kept_refused_laws": {
+        "96": [
+          [
+            0.90575549474,
+            0.054720219227
+          ],
+          [
+            0.039520447146,
+            3.838888e-06
+          ]
+        ],
+        "192": [
+          [
+            0.724260730181,
+            0.202450669245
+          ],
+          [
+            0.073259368195,
+            2.9232379e-05
+          ]
+        ]
+      },
+      "completions": {
+        "one_heavy_neutral": {
+          "conditional_product_count": 1,
+          "individual_rest_masses": [
+            0.040189943174
+          ],
+          "individual_electric_charges": [
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040189943174,
+            0.0,
+            0.0
+          ]
+        },
+        "two_massless_neutrals": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.0,
+            0.0
+          ],
+          "individual_electric_charges": [
+            0.0,
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040189943174,
+            0.0,
+            0.0
+          ]
+        },
+        "two_massive_neutrals": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.010047485794,
+            0.010047485794
+          ],
+          "individual_electric_charges": [
+            0.0,
+            0.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040189943174,
+            0.0,
+            0.0
+          ]
+        },
+        "charged_conjugate_pair": {
+          "conditional_product_count": 2,
+          "individual_rest_masses": [
+            0.010047485794,
+            0.010047485794
+          ],
+          "individual_electric_charges": [
+            1.0,
+            -1.0
+          ],
+          "total_energy_momentum_charge": [
+            0.040189943174,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "unclosed_primary_clauses": [
+    "Individual electric neutrality",
+    "Low rest mass on the emitted product"
+  ]
+}
+HOLD: individual charge and low mass are unestablished

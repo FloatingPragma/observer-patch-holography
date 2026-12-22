@@ -1,0 +1,4561 @@
+{
+ "schema": "oph.mv.ow05.handed_relay.v1",
+ "protocol_sha256": "060edb1d61756eb6dcdc9e6186d0ef9b2b3891013df67afa9f17188aa75b0d68",
+ "charged_family_sha256": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b",
+ "charged_daughter_decoder_sha256": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6",
+ "tag": 1,
+ "chart_level_mesh": [
+  13,
+  64
+ ],
+ "accepted_ticks": 64,
+ "source_clock_opportunities": [
+  163,
+  131
+ ],
+ "single_source_herald_probability": 0.9999978350292427,
+ "cell_paths": [
+  [
+   0,
+   1,
+   8
+  ],
+  [
+   0,
+   1,
+   8,
+   3
+  ],
+  [
+   0,
+   1,
+   9
+  ],
+  [
+   0,
+   1,
+   9,
+   3
+  ],
+  [
+   0,
+   5,
+   4
+  ],
+  [
+   0,
+   5,
+   4,
+   3
+  ],
+  [
+   0,
+   5,
+   9
+  ],
+  [
+   0,
+   5,
+   9,
+   3
+  ],
+  [
+   0,
+   7,
+   6
+  ],
+  [
+   0,
+   7,
+   6,
+   3
+  ],
+  [
+   0,
+   7,
+   8
+  ],
+  [
+   0,
+   7,
+   8,
+   3
+  ],
+  [
+   0,
+   10,
+   2
+  ],
+  [
+   0,
+   10,
+   2,
+   3
+  ],
+  [
+   0,
+   10,
+   6
+  ],
+  [
+   0,
+   10,
+   6,
+   3
+  ],
+  [
+   0,
+   11,
+   2
+  ],
+  [
+   0,
+   11,
+   2,
+   3
+  ],
+  [
+   0,
+   11,
+   4
+  ],
+  [
+   0,
+   11,
+   4,
+   3
+  ]
+ ],
+ "seeds": [
+  920401,
+  920419
+ ],
+ "starts_per_setting": 4294967296,
+ "simultaneous_confidence": 0.99,
+ "scalar_means": 5760,
+ "mean_budget": 32768,
+ "raw_uncompressed_sha256": "7dae46678071d9698ab3af89c86d4cf9c5d8a346d726d71833d6d66229bded7c",
+ "count_order": "Each station has rows [path, probe, law/relay, analyzer, positive-source counts, negative-source counts]. Order each enrollment by lexicographic booking word (0 hold, 1 active), source returns/misses, remote returns/misses or helicity +,0,-. The final bin counts source refusals.",
+ "station_summaries": [
+  {
+   "real_relays/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.143777116138452e-06,
+     6.250484002490175e-06
+    ],
+    "interval_envelope": [
+     -9.463538007758643e-05,
+     9.174208786464432e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": -9.143777116138452e-06,
+     "radius": 8.549160296144798e-05
+    }
+   },
+   "real_relays/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9224618911795055e-05,
+     1.3479222164769489e-05
+    ],
+    "interval_envelope": [
+     -0.00010471622239077586,
+     9.897082512621747e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -1.9224618911795055e-05,
+     "radius": 8.54916034789808e-05
+    }
+   },
+   "real_relays/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2937376778543452e-05,
+     1.2183275104438174e-05
+    ],
+    "interval_envelope": [
+     -9.842897950113015e-05,
+     9.767487927512152e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -1.2937376778543452e-05,
+     "radius": 8.54916027225867e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0460548703572492e-05,
+     4.9771094591255505e-06
+    ],
+    "interval_envelope": [
+     -9.595215297875762e-05,
+     9.046871175872871e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -1.0460548703572492e-05,
+     "radius": 8.549160427518513e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2235646136782297e-05,
+     1.0099807693786378e-05
+    ],
+    "interval_envelope": [
+     -9.772724908827774e-05,
+     9.559141101850261e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": -1.2235646136782297e-05,
+     "radius": 8.549160295149544e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.9232182724103772e-05,
+     4.1080960389960897e-05
+    ],
+    "interval_envelope": [
+     -0.0002002153873233101,
+     0.0002120641666910539
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": 4.1080960389960897e-05,
+     "radius": 0.000170983206301093
+    }
+   },
+   "positive_relay/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018685286013269464,
+     0.15737606801613924
+    ],
+    "interval_envelope": [
+     0.018599794410019393,
+     0.15746155961990685
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.15737606801613924,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "positive_relay/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08689801058053415,
+     0.04368886077555045
+    ],
+    "interval_envelope": [
+     -0.08698350218430174,
+     0.043774352379188676
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.08689801058053415,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "positive_relay/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.014876260664142715,
+     0.029600832299345403
+    ],
+    "interval_envelope": [
+     -0.014961752267780936,
+     0.02968632390311301
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.029600832299345403,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018683191877946093,
+     0.1573746248011909
+    ],
+    "interval_envelope": [
+     0.018597700275079194,
+     0.15746011640451563
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.1573746248011909,
+     "radius": 8.549160332471621e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08689684705519457,
+     0.04367621256547577
+    ],
+    "interval_envelope": [
+     -0.08698233865851929,
+     0.0437617041688801
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.08689684705519457,
+     "radius": 8.549160332471621e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2229222939086348e-05,
+     1.984978596608622e-05
+    ],
+    "interval_envelope": [
+     -0.00018321242877240932,
+     0.00019083299015723782
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": 1.984978596608622e-05,
+     "radius": 0.0001709832041911516
+    }
+   },
+   "negative_relay/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15738099798442562,
+     -0.018683868332790343
+    ],
+    "interval_envelope": [
+     -0.15746648958801907,
+     -0.018598376729599988
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.15738099798442562,
+     "radius": 8.549160359343517e-05
+    }
+   },
+   "negative_relay/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.04367729756100153,
+     0.08689721061393335
+    ],
+    "interval_envelope": [
+     -0.04376278916298763,
+     0.08698270221752678
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.08689721061393335,
+     "radius": 8.549160359343517e-05
+    }
+   },
+   "negative_relay/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.029608619245847567,
+     0.014870509831863776
+    ],
+    "interval_envelope": [
+     -0.029694110849441003,
+     0.014956001433849874
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.029608619245847567,
+     "radius": 8.549160359343517e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15736844808298056,
+     -0.018688218264839573
+    ],
+    "interval_envelope": [
+     -0.15745393968623064,
+     -0.018602726661932866
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -0.15736844808298056,
+     "radius": 8.549160325007209e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0437026813439052,
+     0.08689662908546175
+    ],
+    "interval_envelope": [
+     -0.04378817294715528,
+     0.0869821206889905
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.08689662908546175,
+     "radius": 8.549160352874357e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -3.4787999175500683e-05,
+     2.4643314516736847e-05
+    ],
+    "interval_envelope": [
+     -0.00020577120383442248,
+     0.00019562652172351228
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -3.4787999175500683e-05,
+     "radius": 0.0001709832046589218
+    }
+   },
+   "exchange_control/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.594454763037545e-05,
+     1.563881835076053e-05
+    ],
+    "interval_envelope": [
+     -0.00010143615158707885,
+     0.00010113042111813372
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": -1.594454763037545e-05,
+     "radius": 8.54916039567034e-05
+    }
+   },
+   "exchange_control/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.201646063360041e-05,
+     1.2947579903554995e-05
+    ],
+    "interval_envelope": [
+     -0.00010750806378414691,
+     9.843918360646827e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -2.201646063360041e-05,
+     "radius": 8.54916031505465e-05
+    }
+   },
+   "exchange_control/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9051699821082124e-05,
+     1.6913129481932465e-06
+    ],
+    "interval_envelope": [
+     -0.0001045433035239954,
+     8.718291648191309e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      4
+     ],
+     "estimate": -1.9051699821082124e-05,
+     "radius": 8.549160370291327e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.603484902529262e-05,
+     4.709246581857673e-06
+    ],
+    "interval_envelope": [
+     -0.00010152645206636105,
+     9.020084998121803e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": -1.603484902529262e-05,
+     "radius": 8.549160304106843e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.3589194262707558e-05,
+     2.5070589678766186e-05
+    ],
+    "interval_envelope": [
+     -0.00010908079789595296,
+     0.00011056219275964482
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 2.5070589678766186e-05,
+     "radius": 8.549160308087864e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.4388150464306126,
+     1.8742909902260743
+    ],
+    "interval_envelope": [
+     1.4386440632245305,
+     1.8744619734312309
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": 1.8742909902260743,
+     "radius": 0.00017098320515654934
+    }
+   },
+   "real_relays/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.710011322661138e-06,
+     1.1470014014025587e-05
+    ],
+    "interval_envelope": [
+     -9.520161307985012e-05,
+     9.69616186723841e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 1.1470014014025587e-05,
+     "radius": 8.549160465835851e-05
+    }
+   },
+   "real_relays/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.867426877411038e-05,
+     1.3320636153502097e-05
+    ],
+    "interval_envelope": [
+     -0.00010416587129764601,
+     9.881223997584601e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": -1.867426877411038e-05,
+     "radius": 8.549160252353563e-05
+    }
+   },
+   "real_relays/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2843243428983797e-05,
+     1.1944295396526527e-05
+    ],
+    "interval_envelope": [
+     -9.833484725132771e-05,
+     9.743589795987236e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      4
+     ],
+     "estimate": -1.2843243428983797e-05,
+     "radius": 8.549160382234392e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -4.420814904371184e-06,
+     6.125692678549122e-06
+    ],
+    "interval_envelope": [
+     -8.991241703478092e-05,
+     9.161729537127816e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": 6.125692678549122e-06,
+     "radius": 8.549160269272904e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.7188397392953192e-05,
+     1.3691535397930554e-05
+    ],
+    "interval_envelope": [
+     -0.00010267999993639392,
+     9.918313909089126e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -1.7188397392953192e-05,
+     "radius": 8.549160254344073e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9162560557062225e-05,
+     2.425359551244677e-05
+    ],
+    "interval_envelope": [
+     -0.0001901457648178817,
+     0.00019523680059932823
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 2.425359551244677e-05,
+     "radius": 0.00017098320508688146
+    }
+   },
+   "positive_relay/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018685600929247426,
+     0.1573678241764157
+    ],
+    "interval_envelope": [
+     0.018600109325877922,
+     0.15745331577820773
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": 0.1573678241764157,
+     "radius": 8.549160179202294e-05
+    }
+   },
+   "positive_relay/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0803726125019455,
+     0.12132698890470378
+    ],
+    "interval_envelope": [
+     -0.08045810410483728,
+     0.12141248050832708
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.12132698890470378,
+     "radius": 8.549160362329285e-05
+    }
+   },
+   "positive_relay/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.021733222431056798,
+     0.014399780520714889
+    ],
+    "interval_envelope": [
+     -0.02181871403468009,
+     0.014485272123606669
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.021733222431056798,
+     "radius": 8.549160362329285e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868456903463689,
+     0.1573760432971012
+    ],
+    "interval_envelope": [
+     0.018599077431978993,
+     0.15746153489954012
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.1573760432971012,
+     "radius": 8.549160243893892e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08036897851497735,
+     0.12131172605776802
+    ],
+    "interval_envelope": [
+     -0.08045447011769993,
+     0.12139721766046074
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.12131172605776802,
+     "radius": 8.549160269272904e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.057915078548521876,
+     0.017749108701419436
+    ],
+    "interval_envelope": [
+     -0.058086061753907334,
+     0.017920091913094908
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.057915078548521876,
+     "radius": 0.00017098320538545808
+    }
+   },
+   "negative_relay/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15736966743926628,
+     -0.018683565023011828
+    ],
+    "interval_envelope": [
+     -0.15745515904215807,
+     -0.018598073418438065
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -0.15736966743926628,
+     "radius": 8.549160289178013e-05
+    }
+   },
+   "negative_relay/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.044727605937112225,
+     0.058034311700392194
+    ],
+    "interval_envelope": [
+     -0.04481309754080519,
+     0.05811980330334866
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.058034311700392194,
+     "radius": 8.549160295647171e-05
+    }
+   },
+   "negative_relay/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.010397884403482993,
+     0.008012883806868265
+    ],
+    "interval_envelope": [
+     -0.010483376006439464,
+     0.008098375410561225
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.010397884403482993,
+     "radius": 8.549160295647171e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15736971801230426,
+     -0.018686084530493474
+    ],
+    "interval_envelope": [
+     -0.15745520961615148,
+     -0.018600592926228243
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -0.15736971801230426,
+     "radius": 8.549160384722531e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.04471902400018435,
+     0.05804324511616399
+    ],
+    "interval_envelope": [
+     -0.04480451560313087,
+     0.05812873671883681
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.05804324511616399,
+     "radius": 8.549160267282393e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.027710015843699365,
+     0.004291683247739209
+    ],
+    "interval_envelope": [
+     -0.02788099904904501,
+     0.004462666453632247
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.027710015843699365,
+     "radius": 0.00017098320534564786
+    }
+   },
+   "exchange_control/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.7424201711701013e-05,
+     1.0394023182813683e-05
+    ],
+    "interval_envelope": [
+     -0.00011291580420040271,
+     9.588562519876907e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4
+     ],
+     "estimate": -2.7424201711701013e-05,
+     "radius": 8.54916024887017e-05
+    }
+   },
+   "exchange_control/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43177305057430493,
+     0.025126270449796706
+    ],
+    "interval_envelope": [
+     -0.43185854217632086,
+     0.02521176205221574
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": -0.43177305057430493,
+     "radius": 8.549160201595538e-05
+    }
+   },
+   "exchange_control/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.13028241402985918,
+     0.8661876966009423
+    ],
+    "interval_envelope": [
+     -0.1303679056322782,
+     0.8662731882029583
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 0.8661876966009423,
+     "radius": 8.549160201595538e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.642741670193626e-05,
+     9.309224506093283e-06
+    ],
+    "interval_envelope": [
+     -0.00010191901949419083,
+     9.480082725853763e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4
+     ],
+     "estimate": -1.642741670193626e-05,
+     "radius": 8.549160279225457e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43177218463131284,
+     0.0251022916872653
+    ],
+    "interval_envelope": [
+     -0.4318576762354537,
+     0.025187783290226747
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": -0.43177218463131284,
+     "radius": 8.549160414082566e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.474605825831584,
+     1.8257411268182842
+    ],
+    "interval_envelope": [
+     1.4744348426260792,
+     1.825912110024207
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": 1.8257411268182842,
+     "radius": 0.00017098320592289602
+    }
+   },
+   "real_relays/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.991611775617137e-06,
+     1.348305389059501e-05
+    ],
+    "interval_envelope": [
+     -9.548321433896298e-05,
+     9.897465700133131e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": 1.348305389059501e-05,
+     "radius": 8.54916031107363e-05
+    }
+   },
+   "real_relays/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.2825203746301703e-05,
+     2.0561702489485523e-05
+    ],
+    "interval_envelope": [
+     -0.0001083168074840489,
+     0.00010605330552557765
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      4,
+      3
+     ],
+     "estimate": -2.2825203746301703e-05,
+     "radius": 8.54916037377472e-05
+    }
+   },
+   "real_relays/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.536249859646066e-05,
+     1.205670829307337e-05
+    ],
+    "interval_envelope": [
+     -0.00010085410163255279,
+     9.754831203082057e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": -1.536249859646066e-05,
+     "radius": 8.549160303609213e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -6.133776338068664e-06,
+     6.191463047033885e-06
+    ],
+    "interval_envelope": [
+     -9.162537923980134e-05,
+     9.16830653764947e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": 6.191463047033885e-06,
+     "radius": 8.549160232946082e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.731889747309424e-06,
+     2.8097955392880625e-05
+    ],
+    "interval_envelope": [
+     -8.82234934900329e-05,
+     0.00011358955809058594
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": 2.8097955392880625e-05,
+     "radius": 8.549160269770531e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.406053883791115e-05,
+     2.2892422886361397e-05
+    ],
+    "interval_envelope": [
+     -0.0001950437486821135,
+     0.00019387562805286333
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": -2.406053883791115e-05,
+     "radius": 0.00017098320984420236
+    }
+   },
+   "positive_relay/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018682636381548767,
+     0.15737953494132617
+    ],
+    "interval_envelope": [
+     0.018597144777681637,
+     0.15746502654494945
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.15737953494132617,
+     "radius": 8.549160362329287e-05
+    }
+   },
+   "positive_relay/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.007891234554068816,
+     0.00427904170660226
+    ],
+    "interval_envelope": [
+     -0.007976726157692108,
+     0.004364533310155885
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.007891234554068816,
+     "radius": 8.549160362329287e-05
+    }
+   },
+   "positive_relay/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0014599254141122175,
+     0.002691276868224457
+    ],
+    "interval_envelope": [
+     -0.0015454170176658424,
+     0.00277676847184775
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.002691276868224457,
+     "radius": 8.549160362329287e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868440519981207,
+     0.1573770510132052
+    ],
+    "interval_envelope": [
+     0.01859891359544731,
+     0.15746254261644532
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.1573770510132052,
+     "radius": 8.549160324011952e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.007909210975446834,
+     0.004304106140565811
+    ],
+    "interval_envelope": [
+     -0.007994702578686954,
+     0.00438959774440806
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.007909210975446834,
+     "radius": 8.549160324011952e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.4094433373357251e-05,
+     1.5229252242482394e-05
+    ],
+    "interval_envelope": [
+     -0.00018507763897777148,
+     0.00018621245900139294
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      4,
+      3
+     ],
+     "estimate": 1.5229252242482394e-05,
+     "radius": 0.00017098320675891054
+    }
+   },
+   "negative_relay/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.1573779475520506,
+     -0.01868422320433938
+    ],
+    "interval_envelope": [
+     -0.1574634391549971,
+     -0.018598731600561823
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.1573779475520506,
+     "radius": 8.549160294651915e-05
+    }
+   },
+   "negative_relay/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.004309308163421344,
+     0.007907126576364332
+    ],
+    "interval_envelope": [
+     -0.004394799766900324,
+     0.00799261817931085
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.007907126576364332,
+     "radius": 8.549160294651915e-05
+    }
+   },
+   "negative_relay/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.002687934117731494,
+     0.001456229043146795
+    ],
+    "interval_envelope": [
+     -0.0027734257206780133,
+     0.0015417206466257758
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.002687934117731494,
+     "radius": 8.549160294651915e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15738196604446686,
+     -0.018686187095776408
+    ],
+    "interval_envelope": [
+     -0.157467457648334,
+     -0.018600695491735108
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": -0.15738196604446686,
+     "radius": 8.549160386713041e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0042923520670702375,
+     0.00788527722827631
+    ],
+    "interval_envelope": [
+     -0.004377843670937368,
+     0.007970768832043916
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.00788527722827631,
+     "radius": 8.549160376760487e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.55446049859942e-05,
+     1.9918937706087103e-05
+    ],
+    "interval_envelope": [
+     -0.00019652781368565284,
+     0.00019090214524129684
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9,
+      3
+     ],
+     "estimate": -2.55446049859942e-05,
+     "radius": 0.00017098320869965864
+    }
+   },
+   "exchange_control/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9085422220732617e-05,
+     2.246335973693503e-05
+    ],
+    "interval_envelope": [
+     -0.000104577026267009,
+     0.00010795496274316952
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": 2.246335973693503e-05,
+     "radius": 8.549160300623449e-05
+    }
+   },
+   "exchange_control/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.4521455842196893e-05,
+     1.1940670797849773e-05
+    ],
+    "interval_envelope": [
+     -0.00011001305909724522,
+     9.743227380408426e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -2.4521455842196893e-05,
+     "radius": 8.549160325504833e-05
+    }
+   },
+   "exchange_control/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.022620230606286e-05,
+     1.4750671929325554e-05
+    ],
+    "interval_envelope": [
+     -9.571780635233925e-05,
+     0.00010024227432845425
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9,
+      3
+     ],
+     "estimate": 1.4750671929325554e-05,
+     "radius": 8.549160239912869e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.1085782361152106e-05,
+     1.1725186638708585e-05
+    ],
+    "interval_envelope": [
+     -0.00010657738433729726,
+     9.721678948072594e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": -2.1085782361152106e-05,
+     "radius": 8.549160197614516e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.5660332821854084e-05,
+     5.233120633607591e-06
+    ],
+    "interval_envelope": [
+     -0.00010115193614159402,
+     9.072472517253542e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9,
+      3
+     ],
+     "estimate": -1.5660332821854084e-05,
+     "radius": 8.549160331973994e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.2550633823771238,
+     1.6185039043805332
+    ],
+    "interval_envelope": [
+     1.2548923991704843,
+     1.6186748875885362
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 1.6185039043805332,
+     "radius": 0.0001709832080029798
+    }
+   },
+   "real_relays/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.382376472271247e-06,
+     6.903715082828832e-06
+    ],
+    "interval_envelope": [
+     -9.387398026973378e-05,
+     9.23953174670287e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -8.382376472271247e-06,
+     "radius": 8.549160379746253e-05
+    }
+   },
+   "real_relays/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.860986737886268e-06,
+     1.861131825325879e-05
+    ],
+    "interval_envelope": [
+     -9.535259026662984e-05,
+     0.00010410292114503895
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": 1.861131825325879e-05,
+     "radius": 8.549160289178016e-05
+    }
+   },
+   "real_relays/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.241945731568556e-06,
+     9.147623326710708e-06
+    ],
+    "interval_envelope": [
+     -9.373354862334871e-05,
+     9.463922712417324e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": 9.147623326710708e-06,
+     "radius": 8.549160379746253e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.081783549080846e-06,
+     4.7425199553030595e-06
+    ],
+    "interval_envelope": [
+     -9.457338737142476e-05,
+     9.02341244544207e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": -9.081783549080846e-06,
+     "radius": 8.549160382234392e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.5929043190587855e-05,
+     8.174109103087357e-06
+    ],
+    "interval_envelope": [
+     -0.00010142064594303223,
+     9.366571292543127e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -1.5929043190587855e-05,
+     "radius": 8.549160275244438e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.7242369961922854e-05,
+     9.545448032666215e-06
+    ],
+    "interval_envelope": [
+     -0.00018822557778575667,
+     0.00018052865567735405
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4,
+      3
+     ],
+     "estimate": -1.7242369961922854e-05,
+     "radius": 0.0001709832078238338
+    }
+   },
+   "positive_relay/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868619947933481,
+     0.15737424402154943
+    ],
+    "interval_envelope": [
+     0.01860070787471626,
+     0.15745973562370472
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.15737424402154943,
+     "radius": 8.549160215529114e-05
+    }
+   },
+   "positive_relay/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0021388374477925853,
+     0.003956931060861535
+    ],
+    "interval_envelope": [
+     -0.0022243290507540335,
+     0.004042422663016826
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.003956931060861535,
+     "radius": 8.549160215529114e-05
+    }
+   },
+   "positive_relay/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 8,
+    "estimate_span": [
+     -0.0007082723527450652,
+     0.00038032806070109615
+    ],
+    "interval_envelope": [
+     -0.0007937639549003563,
+     0.0004658196636625441
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.0007082723527450652,
+     "radius": 8.549160215529114e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018684014407002847,
+     0.15737716584705408
+    ],
+    "interval_envelope": [
+     0.018598522803703013,
+     0.15746265745035393
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.15737716584705408,
+     "radius": 8.549160329983482e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.002137826728254022,
+     0.003961361141661679
+    ],
+    "interval_envelope": [
+     -0.002223318332165939,
+     0.004046852744961514
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.003961361141661679,
+     "radius": 8.549160329983482e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 6,
+    "estimate_span": [
+     -0.0013140108154265917,
+     8.433354854786579e-05
+    ],
+    "interval_envelope": [
+     -0.001484994022076024,
+     0.00025531675499824714
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -0.0013140108154265917,
+     "radius": 0.00017098320664943247
+    }
+   },
+   "negative_relay/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15737561851614346,
+     -0.018683659324177815
+    ],
+    "interval_envelope": [
+     -0.15746111011808975,
+     -0.018598167720833194
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.15737561851614346,
+     "radius": 8.549160194628752e-05
+    }
+   },
+   "negative_relay/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.003955836368833288,
+     0.002136534689918368
+    ],
+    "interval_envelope": [
+     -0.004041327970779575,
+     0.0022220262935167792
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.003955836368833288,
+     "radius": 8.549160194628752e-05
+    }
+   },
+   "negative_relay/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 7,
+    "estimate_span": [
+     -0.0003795556352508278,
+     0.000712992788679756
+    ],
+    "interval_envelope": [
+     -0.00046504723884923933,
+     0.0007984843906260436
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.000712992788679756,
+     "radius": 8.549160194628752e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15738348526547052,
+     -0.018682487363199995
+    ],
+    "interval_envelope": [
+     -0.15746897686856134,
+     -0.01859699575935277
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.15738348526547052,
+     "radius": 8.549160309083121e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.003972705198672932,
+     0.0021637288363330343
+    ],
+    "interval_envelope": [
+     -0.004058196801763763,
+     0.002249220439219838
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.003972705198672932,
+     "radius": 8.549160309083121e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 6,
+    "estimate_span": [
+     -6.452963224390373e-05,
+     0.0013069879706261167
+    ],
+    "interval_envelope": [
+     -0.0002355128366241539,
+     0.00147797117603148
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": 0.0013069879706261167,
+     "radius": 0.00017098320540536317
+    }
+   },
+   "exchange_control/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.6689867629048347e-05,
+     1.455552375440039e-05
+    ],
+    "interval_envelope": [
+     -0.00011218147114783936,
+     0.00010004712694475711
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -2.6689867629048347e-05,
+     "radius": 8.549160351879101e-05
+    }
+   },
+   "exchange_control/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43647602912268724,
+     -0.23946718642613712
+    ],
+    "interval_envelope": [
+     -0.4365615207272013,
+     -0.23938169482308114
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": -0.43647602912268724,
+     "radius": 8.549160451404647e-05
+    }
+   },
+   "exchange_control/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.37197415808189227,
+     0.8593673200527483
+    ],
+    "interval_envelope": [
+     0.3718886664788363,
+     0.8594528116572624
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": 0.8593673200527483,
+     "radius": 8.549160451404647e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.8684874040220123e-05,
+     9.532755406771454e-06
+    ],
+    "interval_envelope": [
+     -0.00010417647856421916,
+     9.502435899025409e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -1.8684874040220123e-05,
+     "radius": 8.549160452399904e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43646697711285615,
+     -0.23947582691322103
+    ],
+    "interval_envelope": [
+     -0.4365524687158375,
+     -0.23939033531041384
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": -0.43646697711285615,
+     "radius": 8.549160298135309e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.326329566085494,
+     1.6365167675810017
+    ],
+    "interval_envelope": [
+     1.3261585828783269,
+     1.6366877507870141
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": 1.6365167675810017,
+     "radius": 0.00017098320601246895
+    }
+   },
+   "balanced_relays/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -6.792886367124051e-06,
+     7.869596511167476e-06
+    ],
+    "interval_envelope": [
+     -9.228448971423352e-05,
+     9.336120008718567e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": 7.869596511167476e-06,
+     "radius": 8.54916035760182e-05
+    }
+   },
+   "balanced_relays/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0782876109560746e-05,
+     2.2143638861854553e-05
+    ],
+    "interval_envelope": [
+     -0.00018176608296302052,
+     0.00019312684625275226
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8
+     ],
+     "estimate": 2.2143638861854553e-05,
+     "radius": 0.0001709832073908977
+    }
+   },
+   "balanced_relays/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.152510126091528e-06,
+     1.0187584391085913e-05
+    ],
+    "interval_envelope": [
+     -9.364411300543097e-05,
+     9.567918814376195e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": 1.0187584391085913e-05,
+     "radius": 8.549160375267604e-05
+    }
+   },
+   "balanced_relays/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.1540159363096492e-05,
+     1.0012205071185942e-05
+    ],
+    "interval_envelope": [
+     -0.0001825233652561348,
+     0.0001809954120789103
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": -1.1540159363096492e-05,
+     "radius": 0.0001709832058930383
+    }
+   }
+  },
+  {
+   "real_relays/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.865313751692188e-05,
+     7.904186989593498e-06
+    ],
+    "interval_envelope": [
+     -0.00010414473983643015,
+     9.33957908417951e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": -1.865313751692188e-05,
+     "radius": 8.549160231950827e-05
+    }
+   },
+   "real_relays/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.7641373112442515e-05,
+     8.2968991393928e-06
+    ],
+    "interval_envelope": [
+     -0.0001031329780146386,
+     9.378850270794659e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8
+     ],
+     "estimate": -1.7641373112442515e-05,
+     "radius": 8.549160490219608e-05
+    }
+   },
+   "real_relays/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.8263750503733078e-05,
+     1.6565521958611384e-05
+    ],
+    "interval_envelope": [
+     -0.00010375535456991458,
+     0.00010205712467622182
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4
+     ],
+     "estimate": -1.8263750503733078e-05,
+     "radius": 8.54916040661815e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.977762070316864e-06,
+     1.6696608269528568e-05
+    ],
+    "interval_envelope": [
+     -9.446936617133233e-05,
+     0.00010218821214661152
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 1.6696608269528568e-05,
+     "radius": 8.549160387708295e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.288385078301868e-05,
+     2.8546831065956457e-05
+    ],
+    "interval_envelope": [
+     -9.837545410773489e-05,
+     0.00011403843361934974
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 2.8546831065956457e-05,
+     "radius": 8.549160255339329e-05
+    }
+   },
+   "real_relays/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.8674687474906637e-05,
+     2.2986721210704886e-05
+    ],
+    "interval_envelope": [
+     -0.00018965789358690112,
+     0.000193969928357765
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8
+     ],
+     "estimate": 2.2986721210704886e-05,
+     "radius": 0.00017098320714706012
+    }
+   },
+   "positive_relay/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018684873349636644,
+     0.1573831125896622
+    ],
+    "interval_envelope": [
+     0.018599381747451495,
+     0.15746860419302672
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": 0.1573831125896622,
+     "radius": 8.549160336452643e-05
+    }
+   },
+   "positive_relay/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08690406986131755,
+     0.04368657384894159
+    ],
+    "interval_envelope": [
+     -0.08698956146512994,
+     0.043772065452306115
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.08690406986131755,
+     "radius": 8.549160381239137e-05
+    }
+   },
+   "positive_relay/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.01488768716726141,
+     0.02960895661992069
+    ],
+    "interval_envelope": [
+     -0.014973178770625937,
+     0.029694448223733082
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.02960895661992069,
+     "radius": 8.549160381239137e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868570771187994,
+     0.15738393546336593
+    ],
+    "interval_envelope": [
+     0.018600216108619914,
+     0.15746942706748684
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": 0.15738393546336593,
+     "radius": 8.549160412092056e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08690399454867481,
+     0.04367707663883397
+    ],
+    "interval_envelope": [
+     -0.0869894861521737,
+     0.04376256824295489
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.08690399454867481,
+     "radius": 8.549160349888591e-05
+    }
+   },
+   "positive_relay/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.4742868817085863e-05,
+     2.002254682048621e-05
+    ],
+    "interval_envelope": [
+     -0.00018572607815370794,
+     0.00019100575345996608
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": 2.002254682048621e-05,
+     "radius": 0.00017098320663947987
+    }
+   },
+   "negative_relay/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.1573717991410375,
+     -0.018682578189097576
+    ],
+    "interval_envelope": [
+     -0.1574572907448051,
+     -0.018597086585857455
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.1573717991410375,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "negative_relay/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.04370115636787941,
+     0.08689422004321978
+    ],
+    "interval_envelope": [
+     -0.0437866479695321,
+     0.08697971164698738
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.08689422004321978,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "negative_relay/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.029587161776800208,
+     0.014891929689829886
+    ],
+    "interval_envelope": [
+     -0.029672653380567814,
+     0.014977421291482574
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.029587161776800208,
+     "radius": 8.549160376760488e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15737073942491775,
+     -0.018687153804251122
+    ],
+    "interval_envelope": [
+     -0.15745623102887446,
+     -0.018601662200528304
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.15737073942491775,
+     "radius": 8.54916039567034e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.043703873159928575,
+     0.08690623293233152
+    ],
+    "interval_envelope": [
+     -0.04378936476256656,
+     0.08699172453628821
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.08690623293233152,
+     "radius": 8.54916039567034e-05
+    }
+   },
+   "negative_relay/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9497979109162067e-05,
+     2.9955822262783816e-05
+    ],
+    "interval_envelope": [
+     -0.00019048118702256887,
+     0.00020093902850416154
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": 2.9955822262783816e-05,
+     "radius": 0.00017098320624137772
+    }
+   },
+   "exchange_control/linear/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2586729961489018e-05,
+     1.1339842542146261e-05
+    ],
+    "interval_envelope": [
+     -9.807833393809753e-05,
+     9.683144553842822e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8
+     ],
+     "estimate": -1.2586729961489018e-05,
+     "radius": 8.549160397660851e-05
+    }
+   },
+   "exchange_control/linear/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.518262285928113e-06,
+     1.4995487489732895e-05
+    ],
+    "interval_envelope": [
+     -9.40098642172868e-05,
+     0.00010048709022724842
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4
+     ],
+     "estimate": 1.4995487489732895e-05,
+     "radius": 8.549160273751552e-05
+    }
+   },
+   "exchange_control/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.186405791315682e-05,
+     1.2467820296291343e-05
+    ],
+    "interval_envelope": [
+     -0.00010735566188976533,
+     9.795942372053308e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8
+     ],
+     "estimate": -2.186405791315682e-05,
+     "radius": 8.549160397660851e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.3440222260296952e-05,
+     2.157495998822423e-05
+    ],
+    "interval_envelope": [
+     -9.89318246494731e-05,
+     0.0001070665632532251
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 2.157495998822423e-05,
+     "radius": 8.549160326500087e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0474994669662507e-05,
+     1.8013617502532497e-05
+    ],
+    "interval_envelope": [
+     -9.596659787494807e-05,
+     0.0001035052207227469
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": 1.8013617502532497e-05,
+     "radius": 8.54916032202144e-05
+    }
+   },
+   "exchange_control/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.4387977489153982,
+     1.8742902470397906
+    ],
+    "interval_envelope": [
+     1.4386267657089578,
+     1.8744612302454149
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": 1.8742902470397906,
+     "radius": 0.00017098320562431937
+    }
+   },
+   "real_relays/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -3.6154846260183504e-06,
+     1.4908638580224398e-05
+    ],
+    "interval_envelope": [
+     -8.91070875327273e-05,
+     0.00010040024146205196
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": 1.4908638580224398e-05,
+     "radius": 8.549160288182756e-05
+    }
+   },
+   "real_relays/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.460761405537642e-06,
+     1.7305605263362445e-05
+    ],
+    "interval_envelope": [
+     -9.395236431224659e-05,
+     0.00010279720778192178
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 1.7305605263362445e-05,
+     "radius": 8.549160251855934e-05
+    }
+   },
+   "real_relays/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.752744927842393e-06,
+     3.96696500681859e-06
+    ],
+    "interval_envelope": [
+     -9.424434780966995e-05,
+     8.94585673810659e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -8.752744927842393e-06,
+     "radius": 8.549160288182756e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -7.309987590020661e-06,
+     1.0269695145725954e-05
+    ],
+    "interval_envelope": [
+     -9.280159034744131e-05,
+     9.57612990476903e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 1.0269695145725954e-05,
+     "radius": 8.549160390196435e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.0516122711422558e-05,
+     9.515267236581693e-06
+    ],
+    "interval_envelope": [
+     -0.00010600772528969723,
+     9.500686999400234e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -2.0516122711422558e-05,
+     "radius": 8.549160257827467e-05
+    }
+   },
+   "real_relays/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -3.134903985824167e-05,
+     2.0086250504952607e-05
+    ],
+    "interval_envelope": [
+     -0.00020233224468635673,
+     0.00019106945669656754
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4
+     ],
+     "estimate": -3.134903985824167e-05,
+     "radius": 0.00017098320482811507
+    }
+   },
+   "positive_relay/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868194564752057,
+     0.15736666297951374
+    ],
+    "interval_envelope": [
+     0.01859645404347927,
+     0.15745215458385858
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 0.15736666297951374,
+     "radius": 8.549160434485301e-05
+    }
+   },
+   "positive_relay/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.08036777736307116,
+     0.1213290370833191
+    ],
+    "interval_envelope": [
+     -0.08045326896587834,
+     0.12141452868566847
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.1213290370833191,
+     "radius": 8.549160234936595e-05
+    }
+   },
+   "positive_relay/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.02173934614741979,
+     0.014394643971714749
+    ],
+    "interval_envelope": [
+     -0.021824837749769156,
+     0.014480135574521932
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.02173934614741979,
+     "radius": 8.549160234936595e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018681214684344916,
+     0.15737756659679059
+    ],
+    "interval_envelope": [
+     0.018595723080985366,
+     0.15746305819984657
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": 0.15737756659679059,
+     "radius": 8.549160305599724e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0803876507728096,
+     0.12131265832134441
+    ],
+    "interval_envelope": [
+     -0.08047314237609948,
+     0.12139814992533098
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.12131265832134441,
+     "radius": 8.549160398656107e-05
+    }
+   },
+   "positive_relay/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.05791796330229723,
+     0.017766618178868376
+    ],
+    "interval_envelope": [
+     -0.058088946510270356,
+     0.01793760138498037
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.05791796330229723,
+     "radius": 0.00017098320797312214
+    }
+   },
+   "negative_relay/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15737292159720362,
+     -0.01868358410251514
+    ],
+    "interval_envelope": [
+     -0.15745841319960274,
+     -0.018598092499145635
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2
+     ],
+     "estimate": -0.15737292159720362,
+     "radius": 8.549160239912869e-05
+    }
+   },
+   "negative_relay/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.044742232559482675,
+     0.05803579294662131
+    ],
+    "interval_envelope": [
+     -0.04482772416247398,
+     0.058121284550821856
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.05803579294662131,
+     "radius": 8.549160420054098e-05
+    }
+   },
+   "negative_relay/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.010392554737610693,
+     0.008022041902344235
+    ],
+    "interval_envelope": [
+     -0.010478046341811233,
+     0.008107533505335541
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.010392554737610693,
+     "radius": 8.549160420054098e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15737417645236196,
+     -0.018679941302682135
+    ],
+    "interval_envelope": [
+     -0.1574596680562241,
+     -0.01859444969916832
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": -0.15737417645236196,
+     "radius": 8.549160386215414e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.04473102169500842,
+     0.05803334371614849
+    ],
+    "interval_envelope": [
+     -0.044816513297989774,
+     0.058118835319134816
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": 0.05803334371614849,
+     "radius": 8.549160298632936e-05
+    }
+   },
+   "negative_relay/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.027690328353009913,
+     0.004300190748562915
+    ],
+    "interval_envelope": [
+     -0.027861311558982572,
+     0.004471173954525622
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8
+     ],
+     "estimate": -0.027690328353009913,
+     "radius": 0.00017098320597265873
+    }
+   },
+   "exchange_control/circular/distance_2/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2261127588064635e-05,
+     1.6473109350989557e-05
+    ],
+    "interval_envelope": [
+     -9.775273181846329e-05,
+     0.00010196471261599044
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 1.6473109350989557e-05,
+     "radius": 8.549160326500089e-05
+    }
+   },
+   "exchange_control/circular/distance_2/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.431761178128152,
+     0.025131037663761346
+    ],
+    "interval_envelope": [
+     -0.431846669731417,
+     0.025216529267618526
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": -0.431761178128152,
+     "radius": 8.549160326500089e-05
+    }
+   },
+   "exchange_control/circular/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.13028092241736614,
+     0.8661770508682222
+    ],
+    "interval_envelope": [
+     -0.13036641402122331,
+     0.8662625424714872
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": 0.8661770508682222,
+     "radius": 8.549160326500089e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.5666057068652872e-05,
+     1.5875591447389592e-05
+    ],
+    "interval_envelope": [
+     -0.00010115765992062278,
+     0.00010136719377685041
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6
+     ],
+     "estimate": 1.5875591447389592e-05,
+     "radius": 8.549160232946082e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43178938507400333,
+     0.025110630861266525
+    ],
+    "interval_envelope": [
+     -0.4318748766775221,
+     0.025196122464347402
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2
+     ],
+     "estimate": -0.43178938507400333,
+     "radius": 8.549160351879104e-05
+    }
+   },
+   "exchange_control/circular/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.4746022703627797,
+     1.825744130081521
+    ],
+    "interval_envelope": [
+     1.4744312871581207,
+     1.8259151132876827
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9
+     ],
+     "estimate": 1.825744130081521,
+     "radius": 0.00017098320616175725
+    }
+   },
+   "real_relays/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0942497308374932e-05,
+     7.894570464350714e-06
+    ],
+    "interval_envelope": [
+     -9.643409959802555e-05,
+     9.338617414735888e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -1.0942497308374932e-05,
+     "radius": 8.549160228965062e-05
+    }
+   },
+   "real_relays/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -5.824072119464674e-06,
+     1.6574587716311484e-05
+    ],
+    "interval_envelope": [
+     -9.131567711123374e-05,
+     0.0001020661912550076
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9,
+      3
+     ],
+     "estimate": 1.6574587716311484e-05,
+     "radius": 8.549160353869611e-05
+    }
+   },
+   "real_relays/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -9.621093030820482e-06,
+     7.24155575071439e-06
+    ],
+    "interval_envelope": [
+     -9.511269606691264e-05,
+     9.273316072755465e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      4,
+      3
+     ],
+     "estimate": -9.621093030820482e-06,
+     "radius": 8.549160303609216e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.1245689400474213e-05,
+     6.530204558319319e-06
+    ],
+    "interval_envelope": [
+     -9.673729243159007e-05,
+     9.202180694749547e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": -1.1245689400474213e-05,
+     "radius": 8.549160303111586e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2757541247410131e-05,
+     1.4038948496775117e-05
+    ],
+    "interval_envelope": [
+     -9.82491447363435e-05,
+     9.95305514582231e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": 1.4038948496775117e-05,
+     "radius": 8.549160296144798e-05
+    }
+   },
+   "real_relays/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.6943685410951712e-05,
+     2.8738116590321106e-05
+    ],
+    "interval_envelope": [
+     -0.000197926890189304,
+     0.0001997213259667534
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": 2.8738116590321106e-05,
+     "radius": 0.0001709832093764323
+    }
+   },
+   "positive_relay/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018685959659036522,
+     0.15737130813679057
+    ],
+    "interval_envelope": [
+     0.018600468057224595,
+     0.15745679974004562
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.15737130813679057,
+     "radius": 8.549160325504833e-05
+    }
+   },
+   "positive_relay/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.007887761278559946,
+     0.004291143781906759
+    ],
+    "interval_envelope": [
+     -0.007973252881814994,
+     0.004376635385609672
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.007887761278559946,
+     "radius": 8.549160325504833e-05
+    }
+   },
+   "positive_relay/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0014749309176310677,
+     0.0026882536891126296
+    ],
+    "interval_envelope": [
+     -0.0015604225213339809,
+     0.002773745292367678
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.0026882536891126296,
+     "radius": 8.549160325504833e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018683538515461895,
+     0.1573763447615223
+    ],
+    "interval_envelope": [
+     0.01859804691244571,
+     0.15746183636521524
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.1573763447615223,
+     "radius": 8.54916036929607e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.00789750497532915,
+     0.004282060418634215
+    ],
+    "interval_envelope": [
+     -0.00798299657902211,
+     0.004367552020849221
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.00789750497532915,
+     "radius": 8.54916036929607e-05
+    }
+   },
+   "positive_relay/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.067750131207191e-05,
+     2.5460551502987094e-05
+    ],
+    "interval_envelope": [
+     -0.00019166070669753,
+     0.00019644375775431733
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": 2.5460551502987094e-05,
+     "radius": 0.00017098320625133024
+    }
+   },
+   "negative_relay/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.1573730708959219,
+     -0.01868471149928097
+    ],
+    "interval_envelope": [
+     -0.15745856249953025,
+     -0.018599219896802223
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.1573730708959219,
+     "radius": 8.549160360836401e-05
+    }
+   },
+   "negative_relay/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.004274179517911425,
+     0.007899151591604037
+    ],
+    "interval_envelope": [
+     -0.004359671119827855,
+     0.007984643195212401
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.007899151591604037,
+     "radius": 8.549160360836401e-05
+    }
+   },
+   "negative_relay/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.002690197752717949,
+     0.0014587851250119632
+    ],
+    "interval_envelope": [
+     -0.0027756893563263127,
+     0.0015442767269283932
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.002690197752717949,
+     "radius": 8.549160360836401e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15736668436202805,
+     -0.018682908299951673
+    ],
+    "interval_envelope": [
+     -0.15745217596567124,
+     -0.018597416696243783
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": -0.15736668436202805,
+     "radius": 8.549160364319794e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.004279426183529833,
+     0.007908567836044655
+    ],
+    "interval_envelope": [
+     -0.004364917787173031,
+     0.00799405943996155
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.007908567836044655,
+     "radius": 8.549160391689318e-05
+    }
+   },
+   "negative_relay/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.6607245116161415e-05,
+     1.3126088941356473e-05
+    ],
+    "interval_envelope": [
+     -0.00019759045192483467,
+     0.0001841092963571356
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -2.6607245116161415e-05,
+     "radius": 0.00017098320680867325
+    }
+   },
+   "exchange_control/linear/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2536401289786614e-05,
+     1.9170886100039475e-05
+    ],
+    "interval_envelope": [
+     -9.802800462445536e-05,
+     0.0001046624900467903
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 1.9170886100039475e-05,
+     "radius": 8.549160394675083e-05
+    }
+   },
+   "exchange_control/linear/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.078985652070875e-05,
+     1.6772568758760542e-05
+    ],
+    "interval_envelope": [
+     -0.00010628146132835557,
+     0.00010226417209342929
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -2.078985652070875e-05,
+     "radius": 8.549160480764682e-05
+    }
+   },
+   "exchange_control/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.873126507173639e-05,
+     1.5670641389464723e-05
+    ],
+    "interval_envelope": [
+     -0.0001042228687248869,
+     0.0001011622452615714
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": -1.873126507173639e-05,
+     "radius": 8.549160365315051e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.9261530253888992e-05,
+     2.148543418828419e-05
+    ],
+    "interval_envelope": [
+     -0.00010475313308097749,
+     0.0001069770368859895
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": 2.148543418828419e-05,
+     "radius": 8.549160269770531e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.2887972933528502e-05,
+     1.1489069496217752e-05
+    ],
+    "interval_envelope": [
+     -9.837957733809685e-05,
+     9.698067318917847e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -1.2887972933528502e-05,
+     "radius": 8.549160440456834e-05
+    }
+   },
+   "exchange_control/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.255082409292762,
+     1.6185066933601246
+    ],
+    "interval_envelope": [
+     1.2549114260883618,
+     1.6186776765689337
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 1.6185066933601246,
+     "radius": 0.0001709832088091367
+    }
+   },
+   "real_relays/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0741063474872803e-05,
+     3.641122667041863e-06
+    ],
+    "interval_envelope": [
+     -9.623266679958901e-05,
+     8.913272557375081e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -1.0741063474872803e-05,
+     "radius": 8.549160332471621e-05
+    }
+   },
+   "real_relays/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -2.199365114136098e-05,
+     1.5195840310622266e-05
+    ],
+    "interval_envelope": [
+     -0.00010748525556085817,
+     0.00010068744244600829
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": -2.199365114136098e-05,
+     "radius": 8.549160441949718e-05
+    }
+   },
+   "real_relays/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -6.069920701956555e-06,
+     1.0793641339268412e-05
+    ],
+    "interval_envelope": [
+     -9.156152480794828e-05,
+     9.62852457587656e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      2,
+      3
+     ],
+     "estimate": 1.0793641339268412e-05,
+     "radius": 8.549160441949718e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -6.658625809286001e-06,
+     4.452927209297464e-06
+    ],
+    "interval_envelope": [
+     -9.215023070152951e-05,
+     8.994453131031292e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4,
+      3
+     ],
+     "estimate": -6.658625809286001e-06,
+     "radius": 8.549160489224351e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.969571848481344e-05,
+     1.5183349334979557e-05
+    ],
+    "interval_envelope": [
+     -0.00010518732216284533,
+     0.00010067495218694946
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      6,
+      3
+     ],
+     "estimate": -1.969571848481344e-05,
+     "radius": 8.549160367803189e-05
+    }
+   },
+   "real_relays/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.0195220794928517e-05,
+     1.4620592815539624e-05
+    ],
+    "interval_envelope": [
+     -0.00018117842832018568,
+     0.0001856037967578775
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": 1.4620592815539624e-05,
+     "radius": 0.00017098320394233788
+    }
+   },
+   "positive_relay/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.018683787296385312,
+     0.15736830280431024
+    ],
+    "interval_envelope": [
+     0.018598295692771973,
+     0.15745379440795843
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.15736830280431024,
+     "radius": 8.549160364817422e-05
+    }
+   },
+   "positive_relay/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.002136340884793919,
+     0.003941544336150626
+    ],
+    "interval_envelope": [
+     -0.0022218324877802485,
+     0.0040270359397988
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.003941544336150626,
+     "radius": 8.549160364817422e-05
+    }
+   },
+   "positive_relay/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 7,
+    "estimate_span": [
+     -0.0007090291241086399,
+     0.0003853493784784501
+    ],
+    "interval_envelope": [
+     -0.0007945207277568142,
+     0.00047084098146477944
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.0007090291241086399,
+     "radius": 8.549160364817422e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.01868194363722042,
+     0.15737937721627915
+    ],
+    "interval_envelope": [
+     0.01859645203447793,
+     0.15746486882038016
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": 0.15737937721627915,
+     "radius": 8.549160410101543e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.0021357178287319534,
+     0.0039345049524919795
+    ],
+    "interval_envelope": [
+     -0.0022212094328329687,
+     0.004019996556642758
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.0039345049524919795,
+     "radius": 8.549160415077822e-05
+    }
+   },
+   "positive_relay/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 6,
+    "estimate_span": [
+     -0.0013071100611877773,
+     5.986939519464496e-05
+    ],
+    "interval_envelope": [
+     -0.0014780932686135088,
+     0.00023085260191374528
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": -0.0013071100611877773,
+     "radius": 0.00017098320742573163
+    }
+   },
+   "negative_relay/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.15738184619965145,
+     -0.018686340657939615
+    ],
+    "interval_envelope": [
+     -0.15746733780295627,
+     -0.01860084905537627
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.15738184619965145,
+     "radius": 8.54916033048111e-05
+    }
+   },
+   "negative_relay/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.003962055400575315,
+     0.002137071169064808
+    ],
+    "interval_envelope": [
+     -0.004047547003880126,
+     0.0022225627731160607
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.003962055400575315,
+     "radius": 8.54916033048111e-05
+    }
+   },
+   "negative_relay/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 8,
+    "estimate_span": [
+     -0.00038586900056991613,
+     0.0007126592566050194
+    ],
+    "interval_envelope": [
+     -0.0004713606046211688,
+     0.0007981508599098305
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": 0.0007126592566050194,
+     "radius": 8.54916033048111e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.1573759754080677,
+     -0.018686929859611068
+    ],
+    "interval_envelope": [
+     -0.1574614670118104,
+     -0.018601438255599626
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.1573759754080677,
+     "radius": 8.549160374272352e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.003941651396990209,
+     0.0021390045897138332
+    ],
+    "interval_envelope": [
+     -0.004027143000732932,
+     0.002224496192456325
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -0.003941651396990209,
+     "radius": 8.549160374272352e-05
+    }
+   },
+   "negative_relay/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 6,
+    "estimate_span": [
+     -7.187265134778187e-05,
+     0.0012926147731889825
+    ],
+    "interval_envelope": [
+     -0.00024285585710148442,
+     0.0014635979794602179
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      7,
+      8,
+      3
+     ],
+     "estimate": 0.0012926147731889825,
+     "radius": 0.00017098320627123543
+    }
+   },
+   "exchange_control/circular/distance_3/return/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.167107271837775e-05,
+     1.689316981740019e-05
+    ],
+    "interval_envelope": [
+     -9.716267715280378e-05,
+     0.00010238477201250152
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      11,
+      4,
+      3
+     ],
+     "estimate": 1.689316981740019e-05,
+     "radius": 8.549160219510133e-05
+    }
+   },
+   "exchange_control/circular/distance_3/return/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.43648658755817693,
+     -0.2394664272237534
+    ],
+    "interval_envelope": [
+     -0.4365720791613474,
+     -0.23938093562042867
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": -0.43648658755817693,
+     "radius": 8.549160317045161e-05
+    }
+   },
+   "exchange_control/circular/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     0.3719775613305234,
+     0.8593675741282505
+    ],
+    "interval_envelope": [
+     0.3718920697271987,
+     0.859453065731421
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": 0.8593675741282505,
+     "radius": 8.549160317045161e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/source_return": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.8933119990294234e-05,
+     1.5177374181052361e-05
+    ],
+    "interval_envelope": [
+     -0.00010442472331003417,
+     0.00010066897800837255
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6,
+      3
+     ],
+     "estimate": -1.8933119990294234e-05,
+     "radius": 8.549160331973994e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/last_active": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     -0.4364738908086096,
+     -0.23943959789110406
+    ],
+    "interval_envelope": [
+     -0.43655938241257625,
+     -0.23935410628727674
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      8,
+      3
+     ],
+     "estimate": -0.4364738908086096,
+     "radius": 8.549160396665594e-05
+    }
+   },
+   "exchange_control/circular/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 10,
+    "estimate_span": [
+     1.3263210275503337,
+     1.6365160003195038
+    ],
+    "interval_envelope": [
+     1.3261500443457843,
+     1.6366869835279845
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": 1.6365160003195038,
+     "radius": 0.00017098320848070241
+    }
+   },
+   "balanced_relays/linear/distance_2/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -5.328411069815964e-06,
+     1.0897421560240872e-05
+    ],
+    "interval_envelope": [
+     -9.082001364062621e-05,
+     9.6389025350239e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      6
+     ],
+     "estimate": 1.0897421560240872e-05,
+     "radius": 8.549160378999813e-05
+    }
+   },
+   "balanced_relays/linear/distance_2/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.4251594975311921e-05,
+     2.4989184541635012e-05
+    ],
+    "interval_envelope": [
+     -0.00018523480195815488,
+     0.00019597239098206382
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      1,
+      9
+     ],
+     "estimate": 2.4989184541635012e-05,
+     "radius": 0.0001709832064404288
+    }
+   },
+   "balanced_relays/linear/distance_3/return/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -8.072896309552213e-06,
+     7.377223201598948e-06
+    ],
+    "interval_envelope": [
+     -9.356449911922379e-05,
+     9.286882626257249e-05
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      10,
+      2,
+      3
+     ],
+     "estimate": -8.072896309552213e-06,
+     "radius": 8.549160280967158e-05
+    }
+   },
+   "balanced_relays/linear/distance_3/helicity/remote": {
+    "comparisons": 10,
+    "resolved": 0,
+    "estimate_span": [
+     -1.179708883070063e-05,
+     1.0025476373465292e-05
+    ],
+    "interval_envelope": [
+     -0.00018278029669434467,
+     0.0001810086832418539
+    ],
+    "strongest_example": {
+     "path": [
+      0,
+      5,
+      9,
+      3
+     ],
+     "estimate": -1.179708883070063e-05,
+     "radius": 0.00017098320786364403
+    }
+   }
+  }
+ ],
+ "same_booking_histories": [
+  {
+   "one_source_sign_only": 480,
+   "common_word_at_both_signs": {
+    "return": {
+     "comparisons": 240,
+     "resolved": 0,
+     "estimate_span": [
+      -9.584226120662453e-05,
+      6.654119982463236e-05
+     ],
+     "interval_envelope": [
+      -0.00045653973708393463,
+      0.00047858028969818513
+     ],
+     "strongest_example": {
+      "path": [
+       [
+        0,
+        10,
+        2
+       ],
+       "circular",
+       "positive_relay",
+       "00"
+      ],
+      "estimate": 0.0,
+      "radius": 0.00010712071521891382
+     }
+    },
+    "helicity": {
+     "comparisons": 240,
+     "resolved": 0,
+     "estimate_span": [
+      -9.954177415461701e-05,
+      0.00017240466238793717
+     ],
+     "interval_envelope": [
+      -0.000886726271511791,
+      0.0009905741069099697
+     ],
+     "strongest_example": {
+      "path": [
+       [
+        0,
+        1,
+        8
+       ],
+       "linear",
+       "negative_relay",
+       "00"
+      ],
+      "estimate": 4.2916658938839806e-05,
+      "radius": 0.00023832597402074755
+     }
+    }
+   }
+  },
+  {
+   "one_source_sign_only": 480,
+   "common_word_at_both_signs": {
+    "return": {
+     "comparisons": 240,
+     "resolved": 0,
+     "estimate_span": [
+      -8.593111841748158e-05,
+      5.973485587174032e-05
+     ],
+     "interval_envelope": [
+      -0.0004696829313190754,
+      0.00045110302505994805
+     ],
+     "strongest_example": {
+      "path": [
+       [
+        0,
+        11,
+        2
+       ],
+       "circular",
+       "positive_relay",
+       "00"
+      ],
+      "estimate": 0.0,
+      "radius": 0.00010712020908351243
+     }
+    },
+    "helicity": {
+     "comparisons": 240,
+     "resolved": 0,
+     "estimate_span": [
+      -0.00014385509226162073,
+      9.778993874465236e-05
+     ],
+     "interval_envelope": [
+      -0.0009272724966183292,
+      0.0009159528634282298
+     ],
+     "strongest_example": {
+      "path": [
+       [
+        0,
+        1,
+        9
+       ],
+       "linear",
+       "negative_relay",
+       "00"
+      ],
+      "estimate": 5.739459249261508e-05,
+      "radius": 0.00023832598321960502
+     }
+    }
+   }
+  }
+ ]
+}

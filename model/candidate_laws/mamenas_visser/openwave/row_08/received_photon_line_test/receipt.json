@@ -1,0 +1,169 @@
+{
+  "source_receipt_sha256": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe",
+  "clock_receipt_sha256": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+  "line_order_sector_and_rung": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "gap_per_native_appointment": [
+    0.336296896761,
+    0.672593793522,
+    0.880436706031,
+    1.760873412062
+  ],
+  "gap_per_common_hand_radian": [
+    1.0,
+    2.0,
+    2.61803398875,
+    5.2360679775
+  ],
+  "observed_gap_intervals_99": [
+    [
+      0.995784696049,
+      1.00400620574
+    ],
+    [
+      1.991569392098,
+      2.00801241148
+    ],
+    [
+      2.610264251034,
+      2.626207998918
+    ],
+    [
+      5.220528502068,
+      5.252415997836
+    ]
+  ],
+  "maximum_cold_transition_multiplicity_at_one_pickup": 1,
+  "banks": [
+    {
+      "seed": 858061,
+      "federation_level": 0,
+      "qualified_counts": {
+        "12": [
+          103381,
+          103738,
+          104026,
+          103620
+        ],
+        "13": [
+          103331,
+          103458,
+          103140,
+          103065
+        ]
+      },
+      "other_original_starts": 267607697
+    },
+    {
+      "seed": 858061,
+      "federation_level": 1,
+      "qualified_counts": {
+        "36": [
+          103598,
+          104306,
+          104198,
+          103867
+        ],
+        "37": [
+          103644,
+          103559,
+          103848,
+          103225
+        ]
+      },
+      "other_original_starts": 267605211
+    },
+    {
+      "seed": 858061,
+      "federation_level": 2,
+      "qualified_counts": {
+        "36": [
+          103317,
+          103694,
+          104172,
+          103306
+        ],
+        "37": [
+          103313,
+          103367,
+          103111,
+          103443
+        ]
+      },
+      "other_original_starts": 267607733
+    },
+    {
+      "seed": 858073,
+      "federation_level": 0,
+      "qualified_counts": {
+        "12": [
+          103852,
+          103593,
+          102864,
+          103389
+        ],
+        "13": [
+          103616,
+          104129,
+          103658,
+          103741
+        ]
+      },
+      "other_original_starts": 267606614
+    },
+    {
+      "seed": 858073,
+      "federation_level": 1,
+      "qualified_counts": {
+        "36": [
+          103623,
+          103822,
+          103391,
+          103239
+        ],
+        "37": [
+          104026,
+          102865,
+          103823,
+          104200
+        ]
+      },
+      "other_original_starts": 267606467
+    },
+    {
+      "seed": 858073,
+      "federation_level": 2,
+      "qualified_counts": {
+        "36": [
+          104007,
+          103732,
+          103804,
+          103039
+        ],
+        "37": [
+          103526,
+          103469,
+          103519,
+          104443
+        ]
+      },
+      "other_original_starts": 267605917
+    }
+  ]
+}

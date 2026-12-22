@@ -1,0 +1,364 @@
+{
+  "protocol_sha256": "4ce2cf56c89594d6a42b181a499dd833a7cd1d4d5c36408ebd69a55f1d6ca32d",
+  "supplied_common_stretch": 2.0,
+  "quantile_order": [
+    0,
+    0.025,
+    0.5,
+    0.975,
+    1
+  ],
+  "populations": [
+    {
+      "level": 2,
+      "raw_sha256": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "total": 960,
+      "both_clocks_and_both_transitions": 316,
+      "by_transition": [
+        {
+          "eligible_near_one": 98,
+          "Q": [
+            0.94927653289,
+            0.9886879559,
+            1.0,
+            1.0112890507,
+            1.0534338155
+          ],
+          "below_unity": 11
+        },
+        {
+          "eligible_near_one": 88,
+          "Q": [
+            0.92865156814,
+            0.99833372165,
+            1.0,
+            1.0016692153,
+            1.076830142
+          ],
+          "below_unity": 6
+        }
+      ],
+      "both_near_one": 88,
+      "log_line_disagreement": [
+        0.0,
+        0.0,
+        0.0,
+        0.0056074766847,
+        0.0058243302047
+      ],
+      "both_near_and_equal_lines": 76,
+      "sky": {
+        "required_Q_envelope": [
+          0.98577006467,
+          0.99438066289
+        ],
+        "per_line_count": [
+          6,
+          0
+        ],
+        "both_count": 0,
+        "both_conditional_paths": [],
+        "same_transient_both_lines": [
+          {
+            "duration_triplet": 0,
+            "number": 0,
+            "log_line_disagreement": null
+          },
+          {
+            "duration_triplet": 1,
+            "number": 0,
+            "log_line_disagreement": null
+          }
+        ],
+        "with_fixed_common_stretch_log_line_mismatch_if_either_fits": [
+          0.0056074766847,
+          0.0056345833747,
+          0.008866041011,
+          0.010464093898,
+          0.010595024797
+        ],
+        "any_common_stretch_per_line_count": [
+          6,
+          7
+        ],
+        "any_common_stretch_both_Q_count": 0,
+        "any_common_stretch_log_line_mismatch_if_either_Q_fits": [
+          0.0056074766847,
+          0.0056725327407,
+          0.01812768408,
+          0.03888613114,
+          0.03888613114
+        ]
+      }
+    },
+    {
+      "level": 6,
+      "raw_sha256": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "total": 245760,
+      "both_clocks_and_both_transitions": 47730,
+      "by_transition": [
+        {
+          "eligible_near_one": 16061,
+          "Q": [
+            0.29438632648,
+            0.99225948976,
+            1.0,
+            1.0076548892,
+            3.3968969006
+          ],
+          "below_unity": 1352
+        },
+        {
+          "eligible_near_one": 15480,
+          "Q": [
+            0.80397620846,
+            0.99872175411,
+            1.0,
+            1.0012798819,
+            1.2438179009
+          ],
+          "below_unity": 1060
+        }
+      ],
+      "both_near_one": 15480,
+      "log_line_disagreement": [
+        0.0,
+        0.0,
+        0.0,
+        0.0052111967378,
+        0.014555219498
+      ],
+      "both_near_and_equal_lines": 13362,
+      "sky": {
+        "required_Q_envelope": [
+          0.98577006467,
+          0.99438066289
+        ],
+        "per_line_count": [
+          288,
+          16
+        ],
+        "both_count": 9,
+        "both_conditional_paths": [
+          {
+            "cell": 1887,
+            "peer": 1884,
+            "slot": 2,
+            "source_port": 8,
+            "receiver_port": 10,
+            "p_source": 0.11446879902,
+            "p_receiver": 0.11237000879,
+            "line_scales": [
+              0.99626517874,
+              0.99153104985
+            ],
+            "Q": [
+              0.98947379,
+              0.99140641098
+            ],
+            "log_line_disagreement": 0.004763202355
+          },
+          {
+            "cell": 3611,
+            "peer": 3608,
+            "slot": 2,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.12365085348,
+            "p_receiver": 0.12111905049,
+            "line_scales": [
+              0.99552593277,
+              0.98997298615
+            ],
+            "Q": [
+              0.9883121975,
+              0.99086321893
+            ],
+            "log_line_disagreement": 0.0055935171188
+          },
+          {
+            "cell": 40442,
+            "peer": 40443,
+            "slot": 1,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.17372836072,
+            "p_receiver": 0.17053545329,
+            "line_scales": [
+              0.99458642909,
+              0.98870694543
+            ],
+            "Q": [
+              0.99007102026,
+              0.99377061698
+            ],
+            "log_line_disagreement": 0.0059290279083
+          },
+          {
+            "cell": 42929,
+            "peer": 42940,
+            "slot": 0,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.21281173313,
+            "p_receiver": 0.20834851134,
+            "line_scales": [
+              0.9927027007,
+              0.98563972664
+            ],
+            "Q": [
+              0.98927400908,
+              0.99418068134
+            ],
+            "log_line_disagreement": 0.0071403251203
+          },
+          {
+            "cell": 46543,
+            "peer": 46540,
+            "slot": 2,
+            "source_port": 8,
+            "receiver_port": 10,
+            "p_source": 0.11446879902,
+            "p_receiver": 0.11237000879,
+            "line_scales": [
+              0.99626517874,
+              0.99153104985
+            ],
+            "Q": [
+              0.98947379,
+              0.99140641098
+            ],
+            "log_line_disagreement": 0.004763202355
+          },
+          {
+            "cell": 60448,
+            "peer": 57616,
+            "slot": 0,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.21281173313,
+            "p_receiver": 0.20834851134,
+            "line_scales": [
+              0.9927027007,
+              0.98563972664
+            ],
+            "Q": [
+              0.98927400908,
+              0.99418068134
+            ],
+            "log_line_disagreement": 0.0071403251203
+          },
+          {
+            "cell": 66037,
+            "peer": 66026,
+            "slot": 2,
+            "source_port": 8,
+            "receiver_port": 10,
+            "p_source": 0.037105921619,
+            "p_receiver": 0.036647267412,
+            "line_scales": [
+              0.99914695848,
+              0.99798929548
+            ],
+            "Q": [
+              0.99350611641,
+              0.9918790292
+            ],
+            "log_line_disagreement": 0.0011593231367
+          },
+          {
+            "cell": 68505,
+            "peer": 67750,
+            "slot": 2,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.28650983216,
+            "p_receiver": 0.27836087049,
+            "line_scales": [
+              0.98762549931,
+              0.97797764693
+            ],
+            "Q": [
+              0.98701481079,
+              0.99435482409
+            ],
+            "log_line_disagreement": 0.0098167627289
+          },
+          {
+            "cell": 78578,
+            "peer": 78579,
+            "slot": 1,
+            "source_port": 10,
+            "receiver_port": 8,
+            "p_source": 0.12365085348,
+            "p_receiver": 0.12111905049,
+            "line_scales": [
+              0.99552593277,
+              0.98997298615
+            ],
+            "Q": [
+              0.9883121975,
+              0.99086321893
+            ],
+            "log_line_disagreement": 0.0055935171188
+          }
+        ],
+        "same_transient_both_lines": [
+          {
+            "duration_triplet": 0,
+            "number": 8,
+            "log_line_disagreement": [
+              0.0022478922757,
+              0.0022755624947,
+              0.0035846050838,
+              0.0055935171188,
+              0.0055935171188
+            ]
+          },
+          {
+            "duration_triplet": 1,
+            "number": 6,
+            "log_line_disagreement": [
+              0.0011593231367,
+              0.001609808039,
+              0.0053461151316,
+              0.0071403251203,
+              0.0071403251203
+            ]
+          }
+        ],
+        "with_fixed_common_stretch_log_line_mismatch_if_either_fits": [
+          0.0011593231367,
+          0.0039366416352,
+          0.0080738739112,
+          0.011215347558,
+          0.011469828185
+        ],
+        "any_common_stretch_per_line_count": [
+          317,
+          722
+        ],
+        "any_common_stretch_both_Q_count": 13,
+        "any_common_stretch_log_line_mismatch_if_either_Q_fits": [
+          0.0011593231367,
+          0.0050632793235,
+          0.022107287769,
+          0.03992836231,
+          0.041133159294
+        ]
+      }
+    }
+  ],
+  "native_sha256": "97fc602cac726e164fab36d14714af62338990057b5e5eda0b03e9078d88f8dd",
+  "sky_sha256": "c95d3259d91a0173c7dd589f990f20a4da28703dda61378447f3128223bc963b",
+  "exponent_interval": [
+    0.980034331,
+    0.991561939
+  ]
+}

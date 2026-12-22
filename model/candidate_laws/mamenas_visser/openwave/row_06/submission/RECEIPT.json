@@ -1,0 +1,115 @@
+{
+  "schema": "openwave.research-receipt/1",
+  "candidate": "Mamenas–Visser Q=0",
+  "row": "OW-06",
+  "normative_clause": "field-carried J = ℏ/2 on the electron state",
+  "registered_public_column": "Interval Echo",
+  "public_OpenWave_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "RER_base_commit": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "evidence_version": "content-addressed local working-tree snapshot",
+  "observed_on": "2026-11-29",
+  "time_zone": "Asia/Bangkok",
+  "source_files_manifest": {
+    "root": "RER",
+    "local_file": "SOURCE_FILES.sha256",
+    "sha256": "a34cc9d061675496447cef8f0da35031d0f1bf5a811dd08d348c047c439baa3c",
+    "method": "Observed project file reads and imported module sources, augmented with the candidate, protocol and immediate test sources. Entry paths are relative to RER."
+  },
+  "artifact_sha256": {
+    "headline.py": "b675e91e181532a16993286f8d2dd5462986daf56ff76d10983159c61fe89a0c",
+    "inputs.json": "abb9322a7f0a303ea522c1b34332251687b5e62ad7f272ec80f005a244f832ec"
+  },
+  "core_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "measurement_source_sha256": "3588a7beb7f9c576cbc6003ff53f31cd63d70cc2e80e280b01e97049e6c32fb9",
+  "candidate_grade": "Open",
+  "filing_decision": "HOLD",
+  "upstream_mark_requested": null,
+  "prospective_seeds_opened": false,
+  "result": "For each adjacent bond pair the verified-domain effect spectrum is 5/21, 1/6, 1/6, 1/6. Every input has leakage probability at least 1/6.",
+  "row_disposition": "The charged release reaches domain verification with probability 0.050844968963; electron field half angular momentum is unestablished.",
+  "physical_preparation_and_readout": "Physical tag-1 exterior ports (1,7,10,11); admitted source donated at hub, separate verified-domain cohort.",
+  "execution_method": "Four-qutrit full-space spin-two constraints; exact rational kernel and restricted eigenvalues; all 81 six-booking branches, both self probabilities retained on every prefix.",
+  "calibrations": "source alignment, hub donation, independent prior-domain preparation, physical spin-two and terminal four-site verification.",
+  "targeted_control": "First bond angular spin-two/complement filter preserves the prepared code, giving zero adjacent violations. Previously calibrated half-shifted rotor detects half-bin readings.",
+  "sampling": "16 Hoeffding comparisons, simultaneous 99% radius 0.001387174813; bound on every verified state is exact.",
+  "data_origin": "Exact or floating-point finite model probabilities; seeded aggregate multinomial or binomial simulations for separate observers. No physical laboratory observation.",
+  "development_seeds": [
+    742061,
+    742067
+  ],
+  "known_before_run": "The open spin-one chain, its two formal boundary indices, the actual charged ring, its absence of half-integer single-shell readings and the native SWAP instrument were known. The four finite operators and six-contact count banks were generated for this retrospective test.",
+  "pre_acquisition_upstream_task": null,
+  "code_and_design_frozen_publicly_before_run": false,
+  "author_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_06.boundary_doublet.measure",
+    "virtual_env_python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "exit": 0,
+    "checks": "saved JSON text and (where applicable) decompressed complete count table match the independent working-copy rerun byte-for-byte",
+    "explicit_first_record_flag": "--write",
+    "default_mode": "read-only",
+    "regression_test_count": 2,
+    "regression_failures": 0
+  },
+  "headless_isolated": {
+    "command": "python3 -I -B headline.py",
+    "python": "3.13.7",
+    "elapsed_seconds": 0.153,
+    "exit": 0,
+    "mutations_expected_nonzero": {
+      "scientific": 1,
+      "denominator": 1
+    },
+    "result": {
+      "dimension": 4,
+      "adjacent_bond_probabilities": [
+        [
+          "5/21",
+          "1/6",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "5/21",
+          "1/6",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "5/21",
+          "1/6",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "5/21",
+          "1/6",
+          "1/6",
+          "1/6"
+        ]
+      ],
+      "charged_six_booking_verification": 0.050844969
+    }
+  },
+  "mutations": {
+    "scientific": "Set an adjacent leakage eigenvalue to zero",
+    "denominator": "Increase hub-retained count by 20"
+  },
+  "reproducibility": "Isolated offline headline uses stdlib and bounded adjacent inputs. The authors’ full source and regressions use the RER tree; no reviewer code imported.",
+  "open_gates": [
+    "prospective public timing",
+    "independent outgoing audit and candidate pin",
+    "full physical criterion",
+    "owner release and maintainer decision"
+  ],
+  "full_inputs": {
+    "results": "inputs.json",
+    "raw_counts": "inputs.json",
+    "numerical_source": "../boundary_doublet/measure.py",
+    "design": "../boundary_doublet/DESIGN.md",
+    "scope": "METHOD_NOTE.md",
+    "prior_knowledge": "PREREG.json",
+    "checklist": "CHECKLIST.md"
+  }
+}

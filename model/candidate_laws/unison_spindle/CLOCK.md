@@ -166,7 +166,7 @@ gives those readings probability zero. No inference requires
 
 The [follow-up](meeting.py) starts from the sealed archives.
 Each home offers its address, neighbours, end label, final sign
-and local hash. The ordinary [reference flood](../chime/delivery.py)
+and local hash. The ordinary [reference flood](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/delivery.py)
 carries them. Each receiver recomputes each sender's chain
 from its active root, the agreed active digest, the arrival
 lists and the sign. The comparison assumes honest origins and

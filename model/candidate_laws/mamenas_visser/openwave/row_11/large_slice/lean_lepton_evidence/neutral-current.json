@@ -1,0 +1,84 @@
+{
+  "archive": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep",
+  "observer_bank_sha256": "4153e1d22a4ede380e0523365f072416b0df22613740b0d698d860548b3ad5e1",
+  "center_row": 7940505,
+  "equality_resolution_rad": 1e-08,
+  "links": [
+    {
+      "center_and_peer_ports": [
+        3,
+        0
+      ],
+      "peer_row": 7940506,
+      "booked_pair": [
+        3,
+        0
+      ],
+      "gateway_dates": 1000,
+      "gateway_sign_bits_checked": 8000,
+      "first_following_contact": {
+        "clear_partner": 500,
+        "marked_partner": 499,
+        "no_following_date": 1
+      },
+      "equal_sweep_phase_by_contact": {
+        "clear_partner": 0,
+        "marked_partner": 0,
+        "no_following_date": 0
+      },
+      "dates_with_phase_difference_at_most_rad": {
+        "1e-08": 0,
+        "0.001": 4,
+        "0.01": 23
+      },
+      "minimum_absolute_sweep_phase_difference_rad": 5.1699091e-05,
+      "mixed_contact_original_sign_bits_checked": 3992,
+      "mixed_contact_minus_clicks": 2044,
+      "ordinary_signed_charge_exchange_probability": 0
+    },
+    {
+      "center_and_peer_ports": [
+        1,
+        2
+      ],
+      "peer_row": 7940500,
+      "booked_pair": [
+        2,
+        1
+      ],
+      "gateway_dates": 1000,
+      "gateway_sign_bits_checked": 8000,
+      "first_following_contact": {
+        "marked_partner": 999,
+        "no_following_date": 1
+      },
+      "equal_sweep_phase_by_contact": {
+        "marked_partner": 0,
+        "no_following_date": 0
+      },
+      "dates_with_phase_difference_at_most_rad": {
+        "1e-08": 0,
+        "0.001": 0,
+        "0.01": 11
+      },
+      "minimum_absolute_sweep_phase_difference_rad": 0.002792572062,
+      "mixed_contact_original_sign_bits_checked": 7992,
+      "mixed_contact_minus_clicks": 3985,
+      "ordinary_signed_charge_exchange_probability": 0
+    }
+  ],
+  "retained_two_contact_control": {
+    "prepared_distinct_donor": [
+      0.5,
+      0.25
+    ],
+    "matched_host_blank": [
+      0.5,
+      0.0
+    ],
+    "columns": [
+      "probability_receiver_gains_one_and_partner_loses_one",
+      "probability_of_same_exchange_with_original_donor_orbital_at_partner"
+    ]
+  }
+}

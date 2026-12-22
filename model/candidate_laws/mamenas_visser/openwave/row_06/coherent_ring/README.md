@@ -1,0 +1,30 @@
+# A negative phase on the charged exterior, with integer angular readings
+
+A coherent exterior of the measured terminal charged tag produces a **negative cyclic interference fringe**. The same preparations give integer projections under the physical fivefold rotation of the complete exterior. The contrast answers a specific loophole in the earlier measurement, which had resolved a transported source at one address. Here the observers preserve coherence between neighbouring addresses. OW-06 remains open on the proposed electron field. [Angular and cyclic counts](results.json) · [Original exterior measurement](../exterior_absorption/README.md)
+
+| Agreed reading | Exact model value | Simulated lab A | Simulated lab B |
+| --- | ---: | ---: | ---: |
+| Cyclic fringe, five negative link signs | −1/32 | −0.031274 ±0.007199 | −0.032146 ±0.007200 |
+| Same fringe after recording the site of each excitation | 0 | +0.001583 ±0.007203 | −0.000472 ±0.007216 |
+| Half-integer events on the ordinary material | 0 | 0 / 41,939,848 | 0 / 41,941,347 |
+| Half-integer events on the calibrated shifted rotor | 1 | 41,943,133 / 41,943,133 | 41,941,835 / 41,941,835 |
+
+Each of the 32 link-sign patterns resolves the sign predicted by coherent transfer in both stations. All 32 dephased intervals cover zero in both. The intervals in the table have joint 99% counting coverage under the stated simulated sampling law. The cyclic sign is measurable with an external Ramsey comparison of five independently prepared shells. Its interpretation uses the ordered preparations and the cycled shells. A full spatial rotation of a single shell is measured with a separate receiver on the same source. [Counts for every sign word](results.json) · [Complete five-source dispositions](source_banks.json.gz)
+
+## A native link whose position remains coherent
+
+Start with the charged-family tag selected by its daughter records, after 64 accepted source ticks. The two local stations reach that stop after 163 and 131 opportunities. Align the source’s circular axis with the physical fivefold axis through the core using the supplied proper rotation recorded in the receipt. All eleven exterior hosts begin in the corresponding first-triplet axial mode. One native retained hub contact and an axial read at the hub deliver the entire circular polarization to near site \(j\) with probability 1/2. The two donation signs give the same output ray in the independently calibrated frame. A second retained contact on \((j,j+1)\) gives sign \(s_j\) and prepares
+
+\[
+|h_j^{s_j}\rangle=(|j\rangle+s_j|j+1\rangle)/\sqrt2 .
+\]
+
+Here \(|j\rangle\) means that only site \(j\) holds the circular polarization. Every site has the same sector flag. Each contact includes the booked native turn and its calibrated inverse, verified for either active setting. Sites 1, 7, 10, 11 and 5 form the physical pentagon. The remaining six exterior stocks stay axial. The full five-site tensor check applies both native exchange parities and the actual spatial rotation to the complete qutrit wave. These operations prepare the ring in the laboratory from the tag. Identifying a freely sourced stationary electromagnetic halo requires a separate source and field measurement. [Source and operations](measure.py) · [Full-ring check](test_ring.py) · [Declared instruments](PROTOCOL.md)
+
+## What carries the minus sign?
+
+On five fresh copies a calibrated controlled cyclic permutation of the full exteriors has real interference mean \(\mathrm{tr}(\rho_0\rho_1\rho_2\rho_3\rho_4)\). Adjacent link rays overlap on exactly one site, giving \(\langle h_j^{s_j}| h_{j+1}^{s_{j+1}}\rangle=s_j/2\). Their product is \(\prod_j s_j/32\), independent of every convention for the phase of an individual source. Thus five minus outcomes give a geometric phase of \(\pi\). Copying each link’s occupied location to memory leaves a classical mixture on its two sites. No site belongs to all five links, so the cyclic expectation becomes zero. The calculation and simulated trials keep both quadratures, every donor sign, refused source, failed transport and terminal outcome. [Finite interference calculation](measure.py) · [Gauge and dephasing checks](test_ring.py)
+
+Under a physical fifth-turn the circular polarization has a measured first-triplet phase \(\lambda\), and its address on the ring advances by one site. Thus the action on these five states is \(G=\lambda S\) with \(G^5=I\). The ordinary qutrit rotations also close after five steps on every stock of the eleven-port shell. This includes arbitrary coherent superpositions of marker locations and any fixed rotation-invariant subspace. In the ten-bin analyzer, terms separated by five steps cancel in every half-integer bin. The sign of the link changes the distribution over the five integer bins. Multiplying each calibrated rotor step by the supplied half-standard phase \(e^{-i\pi/5}\) places every event in the other five bins. The physical rotor must be identified with the field angular generator to infer field-carried \(J\) on an electron. An orientation-dependent projected path can already have the measured negative cyclic phase without supplying that identification. [Observer rotation and absorption](../exterior_absorption/instrument.py) · [Finite exterior and deck-lift hypotheses](../../../../../../Lean/Screen/ExteriorSelection.lean) · [Official OW-06 criterion](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+From RER, run `OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_06.coherent_ring.measure` to reproduce the reported values and full five-source count banks. The latter store all \(7^5\) joint disposition counts in row-major order. Each ring's categories are source refused, hub retained with either donation sign, and delivered in donation/link sign order (++,+−,−+,−−). The cyclic and ring draws are simulated from the computed probabilities.

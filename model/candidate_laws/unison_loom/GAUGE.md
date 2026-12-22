@@ -8,7 +8,7 @@ of the recorded Loom measurements leave the global covering group open.**
 
 [Gauge paper, four conditions](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L252)
 · [Group on the code](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L646)
-· [Finite pulse argument](../unison_weave/ALGEBRA.md)
+· [Finite pulse argument](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md)
 · [Reader](gauge.py) · [Data](gauge.json) · [Checks](test_loom_gauge.py)
 
 ## 1 · The generated response
@@ -20,11 +20,11 @@ of the sixty proper turns. The conclusion is
 \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\).
 The number twelve on its own would allow twelve independent phases.
 
-Here is why [the three-pulse proof](../unison_weave/ALGEBRA.md) applies on
+Here is why [the three-pulse proof](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md) applies on
 Loom itself. Choose a home over writes in which it has no read. No swap
 can cross this home during such a write, because the first swap already
 triggers a read. Its hand therefore sees exactly the three ordered
-[port turns](../chime/ports.py) and the commuting clock phase. The
+[port turns](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) and the commuting clock phase. The
 new link acts on a moving hand only. The two opening reports have a
 common electric mean. Their difference still has independent Gaussian
 innovations, even given the previous links. Consequently the quiet-word
@@ -32,7 +32,7 @@ support argument with separated vacancy and double applies unchanged.
 The central clock phase can be factored out in the common device frame.
 
 * The three generators on the face \(0,1,5\) have Lie rank twelve.
-  The [finite determinant test](../unison_weave/algebra.py) gives
+  The [finite determinant test](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/algebra.py) gives
   a full-rank four-write word in each local ordering. All their
   brackets remain traceless and block diagonal.
 * In the fixed OPH frame the twelve \(iH_p=i(P_p-Q_p)\) have Gram
@@ -58,7 +58,7 @@ Wilson energy and charge embedding are [explicit choices](ACTION.md).
 
 ## 2a · Can the recorded signs resolve those directions?
 
-We repeated [the four-write test](../unison_weave/RESPONSES.md) on
+We repeated [the four-write test](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/RESPONSES.md) on
 the eight Loom settlements. This is supplementary to the original plan.
 Use the forecast window up to write 24, from opening or reset to the
 next sign. Keep every path lasting at least five writes. All such paths

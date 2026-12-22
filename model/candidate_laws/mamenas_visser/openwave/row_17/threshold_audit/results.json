@@ -1,0 +1,3542 @@
+{
+  "original_starts_per_independent_terminal_setting": 33554432,
+  "seeds": [
+    173101,
+    173117
+  ],
+  "paths": {
+    "one_cell_original_pair": [
+      1,
+      8,
+      3
+    ],
+    "320_cell_original_pair": [
+      1,
+      8,
+      3,
+      768,
+      769
+    ],
+    "six_stock_two_routes": [
+      [
+        0,
+        5,
+        4,
+        3,
+        768,
+        769
+      ],
+      [
+        1,
+        38,
+        39
+      ]
+    ],
+    "fixed_core": [
+      6,
+      7,
+      10,
+      11
+    ],
+    "terminal_fragment_to_fragment_graph_distance": 6
+  },
+  "positive_booking_for_each_aa_bb": {
+    "-1,-1": 0,
+    "-1,1": 0,
+    "1,-1": 0,
+    "1,1": 0
+  },
+  "matrix_unit_residual": 1.05e-16,
+  "route_instrument_per_original_offer": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "earlier_six_all_first_triplet_source": {
+    "launch_cycle_sites": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "herald_cycle_sites": [
+      0,
+      1,
+      8,
+      9,
+      10,
+      11
+    ],
+    "first_refusal_in_order": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/32",
+      "1/64",
+      "1/256",
+      "3/1024",
+      "9/4096",
+      "27/16384",
+      "81/65536",
+      "15/16384",
+      "101/262144",
+      "247/1048576",
+      "827/4194304",
+      "2905/16777216",
+      "10281/67108864",
+      "979/16777216",
+      "16973/268435456",
+      "63287/1073741824",
+      "232923/4294967296",
+      "815353/17179869184",
+      "2934577/68719476736",
+      "702235/17179869184",
+      "7501365/274877906944",
+      "23221391/1099511627776",
+      "85638227/4398046511104",
+      "307103905/17592186044416",
+      "1134374457/70368744177664",
+      "204875315/17592186044416",
+      "2755595869/281474976710656",
+      "10003892487/1125899906842624",
+      "37598468331/4503599627370496",
+      "131991264169/18014398509481984",
+      "485291438209/72057594037927936",
+      "114757682251/18014398509481984"
+    ],
+    "admission": "6365529/17592186044416",
+    "other_survivors": "80796622925375/72057594037927936"
+  },
+  "controls": {
+    "fresh_delivered_outcomes": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "unread_vs_dephased_conditional_equal_X_parity": [
+      1.0,
+      0.5
+    ],
+    "tag_exchange_bins_plus_other_plus_daughter_minus_other_minus_daughter": {
+      "untagged exterior": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tagged exterior": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "sampled_oriented_local_incidence_types": 82,
+    "largest_total_tag_commutator": 0.0
+  },
+  "theory": {
+    "pair_joined": {
+      "compact_per_original": "1/384",
+      "finished_per_original": "1/384",
+      "expected_finished_per_bank": 87381.33333333333
+    },
+    "pair_cell_fragments": {
+      "compact_per_original": "1/384",
+      "finished_per_original": "1/6144",
+      "expected_finished_per_bank": 5461.333333333333
+    },
+    "pair_cell_reassociation": {
+      "compact_per_original": "1/384",
+      "finished_per_original": "1/98304",
+      "expected_finished_per_bank": 341.3333333333333
+    },
+    "pair_federation_fragments": {
+      "compact_per_original": "1/384",
+      "finished_per_original": "1/98304",
+      "expected_finished_per_bank": 341.3333333333333
+    },
+    "lower_pair_compact": {
+      "compact_per_original": "1/4",
+      "finished_per_original": "1/4",
+      "expected_finished_per_bank": 8388608.0
+    },
+    "lower_pair_dissociated": {
+      "compact_per_original": "1/4",
+      "finished_per_original": "1/64",
+      "expected_finished_per_bank": 524288.0
+    },
+    "four_core_plus_two": {
+      "compact_per_original": "1/16",
+      "finished_per_original": "1/262144",
+      "expected_finished_per_bank": 128.0
+    },
+    "older_six_first_triplet": {
+      "compact_per_original": "6365529/17592186044416",
+      "finished_per_original": "6365529/288230376151711744",
+      "expected_finished_per_bank": 0.0007410451071336865
+    }
+  },
+  "stations": {
+    "173101": {
+      "pair_joined": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5595595,
+                5238021,
+                5243464,
+                5243775,
+                5244853,
+                4893517,
+                262378,
+                261776,
+                239642,
+                240485,
+                218292,
+                218067,
+                86977,
+                436202,
+                131388
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 86977,
+            "number_finished": 86977
+          },
+          "outcomes": [
+            5299,
+            81678
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593651,
+                5242414,
+                5242144,
+                5241550,
+                5241168,
+                4896661,
+                261955,
+                262273,
+                240517,
+                239366,
+                218907,
+                218333,
+                87692,
+                436876,
+                130925
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87692,
+            "number_finished": 87692
+          },
+          "outcomes": [
+            64892,
+            22800
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593556,
+                5243402,
+                5238190,
+                5243483,
+                5242632,
+                4896376,
+                261814,
+                261729,
+                239703,
+                240511,
+                218863,
+                218732,
+                87250,
+                437703,
+                130488
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87250,
+            "number_finished": 87250
+          },
+          "outcomes": [
+            87250,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5592236,
+                5242253,
+                5241963,
+                5239156,
+                5242638,
+                4896811,
+                262079,
+                262662,
+                240771,
+                240847,
+                218891,
+                218327,
+                87634,
+                437035,
+                131129
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87634,
+            "number_finished": 87634
+          },
+          "outcomes": [
+            0,
+            87634,
+            0
+          ]
+        }
+      },
+      "pair_cell_fragments": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5591922,
+                5241916,
+                5244754,
+                5244497,
+                5242958,
+                4892221,
+                262407,
+                261628,
+                240042,
+                240735,
+                218095,
+                218213,
+                87398,
+                436552,
+                131094
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43931,
+                  21663,
+                  21804
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10911,
+                  5497,
+                  5396
+                ]
+              }
+            ],
+            "number_compact": 87398,
+            "number_finished": 5396
+          },
+          "outcomes": [
+            326,
+            5070
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593308,
+                5243674,
+                5238643,
+                5242329,
+                5247311,
+                4893106,
+                262779,
+                261772,
+                240268,
+                240250,
+                217778,
+                218024,
+                87308,
+                436741,
+                131141
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43631,
+                  21691,
+                  21986
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  11056,
+                  5378,
+                  5552
+                ]
+              }
+            ],
+            "number_compact": 87308,
+            "number_finished": 5552
+          },
+          "outcomes": [
+            4108,
+            1444
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593666,
+                5242602,
+                5239366,
+                5240071,
+                5244353,
+                4893943,
+                262085,
+                263365,
+                240337,
+                241224,
+                218624,
+                218828,
+                87286,
+                437091,
+                131591
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43689,
+                  21729,
+                  21868
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10900,
+                  5449,
+                  5519
+                ]
+              }
+            ],
+            "number_compact": 87286,
+            "number_finished": 5519
+          },
+          "outcomes": [
+            5519,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5594590,
+                5241042,
+                5244122,
+                5242663,
+                5240004,
+                4894189,
+                262514,
+                262194,
+                240252,
+                240655,
+                218203,
+                218412,
+                87467,
+                437509,
+                130616
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43883,
+                  21808,
+                  21776
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10907,
+                  5460,
+                  5409
+                ]
+              }
+            ],
+            "number_compact": 87467,
+            "number_finished": 5409
+          },
+          "outcomes": [
+            0,
+            5409,
+            0
+          ]
+        }
+      },
+      "pair_cell_reassociation": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5588230,
+                5247320,
+                5243554,
+                5246991,
+                5238941,
+                4891018,
+                262242,
+                262185,
+                239691,
+                240828,
+                219410,
+                218004,
+                87505,
+                437348,
+                131165
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43844,
+                  21858,
+                  21803
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10930,
+                  5435,
+                  5438
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2719,
+                  1324,
+                  1395
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  710,
+                  335,
+                  350
+                ]
+              }
+            ],
+            "number_compact": 87505,
+            "number_finished": 350
+          },
+          "outcomes": [
+            20,
+            330
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5589765,
+                5241375,
+                5240504,
+                5243864,
+                5244114,
+                4897667,
+                262758,
+                263230,
+                240022,
+                240537,
+                218112,
+                218263,
+                87296,
+                436551,
+                130374
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43734,
+                  21726,
+                  21836
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10966,
+                  5420,
+                  5450
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2685,
+                  1383,
+                  1382
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  659,
+                  377,
+                  346
+                ]
+              }
+            ],
+            "number_compact": 87296,
+            "number_finished": 346
+          },
+          "outcomes": [
+            248,
+            98
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5591825,
+                5242633,
+                5243677,
+                5239858,
+                5246216,
+                4892892,
+                261567,
+                261996,
+                240761,
+                239806,
+                218427,
+                218154,
+                87454,
+                438482,
+                130684
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43918,
+                  21834,
+                  21702
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10786,
+                  5503,
+                  5413
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2660,
+                  1347,
+                  1406
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  718,
+                  352,
+                  336
+                ]
+              }
+            ],
+            "number_compact": 87454,
+            "number_finished": 336
+          },
+          "outcomes": [
+            336,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5598437,
+                5243225,
+                5242063,
+                5245419,
+                5238344,
+                4891262,
+                262356,
+                261080,
+                240078,
+                240035,
+                218323,
+                217950,
+                87642,
+                436762,
+                131456
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43799,
+                  21920,
+                  21923
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10955,
+                  5496,
+                  5472
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2750,
+                  1359,
+                  1363
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  672,
+                  341,
+                  350
+                ]
+              }
+            ],
+            "number_compact": 87642,
+            "number_finished": 350
+          },
+          "outcomes": [
+            0,
+            350,
+            0
+          ]
+        }
+      },
+      "pair_federation_fragments": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5590672,
+                5243311,
+                5242343,
+                5244267,
+                5240581,
+                4897000,
+                261723,
+                262531,
+                240114,
+                239511,
+                217881,
+                219360,
+                87079,
+                437088,
+                130971
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43304,
+                  22018,
+                  21757
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10853,
+                  5459,
+                  5445
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2762,
+                  1369,
+                  1314
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  680,
+                  342,
+                  292
+                ]
+              }
+            ],
+            "number_compact": 87079,
+            "number_finished": 292
+          },
+          "outcomes": [
+            14,
+            278
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593709,
+                5241345,
+                5244392,
+                5241960,
+                5245041,
+                4890941,
+                262385,
+                262448,
+                239727,
+                240531,
+                219403,
+                217912,
+                87282,
+                436208,
+                131148
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43499,
+                  21742,
+                  22041
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  11043,
+                  5524,
+                  5474
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2767,
+                  1353,
+                  1354
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  660,
+                  346,
+                  348
+                ]
+              }
+            ],
+            "number_compact": 87282,
+            "number_finished": 348
+          },
+          "outcomes": [
+            255,
+            93
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5594404,
+                5244719,
+                5241133,
+                5244137,
+                5243699,
+                4889849,
+                261832,
+                262362,
+                240570,
+                240276,
+                217988,
+                218078,
+                86663,
+                437094,
+                131628
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43356,
+                  21520,
+                  21787
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10903,
+                  5415,
+                  5469
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2841,
+                  1285,
+                  1343
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  669,
+                  335,
+                  339
+                ]
+              }
+            ],
+            "number_compact": 86663,
+            "number_finished": 339
+          },
+          "outcomes": [
+            339,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5588017,
+                5243768,
+                5244732,
+                5242464,
+                5245481,
+                4891925,
+                263064,
+                262131,
+                240381,
+                240242,
+                218693,
+                218137,
+                87484,
+                437081,
+                130832
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43892,
+                  21834,
+                  21758
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10793,
+                  5573,
+                  5392
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2695,
+                  1342,
+                  1355
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  674,
+                  363,
+                  318
+                ]
+              }
+            ],
+            "number_compact": 87484,
+            "number_finished": 318
+          },
+          "outcomes": [
+            0,
+            318,
+            0
+          ]
+        }
+      },
+      "lower_pair_compact": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16782987,
+                  8385103,
+                  8386342
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8386342,
+            "number_finished": 8386342
+          },
+          "outcomes": [
+            3401487,
+            4984855
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16779822,
+                  8387775,
+                  8386835
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8386835,
+            "number_finished": 8386835
+          },
+          "outcomes": [
+            8311267,
+            75568
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16776454,
+                  8383820,
+                  8394158
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8394158,
+            "number_finished": 8394158
+          },
+          "outcomes": [
+            4195997,
+            4198161
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16778816,
+                  8386724,
+                  8388892
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8388892,
+            "number_finished": 8388892
+          },
+          "outcomes": [
+            8388892,
+            0,
+            0
+          ]
+        }
+      },
+      "lower_pair_dissociated": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16777929,
+                  8389996,
+                  8386507
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4194337,
+                  2095917,
+                  2096253
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1046909,
+                  525059,
+                  524285
+                ]
+              }
+            ],
+            "number_compact": 8386507,
+            "number_finished": 524285
+          },
+          "outcomes": [
+            213250,
+            311035
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16778100,
+                  8388278,
+                  8388054
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4194361,
+                  2096625,
+                  2097068
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1048399,
+                  524830,
+                  523839
+                ]
+              }
+            ],
+            "number_compact": 8388054,
+            "number_finished": 523839
+          },
+          "outcomes": [
+            519270,
+            4569
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16774497,
+                  8389878,
+                  8390057
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4197933,
+                  2096867,
+                  2095257
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1047983,
+                  523989,
+                  523285
+                ]
+              }
+            ],
+            "number_compact": 8390057,
+            "number_finished": 523285
+          },
+          "outcomes": [
+            261418,
+            261867
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16779270,
+                  8388795,
+                  8386367
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4192402,
+                  2097376,
+                  2096589
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1048516,
+                  523924,
+                  524149
+                ]
+              }
+            ],
+            "number_compact": 8386367,
+            "number_finished": 524149
+          },
+          "outcomes": [
+            524149,
+            0,
+            0
+          ]
+        }
+      },
+      "four_core_plus_two": {
+        "source": {
+          "prepared_separated_known_stocks": 33554432
+        },
+        "inward": [
+          {
+            "edge": [
+              5,
+              0
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              16775593,
+              8389228,
+              8389611
+            ]
+          },
+          {
+            "edge": [
+              38,
+              1
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              4194151,
+              2096776,
+              2098684
+            ]
+          }
+        ],
+        "outward_or_return": [
+          {
+            "edge": [
+              0,
+              5
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              1049142,
+              524554,
+              524988
+            ]
+          },
+          {
+            "edge": [
+              5,
+              4
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              262495,
+              130936,
+              131557
+            ]
+          },
+          {
+            "edge": [
+              4,
+              3
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              65987,
+              32754,
+              32816
+            ]
+          },
+          {
+            "edge": [
+              3,
+              768
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              16400,
+              8115,
+              8301
+            ]
+          },
+          {
+            "edge": [
+              768,
+              769
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              4173,
+              2046,
+              2082
+            ]
+          },
+          {
+            "edge": [
+              1,
+              38
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              1074,
+              506,
+              502
+            ]
+          },
+          {
+            "edge": [
+              38,
+              39
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              250,
+              113,
+              139
+            ]
+          }
+        ],
+        "number_compact": 2098684,
+        "number_finished": 139,
+        "terminal_census_four_core_two_outside": [
+          139,
+          0
+        ]
+      },
+      "older_six_first_triplet": {
+        "source": {
+          "first_36_refusals_then_selected_and_other": [
+            16777781,
+            8394609,
+            4192062,
+            2094652,
+            1049223,
+            522457,
+            131202,
+            98188,
+            73898,
+            55054,
+            41270,
+            30517,
+            12908,
+            7823,
+            6672,
+            5688,
+            5283,
+            2032,
+            2131,
+            1945,
+            1828,
+            1587,
+            1399,
+            1365,
+            869,
+            760,
+            642,
+            594,
+            531,
+            391,
+            337,
+            306,
+            282,
+            212,
+            215,
+            206,
+            16,
+            37497
+          ]
+        },
+        "inward": [],
+        "outward_or_return": [
+          {
+            "edge": [
+              0,
+              5
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              8,
+              5,
+              3
+            ]
+          },
+          {
+            "edge": [
+              5,
+              4
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "edge": [
+              4,
+              3
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "edge": [
+              3,
+              768
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "edge": [
+              768,
+              769
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              1,
+              38
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              38,
+              39
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "number_compact": 16,
+        "number_finished": 0,
+        "terminal_census_four_core_two_outside": [
+          0,
+          0
+        ]
+      },
+      "control_banks": {
+        "colour_read_X_equal_different": [
+          32900,
+          32636
+        ],
+        "tag_exchange": {
+          "untagged exterior": [
+            65536,
+            0,
+            0,
+            0
+          ],
+          "tagged exterior": [
+            16302,
+            16424,
+            16389,
+            16421
+          ]
+        }
+      },
+      "independent_pilot_lower_pair": {
+        "full_route": [
+          {
+            "edge": [
+              8,
+              1
+            ],
+            "outcomes": [
+              16783691,
+              8380879,
+              4195670,
+              4194192
+            ]
+          },
+          {
+            "edge": [
+              1,
+              8
+            ],
+            "outcomes": [
+              2095916,
+              1048892,
+              523718,
+              525666
+            ]
+          },
+          {
+            "edge": [
+              8,
+              3
+            ],
+            "outcomes": [
+              262671,
+              131666,
+              65498,
+              65831
+            ]
+          }
+        ],
+        "joint_original_starts_ending_at_lower_edge": 65831,
+        "changed_census_counts": [
+          65831,
+          0
+        ]
+      },
+      "beta_dictionary_wait": {
+        "untagged exterior; offers every 1 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "surviving_Z2": 65536
+        },
+        "untagged exterior; offers every 2 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "surviving_Z2": 65536
+        },
+        "tagged exterior; offers every 1 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            32458,
+            16477,
+            8308,
+            4163,
+            2107,
+            1004,
+            514,
+            243,
+            127,
+            70,
+            30,
+            20,
+            7,
+            5,
+            3,
+            0
+          ],
+          "surviving_Z2": 0
+        },
+        "tagged exterior; offers every 2 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            32782,
+            0,
+            16404,
+            0,
+            8114,
+            0,
+            4058,
+            0,
+            2111,
+            0,
+            1046,
+            0,
+            506,
+            0,
+            264
+          ],
+          "surviving_Z2": 251
+        }
+      }
+    },
+    "173117": {
+      "pair_joined": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5594190,
+                5241630,
+                5243843,
+                5244693,
+                5240677,
+                4890613,
+                263262,
+                261790,
+                240077,
+                240629,
+                218961,
+                218149,
+                87196,
+                437794,
+                130928
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87196,
+            "number_finished": 87196
+          },
+          "outcomes": [
+            5357,
+            81839
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5591175,
+                5240547,
+                5244661,
+                5249348,
+                5238883,
+                4891841,
+                262364,
+                261477,
+                240608,
+                240355,
+                218055,
+                220136,
+                86921,
+                437048,
+                131013
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 86921,
+            "number_finished": 86921
+          },
+          "outcomes": [
+            64164,
+            22757
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5594230,
+                5240789,
+                5243124,
+                5241112,
+                5244033,
+                4892219,
+                262834,
+                262445,
+                240193,
+                240557,
+                218458,
+                218682,
+                87555,
+                437008,
+                131193
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87555,
+            "number_finished": 87555
+          },
+          "outcomes": [
+            87555,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5590088,
+                5242425,
+                5240598,
+                5246052,
+                5243842,
+                4894529,
+                262575,
+                261258,
+                239960,
+                240342,
+                218635,
+                218207,
+                87220,
+                437367,
+                131334
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [],
+            "number_compact": 87220,
+            "number_finished": 87220
+          },
+          "outcomes": [
+            0,
+            87220,
+            0
+          ]
+        }
+      },
+      "pair_cell_fragments": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5595533,
+                5243426,
+                5244892,
+                5241526,
+                5241423,
+                4888947,
+                262723,
+                262119,
+                240836,
+                239966,
+                218882,
+                218604,
+                87344,
+                436751,
+                131460
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43966,
+                  21774,
+                  21604
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10824,
+                  5455,
+                  5325
+                ]
+              }
+            ],
+            "number_compact": 87344,
+            "number_finished": 5325
+          },
+          "outcomes": [
+            324,
+            5001
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5594268,
+                5245714,
+                5243416,
+                5241840,
+                5243387,
+                4891521,
+                262439,
+                261240,
+                239540,
+                240227,
+                217366,
+                218987,
+                87843,
+                435268,
+                131376
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43915,
+                  21853,
+                  22075
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  11145,
+                  5412,
+                  5518
+                ]
+              }
+            ],
+            "number_compact": 87843,
+            "number_finished": 5518
+          },
+          "outcomes": [
+            4077,
+            1441
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5585664,
+                5245064,
+                5248041,
+                5243373,
+                5241356,
+                4893207,
+                261591,
+                262653,
+                239435,
+                240997,
+                218542,
+                218977,
+                87769,
+                436658,
+                131105
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43696,
+                  21902,
+                  22171
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10986,
+                  5607,
+                  5578
+                ]
+              }
+            ],
+            "number_compact": 87769,
+            "number_finished": 5578
+          },
+          "outcomes": [
+            5578,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5591444,
+                5242282,
+                5242820,
+                5242372,
+                5244952,
+                4894520,
+                261694,
+                262635,
+                240326,
+                239783,
+                218132,
+                218764,
+                87012,
+                436508,
+                131188
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43720,
+                  21571,
+                  21721
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10906,
+                  5403,
+                  5412
+                ]
+              }
+            ],
+            "number_compact": 87012,
+            "number_finished": 5412
+          },
+          "outcomes": [
+            0,
+            5412,
+            0
+          ]
+        }
+      },
+      "pair_cell_reassociation": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593040,
+                5245685,
+                5243078,
+                5245420,
+                5241572,
+                4888970,
+                262185,
+                262534,
+                241139,
+                239974,
+                218288,
+                217727,
+                87126,
+                436800,
+                130894
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43712,
+                  21621,
+                  21793
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10894,
+                  5568,
+                  5331
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2682,
+                  1349,
+                  1300
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  648,
+                  336,
+                  316
+                ]
+              }
+            ],
+            "number_compact": 87126,
+            "number_finished": 316
+          },
+          "outcomes": [
+            25,
+            291
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5590535,
+                5241685,
+                5246072,
+                5242261,
+                5243688,
+                4891892,
+                262914,
+                262132,
+                240726,
+                240607,
+                218528,
+                218188,
+                87335,
+                436556,
+                131313
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43647,
+                  22025,
+                  21663
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10798,
+                  5408,
+                  5457
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2722,
+                  1370,
+                  1365
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  672,
+                  340,
+                  353
+                ]
+              }
+            ],
+            "number_compact": 87335,
+            "number_finished": 353
+          },
+          "outcomes": [
+            260,
+            93
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5593227,
+                5242793,
+                5243516,
+                5243057,
+                5242413,
+                4891307,
+                261559,
+                262650,
+                240530,
+                240873,
+                218794,
+                218457,
+                87844,
+                437000,
+                130412
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43844,
+                  22053,
+                  21947
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  11058,
+                  5458,
+                  5431
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2797,
+                  1352,
+                  1282
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  618,
+                  348,
+                  316
+                ]
+              }
+            ],
+            "number_compact": 87844,
+            "number_finished": 316
+          },
+          "outcomes": [
+            316,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5592873,
+                5246461,
+                5237256,
+                5244789,
+                5242679,
+                4893277,
+                262226,
+                262839,
+                240057,
+                240683,
+                218109,
+                218811,
+                87244,
+                436286,
+                130842
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43351,
+                  22003,
+                  21890
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10862,
+                  5511,
+                  5517
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2734,
+                  1374,
+                  1409
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  707,
+                  351,
+                  351
+                ]
+              }
+            ],
+            "number_compact": 87244,
+            "number_finished": 351
+          },
+          "outcomes": [
+            0,
+            351,
+            0
+          ]
+        }
+      },
+      "pair_federation_fragments": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5592636,
+                5246228,
+                5240851,
+                5242283,
+                5244201,
+                4894367,
+                261524,
+                261408,
+                240658,
+                240522,
+                217605,
+                218107,
+                87284,
+                435551,
+                131207
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43809,
+                  21640,
+                  21835
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10906,
+                  5424,
+                  5505
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2680,
+                  1361,
+                  1464
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  729,
+                  366,
+                  369
+                ]
+              }
+            ],
+            "number_compact": 87284,
+            "number_finished": 369
+          },
+          "outcomes": [
+            29,
+            340
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5592978,
+                5243331,
+                5243603,
+                5243865,
+                5241527,
+                4890802,
+                261834,
+                262802,
+                240686,
+                239640,
+                218623,
+                218548,
+                87340,
+                437795,
+                131058
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43682,
+                  21868,
+                  21790
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10958,
+                  5412,
+                  5420
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2657,
+                  1410,
+                  1353
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  681,
+                  319,
+                  353
+                ]
+              }
+            ],
+            "number_compact": 87340,
+            "number_finished": 353
+          },
+          "outcomes": [
+            262,
+            91
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5589674,
+                5245021,
+                5243523,
+                5244502,
+                5244945,
+                4892068,
+                262383,
+                260792,
+                240202,
+                239754,
+                218311,
+                217882,
+                87116,
+                437346,
+                130913
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43694,
+                  21772,
+                  21650
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10732,
+                  5466,
+                  5452
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2742,
+                  1319,
+                  1391
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  681,
+                  362,
+                  348
+                ]
+              }
+            ],
+            "number_compact": 87116,
+            "number_finished": 348
+          },
+          "outcomes": [
+            348,
+            0
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "first_native_refusals_then_selected_other_close_other_far": [
+                5591225,
+                5241628,
+                5245243,
+                5242867,
+                5241024,
+                4895335,
+                263271,
+                262229,
+                240595,
+                239703,
+                217926,
+                218410,
+                87502,
+                436607,
+                130867
+              ]
+            },
+            "inward": [],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  43663,
+                  21803,
+                  22036
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  10985,
+                  5503,
+                  5548
+                ]
+              },
+              {
+                "edge": [
+                  3,
+                  768
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  2786,
+                  1382,
+                  1380
+                ]
+              },
+              {
+                "edge": [
+                  768,
+                  769
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  720,
+                  341,
+                  319
+                ]
+              }
+            ],
+            "number_compact": 87502,
+            "number_finished": 319
+          },
+          "outcomes": [
+            0,
+            319,
+            0
+          ]
+        }
+      },
+      "lower_pair_compact": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16778305,
+                  8388591,
+                  8387536
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8387536,
+            "number_finished": 8387536
+          },
+          "outcomes": [
+            3399780,
+            4987756
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16777289,
+                  8387589,
+                  8389554
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8389554,
+            "number_finished": 8389554
+          },
+          "outcomes": [
+            8314344,
+            75210
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16776039,
+                  8388279,
+                  8390114
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8390114,
+            "number_finished": 8390114
+          },
+          "outcomes": [
+            4194990,
+            4195124
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16776906,
+                  8391921,
+                  8385605
+                ]
+              }
+            ],
+            "outward_or_return": [],
+            "number_compact": 8385605,
+            "number_finished": 8385605
+          },
+          "outcomes": [
+            8385605,
+            0,
+            0
+          ]
+        }
+      },
+      "lower_pair_dissociated": {
+        "X": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16775576,
+                  8391647,
+                  8387209
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4195758,
+                  2096677,
+                  2094774
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1047805,
+                  522635,
+                  524334
+                ]
+              }
+            ],
+            "number_compact": 8387209,
+            "number_finished": 524334
+          },
+          "outcomes": [
+            212305,
+            312029
+          ]
+        },
+        "Y": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16774881,
+                  8391790,
+                  8387761
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4195596,
+                  2095740,
+                  2096425
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1048768,
+                  523559,
+                  524098
+                ]
+              }
+            ],
+            "number_compact": 8387761,
+            "number_finished": 524098
+          },
+          "outcomes": [
+            519351,
+            4747
+          ]
+        },
+        "daughter_arrival_X_equal_different": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16776520,
+                  8386413,
+                  8391499
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4195115,
+                  2099398,
+                  2096986
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1048500,
+                  523934,
+                  524552
+                ]
+              }
+            ],
+            "number_compact": 8391499,
+            "number_finished": 524552
+          },
+          "outcomes": [
+            262025,
+            262527
+          ]
+        },
+        "two_three_four_energy_units": {
+          "starts_and_route": {
+            "source": {
+              "prepared_separated_known_stocks": 33554432
+            },
+            "inward": [
+              {
+                "edge": [
+                  8,
+                  1
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  16778583,
+                  8390165,
+                  8385684
+                ]
+              }
+            ],
+            "outward_or_return": [
+              {
+                "edge": [
+                  1,
+                  8
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  4192757,
+                  2096574,
+                  2096353
+                ]
+              },
+              {
+                "edge": [
+                  8,
+                  3
+                ],
+                "negative_stop_positive_stay_positive_arrival": [
+                  1048077,
+                  524171,
+                  524105
+                ]
+              }
+            ],
+            "number_compact": 8385684,
+            "number_finished": 524105
+          },
+          "outcomes": [
+            524105,
+            0,
+            0
+          ]
+        }
+      },
+      "four_core_plus_two": {
+        "source": {
+          "prepared_separated_known_stocks": 33554432
+        },
+        "inward": [
+          {
+            "edge": [
+              5,
+              0
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              16775579,
+              8389218,
+              8389635
+            ]
+          },
+          {
+            "edge": [
+              38,
+              1
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              4195486,
+              2099679,
+              2094470
+            ]
+          }
+        ],
+        "outward_or_return": [
+          {
+            "edge": [
+              0,
+              5
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              1047748,
+              522912,
+              523810
+            ]
+          },
+          {
+            "edge": [
+              5,
+              4
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              261493,
+              131581,
+              130736
+            ]
+          },
+          {
+            "edge": [
+              4,
+              3
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              65472,
+              32757,
+              32507
+            ]
+          },
+          {
+            "edge": [
+              3,
+              768
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              16134,
+              8131,
+              8242
+            ]
+          },
+          {
+            "edge": [
+              768,
+              769
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              4100,
+              2036,
+              2106
+            ]
+          },
+          {
+            "edge": [
+              1,
+              38
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              1053,
+              538,
+              515
+            ]
+          },
+          {
+            "edge": [
+              38,
+              39
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              257,
+              132,
+              126
+            ]
+          }
+        ],
+        "number_compact": 2094470,
+        "number_finished": 126,
+        "terminal_census_four_core_two_outside": [
+          126,
+          0
+        ]
+      },
+      "older_six_first_triplet": {
+        "source": {
+          "first_36_refusals_then_selected_and_other": [
+            16771431,
+            8392992,
+            4196178,
+            2098018,
+            1048652,
+            522587,
+            131309,
+            98280,
+            73833,
+            55194,
+            41508,
+            30777,
+            13013,
+            7765,
+            6651,
+            5795,
+            5077,
+            1930,
+            2135,
+            2015,
+            1810,
+            1556,
+            1477,
+            1425,
+            886,
+            766,
+            667,
+            564,
+            559,
+            369,
+            355,
+            300,
+            261,
+            239,
+            215,
+            208,
+            13,
+            37622
+          ]
+        },
+        "inward": [],
+        "outward_or_return": [
+          {
+            "edge": [
+              0,
+              5
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              8,
+              3,
+              2
+            ]
+          },
+          {
+            "edge": [
+              5,
+              4
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              4,
+              3
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              3,
+              768
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              768,
+              769
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              1,
+              38
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "edge": [
+              38,
+              39
+            ],
+            "negative_stop_positive_stay_positive_arrival": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "number_compact": 13,
+        "number_finished": 0,
+        "terminal_census_four_core_two_outside": [
+          0,
+          0
+        ]
+      },
+      "control_banks": {
+        "colour_read_X_equal_different": [
+          32960,
+          32576
+        ],
+        "tag_exchange": {
+          "untagged exterior": [
+            65536,
+            0,
+            0,
+            0
+          ],
+          "tagged exterior": [
+            16375,
+            16483,
+            16235,
+            16443
+          ]
+        }
+      },
+      "independent_pilot_lower_pair": {
+        "full_route": [
+          {
+            "edge": [
+              8,
+              1
+            ],
+            "outcomes": [
+              16771988,
+              8389171,
+              4196625,
+              4196648
+            ]
+          },
+          {
+            "edge": [
+              1,
+              8
+            ],
+            "outcomes": [
+              2099601,
+              1049610,
+              523414,
+              524023
+            ]
+          },
+          {
+            "edge": [
+              8,
+              3
+            ],
+            "outcomes": [
+              262281,
+              130849,
+              65416,
+              65477
+            ]
+          }
+        ],
+        "joint_original_starts_ending_at_lower_edge": 65477,
+        "changed_census_counts": [
+          65477,
+          0
+        ]
+      },
+      "beta_dictionary_wait": {
+        "untagged exterior; offers every 1 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "surviving_Z2": 65536
+        },
+        "untagged exterior; offers every 2 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "surviving_Z2": 65536
+        },
+        "tagged exterior; offers every 1 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            33016,
+            16427,
+            8007,
+            3997,
+            2082,
+            989,
+            516,
+            263,
+            114,
+            58,
+            32,
+            18,
+            9,
+            2,
+            2,
+            3
+          ],
+          "surviving_Z2": 1
+        },
+        "tagged exterior; offers every 2 tick(s)": {
+          "first_daughter_Z3_per_reference_tick": [
+            0,
+            32728,
+            0,
+            16506,
+            0,
+            8060,
+            0,
+            4170,
+            0,
+            2035,
+            0,
+            1055,
+            0,
+            474,
+            0,
+            247
+          ],
+          "surviving_Z2": 261
+        }
+      }
+    }
+  },
+  "independent_pilot": {
+    "one_shot_idle_lower_mixed_upper": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "aggregate_outcome_order": [
+      "pilot active stop",
+      "pilot idle live negative",
+      "pilot idle live positive stays",
+      "pilot idle live positive arrives"
+    ],
+    "native_lower_pair_compact_and_two_transfers_per_original": "1/512",
+    "independent_mean_finite_idle_gate_weight": 0,
+    "lower_pair_mean_contrast": 1.4142135623730951
+  }
+}

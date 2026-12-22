@@ -1,0 +1,68 @@
+{
+  "schema": "oph.mv.scoped_modal_attachment_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T16:09:27.703437+07:00",
+  "source_hashes": {
+    "DESIGN.md": "1fb2d34646eb139518ce0f7b5cbc112872a93fd8810e74d54e1034850a15c322",
+    "PROTOCOL.md": "3b918cc50200879f27570aad58f1d60e53ffcdb19afef58ce95964e01b2b3386",
+    "README.md": "87f15476b40fdbf5d0e8a029518c774985b33fbbfd478e8fc58184a07c72a9c5",
+    "__main__.py": "065d87f79d4aa4dc7a5bb96f449c586f5eef36b27111f15557c1c188d11f8e4f",
+    "__init__.py": "0ccec08bab1d500974c852c0b564dc8ddc044501f0596bdb462e8a83a4696516",
+    "ModalAttachment.lean": "0248f656d4e75a9e3b35a4727ee8fcbb4e5b757a0fef772356df264c0c12489b",
+    "results.json": "3b83b25833a1d517e1ff6731ea61c6aa6c14f2b926c242c3f49ebb68820a3fef"
+  },
+  "source_digest_line_manifest_sha256": "69cc1a401a7f8102308eb24b9ec0fa178f556f2f2d25d6d398e586a25878b31c",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "review_markdown_sha256": "2b0f2746a7ec1143d7bc5b133b51ca89e18494752c9e61d994d032c6c1233ad2",
+  "scoped_component_verdict": "PASS",
+  "full_OW08_verdict": "HOLD",
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "actual_independence": "Suggested general theorem consumer interfaces; did not author canonical profile or producer. Exact matrix reconstruction imported only archived inputs, NumPy/SymPy, no candidate or producer. Reuses the same clock acquisition.",
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_08.modal_attachment --check",
+      "exit_code": 0
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_08/modal_attachment/ModalAttachment.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "both_profile_eigenrelations_exact": true,
+    "both_gram_matrices_exact": true,
+    "cross_gram_zero_exact": true,
+    "clock_source_hash_matches": true,
+    "max_step_archive_rounding_error": 4.535434527941362e-13,
+    "held_stability_lower_endpoints": [
+      4.968959098146418,
+      4.969083085762631
+    ]
+  },
+  "claim_verdicts": [
+    {
+      "claim": "Canonical source-owned profile eigenbands",
+      "verdict": "PASS",
+      "scope": "Counting-metric C\u1d40C and declared native coordinate representations."
+    },
+    {
+      "claim": "Those two native clocks and profiles admit the selected common finite Maxwell step",
+      "verdict": "REJECTED",
+      "scope": "Exact representation assignment, recorded principal-gap branch and stated recurrence."
+    },
+    {
+      "claim": "One qutrit angular profile is already a distributed radiative field",
+      "verdict": "NOT_ESTABLISHED",
+      "scope": "Requires an actual source/profile/readout or operator-intertwiner attachment."
+    },
+    {
+      "claim": "All possible MV radiation constructions are excluded",
+      "verdict": "NOT_CLAIMED",
+      "scope": "No broad exclusion follows."
+    }
+  ],
+  "resolved_findings": [],
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": []
+}

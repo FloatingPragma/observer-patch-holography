@@ -1,0 +1,224 @@
+{
+  "740221": {
+    "native": {
+      "minus": {
+        "left": 0.0008163832,
+        "right": -0.0004127487,
+        "joint": -0.2132502567,
+        "expected_joint": -0.2135173237,
+        "simultaneous_radius": 0.0037506586
+      },
+      "plus": {
+        "left": 0.0001582586,
+        "right": -0.0002644485,
+        "joint": 0.0133474087,
+        "expected_joint": 0.0136905683,
+        "simultaneous_radius": 0.0031560843
+      },
+      "all": {
+        "left": 0.0004433393,
+        "right": -0.0003324151,
+        "joint": -0.0805851817,
+        "expected_joint": -0.0805034603,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "marginal_release": {
+      "minus": {
+        "left": -0.0004144235,
+        "right": 6.51756e-05,
+        "joint": -0.0005210858,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0037503632
+      },
+      "plus": {
+        "left": -0.0003089839,
+        "right": 8.43138e-05,
+        "joint": -0.0003547867,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0031562603
+      },
+      "all": {
+        "left": -0.0003554821,
+        "right": 7.78437e-05,
+        "joint": -0.0004243851,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "parked": {
+      "minus": {
+        "left": 0.0004063337,
+        "right": -4.9802e-05,
+        "joint": -0.0185511067,
+        "expected_joint": -0.0193328113,
+        "simultaneous_radius": 0.0037505328
+      },
+      "plus": {
+        "left": 0.0003843821,
+        "right": -0.0001477263,
+        "joint": 0.0133755971,
+        "expected_joint": 0.0136905683,
+        "simultaneous_radius": 0.0031561593
+      },
+      "all": {
+        "left": 0.0003937483,
+        "right": -0.0001072884,
+        "joint": 0.0001395941,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "scramble_right": {
+      "minus": {
+        "left": -0.0004959243,
+        "right": -0.0001255953,
+        "joint": -0.0004371594,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0037505492
+      },
+      "plus": {
+        "left": -0.0002162406,
+        "right": 0.0001892008,
+        "joint": 5.11211e-05,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0031561495
+      },
+      "all": {
+        "left": -0.0003132224,
+        "right": 4.85778e-05,
+        "joint": -0.0001468658,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "charged_reporter": {
+      "forward": {
+        "recorded_units": -0.0201925933,
+        "expected_units": -0.0201258651,
+        "simultaneous_radius": 0.0012074372
+      },
+      "inverted": {
+        "recorded_units": 0.0199865103,
+        "expected_units": 0.0201258651,
+        "simultaneous_radius": 0.0012074372
+      },
+      "fixed": {
+        "recorded_units": 0.0001447797,
+        "expected_units": 0.0,
+        "simultaneous_radius": 0.0012074372
+      }
+    }
+  },
+  "740229": {
+    "native": {
+      "minus": {
+        "left": -8.19323e-05,
+        "right": -0.0002569123,
+        "joint": -0.2135084813,
+        "expected_joint": -0.21325945,
+        "simultaneous_radius": 0.0037500024
+      },
+      "plus": {
+        "left": -0.0003749858,
+        "right": 7.73161e-05,
+        "joint": 0.0127990505,
+        "expected_joint": 0.0128948919,
+        "simultaneous_radius": 0.0031564755
+      },
+      "all": {
+        "left": -0.0002577901,
+        "right": -5.8949e-05,
+        "joint": -0.0810500383,
+        "expected_joint": -0.0808623643,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "marginal_release": {
+      "minus": {
+        "left": 0.0006357101,
+        "right": 1.92292e-05,
+        "joint": 0.0002244986,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0037506917
+      },
+      "plus": {
+        "left": 0.0001867231,
+        "right": -1.8682e-06,
+        "joint": -9.7994e-06,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0031560645
+      },
+      "all": {
+        "left": 0.0003677607,
+        "right": 9.5963e-06,
+        "joint": 8.61287e-05,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "parked": {
+      "minus": {
+        "left": -0.000112503,
+        "right": 0.0003355837,
+        "joint": -0.0177708716,
+        "expected_joint": -0.0182092158,
+        "simultaneous_radius": 0.0037507149
+      },
+      "plus": {
+        "left": -0.0001610311,
+        "right": 0.000393238,
+        "joint": 0.0130335002,
+        "expected_joint": 0.0128948919,
+        "simultaneous_radius": 0.0031560507
+      },
+      "all": {
+        "left": -0.0001436472,
+        "right": 0.0003700256,
+        "joint": 0.0002634525,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "scramble_right": {
+      "minus": {
+        "left": 4.1395e-06,
+        "right": -0.0001183806,
+        "joint": -0.0004825923,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0037505111
+      },
+      "plus": {
+        "left": 5.09996e-05,
+        "right": 0.0001095334,
+        "joint": 0.0001541155,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0031561723
+      },
+      "all": {
+        "left": 2.52128e-05,
+        "right": 1.84774e-05,
+        "joint": -0.0001114011,
+        "expected_joint": 0.0,
+        "simultaneous_radius": 0.0024148743
+      }
+    },
+    "charged_reporter": {
+      "forward": {
+        "recorded_units": -0.0203990638,
+        "expected_units": -0.0202155911,
+        "simultaneous_radius": 0.0012074372
+      },
+      "inverted": {
+        "recorded_units": 0.0202474892,
+        "expected_units": 0.0202155911,
+        "simultaneous_radius": 0.0012074372
+      },
+      "fixed": {
+        "recorded_units": 8.25524e-05,
+        "expected_units": 0.0,
+        "simultaneous_radius": 0.0012074372
+      }
+    }
+  }
+}

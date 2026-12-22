@@ -1,0 +1,786 @@
+[
+  {
+    "seed": 929809,
+    "boards": [
+      {
+        "n": 8,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8590034476,
+            "landed": 536760731,
+            "negative": 268365142,
+            "negative_fraction_99": [
+              0.49972452447634974,
+              0.500218751925515
+            ],
+            "landed_position_counts": {
+              "1": 268422632,
+              "7": 268376499
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589974117,
+            "landed": 536775149,
+            "negative": 268394117,
+            "negative_fraction_99": [
+              0.4997650781242121,
+              0.5002592989357625
+            ],
+            "landed_position_counts": {
+              "0": 536811377
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8590019837,
+            "landed": 536818474,
+            "negative": 268421424,
+            "negative_fraction_99": [
+              0.49977560184002734,
+              0.5002698027076559
+            ],
+            "landed_position_counts": {
+              "1": 268405245,
+              "7": 268414338
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589989551,
+            "landed": 536815463,
+            "negative": 268411020,
+            "negative_fraction_99": [
+              0.4997590248144652,
+              0.500253227068078
+            ],
+            "landed_position_counts": {
+              "0": 536788373
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589797811,
+            "landed": 536815141,
+            "negative": 268402314,
+            "negative_fraction_99": [
+              0.4997431067876473,
+              0.5002373091894796
+            ],
+            "landed_position_counts": {
+              "1": 268395077,
+              "7": 268409582
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589938543,
+            "landed": 536784692,
+            "negative": 268390548,
+            "negative_fraction_99": [
+              0.49974954221689605,
+              0.5002437586352825
+            ],
+            "landed_position_counts": {
+              "0": 536772431
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589929713,
+            "landed": 536779533,
+            "negative": 268385373,
+            "negative_fraction_99": [
+              0.49974470567873763,
+              0.5002389244720788
+            ],
+            "landed_position_counts": {
+              "1": 268365575,
+              "7": 268391498
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589850326,
+            "landed": 536776869,
+            "negative": 268362623,
+            "negative_fraction_99": [
+              0.4997048039016853,
+              0.5001990239214171
+            ],
+            "landed_position_counts": {
+              "0": 536806148
+            }
+          }
+        ]
+      },
+      {
+        "n": 16,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589927754,
+            "landed": 536712178,
+            "negative": 268338486,
+            "negative_fraction_99": [
+              0.49972007725852224,
+              0.5002143270619998
+            ],
+            "landed_position_counts": {
+              "1": 268360704,
+              "15": 268332754
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8590005621,
+            "landed": 536716267,
+            "negative": 268353385,
+            "negative_fraction_99": [
+              0.4997440287206787,
+              0.5002382766414206
+            ],
+            "landed_position_counts": {
+              "0": 536700081
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589890968,
+            "landed": 536669721,
+            "negative": 268340151,
+            "negative_fraction_99": [
+              0.49976272334162253,
+              0.5002569926952359
+            ],
+            "landed_position_counts": {
+              "1": 268365705,
+              "15": 268331820
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8590054827,
+            "landed": 536719207,
+            "negative": 268350663,
+            "negative_fraction_99": [
+              0.49973621903050586,
+              0.50023046559757
+            ],
+            "landed_position_counts": {
+              "0": 536759077
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589885429,
+            "landed": 536703701,
+            "negative": 268359263,
+            "negative_fraction_99": [
+              0.49976668430537546,
+              0.5002609380120641
+            ],
+            "landed_position_counts": {
+              "1": 268353484,
+              "15": 268334931
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589909624,
+            "landed": 536680653,
+            "negative": 268352975,
+            "negative_fraction_99": [
+              0.4997764358595509,
+              0.5002707001790945
+            ],
+            "landed_position_counts": {
+              "0": 536689065
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589995224,
+            "landed": 536745191,
+            "negative": 268365608,
+            "negative_fraction_99": [
+              0.4997398644166744,
+              0.5002340990202891
+            ],
+            "landed_position_counts": {
+              "1": 268364036,
+              "15": 268342182
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589821159,
+            "landed": 536726537,
+            "negative": 268355218,
+            "negative_fraction_99": [
+              0.4997378791455712,
+              0.5002321223376981
+            ],
+            "landed_position_counts": {
+              "0": 536706195
+            }
+          }
+        ]
+      },
+      {
+        "n": 32,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589937308,
+            "landed": 536557655,
+            "negative": 268292446,
+            "negative_fraction_99": [
+              0.49977822075873707,
+              0.5002725417264241
+            ],
+            "landed_position_counts": {
+              "1": 268250532,
+              "31": 268274928
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589826672,
+            "landed": 536557007,
+            "negative": 268272813,
+            "negative_fraction_99": [
+              0.49974223378367016,
+              0.5002365550498526
+            ],
+            "landed_position_counts": {
+              "0": 536555011
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589914117,
+            "landed": 536578551,
+            "negative": 268284643,
+            "negative_fraction_99": [
+              0.4997442109236874,
+              0.5002385222661079
+            ],
+            "landed_position_counts": {
+              "1": 268292014,
+              "31": 268287448
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8590073861,
+            "landed": 536547535,
+            "negative": 268274354,
+            "negative_fraction_99": [
+              0.4997539302850757,
+              0.5002482559145124
+            ],
+            "landed_position_counts": {
+              "0": 536480176
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589959369,
+            "landed": 536524113,
+            "negative": 268258056,
+            "negative_fraction_99": [
+              0.499745375461954,
+              0.5002397118811752
+            ],
+            "landed_position_counts": {
+              "1": 268264450,
+              "31": 268268831
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589865330,
+            "landed": 536561158,
+            "negative": 268275848,
+            "negative_fraction_99": [
+              0.49974402306154075,
+              0.5002383424156114
+            ],
+            "landed_position_counts": {
+              "0": 536524830
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589870884,
+            "landed": 536556908,
+            "negative": 268264509,
+            "negative_fraction_99": [
+              0.49972684955664537,
+              0.5002211708684313
+            ],
+            "landed_position_counts": {
+              "1": 268275979,
+              "31": 268293944
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589951066,
+            "landed": 536544896,
+            "negative": 268271360,
+            "negative_fraction_99": [
+              0.49975080878814515,
+              0.5002451356332515
+            ],
+            "landed_position_counts": {
+              "0": 536577696
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 929821,
+    "boards": [
+      {
+        "n": 8,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8590001602,
+            "landed": 536794393,
+            "negative": 268396059,
+            "negative_fraction_99": [
+              0.49975077496281456,
+              0.5002449869154211
+            ],
+            "landed_position_counts": {
+              "1": 268403028,
+              "7": 268392329
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589824354,
+            "landed": 536811725,
+            "negative": 268422543,
+            "negative_fraction_99": [
+              0.49978397129093777,
+              0.5002781752651941
+            ],
+            "landed_position_counts": {
+              "0": 536808817
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589955726,
+            "landed": 536778290,
+            "negative": 268399510,
+            "negative_fraction_99": [
+              0.4997721999655275,
+              0.5002664193310912
+            ],
+            "landed_position_counts": {
+              "1": 268379530,
+              "7": 268394188
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8590033592,
+            "landed": 536804134,
+            "negative": 268411105,
+            "negative_fraction_99": [
+              0.49976973294680044,
+              0.5002639404153351
+            ],
+            "landed_position_counts": {
+              "0": 536787963
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589941950,
+            "landed": 536813530,
+            "negative": 268412148,
+            "negative_fraction_99": [
+              0.49976292611892487,
+              0.5002571292623171
+            ],
+            "landed_position_counts": {
+              "1": 268382250,
+              "7": 268391083
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589851447,
+            "landed": 536765704,
+            "negative": 268385772,
+            "negative_fraction_99": [
+              0.49975832741002685,
+              0.5002525525697418
+            ],
+            "landed_position_counts": {
+              "0": 536820948
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589815140,
+            "landed": 536822685,
+            "negative": 268403002,
+            "negative_fraction_99": [
+              0.49973736374781874,
+              0.5002315626771143
+            ],
+            "landed_position_counts": {
+              "1": 268421618,
+              "7": 268385604
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589952426,
+            "landed": 536759857,
+            "negative": 268377842,
+            "negative_fraction_99": [
+              0.4997489988610339,
+              0.5002432267125712
+            ],
+            "landed_position_counts": {
+              "0": 536804227
+            }
+          }
+        ]
+      },
+      {
+        "n": 16,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589984284,
+            "landed": 536707112,
+            "negative": 268354651,
+            "negative_fraction_99": [
+              0.4997549141508658,
+              0.5002491662869578
+            ],
+            "landed_position_counts": {
+              "1": 268353616,
+              "15": 268335594
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589954984,
+            "landed": 536730537,
+            "negative": 268366733,
+            "negative_fraction_99": [
+              0.49975560788203166,
+              0.5002498492324757
+            ],
+            "landed_position_counts": {
+              "0": 536701176
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589891771,
+            "landed": 536750561,
+            "negative": 268386931,
+            "negative_fraction_99": [
+              0.49977458954744,
+              0.5002688216787292
+            ],
+            "landed_position_counts": {
+              "1": 268346547,
+              "15": 268364407
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8590017468,
+            "landed": 536679951,
+            "negative": 268324652,
+            "negative_fraction_99": [
+              0.49972431527977806,
+              0.5002185799225806
+            ],
+            "landed_position_counts": {
+              "0": 536737125
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589947911,
+            "landed": 536697937,
+            "negative": 268344530,
+            "negative_fraction_99": [
+              0.4997446018046008,
+              0.50023885816536
+            ],
+            "landed_position_counts": {
+              "1": 268354438,
+              "15": 268360454
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589979648,
+            "landed": 536737426,
+            "negative": 268360965,
+            "negative_fraction_99": [
+              0.49973844554689045,
+              0.5002326837255445
+            ],
+            "landed_position_counts": {
+              "0": 536692394
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589902410,
+            "landed": 536690384,
+            "negative": 268362139,
+            "negative_fraction_99": [
+              0.4997844469460428,
+              0.5002787067846938
+            ],
+            "landed_position_counts": {
+              "1": 268338111,
+              "15": 268365978
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589935448,
+            "landed": 536715118,
+            "negative": 268375032,
+            "negative_fraction_99": [
+              0.4997854312210307,
+              0.500279679670815
+            ],
+            "landed_position_counts": {
+              "0": 536702509
+            }
+          }
+        ]
+      },
+      {
+        "n": 32,
+        "rows": [
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589958592,
+            "landed": 536531745,
+            "negative": 268268630,
+            "negative_fraction_99": [
+              0.4997579730392012,
+              0.5002523059425206
+            ],
+            "landed_position_counts": {
+              "1": 268269364,
+              "31": 268252996
+            }
+          },
+          {
+            "sector": 0,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8590018125,
+            "landed": 536557161,
+            "negative": 268285847,
+            "negative_fraction_99": [
+              0.4997663822278741,
+              0.5002607034231178
+            ],
+            "landed_position_counts": {
+              "0": 536502185
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589950877,
+            "landed": 536532304,
+            "negative": 268263866,
+            "negative_fraction_99": [
+              0.4997485729830398,
+              0.5002429056288425
+            ],
+            "landed_position_counts": {
+              "1": 268269219,
+              "31": 268287096
+            }
+          },
+          {
+            "sector": 0,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589922366,
+            "landed": 536555883,
+            "negative": 268280757,
+            "negative_fraction_99": [
+              0.49975808646452735,
+              0.5002524082484717
+            ],
+            "landed_position_counts": {
+              "0": 536539225
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "active",
+            "births": 8589973217,
+            "landed": 536558981,
+            "negative": 268294814,
+            "negative_fraction_99": [
+              0.49978139865766746,
+              0.500275719014546
+            ],
+            "landed_position_counts": {
+              "1": 268273802,
+              "31": 268266215
+            }
+          },
+          {
+            "sector": 1,
+            "source": "upper",
+            "wire": "parked",
+            "births": 8589903875,
+            "landed": 536536134,
+            "negative": 268287915,
+            "negative_fraction_99": [
+              0.49978982740793276,
+              0.5002841582893661
+            ],
+            "landed_position_counts": {
+              "0": 536581532
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "active",
+            "births": 8589922408,
+            "landed": 536539086,
+            "negative": 268283574,
+            "negative_fraction_99": [
+              0.4997789861765327,
+              0.5002733156980785
+            ],
+            "landed_position_counts": {
+              "1": 268279266,
+              "31": 268290396
+            }
+          },
+          {
+            "sector": 1,
+            "source": "lower",
+            "wire": "parked",
+            "births": 8589856006,
+            "landed": 536540789,
+            "negative": 268274041,
+            "negative_fraction_99": [
+              0.49975963194608614,
+              0.500253960683122
+            ],
+            "landed_position_counts": {
+              "0": 536556345
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+# OW-17 observable and evidence design
+
+The target is “binding curve, levels, halo-nuclei lifetimes”. The named law, exact preparations, native services, public choices, observer outcomes, failure categories and falsifiers appear in the two original protocols included in the source. The previous results and physical comparators were known in advance. The follow-up is exploratory. The original protocol digests and retrospective additions are recorded with the local versions. [Study design](reading/row_design.md) · [Shared calibration design](reading/bank_design.md) · [Chronology](PREREG.json)
+
+The spatial formation, hot and cold calibration rays, reversible transport requests, designated bins, reference energy and deuterium anchor are supplied. The pulse-to-separation identification and inventory allocation were retrospective. The threshold came from actually separating the same constituent on its energy floor. The physical standards specify the isotope and daughter, independently of the model.
+
+Using fresh AB standards in place of the live retaining transport removes the observed transfer. Resolving colour in flight changes the daughter–arrival equal-parity probability from one to one half. Parking the ordinary pulse removes its energy gain. In a separate calibration control, substituting fresh marginals for the live sign changes the trace, cyclic and low/high sign banks. [Replays](VALIDATION.json)

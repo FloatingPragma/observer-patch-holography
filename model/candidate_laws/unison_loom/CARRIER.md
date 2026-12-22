@@ -187,7 +187,7 @@ of their mean has been identified with an echo or a free trajectory.
 
 ## Which triple enters the loop ruler?
 
-In [the local code](../chime/ports.py) the triplet uses the slow
+In [the local code](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) the triplet uses the slow
 axes N, while the two-level block uses the conjugate axes M.
 On a common labelled graph, \(AN=\sqrt5 N\) and \(AM=-\sqrt5 M\).
 The [Fisher ruler](RULER.md) uses that second block. No common

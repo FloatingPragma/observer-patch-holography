@@ -1,0 +1,104 @@
+{
+  "source_sha256": "00d6639c080401fc32a4784574d7c3d86d98d024be882ef1b1febdf5c53af1a0",
+  "previous_sha256": "7d89249a0c13cd81ecbd10da1bb2f6d87bfd74ea623b1dfa77dcb313fc80b9a2",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.daughter_spectroscopy.measure",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.709,
+      "output": "OW-17 formed-pair energy, irreversible local source cooling and pulse tables reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.539,
+      "output": "Selected original sign and spin banks reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.433,
+      "output": "The pinned joint services, connected menus and measured controls reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.069,
+      "output": "PASS: every protected bare-stock readout is calibrated by total sector inventory."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_17.daughter_spectroscopy.measure",
+        "--check",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.396,
+      "output": "FAIL: one-contact receiving levels reject the specified transfer hazard"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.05,
+      "output": "the observed angles and axes do not identify the joint-meter space"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_17/daughter_spectroscopy/review/audit_check.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.088,
+      "output": "{\"four_mark_herald_observed\": {\"171917\": 0, \"171959\": 0}, \"four_mark_theoretical_herald\": \"8281/68719476736\", \"gap\": 0.8804367060311745, \"initial_herald\": \"1/384\", \"one_anchor_upper_bound_MeV\": 4.449132400000001, \"pulse_coefficient\": 0.3627389332818183, \"receipt_sha256\": \"d5fd26b9290151a53f71354cf6b212007ccafed0e1185e12cc86e8a7efddd599\", \"six_signed_pulse_tables\": 1944, \"within_calorimeter_binding_excess\": 0}"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.054,
+      "output": "Verified 28 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.59,
+      "output": "OW-17 formed-pair energy, irreversible local source cooling and pulse tables reproduce."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Do two complete material returns exchange?
+
+**With fresh comparison operands, the two observers recovered both delivered cores at their original sites.** At the two intermediate stops they saw zero transfers along the required itinerary in 52,093,712 admitted trials. The same instrument resolved exchange of both internal records when an endpoint-transfer operation was supplied. Ordinary and exterior-algebra transfers gave the same transport records and opposite interference signs. [Protocol](PROTOCOL.md) · [Detector records and intervals](results.json) · [Published criterion](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+Retaining the outgoing comparison registers at each hop gives a second native experiment. On this route the two complete marked triplets exchange places with probability one-eighth. The registered final contact gives a positive sign on independently identical polarizations and a negative sign on a pair whose internal polarization the native comparison selected to be antisymmetric. Electron spinor statistics remain open. [Two retained cores exchange places](retained_stock/README.md)
+
+| Service on the triangle | Required first two stops | Crossed Bell success | One-route X fringe | Repeated-route X fringe |
+| --- | ---: | ---: | ---: | ---: |
+| Registered Mamenas–Visser | ≤0.00405 | 0.24567 to 0.25514 | ≥+0.99190 | ≥+0.99190 |
+| Complete endpoint swaps, ordinary slots | ≥0.99595 | ≥0.99595 | ≥+0.99190 | ≥+0.99191 |
+| Complete endpoint swaps, exterior lift | ≥0.99595 | ≥0.99596 | ≤−0.99191 | ≥+0.99191 |
+| Exterior lift with the path recorded | ≥0.99595 | ≥0.99595 | −0.00754 to +0.01001 | −0.00980 to +0.01161 |
+
+The bounds round outwards over both independent simulated laboratories, both directions around each triangle and all four source ports, with 99% simultaneous counting coverage. A fringe is bright minus dark divided by admitted returns. The occupancy reader asks whether the occupied sites agree with the itinerary at each stop. At the final stop all four constructions return the same occupied sites. A trivial closed itinerary can therefore pass a final-position test.
+
+## How the observers distinguish exchanging from parking
+
+Each source is the positive circular polarization selected in the optical weighing of level-13 cell 0 at ports 1, 2, 4 and 10. Two independent copies at A and B face an axial blank at C in the same material sector. The route offers AC, AB, BC, or the reverse. Each local precession is removed in both arms by an independently calculated inverse rotation. The three offered turns are real seam services at the measured contrast 0.02208173. A and B reach the third accepted clock tick at their tenth and fifth offered slots, respectively. The placement of the copies, inverse rotations and coherent reference path are supplied laboratory operations. The native contrast and return preparation are reconstructed from the archived three-sign counts and cell bytes. [Four optically weighed sources](../../row_03/weighed_return/README.md) · [Route and apparatus](exchange.py)
+
+On fresh copies, each core's full two-dimensional polarization space receives half of a Bell pair. Each lab keeps both external reference halves. In one cohort its two readers test each output against its original reference. In another they test the crossed pairing. For port 4 on the forward route, lab A's native crossed result was **148,755 passes out of 595,926 admissions**. Lab B recorded **148,378 out of 593,628**. On ordinary endpoint swaps they recorded **594,542 of 594,542** and **594,286 of 594,286**. These counts carry information about both cores' internal records after the motion. The separate interference cohort uses two identically polarized cores without reference tags. All banks keep failed source heralds among their original 16,777,216 starts. [Original counts](results.json)
+
+Consider the cut separating A and its external reference from the other sites and the second reference. For each finite history of posted native contrasts the material service on the two endpoints factors. Conditioning on a classical branch, composing local turns, and mixing histories keep this cut separable when the launch is a product across it. Tracing out the third site also preserves separability. The crossed Bell target on the two cores and two references has four equal Schmidt coefficients of magnitude 1/2 across the cut. For a pure product with local coordinate vectors of norm at most one, its squared overlap is bounded by Cauchy–Schwarz at 1/4. Projection into the logical subspaces permits leakage, and convexity gives the same bound on mixtures. On the compensated native instrument the exact crossed probability is 1/4, with home probability one. The argument permits local rotations and classical choices depending on the registered histories. A track carried by a collective field across a different cut has different premises. [Registered product service](../../../candidate.py) · [Checked overlap and mixture bounds](CrossedPairs.lean) · [Composed-channel and reader checks](test_whole_exchange.py)
+
+Under ordinary transfers the product of the three swaps transposes A and B. In the exterior lift, each permutation carries the sign of the induced reordering of occupied sites. The closed transposition reverses the order of the identical pair once. Their comparison path interferes destructively on one route and constructively on two. The vacuum and symmetric one-core controls both interfere constructively on a single route in either coherent transfer implementation. Dephasing the path preserves the crossed Bell counts and removes the fringe. All six choices of ordering for the exterior basis give the same closed-pair sign in the independent permutation test. The sign in this experiment belongs to the supplied exterior lift. [Permutation regression](test_whole_exchange.py) · [Finite OPH statistics theorem and its matter and exchange premises](../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex)
+
+The measured crossing bound concerns transportation of these whole, locally encoded returns under the native services. Together with the direct full-turn result on the same circular material, it rules out these two assignments of a spinor sign to this preparation. A different candidate carrier can close the exchange route if observers can track both movable cores and obtain a relative minus sign against a matched reference. [Direct spatial words](../README.md) · [Supplied and material angular actions](../../observer_metrology/electron_spin/README.md)
+
+From the RER root, replay the detector banks and the independent tests with
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_07.whole_exchange --check
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange
+(cd Lean && lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/CrossedPairs.lean)
+~~~
+

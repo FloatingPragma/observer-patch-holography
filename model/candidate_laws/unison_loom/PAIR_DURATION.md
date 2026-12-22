@@ -41,7 +41,7 @@ The other sign draws can be coupled by local address under the
 independent draw law. This comparison assigns no meaning to the
 order in which a generator produced the samples.
 
-At each home the [consent rule](../chime/sphere.py) starts
+At each home the [consent rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) starts
 with one bit for a vacancy and one for a double. Each exchange
 takes the union with three neighbours. A speaker j therefore
 sends each bit at relay r exactly when that kind is present

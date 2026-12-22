@@ -1,0 +1,216 @@
+{
+  "scope": "Fresh hostile custody/replay and supplied-reader mutation checks. No native producer import used by isolated packet headlines; scientific original-law theorem audit is separate. All test mutations occur in disposable extracted copies. A mismatch of exit_code and expected_exit_code is an audit finding.",
+  "shared_head_at_audit": "5678affbc58c4e9fae036ffa48caae817c6e42ff",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "publication_commit": "bcd3564c261ef2f91d6ae72d279a8872cbc87ab6",
+  "checks": [
+    {
+      "name": "sealed_delivery",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "openwave/mamenas_visser/particle_submission_delivery/verify_delivery.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 5.658,
+      "stdout": "{\n  \"verified\": true,\n  \"source_commit\": \"90ac4204bdada0145c3ace0bc8599ff4e0d5845b\",\n  \"publication_commit\": \"bcd3564c261ef2f91d6ae72d279a8872cbc87ab6\",\n  \"packet_payload_files\": 238,\n  \"source_files\": 170,\n  \"downloads\": [\n    \"OW-08\",\n    \"OW-09\"\n  ],\n  \"filing_status\": \"HOLD; release and public timing/source/simulator gates remain\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW08_manifest",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_manifest.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.12,
+      "stdout": "Verified 117 complete payload files\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW08_source_archive",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_source.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.114,
+      "stdout": "Verified 170 source files and preserved aliases\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW08_headline",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.317,
+      "stdout": "{\n  \"files_verified\": 117,\n  \"component_reviews\": 5,\n  \"charge_departure\": {\n    \"probabilities\": {\n      \"high_high\": 4.8225308641975306e-05,\n      \"two_excited\": 0.00019290123456790122,\n      \"any_positive\": 0.0009645061728395061\n    },\n    \"high_pair_counts\": [\n      845,\n      841\n    ]\n  },\n  \"source_time\": {\n    \"original_start_banks\": 2380,\n    \"coordinate_derived_native_gaps\": [\n      0.8804367060312083,\n      0.33629689676091323\n    ],\n    \"process_probability_residual_max\": 5.245803791353865e-13,\n    \"computed_common_clock_rates\": [\n      2.6180339887499633,\n      1.0\n    ],\n    \"record_rate_intersections_99\": {\n      \"926101\": {\n        \"0\": [\n          2.610264251033892,\n          2.624129621621844\n        ],\n        \"1\": [\n          0.9957846960491179,\n          1.0034486985593785\n        ]\n      },\n      \"926113\": {\n        \"0\": [\n          2.6123218514526925,\n          2.6262079989180895\n        ],\n        \"1\": [\n          0.9963325603587941,\n          1.0040062057400787\n        ]\n      }\n    }\n  },\n  \"recipient_context\": {\n    \"original_start_banks\": 960,\n    \"measured_clock_order_gap_lower_min\": 0.03540039085790346,\n    \"same_spectrum_implies_same_flow\": false\n  },\n  \"same_pair_export\": {\n    \"included\": true,\n    \"original_start_banks\": 38,\n    \"qualified_charged_collection_draws\": 4973097,\n    \"matched_endpoint_operator_residual\": 0.0\n  },\n  \"primary_changed_law\": {\n    \"banks\": 1996,\n    \"models\": {\n      \"native\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": true\n      },\n      \"zero_generator\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": false\n      }\n    }\n  },\n  \"scientific_primary\": \"PASS: complete literal OW-08 primary on the declared finite source/time/wire construction\",\n  \"filing_status\": \"HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW08_require_filing",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py",
+        "--require-full"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "seconds": 0.296,
+      "stdout": "{\n  \"files_verified\": 117,\n  \"component_reviews\": 5,\n  \"charge_departure\": {\n    \"probabilities\": {\n      \"high_high\": 4.8225308641975306e-05,\n      \"two_excited\": 0.00019290123456790122,\n      \"any_positive\": 0.0009645061728395061\n    },\n    \"high_pair_counts\": [\n      845,\n      841\n    ]\n  },\n  \"source_time\": {\n    \"original_start_banks\": 2380,\n    \"coordinate_derived_native_gaps\": [\n      0.8804367060312083,\n      0.33629689676091323\n    ],\n    \"process_probability_residual_max\": 5.245803791353865e-13,\n    \"computed_common_clock_rates\": [\n      2.6180339887499633,\n      1.0\n    ],\n    \"record_rate_intersections_99\": {\n      \"926101\": {\n        \"0\": [\n          2.610264251033892,\n          2.624129621621844\n        ],\n        \"1\": [\n          0.9957846960491179,\n          1.0034486985593785\n        ]\n      },\n      \"926113\": {\n        \"0\": [\n          2.6123218514526925,\n          2.6262079989180895\n        ],\n        \"1\": [\n          0.9963325603587941,\n          1.0040062057400787\n        ]\n      }\n    }\n  },\n  \"recipient_context\": {\n    \"original_start_banks\": 960,\n    \"measured_clock_order_gap_lower_min\": 0.03540039085790346,\n    \"same_spectrum_implies_same_flow\": false\n  },\n  \"same_pair_export\": {\n    \"included\": true,\n    \"original_start_banks\": 38,\n    \"qualified_charged_collection_draws\": 4973097,\n    \"matched_endpoint_operator_residual\": 0.0\n  },\n  \"primary_changed_law\": {\n    \"banks\": 1996,\n    \"models\": {\n      \"native\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": true\n      },\n      \"zero_generator\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": false\n      }\n    }\n  },\n  \"scientific_primary\": \"PASS: complete literal OW-08 primary on the declared finite source/time/wire construction\",\n  \"filing_status\": \"HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW08_scientific_mutations",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-q",
+        "test_ow08_filing.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.521,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 6 tests in 0.402s\n\nOK\n"
+    },
+    {
+      "name": "OW08_unlisted_file_rejection",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_manifest.py"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "seconds": 0.067,
+      "stdout": "",
+      "stderr": "Payload file set differs from manifest\n"
+    },
+    {
+      "name": "OW09_manifest",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_manifest.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.075,
+      "stdout": "Verified 121 payload files\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW09_source_archive",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_source.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.108,
+      "stdout": "Verified 170 exact nominated source files and preserved aliases\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW09_headline",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.574,
+      "stdout": "{\n  \"files_verified\": 121,\n  \"bound_component_reviews\": 3,\n  \"charge\": {\n    \"complete_banks\": 340,\n    \"zero_current_interval_absolute_max\": 0.00048125512813991614,\n    \"zero_voltage_interval_absolute_max\": 0.0026085225549550184,\n    \"held_unit_standard_voltage_intervals\": [\n      [\n        -0.052433165773,\n        -0.047656711885\n      ],\n      [\n        -0.052268746384,\n        -0.047492595299\n      ]\n    ],\n    \"actual_donor_retained\": true\n  },\n  \"lightness\": {\n    \"recounted_banks\": 404,\n    \"all_weak_reference_ratio_upper\": 0.21129333873380424,\n    \"finest_weak_reference_ratio_upper\": 0.0525065043207843,\n    \"heavy_same_source_ratio_lower\": 3.569849495286451,\n    \"native_source_current_joins\": 12,\n    \"clock_and_rod_factors_retained\": true\n  },\n  \"scientific_verdict\": \"PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction\",\n  \"filing_verdict\": \"HOLD\",\n  \"submittable\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW09_require_filing",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py",
+        "--require-full"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "seconds": 0.559,
+      "stdout": "{\n  \"files_verified\": 121,\n  \"bound_component_reviews\": 3,\n  \"charge\": {\n    \"complete_banks\": 340,\n    \"zero_current_interval_absolute_max\": 0.00048125512813991614,\n    \"zero_voltage_interval_absolute_max\": 0.0026085225549550184,\n    \"held_unit_standard_voltage_intervals\": [\n      [\n        -0.052433165773,\n        -0.047656711885\n      ],\n      [\n        -0.052268746384,\n        -0.047492595299\n      ]\n    ],\n    \"actual_donor_retained\": true\n  },\n  \"lightness\": {\n    \"recounted_banks\": 404,\n    \"all_weak_reference_ratio_upper\": 0.21129333873380424,\n    \"finest_weak_reference_ratio_upper\": 0.0525065043207843,\n    \"heavy_same_source_ratio_lower\": 3.569849495286451,\n    \"native_source_current_joins\": 12,\n    \"clock_and_rod_factors_retained\": true\n  },\n  \"scientific_verdict\": \"PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction\",\n  \"filing_verdict\": \"HOLD\",\n  \"submittable\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OW09_scientific_mutations",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-q",
+        "test_ow09_filing.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 0.726,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 4 tests in 0.628s\n\nOK\n"
+    },
+    {
+      "name": "OW09_unlisted_file_rejection",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "verify_manifest.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 1,
+      "seconds": 0.077,
+      "stdout": "Verified 121 payload files\n",
+      "stderr": ""
+    },
+    {
+      "name": "working_evaluation",
+      "command": [
+        "/Users/muellerberndt/Projects/oph-meta/reverse-engineering-reality/.venv/bin/python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 1.355,
+      "stdout": "evaluation files are current\n",
+      "stderr": ""
+    }
+  ],
+  "sealed_archives": {
+    "openwave/mamenas_visser/OW-08-full-submission.tar.gz": "31297491459d7793bb20b84cbab6d974f061123083d32e09f97492ba6d4f49f1",
+    "openwave/mamenas_visser/OW-09-full-submission.tar.gz": "a1ef39eafc19e992db22ef8fdddc1d60f305a4c7db4dd1bdb2c23f8db4ae4efe"
+  }
+}

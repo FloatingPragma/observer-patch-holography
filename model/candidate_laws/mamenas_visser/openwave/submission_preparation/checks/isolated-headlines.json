@@ -1,0 +1,72 @@
+{
+  "interpreter": "Python 3.12.6",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "runs": {
+    "19": {
+      "exit": 0,
+      "seconds": [
+        0.23989,
+        0.18071
+      ],
+      "stdout_sha256": "cc27c8afa1d03c6a0df07a2908e1d0974581cf713982fd0b602d1c854458b6c5",
+      "two_runs_byte_identical": true,
+      "input_unchanged": true,
+      "files": [
+        "headline.py",
+        "RECEIPT.json",
+        "inputs-sparc.json.gz",
+        "inputs.json"
+      ],
+      "cell_prose_words": 60
+    },
+    "26": {
+      "exit": 0,
+      "seconds": [
+        0.04455,
+        0.04304
+      ],
+      "stdout_sha256": "e8e27794feff5d5f3d5843523fb221181afa9f8034a60f8fcc6ac3e8f8872556",
+      "two_runs_byte_identical": true,
+      "input_unchanged": true,
+      "files": [
+        "headline.py",
+        "RECEIPT.json",
+        "inputs.json"
+      ],
+      "cell_prose_words": 47
+    },
+    "27": {
+      "exit": 0,
+      "seconds": [
+        0.10838,
+        0.10714
+      ],
+      "stdout_sha256": "d132500e021fb43b7f0448e435dedde8a8e81f3eba0ade0ed32e726ebd4fc58d",
+      "two_runs_byte_identical": true,
+      "input_unchanged": true,
+      "files": [
+        "headline.py",
+        "RECEIPT.json",
+        "inputs.json"
+      ],
+      "cell_prose_words": 51
+    },
+    "28": {
+      "exit": 0,
+      "seconds": [
+        0.14049,
+        0.17219
+      ],
+      "stdout_sha256": "6018da28292b1f5a327973c782cea5549f6e3108b52b4a06c9fe7051bd808a85",
+      "two_runs_byte_identical": true,
+      "input_unchanged": true,
+      "files": [
+        "headline.py",
+        "RECEIPT.json",
+        "inputs-desi.txt.gz",
+        "inputs.json"
+      ],
+      "cell_prose_words": 59
+    }
+  }
+}

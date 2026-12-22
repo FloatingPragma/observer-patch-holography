@@ -1,0 +1,47 @@
+{
+  "scope": "Retrospective test of a proposed common cyclic rod, material angular time, invariant speed and total-rung energy. The original recoil and archived calibrations predate this transfer.",
+  "sources": {
+    "model/candidate_laws/mamenas_visser/openwave/row_09/recoil_endpoint/results.json": "5effe9f00e0a906525e61c89048bacca24dadea8b35d8820416561630f91e2d6",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/results.json": "755524a996709b741948f39529a8aeba529ddaea506e4c524d712a0024462c03",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/results.json": "5ee27081ae07137d19117cd7351dec4bb683ec965b3847741e915ca30c45c263"
+  },
+  "conservative_joint_coverage_floor": 0.97,
+  "labs": {
+    "929503": {
+      "clock_rung_energy_in_time_units": [
+        2.6067467894066465,
+        2.6261100568005764
+      ],
+      "one_index_pc_in_time_units": [
+        8.22426391216211,
+        8.225194084393253
+      ],
+      "one_index_pc_per_source_rung": [
+        3.1317285773551458,
+        3.155348313007989
+      ],
+      "one_index_energy_upper_in_rungs": 1.003281923664,
+      "original_starts": 4194304,
+      "one_index_marked_rung1": 4142,
+      "upper_m2_in_rung_squared_under_transfer": -8.801149263871949
+    },
+    "929521": {
+      "clock_rung_energy_in_time_units": [
+        2.609659747689656,
+        2.6290617427663854
+      ],
+      "one_index_pc_in_time_units": [
+        8.224259911281484,
+        8.22519008008038
+      ],
+      "one_index_pc_per_source_rung": [
+        3.128211018212013,
+        3.1518247110038686
+      ],
+      "one_index_energy_upper_in_rungs": 1.003353044669,
+      "original_starts": 4194304,
+      "one_index_marked_rung1": 4054,
+      "upper_m2_in_rung_squared_under_transfer": -8.778986842216488
+    }
+  }
+}

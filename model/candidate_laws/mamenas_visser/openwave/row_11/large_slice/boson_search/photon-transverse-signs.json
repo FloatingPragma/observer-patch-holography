@@ -1,0 +1,299 @@
+{
+  "archive_receipt_sha256": "4153e1d22a4ede380e0523365f072416b0df22613740b0d698d860548b3ad5e1",
+  "run_receipt_sha256": "251bd6ef79e2211621868676e83b8ed80daa4804561efd6c6476280a41d76e25",
+  "center_row": 7940505,
+  "distinct_original_shared_bits_replayed": 24000,
+  "familywise_probability": 0.99,
+  "retrospective_one_sided_comparisons": 12,
+  "analyzer_selection": "within 30 degrees of either signed geometric chord",
+  "opposite_sector_control": {
+    "center_port": 10,
+    "receiver_row": 7940493,
+    "receiver_port": 8,
+    "shared_shots": 8000,
+    "observed_minus_signs": 4028,
+    "exact_p_minus_for_all_orientations": 0.5
+  },
+  "directional_tests": [
+    {
+      "source_row": 7940505,
+      "source_port": 3,
+      "receiver_row": 7940506,
+      "receiver_port": 0,
+      "geometric_chord_in_receiver_chart": [
+        0.16001559166674056,
+        -0.9871144869889931,
+        4.9053561587737185e-62
+      ],
+      "panels": [
+        {
+          "sweeps": [
+            1,
+            500
+          ],
+          "aligned_dates": 88,
+          "shared_shots": 704,
+          "minus_signs": 231,
+          "signed_overlap_mean": 0.34375,
+          "any_transverse_overlap_upper": 0.126420057,
+          "simultaneous_one_sided_99_margin": 0.141923443,
+          "excess_over_transverse_ceiling_99_lower": 0.0754065,
+          "aligned_longitudinal_weight_99_lower": 0.008778776,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0889867898,
+            "maximum_frame_orthogonality_residual": 3.730349362740526e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.274008797
+          }
+        },
+        {
+          "sweeps": [
+            501,
+            1000
+          ],
+          "aligned_dates": 78,
+          "shared_shots": 624,
+          "minus_signs": 204,
+          "signed_overlap_mean": 0.346153846,
+          "any_transverse_overlap_upper": 0.1242096,
+          "simultaneous_one_sided_99_margin": 0.150746825,
+          "excess_over_transverse_ceiling_99_lower": 0.071197421,
+          "aligned_longitudinal_weight_99_lower": 0.008030819,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0628786001,
+            "maximum_frame_orthogonality_residual": 4.9960036108132044e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.291414257
+          }
+        },
+        {
+          "sweeps": [
+            1,
+            1000
+          ],
+          "aligned_dates": 166,
+          "shared_shots": 1328,
+          "minus_signs": 435,
+          "signed_overlap_mean": 0.344879518,
+          "any_transverse_overlap_upper": 0.125381409,
+          "simultaneous_one_sided_99_margin": 0.103333569,
+          "excess_over_transverse_ceiling_99_lower": 0.11616454,
+          "aligned_longitudinal_weight_99_lower": 0.018873503,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0498243811,
+            "maximum_frame_orthogonality_residual": 4.9960036108132044e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.300117069
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 7940506,
+      "source_port": 0,
+      "receiver_row": 7940505,
+      "receiver_port": 3,
+      "geometric_chord_in_receiver_chart": [
+        -0.16001559166674056,
+        0.9871144869889931,
+        4.9053561587737185e-62
+      ],
+      "panels": [
+        {
+          "sweeps": [
+            1,
+            500
+          ],
+          "aligned_dates": 69,
+          "shared_shots": 552,
+          "minus_signs": 202,
+          "signed_overlap_mean": 0.268115942,
+          "any_transverse_overlap_upper": 0.133725533,
+          "simultaneous_one_sided_99_margin": 0.160276898,
+          "excess_over_transverse_ceiling_99_lower": -0.02588649,
+          "aligned_longitudinal_weight_99_lower": 0,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0421656795,
+            "maximum_frame_orthogonality_residual": 1.1102230246251565e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.30522287
+          }
+        },
+        {
+          "sweeps": [
+            501,
+            1000
+          ],
+          "aligned_dates": 57,
+          "shared_shots": 456,
+          "minus_signs": 124,
+          "signed_overlap_mean": 0.456140351,
+          "any_transverse_overlap_upper": 0.132380573,
+          "simultaneous_one_sided_99_margin": 0.176342928,
+          "excess_over_transverse_ceiling_99_lower": 0.14741685,
+          "aligned_longitudinal_weight_99_lower": 0.027263755,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.1182233,
+            "maximum_frame_orthogonality_residual": 2.398081733190338e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.25451779
+          }
+        },
+        {
+          "sweeps": [
+            1,
+            1000
+          ],
+          "aligned_dates": 126,
+          "shared_shots": 1008,
+          "minus_signs": 326,
+          "signed_overlap_mean": 0.353174603,
+          "any_transverse_overlap_upper": 0.133117099,
+          "simultaneous_one_sided_99_margin": 0.118606968,
+          "excess_over_transverse_ceiling_99_lower": 0.101450537,
+          "aligned_longitudinal_weight_99_lower": 0.014273002,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0584494938,
+            "maximum_frame_orthogonality_residual": 2.398081733190338e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.294366994
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 7940505,
+      "source_port": 1,
+      "receiver_row": 7940500,
+      "receiver_port": 2,
+      "geometric_chord_in_receiver_chart": [
+        0.8280937129855631,
+        0.5605896917655407,
+        5.42244641126139e-62
+      ],
+      "panels": [
+        {
+          "sweeps": [
+            1,
+            500
+          ],
+          "aligned_dates": 79,
+          "shared_shots": 632,
+          "minus_signs": 217,
+          "signed_overlap_mean": 0.313291139,
+          "any_transverse_overlap_upper": 0.121518781,
+          "simultaneous_one_sided_99_margin": 0.149789693,
+          "excess_over_transverse_ceiling_99_lower": 0.041982665,
+          "aligned_longitudinal_weight_99_lower": 0.003108919,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0667381522,
+            "maximum_frame_orthogonality_residual": 3.752553823233029e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.288841222
+          }
+        },
+        {
+          "sweeps": [
+            501,
+            1000
+          ],
+          "aligned_dates": 59,
+          "shared_shots": 472,
+          "minus_signs": 165,
+          "signed_overlap_mean": 0.300847458,
+          "any_transverse_overlap_upper": 0.124129437,
+          "simultaneous_one_sided_99_margin": 0.173328297,
+          "excess_over_transverse_ceiling_99_lower": 0.003389723,
+          "aligned_longitudinal_weight_99_lower": 2.2831e-05,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0701567028,
+            "maximum_frame_orthogonality_residual": 6.705747068735946e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.286562188
+          }
+        },
+        {
+          "sweeps": [
+            1,
+            1000
+          ],
+          "aligned_dates": 138,
+          "shared_shots": 1104,
+          "minus_signs": 382,
+          "signed_overlap_mean": 0.307971014,
+          "any_transverse_overlap_upper": 0.122634931,
+          "simultaneous_one_sided_99_margin": 0.113332882,
+          "excess_over_transverse_ceiling_99_lower": 0.072003201,
+          "aligned_longitudinal_weight_99_lower": 0.008278345,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0551590874,
+            "maximum_frame_orthogonality_residual": 6.705747068735946e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.296560598
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 7940500,
+      "source_port": 2,
+      "receiver_row": 7940505,
+      "receiver_port": 1,
+      "geometric_chord_in_receiver_chart": [
+        -0.8280937129855631,
+        -0.5605896917655407,
+        5.42244641126139e-62
+      ],
+      "panels": [
+        {
+          "sweeps": [
+            1,
+            500
+          ],
+          "aligned_dates": 82,
+          "shared_shots": 656,
+          "minus_signs": 226,
+          "signed_overlap_mean": 0.31097561,
+          "any_transverse_overlap_upper": 0.137464472,
+          "simultaneous_one_sided_99_margin": 0.147024107,
+          "excess_over_transverse_ceiling_99_lower": 0.026487032,
+          "aligned_longitudinal_weight_99_lower": 0.001166034,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0567200165,
+            "maximum_frame_orthogonality_residual": 4.951594689828198e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.295519979
+          }
+        },
+        {
+          "sweeps": [
+            501,
+            1000
+          ],
+          "aligned_dates": 72,
+          "shared_shots": 576,
+          "minus_signs": 201,
+          "signed_overlap_mean": 0.302083333,
+          "any_transverse_overlap_upper": 0.126363252,
+          "simultaneous_one_sided_99_margin": 0.15690227,
+          "excess_over_transverse_ceiling_99_lower": 0.018817811,
+          "aligned_longitudinal_weight_99_lower": 0.000652815,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0702869964,
+            "maximum_frame_orthogonality_residual": 9.85878045867139e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.286475326
+          }
+        },
+        {
+          "sweeps": [
+            1,
+            1000
+          ],
+          "aligned_dates": 154,
+          "shared_shots": 1232,
+          "minus_signs": 427,
+          "signed_overlap_mean": 0.306818182,
+          "any_transverse_overlap_upper": 0.132274291,
+          "simultaneous_one_sided_99_margin": 0.107284039,
+          "excess_over_transverse_ceiling_99_lower": 0.067259852,
+          "aligned_longitudinal_weight_99_lower": 0.006888522,
+          "booked_rotation_bound": {
+            "largest_traceless_transfer_singular_value": 0.0341028787,
+            "maximum_frame_orthogonality_residual": 9.85878045867139e-14,
+            "longitudinal_mean_lower_any_fixed_axis_and_launch": 0.310598071
+          }
+        }
+      ]
+    }
+  ]
+}

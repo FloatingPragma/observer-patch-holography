@@ -1,0 +1,74 @@
+{
+  "schema": "mamenas-visser.openwave.electron.local-receipt.v1",
+  "row": "OW-03",
+  "local_full_criterion": "HOLD",
+  "official_M10": "not yet tested on the adopted Interval Echo pin",
+  "outgoing_mark_requested": null,
+  "source_kind": "working scientific overlay over the public RER prerequisite",
+  "scientific_snapshot": "../../electron_submission/SCIENCE.json",
+  "source_snapshot_commit": "549905e0b56d5ce2dd7fbc0c8eec3200e2b28415",
+  "law_nomination": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "source_sha256": {
+    "COUNTS.json.gz": "5e690163cbce53cdcec0ad261d21bda08aec68df1c2c317e57f36a7689755570",
+    "EXTRACT.py": "d0a18eb868ecf0387ac926d4a2ccf7ad58ca8d9dfe5d1ca3c29a695891b8fd4a",
+    "INPUTS.json": "be30cab6f2bb628ed60dbf6a26068a10c7978aee1bb12f0e8004db138957c253",
+    "headline.py": "a0776574cc3a1164ffb1c852182aeb2bd9e908f15ced0d4011f38e0ada6a2875",
+    "probe.py": "4a9f7983c2a5fb48ee9f7699a5080f9e4341a4b784e5c4a155d4ab3ca53ca12b"
+  },
+  "source_files_manifest_sha256": "04b6dfcf8d175e59fe7dd1b2c22bf9446098b0c91817ed14fd13ef3ae3615fca",
+  "preparation": "Unfiltered real polarizations from level 13 cell 0, ports 1, 2, 4 and 10. Separate experimental copies reproduce each actual preparation.",
+  "calibration": "Native single-stock 84-offer modal frame and initial real stock polarimetry; the optical guide and radar use separate prior records.",
+  "statistics": {
+    "bank_count": 5440,
+    "starts_per_bank": 262144,
+    "original_starts": 1426063360,
+    "simultaneous_coverage": "99% across 10,880 signed joint means; 64 harmonic hands, both cohorts, full-word endpoint retained"
+  },
+  "new_observations": "Fresh multinomial counts from exact finite model probabilities, using unsealed development seeds and previously known materials. No physical laboratory claim.",
+  "fresh_or_replay": "The two seeded lab banks are independent draws under the same programmed source and law. The two read-only headline runs are reanalyses of these saved outcomes, not further independent observations.",
+  "clean_replay": {
+    "python": "Python 3.13.7",
+    "os": "Darwin",
+    "condition": "temporary directory with only bounded data, headline and scientific mutation; no project imports or network",
+    "runs": {
+      "headline.py": {
+        "command": "python3 -I -B headline.py",
+        "elapsed_seconds_observed": 0.446,
+        "exit_code": 0,
+        "output": {
+          "resolved_joint_hands": 64,
+          "weakest_measured_harmonic": 0.103538631,
+          "largest_competing_harmonic": 0.000521967,
+          "joint_99_modulus_radius": 0.014922181,
+          "native_pair_and_84_fold": [
+            0,
+            0
+          ],
+          "single_warm": [
+            1,
+            1
+          ],
+          "one_pair": [
+            0,
+            1
+          ]
+        }
+      },
+      "probe.py": {
+        "command": "python3 -I -B probe.py",
+        "elapsed_seconds_observed": 0.582,
+        "exit_code": 0,
+        "output": "Changed original-start-preserving measurement rejected: terminal quadrature contradicts the calibrated phase law"
+      }
+    }
+  },
+  "regression": "Both study directories tested together: 5 passed. CommonReceiver.lean compiled successfully under the RER Lean environment.",
+  "portable_checks": "MANIFEST.sha256 covers this whole packet except itself. Source hash manifest is rooted at RER. The common auditor binds final filing disposition separately.",
+  "publication": {
+    "upstream_task": null,
+    "outgoing_pr": null,
+    "confirmatory_pre_registration": false,
+    "owner_release": null
+  },
+  "gap": "Independent complete rest energy on the same unfiltered clock source."
+}

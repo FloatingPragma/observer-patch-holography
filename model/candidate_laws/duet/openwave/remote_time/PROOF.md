@@ -33,7 +33,7 @@ $$
 where $A$ is a self-adjoint contraction.
 
 * For a wait anywhere or a stable face, $A=I$.
-* For a jointly approved load comparison, $A$ averages conjugation by the two opposite product turns. Each single turn has angles $0,\pm\pi/6$ by the [port construction](../../../chime/ports.py). Product angles lie in $[-\pi/3,\pi/3]$, so the cosines of their differences are at least $-1/2$.
+* For a jointly approved load comparison, $A$ averages conjugation by the two opposite product turns. Each single turn has angles $0,\pm\pi/6$ by the [port construction](../../../../law_support/chime/ports.py). Product angles lie in $[-\pi/3,\pi/3]$, so the cosines of their differences are at least $-1/2$.
 * For a jointly approved reserve comparison, $A$ averages the two translations on the finite interval of possible splits of the pair total, with an outward attempt at an endpoint staying put. This symmetric stochastic matrix has spectrum in $[-1,1]$.
 
 To check (1), the untransformed backward action has the factors $P^{1/2}$ on both sides of the phase and the averaged action. On an approved load, $PT$ is scalar on both participants, since each ready probability cancels its hand weight. On an approved payment the two prices have unchanged sum, so $PT$ agrees across each permitted translation. Thus multiplication on either side by $(PT)^{1/4}$ commutes with $A$. Substituting $T^{1/4}P^{1/2}=P^{1/4}(PT)^{1/4}$ and $T^{-1/4}=(PT)^{-1/4}P^{1/4}$ leaves just $P^{1/4}$ on both sides of each input and output, as claimed. No commutation of $G$ with a turn is needed.

@@ -86,7 +86,7 @@ vacancy or double and one neutral home, record which endpoint holds
 the discrepancy afterwards. Include every active write through the
 stop. When prior counts differ, call the endpoint with fewer ticks
 slower. This is one predictable directional test, following the
-[Tide comparison](../unison_tide/MOTION.md).
+[Tide comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_tide/MOTION.md).
 
 | Panel | Writes | Solitary | Moved | Equal counts | Ended slower / unequal |
 |---|---:|---:|---:|---:|---:|

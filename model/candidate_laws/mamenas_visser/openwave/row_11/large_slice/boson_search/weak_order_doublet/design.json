@@ -1,0 +1,14 @@
+{
+  "matched_appointments": "../scalar_material_probe/design.json",
+  "trace_clock": "../collective_scalar_clock/design.json",
+  "weak_axes": "On each receiving pair use the marked gateway's count-four axis, and orient its perpendicular axes with the first nonparallel booked centre axis. Use common independently extended pi turns about the two perpendicular axes.",
+  "order_read": "Use the same two turns in opposite orders on coherent arms. Read the dark port. Repeat on real archived pairs, a weak doublet and a weak singlet. Calibrate sensitivity to nonorthogonality by tilting one triplet axis by 45 degrees.",
+  "groups": [
+    "common_integer_weak_turn",
+    "known_tilted_triplet_axes",
+    "weak_doublet",
+    "weak_singlet"
+  ],
+  "count_seeds": [842329, 842351],
+  "starts_per_bank": 262144
+}

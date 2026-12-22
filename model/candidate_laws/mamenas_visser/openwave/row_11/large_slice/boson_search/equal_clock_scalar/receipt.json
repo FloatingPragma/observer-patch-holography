@@ -1,0 +1,7617 @@
+{
+  "design_sha256": "9e131b2e53742407d73630354f73475aa77791f75b4a2df1ed628d7628dfd8d8",
+  "archive": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "source_receipt_sha256": "4c6e24b9b8059bd1921f1f86474f14100731b3dc9fe2ead848e133bae7b62dfe",
+  "geometry_receipt_sha256": "3078a97261c1ad7739fbced85391a3365feec2ed2e2ccde0d4e8cfa618583d75",
+  "archive_dates_checked": [
+    1,
+    500,
+    501,
+    503,
+    505,
+    509,
+    513,
+    517,
+    521,
+    1000
+  ],
+  "original_distinct_sign_bits_checked": 4880,
+  "original_terminal_bits_checked": 480,
+  "equal_clock_receiving_bookings_per_start": [
+    16,
+    12,
+    16,
+    4,
+    7,
+    16,
+    7,
+    4,
+    16,
+    2,
+    16,
+    6,
+    16,
+    12,
+    1,
+    8
+  ],
+  "equal_clock_held_receiving_bookings": 77,
+  "held_receiving_bookings": 128,
+  "largest_absolute_held_clock_difference_visits": 1.91664162443,
+  "held_equal_clock_starts_with_changed_bits": 2,
+  "held_equal_clock_starts_with_changed_scalar_probability": 6,
+  "largest_held_equal_clock_scalar_probability_difference": 0.1029063068,
+  "held_equal_clock_changed_scalar_banks": 3,
+  "blocked_receiving_bookings_with_changed_scalar_input_or_bits": 0,
+  "held_equal_clock_line_test": {
+    "period_visits": 48,
+    "decay_visits": 32,
+    "damped_quadratures": [
+      0.00813086567,
+      -0.0146252416
+    ],
+    "training_mse_gain": 3.974893e-05,
+    "held_mse_gains_odd_even_exact": [
+      -5.266474e-05,
+      -3.673269e-05,
+      -5.058268e-05
+    ],
+    "positive_on_all_held_reads": false
+  },
+  "held_sign_replication": {
+    "simultaneous_99_scalar_difference_half_width": 0.00611519584,
+    "agreed_resolved_appointments": 20,
+    "agreed_resolved_source_sweeps": [
+      729,
+      760,
+      822,
+      884,
+      915,
+      946
+    ],
+    "records": [
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 730,
+        "minus_counts_by_lab_and_arm": [
+          [
+            121935,
+            122817
+          ],
+          [
+            122427,
+            121820
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 731,
+        "minus_counts_by_lab_and_arm": [
+          [
+            118925,
+            118930
+          ],
+          [
+            118739,
+            118940
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 732,
+        "minus_counts_by_lab_and_arm": [
+          [
+            83534,
+            83791
+          ],
+          [
+            83332,
+            83726
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 733,
+        "minus_counts_by_lab_and_arm": [
+          [
+            58436,
+            58608
+          ],
+          [
+            58534,
+            58307
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 734,
+        "minus_counts_by_lab_and_arm": [
+          [
+            103022,
+            103683
+          ],
+          [
+            103338,
+            103188
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 735,
+        "minus_counts_by_lab_and_arm": [
+          [
+            113008,
+            115151
+          ],
+          [
+            112970,
+            114904
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 736,
+        "minus_counts_by_lab_and_arm": [
+          [
+            49494,
+            45818
+          ],
+          [
+            49028,
+            45868
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 737,
+        "minus_counts_by_lab_and_arm": [
+          [
+            26638,
+            24745
+          ],
+          [
+            26308,
+            24897
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 738,
+        "minus_counts_by_lab_and_arm": [
+          [
+            27166,
+            30463
+          ],
+          [
+            27357,
+            30527
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 739,
+        "minus_counts_by_lab_and_arm": [
+          [
+            30438,
+            33666
+          ],
+          [
+            30519,
+            33638
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 740,
+        "minus_counts_by_lab_and_arm": [
+          [
+            50118,
+            63382
+          ],
+          [
+            50247,
+            63397
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 741,
+        "minus_counts_by_lab_and_arm": [
+          [
+            98225,
+            106644
+          ],
+          [
+            98627,
+            107546
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 742,
+        "minus_counts_by_lab_and_arm": [
+          [
+            77719,
+            74734
+          ],
+          [
+            77667,
+            75030
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 743,
+        "minus_counts_by_lab_and_arm": [
+          [
+            74763,
+            69183
+          ],
+          [
+            74957,
+            68971
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 744,
+        "minus_counts_by_lab_and_arm": [
+          [
+            116938,
+            120263
+          ],
+          [
+            117441,
+            120227
+          ]
+        ]
+      },
+      {
+        "source_sweep": 729,
+        "receiver_sweep": 745,
+        "minus_counts_by_lab_and_arm": [
+          [
+            123992,
+            120062
+          ],
+          [
+            124457,
+            119868
+          ]
+        ]
+      },
+      {
+        "source_sweep": 760,
+        "receiver_sweep": 761,
+        "minus_counts_by_lab_and_arm": [
+          [
+            120469,
+            124275
+          ],
+          [
+            120267,
+            124606
+          ]
+        ]
+      },
+      {
+        "source_sweep": 760,
+        "receiver_sweep": 762,
+        "minus_counts_by_lab_and_arm": [
+          [
+            99759,
+            102334
+          ],
+          [
+            99771,
+            102253
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 792,
+        "minus_counts_by_lab_and_arm": [
+          [
+            97003,
+            97084
+          ],
+          [
+            97365,
+            96950
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 793,
+        "minus_counts_by_lab_and_arm": [
+          [
+            47992,
+            47911
+          ],
+          [
+            48365,
+            47982
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 794,
+        "minus_counts_by_lab_and_arm": [
+          [
+            127789,
+            127668
+          ],
+          [
+            127723,
+            127596
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 795,
+        "minus_counts_by_lab_and_arm": [
+          [
+            75682,
+            75832
+          ],
+          [
+            75468,
+            75497
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 796,
+        "minus_counts_by_lab_and_arm": [
+          [
+            106120,
+            105910
+          ],
+          [
+            105929,
+            106044
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 797,
+        "minus_counts_by_lab_and_arm": [
+          [
+            112916,
+            112932
+          ],
+          [
+            113312,
+            113035
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 798,
+        "minus_counts_by_lab_and_arm": [
+          [
+            122528,
+            122446
+          ],
+          [
+            122686,
+            122042
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 799,
+        "minus_counts_by_lab_and_arm": [
+          [
+            129497,
+            129364
+          ],
+          [
+            129315,
+            129318
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 800,
+        "minus_counts_by_lab_and_arm": [
+          [
+            46517,
+            46430
+          ],
+          [
+            46233,
+            46419
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 801,
+        "minus_counts_by_lab_and_arm": [
+          [
+            65368,
+            64834
+          ],
+          [
+            65392,
+            65209
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 802,
+        "minus_counts_by_lab_and_arm": [
+          [
+            126057,
+            126092
+          ],
+          [
+            125851,
+            126309
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 803,
+        "minus_counts_by_lab_and_arm": [
+          [
+            126141,
+            126090
+          ],
+          [
+            126356,
+            126206
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 804,
+        "minus_counts_by_lab_and_arm": [
+          [
+            106571,
+            106685
+          ],
+          [
+            106652,
+            106609
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 805,
+        "minus_counts_by_lab_and_arm": [
+          [
+            97450,
+            97884
+          ],
+          [
+            97613,
+            97749
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 806,
+        "minus_counts_by_lab_and_arm": [
+          [
+            116069,
+            116211
+          ],
+          [
+            116087,
+            116250
+          ]
+        ]
+      },
+      {
+        "source_sweep": 791,
+        "receiver_sweep": 807,
+        "minus_counts_by_lab_and_arm": [
+          [
+            104498,
+            104483
+          ],
+          [
+            104556,
+            104367
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 823,
+        "minus_counts_by_lab_and_arm": [
+          [
+            78606,
+            79357
+          ],
+          [
+            78725,
+            78506
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 824,
+        "minus_counts_by_lab_and_arm": [
+          [
+            126379,
+            124615
+          ],
+          [
+            126427,
+            124747
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 825,
+        "minus_counts_by_lab_and_arm": [
+          [
+            130776,
+            129640
+          ],
+          [
+            130890,
+            130339
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 826,
+        "minus_counts_by_lab_and_arm": [
+          [
+            131201,
+            131039
+          ],
+          [
+            131099,
+            130680
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 827,
+        "minus_counts_by_lab_and_arm": [
+          [
+            130855,
+            129476
+          ],
+          [
+            130521,
+            130036
+          ]
+        ]
+      },
+      {
+        "source_sweep": 822,
+        "receiver_sweep": 828,
+        "minus_counts_by_lab_and_arm": [
+          [
+            131347,
+            123953
+          ],
+          [
+            131170,
+            123644
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 854,
+        "minus_counts_by_lab_and_arm": [
+          [
+            126712,
+            127021
+          ],
+          [
+            127001,
+            127300
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 855,
+        "minus_counts_by_lab_and_arm": [
+          [
+            122301,
+            122162
+          ],
+          [
+            122217,
+            122469
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 856,
+        "minus_counts_by_lab_and_arm": [
+          [
+            130310,
+            130125
+          ],
+          [
+            130062,
+            130406
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 857,
+        "minus_counts_by_lab_and_arm": [
+          [
+            115824,
+            116251
+          ],
+          [
+            115551,
+            115898
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 858,
+        "minus_counts_by_lab_and_arm": [
+          [
+            129519,
+            129213
+          ],
+          [
+            130044,
+            129491
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 859,
+        "minus_counts_by_lab_and_arm": [
+          [
+            102974,
+            103447
+          ],
+          [
+            103071,
+            103136
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 860,
+        "minus_counts_by_lab_and_arm": [
+          [
+            79523,
+            79351
+          ],
+          [
+            79373,
+            80125
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 861,
+        "minus_counts_by_lab_and_arm": [
+          [
+            46437,
+            46743
+          ],
+          [
+            46277,
+            46342
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 862,
+        "minus_counts_by_lab_and_arm": [
+          [
+            102579,
+            102188
+          ],
+          [
+            102698,
+            102361
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 863,
+        "minus_counts_by_lab_and_arm": [
+          [
+            92353,
+            92801
+          ],
+          [
+            93028,
+            92466
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 864,
+        "minus_counts_by_lab_and_arm": [
+          [
+            99086,
+            99342
+          ],
+          [
+            99484,
+            99741
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 865,
+        "minus_counts_by_lab_and_arm": [
+          [
+            47473,
+            47596
+          ],
+          [
+            47940,
+            48028
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 866,
+        "minus_counts_by_lab_and_arm": [
+          [
+            118619,
+            118875
+          ],
+          [
+            118954,
+            118644
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 867,
+        "minus_counts_by_lab_and_arm": [
+          [
+            106729,
+            107384
+          ],
+          [
+            106860,
+            107267
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 868,
+        "minus_counts_by_lab_and_arm": [
+          [
+            121962,
+            121847
+          ],
+          [
+            122130,
+            121935
+          ]
+        ]
+      },
+      {
+        "source_sweep": 853,
+        "receiver_sweep": 869,
+        "minus_counts_by_lab_and_arm": [
+          [
+            128957,
+            128580
+          ],
+          [
+            128522,
+            128770
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 885,
+        "minus_counts_by_lab_and_arm": [
+          [
+            9021,
+            9057
+          ],
+          [
+            9156,
+            9041
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 886,
+        "minus_counts_by_lab_and_arm": [
+          [
+            108640,
+            108532
+          ],
+          [
+            108775,
+            109039
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 887,
+        "minus_counts_by_lab_and_arm": [
+          [
+            123888,
+            123978
+          ],
+          [
+            123744,
+            123844
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 888,
+        "minus_counts_by_lab_and_arm": [
+          [
+            117159,
+            116968
+          ],
+          [
+            117312,
+            117359
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 889,
+        "minus_counts_by_lab_and_arm": [
+          [
+            93372,
+            93917
+          ],
+          [
+            93697,
+            93395
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 890,
+        "minus_counts_by_lab_and_arm": [
+          [
+            100005,
+            100108
+          ],
+          [
+            99923,
+            100089
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 891,
+        "minus_counts_by_lab_and_arm": [
+          [
+            120631,
+            120609
+          ],
+          [
+            120622,
+            120917
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 892,
+        "minus_counts_by_lab_and_arm": [
+          [
+            131260,
+            131240
+          ],
+          [
+            130874,
+            130723
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 893,
+        "minus_counts_by_lab_and_arm": [
+          [
+            119764,
+            117102
+          ],
+          [
+            120256,
+            117083
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 894,
+        "minus_counts_by_lab_and_arm": [
+          [
+            44126,
+            72798
+          ],
+          [
+            44069,
+            72796
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 895,
+        "minus_counts_by_lab_and_arm": [
+          [
+            5411,
+            27963
+          ],
+          [
+            5476,
+            27808
+          ]
+        ]
+      },
+      {
+        "source_sweep": 884,
+        "receiver_sweep": 896,
+        "minus_counts_by_lab_and_arm": [
+          [
+            49718,
+            9529
+          ],
+          [
+            49957,
+            9584
+          ]
+        ]
+      },
+      {
+        "source_sweep": 915,
+        "receiver_sweep": 916,
+        "minus_counts_by_lab_and_arm": [
+          [
+            12822,
+            3460
+          ],
+          [
+            12828,
+            3496
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 947,
+        "minus_counts_by_lab_and_arm": [
+          [
+            125938,
+            125755
+          ],
+          [
+            125727,
+            125977
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 948,
+        "minus_counts_by_lab_and_arm": [
+          [
+            100095,
+            99755
+          ],
+          [
+            99507,
+            99595
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 949,
+        "minus_counts_by_lab_and_arm": [
+          [
+            128021,
+            127803
+          ],
+          [
+            127960,
+            128220
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 950,
+        "minus_counts_by_lab_and_arm": [
+          [
+            85338,
+            85087
+          ],
+          [
+            85431,
+            85210
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 951,
+        "minus_counts_by_lab_and_arm": [
+          [
+            96885,
+            96488
+          ],
+          [
+            96522,
+            96405
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 952,
+        "minus_counts_by_lab_and_arm": [
+          [
+            108514,
+            98610
+          ],
+          [
+            108392,
+            98639
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 953,
+        "minus_counts_by_lab_and_arm": [
+          [
+            88852,
+            78439
+          ],
+          [
+            89218,
+            78940
+          ]
+        ]
+      },
+      {
+        "source_sweep": 946,
+        "receiver_sweep": 954,
+        "minus_counts_by_lab_and_arm": [
+          [
+            20353,
+            31546
+          ],
+          [
+            20647,
+            31369
+          ]
+        ]
+      }
+    ]
+  },
+  "planted_control": {
+    "period_visits": 12,
+    "decay_visits": 32,
+    "damped_quadratures": [
+      -0.13233916879,
+      0.0022607248
+    ],
+    "training_mse_gain": 0.00287454118,
+    "held_mse_gains_odd_even_exact": [
+      0.00369337327,
+      0.00341015733,
+      0.00363597204
+    ],
+    "positive_on_all_held_reads": true
+  },
+  "zero_control": {
+    "period_visits": 6,
+    "decay_visits": 16,
+    "damped_quadratures": [
+      0.0,
+      -0.0
+    ],
+    "training_mse_gain": 0.0,
+    "held_mse_gains_odd_even_exact": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "positive_on_all_held_reads": false
+  },
+  "traces": [
+    [
+      {
+        "sweep": 482,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0001688019987,
+          0.0001688019987
+        ]
+      },
+      {
+        "sweep": 483,
+        "clock_counts": [
+          [
+            0,
+            1,
+            5,
+            3
+          ],
+          [
+            0,
+            1,
+            5,
+            3
+          ]
+        ],
+        "minus_banks": [
+          66,
+          66
+        ],
+        "minus_probabilities": [
+          0.1566913814176,
+          0.1566913814176
+        ]
+      },
+      {
+        "sweep": 484,
+        "clock_counts": [
+          [
+            0,
+            1,
+            5,
+            3
+          ],
+          [
+            0,
+            1,
+            5,
+            3
+          ]
+        ],
+        "minus_banks": [
+          19,
+          19
+        ],
+        "minus_probabilities": [
+          0.1831666369234,
+          0.1831666369234
+        ]
+      },
+      {
+        "sweep": 485,
+        "clock_counts": [
+          [
+            2,
+            2,
+            10,
+            4
+          ],
+          [
+            2,
+            2,
+            10,
+            4
+          ]
+        ],
+        "minus_banks": [
+          42,
+          42
+        ],
+        "minus_probabilities": [
+          0.3594763012655,
+          0.3594763012655
+        ]
+      },
+      {
+        "sweep": 486,
+        "clock_counts": [
+          [
+            2,
+            2,
+            10,
+            4
+          ],
+          [
+            2,
+            2,
+            10,
+            4
+          ]
+        ],
+        "minus_banks": [
+          112,
+          112
+        ],
+        "minus_probabilities": [
+          0.4448364707569,
+          0.4448364707569
+        ]
+      },
+      {
+        "sweep": 487,
+        "clock_counts": [
+          [
+            4,
+            4,
+            12,
+            8
+          ],
+          [
+            4,
+            4,
+            12,
+            8
+          ]
+        ],
+        "minus_banks": [
+          91,
+          91
+        ],
+        "minus_probabilities": [
+          0.4999313844701,
+          0.4999313844701
+        ]
+      },
+      {
+        "sweep": 488,
+        "clock_counts": [
+          [
+            4,
+            4,
+            12,
+            8
+          ],
+          [
+            4,
+            4,
+            12,
+            8
+          ]
+        ],
+        "minus_banks": [
+          24,
+          24
+        ],
+        "minus_probabilities": [
+          0.3214385248484,
+          0.3214385248484
+        ]
+      },
+      {
+        "sweep": 489,
+        "clock_counts": [
+          [
+            6,
+            4,
+            16,
+            11
+          ],
+          [
+            6,
+            4,
+            16,
+            11
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0071229872401,
+          0.0071229872401
+        ]
+      },
+      {
+        "sweep": 490,
+        "clock_counts": [
+          [
+            6,
+            4,
+            16,
+            11
+          ],
+          [
+            6,
+            4,
+            16,
+            11
+          ]
+        ],
+        "minus_banks": [
+          27,
+          27
+        ],
+        "minus_probabilities": [
+          0.3670882172608,
+          0.3670882172608
+        ]
+      },
+      {
+        "sweep": 491,
+        "clock_counts": [
+          [
+            8,
+            7,
+            17,
+            12
+          ],
+          [
+            8,
+            7,
+            17,
+            12
+          ]
+        ],
+        "minus_banks": [
+          160,
+          160
+        ],
+        "minus_probabilities": [
+          0.3549504847207,
+          0.3549504847207
+        ]
+      },
+      {
+        "sweep": 492,
+        "clock_counts": [
+          [
+            8,
+            7,
+            17,
+            12
+          ],
+          [
+            8,
+            7,
+            17,
+            12
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.3495604592815,
+          0.3495604592815
+        ]
+      },
+      {
+        "sweep": 493,
+        "clock_counts": [
+          [
+            9,
+            11,
+            17,
+            13
+          ],
+          [
+            9,
+            11,
+            17,
+            13
+          ]
+        ],
+        "minus_banks": [
+          8,
+          8
+        ],
+        "minus_probabilities": [
+          0.4115906551212,
+          0.4115906551212
+        ]
+      },
+      {
+        "sweep": 494,
+        "clock_counts": [
+          [
+            9,
+            11,
+            17,
+            13
+          ],
+          [
+            9,
+            11,
+            17,
+            13
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.2151588192158,
+          0.2151588192158
+        ]
+      },
+      {
+        "sweep": 495,
+        "clock_counts": [
+          [
+            13,
+            11,
+            18,
+            17
+          ],
+          [
+            13,
+            11,
+            18,
+            17
+          ]
+        ],
+        "minus_banks": [
+          37,
+          37
+        ],
+        "minus_probabilities": [
+          0.3353456569603,
+          0.3353456569603
+        ]
+      },
+      {
+        "sweep": 496,
+        "clock_counts": [
+          [
+            13,
+            11,
+            18,
+            17
+          ],
+          [
+            13,
+            11,
+            18,
+            17
+          ]
+        ],
+        "minus_banks": [
+          174,
+          174
+        ],
+        "minus_probabilities": [
+          0.4939563653507,
+          0.4939563653507
+        ]
+      },
+      {
+        "sweep": 497,
+        "clock_counts": [
+          [
+            14,
+            14,
+            21,
+            20
+          ],
+          [
+            14,
+            14,
+            21,
+            20
+          ]
+        ],
+        "minus_banks": [
+          67,
+          67
+        ],
+        "minus_probabilities": [
+          0.4324192818466,
+          0.4324192818466
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 513,
+        "clock_counts": [
+          [
+            0,
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0
+          ]
+        ],
+        "minus_banks": [
+          128,
+          128
+        ],
+        "minus_probabilities": [
+          0.2452073483523,
+          0.2452073483523
+        ]
+      },
+      {
+        "sweep": 514,
+        "clock_counts": [
+          [
+            0,
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0
+          ]
+        ],
+        "minus_banks": [
+          36,
+          36
+        ],
+        "minus_probabilities": [
+          0.2565740054922,
+          0.2565740054922
+        ]
+      },
+      {
+        "sweep": 515,
+        "clock_counts": [
+          [
+            1,
+            6,
+            4,
+            2
+          ],
+          [
+            1,
+            6,
+            4,
+            2
+          ]
+        ],
+        "minus_banks": [
+          136,
+          136
+        ],
+        "minus_probabilities": [
+          0.3793471386225,
+          0.3793471386225
+        ]
+      },
+      {
+        "sweep": 516,
+        "clock_counts": [
+          [
+            1,
+            6,
+            4,
+            2
+          ],
+          [
+            1,
+            6,
+            4,
+            2
+          ]
+        ],
+        "minus_banks": [
+          243,
+          243
+        ],
+        "minus_probabilities": [
+          0.4881733931525,
+          0.4881733931525
+        ]
+      },
+      {
+        "sweep": 517,
+        "clock_counts": [
+          [
+            4,
+            8,
+            4,
+            6
+          ],
+          [
+            4,
+            8,
+            4,
+            6
+          ]
+        ],
+        "minus_banks": [
+          227,
+          227
+        ],
+        "minus_probabilities": [
+          0.4759606474985,
+          0.4759606474985
+        ]
+      },
+      {
+        "sweep": 518,
+        "clock_counts": [
+          [
+            4,
+            8,
+            4,
+            6
+          ],
+          [
+            4,
+            8,
+            4,
+            6
+          ]
+        ],
+        "minus_banks": [
+          27,
+          27
+        ],
+        "minus_probabilities": [
+          0.4517871413672,
+          0.4517871413672
+        ]
+      },
+      {
+        "sweep": 519,
+        "clock_counts": [
+          [
+            4,
+            11,
+            8,
+            6
+          ],
+          [
+            4,
+            11,
+            8,
+            6
+          ]
+        ],
+        "minus_banks": [
+          183,
+          183
+        ],
+        "minus_probabilities": [
+          0.4999597986233,
+          0.4999997613412
+        ]
+      },
+      {
+        "sweep": 520,
+        "clock_counts": [
+          [
+            4,
+            11,
+            8,
+            6
+          ],
+          [
+            4,
+            11,
+            8,
+            6
+          ]
+        ],
+        "minus_banks": [
+          12,
+          12
+        ],
+        "minus_probabilities": [
+          0.2039116593983,
+          0.1741477361864
+        ]
+      },
+      {
+        "sweep": 521,
+        "clock_counts": [
+          [
+            5,
+            14,
+            10,
+            10
+          ],
+          [
+            5,
+            14,
+            10,
+            10
+          ]
+        ],
+        "minus_banks": [
+          32,
+          32
+        ],
+        "minus_probabilities": [
+          0.2278089966395,
+          0.2127214455731
+        ]
+      },
+      {
+        "sweep": 522,
+        "clock_counts": [
+          [
+            5,
+            14,
+            10,
+            10
+          ],
+          [
+            5,
+            14,
+            10,
+            10
+          ]
+        ],
+        "minus_banks": [
+          229,
+          229
+        ],
+        "minus_probabilities": [
+          0.447360649325,
+          0.4485811936069
+        ]
+      },
+      {
+        "sweep": 523,
+        "clock_counts": [
+          [
+            7,
+            14,
+            15,
+            13
+          ],
+          [
+            7,
+            14,
+            15,
+            13
+          ]
+        ],
+        "minus_banks": [
+          66,
+          66
+        ],
+        "minus_probabilities": [
+          0.470434258996,
+          0.4860363483311
+        ]
+      },
+      {
+        "sweep": 524,
+        "clock_counts": [
+          [
+            7,
+            14,
+            15,
+            13
+          ],
+          [
+            7,
+            14,
+            15,
+            13
+          ]
+        ],
+        "minus_banks": [
+          135,
+          135
+        ],
+        "minus_probabilities": [
+          0.4918265753052,
+          0.4873064078305
+        ]
+      },
+      {
+        "sweep": 525,
+        "clock_counts": [
+          [
+            8,
+            16,
+            19,
+            15
+          ],
+          [
+            9,
+            16,
+            19,
+            15
+          ]
+        ],
+        "minus_banks": [
+          37,
+          37
+        ],
+        "minus_probabilities": [
+          0.4873600044479,
+          0.4788473801933
+        ]
+      },
+      {
+        "sweep": 526,
+        "clock_counts": [
+          [
+            8,
+            16,
+            19,
+            15
+          ],
+          [
+            9,
+            16,
+            19,
+            15
+          ]
+        ],
+        "minus_banks": [
+          200,
+          200
+        ],
+        "minus_probabilities": [
+          0.4743446368888,
+          0.4996160312917
+        ]
+      },
+      {
+        "sweep": 527,
+        "clock_counts": [
+          [
+            9,
+            17,
+            21,
+            20
+          ],
+          [
+            11,
+            18,
+            21,
+            19
+          ]
+        ],
+        "minus_banks": [
+          22,
+          22
+        ],
+        "minus_probabilities": [
+          0.4524961170668,
+          0.4387353559523
+        ]
+      },
+      {
+        "sweep": 528,
+        "clock_counts": [
+          [
+            9,
+            17,
+            21,
+            20
+          ],
+          [
+            11,
+            18,
+            21,
+            19
+          ]
+        ],
+        "minus_banks": [
+          4,
+          4
+        ],
+        "minus_probabilities": [
+          0.0706033293912,
+          0.0325863094296
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 544,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0298983987513,
+          0.0298983987513
+        ]
+      },
+      {
+        "sweep": 545,
+        "clock_counts": [
+          [
+            3,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            3,
+            4,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1361052858178,
+          0.1361052858178
+        ]
+      },
+      {
+        "sweep": 546,
+        "clock_counts": [
+          [
+            3,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            3,
+            4,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.3453157698854,
+          0.3453157698854
+        ]
+      },
+      {
+        "sweep": 547,
+        "clock_counts": [
+          [
+            3,
+            4,
+            9,
+            4
+          ],
+          [
+            3,
+            4,
+            9,
+            4
+          ]
+        ],
+        "minus_banks": [
+          197,
+          197
+        ],
+        "minus_probabilities": [
+          0.4795625312082,
+          0.4795625312082
+        ]
+      },
+      {
+        "sweep": 548,
+        "clock_counts": [
+          [
+            3,
+            4,
+            9,
+            4
+          ],
+          [
+            3,
+            4,
+            9,
+            4
+          ]
+        ],
+        "minus_banks": [
+          99,
+          99
+        ],
+        "minus_probabilities": [
+          0.446174073451,
+          0.446174073451
+        ]
+      },
+      {
+        "sweep": 549,
+        "clock_counts": [
+          [
+            5,
+            6,
+            10,
+            8
+          ],
+          [
+            5,
+            6,
+            10,
+            8
+          ]
+        ],
+        "minus_banks": [
+          165,
+          165
+        ],
+        "minus_probabilities": [
+          0.4973534788081,
+          0.4973534788081
+        ]
+      },
+      {
+        "sweep": 550,
+        "clock_counts": [
+          [
+            5,
+            6,
+            10,
+            8
+          ],
+          [
+            5,
+            6,
+            10,
+            8
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0795083068333,
+          0.0795083068333
+        ]
+      },
+      {
+        "sweep": 551,
+        "clock_counts": [
+          [
+            5,
+            9,
+            11,
+            14
+          ],
+          [
+            5,
+            9,
+            11,
+            14
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0012950101379,
+          0.0012950101379
+        ]
+      },
+      {
+        "sweep": 552,
+        "clock_counts": [
+          [
+            5,
+            9,
+            11,
+            14
+          ],
+          [
+            5,
+            9,
+            11,
+            14
+          ]
+        ],
+        "minus_banks": [
+          43,
+          43
+        ],
+        "minus_probabilities": [
+          0.4884026161476,
+          0.4884026161476
+        ]
+      },
+      {
+        "sweep": 553,
+        "clock_counts": [
+          [
+            6,
+            12,
+            15,
+            16
+          ],
+          [
+            6,
+            12,
+            15,
+            16
+          ]
+        ],
+        "minus_banks": [
+          19,
+          19
+        ],
+        "minus_probabilities": [
+          0.4562154164906,
+          0.4562154164906
+        ]
+      },
+      {
+        "sweep": 554,
+        "clock_counts": [
+          [
+            6,
+            12,
+            15,
+            16
+          ],
+          [
+            6,
+            12,
+            15,
+            16
+          ]
+        ],
+        "minus_banks": [
+          32,
+          32
+        ],
+        "minus_probabilities": [
+          0.1085160601565,
+          0.1085160601565
+        ]
+      },
+      {
+        "sweep": 555,
+        "clock_counts": [
+          [
+            6,
+            13,
+            20,
+            18
+          ],
+          [
+            6,
+            13,
+            20,
+            18
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1488576847553,
+          0.1488576847553
+        ]
+      },
+      {
+        "sweep": 556,
+        "clock_counts": [
+          [
+            6,
+            13,
+            20,
+            18
+          ],
+          [
+            6,
+            13,
+            20,
+            18
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.2428781367096,
+          0.2428781367096
+        ]
+      },
+      {
+        "sweep": 557,
+        "clock_counts": [
+          [
+            7,
+            15,
+            23,
+            20
+          ],
+          [
+            7,
+            15,
+            23,
+            20
+          ]
+        ],
+        "minus_banks": [
+          241,
+          241
+        ],
+        "minus_probabilities": [
+          0.4470045976363,
+          0.4470045976363
+        ]
+      },
+      {
+        "sweep": 558,
+        "clock_counts": [
+          [
+            7,
+            15,
+            23,
+            20
+          ],
+          [
+            7,
+            15,
+            23,
+            20
+          ]
+        ],
+        "minus_banks": [
+          17,
+          17
+        ],
+        "minus_probabilities": [
+          0.3399111786337,
+          0.2969078066042
+        ]
+      },
+      {
+        "sweep": 559,
+        "clock_counts": [
+          [
+            9,
+            15,
+            24,
+            26
+          ],
+          [
+            9,
+            15,
+            24,
+            26
+          ]
+        ],
+        "minus_banks": [
+          114,
+          114
+        ],
+        "minus_probabilities": [
+          0.4282257004843,
+          0.2916343738798
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 575,
+        "clock_counts": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "minus_banks": [
+          45,
+          45
+        ],
+        "minus_probabilities": [
+          0.4708276160844,
+          0.4708276160844
+        ]
+      },
+      {
+        "sweep": 576,
+        "clock_counts": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "minus_banks": [
+          60,
+          60
+        ],
+        "minus_probabilities": [
+          0.4724057475432,
+          0.4724057475432
+        ]
+      },
+      {
+        "sweep": 577,
+        "clock_counts": [
+          [
+            3,
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            3,
+            4,
+            3
+          ]
+        ],
+        "minus_banks": [
+          126,
+          126
+        ],
+        "minus_probabilities": [
+          0.4960520934872,
+          0.4960520934872
+        ]
+      },
+      {
+        "sweep": 578,
+        "clock_counts": [
+          [
+            3,
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            3,
+            4,
+            3
+          ]
+        ],
+        "minus_banks": [
+          9,
+          9
+        ],
+        "minus_probabilities": [
+          0.1106325771673,
+          0.1286035117126
+        ]
+      },
+      {
+        "sweep": 579,
+        "clock_counts": [
+          [
+            4,
+            5,
+            6,
+            5
+          ],
+          [
+            4,
+            6,
+            5,
+            5
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.3205012890132,
+          0.3611172302513
+        ]
+      },
+      {
+        "sweep": 580,
+        "clock_counts": [
+          [
+            4,
+            5,
+            6,
+            5
+          ],
+          [
+            4,
+            6,
+            5,
+            5
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1362073263949,
+          0.1431596653842
+        ]
+      },
+      {
+        "sweep": 581,
+        "clock_counts": [
+          [
+            5,
+            7,
+            10,
+            6
+          ],
+          [
+            5,
+            8,
+            9,
+            6
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0076787785304,
+          0.0025026682123
+        ]
+      },
+      {
+        "sweep": 582,
+        "clock_counts": [
+          [
+            5,
+            7,
+            10,
+            6
+          ],
+          [
+            5,
+            8,
+            9,
+            6
+          ]
+        ],
+        "minus_banks": [
+          158,
+          158
+        ],
+        "minus_probabilities": [
+          0.497497161128,
+          0.4989850632418
+        ]
+      },
+      {
+        "sweep": 583,
+        "clock_counts": [
+          [
+            6,
+            8,
+            15,
+            8
+          ],
+          [
+            6,
+            10,
+            14,
+            7
+          ]
+        ],
+        "minus_banks": [
+          100,
+          100
+        ],
+        "minus_probabilities": [
+          0.499987496117,
+          0.4986362620481
+        ]
+      },
+      {
+        "sweep": 584,
+        "clock_counts": [
+          [
+            6,
+            8,
+            15,
+            8
+          ],
+          [
+            6,
+            10,
+            14,
+            7
+          ]
+        ],
+        "minus_banks": [
+          2,
+          6
+        ],
+        "minus_probabilities": [
+          0.0994616146274,
+          0.1612220957807
+        ]
+      },
+      {
+        "sweep": 585,
+        "clock_counts": [
+          [
+            7,
+            11,
+            17,
+            10
+          ],
+          [
+            7,
+            12,
+            16,
+            10
+          ]
+        ],
+        "minus_banks": [
+          68,
+          212
+        ],
+        "minus_probabilities": [
+          0.3645444441879,
+          0.4088529682577
+        ]
+      },
+      {
+        "sweep": 586,
+        "clock_counts": [
+          [
+            7,
+            11,
+            17,
+            10
+          ],
+          [
+            7,
+            12,
+            16,
+            10
+          ]
+        ],
+        "minus_banks": [
+          27,
+          27
+        ],
+        "minus_probabilities": [
+          0.4716273747076,
+          0.4000114016204
+        ]
+      },
+      {
+        "sweep": 587,
+        "clock_counts": [
+          [
+            8,
+            12,
+            19,
+            16
+          ],
+          [
+            7,
+            13,
+            18,
+            16
+          ]
+        ],
+        "minus_banks": [
+          145,
+          145
+        ],
+        "minus_probabilities": [
+          0.4531319978579,
+          0.2997416514984
+        ]
+      },
+      {
+        "sweep": 588,
+        "clock_counts": [
+          [
+            8,
+            12,
+            19,
+            16
+          ],
+          [
+            7,
+            13,
+            18,
+            16
+          ]
+        ],
+        "minus_banks": [
+          18,
+          54
+        ],
+        "minus_probabilities": [
+          0.1020409168031,
+          0.3091396584374
+        ]
+      },
+      {
+        "sweep": 589,
+        "clock_counts": [
+          [
+            12,
+            14,
+            20,
+            17
+          ],
+          [
+            12,
+            15,
+            18,
+            18
+          ]
+        ],
+        "minus_banks": [
+          132,
+          132
+        ],
+        "minus_probabilities": [
+          0.3306145224366,
+          0.4372796315272
+        ]
+      },
+      {
+        "sweep": 590,
+        "clock_counts": [
+          [
+            12,
+            14,
+            20,
+            17
+          ],
+          [
+            12,
+            15,
+            18,
+            18
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.3432258447057,
+          0.2311700288207
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 606,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          26,
+          26
+        ],
+        "minus_probabilities": [
+          0.4943047251855,
+          0.4943047251855
+        ]
+      },
+      {
+        "sweep": 607,
+        "clock_counts": [
+          [
+            2,
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            4,
+            2
+          ]
+        ],
+        "minus_banks": [
+          231,
+          231
+        ],
+        "minus_probabilities": [
+          0.4894740005409,
+          0.4894740005409
+        ]
+      },
+      {
+        "sweep": 608,
+        "clock_counts": [
+          [
+            2,
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            4,
+            2
+          ]
+        ],
+        "minus_banks": [
+          184,
+          184
+        ],
+        "minus_probabilities": [
+          0.4767513295229,
+          0.4619123147321
+        ]
+      },
+      {
+        "sweep": 609,
+        "clock_counts": [
+          [
+            4,
+            2,
+            7,
+            5
+          ],
+          [
+            4,
+            2,
+            7,
+            5
+          ]
+        ],
+        "minus_banks": [
+          85,
+          85
+        ],
+        "minus_probabilities": [
+          0.4287905816966,
+          0.4496817361487
+        ]
+      },
+      {
+        "sweep": 610,
+        "clock_counts": [
+          [
+            4,
+            2,
+            7,
+            5
+          ],
+          [
+            4,
+            2,
+            7,
+            5
+          ]
+        ],
+        "minus_banks": [
+          235,
+          235
+        ],
+        "minus_probabilities": [
+          0.4998596812651,
+          0.4982954273305
+        ]
+      },
+      {
+        "sweep": 611,
+        "clock_counts": [
+          [
+            4,
+            3,
+            9,
+            5
+          ],
+          [
+            4,
+            3,
+            9,
+            5
+          ]
+        ],
+        "minus_banks": [
+          143,
+          143
+        ],
+        "minus_probabilities": [
+          0.4966215167755,
+          0.4874717754658
+        ]
+      },
+      {
+        "sweep": 612,
+        "clock_counts": [
+          [
+            4,
+            3,
+            9,
+            5
+          ],
+          [
+            4,
+            3,
+            9,
+            5
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.157028931976,
+          0.1539589376045
+        ]
+      },
+      {
+        "sweep": 613,
+        "clock_counts": [
+          [
+            6,
+            5,
+            12,
+            8
+          ],
+          [
+            6,
+            5,
+            10,
+            10
+          ]
+        ],
+        "minus_banks": [
+          147,
+          147
+        ],
+        "minus_probabilities": [
+          0.3343546975659,
+          0.3172778436264
+        ]
+      },
+      {
+        "sweep": 614,
+        "clock_counts": [
+          [
+            6,
+            5,
+            12,
+            8
+          ],
+          [
+            6,
+            5,
+            10,
+            10
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.3490302506092,
+          0.3264790171292
+        ]
+      },
+      {
+        "sweep": 615,
+        "clock_counts": [
+          [
+            8,
+            7,
+            13,
+            9
+          ],
+          [
+            7,
+            8,
+            11,
+            11
+          ]
+        ],
+        "minus_banks": [
+          148,
+          148
+        ],
+        "minus_probabilities": [
+          0.2373714849442,
+          0.2088311701861
+        ]
+      },
+      {
+        "sweep": 616,
+        "clock_counts": [
+          [
+            8,
+            7,
+            13,
+            9
+          ],
+          [
+            7,
+            8,
+            11,
+            11
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.3925636615827,
+          0.414552320586
+        ]
+      },
+      {
+        "sweep": 617,
+        "clock_counts": [
+          [
+            10,
+            8,
+            15,
+            13
+          ],
+          [
+            7,
+            10,
+            13,
+            15
+          ]
+        ],
+        "minus_banks": [
+          125,
+          125
+        ],
+        "minus_probabilities": [
+          0.4999992950272,
+          0.4985588873652
+        ]
+      },
+      {
+        "sweep": 618,
+        "clock_counts": [
+          [
+            10,
+            8,
+            15,
+            13
+          ],
+          [
+            7,
+            10,
+            13,
+            15
+          ]
+        ],
+        "minus_banks": [
+          35,
+          35
+        ],
+        "minus_probabilities": [
+          0.207379724055,
+          0.2139582003231
+        ]
+      },
+      {
+        "sweep": 619,
+        "clock_counts": [
+          [
+            11,
+            12,
+            15,
+            18
+          ],
+          [
+            9,
+            13,
+            15,
+            18
+          ]
+        ],
+        "minus_banks": [
+          82,
+          242
+        ],
+        "minus_probabilities": [
+          0.3135695856272,
+          0.4041230038526
+        ]
+      },
+      {
+        "sweep": 620,
+        "clock_counts": [
+          [
+            11,
+            12,
+            15,
+            18
+          ],
+          [
+            9,
+            13,
+            15,
+            18
+          ]
+        ],
+        "minus_banks": [
+          6,
+          6
+        ],
+        "minus_probabilities": [
+          0.4064702049603,
+          0.4530064763965
+        ]
+      },
+      {
+        "sweep": 621,
+        "clock_counts": [
+          [
+            11,
+            15,
+            18,
+            21
+          ],
+          [
+            11,
+            13,
+            18,
+            22
+          ]
+        ],
+        "minus_banks": [
+          135,
+          151
+        ],
+        "minus_probabilities": [
+          0.3363698909784,
+          0.4490390207063
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 637,
+        "clock_counts": [
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ]
+        ],
+        "minus_banks": [
+          48,
+          48
+        ],
+        "minus_probabilities": [
+          0.0700069218572,
+          0.0700069218572
+        ]
+      },
+      {
+        "sweep": 638,
+        "clock_counts": [
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ]
+        ],
+        "minus_banks": [
+          76,
+          76
+        ],
+        "minus_probabilities": [
+          0.382155725316,
+          0.382155725316
+        ]
+      },
+      {
+        "sweep": 639,
+        "clock_counts": [
+          [
+            4,
+            1,
+            5,
+            1
+          ],
+          [
+            4,
+            1,
+            5,
+            1
+          ]
+        ],
+        "minus_banks": [
+          236,
+          236
+        ],
+        "minus_probabilities": [
+          0.4985012671653,
+          0.4985012671653
+        ]
+      },
+      {
+        "sweep": 640,
+        "clock_counts": [
+          [
+            4,
+            1,
+            5,
+            1
+          ],
+          [
+            4,
+            1,
+            5,
+            1
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.4563354729192,
+          0.4563354729192
+        ]
+      },
+      {
+        "sweep": 641,
+        "clock_counts": [
+          [
+            4,
+            4,
+            8,
+            2
+          ],
+          [
+            4,
+            4,
+            8,
+            2
+          ]
+        ],
+        "minus_banks": [
+          242,
+          242
+        ],
+        "minus_probabilities": [
+          0.3559625638326,
+          0.3559625638326
+        ]
+      },
+      {
+        "sweep": 642,
+        "clock_counts": [
+          [
+            4,
+            4,
+            8,
+            2
+          ],
+          [
+            4,
+            4,
+            8,
+            2
+          ]
+        ],
+        "minus_banks": [
+          77,
+          77
+        ],
+        "minus_probabilities": [
+          0.4971473078976,
+          0.4993032959179
+        ]
+      },
+      {
+        "sweep": 643,
+        "clock_counts": [
+          [
+            5,
+            4,
+            11,
+            7
+          ],
+          [
+            5,
+            4,
+            11,
+            7
+          ]
+        ],
+        "minus_banks": [
+          95,
+          95
+        ],
+        "minus_probabilities": [
+          0.4813962251699,
+          0.4734681195831
+        ]
+      },
+      {
+        "sweep": 644,
+        "clock_counts": [
+          [
+            5,
+            4,
+            11,
+            7
+          ],
+          [
+            5,
+            4,
+            11,
+            7
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0698288522418,
+          0.0728762871963
+        ]
+      },
+      {
+        "sweep": 645,
+        "clock_counts": [
+          [
+            6,
+            5,
+            14,
+            10
+          ],
+          [
+            6,
+            5,
+            14,
+            10
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1612142499785,
+          0.1767802981993
+        ]
+      },
+      {
+        "sweep": 646,
+        "clock_counts": [
+          [
+            6,
+            5,
+            14,
+            10
+          ],
+          [
+            6,
+            5,
+            14,
+            10
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.147747976611,
+          0.1537881374781
+        ]
+      },
+      {
+        "sweep": 647,
+        "clock_counts": [
+          [
+            7,
+            7,
+            17,
+            12
+          ],
+          [
+            7,
+            7,
+            17,
+            12
+          ]
+        ],
+        "minus_banks": [
+          125,
+          125
+        ],
+        "minus_probabilities": [
+          0.2504126658232,
+          0.2541165553509
+        ]
+      },
+      {
+        "sweep": 648,
+        "clock_counts": [
+          [
+            7,
+            7,
+            17,
+            12
+          ],
+          [
+            7,
+            7,
+            17,
+            12
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0789872006276,
+          0.0569469072808
+        ]
+      },
+      {
+        "sweep": 649,
+        "clock_counts": [
+          [
+            9,
+            7,
+            19,
+            17
+          ],
+          [
+            9,
+            7,
+            19,
+            17
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0606240154682,
+          0.0309953686013
+        ]
+      },
+      {
+        "sweep": 650,
+        "clock_counts": [
+          [
+            9,
+            7,
+            19,
+            17
+          ],
+          [
+            9,
+            7,
+            19,
+            17
+          ]
+        ],
+        "minus_banks": [
+          176,
+          176
+        ],
+        "minus_probabilities": [
+          0.4538647434822,
+          0.4781959445791
+        ]
+      },
+      {
+        "sweep": 651,
+        "clock_counts": [
+          [
+            11,
+            8,
+            20,
+            21
+          ],
+          [
+            11,
+            8,
+            20,
+            21
+          ]
+        ],
+        "minus_banks": [
+          244,
+          244
+        ],
+        "minus_probabilities": [
+          0.4626689648121,
+          0.4789701681744
+        ]
+      },
+      {
+        "sweep": 652,
+        "clock_counts": [
+          [
+            11,
+            8,
+            20,
+            21
+          ],
+          [
+            11,
+            8,
+            20,
+            21
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.3074053913274,
+          0.3129578203827
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 668,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          114,
+          114
+        ],
+        "minus_probabilities": [
+          0.4417880188172,
+          0.4417880188172
+        ]
+      },
+      {
+        "sweep": 669,
+        "clock_counts": [
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "minus_banks": [
+          153,
+          153
+        ],
+        "minus_probabilities": [
+          0.2815890846459,
+          0.2815890846459
+        ]
+      },
+      {
+        "sweep": 670,
+        "clock_counts": [
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "minus_banks": [
+          64,
+          64
+        ],
+        "minus_probabilities": [
+          0.434502760134,
+          0.434502760134
+        ]
+      },
+      {
+        "sweep": 671,
+        "clock_counts": [
+          [
+            1,
+            4,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            3,
+            7
+          ]
+        ],
+        "minus_banks": [
+          59,
+          59
+        ],
+        "minus_probabilities": [
+          0.4482927432375,
+          0.4482927432375
+        ]
+      },
+      {
+        "sweep": 672,
+        "clock_counts": [
+          [
+            1,
+            4,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            3,
+            7
+          ]
+        ],
+        "minus_banks": [
+          18,
+          19
+        ],
+        "minus_probabilities": [
+          0.2131130797242,
+          0.2635772888968
+        ]
+      },
+      {
+        "sweep": 673,
+        "clock_counts": [
+          [
+            4,
+            6,
+            5,
+            8
+          ],
+          [
+            4,
+            6,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          9,
+          9
+        ],
+        "minus_probabilities": [
+          0.2143480174662,
+          0.4126762891407
+        ]
+      },
+      {
+        "sweep": 674,
+        "clock_counts": [
+          [
+            4,
+            6,
+            5,
+            8
+          ],
+          [
+            4,
+            6,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          0,
+          4
+        ],
+        "minus_probabilities": [
+          0.0517934135102,
+          0.1857828928361
+        ]
+      },
+      {
+        "sweep": 675,
+        "clock_counts": [
+          [
+            7,
+            7,
+            5,
+            13
+          ],
+          [
+            7,
+            8,
+            5,
+            12
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0438538176602,
+          0.114736937473
+        ]
+      },
+      {
+        "sweep": 676,
+        "clock_counts": [
+          [
+            7,
+            7,
+            5,
+            13
+          ],
+          [
+            7,
+            8,
+            5,
+            12
+          ]
+        ],
+        "minus_banks": [
+          3,
+          0
+        ],
+        "minus_probabilities": [
+          0.4395893979607,
+          0.1129984863605
+        ]
+      },
+      {
+        "sweep": 677,
+        "clock_counts": [
+          [
+            9,
+            9,
+            9,
+            14
+          ],
+          [
+            9,
+            10,
+            8,
+            14
+          ]
+        ],
+        "minus_banks": [
+          36,
+          36
+        ],
+        "minus_probabilities": [
+          0.3423261677916,
+          0.2368635767513
+        ]
+      },
+      {
+        "sweep": 678,
+        "clock_counts": [
+          [
+            9,
+            9,
+            9,
+            14
+          ],
+          [
+            9,
+            10,
+            8,
+            14
+          ]
+        ],
+        "minus_banks": [
+          32,
+          97
+        ],
+        "minus_probabilities": [
+          0.3307734131741,
+          0.4260130265053
+        ]
+      },
+      {
+        "sweep": 679,
+        "clock_counts": [
+          [
+            15,
+            11,
+            9,
+            15
+          ],
+          [
+            13,
+            13,
+            10,
+            15
+          ]
+        ],
+        "minus_banks": [
+          65,
+          65
+        ],
+        "minus_probabilities": [
+          0.4763079862186,
+          0.4864246087744
+        ]
+      },
+      {
+        "sweep": 680,
+        "clock_counts": [
+          [
+            15,
+            11,
+            9,
+            15
+          ],
+          [
+            13,
+            13,
+            10,
+            15
+          ]
+        ],
+        "minus_banks": [
+          88,
+          216
+        ],
+        "minus_probabilities": [
+          0.3536522046849,
+          0.4871536934423
+        ]
+      },
+      {
+        "sweep": 681,
+        "clock_counts": [
+          [
+            17,
+            12,
+            10,
+            18
+          ],
+          [
+            14,
+            15,
+            13,
+            15
+          ]
+        ],
+        "minus_banks": [
+          32,
+          36
+        ],
+        "minus_probabilities": [
+          0.4747116498403,
+          0.4908827073537
+        ]
+      },
+      {
+        "sweep": 682,
+        "clock_counts": [
+          [
+            17,
+            12,
+            10,
+            18
+          ],
+          [
+            14,
+            15,
+            13,
+            15
+          ]
+        ],
+        "minus_banks": [
+          180,
+          180
+        ],
+        "minus_probabilities": [
+          0.4296506971749,
+          0.4959803740956
+        ]
+      },
+      {
+        "sweep": 683,
+        "clock_counts": [
+          [
+            18,
+            15,
+            11,
+            22
+          ],
+          [
+            17,
+            18,
+            13,
+            19
+          ]
+        ],
+        "minus_banks": [
+          65,
+          203
+        ],
+        "minus_probabilities": [
+          0.3596336630436,
+          0.4999900673066
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 699,
+        "clock_counts": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ]
+        ],
+        "minus_banks": [
+          16,
+          16
+        ],
+        "minus_probabilities": [
+          0.2455760637942,
+          0.2455760637942
+        ]
+      },
+      {
+        "sweep": 700,
+        "clock_counts": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ]
+        ],
+        "minus_banks": [
+          42,
+          42
+        ],
+        "minus_probabilities": [
+          0.3866744620895,
+          0.3866744620895
+        ]
+      },
+      {
+        "sweep": 701,
+        "clock_counts": [
+          [
+            1,
+            4,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            3,
+            4
+          ]
+        ],
+        "minus_banks": [
+          12,
+          44
+        ],
+        "minus_probabilities": [
+          0.2566038273764,
+          0.3071345951922
+        ]
+      },
+      {
+        "sweep": 702,
+        "clock_counts": [
+          [
+            1,
+            4,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            3,
+            4
+          ]
+        ],
+        "minus_banks": [
+          97,
+          97
+        ],
+        "minus_probabilities": [
+          0.3443508996813,
+          0.2799676305791
+        ]
+      },
+      {
+        "sweep": 703,
+        "clock_counts": [
+          [
+            1,
+            4,
+            5,
+            10
+          ],
+          [
+            1,
+            4,
+            4,
+            11
+          ]
+        ],
+        "minus_banks": [
+          74,
+          72
+        ],
+        "minus_probabilities": [
+          0.496783104866,
+          0.4604765532907
+        ]
+      },
+      {
+        "sweep": 704,
+        "clock_counts": [
+          [
+            1,
+            4,
+            5,
+            10
+          ],
+          [
+            1,
+            4,
+            4,
+            11
+          ]
+        ],
+        "minus_banks": [
+          129,
+          129
+        ],
+        "minus_probabilities": [
+          0.336706714218,
+          0.3177114045268
+        ]
+      },
+      {
+        "sweep": 705,
+        "clock_counts": [
+          [
+            3,
+            6,
+            5,
+            13
+          ],
+          [
+            4,
+            4,
+            4,
+            14
+          ]
+        ],
+        "minus_banks": [
+          1,
+          1
+        ],
+        "minus_probabilities": [
+          0.2280530771198,
+          0.2268107137531
+        ]
+      },
+      {
+        "sweep": 706,
+        "clock_counts": [
+          [
+            3,
+            6,
+            5,
+            13
+          ],
+          [
+            4,
+            4,
+            4,
+            14
+          ]
+        ],
+        "minus_banks": [
+          20,
+          20
+        ],
+        "minus_probabilities": [
+          0.2637229889217,
+          0.1697089441002
+        ]
+      },
+      {
+        "sweep": 707,
+        "clock_counts": [
+          [
+            4,
+            7,
+            9,
+            17
+          ],
+          [
+            5,
+            5,
+            10,
+            16
+          ]
+        ],
+        "minus_banks": [
+          76,
+          12
+        ],
+        "minus_probabilities": [
+          0.1484374715724,
+          0.0932169451496
+        ]
+      },
+      {
+        "sweep": 708,
+        "clock_counts": [
+          [
+            4,
+            7,
+            9,
+            17
+          ],
+          [
+            5,
+            5,
+            10,
+            16
+          ]
+        ],
+        "minus_banks": [
+          1,
+          1
+        ],
+        "minus_probabilities": [
+          0.3549478274156,
+          0.4710230983409
+        ]
+      },
+      {
+        "sweep": 709,
+        "clock_counts": [
+          [
+            5,
+            7,
+            10,
+            23
+          ],
+          [
+            7,
+            6,
+            11,
+            21
+          ]
+        ],
+        "minus_banks": [
+          10,
+          107
+        ],
+        "minus_probabilities": [
+          0.2537490234843,
+          0.4264994562883
+        ]
+      },
+      {
+        "sweep": 710,
+        "clock_counts": [
+          [
+            5,
+            7,
+            10,
+            23
+          ],
+          [
+            7,
+            6,
+            11,
+            21
+          ]
+        ],
+        "minus_banks": [
+          129,
+          161
+        ],
+        "minus_probabilities": [
+          0.2663973715819,
+          0.3145350502269
+        ]
+      },
+      {
+        "sweep": 711,
+        "clock_counts": [
+          [
+            5,
+            10,
+            13,
+            26
+          ],
+          [
+            8,
+            7,
+            15,
+            24
+          ]
+        ],
+        "minus_banks": [
+          187,
+          187
+        ],
+        "minus_probabilities": [
+          0.4528582312258,
+          0.4701733475067
+        ]
+      },
+      {
+        "sweep": 712,
+        "clock_counts": [
+          [
+            5,
+            10,
+            13,
+            26
+          ],
+          [
+            8,
+            7,
+            15,
+            24
+          ]
+        ],
+        "minus_banks": [
+          168,
+          168
+        ],
+        "minus_probabilities": [
+          0.3342500013478,
+          0.4621398086979
+        ]
+      },
+      {
+        "sweep": 713,
+        "clock_counts": [
+          [
+            8,
+            11,
+            14,
+            29
+          ],
+          [
+            12,
+            8,
+            17,
+            26
+          ]
+        ],
+        "minus_banks": [
+          26,
+          26
+        ],
+        "minus_probabilities": [
+          0.4255410605773,
+          0.4610952858834
+        ]
+      },
+      {
+        "sweep": 714,
+        "clock_counts": [
+          [
+            8,
+            11,
+            14,
+            29
+          ],
+          [
+            12,
+            8,
+            17,
+            26
+          ]
+        ],
+        "minus_banks": [
+          164,
+          132
+        ],
+        "minus_probabilities": [
+          0.3014214916506,
+          0.1989144673596
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 730,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          176,
+          176
+        ],
+        "minus_probabilities": [
+          0.4672497003079,
+          0.4672497003079
+        ]
+      },
+      {
+        "sweep": 731,
+        "clock_counts": [
+          [
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2,
+            1
+          ]
+        ],
+        "minus_banks": [
+          64,
+          64
+        ],
+        "minus_probabilities": [
+          0.4537382784301,
+          0.4537382784301
+        ]
+      },
+      {
+        "sweep": 732,
+        "clock_counts": [
+          [
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2,
+            1
+          ]
+        ],
+        "minus_banks": [
+          199,
+          199
+        ],
+        "minus_probabilities": [
+          0.3192598418285,
+          0.3192598418285
+        ]
+      },
+      {
+        "sweep": 733,
+        "clock_counts": [
+          [
+            5,
+            5,
+            4,
+            3
+          ],
+          [
+            5,
+            5,
+            4,
+            3
+          ]
+        ],
+        "minus_banks": [
+          56,
+          56
+        ],
+        "minus_probabilities": [
+          0.2229038202546,
+          0.2229038202546
+        ]
+      },
+      {
+        "sweep": 734,
+        "clock_counts": [
+          [
+            5,
+            5,
+            4,
+            3
+          ],
+          [
+            5,
+            5,
+            4,
+            3
+          ]
+        ],
+        "minus_banks": [
+          98,
+          98
+        ],
+        "minus_probabilities": [
+          0.3942576915052,
+          0.3942576915052
+        ]
+      },
+      {
+        "sweep": 735,
+        "clock_counts": [
+          [
+            6,
+            7,
+            5,
+            8
+          ],
+          [
+            6,
+            7,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          183,
+          183
+        ],
+        "minus_probabilities": [
+          0.4303158589215,
+          0.4383864552387
+        ]
+      },
+      {
+        "sweep": 736,
+        "clock_counts": [
+          [
+            6,
+            7,
+            5,
+            8
+          ],
+          [
+            6,
+            7,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1878540525776,
+          0.1747267553128
+        ]
+      },
+      {
+        "sweep": 737,
+        "clock_counts": [
+          [
+            8,
+            8,
+            6,
+            12
+          ],
+          [
+            8,
+            8,
+            6,
+            12
+          ]
+        ],
+        "minus_banks": [
+          32,
+          32
+        ],
+        "minus_probabilities": [
+          0.1011181097536,
+          0.0948728450008
+        ]
+      },
+      {
+        "sweep": 738,
+        "clock_counts": [
+          [
+            8,
+            8,
+            6,
+            12
+          ],
+          [
+            8,
+            8,
+            6,
+            12
+          ]
+        ],
+        "minus_banks": [
+          17,
+          17
+        ],
+        "minus_probabilities": [
+          0.1043838202386,
+          0.1165715046433
+        ]
+      },
+      {
+        "sweep": 739,
+        "clock_counts": [
+          [
+            10,
+            9,
+            7,
+            17
+          ],
+          [
+            10,
+            9,
+            7,
+            17
+          ]
+        ],
+        "minus_banks": [
+          160,
+          164
+        ],
+        "minus_probabilities": [
+          0.1167483658977,
+          0.1279704207109
+        ]
+      },
+      {
+        "sweep": 740,
+        "clock_counts": [
+          [
+            10,
+            9,
+            7,
+            17
+          ],
+          [
+            10,
+            9,
+            7,
+            17
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.19181620195,
+          0.242561583412
+        ]
+      },
+      {
+        "sweep": 741,
+        "clock_counts": [
+          [
+            13,
+            11,
+            9,
+            20
+          ],
+          [
+            13,
+            11,
+            9,
+            20
+          ]
+        ],
+        "minus_banks": [
+          200,
+          200
+        ],
+        "minus_probabilities": [
+          0.3761985775188,
+          0.4096217808529
+        ]
+      },
+      {
+        "sweep": 742,
+        "clock_counts": [
+          [
+            13,
+            11,
+            9,
+            20
+          ],
+          [
+            13,
+            11,
+            9,
+            20
+          ]
+        ],
+        "minus_banks": [
+          131,
+          131
+        ],
+        "minus_probabilities": [
+          0.2976064676481,
+          0.2864785524537
+        ]
+      },
+      {
+        "sweep": 743,
+        "clock_counts": [
+          [
+            15,
+            13,
+            9,
+            25
+          ],
+          [
+            15,
+            13,
+            9,
+            25
+          ]
+        ],
+        "minus_banks": [
+          32,
+          32
+        ],
+        "minus_probabilities": [
+          0.2859987781886,
+          0.2627961447681
+        ]
+      },
+      {
+        "sweep": 744,
+        "clock_counts": [
+          [
+            15,
+            13,
+            9,
+            25
+          ],
+          [
+            15,
+            13,
+            9,
+            25
+          ]
+        ],
+        "minus_banks": [
+          44,
+          44
+        ],
+        "minus_probabilities": [
+          0.4473470726652,
+          0.4596658847327
+        ]
+      },
+      {
+        "sweep": 745,
+        "clock_counts": [
+          [
+            16,
+            15,
+            10,
+            26
+          ],
+          [
+            16,
+            15,
+            10,
+            26
+          ]
+        ],
+        "minus_banks": [
+          198,
+          198
+        ],
+        "minus_probabilities": [
+          0.4740314603132,
+          0.4586730084925
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 761,
+        "clock_counts": [
+          [
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.4593832477607,
+          0.4741872142543
+        ]
+      },
+      {
+        "sweep": 762,
+        "clock_counts": [
+          [
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          10,
+          10
+        ],
+        "minus_probabilities": [
+          0.3802136023911,
+          0.3908720642721
+        ]
+      },
+      {
+        "sweep": 763,
+        "clock_counts": [
+          [
+            2,
+            7,
+            2,
+            3
+          ],
+          [
+            1,
+            8,
+            3,
+            2
+          ]
+        ],
+        "minus_banks": [
+          66,
+          66
+        ],
+        "minus_probabilities": [
+          0.292801688748,
+          0.3284479461816
+        ]
+      },
+      {
+        "sweep": 764,
+        "clock_counts": [
+          [
+            2,
+            7,
+            2,
+            3
+          ],
+          [
+            1,
+            8,
+            3,
+            2
+          ]
+        ],
+        "minus_banks": [
+          182,
+          182
+        ],
+        "minus_probabilities": [
+          0.4924466882355,
+          0.4642531019852
+        ]
+      },
+      {
+        "sweep": 765,
+        "clock_counts": [
+          [
+            4,
+            9,
+            6,
+            3
+          ],
+          [
+            3,
+            10,
+            7,
+            2
+          ]
+        ],
+        "minus_banks": [
+          65,
+          1
+        ],
+        "minus_probabilities": [
+          0.3203871341114,
+          0.2659096531923
+        ]
+      },
+      {
+        "sweep": 766,
+        "clock_counts": [
+          [
+            4,
+            9,
+            6,
+            3
+          ],
+          [
+            3,
+            10,
+            7,
+            2
+          ]
+        ],
+        "minus_banks": [
+          0,
+          36
+        ],
+        "minus_probabilities": [
+          0.0593995372524,
+          0.1335556998048
+        ]
+      },
+      {
+        "sweep": 767,
+        "clock_counts": [
+          [
+            6,
+            10,
+            10,
+            5
+          ],
+          [
+            5,
+            11,
+            10,
+            5
+          ]
+        ],
+        "minus_banks": [
+          72,
+          74
+        ],
+        "minus_probabilities": [
+          0.2188345735369,
+          0.2737704311915
+        ]
+      },
+      {
+        "sweep": 768,
+        "clock_counts": [
+          [
+            6,
+            10,
+            10,
+            5
+          ],
+          [
+            5,
+            11,
+            10,
+            5
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.2020544994124,
+          0.1179158648461
+        ]
+      },
+      {
+        "sweep": 769,
+        "clock_counts": [
+          [
+            9,
+            13,
+            12,
+            6
+          ],
+          [
+            8,
+            13,
+            12,
+            7
+          ]
+        ],
+        "minus_banks": [
+          229,
+          229
+        ],
+        "minus_probabilities": [
+          0.3186510939039,
+          0.2828072899335
+        ]
+      },
+      {
+        "sweep": 770,
+        "clock_counts": [
+          [
+            9,
+            13,
+            12,
+            6
+          ],
+          [
+            8,
+            13,
+            12,
+            7
+          ]
+        ],
+        "minus_banks": [
+          128,
+          195
+        ],
+        "minus_probabilities": [
+          0.3309505882404,
+          0.4703929379341
+        ]
+      },
+      {
+        "sweep": 771,
+        "clock_counts": [
+          [
+            10,
+            13,
+            14,
+            11
+          ],
+          [
+            8,
+            14,
+            16,
+            10
+          ]
+        ],
+        "minus_banks": [
+          41,
+          41
+        ],
+        "minus_probabilities": [
+          0.4407058975394,
+          0.4823992219396
+        ]
+      },
+      {
+        "sweep": 772,
+        "clock_counts": [
+          [
+            10,
+            13,
+            14,
+            11
+          ],
+          [
+            8,
+            14,
+            16,
+            10
+          ]
+        ],
+        "minus_banks": [
+          249,
+          249
+        ],
+        "minus_probabilities": [
+          0.4623545450923,
+          0.4975948413798
+        ]
+      },
+      {
+        "sweep": 773,
+        "clock_counts": [
+          [
+            11,
+            15,
+            15,
+            16
+          ],
+          [
+            8,
+            17,
+            16,
+            15
+          ]
+        ],
+        "minus_banks": [
+          120,
+          112
+        ],
+        "minus_probabilities": [
+          0.4989376632109,
+          0.2359811268766
+        ]
+      },
+      {
+        "sweep": 774,
+        "clock_counts": [
+          [
+            11,
+            15,
+            15,
+            16
+          ],
+          [
+            8,
+            17,
+            16,
+            15
+          ]
+        ],
+        "minus_banks": [
+          110,
+          46
+        ],
+        "minus_probabilities": [
+          0.441046019061,
+          0.3503492532592
+        ]
+      },
+      {
+        "sweep": 775,
+        "clock_counts": [
+          [
+            12,
+            15,
+            18,
+            22
+          ],
+          [
+            11,
+            18,
+            17,
+            20
+          ]
+        ],
+        "minus_banks": [
+          4,
+          4
+        ],
+        "minus_probabilities": [
+          0.3523438618529,
+          0.2042263370258
+        ]
+      },
+      {
+        "sweep": 776,
+        "clock_counts": [
+          [
+            12,
+            15,
+            18,
+            22
+          ],
+          [
+            11,
+            18,
+            17,
+            20
+          ]
+        ],
+        "minus_banks": [
+          193,
+          193
+        ],
+        "minus_probabilities": [
+          0.2028494959785,
+          0.2653859071591
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 792,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          49,
+          49
+        ],
+        "minus_probabilities": [
+          0.3708255204852,
+          0.3708255204852
+        ]
+      },
+      {
+        "sweep": 793,
+        "clock_counts": [
+          [
+            2,
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minus_banks": [
+          1,
+          1
+        ],
+        "minus_probabilities": [
+          0.18340256547,
+          0.18340256547
+        ]
+      },
+      {
+        "sweep": 794,
+        "clock_counts": [
+          [
+            2,
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minus_banks": [
+          46,
+          46
+        ],
+        "minus_probabilities": [
+          0.4871270195153,
+          0.4871270195153
+        ]
+      },
+      {
+        "sweep": 795,
+        "clock_counts": [
+          [
+            3,
+            2,
+            6,
+            7
+          ],
+          [
+            3,
+            2,
+            6,
+            7
+          ]
+        ],
+        "minus_banks": [
+          209,
+          209
+        ],
+        "minus_probabilities": [
+          0.2883825456677,
+          0.2883825456677
+        ]
+      },
+      {
+        "sweep": 796,
+        "clock_counts": [
+          [
+            3,
+            2,
+            6,
+            7
+          ],
+          [
+            3,
+            2,
+            6,
+            7
+          ]
+        ],
+        "minus_banks": [
+          180,
+          180
+        ],
+        "minus_probabilities": [
+          0.4048913750724,
+          0.4048913750724
+        ]
+      },
+      {
+        "sweep": 797,
+        "clock_counts": [
+          [
+            6,
+            3,
+            7,
+            8
+          ],
+          [
+            6,
+            3,
+            7,
+            8
+          ]
+        ],
+        "minus_banks": [
+          58,
+          58
+        ],
+        "minus_probabilities": [
+          0.4316252145565,
+          0.4316252145565
+        ]
+      },
+      {
+        "sweep": 798,
+        "clock_counts": [
+          [
+            6,
+            3,
+            7,
+            8
+          ],
+          [
+            6,
+            3,
+            7,
+            8
+          ]
+        ],
+        "minus_banks": [
+          251,
+          251
+        ],
+        "minus_probabilities": [
+          0.4669639590408,
+          0.4669639590408
+        ]
+      },
+      {
+        "sweep": 799,
+        "clock_counts": [
+          [
+            7,
+            6,
+            9,
+            10
+          ],
+          [
+            7,
+            6,
+            9,
+            10
+          ]
+        ],
+        "minus_banks": [
+          191,
+          191
+        ],
+        "minus_probabilities": [
+          0.4935418622296,
+          0.4935418622296
+        ]
+      },
+      {
+        "sweep": 800,
+        "clock_counts": [
+          [
+            7,
+            6,
+            9,
+            10
+          ],
+          [
+            7,
+            6,
+            9,
+            10
+          ]
+        ],
+        "minus_banks": [
+          9,
+          9
+        ],
+        "minus_probabilities": [
+          0.1765506262906,
+          0.1765506262906
+        ]
+      },
+      {
+        "sweep": 801,
+        "clock_counts": [
+          [
+            9,
+            7,
+            12,
+            14
+          ],
+          [
+            9,
+            7,
+            12,
+            14
+          ]
+        ],
+        "minus_banks": [
+          132,
+          132
+        ],
+        "minus_probabilities": [
+          0.2485886522894,
+          0.2485886522894
+        ]
+      },
+      {
+        "sweep": 802,
+        "clock_counts": [
+          [
+            9,
+            7,
+            12,
+            14
+          ],
+          [
+            9,
+            7,
+            12,
+            14
+          ]
+        ],
+        "minus_banks": [
+          204,
+          204
+        ],
+        "minus_probabilities": [
+          0.4816193319166,
+          0.4816193319166
+        ]
+      },
+      {
+        "sweep": 803,
+        "clock_counts": [
+          [
+            11,
+            9,
+            13,
+            18
+          ],
+          [
+            11,
+            9,
+            13,
+            18
+          ]
+        ],
+        "minus_banks": [
+          46,
+          46
+        ],
+        "minus_probabilities": [
+          0.4811130373964,
+          0.4811130373964
+        ]
+      },
+      {
+        "sweep": 804,
+        "clock_counts": [
+          [
+            11,
+            9,
+            13,
+            18
+          ],
+          [
+            11,
+            9,
+            13,
+            18
+          ]
+        ],
+        "minus_banks": [
+          170,
+          170
+        ],
+        "minus_probabilities": [
+          0.4068831916442,
+          0.4068831916442
+        ]
+      },
+      {
+        "sweep": 805,
+        "clock_counts": [
+          [
+            12,
+            10,
+            13,
+            21
+          ],
+          [
+            12,
+            10,
+            13,
+            21
+          ]
+        ],
+        "minus_banks": [
+          233,
+          233
+        ],
+        "minus_probabilities": [
+          0.3732863359117,
+          0.3732863359117
+        ]
+      },
+      {
+        "sweep": 806,
+        "clock_counts": [
+          [
+            12,
+            10,
+            13,
+            21
+          ],
+          [
+            12,
+            10,
+            13,
+            21
+          ]
+        ],
+        "minus_banks": [
+          116,
+          116
+        ],
+        "minus_probabilities": [
+          0.4430844162569,
+          0.4430844162569
+        ]
+      },
+      {
+        "sweep": 807,
+        "clock_counts": [
+          [
+            13,
+            12,
+            17,
+            23
+          ],
+          [
+            13,
+            12,
+            17,
+            23
+          ]
+        ],
+        "minus_banks": [
+          176,
+          176
+        ],
+        "minus_probabilities": [
+          0.3986187064484,
+          0.3986187064484
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 823,
+        "clock_counts": [
+          [
+            3,
+            0,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            2
+          ]
+        ],
+        "minus_banks": [
+          210,
+          210
+        ],
+        "minus_probabilities": [
+          0.300769435216,
+          0.300769435216
+        ]
+      },
+      {
+        "sweep": 824,
+        "clock_counts": [
+          [
+            3,
+            0,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            2
+          ]
+        ],
+        "minus_banks": [
+          232,
+          232
+        ],
+        "minus_probabilities": [
+          0.4812185499128,
+          0.4757854239376
+        ]
+      },
+      {
+        "sweep": 825,
+        "clock_counts": [
+          [
+            5,
+            1,
+            3,
+            6
+          ],
+          [
+            5,
+            1,
+            3,
+            6
+          ]
+        ],
+        "minus_banks": [
+          160,
+          160
+        ],
+        "minus_probabilities": [
+          0.4983116811473,
+          0.496960715231
+        ]
+      },
+      {
+        "sweep": 826,
+        "clock_counts": [
+          [
+            5,
+            1,
+            3,
+            6
+          ],
+          [
+            5,
+            1,
+            3,
+            6
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.499996496326,
+          0.499292284148
+        ]
+      },
+      {
+        "sweep": 827,
+        "clock_counts": [
+          [
+            6,
+            3,
+            5,
+            8
+          ],
+          [
+            6,
+            3,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.4994124736349,
+          0.4942947649986
+        ]
+      },
+      {
+        "sweep": 828,
+        "clock_counts": [
+          [
+            6,
+            3,
+            5,
+            8
+          ],
+          [
+            6,
+            3,
+            5,
+            8
+          ]
+        ],
+        "minus_banks": [
+          33,
+          33
+        ],
+        "minus_probabilities": [
+          0.4996808671582,
+          0.4718054182806
+        ]
+      },
+      {
+        "sweep": 829,
+        "clock_counts": [
+          [
+            9,
+            4,
+            7,
+            11
+          ],
+          [
+            8,
+            5,
+            6,
+            12
+          ]
+        ],
+        "minus_banks": [
+          30,
+          30
+        ],
+        "minus_probabilities": [
+          0.4534831376411,
+          0.496428867466
+        ]
+      },
+      {
+        "sweep": 830,
+        "clock_counts": [
+          [
+            9,
+            4,
+            7,
+            11
+          ],
+          [
+            8,
+            5,
+            6,
+            12
+          ]
+        ],
+        "minus_banks": [
+          196,
+          196
+        ],
+        "minus_probabilities": [
+          0.4508032689711,
+          0.4927632674641
+        ]
+      },
+      {
+        "sweep": 831,
+        "clock_counts": [
+          [
+            12,
+            6,
+            8,
+            13
+          ],
+          [
+            9,
+            9,
+            7,
+            14
+          ]
+        ],
+        "minus_banks": [
+          225,
+          225
+        ],
+        "minus_probabilities": [
+          0.4637659822844,
+          0.4637255834521
+        ]
+      },
+      {
+        "sweep": 832,
+        "clock_counts": [
+          [
+            12,
+            6,
+            8,
+            13
+          ],
+          [
+            9,
+            9,
+            7,
+            14
+          ]
+        ],
+        "minus_banks": [
+          0,
+          48
+        ],
+        "minus_probabilities": [
+          0.0498500548164,
+          0.1562146132271
+        ]
+      },
+      {
+        "sweep": 833,
+        "clock_counts": [
+          [
+            16,
+            7,
+            10,
+            15
+          ],
+          [
+            13,
+            9,
+            8,
+            17
+          ]
+        ],
+        "minus_banks": [
+          1,
+          1
+        ],
+        "minus_probabilities": [
+          0.0168680943264,
+          0.0487080672458
+        ]
+      },
+      {
+        "sweep": 834,
+        "clock_counts": [
+          [
+            16,
+            7,
+            10,
+            15
+          ],
+          [
+            13,
+            9,
+            8,
+            17
+          ]
+        ],
+        "minus_banks": [
+          16,
+          0
+        ],
+        "minus_probabilities": [
+          0.1918759189571,
+          0.0448753799866
+        ]
+      },
+      {
+        "sweep": 835,
+        "clock_counts": [
+          [
+            19,
+            9,
+            11,
+            16
+          ],
+          [
+            15,
+            12,
+            8,
+            19
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0724032742628,
+          0.0486347261566
+        ]
+      },
+      {
+        "sweep": 836,
+        "clock_counts": [
+          [
+            19,
+            9,
+            11,
+            16
+          ],
+          [
+            15,
+            12,
+            8,
+            19
+          ]
+        ],
+        "minus_banks": [
+          160,
+          160
+        ],
+        "minus_probabilities": [
+          0.4629622319129,
+          0.4481468317174
+        ]
+      },
+      {
+        "sweep": 837,
+        "clock_counts": [
+          [
+            21,
+            9,
+            13,
+            18
+          ],
+          [
+            16,
+            14,
+            8,
+            23
+          ]
+        ],
+        "minus_banks": [
+          105,
+          105
+        ],
+        "minus_probabilities": [
+          0.4443363453575,
+          0.4950664411329
+        ]
+      },
+      {
+        "sweep": 838,
+        "clock_counts": [
+          [
+            21,
+            9,
+            13,
+            18
+          ],
+          [
+            16,
+            14,
+            8,
+            23
+          ]
+        ],
+        "minus_banks": [
+          66,
+          2
+        ],
+        "minus_probabilities": [
+          0.3630457930303,
+          0.1714598432941
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 854,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          105,
+          105
+        ],
+        "minus_probabilities": [
+          0.485374880379,
+          0.485374880379
+        ]
+      },
+      {
+        "sweep": 855,
+        "clock_counts": [
+          [
+            1,
+            2,
+            0,
+            6
+          ],
+          [
+            1,
+            2,
+            0,
+            6
+          ]
+        ],
+        "minus_banks": [
+          136,
+          136
+        ],
+        "minus_probabilities": [
+          0.4668323422697,
+          0.4668323422697
+        ]
+      },
+      {
+        "sweep": 856,
+        "clock_counts": [
+          [
+            1,
+            2,
+            0,
+            6
+          ],
+          [
+            1,
+            2,
+            0,
+            6
+          ]
+        ],
+        "minus_banks": [
+          219,
+          219
+        ],
+        "minus_probabilities": [
+          0.4962727793146,
+          0.4962727793146
+        ]
+      },
+      {
+        "sweep": 857,
+        "clock_counts": [
+          [
+            2,
+            3,
+            1,
+            11
+          ],
+          [
+            2,
+            3,
+            1,
+            11
+          ]
+        ],
+        "minus_banks": [
+          240,
+          240
+        ],
+        "minus_probabilities": [
+          0.4419921907204,
+          0.4419921907204
+        ]
+      },
+      {
+        "sweep": 858,
+        "clock_counts": [
+          [
+            2,
+            3,
+            1,
+            11
+          ],
+          [
+            2,
+            3,
+            1,
+            11
+          ]
+        ],
+        "minus_banks": [
+          108,
+          108
+        ],
+        "minus_probabilities": [
+          0.4941319570379,
+          0.4941319570379
+        ]
+      },
+      {
+        "sweep": 859,
+        "clock_counts": [
+          [
+            5,
+            3,
+            4,
+            14
+          ],
+          [
+            5,
+            3,
+            4,
+            14
+          ]
+        ],
+        "minus_banks": [
+          64,
+          64
+        ],
+        "minus_probabilities": [
+          0.3943831137821,
+          0.3943831137821
+        ]
+      },
+      {
+        "sweep": 860,
+        "clock_counts": [
+          [
+            5,
+            3,
+            4,
+            14
+          ],
+          [
+            5,
+            3,
+            4,
+            14
+          ]
+        ],
+        "minus_banks": [
+          120,
+          120
+        ],
+        "minus_probabilities": [
+          0.304135563228,
+          0.304135563228
+        ]
+      },
+      {
+        "sweep": 861,
+        "clock_counts": [
+          [
+            8,
+            4,
+            6,
+            18
+          ],
+          [
+            8,
+            4,
+            6,
+            18
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.176936697412,
+          0.176936697412
+        ]
+      },
+      {
+        "sweep": 862,
+        "clock_counts": [
+          [
+            8,
+            4,
+            6,
+            18
+          ],
+          [
+            8,
+            4,
+            6,
+            18
+          ]
+        ],
+        "minus_banks": [
+          99,
+          99
+        ],
+        "minus_probabilities": [
+          0.3908535204119,
+          0.3908535204119
+        ]
+      },
+      {
+        "sweep": 863,
+        "clock_counts": [
+          [
+            11,
+            7,
+            7,
+            21
+          ],
+          [
+            11,
+            7,
+            7,
+            21
+          ]
+        ],
+        "minus_banks": [
+          1,
+          1
+        ],
+        "minus_probabilities": [
+          0.3533720927094,
+          0.3533720927094
+        ]
+      },
+      {
+        "sweep": 864,
+        "clock_counts": [
+          [
+            11,
+            7,
+            7,
+            21
+          ],
+          [
+            11,
+            7,
+            7,
+            21
+          ]
+        ],
+        "minus_banks": [
+          132,
+          132
+        ],
+        "minus_probabilities": [
+          0.3782380231126,
+          0.3782380231126
+        ]
+      },
+      {
+        "sweep": 865,
+        "clock_counts": [
+          [
+            13,
+            7,
+            10,
+            26
+          ],
+          [
+            13,
+            7,
+            10,
+            26
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.1821172893499,
+          0.1821172893499
+        ]
+      },
+      {
+        "sweep": 866,
+        "clock_counts": [
+          [
+            13,
+            7,
+            10,
+            26
+          ],
+          [
+            13,
+            7,
+            10,
+            26
+          ]
+        ],
+        "minus_banks": [
+          150,
+          150
+        ],
+        "minus_probabilities": [
+          0.4535539773218,
+          0.4535539773218
+        ]
+      },
+      {
+        "sweep": 867,
+        "clock_counts": [
+          [
+            14,
+            10,
+            11,
+            31
+          ],
+          [
+            14,
+            10,
+            11,
+            31
+          ]
+        ],
+        "minus_banks": [
+          191,
+          191
+        ],
+        "minus_probabilities": [
+          0.4084029753248,
+          0.4084029753248
+        ]
+      },
+      {
+        "sweep": 868,
+        "clock_counts": [
+          [
+            14,
+            10,
+            11,
+            31
+          ],
+          [
+            14,
+            10,
+            11,
+            31
+          ]
+        ],
+        "minus_banks": [
+          234,
+          234
+        ],
+        "minus_probabilities": [
+          0.4653655420353,
+          0.4653655420353
+        ]
+      },
+      {
+        "sweep": 869,
+        "clock_counts": [
+          [
+            16,
+            11,
+            13,
+            35
+          ],
+          [
+            16,
+            11,
+            13,
+            35
+          ]
+        ],
+        "minus_banks": [
+          106,
+          106
+        ],
+        "minus_probabilities": [
+          0.4913813662444,
+          0.4913813662444
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 885,
+        "clock_counts": [
+          [
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "minus_banks": [
+          128,
+          128
+        ],
+        "minus_probabilities": [
+          0.0345406059132,
+          0.0345406059132
+        ]
+      },
+      {
+        "sweep": 886,
+        "clock_counts": [
+          [
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "minus_banks": [
+          26,
+          26
+        ],
+        "minus_probabilities": [
+          0.4148737256479,
+          0.4148737256479
+        ]
+      },
+      {
+        "sweep": 887,
+        "clock_counts": [
+          [
+            2,
+            3,
+            5,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            5
+          ]
+        ],
+        "minus_banks": [
+          30,
+          30
+        ],
+        "minus_probabilities": [
+          0.4728888882485,
+          0.4728888882485
+        ]
+      },
+      {
+        "sweep": 888,
+        "clock_counts": [
+          [
+            2,
+            3,
+            5,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            5
+          ]
+        ],
+        "minus_banks": [
+          122,
+          122
+        ],
+        "minus_probabilities": [
+          0.4468532834488,
+          0.4468532834488
+        ]
+      },
+      {
+        "sweep": 889,
+        "clock_counts": [
+          [
+            3,
+            7,
+            7,
+            8
+          ],
+          [
+            3,
+            7,
+            7,
+            8
+          ]
+        ],
+        "minus_banks": [
+          66,
+          66
+        ],
+        "minus_probabilities": [
+          0.3569100020821,
+          0.3569100020821
+        ]
+      },
+      {
+        "sweep": 890,
+        "clock_counts": [
+          [
+            3,
+            7,
+            7,
+            8
+          ],
+          [
+            3,
+            7,
+            7,
+            8
+          ]
+        ],
+        "minus_banks": [
+          184,
+          184
+        ],
+        "minus_probabilities": [
+          0.3827248071997,
+          0.3827248071997
+        ]
+      },
+      {
+        "sweep": 891,
+        "clock_counts": [
+          [
+            3,
+            8,
+            9,
+            14
+          ],
+          [
+            3,
+            8,
+            9,
+            14
+          ]
+        ],
+        "minus_banks": [
+          208,
+          208
+        ],
+        "minus_probabilities": [
+          0.4604545414822,
+          0.4604545414822
+        ]
+      },
+      {
+        "sweep": 892,
+        "clock_counts": [
+          [
+            3,
+            8,
+            9,
+            14
+          ],
+          [
+            3,
+            8,
+            9,
+            14
+          ]
+        ],
+        "minus_banks": [
+          41,
+          41
+        ],
+        "minus_probabilities": [
+          0.4998559136998,
+          0.4998559136998
+        ]
+      },
+      {
+        "sweep": 893,
+        "clock_counts": [
+          [
+            7,
+            11,
+            9,
+            16
+          ],
+          [
+            7,
+            11,
+            9,
+            16
+          ]
+        ],
+        "minus_banks": [
+          76,
+          76
+        ],
+        "minus_probabilities": [
+          0.4580384530869,
+          0.4460326608383
+        ]
+      },
+      {
+        "sweep": 894,
+        "clock_counts": [
+          [
+            7,
+            11,
+            9,
+            16
+          ],
+          [
+            7,
+            11,
+            9,
+            16
+          ]
+        ],
+        "minus_banks": [
+          182,
+          182
+        ],
+        "minus_probabilities": [
+          0.1678414081915,
+          0.277129786225
+        ]
+      },
+      {
+        "sweep": 895,
+        "clock_counts": [
+          [
+            9,
+            12,
+            9,
+            20
+          ],
+          [
+            9,
+            12,
+            9,
+            20
+          ]
+        ],
+        "minus_banks": [
+          0,
+          16
+        ],
+        "minus_probabilities": [
+          0.0207859537392,
+          0.1070977088527
+        ]
+      },
+      {
+        "sweep": 896,
+        "clock_counts": [
+          [
+            9,
+            12,
+            9,
+            20
+          ],
+          [
+            9,
+            12,
+            9,
+            20
+          ]
+        ],
+        "minus_banks": [
+          1,
+          0
+        ],
+        "minus_probabilities": [
+          0.1909093083174,
+          0.0365498481166
+        ]
+      },
+      {
+        "sweep": 897,
+        "clock_counts": [
+          [
+            11,
+            13,
+            12,
+            22
+          ],
+          [
+            11,
+            13,
+            12,
+            21
+          ]
+        ],
+        "minus_banks": [
+          34,
+          0
+        ],
+        "minus_probabilities": [
+          0.1604602591214,
+          0.0005507414355
+        ]
+      },
+      {
+        "sweep": 898,
+        "clock_counts": [
+          [
+            11,
+            13,
+            12,
+            22
+          ],
+          [
+            11,
+            13,
+            12,
+            21
+          ]
+        ],
+        "minus_banks": [
+          202,
+          202
+        ],
+        "minus_probabilities": [
+          0.3056089001646,
+          0.2202209985227
+        ]
+      },
+      {
+        "sweep": 899,
+        "clock_counts": [
+          [
+            12,
+            14,
+            13,
+            28
+          ],
+          [
+            12,
+            14,
+            16,
+            24
+          ]
+        ],
+        "minus_banks": [
+          8,
+          8
+        ],
+        "minus_probabilities": [
+          0.2884344454672,
+          0.2431115993135
+        ]
+      },
+      {
+        "sweep": 900,
+        "clock_counts": [
+          [
+            12,
+            14,
+            13,
+            28
+          ],
+          [
+            12,
+            14,
+            16,
+            24
+          ]
+        ],
+        "minus_banks": [
+          48,
+          32
+        ],
+        "minus_probabilities": [
+          0.2754898190485,
+          0.1106095526771
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 916,
+        "clock_counts": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0488696334854,
+          0.0132998528355
+        ]
+      },
+      {
+        "sweep": 917,
+        "clock_counts": [
+          [
+            1,
+            4,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            2,
+            3
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0648870567677,
+          0.0319532127959
+        ]
+      },
+      {
+        "sweep": 918,
+        "clock_counts": [
+          [
+            1,
+            4,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            2,
+            3
+          ]
+        ],
+        "minus_banks": [
+          145,
+          145
+        ],
+        "minus_probabilities": [
+          0.3813940993534,
+          0.3376788014917
+        ]
+      },
+      {
+        "sweep": 919,
+        "clock_counts": [
+          [
+            4,
+            7,
+            1,
+            6
+          ],
+          [
+            4,
+            6,
+            2,
+            6
+          ]
+        ],
+        "minus_banks": [
+          52,
+          36
+        ],
+        "minus_probabilities": [
+          0.4437193827377,
+          0.4312101598718
+        ]
+      },
+      {
+        "sweep": 920,
+        "clock_counts": [
+          [
+            4,
+            7,
+            1,
+            6
+          ],
+          [
+            4,
+            6,
+            2,
+            6
+          ]
+        ],
+        "minus_banks": [
+          13,
+          13
+        ],
+        "minus_probabilities": [
+          0.312972698489,
+          0.2545884836755
+        ]
+      },
+      {
+        "sweep": 921,
+        "clock_counts": [
+          [
+            6,
+            9,
+            1,
+            10
+          ],
+          [
+            6,
+            8,
+            2,
+            10
+          ]
+        ],
+        "minus_banks": [
+          133,
+          133
+        ],
+        "minus_probabilities": [
+          0.3671912048502,
+          0.2746575225727
+        ]
+      },
+      {
+        "sweep": 922,
+        "clock_counts": [
+          [
+            6,
+            9,
+            1,
+            10
+          ],
+          [
+            6,
+            8,
+            2,
+            10
+          ]
+        ],
+        "minus_banks": [
+          219,
+          219
+        ],
+        "minus_probabilities": [
+          0.4934505706321,
+          0.4037987682077
+        ]
+      },
+      {
+        "sweep": 923,
+        "clock_counts": [
+          [
+            10,
+            9,
+            3,
+            13
+          ],
+          [
+            8,
+            9,
+            3,
+            12
+          ]
+        ],
+        "minus_banks": [
+          231,
+          231
+        ],
+        "minus_probabilities": [
+          0.4447171325753,
+          0.4810097110215
+        ]
+      },
+      {
+        "sweep": 924,
+        "clock_counts": [
+          [
+            10,
+            9,
+            3,
+            13
+          ],
+          [
+            8,
+            9,
+            3,
+            12
+          ]
+        ],
+        "minus_banks": [
+          64,
+          82
+        ],
+        "minus_probabilities": [
+          0.141697694677,
+          0.2249278475309
+        ]
+      },
+      {
+        "sweep": 925,
+        "clock_counts": [
+          [
+            12,
+            11,
+            3,
+            18
+          ],
+          [
+            9,
+            11,
+            4,
+            17
+          ]
+        ],
+        "minus_banks": [
+          10,
+          8
+        ],
+        "minus_probabilities": [
+          0.1268929756669,
+          0.1248433962774
+        ]
+      },
+      {
+        "sweep": 926,
+        "clock_counts": [
+          [
+            12,
+            11,
+            3,
+            18
+          ],
+          [
+            9,
+            11,
+            4,
+            17
+          ]
+        ],
+        "minus_banks": [
+          10,
+          11
+        ],
+        "minus_probabilities": [
+          0.4321644674014,
+          0.4997662207528
+        ]
+      },
+      {
+        "sweep": 927,
+        "clock_counts": [
+          [
+            12,
+            14,
+            4,
+            22
+          ],
+          [
+            13,
+            14,
+            6,
+            18
+          ]
+        ],
+        "minus_banks": [
+          58,
+          58
+        ],
+        "minus_probabilities": [
+          0.4315113816252,
+          0.4998800063712
+        ]
+      },
+      {
+        "sweep": 928,
+        "clock_counts": [
+          [
+            12,
+            14,
+            4,
+            22
+          ],
+          [
+            13,
+            14,
+            6,
+            18
+          ]
+        ],
+        "minus_banks": [
+          64,
+          0
+        ],
+        "minus_probabilities": [
+          0.225797896253,
+          0.0306645248057
+        ]
+      },
+      {
+        "sweep": 929,
+        "clock_counts": [
+          [
+            14,
+            14,
+            4,
+            28
+          ],
+          [
+            14,
+            16,
+            8,
+            23
+          ]
+        ],
+        "minus_banks": [
+          3,
+          0
+        ],
+        "minus_probabilities": [
+          0.1777162421971,
+          0.0029088056561
+        ]
+      },
+      {
+        "sweep": 930,
+        "clock_counts": [
+          [
+            14,
+            14,
+            4,
+            28
+          ],
+          [
+            14,
+            16,
+            8,
+            23
+          ]
+        ],
+        "minus_banks": [
+          38,
+          39
+        ],
+        "minus_probabilities": [
+          0.4104954730544,
+          0.4970279401308
+        ]
+      },
+      {
+        "sweep": 931,
+        "clock_counts": [
+          [
+            15,
+            16,
+            5,
+            32
+          ],
+          [
+            17,
+            22,
+            9,
+            23
+          ]
+        ],
+        "minus_banks": [
+          3,
+          3
+        ],
+        "minus_probabilities": [
+          0.4635030302636,
+          0.4861499645578
+        ]
+      }
+    ],
+    [
+      {
+        "sweep": 947,
+        "clock_counts": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ]
+        ],
+        "minus_banks": [
+          220,
+          220
+        ],
+        "minus_probabilities": [
+          0.4806909153498,
+          0.4806909153498
+        ]
+      },
+      {
+        "sweep": 948,
+        "clock_counts": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ]
+        ],
+        "minus_banks": [
+          146,
+          146
+        ],
+        "minus_probabilities": [
+          0.3804198827011,
+          0.3804198827011
+        ]
+      },
+      {
+        "sweep": 949,
+        "clock_counts": [
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ]
+        ],
+        "minus_banks": [
+          119,
+          119
+        ],
+        "minus_probabilities": [
+          0.4875372332531,
+          0.4875372332531
+        ]
+      },
+      {
+        "sweep": 950,
+        "clock_counts": [
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ]
+        ],
+        "minus_banks": [
+          2,
+          2
+        ],
+        "minus_probabilities": [
+          0.3256271494691,
+          0.3256271494691
+        ]
+      },
+      {
+        "sweep": 951,
+        "clock_counts": [
+          [
+            1,
+            5,
+            5,
+            12
+          ],
+          [
+            1,
+            5,
+            5,
+            12
+          ]
+        ],
+        "minus_banks": [
+          134,
+          134
+        ],
+        "minus_probabilities": [
+          0.3681312950675,
+          0.3681312950675
+        ]
+      },
+      {
+        "sweep": 952,
+        "clock_counts": [
+          [
+            1,
+            5,
+            5,
+            12
+          ],
+          [
+            1,
+            5,
+            5,
+            12
+          ]
+        ],
+        "minus_banks": [
+          13,
+          13
+        ],
+        "minus_probabilities": [
+          0.413151426868,
+          0.3754096915841
+        ]
+      },
+      {
+        "sweep": 953,
+        "clock_counts": [
+          [
+            1,
+            6,
+            9,
+            16
+          ],
+          [
+            1,
+            6,
+            9,
+            16
+          ]
+        ],
+        "minus_banks": [
+          104,
+          104
+        ],
+        "minus_probabilities": [
+          0.3397049911473,
+          0.2999670791344
+        ]
+      },
+      {
+        "sweep": 954,
+        "clock_counts": [
+          [
+            1,
+            6,
+            9,
+            16
+          ],
+          [
+            1,
+            6,
+            9,
+            16
+          ]
+        ],
+        "minus_banks": [
+          128,
+          128
+        ],
+        "minus_probabilities": [
+          0.0782651503912,
+          0.1197246298697
+        ]
+      },
+      {
+        "sweep": 955,
+        "clock_counts": [
+          [
+            4,
+            9,
+            9,
+            19
+          ],
+          [
+            2,
+            10,
+            10,
+            18
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0089391507307,
+          0.0319441183517
+        ]
+      },
+      {
+        "sweep": 956,
+        "clock_counts": [
+          [
+            4,
+            9,
+            9,
+            19
+          ],
+          [
+            2,
+            10,
+            10,
+            18
+          ]
+        ],
+        "minus_banks": [
+          167,
+          167
+        ],
+        "minus_probabilities": [
+          0.4395962275813,
+          0.4965910058987
+        ]
+      },
+      {
+        "sweep": 957,
+        "clock_counts": [
+          [
+            6,
+            11,
+            11,
+            23
+          ],
+          [
+            2,
+            15,
+            11,
+            22
+          ]
+        ],
+        "minus_banks": [
+          196,
+          204
+        ],
+        "minus_probabilities": [
+          0.4508375837795,
+          0.4977013064862
+        ]
+      },
+      {
+        "sweep": 958,
+        "clock_counts": [
+          [
+            6,
+            11,
+            11,
+            23
+          ],
+          [
+            2,
+            15,
+            11,
+            22
+          ]
+        ],
+        "minus_banks": [
+          0,
+          0
+        ],
+        "minus_probabilities": [
+          0.0312085891905,
+          0.1152447694439
+        ]
+      },
+      {
+        "sweep": 959,
+        "clock_counts": [
+          [
+            8,
+            14,
+            11,
+            28
+          ],
+          [
+            4,
+            16,
+            14,
+            25
+          ]
+        ],
+        "minus_banks": [
+          8,
+          121
+        ],
+        "minus_probabilities": [
+          0.1402140658851,
+          0.4588522667788
+        ]
+      },
+      {
+        "sweep": 960,
+        "clock_counts": [
+          [
+            8,
+            14,
+            11,
+            28
+          ],
+          [
+            4,
+            16,
+            14,
+            25
+          ]
+        ],
+        "minus_banks": [
+          129,
+          1
+        ],
+        "minus_probabilities": [
+          0.4998949278247,
+          0.2166281734882
+        ]
+      },
+      {
+        "sweep": 961,
+        "clock_counts": [
+          [
+            9,
+            14,
+            14,
+            33
+          ],
+          [
+            6,
+            17,
+            15,
+            31
+          ]
+        ],
+        "minus_banks": [
+          59,
+          2
+        ],
+        "minus_probabilities": [
+          0.4720939609875,
+          0.1706874630487
+        ]
+      },
+      {
+        "sweep": 962,
+        "clock_counts": [
+          [
+            9,
+            14,
+            14,
+            33
+          ],
+          [
+            6,
+            17,
+            15,
+            31
+          ]
+        ],
+        "minus_banks": [
+          75,
+          75
+        ],
+        "minus_probabilities": [
+          0.4432810102234,
+          0.4432924671563
+        ]
+      }
+    ]
+  ]
+}

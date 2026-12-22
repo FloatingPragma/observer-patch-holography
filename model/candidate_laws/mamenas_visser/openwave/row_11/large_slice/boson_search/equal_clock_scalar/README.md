@@ -1,0 +1,25 @@
+# Scalar response on a second gateway at equal receiver-clock elapsed time
+
+At the marked gateway from row **7,961,447 port 10** to **7,961,450 port 8**, a one-turn source intervention changes the receiving observer’s rotational scalar at equal elapsed clock readings. The recorded clock counts agree at **77 of 128** held appointments. Independent simulated sign banks resolve a change on **20 of the 77** matched appointments, covering **six of eight** held source sweeps. Blocking the receiving gateway turn removes the response. A damped oscillation selected in training loses accuracy on all three held readouts. [Design](design.json) · [Receipt and counts](receipt.json)
+
+## Observer records and clock comparison
+
+This is the marked active pair in the pinned optical neighbourhood of the level-202 10M run. It is geographically separate from the first tested scalar gateway. Both participants’ other gateway turns are the identity at every possible comparison count. The replay verifies the pair’s archived words, **4,880 distinct sign bits** and **480 terminal bits** on ten archive dates. The two perturbation arms restart at each booked source sweep from the ordinary replay immediately before the intervention. They follow the original repair order and use the same registered comparison draws. The intervention leaves out the source-port turn at the marked internal booking (6,10) for that one sweep. The receiving observer reads the ordinary eight-shot sign bank at its separate internal seam (3,8) through the next 16 sweeps. In the blocked control both arms suppress the receiving port’s side of the shared active turn. Their receiver sign probabilities and bits coincide at every tested appointment. [Original range captures](../photon_routes_records.json) · [Registered pair topology](../photon_routes_census.json)
+
+Each arm counts elapsed visits at the receiver’s internal port 1 from its own source-sweep end through the last booking before the scalar read. A comparison with clipped negative count \(k\) advances the clock by \(\sqrt{k(k+8)/48}\) reference visits. Matching the four counts of nonzero increments across arms establishes exact elapsed-clock equality for the selected appointments. The test also requires the same booking. There were 51 unmatched held appointments, with a largest elapsed difference of 1.91664 visits. The equal-clock condition uses a model clock based on the observer’s repair comparisons. No conversion to seconds is used.
+
+## Finite scalar implication
+
+The two marked receiving ports carry independently delivered, real normalized triplets in each ordinary replay. For that preparation, `native_trace_from_swap` gives the rotation-invariant trace-scalar probability \(P_0=(1-2p_-)/3\) from the minus-sign rate of the shared comparison. A change observed in \(p_-\) therefore establishes a trace-scalar change on that same preparation, with the sign reversed and the magnitude scaled by \(2/3\). The measured receiver contrast and the blocked control establish a donor-dependent scalar readout through this gateway. An electroweak vacuum, radial matter coupling and a physical mass pole remain open. [Machine-checked scalar identity](../NativeScalar.lean) · [Finite electroweak composition](../../../../../../../../Lean/Screen/ElectroweakBreakingComposition.lean)
+
+The paired eight-shot replay banks differ at three equal-clock appointments across two held starts. To resolve the smaller effects, two simulated stations independently draw 262,144 fresh comparison shots per arm at every matching appointment. These figures are fresh readouts of the replayed preparations. The union of the binomial Hoeffding bounds over both labs, both arms and all 77 appointments gives a simultaneous 99% half-width of **0.0061152** for each inferred scalar difference. Both stations resolve the same sign on 20 appointments. The largest exact scalar probability change among the matched held appointments is **0.10290631**. The simultaneous bound quantifies counting uncertainty conditional on the replayed preparations. The successive source windows belong to one archived run.
+
+## Held line test
+
+The first eight intervention windows compare twelve damped sine-and-cosine models using only their odd sign shots at matching visits. The last eight test the best training model with its amplitudes, period and decay frozen. The three held mean squared-error gains over a zero-response baseline are **−0.00005266** (odd shots), **−0.00003673** (even shots) and **−0.00005058** (exact conditional means) for the selected period of 48 visits and decay of 32 visits. On the same eligible dates the planted control recovers its 12-visit period and 32-visit decay and improves all three held errors. The search leaves the observed response without a reproducible line on this scalar instrument. [Earlier scalar gateway](../vertex_or_transient/README.md)
+
+To verify the saved receipt, run from the research repository root.
+
+```sh
+.venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_11.large_slice.boson_search.equal_clock_scalar
+```

@@ -1,0 +1,63 @@
+{
+  "title": "Two-contact spectroscopy and passive-energy test of four Mamenas–Visser returns",
+  "law": "Mamenas–Visser, registered N4, zero port-charge matrix",
+  "row_assessment": {
+    "OW-02": "Partial; same-source creation energy or independent free mass shell and anchor cross-check still open",
+    "OW-03": "Partial; same-source timing matched in two signed comparisons; independent absolute rest energy still open"
+  },
+  "preparation": {
+    "level": 13,
+    "cell": 0,
+    "ports": [
+      1,
+      2,
+      4,
+      10
+    ],
+    "full_source_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+    "formation": "two archived sweeps; all post-formation donor polarizations enter unfiltered",
+    "posted_contrast": 0.022081729585890518,
+    "bookings_per_word": 84,
+    "words_per_radar_round_trip": 64
+  },
+  "standard": {
+    "source": "previously recoil-weighed positive circular components on supplied guides",
+    "calibration_file_digest": "ddbd95e33eaefe4ca9f5759cccd5e0a4b15bd88ee449d9a1b0826b24b298b134",
+    "receiver": "third-party calibrated three-rung optical store and phase plate in the source word frame",
+    "energy_unit": "hbar per radar round trip; these packets use no keV anchor"
+  },
+  "registration": "Exploratory local designs. Prior clock and optical data were known. Fresh independent simulator streams.",
+  "acquisitions": [
+    {
+      "source": "__main__.py",
+      "design": "DESIGN.md",
+      "seeds": [
+        862301,
+        862303
+      ],
+      "ledger": "counts.json.gz",
+      "uncompressed_sha256": "9534a33d83407549cd1a35b089a22bf3e25b9bdb349e81b9fa6f538163aeb07f",
+      "simulated_original_starts": 3288334336,
+      "decoder": "headline.py",
+      "summary": "results.json"
+    },
+    {
+      "source": "bare.py",
+      "design": "BARE_DESIGN.md",
+      "seeds": [
+        862307,
+        862311
+      ],
+      "ledger": "bare-counts.json.gz",
+      "uncompressed_sha256": "dd2afd2f0c170d4a257db782c0a34deb777b5f7b1535e01259801b099ff79fba",
+      "simulated_original_starts": 3254779904,
+      "decoder": "bare_headline.py",
+      "summary": "bare-results.json"
+    }
+  ],
+  "coverage": "0.99 per fresh acquisition conditional on the instruments; joint at least 0.97 including the previous 0.99 optical calibration",
+  "conditional_theorem": "Exact sign correlation and deposited-rung formulas on the compensated same-pair comparison; branch and energy-offset identities in ExchangeSpectroscopy.lean",
+  "read_only_verification": "verify.py",
+  "source_manifest": "SOURCE.sha256",
+  "file_manifest": "MANIFEST.sha256"
+}

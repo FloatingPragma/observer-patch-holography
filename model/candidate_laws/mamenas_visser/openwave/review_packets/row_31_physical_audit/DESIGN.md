@@ -1,0 +1,7 @@
+# OW-31 observable and evidence design
+
+The target is “hydrogen-like discrete levels from standing waves”. The named law, exact preparations, native services, public choices, observer outcomes, failure categories and falsifiers appear in the two original protocols included in the source. The previous results and physical comparators were known in advance. The follow-up is exploratory. The original protocol digests and retrospective additions are recorded with the local versions. [Study design](reading/row_design.md) · [Shared calibration design](reading/bank_design.md) · [Chronology](PREREG.json)
+
+The Green source, matching timetable, two waiting holes, input orientation masking and unmasking, admitted domain, terminal frame and completed-motion clocks are supplied. Independent pilot and uniform-control acquisitions feed the native seam service. A data stock conditioned on a fixed known pure orientation has zero self-minus rate. The pooled and renewed source variants implement different clock operations. The deep-level reference is fixed before the held ratios. The long Ramsey read was added after inspecting the calculated poles.
+
+Opposite layer orders yield a stationary two-rail interference fringe. The incoherent mixture loses it. A coherent pointer changes the spatial dispersion. Forcing the pooled source-off posting on every mobile address erases the held phase. Pooled and renewed sources, pure orientation-conditioned and mixed pilot stocks, and uniform controls bound the interpretation. [Replays](VALIDATION.json)

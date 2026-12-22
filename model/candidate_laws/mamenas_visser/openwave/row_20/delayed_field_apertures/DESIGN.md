@@ -1,0 +1,7 @@
+# Follow the adjacent-pair field through longer, independent pickup apertures
+
+Keep all sixteen held dates and both native forward histories per date. Preserve the first twenty live appointments and continue the same ordinary two-owner schedule with separate, reproducible future draws. Choose signed source-phase probes from the minimum reference comparator margin on each completed schedule. Run both probes live without supplying counts, and retain the source-removed receiver comparison on the whole recorded gateway word. Book the designated pickup readings at appointments 11, 20, 32, 48 and 64.
+
+Use the formed marked source and independently range the adjacent and held opposite pickups with fresh reciprocal key and retained-marker banks. On separate releases, place a cold load at only one of the designated apertures. Read signed source work, both signed face fluxes, pickup gain and residual field. Compare the local triangular action, six supplied adjacent pairs and supplied spanning face. Preserve the exact rational response through the entire schedule, including unresolved small arrivals. Independently evolve the field recurrence numerically and read each load's outgoing energy. Reverse the source and remove it while leaving the ordinary word fixed.
+
+Join private loss and gain records on the enrolled one-rung part of the formed source. Preserve all other rungs in the denominator. Use the same local reserve meters and the dated complete word in every arm. Keep the field clock and the independent key and marker contact clocks in their measured units.

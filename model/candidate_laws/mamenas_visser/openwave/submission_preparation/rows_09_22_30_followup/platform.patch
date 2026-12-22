@@ -1,0 +1,193 @@
+diff --git a/openwave/xperiments/m10_oph/research/findings/m10_6_8_observer_followup.md b/openwave/xperiments/m10_oph/research/findings/m10_6_8_observer_followup.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..c44866df54184b9a033c2038fe5bc04c9f714da7
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/findings/m10_6_8_observer_followup.md
+@@ -0,0 +1,23 @@
++# M10.6–M10.8 · Author’s historical observer comparisons
++
++These development measurements concern the proposed Mamenas–Visser candidate. The experiments and their targets were known before this note. Its companion program recomputes the finite probabilities for three earlier controls from native cell coordinates, signed comparisons and their declared analyzers. It runs with standard Python from a checkout of OpenWave. [Headless experiment](../scripts/m10_6_8_observer_followup.py)
++
++| Task | What the native records establish | Open measurement |
++| --- | --- | --- |
++| [M10.6 · Decay product](../tasks/m10_6_task_details.md) | On five- and eight-owner rings a donor-only census heralds a correlated daughter and collector. The two jointly read Fourier indices sum to the prepared winding modulo the ring size after correcting the recorded sign. Disclosing the address removes this correlation. A cold donor can pass the donor census, and the separate collector then reads its ground level. | Intrinsic inertia of the very same neutral emission, with independently measured total energy and physical momentum. |
++| [M10.7 · Static colour work](../tasks/m10_7_task_details.md) | Turning an inserted centre phase by ±120° gives the same sharp-occupancy sign and location probabilities. A coherently prepared address pair resolves the sign of the inserted phase with two phase plates. | Residual recoverable work on a relaxed native colour pair and its independently calibrated strength in GeV/fm. |
++| [M10.8 · Matter waves](../tasks/m10_8_task_details.md) | In an ordinary uniformly booked 12-port cell, a donor can trigger a change in a receiver’s Cartesian polarization. At the opposite port, three offers away, the probability is 0.000001428186 per original start. The same conditioned ordinary service gives identical remote preparations for opposite circular source helicities. | A free emitted excitation with a wavelength-dependent laboratory clock and independently calibrated dispersion. |
++
++For M10.6 the true hot-event probabilities per original start are 1/32 and 1/256. The corresponding cold donor-only event probabilities are 1/16 and 1/128, with zero excited-collector readings. With a resolved address, the conditional probabilities for the specified total winding fall to 1/5 and 1/8. The compact program enumerates all original SWAP signs and includes the measured rotation’s relative phase between the transferred donor and retained spectators. It reports the finite expectations with the native clock fixed at its theoretical reading.
++
++For M10.7 the sharp prepared pair gives four equal sign/location probabilities throughout the test. With the coherent calibration stock a Y plate reads approximately 0.0669873 or 0.9330127 for the opposite insertions in the stated phase convention. An incoherent address mixture reads 1/2 throughout. This tests sensitivity to an installed centre phase.
++
++For M10.8 the donor’s two emitting signs have combined probability 1/2. From that material, a negative comparison can rotate a real polarized stock at a neighbor. Every original start, including failed emissions, enters the quoted earliest-arrival probability. Disabling the material turn gives zero. Separate full-federation studies used a previously fixed formation schedule, with coherent single-port and two-port transitions. All 72 moving-versus-standing temporal comparisons on ordinary product delivery agreed in both quadratures. A deliberately translated source gave a resolved difference in 69. The other three weak-return controls stayed unresolved. The retained sharp-sign read at the returning gateway cut instead gave a relaxing signal in all 18 moving comparisons. These are measurements on particular native sources and receivers.
++
++From the repository root run:
++
++~~~sh
++python3 -I -B -W error openwave/xperiments/m10_oph/research/scripts/m10_6_8_observer_followup.py
++~~~
++
++The author’s work is historical. The three proposed tasks specify the open tests and the preregistration that would follow a suitable new construction. The standing M10 column records the maintainers’ evaluation of Interval Echo. [Published criteria and column](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#oph-m10)
+diff --git a/openwave/xperiments/m10_oph/research/scripts/m10_6_8_observer_followup.py b/openwave/xperiments/m10_oph/research/scripts/m10_6_8_observer_followup.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..e4808d34787ef835520ef3d843a661b297055f59
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/scripts/m10_6_8_observer_followup.py
+@@ -0,0 +1,128 @@
++"""Pure-Python historical M10.6–8 workbench: donor recoil, centre twist, first notice."""
++import cmath
++from collections import deque
++from itertools import product
++import json
++import math
++
++GOLD = (1 + math.sqrt(5)) / 2
++PORTS = ((0,1,GOLD),(1,GOLD,0),(-1,-GOLD,0),(0,-1,-GOLD),(1,-GOLD,0),(GOLD,0,1),
++         (-GOLD,0,-1),(-1,GOLD,0),(0,1,-GOLD),(GOLD,0,-1),(-GOLD,0,1),(0,-1,GOLD))
++SEAMS = [(a,b) for a in range(12) for b in range(a)
++         if abs(sum((x-y)**2 for x,y in zip(PORTS[a],PORTS[b]))-4) < 1e-12]
++
++
++def axis(a, b):
++    u,v = PORTS[a], PORTS[b]
++    cross = [u[(j+1)%3]*v[(j+2)%3]-u[(j+2)%3]*v[(j+1)%3] for j in range(3)]
++    return [math.sqrt(2)*(x+y)/4+z/4 for x,y,z in zip(u,v,cross)]
++
++
++def norm2(v):
++    return sum(abs(x)**2 for x in v)
++
++
++def pair_amplitude(donor, collector, sign, output, gap):
++    # Positive SWAP books zero. At negative sign, the common turn phases on a
++    # pair of seam eigenlevels add. This is <out|(W ⊗ W)(I+sign*S)/2|in>.
++    turn = 1 if sign==1 else cmath.exp(-1j*gap*(donor+collector))
++    return turn*(int(output==(donor,collector))+sign*int(output==(collector,donor)))/2
++
++
++def recoil(n, gap):
++    origin = [cmath.exp(2j*math.pi*j/n)/math.sqrt(n) for j in range(n)]
++    born_hot = born_cold = cold_excited = selected = dephased = 0.
++    for signs in product((1,-1),repeat=n):
++        hot = []
++        for j,s in enumerate(signs):
++            rest = math.prod(pair_amplitude(2,0,v,(2,0),gap)
++                             for k,v in enumerate(signs) if k!=j)
++            transfer = pair_amplitude(1,0,s,(0,1),gap)
++            amp = origin[j]*rest*transfer
++            born_hot += abs(amp)**2
++            cold = origin[j]*rest*pair_amplitude(0,0,s,(0,0),gap)
++            born_cold += abs(cold)**2
++            cold_excited += abs(origin[j]*rest*pair_amplitude(0,0,s,(0,1),gap))**2
++            # Registered donor phase convention from the independently calibrated gap.
++            hot.append(amp*(1 if s==1 else -cmath.exp(-1j*gap)))
++        # N joint Fourier returns share every modulo-N momentum sum.
++        for k in range(n):
++            kernel = [cmath.exp(-2j*math.pi*k*j/n)/n for j in range(n)]
++            p = n*abs(sum(a*b for a,b in zip(kernel,hot)))**2
++            if k==1:
++                selected += p
++                dephased += n*sum(abs(a*b)**2 for a,b in zip(kernel,hot))
++    assert abs(born_hot-2**-n)<1e-12 and abs(born_cold-2**(1-n))<1e-12 and cold_excited==0
++    assert abs(selected/born_hot-1)<1e-11 and abs(dephased/born_hot-1/n)<1e-11
++    return {"hot_donor_gate_per_start":round(born_hot,9),
++            "cold_donor_gate_per_start":round(born_cold,9),
++            "cold_excited_collector_per_start":round(cold_excited,9),
++            "sum_one_given_hot_gate":round(selected/born_hot,9),
++            "sum_one_after_address_read":round(dephased/born_hot,9)}
++
++
++def twisted(vector, sign, z):
++    # The basis is the two sharp occupancy locations (mark,blank), (blank,mark).
++    x,y = vector
++    return [(x+sign*z*y)/2,(y+sign*z.conjugate()*x)/2]
++
++
++def twist():
++    w = cmath.exp(2j*math.pi/3)
++    records = []
++    for k in (0,1,-1):
++        z = w**k
++        sharp = [[round(abs(a)**2,12) for a in twisted((1,0),sign,z)]
++                 for sign in (1,-1)]
++        cal = []
++        for b in (1,1j):
++            probe = [x/math.sqrt(2) for x in (1,b)]
++            cal.append(round(norm2(twisted(probe,1,z)),9))
++        incoherent = sum(norm2(twisted(ray,1,z))/2 for ray in ((0,1),(1,0)))
++        records.append({"turns":k,"sharp_sign_location_table":sharp,"coherent_XY_plus":cal,
++                        "dephased_location_plus":round(incoherent,12)})
++    assert all(s["sharp_sign_location_table"]==records[0]["sharp_sign_location_table"]
++               and s["dephased_location_plus"]==.5 for s in records)
++    assert abs(records[1]["coherent_XY_plus"][1]-records[2]["coherent_XY_plus"][1])>.85
++    return records
++
++
++def front(gap, enabled=True):
++    # Every ordered edge has probability 1/(2M). Before first arrival a
++    # negative ab sign requires the incoming polarization discrepancy / 2.
++    adjacency = [[] for p in PORTS]
++    for a,b in SEAMS:
++        weights = []
++        for i,j in ((a,b),(b,a)):
++            v = axis(i,j)
++            c = math.cos(math.sqrt(norm2(v))*math.pi/5) if enabled else 1.
++            projection = c+(1-c)*v[0]**2/norm2(v)
++            weights.append(1-projection**2)
++        w = sum(weights)/(4*len(SEAMS))
++        adjacency[a].append((b,w)); adjacency[b].append((a,w))
++    source = axis(0,1)
++    emitted = sum(abs(pair_amplitude(1,0,s,(0,1),gap))**2 for s in (1,-1))
++    weights = {1:emitted*(1-source[0]**2/norm2(source))}
++    queue = deque([1]); distance = {1:0}
++    while queue:
++        a = queue.popleft()
++        for b,w in adjacency[a]:
++            if b not in distance:
++                distance[b]=distance[a]+1; weights[b]=0.; queue.append(b)
++            if distance[b]==distance[a]+1:
++                weights[b]+=weights[a]*w
++    return [round(weights[min(p for p,d in distance.items() if d==t)],13) for t in (1,2,3)]
++
++
++def main():
++    gap = math.pi*math.sqrt(norm2(axis(0,1)))/5
++    arrived = front(gap); idle = front(gap,False)
++    assert len(SEAMS)==30 and 1.42e-6<arrived[-1]<1.44e-6 and idle==[0,0,0]
++    print(json.dumps({"native_seam_gap":round(gap,9),
++                      "09_two_registered_rings":{str(n):recoil(n,gap) for n in (5,8)},
++                      "22_twist":twist(),"30_earliest_polarization_per_original":arrived,
++                      "30_idle_product_control":idle},indent=2))
++
++
++if __name__=="__main__":
++    main()
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+index 638558ce668a2fad1da972d596f75a22a627aebe..b120d8bafd867724ed68d4b1c807669547ae9973 100644
+--- a/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_6_task_details.md
+@@ -7,3 +7,5 @@ A candidate experiment would tag the receiving stock from a recorded emission, p
+ The authors would publish the actual source, analyzer, calibration, bounds, inputs, controls and unseen exposures before drawing a new credit-bearing record. This draft stages a research question. The already-run receipts are historical. M10’s public row still belongs to its published candidate.
+ 
+ The historical headless replay computes the original hot-donor survival after twelve opportunities with a fresh or a reused outlet. Run it with standard Python from this research directory. [Decay and calorimeter replay](../scripts/m10_6_7_observers.py)
++
++The signed two-body Fourier recoil and cold-donor control are now available in the historical study. [Observer comparisons and executable](../findings/m10_6_8_observer_followup.md)
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md
+index 13439f6275987b9008988383c51411883610716b..fab6d850a5690ac8eaf392b867be97688d573610 100644
+--- a/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md
+@@ -7,3 +7,5 @@ For a further measurement, identify two native colour endpoints and the actual m
+ Before running a future claim, publish the actual carrier, sector, relaxation domain, distance range, standards, exposure and uncertainty rule. The static null and the installed-string calibration predate this draft. No new mark is requested.
+ 
+ The historical headless replay computes the excess over two single-pin controls and enumerates the separately paid link on a small cyclic graph. Run it with standard Python from this research directory. [Calorimeter and flux replay](../scripts/m10_6_7_observers.py)
++
++The historical sharp-sector and coherent address controls measure the response to a supplied centre twist. [Observer comparisons and executable](../findings/m10_6_8_observer_followup.md)
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_8_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_8_task_details.md
+index 9486d58d45c64b1cbf6e3349bd85c36d99d2de04..3e623ce394f72344792b5266c80d8a69e39fbc13 100644
+--- a/openwave/xperiments/m10_oph/research/tasks/m10_8_task_details.md
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_8_task_details.md
+@@ -7,3 +7,5 @@ Identify a material excitation and local schedule selected by the candidate or f
+ A stationary response, an unrelated frequency offset, an imposed dispersion-dependent handoff, or loss of the required continuum bound defeats the corresponding inference. Publish the chosen candidate source, schedule, numeric gates, controls and unseen exposures before execution. The known 22 moving guide returns and the prior decay-product flight are historical evidence. The task proposes no change to a model cell.
+ 
+ The historical headless replay applies all 152 adjacent tagged handoffs on the eight-site federation ring and compares a moving winding to the same native turn with the wires bypassed. Run it with standard Python from this research directory. [Matter-wave circuit replay](../scripts/m10_8_matter_wave.py)
++
++The historical Cartesian polarization front and whole-board phase tests distinguish an ordinary material notice from coherent propagation. [Observer comparisons and executable](../findings/m10_6_8_observer_followup.md)

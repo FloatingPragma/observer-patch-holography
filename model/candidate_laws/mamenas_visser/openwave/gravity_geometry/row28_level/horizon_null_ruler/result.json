@@ -1,0 +1,159 @@
+{
+  "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "center_records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+  "center_clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+  "transport_sha256": "09285cb66d83fc760ece8ab0546188783569345c1b20eecd76c3dcd58865c6ae",
+  "registered_angular_inputs_sha256": "8dfb7c380f5dbb6809ea80bba1da13de719d22f578297a3c9183b191eaa5b479",
+  "dyadic_rounding_bits": 1152,
+  "decimal_grid_denominator": "100000000000000000000000000000000000000000000000000000000000000000000",
+  "same_shell_chords": [
+    {
+      "owner_offset": -12,
+      "ports_from_center": [
+        10,
+        8
+      ],
+      "antipodal": false,
+      "departure_normal_projection_units": [
+        -5574639,
+        -5574638
+      ],
+      "arrival_normal_projection_units": [
+        5574638,
+        5574639
+      ],
+      "midpoint_normal_projection_units": [
+        -1,
+        1
+      ],
+      "chord_length_over_assigned_radius_units": [
+        11149277,
+        11149278
+      ],
+      "assigned_carrier_endpoint_radius_difference": 0
+    },
+    {
+      "owner_offset": 1,
+      "ports_from_center": [
+        3,
+        0
+      ],
+      "antipodal": true,
+      "departure_normal_projection_units": [
+        -4905357,
+        -4905356
+      ],
+      "arrival_normal_projection_units": [
+        4905356,
+        4905357
+      ],
+      "midpoint_normal_projection_units": [
+        -1,
+        1
+      ],
+      "chord_length_over_assigned_radius_units": [
+        9810712,
+        9810713
+      ],
+      "assigned_carrier_endpoint_radius_difference": 0
+    },
+    {
+      "owner_offset": -5,
+      "ports_from_center": [
+        1,
+        2
+      ],
+      "antipodal": true,
+      "departure_normal_projection_units": [
+        -5422447,
+        -5422446
+      ],
+      "arrival_normal_projection_units": [
+        5422446,
+        5422447
+      ],
+      "midpoint_normal_projection_units": [
+        -1,
+        1
+      ],
+      "chord_length_over_assigned_radius_units": [
+        10844892,
+        10844893
+      ],
+      "assigned_carrier_endpoint_radius_difference": 0
+    }
+  ],
+  "angular_records": {
+    "denominator": 720,
+    "sweeps_from_same_archive": 1000,
+    "independent_pilot_prefix_sweeps": 48,
+    "independent_pilot_sha256": "19a1ac5c7a914243a9b74bc2aba32f3e28ba248132e4acc65bebc87d9032ccd7",
+    "smallest_and_largest_cross_power_numerators": [
+      -14,
+      28
+    ],
+    "selected_archived_cuts": [
+      {
+        "sweep": 130,
+        "clock_reference_visits": 472.291811837,
+        "paired_cross_power_numerator": 12
+      },
+      {
+        "sweep": 133,
+        "clock_reference_visits": 483.156828461,
+        "paired_cross_power_numerator": 6
+      },
+      {
+        "sweep": 135,
+        "clock_reference_visits": 491.539148007,
+        "paired_cross_power_numerator": 0
+      },
+      {
+        "sweep": 140,
+        "clock_reference_visits": 510.786484178,
+        "paired_cross_power_numerator": 8
+      }
+    ],
+    "echo_withheld_comparisons": [
+      {
+        "owner_offset": -5,
+        "window": "T",
+        "clock_reference_visits_elapsed": 19.247336170509,
+        "reply_bank_echo": 143,
+        "reply_bank_withheld": 0,
+        "cross_power_numerator_echo": 0,
+        "cross_power_numerator_withheld": 0
+      },
+      {
+        "owner_offset": -5,
+        "window": "2T",
+        "clock_reference_visits_elapsed": 38.494672341018,
+        "reply_bank_echo": 153,
+        "reply_bank_withheld": 0,
+        "cross_power_numerator_echo": 8,
+        "cross_power_numerator_withheld": 8
+      },
+      {
+        "owner_offset": 1,
+        "window": "T",
+        "clock_reference_visits_elapsed": 19.247336170509,
+        "reply_bank_echo": 149,
+        "reply_bank_withheld": 0,
+        "cross_power_numerator_echo": 0,
+        "cross_power_numerator_withheld": 0
+      },
+      {
+        "owner_offset": 1,
+        "window": "2T",
+        "clock_reference_visits_elapsed": 38.494672341018,
+        "reply_bank_echo": 17,
+        "reply_bank_withheld": 0,
+        "cross_power_numerator_echo": 8,
+        "cross_power_numerator_withheld": 8
+      }
+    ]
+  },
+  "ingoing_null_areal_drift": null
+}

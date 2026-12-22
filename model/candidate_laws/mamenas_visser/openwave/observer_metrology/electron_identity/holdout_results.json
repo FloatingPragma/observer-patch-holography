@@ -1,0 +1,79 @@
+{
+ "schema": "oph.mv.held-bond-census.v1",
+ "seeds": [
+  485063,
+  485087
+ ],
+ "starts_per_basis": 262144,
+ "coverage": 0.99,
+ "coincidence_banks": 10296,
+ "original_terminations": 2699034624,
+ "odd_weight_error": 0.010998064080635188,
+ "levels": [
+  {
+   "level": 12,
+   "cells": 80,
+   "offered": 2400,
+   "eligible": 684,
+   "excluded_by_recorded_sector": 1716,
+   "resolved_above_separable_bound_in_both_labs": 0,
+   "best_common_witness": {
+    "root": 16,
+    "cell": 278202010,
+    "ports": [
+     2,
+     10
+    ],
+    "odd_weights": [
+     0.5016689300537109,
+     0.5004558563232422
+    ]
+   },
+   "best_common_lower_bound": 0.489457792242607,
+   "odd_weight_range_per_lab": [
+    [
+     -0.002208709716796875,
+     0.5016689300537109
+    ],
+    [
+     -0.0006351470947265625,
+     0.5011215209960938
+    ]
+   ]
+  },
+  {
+   "level": 13,
+   "cells": 80,
+   "offered": 2400,
+   "eligible": 603,
+   "excluded_by_recorded_sector": 1797,
+   "resolved_above_separable_bound_in_both_labs": 0,
+   "best_common_witness": {
+    "root": 14,
+    "cell": 993715784,
+    "ports": [
+     2,
+     4
+    ],
+    "odd_weights": [
+     0.5006217956542969,
+     0.5004425048828125
+    ]
+   },
+   "best_common_lower_bound": 0.4894444408021773,
+   "odd_weight_range_per_lab": [
+    [
+     0.0059719085693359375,
+     0.5016384124755859
+    ],
+    [
+     0.005126953125,
+     0.5011329650878906
+    ]
+   ]
+  }
+ ],
+ "archive_source_sha256": "f8fc6c8a22493af129b3805c505429ea1d6b670887b93fbf2a8879802154caf0",
+ "protocol_sha256": "1d4edb0906fb50679e5790b6dd31e9d9869d43ebcff641a22b1163997a7644e0",
+ "counts_contents_sha256": "9b2c171e70d57e43d9542af91043b4f369db79c37e45b10f2ab861d851a24905"
+}

@@ -25,7 +25,7 @@ A change of the sign stream also preserves those readings.
 
 Every exchange changes the loads at both ends. The last exchange
 of a transported hand therefore places it at a home that will
-[read and reset](../unison_weave/law.py) in that write, for
+[read and reset](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py) in that write, for
 either sign. The [three-pulse test](PULSE_CLOCK.md) requires
 coherence through three successive samples and a controllable
 coupling to one projected mode. Repeating native exchanges cannot

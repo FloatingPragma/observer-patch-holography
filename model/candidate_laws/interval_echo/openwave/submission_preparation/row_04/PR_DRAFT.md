@@ -1,0 +1,11 @@
+# M10.5 draft · Free persistence of a signed spectroscopy excitation
+
+The receiver detects the same signed two-tip history at launch and after free evolution. The minimum verified raw click probability is 0.124999937619. The one-eighth detector effect gives conservative signed weight above 0.9999994989 on the original-start denominator for all 32 enrolled releases. [Method and scope](METHOD_NOTE.md)
+
+The proposed decision after a registered reproduction is full credit for row 4 and adoption of the spectroscopy candidate at `d1108910a827557d95858d0decd79e579af49b34`. The maintained mark on the eleven-write M10.4 pair is ⚠️ Partial. Its eleven writes were selected for persistence. The replacement uses the full transport material and both prepared words picked by a frequency-and-wavelength experiment. The preparation's history and alternative layouts are in the choice ledger. [Maintainer decision](https://github.com/openwave-labs/openwave/pull/754) · [Choice ledger](REVIEW.md) · [Public pin](PIN.md)
+
+With the same launch pulses and detector, removing the port-9 reference during flight drops every signed-weight reading below 0.515 at exposure 37. A geometry comparison passes the spectral selection rule with a mode whose best two ports carry 0.366308 probability. These checks distinguish the physical persistence reading and the conditions that select the probe. [Control results and replay](PUBLIC_REPLAY.json)
+
+The task records the prior spectroscopy results and the known preflight outcome. A full checkout of the named OpenWave base reproduced the staged headline and controls in a local task-first rehearsal. The registered task and its later public reproduction receipt remain separate steps. [Task text](TASK_DRAFT.md) · [Registration draft](01-row-04-registration.patch) · [Reproduction draft](02-row-04-reproduction.patch) · [Local receipt](RECEIPT.json) · [Release checks](CHECKLIST.md)
+
+The public simulator illustrates the eleven-write ancestor and its launch-cell pair detector. The spectroscopy comparison has its own headless script and data. [Public pair view](https://floatingpragma.ai/oph/simulation/openwave/row-4/) · [Replacement replay](README.md#reproduce-locally)

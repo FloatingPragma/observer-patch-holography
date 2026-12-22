@@ -1,0 +1,321 @@
+{
+ "input_sha256": {
+  "packing.json": "e446c206b15ad775726e7fdb36f5af24b771956450079ed031bf9b32ab8cfa24",
+  "inputs.json": "6564f6451d809b35af45074805a7ac782a9e7f252688a12a1d434220ee0dc1a3",
+  "pressure_budget/results.json": "8ed2155fdec1ab7aab1fdb01ed0e7539b4fff44547e791891169f01c1197fd3e"
+ },
+ "radius_kpc": 291.07,
+ "Mpc_G": 4.30091727e-09,
+ "exterior_weak_limits": [
+  0.001,
+  0.001
+ ],
+ "optical_mass_multiplier": "1001/999",
+ "mass_storage_bounds": {
+  "universal_fixed_inventory": "792/455",
+  "measured_two_double_reference": "1584/1493",
+  "measured_38_pair_reference": "60192/56747"
+ },
+ "cases": {
+  "two_systematic_double_baryons": [
+   {
+    "log10_catalogue_baryon_upper": 10.5,
+    "doubled_baryons_msun": 63245553203.367584,
+    "measured_velocity_stat_systematic_kms": [
+     132.43,
+     19.22,
+     1.81
+    ],
+    "lower_lensing_mass_msun": 465415731466.2787,
+    "minimum_total_mass_over_allowed_baryons": 7.344165816865295,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 110088962938.60907,
+      "maximum_lensing_mass_msun": 110309361262.81049,
+      "maximum_lensing_speed_kms": 40.37271968359817,
+      "minimum_additional_mass_msun": 354396866966.29846,
+      "required_inventory_multiplier": 4.219186170042562,
+      "required_multiplier_after_25_percent_optical_reduction": 3.1643896275319214
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 67100439567.40405,
+      "maximum_lensing_mass_msun": 67234774781.753204,
+      "maximum_lensing_speed_kms": 31.519462195193828,
+      "minimum_additional_mass_msun": 397385390337.5035,
+      "required_inventory_multiplier": 6.922247199861038,
+      "required_multiplier_after_25_percent_optical_reduction": 5.191685399895778
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 67085067728.99187,
+      "maximum_lensing_mass_msun": 67219372168.88975,
+      "maximum_lensing_speed_kms": 31.515851638878097,
+      "minimum_additional_mass_msun": 397400762175.91565,
+      "required_inventory_multiplier": 6.92383336007534,
+      "required_multiplier_after_25_percent_optical_reduction": 5.192875020056505
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 10.8,
+    "doubled_baryons_msun": 126191468896.03885,
+    "measured_velocity_stat_systematic_kms": [
+     169.03,
+     18.72,
+     7.81
+    ],
+    "lower_lensing_mass_msun": 898329674616.8291,
+    "minimum_total_mass_over_allowed_baryons": 7.1045595869137435,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 219656359045.4127,
+      "maximum_lensing_mass_msun": 220096111515.97406,
+      "maximum_lensing_speed_kms": 57.027982331612556,
+      "minimum_additional_mass_msun": 676878451086.6675,
+      "required_inventory_multiplier": 4.08153360106787,
+      "required_multiplier_after_25_percent_optical_reduction": 3.0611502008009026
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 133882978386.68823,
+      "maximum_lensing_mass_msun": 134151012377.45236,
+      "maximum_lensing_speed_kms": 44.52242373702886,
+      "minimum_additional_mass_msun": 762651831745.392,
+      "required_inventory_multiplier": 6.696406226806956,
+      "required_multiplier_after_25_percent_optical_reduction": 5.022304670105217
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 133852307536.79262,
+      "maximum_lensing_mass_msun": 134120280124.45386,
+      "maximum_lensing_speed_kms": 44.51732369067591,
+      "minimum_additional_mass_msun": 762682502595.2876,
+      "required_inventory_multiplier": 6.697940637935178,
+      "required_multiplier_after_25_percent_optical_reduction": 5.023455478451383
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 11.1,
+    "doubled_baryons_msun": 251785082358.83322,
+    "measured_velocity_stat_systematic_kms": [
+     218.5,
+     12.49,
+     7.13
+    ],
+    "lower_lensing_mass_msun": 2281378942357.5684,
+    "minimum_total_mass_over_allowed_baryons": 9.042715006553532,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 438272055446.5844,
+      "maximum_lensing_mass_msun": 439149476979.01,
+      "maximum_lensing_speed_kms": 80.55416613748571,
+      "minimum_additional_mass_msun": 1838548687225.954,
+      "required_inventory_multiplier": 5.194994100987193,
+      "required_multiplier_after_25_percent_optical_reduction": 3.896245575740395
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 267131661390.7514,
+      "maximum_lensing_mass_msun": 267666459511.6538,
+      "maximum_lensing_speed_kms": 62.8895951061565,
+      "minimum_additional_mass_msun": 2009689081281.787,
+      "required_inventory_multiplier": 8.523215596454813,
+      "required_multiplier_after_25_percent_optical_reduction": 6.392411697341109
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 267070464999.7866,
+      "maximum_lensing_mass_msun": 267605140605.39175,
+      "maximum_lensing_speed_kms": 62.882391099203645,
+      "minimum_additional_mass_msun": 2009750277672.752,
+      "required_inventory_multiplier": 8.525168601755936,
+      "required_multiplier_after_25_percent_optical_reduction": 6.393876451316952
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 11.5,
+    "doubled_baryons_msun": 632455532033.6759,
+    "measured_velocity_stat_systematic_kms": [
+     267.81,
+     9.78,
+     2.48
+    ],
+    "lower_lensing_mass_msun": 4054967420354.7285,
+    "minimum_total_mass_over_allowed_baryons": 6.398656320285845,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 1100889629386.0908,
+      "maximum_lensing_mass_msun": 1103093612628.105,
+      "maximum_lensing_speed_kms": 127.66974953568271,
+      "minimum_additional_mass_msun": 2945975957960.936,
+      "required_inventory_multiplier": 3.675995739558156,
+      "required_multiplier_after_25_percent_optical_reduction": 2.7569968046686166
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 671004395674.0406,
+      "maximum_lensing_mass_msun": 672347747817.5322,
+      "maximum_lensing_speed_kms": 99.67329116038324,
+      "minimum_additional_mass_msun": 3375861191672.9863,
+      "required_inventory_multiplier": 6.031056746330029,
+      "required_multiplier_after_25_percent_optical_reduction": 4.523292559747522
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 670850677289.9187,
+      "maximum_lensing_mass_msun": 672193721688.8975,
+      "maximum_lensing_speed_kms": 99.66187357880521,
+      "minimum_additional_mass_msun": 3376014910057.1084,
+      "required_inventory_multiplier": 6.032438699615578,
+      "required_multiplier_after_25_percent_optical_reduction": 4.524329024711683
+     }
+    }
+   }
+  ],
+  "bonferroni_four_normal_95_double_baryons": [
+   {
+    "log10_catalogue_baryon_upper": 10.5,
+    "doubled_baryons_msun": 63245553203.367584,
+    "measured_velocity_stat_systematic_kms": [
+     132.43,
+     19.22,
+     1.81
+    ],
+    "lower_lensing_mass_msun": 382249257682.95764,
+    "minimum_total_mass_over_allowed_baryons": 6.031815733759124,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 110088962938.60907,
+      "maximum_lensing_mass_msun": 110309361262.81049,
+      "maximum_lensing_speed_kms": 40.37271968359817,
+      "minimum_additional_mass_msun": 271396559963.76324,
+      "required_inventory_multiplier": 3.4652476753287895,
+      "required_multiplier_after_25_percent_optical_reduction": 2.598935756496592
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 67100439567.40405,
+      "maximum_lensing_mass_msun": 67234774781.753204,
+      "maximum_lensing_speed_kms": 31.519462195193828,
+      "minimum_additional_mass_msun": 314385083334.96826,
+      "required_inventory_multiplier": 5.685290966226245,
+      "required_multiplier_after_25_percent_optical_reduction": 4.263968224669683
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 67085067728.99187,
+      "maximum_lensing_mass_msun": 67219372168.88975,
+      "maximum_lensing_speed_kms": 31.515851638878097,
+      "minimum_additional_mass_msun": 314400455173.38043,
+      "required_inventory_multiplier": 5.686593690916218,
+      "required_multiplier_after_25_percent_optical_reduction": 4.264945268187163
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 10.8,
+    "doubled_baryons_msun": 126191468896.03885,
+    "measured_velocity_stat_systematic_kms": [
+     169.03,
+     18.72,
+     7.81
+    ],
+    "lower_lensing_mass_msun": 794939763613.4493,
+    "minimum_total_mass_over_allowed_baryons": 6.286886739000166,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 219656359045.4127,
+      "maximum_lensing_mass_msun": 220096111515.97406,
+      "maximum_lensing_speed_kms": 57.027982331612556,
+      "minimum_additional_mass_msun": 573695113332.0458,
+      "required_inventory_multiplier": 3.611784679602368,
+      "required_multiplier_after_25_percent_optical_reduction": 2.708838509701776
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 133882978386.68823,
+      "maximum_lensing_mass_msun": 134151012377.45236,
+      "maximum_lensing_speed_kms": 44.52242373702886,
+      "minimum_additional_mass_msun": 659468493990.7703,
+      "required_inventory_multiplier": 5.925708271039929,
+      "required_multiplier_after_25_percent_optical_reduction": 4.444281203279947
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 133852307536.79262,
+      "maximum_lensing_mass_msun": 134120280124.45386,
+      "maximum_lensing_speed_kms": 44.51732369067591,
+      "minimum_additional_mass_msun": 659499164840.6659,
+      "required_inventory_multiplier": 5.927066084829254,
+      "required_multiplier_after_25_percent_optical_reduction": 4.44529956362194
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 11.1,
+    "doubled_baryons_msun": 251785082358.83322,
+    "measured_velocity_stat_systematic_kms": [
+     218.5,
+     12.49,
+     7.13
+    ],
+    "lower_lensing_mass_msun": 2192208195258.978,
+    "minimum_total_mass_over_allowed_baryons": 8.689268396714688,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 438272055446.5844,
+      "maximum_lensing_mass_msun": 439149476979.01,
+      "maximum_lensing_speed_kms": 80.55416613748571,
+      "minimum_additional_mass_msun": 1749556103458.23,
+      "required_inventory_multiplier": 4.991940808718665,
+      "required_multiplier_after_25_percent_optical_reduction": 3.743955606538999
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 267131661390.7514,
+      "maximum_lensing_mass_msun": 267666459511.6538,
+      "maximum_lensing_speed_kms": 62.8895951061565,
+      "minimum_additional_mass_msun": 1920696497514.063,
+      "required_inventory_multiplier": 8.190074315842821,
+      "required_multiplier_after_25_percent_optical_reduction": 6.142555736882116
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 267070464999.7866,
+      "maximum_lensing_mass_msun": 267605140605.39175,
+      "maximum_lensing_speed_kms": 62.882391099203645,
+      "minimum_additional_mass_msun": 1920757693905.0278,
+      "required_inventory_multiplier": 8.191950985319783,
+      "required_multiplier_after_25_percent_optical_reduction": 6.143963238989838
+     }
+    }
+   },
+   {
+    "log10_catalogue_baryon_upper": 11.5,
+    "doubled_baryons_msun": 632455532033.6759,
+    "measured_velocity_stat_systematic_kms": [
+     267.81,
+     9.78,
+     2.48
+    ],
+    "lower_lensing_mass_msun": 3969387048361.7456,
+    "minimum_total_mass_over_allowed_baryons": 6.263612229574653,
+    "ceilings": {
+     "universal_fixed_inventory": {
+      "maximum_native_mass_msun": 1100889629386.0908,
+      "maximum_lensing_mass_msun": 1103093612628.105,
+      "maximum_lensing_speed_kms": 127.66974953568271,
+      "minimum_additional_mass_msun": 2860566575722.185,
+      "required_inventory_multiplier": 3.5984135914854383,
+      "required_multiplier_after_25_percent_optical_reduction": 2.6988101936140785
+     },
+     "measured_two_double_reference": {
+      "maximum_native_mass_msun": 671004395674.0406,
+      "maximum_lensing_mass_msun": 672347747817.5322,
+      "maximum_lensing_speed_kms": 99.67329116038324,
+      "minimum_additional_mass_msun": 3290451809434.2354,
+      "required_inventory_multiplier": 5.903770870426109,
+      "required_multiplier_after_25_percent_optical_reduction": 4.427828152819581
+     },
+     "measured_38_pair_reference": {
+      "maximum_native_mass_msun": 670850677289.9187,
+      "maximum_lensing_mass_msun": 672193721688.8975,
+      "maximum_lensing_speed_kms": 99.66187357880521,
+      "minimum_additional_mass_msun": 3290605527818.3574,
+      "required_inventory_multiplier": 5.905123657490577,
+      "required_multiplier_after_25_percent_optical_reduction": 4.428842743117933
+     }
+    }
+   }
+  ]
+ }
+}

@@ -241,6 +241,6 @@ This test addresses one uniform scalar channel with an installed pin.
 It gives no bound on a species in another channel. Its clock counts
 turns between matched events. Proper duration, spatial propagation,
 charge, spin, stable identity and a separate rest energy remain open.
-The [comparison without the round chart](../../../../unison_weave/RESTORING.md)
+The [comparison without the round chart](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/RESTORING.md)
 also estimates the calibration from the delivered records and tests
 Weave separately.

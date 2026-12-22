@@ -1,0 +1,169 @@
+{
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "enrolled_sign_byte": 3,
+  "fixed_first_count": 2,
+  "shots_per_station_setting": 262144,
+  "signed_circular_readers": {
+    "upper": [
+      {
+        "target": [
+          6396870,
+          8
+        ],
+        "predicted_qubit_up_rates": [
+          0.627619571,
+          0.679748346,
+          0.948780322
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            164647,
+            178077,
+            248614
+          ],
+          [
+            164687,
+            178047,
+            248703
+          ]
+        ]
+      },
+      {
+        "target": [
+          6396871,
+          2
+        ],
+        "predicted_qubit_up_rates": [
+          0.342390053,
+          0.381417582,
+          0.040546722
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            89766,
+            99680,
+            10607
+          ],
+          [
+            89913,
+            100348,
+            10413
+          ]
+        ]
+      },
+      {
+        "target": [
+          6396871,
+          6
+        ],
+        "predicted_qubit_up_rates": [
+          0.354612963,
+          0.044033646,
+          0.355233659
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            93293,
+            11504,
+            92754
+          ],
+          [
+            93181,
+            11582,
+            93335
+          ]
+        ]
+      }
+    ],
+    "lower": [
+      {
+        "target": [
+          6396870,
+          8
+        ],
+        "predicted_qubit_up_rates": [
+          0.372380429,
+          0.320251654,
+          0.051219678
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            97694,
+            84130,
+            13387
+          ],
+          [
+            97644,
+            83632,
+            13284
+          ]
+        ]
+      },
+      {
+        "target": [
+          6396871,
+          2
+        ],
+        "predicted_qubit_up_rates": [
+          0.342390053,
+          0.381417582,
+          0.040546722
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            90118,
+            100051,
+            10628
+          ],
+          [
+            89569,
+            99733,
+            10520
+          ]
+        ]
+      },
+      {
+        "target": [
+          6396871,
+          6
+        ],
+        "predicted_qubit_up_rates": [
+          0.354612963,
+          0.044033646,
+          0.355233659
+        ],
+        "qubit_up_counts_by_station": [
+          [
+            92908,
+            11372,
+            93447
+          ],
+          [
+            92506,
+            11424,
+            93283
+          ]
+        ]
+      }
+    ]
+  },
+  "largest_frequency_error": 0.001730577,
+  "simultaneous_99_margin": 0.004115915,
+  "near_full_turn": {
+    "turns": 28,
+    "angle_rad": 6.3667949104,
+    "ordinary_triplet_reference_bright": 0.998253376,
+    "supplied_spinor_reference_bright": 0.000436847,
+    "station_triplet_then_spinor_counts": [
+      [
+        261712,
+        112
+      ],
+      [
+        261674,
+        108
+      ]
+    ],
+    "simultaneous_99_margin": 0.003570698
+  }
+}

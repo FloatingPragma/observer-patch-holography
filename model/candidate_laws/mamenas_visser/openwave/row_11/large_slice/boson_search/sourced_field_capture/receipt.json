@@ -1,0 +1,471 @@
+{
+  "source_range_manifest_sha256": "8b1746ec935443a056c7652ebce227a2cf6d0df2dc99f55b93b7aaa5d5be8129",
+  "field_step_model_units": 0.25,
+  "load_step": 11,
+  "courant_value": 0.327254248594,
+  "endpoints": [
+    {
+      "row": 7961447,
+      "archived_material_clock": {
+        "owner": 7961447,
+        "seam": [
+          1,
+          8
+        ],
+        "reference_count": 3,
+        "independent_shots": 524288,
+        "X_and_Y_plus_counts": [
+          513889,
+          334302
+        ],
+        "gap_rad_per_reference_turn": 0.278842656179,
+        "measured_gap_rad": 0.279147271561,
+        "simultaneous_99pct_halfwidth_rad": 0.007141456936
+      },
+      "field_control": {
+        "port": 10,
+        "tap": [
+          0,
+          10
+        ],
+        "face": [
+          0,
+          7,
+          10
+        ],
+        "adjacent_face": [
+          0,
+          10,
+          11
+        ],
+        "receiver_face": [
+          3,
+          4,
+          9
+        ],
+        "receiver_face_distance_from_source": 5,
+        "forms": {
+          "one_face": {
+            "source_on": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0226430691555
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0002563542904,
+              "receiver_signed_face_flux_at_load": -0.0072339670151,
+              "receiver_incident_electric_midpoint_at_load": 0.0226430691555,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.4997436457096,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0002563542904
+            },
+            "reverse_source": {
+              "source_store_amplitudes_before_after": [
+                -1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0226430691555
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0002563542904,
+              "receiver_signed_face_flux_at_load": 0.0072339670151,
+              "receiver_incident_electric_midpoint_at_load": -0.0226430691555,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.4997436457096,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0002563542904
+            },
+            "vacuum": {
+              "source_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.0,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": null,
+              "staggered_field_energy_at_end": 0.0,
+              "field_work_at_source": -0.0,
+              "field_work_at_receiver": -0.0
+            },
+            "parked_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": null,
+              "receiver_incident_electric_midpoint_at_load": null,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": null
+            },
+            "early_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0
+            }
+          },
+          "two_faces": {
+            "source_on": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0122303332993
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 7.47905263e-05,
+              "receiver_signed_face_flux_at_load": 0.0102586592127,
+              "receiver_incident_electric_midpoint_at_load": -0.0122303332993,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.4999252094737,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -7.47905263e-05
+            },
+            "reverse_source": {
+              "source_store_amplitudes_before_after": [
+                -1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0122303332993
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 7.47905263e-05,
+              "receiver_signed_face_flux_at_load": -0.0102586592127,
+              "receiver_incident_electric_midpoint_at_load": 0.0122303332993,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.4999252094737,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -7.47905263e-05
+            },
+            "vacuum": {
+              "source_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.0,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": null,
+              "staggered_field_energy_at_end": 0.0,
+              "field_work_at_source": -0.0,
+              "field_work_at_receiver": -0.0
+            },
+            "parked_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": null,
+              "receiver_incident_electric_midpoint_at_load": null,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": null
+            },
+            "early_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "row": 7961450,
+      "archived_material_clock": {
+        "owner": 7961450,
+        "seam": [
+          0,
+          1
+        ],
+        "reference_count": 3,
+        "independent_shots": 524288,
+        "X_and_Y_plus_counts": [
+          514165,
+          333603
+        ],
+        "gap_rad_per_reference_turn": 0.278842656179,
+        "measured_gap_rad": 0.276291864381,
+        "simultaneous_99pct_halfwidth_rad": 0.007141456936
+      },
+      "field_control": {
+        "port": 8,
+        "tap": [
+          1,
+          8
+        ],
+        "face": [
+          1,
+          7,
+          8
+        ],
+        "adjacent_face": [
+          1,
+          8,
+          9
+        ],
+        "receiver_face": [
+          2,
+          4,
+          11
+        ],
+        "receiver_face_distance_from_source": 5,
+        "forms": {
+          "one_face": {
+            "source_on": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0226430691555
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0002563542904,
+              "receiver_signed_face_flux_at_load": -0.0072339670151,
+              "receiver_incident_electric_midpoint_at_load": 0.0226430691555,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.4997436457096,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0002563542904
+            },
+            "reverse_source": {
+              "source_store_amplitudes_before_after": [
+                -1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0226430691555
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0002563542904,
+              "receiver_signed_face_flux_at_load": 0.0072339670151,
+              "receiver_incident_electric_midpoint_at_load": -0.0226430691555,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.4997436457096,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0002563542904
+            },
+            "vacuum": {
+              "source_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.0,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": null,
+              "staggered_field_energy_at_end": 0.0,
+              "field_work_at_source": -0.0,
+              "field_work_at_receiver": -0.0
+            },
+            "parked_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": null,
+              "receiver_incident_electric_midpoint_at_load": null,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": null
+            },
+            "early_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": 6,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0
+            }
+          },
+          "two_faces": {
+            "source_on": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0122303332993
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 7.47905263e-05,
+              "receiver_signed_face_flux_at_load": 0.0102586592127,
+              "receiver_incident_electric_midpoint_at_load": -0.0122303332993,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.4999252094737,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -7.47905263e-05
+            },
+            "reverse_source": {
+              "source_store_amplitudes_before_after": [
+                -1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0122303332993
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 7.47905263e-05,
+              "receiver_signed_face_flux_at_load": -0.0102586592127,
+              "receiver_incident_electric_midpoint_at_load": 0.0122303332993,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.4999252094737,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -7.47905263e-05
+            },
+            "vacuum": {
+              "source_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.0,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": null,
+              "staggered_field_energy_at_end": 0.0,
+              "field_work_at_source": -0.0,
+              "field_work_at_receiver": -0.0
+            },
+            "parked_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": null,
+              "receiver_incident_electric_midpoint_at_load": null,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": null
+            },
+            "early_load": {
+              "source_store_amplitudes_before_after": [
+                1.0,
+                -0.0
+              ],
+              "receiver_store_amplitudes_before_after": [
+                0.0,
+                -0.0
+              ],
+              "source_store_debit": 0.5,
+              "receiver_store_credit": 0.0,
+              "receiver_signed_face_flux_at_load": 0.0,
+              "receiver_incident_electric_midpoint_at_load": 0.0,
+              "first_resolved_signed_face_flux_step": 5,
+              "staggered_field_energy_at_end": 0.5,
+              "field_work_at_source": 0.5,
+              "field_work_at_receiver": -0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "optical": {
+    "held_appointments": 320,
+    "verified_comparison_bits": 29760,
+    "verified_terminal_bits": 2880,
+    "largest_change_in_original_optical_law": 0.0,
+    "largest_accumulated_tap_phase_model_radians": 1.5080051360005
+  }
+}

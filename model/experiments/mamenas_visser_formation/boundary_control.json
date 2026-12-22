@@ -1,0 +1,539 @@
+[
+  {
+    "level": 6,
+    "cell": 39886,
+    "port": 0,
+    "first_sector_word": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_interior_detector_AB": [
+      0,
+      0
+    ],
+    "active_gateway": {
+      "port": 10,
+      "peer_cell": 39881,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "AB_sign": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "readers_after_visit_1": [
+        0,
+        0
+      ],
+      "readers_after_visit_4": [
+        0,
+        0
+      ]
+    },
+    "cases": {
+      "enabled": {
+        "interior_detector_AB": [
+          1,
+          1
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_A": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "reader_B": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "interior_click_probability": 0.908792640984966
+      },
+      "held": {
+        "interior_detector_AB": [
+          0,
+          0
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reader_B": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interior_click_probability": 0.0
+      }
+    }
+  },
+  {
+    "level": 12,
+    "cell": 344577,
+    "port": 2,
+    "first_sector_word": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_interior_detector_AB": [
+      0,
+      0
+    ],
+    "active_gateway": {
+      "port": 10,
+      "peer_cell": 884994,
+      "peer_port": 8,
+      "peer_slot": 0,
+      "AB_sign": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "readers_after_visit_1": [
+        0,
+        0
+      ],
+      "readers_after_visit_4": [
+        1,
+        1
+      ]
+    },
+    "cases": {
+      "enabled": {
+        "interior_detector_AB": [
+          1,
+          1
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "reader_A": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "reader_B": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "interior_click_probability": 0.994547529676158
+      },
+      "held": {
+        "interior_detector_AB": [
+          0,
+          0
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reader_B": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interior_click_probability": 0.0
+      }
+    }
+  },
+  {
+    "level": 13,
+    "cell": 31807,
+    "port": 3,
+    "first_sector_word": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_interior_detector_AB": [
+      0,
+      0
+    ],
+    "active_gateway": {
+      "port": 8,
+      "peer_cell": 31805,
+      "peer_port": 10,
+      "peer_slot": 1,
+      "AB_sign": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "readers_after_visit_1": [
+        0,
+        0
+      ],
+      "readers_after_visit_4": [
+        1,
+        1
+      ]
+    },
+    "cases": {
+      "enabled": {
+        "interior_detector_AB": [
+          1,
+          1
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "reader_A": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reader_B": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interior_click_probability": 0.9998426096617739
+      },
+      "held": {
+        "interior_detector_AB": [
+          0,
+          0
+        ],
+        "internal_AB_sign_by_seam": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reader_A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reader_B": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interior_click_probability": 0.0
+      }
+    }
+  }
+]

@@ -1,0 +1,489 @@
+{
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "archive_uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "archive_etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "rows_and_ports": [
+    [
+      6396870,
+      8
+    ],
+    [
+      6396871,
+      10
+    ]
+  ],
+  "meter_appointment_sweep": 1,
+  "original_gateway_byte": 3,
+  "source_charge_standard": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "fresh_ordinary_histories": {
+    "dates_per_arm": 1000,
+    "dates_held_after_500": 500,
+    "terminal_bits_per_date_at_receiver": 24,
+    "real_sector_preserving_turns_checked": 279,
+    "arms": {
+      "X": {
+        "negative_signs": 2623,
+        "shared_bank_sha256": "ae295d2c29426bdac21874f6d829b5295310d8eca9bda8e356fef277f297d58b",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          1,
+          8
+        ]
+      },
+      "Y": {
+        "negative_signs": 2613,
+        "shared_bank_sha256": "50d5ed08cec707e9ac9c45e4e8275bc520fce631fdae29482796e7d2b8c43507",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          1,
+          8
+        ]
+      },
+      "source_cleared": {
+        "negative_signs": 3981,
+        "shared_bank_sha256": "fc68c734988d61995096ae3d320dbaea584c1829ab2f33818acb2d8fe7000a55",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          0,
+          8
+        ]
+      },
+      "X_peer_cleared": {
+        "negative_signs": 3981,
+        "shared_bank_sha256": "fc68c734988d61995096ae3d320dbaea584c1829ab2f33818acb2d8fe7000a55",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          1,
+          7
+        ]
+      },
+      "Y_peer_cleared": {
+        "negative_signs": 3981,
+        "shared_bank_sha256": "fc68c734988d61995096ae3d320dbaea584c1829ab2f33818acb2d8fe7000a55",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          1,
+          7
+        ]
+      },
+      "reversed_X": {
+        "negative_signs": 3981,
+        "shared_bank_sha256": "fc68c734988d61995096ae3d320dbaea584c1829ab2f33818acb2d8fe7000a55",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          0,
+          8
+        ]
+      },
+      "both_cleared": {
+        "negative_signs": 2663,
+        "shared_bank_sha256": "5ae8c707731feaabe04736a75c25c2e06c1b58666d36a7226f5010528cfe2314",
+        "owner_loads_before_and_after_in_coulomb_units": [
+          0,
+          7
+        ]
+      }
+    },
+    "paired_changes_against_reference": {
+      "Y_vs_X": [
+        {
+          "changed_shared_sign_bits": 725,
+          "changed_receiving_terminal_bits": 2471
+        },
+        {
+          "changed_shared_sign_bits": 677,
+          "changed_receiving_terminal_bits": 2863
+        }
+      ],
+      "source_cleared_vs_X": [
+        {
+          "changed_shared_sign_bits": 648,
+          "changed_receiving_terminal_bits": 2427
+        },
+        {
+          "changed_shared_sign_bits": 710,
+          "changed_receiving_terminal_bits": 2802
+        }
+      ],
+      "both_cleared_vs_X_peer_cleared": [
+        {
+          "changed_shared_sign_bits": 665,
+          "changed_receiving_terminal_bits": 1612
+        },
+        {
+          "changed_shared_sign_bits": 653,
+          "changed_receiving_terminal_bits": 1617
+        }
+      ],
+      "Y_peer_cleared_vs_X_peer_cleared": [
+        {
+          "changed_shared_sign_bits": 0,
+          "changed_receiving_terminal_bits": 0
+        },
+        {
+          "changed_shared_sign_bits": 0,
+          "changed_receiving_terminal_bits": 0
+        }
+      ],
+      "reversed_X_vs_X_peer_cleared": [
+        {
+          "changed_shared_sign_bits": 0,
+          "changed_receiving_terminal_bits": 3832
+        },
+        {
+          "changed_shared_sign_bits": 0,
+          "changed_receiving_terminal_bits": 3879
+        }
+      ]
+    }
+  },
+  "counting_field_meter": {
+    "reference_calibration_by_minus_zero_plus_load_pulse": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "all_nine_native_postings_checked_per_preparation": true,
+    "preparations": {
+      "archived": {
+        "ordinary": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        },
+        "retained": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        }
+      },
+      "forward_X": {
+        "ordinary": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        },
+        "retained": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.5
+        }
+      },
+      "forward_Y": {
+        "ordinary": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        },
+        "retained": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.5
+        }
+      },
+      "reverse_X": {
+        "ordinary": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        },
+        "retained": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.5
+            ],
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": -0.5
+        }
+      },
+      "blank": {
+        "ordinary": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        },
+        "retained": {
+          "displacement_minus_zero_plus_and_pointer_plus_minus": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "same_displacement_and_X_at_destination": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "signed_pointer_mean": 0.0
+        }
+      }
+    }
+  }
+}

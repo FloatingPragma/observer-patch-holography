@@ -1,0 +1,172 @@
+{
+  "literal_sharp_fingerprints": {
+    "negative_left": {
+      "residue_one_occupied": 40,
+      "residue_one_size": 104,
+      "chosen_hop_left_coordinate": 0,
+      "only_changed_windows": [
+        {
+          "left_coordinate": -2,
+          "clicks": 0,
+          "trials": 512,
+          "sharp_numerator": 0,
+          "rival_numerator": 1,
+          "admixture_upper_bound": 0.034901629
+        },
+        {
+          "left_coordinate": 1,
+          "clicks": 160,
+          "trials": 512,
+          "sharp_numerator": 1,
+          "rival_numerator": 0,
+          "admixture_upper_bound": 0.230967406
+        }
+      ],
+      "simultaneous_99_percent_admixture_upper": 0.034901629
+    },
+    "positive_left": {
+      "residue_one_occupied": 40,
+      "residue_one_size": 104,
+      "chosen_hop_left_coordinate": 1,
+      "only_changed_windows": [
+        {
+          "left_coordinate": -1,
+          "clicks": 179,
+          "trials": 512,
+          "sharp_numerator": 1,
+          "rival_numerator": 0,
+          "admixture_upper_bound": 0.125797352
+        },
+        {
+          "left_coordinate": 2,
+          "clicks": 173,
+          "trials": 512,
+          "sharp_numerator": 1,
+          "rival_numerator": 2,
+          "admixture_upper_bound": 0.197283029
+        }
+      ],
+      "simultaneous_99_percent_admixture_upper": 0.125797352
+    }
+  },
+  "local_wall_preparations": {
+    "negative_left": {
+      "pulse_left_coordinates": [
+        -6,
+        0,
+        6
+      ],
+      "common_endpoint_numerators_in_thirds": [
+        -1,
+        1
+      ],
+      "equal_compressed_window_effects": 311,
+      "dimension_of_matched_subspace": 4,
+      "decoded_left_port_bits": {
+        "000": [
+          0,
+          1,
+          1
+        ],
+        "011": [
+          0,
+          0,
+          0
+        ],
+        "101": [
+          1,
+          1,
+          0
+        ],
+        "110": [
+          1,
+          0,
+          1
+        ]
+      },
+      "all_three_match_probability": {
+        "before_half_pulses": {
+          "coherent": "1/8",
+          "dephased": "1/8"
+        },
+        "after_half_pulses": {
+          "coherent": "1",
+          "dephased": "1/8"
+        },
+        "exchange_only_on_identical_inputs": {
+          "coherent": "1/8",
+          "dephased": "1/8"
+        }
+      }
+    },
+    "positive_left": {
+      "pulse_left_coordinates": [
+        -6,
+        1,
+        7
+      ],
+      "common_endpoint_numerators_in_thirds": [
+        2,
+        -2
+      ],
+      "equal_compressed_window_effects": 311,
+      "dimension_of_matched_subspace": 4,
+      "decoded_left_port_bits": {
+        "000": [
+          0,
+          0,
+          0
+        ],
+        "011": [
+          0,
+          1,
+          1
+        ],
+        "101": [
+          1,
+          0,
+          1
+        ],
+        "110": [
+          1,
+          1,
+          0
+        ]
+      },
+      "all_three_match_probability": {
+        "before_half_pulses": {
+          "coherent": "1/8",
+          "dephased": "1/8"
+        },
+        "after_half_pulses": {
+          "coherent": "1",
+          "dephased": "1/8"
+        },
+        "exchange_only_on_identical_inputs": {
+          "coherent": "1/8",
+          "dephased": "1/8"
+        }
+      }
+    }
+  },
+  "full_path": {
+    "dimension": 414957596417399037750402396929981549070272796596090121698449,
+    "edge_ports": [
+      901,
+      900
+    ],
+    "edge_left_coordinate": 0,
+    "allowed_words_at_this_edge": 175381716423533615565338308601984881624707185952372714502080,
+    "controlled_contact_against_idle": {
+      "exposure": "pi/8",
+      "alternating_word_bright": "0",
+      "uniformly_mixed_bright": "87690858211766807782669154300992440812353592976186357251040/414957596417399037750402396929981549070272796596090121698449",
+      "uniformly_mixed_bright_decimal": 0.2113248654051871,
+      "changed_law_exchange_only_bright": [
+        "1",
+        "1"
+      ]
+    },
+    "sharp_source_squared_overlap_with_alternating_word": "1/414957596417399037750402396929981549070272796596090121698449"
+  }
+}

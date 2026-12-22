@@ -1,0 +1,71 @@
+{
+  "scope": "OW-19 signed paid-shell source, held disks and stacked lensing",
+  "date": "2026-11-29",
+  "verdict": "HOLD",
+  "files_sha256": {
+    "DESIGN.md": "6256c458d34d936fd4602cfbf8fe324c8a0be99e28cca61ec406bf02a9fb1ddb",
+    "PaidShells.lean": "420c55b35593c5cf06ede099efd79f3c94dbf920b22e07d2ff8bdc7b7ce993df",
+    "README.md": "ef8f3eebdc8b51f21e2b9ada88e40b129c948adcbac69f1e2adeff66c52d88c2",
+    "acquire.py": "7c408729e0c928536261549b7ddf0b2a365bf466f5f38bbb2e76d3d01990a758",
+    "check.py": "31119f891c7371c5a352550665d8ec489ea4c4a556f782e689baba6dd02d5bc3",
+    "observations.zip": "17e4db04a0269c9ebc6a7cb60c0348ab925d68555f432e7a05cf2748a9c5c3af",
+    "results.json": "3c8155b7741f26fab610670d59b673f6d1d10e74414bd371097e17d1f871c846"
+  },
+  "standard_library_replay": {
+    "CPython": [
+      "3.12.6",
+      "3.13.7"
+    ],
+    "exit": 0,
+    "printed_numeric_receipt_matches_at_both_versions": true
+  },
+  "reacquisition": {
+    "offline_exit": 0,
+    "https_command": "python3 -I -B acquire.py --refetch",
+    "fresh_three_downloads_exit": 0,
+    "fresh_sources": [
+      {
+        "url": "https://astroweb.case.edu/SPARC/SPARC_Lelli2016c.mrt",
+        "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+      },
+      {
+        "url": "https://astroweb.case.edu/SPARC/MassModels_Lelli2016c.mrt",
+        "sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c"
+      },
+      {
+        "url": "https://content.cld.iop.org/journals/2041-8205/969/1/L3/revision1/apjlad54b0t1_mrt.txt",
+        "sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71"
+      }
+    ],
+    "historical_CDS_alias": "DNS resolution failed on this host; byte-preserved CDS copies used. All 175 galaxy and 3391 ring records matched the independent authors distribution in all 17 and 9 respective numeric columns.",
+    "science_source_hashes": {
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/instrument.json": "d45b83e924377b7fb816185336b55deb57e366a7f57999abf5723be91243b195",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/records.json": "177d9e1570240cdfcd5139a580609da7d89c583f2aa494a4b92eb4a60afc2481",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/experiment.py": "15038504191070bd9919f324a3e8515b6daafe068fb8019dc49d4c327911dec0",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/TaggedVolume.lean": "e5ffa5e1be9ed9b4870d8f50ee18682c4def7f124ce679139c2866ade72f71f8",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/DESIGN.md": "989d0577005c47ebb6be3a2f6ba19e7ea96830d618a03bba67391ff830c49f8a",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/RADIAL_DESIGN.md": "54e92ec3b4230ee0a7781a8afc633e817ce75aec1e024697a27bc5a82c18757f",
+      "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/astronomical_identification/lens_stack.py": "2feb63dbf63dfcf11633e79c121187b1e2bb6fd400166bdecca484e791734dcd"
+    }
+  },
+  "lean": {
+    "toolchain": "4.29.1",
+    "exit": 0,
+    "assert_no_sorry": [
+      "spherical_excess_nonpositive",
+      "cold_speed_ceiling",
+      "positive_observation_excludes",
+      "root_speed_ceiling",
+      "positive_stack_ceiling",
+      "cold_sink_sign",
+      "closed_static_profile"
+    ]
+  },
+  "physical_control": {
+    "mutation": "--mutate-sign",
+    "exit": 1,
+    "rejection": "A shell violates the signed source inference"
+  },
+  "ruff_checks_exit": 0,
+  "external_action": null
+}

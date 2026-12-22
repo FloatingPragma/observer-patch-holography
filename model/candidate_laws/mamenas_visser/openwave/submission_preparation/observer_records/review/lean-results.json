@@ -1,0 +1,71 @@
+{
+  "command": "lake env lean -j1 FILE",
+  "cwd": "RER/Lean",
+  "lean": "4.29.1",
+  "toolchain_commit": "f72c35b3f637c8c6571d353742168ab66cc22c00",
+  "scope": "Compiled all four unchanged source modules locally against the RER library. Assay/geometry/source maps retain their own hypotheses.",
+  "files": {
+    "row19_overlap/source_work/SourceWork.lean": {
+      "sha256": "804f572914b460e005fbcfd04b3668c0ab9170e579d25230dd3b4b55ded20d6f",
+      "declared_theorems": [
+        "symmetrized_contact",
+        "retained_first_moment",
+        "recover_directions",
+        "heat_marker_identity",
+        "independent_bank_product",
+        "double_receipt",
+        "range_scaling",
+        "independent_ruler",
+        "unaffected_heat",
+        "additive_source_response",
+        "opposite_paid_connections"
+      ],
+      "exit": 0
+    },
+    "row26_stationarity/regional_capacity/RegionalCapacity.lean": {
+      "sha256": "8db9ba30e5c3d71d6ccd7866922e64ac4594349109a94111d205ff8fb5da7ec1",
+      "declared_theorems": [
+        "ideal_binary_information",
+        "log_lower",
+        "spectral_kl_nonneg",
+        "local_cross_entropy",
+        "capacity_gap",
+        "joint_capacity_gap",
+        "marginal_pair_gap",
+        "regional_stationarity"
+      ],
+      "exit": 0
+    },
+    "row27_metric/arrival_records/ReceiverCut.lean": {
+      "sha256": "4b0a8d86b6dcf8884f25726b06a8656e28d1542d8bd24b2e2df0e7e4f1556aac",
+      "declared_theorems": [
+        "one_step",
+        "transcript_projection",
+        "whole_receiver",
+        "receiver_probabilities",
+        "one_correct",
+        "fixed_positive_branch",
+        "two_positive_ports",
+        "shared_heralded_law",
+        "outside_mark",
+        "outside_after"
+      ],
+      "exit": 0
+    },
+    "row28_level/receiver_capacity/Receiver.lean": {
+      "sha256": "670baa4dd434a876928866ac1687f33253fd284629365c693ad61c2189a1702b",
+      "declared_theorems": [
+        "prob",
+        "step_mono",
+        "survival_bound",
+        "root_bound",
+        "pair_count",
+        "same_past",
+        "future_work",
+        "future_equation_of_state",
+        "vacuum_residual_active"
+      ],
+      "exit": 0
+    }
+  }
+}

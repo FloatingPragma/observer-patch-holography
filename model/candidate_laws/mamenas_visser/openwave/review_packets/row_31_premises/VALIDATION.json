@@ -1,0 +1,131 @@
+{
+  "source_sha256": "7bd312245d3cc0b752bd09eaddbe9d7fa0b13d0f99cac8afbdd6e622d2064468",
+  "previous_sha256": "1116e1cdb9cff264e0aadc3dc27d618c13a28ec66fcb2aa9a42dbc1209074e77",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.054,
+      "output": "312311 tail 0.638279 surface phase -0.366227 read -0.368357\n312389 tail 0.63915 surface phase -0.364301 read -0.364642\n319103 Green material minus uniform Y -2.84e-05 +/- 9.697e-06\n319141 Green material minus uniform Y -2.9649e-05 +/- 9.697e-06\nNative contact pole and operational Green coupling pass. Hydrogen-like energy series unestablished."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.664,
+      "output": "All central-source paths, material clocks, counts and controls reproduced."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe.field"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 3.151,
+      "output": "Branched central hosts, moving green-source clocks and parked readouts reproduced."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.export_counts"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.601,
+      "output": "Selected original sign and spin banks reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.observer_metrology.joint_inventory.source_check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 1.263,
+      "output": "The pinned joint services, connected menus and measured controls reproduce."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.098,
+      "output": "PASS: every protected bare-stock readout is calibrated by total sector inventory."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.071,
+      "output": "the native booking alternative has no resolved localized radial pole"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.central_probe",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 1.05,
+      "output": "the spatially localized clock failed to resolve the negative central-source phase"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/observer_metrology/joint_inventory/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.101,
+      "output": "the observed angles and axes do not identify the joint-meter space"
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/central_probe/review/audit_check.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 17.354,
+      "output": "1 cells,  3 host ports; maximum direct frequency errors 0.001176, 0.001586, 0.001586\n 20 cells, 14 host ports; maximum direct frequency errors 0.001414, 0.000017, 0.001355\n 80 cells, 32 host ports; maximum direct frequency errors 0.000859, 0.000003, 0.001052\n320 cells, 64 host ports; maximum direct frequency errors 0.000948, 0.000001, 0.001128\nActive tail |r|=0.638519353208, principal phase -0.365695840010; fair and parked tails have modulus one.\nFixed nominal axes under lab 312389 have blank/mark leakage 4.83474442e-08, 2.41737222e-08."
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.066,
+      "output": "Verified 28 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.238,
+      "output": "312311 tail 0.638279 surface phase -0.366227 read -0.368357\n312389 tail 0.63915 surface phase -0.364301 read -0.364642\n319103 Green material minus uniform Y -2.84e-05 +/- 9.697e-06\n319141 Green material minus uniform Y -2.9649e-05 +/- 9.697e-06\nNative contact pole and operational Green coupling pass. Hydrogen-like energy series unestablished."
+    }
+  ]
+}

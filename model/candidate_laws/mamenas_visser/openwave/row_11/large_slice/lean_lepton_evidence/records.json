@@ -1,0 +1,122 @@
+{
+  "collector_receipt_sha256": "9543ecb8b23ef13a25934bd929b9a425e8b54ff7ca648189b5adb0b960008134",
+  "microradians": 1000000,
+  "bounds_columns": [
+    "core_row",
+    "parent_drop_upper",
+    "two_clear_quanta_lower",
+    "work_floor"
+  ],
+  "collector_bounds": [
+    [
+      3714977,
+      626166,
+      1887998,
+      1261832
+    ],
+    [
+      6298743,
+      790162,
+      1973344,
+      1183182
+    ],
+    [
+      6298743,
+      790162,
+      1822930,
+      1032768
+    ],
+    [
+      6298743,
+      790162,
+      1610407,
+      820245
+    ],
+    [
+      9890530,
+      686397,
+      1801079,
+      1114682
+    ],
+    [
+      9899527,
+      1177254,
+      2844457,
+      1667203
+    ]
+  ],
+  "checked_apertures": 9,
+  "terminal_clear_tag_arrivals": 527765557616361,
+  "other_terminal_tagword_arrivals": 0,
+  "annotation_circuits": [
+    {
+      "core_row": 3714977,
+      "leaves": 20,
+      "coherent_and_passively_copied_appointment_contrast": "1/1048576",
+      "unread_orthogonal_pointer_contrast": "0",
+      "selective_path_joint_contrasts": [
+        "0",
+        "0"
+      ],
+      "complementary_pointer_joint_contrasts": [
+        "1/2097152",
+        "-1/2097152"
+      ],
+      "pooled_complementary_contrast": "0",
+      "cut_gateway_contrast": "0"
+    },
+    {
+      "core_row": 6298743,
+      "leaves": 18,
+      "coherent_and_passively_copied_appointment_contrast": "1/262144",
+      "unread_orthogonal_pointer_contrast": "0",
+      "selective_path_joint_contrasts": [
+        "0",
+        "0"
+      ],
+      "complementary_pointer_joint_contrasts": [
+        "1/524288",
+        "-1/524288"
+      ],
+      "pooled_complementary_contrast": "0",
+      "cut_gateway_contrast": "0"
+    },
+    {
+      "core_row": 9890530,
+      "leaves": 18,
+      "coherent_and_passively_copied_appointment_contrast": "1/262144",
+      "unread_orthogonal_pointer_contrast": "0",
+      "selective_path_joint_contrasts": [
+        "0",
+        "0"
+      ],
+      "complementary_pointer_joint_contrasts": [
+        "1/524288",
+        "-1/524288"
+      ],
+      "pooled_complementary_contrast": "0",
+      "cut_gateway_contrast": "0"
+    },
+    {
+      "core_row": 9899527,
+      "leaves": 19,
+      "coherent_and_passively_copied_appointment_contrast": "1/524288",
+      "unread_orthogonal_pointer_contrast": "0",
+      "selective_path_joint_contrasts": [
+        "0",
+        "0"
+      ],
+      "complementary_pointer_joint_contrasts": [
+        "1/1048576",
+        "-1/1048576"
+      ],
+      "pooled_complementary_contrast": "0",
+      "cut_gateway_contrast": "0"
+    }
+  ],
+  "charged_shortlist": {
+    "receipt_sha256": "1573b62cfd0b96d4c27e1d5d5a1bc42c26c871c1094ed38e13111d16180f50b3",
+    "resolved_events": 424629,
+    "positive_additive_work_floor_in_microradians": 86191
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "sources": {
+    "quarks": {
+      "title": "PDG quark masses and charges",
+      "url": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf"
+    },
+    "leptons": {
+      "title": "PDG lepton masses and neutrino mixing",
+      "url": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf"
+    },
+    "bosons": {
+      "title": "PDG gauge and Higgs bosons",
+      "url": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf"
+    },
+    "nucleons": {
+      "title": "CODATA proton and neutron masses",
+      "url": "https://www.physics.nist.gov/cuu/pdf/wall_2022.pdf"
+    }
+  },
+  "targets": {
+    "u": {
+      "charge": "+2/3 e",
+      "value": "2.16 ± 0.07 MeV",
+      "quantity": "Running quark mass × c²",
+      "interpretation": "MS-bar at 2 GeV, with the PDG 90% interval. Comparing a colour-singlet energy to this parameter requires an interaction and a matching calculation.",
+      "source": "quarks"
+    },
+    "d": {
+      "charge": "−1/3 e",
+      "value": "4.70 ± 0.07 MeV",
+      "quantity": "Running quark mass × c²",
+      "interpretation": "MS-bar at 2 GeV, with the PDG 90% interval. Comparing a colour-singlet energy to this parameter requires an interaction and a matching calculation.",
+      "source": "quarks"
+    },
+    "s": {
+      "charge": "−1/3 e",
+      "value": "92.9 ± 0.7 MeV",
+      "quantity": "Running quark mass × c²",
+      "interpretation": "MS-bar at 2 GeV, with the PDG 90% interval. Comparing a colour-singlet energy to this parameter requires an interaction and a matching calculation.",
+      "source": "quarks"
+    },
+    "c": {
+      "charge": "+2/3 e",
+      "value": "1.2729 ± 0.0045 GeV",
+      "quantity": "Running quark mass × c²",
+      "interpretation": "MS-bar at the quark’s own running mass, with the PDG 90% interval. Comparing a colour-singlet energy to this parameter requires an interaction and a matching calculation.",
+      "source": "quarks"
+    },
+    "b": {
+      "charge": "−1/3 e",
+      "value": "4.186 ± 0.006 GeV",
+      "quantity": "Running quark mass × c²",
+      "interpretation": "MS-bar at the quark’s own running mass, with the PDG 90% interval. Comparing a colour-singlet energy to this parameter requires an interaction and a matching calculation.",
+      "source": "quarks"
+    },
+    "t": {
+      "charge": "+2/3 e",
+      "value": "172.60 ± 0.27 GeV",
+      "quantity": "Direct reconstructed mass × c²",
+      "interpretation": "Direct event-kinematics determination. An isolated quark target and a material constituent gap use different mass definitions.",
+      "source": "quarks"
+    },
+    "e": {
+      "charge": "−1 e (conjugate +1 e)",
+      "quantity": "Rest energy mc²",
+      "value": "0.51099895069(16) MeV",
+      "interpretation": "The three charged leptons share their electric charge. Mass, weak daughters and spatial spin on the enrolled source distinguish their roles.",
+      "source": "leptons"
+    },
+    "mu": {
+      "charge": "−1 e (conjugate +1 e)",
+      "quantity": "Rest energy mc²",
+      "value": "105.6583755(23) MeV",
+      "interpretation": "The three charged leptons share their electric charge. Mass, weak daughters and spatial spin on the enrolled source distinguish their roles.",
+      "source": "leptons"
+    },
+    "tau": {
+      "charge": "−1 e (conjugate +1 e)",
+      "quantity": "Rest energy mc²",
+      "value": "1776.93(9) MeV",
+      "interpretation": "The three charged leptons share their electric charge. Mass, weak daughters and spatial spin on the enrolled source distinguish their roles.",
+      "source": "leptons"
+    },
+    "nu-e": {
+      "charge": "0 e in the Standard Model",
+      "quantity": "Effective electron-neutrino mass × c²",
+      "value": "mβc² < 0.45 eV (90% confidence)",
+      "interpretation": "The electron weak-flavour tag superposes propagation mass components. The tritium endpoint bounds a weighted combination of their squared masses.",
+      "source": "leptons"
+    },
+    "nu-mu": {
+      "charge": "0 e in the Standard Model",
+      "quantity": "Propagation mass comparison",
+      "value": "Δm²₃₂ = (2.445 ± 0.023) × 10⁻³ eV²/c⁴ (normal ordering)",
+      "interpretation": "The muon weak-flavour tag superposes propagation mass components. The oscillation frequency measures a squared-mass difference shared by the flavour channels.",
+      "source": "leptons"
+    },
+    "nu-tau": {
+      "charge": "0 e in the Standard Model",
+      "quantity": "Propagation mass comparison",
+      "value": "Δm²₃₂ = (2.445 ± 0.023) × 10⁻³ eV²/c⁴ (normal ordering)",
+      "interpretation": "The tau weak-flavour tag superposes propagation mass components. The oscillation frequency measures a squared-mass difference shared by the flavour channels.",
+      "source": "leptons"
+    },
+    "photon": {
+      "charge": "0 e in the Standard Model",
+      "quantity": "Invariant mass × c²",
+      "value": "0 in the theory, experimental bound mc² < 10⁻¹⁸ eV",
+      "interpretation": "A photon in flight carries energy hν and has no rest frame. A zero local oscillation frequency alone does not determine its mass.",
+      "source": "bosons"
+    },
+    "gluon": {
+      "charge": "0 e",
+      "quantity": "Gauge-field mass parameter × c²",
+      "value": "0 in the QCD Lagrangian",
+      "interpretation": "A colour-singlet hadron can have a rest mass. A confined gluon has no isolated free-particle weighing experiment.",
+      "source": "bosons"
+    },
+    "W": {
+      "charge": "±1 e",
+      "quantity": "Resonance mass × c²",
+      "value": "80.3625 ± 0.0077 GeV",
+      "interpretation": "The two charge signs are identified through distinct charged daughters.",
+      "source": "bosons"
+    },
+    "Z": {
+      "charge": "0 e",
+      "quantity": "Resonance mass × c²",
+      "value": "91.1879 ± 0.0020 GeV",
+      "interpretation": "When this line fixes the model energy unit, another measured line is required for an independent mass comparison.",
+      "source": "bosons"
+    },
+    "H": {
+      "charge": "0 e",
+      "quantity": "Resonance mass × c²",
+      "value": "125.13 ± 0.11 GeV",
+      "interpretation": "Observed decay channels, spin and couplings distinguish this resonance from a general scalar oscillator.",
+      "source": "bosons"
+    },
+    "proton": {
+      "charge": "+1 e",
+      "quantity": "Composite rest energy mc²",
+      "value": "938.27208943(29) MeV",
+      "interpretation": "Bulk charge, the signed spatial charge distribution and the mass of the bound object are independent comparisons.",
+      "source": "nucleons"
+    },
+    "neutron": {
+      "charge": "0 e",
+      "quantity": "Composite rest energy mc²",
+      "value": "939.56542194(48) MeV",
+      "interpretation": "Bulk charge, the signed spatial charge distribution and the mass of the bound object are independent comparisons.",
+      "source": "nucleons"
+    }
+  }
+}

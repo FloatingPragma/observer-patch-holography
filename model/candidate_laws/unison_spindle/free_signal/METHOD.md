@@ -1,7 +1,7 @@
 # Transmission to the next two partners
 
 [Measurements](README.md) · [Law](../../unison_loom/law.py) ·
-[Load pass](../../chime/sphere.py) · [Proof](Signal.lean)
+[Load pass](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) · [Proof](Signal.lean)
 
 ## 1 · Isolate the inputs without selecting the outcome
 

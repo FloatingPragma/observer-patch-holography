@@ -1,0 +1,32 @@
+{
+  "blank": {
+    "compatible": true,
+    "largest_lower": 0.0,
+    "smallest_upper": 2.910383045673453e-11,
+    "readings": 10
+  },
+  "ordinary": {
+    "compatible": true,
+    "largest_lower": 0.0833333093259066,
+    "smallest_upper": 0.08333333954215079,
+    "readings": 10
+  },
+  "held": {
+    "compatible": true,
+    "largest_lower": 0.1439393266447065,
+    "smallest_upper": 0.14393940940499356,
+    "readings": 10
+  },
+  "doubled_coupling": {
+    "compatible": true,
+    "largest_lower": 0.28787852315908274,
+    "smallest_upper": 0.28787884302437405,
+    "readings": 10
+  },
+  "changed_outer_profile": {
+    "compatible": false,
+    "largest_lower": 0.15912041840330166,
+    "smallest_upper": 0.1297233662917291,
+    "readings": 10
+  }
+}

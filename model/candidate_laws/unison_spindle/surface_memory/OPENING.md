@@ -67,7 +67,7 @@ comparisons.
 
 ## Why the first sign stays fair
 
-The two [port projectors](../../chime/ports.py) have rank one
+The two [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) have rank one
 and orthogonal ranges. The first turn is
 
 $$

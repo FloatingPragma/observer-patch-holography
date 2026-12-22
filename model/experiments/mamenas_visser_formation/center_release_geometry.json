@@ -1,0 +1,1173 @@
+{
+  "archive": {
+    "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "array_hashes": {
+      "click_words": "559b6f52c35b85d14f4072f73d42bbd7e90373fbe9c0ddf5df422d53ee0b25ea",
+      "owner_bytes": "2b6beca0d1955ac68d5e8349065017f86ea5b8c8ab012dc02ad68047b1d70cef",
+      "sign_banks": "46a1c058c70c7f6d0025f1e55ff3b0a2222c7f1eb17a7891df2e7c310985e7fe",
+      "words": "f2e8ea89d0520d377d14ab6f5205d7456f3209be8f16f4c8c78dff1736df04ef"
+    },
+    "topology_digest": "190ae110262dee883df8d1dac4c449a7ac9629e8a3dd56d06f42b80cd8e5a802",
+    "sweep": 1,
+    "center_reference_visits": 1.078509926,
+    "sector_word": 1024,
+    "comparison_banks": [
+      0,
+      0,
+      0,
+      130,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      76,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      192,
+      0,
+      5,
+      0,
+      0,
+      79,
+      0,
+      228,
+      0,
+      41,
+      117,
+      12,
+      34
+    ],
+    "two_station_click_words": [
+      3269,
+      3073
+    ],
+    "ports_with_no_turn_on_cut": [
+      1,
+      3,
+      8,
+      9
+    ]
+  },
+  "matched_copy_instrument": {
+    "ruler_source": "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refined_geometry/README.md#reconstructing-an-enclosed-volume",
+    "ordinary_axis_reference_expected_half_round_trip": 1.25,
+    "copy_scope": "Independent isolated-link acquisitions on replayed first-cut stocks",
+    "clock_unit": "Auxiliary half-rate clock ticks",
+    "clock_rate_per_unit_mark_opportunity": 0.5,
+    "seeds": [
+      2026113017,
+      2026113019
+    ],
+    "round_trips_per_finite_edge_and_bank": 1048576,
+    "comparison_opportunities_per_zero_rate_edge_and_bank": 1048576,
+    "simultaneous_confidence": 0.99
+  },
+  "edge_readings": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "negative_rate": 0.30555143288,
+      "expected_half_round_trip": 1.6363857151,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 3432982,
+          "half_round_trip": 1.636973381,
+          "interval": [
+            1.631581734,
+            1.6423849661
+          ]
+        },
+        {
+          "total_clock_ticks": 3426736,
+          "half_round_trip": 1.6339950562,
+          "interval": [
+            1.6286113595,
+            1.6393986631
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        0,
+        5
+      ],
+      "negative_rate": 0.16529465061,
+      "expected_half_round_trip": 3.0249012787,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 6342215,
+          "half_round_trip": 3.0242037773,
+          "interval": [
+            3.0151506249,
+            3.0332898098
+          ]
+        },
+        {
+          "total_clock_ticks": 6338349,
+          "half_round_trip": 3.0223603249,
+          "interval": [
+            3.0133120053,
+            3.0314415073
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        0,
+        7
+      ],
+      "negative_rate": 0.076156712253,
+      "expected_half_round_trip": 6.5654094723,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 13755281,
+          "half_round_trip": 6.5590291023,
+          "interval": [
+            6.5407562071,
+            6.5773678555
+          ]
+        },
+        {
+          "total_clock_ticks": 13764370,
+          "half_round_trip": 6.5633630753,
+          "interval": [
+            6.5450789047,
+            6.5817131442
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        0,
+        10
+      ],
+      "negative_rate": 0.5,
+      "expected_half_round_trip": 1.0,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2098150,
+          "half_round_trip": 1.0004758835,
+          "interval": [
+            0.99680473703,
+            1.0041610298
+          ]
+        },
+        {
+          "total_clock_ticks": 2101340,
+          "half_round_trip": 1.001996994,
+          "interval": [
+            0.99832166071,
+            1.0056863414
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        0,
+        11
+      ],
+      "negative_rate": 0.47919327327,
+      "expected_half_round_trip": 1.0434203231,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2190660,
+          "half_round_trip": 1.044588089,
+          "interval": [
+            1.0407957323,
+            1.0483948571
+          ]
+        },
+        {
+          "total_clock_ticks": 2189462,
+          "half_round_trip": 1.0440168381,
+          "interval": [
+            1.0402260483,
+            1.0478220339
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        1,
+        5
+      ],
+      "negative_rate": 0.097984621093,
+      "expected_half_round_trip": 5.1028415931,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 10695173,
+          "half_round_trip": 5.0998558998,
+          "interval": [
+            5.0853817309,
+            5.1143823134
+          ]
+        },
+        {
+          "total_clock_ticks": 10698174,
+          "half_round_trip": 5.1012868881,
+          "interval": [
+            5.0868089908,
+            5.1158170435
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        1,
+        7
+      ],
+      "negative_rate": 0.26398640557,
+      "expected_half_round_trip": 1.8940369256,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 3974678,
+          "half_round_trip": 1.8952741623,
+          "interval": [
+            1.8891951758,
+            1.9013754966
+          ]
+        },
+        {
+          "total_clock_ticks": 3968968,
+          "half_round_trip": 1.8925514221,
+          "interval": [
+            1.886479661,
+            1.8986455056
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        1,
+        8
+      ],
+      "negative_rate": 0.0,
+      "expected_half_round_trip": null,
+      "simulated_clock_readings": [
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        },
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        }
+      ]
+    },
+    {
+      "edge": [
+        1,
+        9
+      ],
+      "negative_rate": 0.0,
+      "expected_half_round_trip": null,
+      "simulated_clock_readings": [
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        },
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        }
+      ]
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "negative_rate": 0.05756430971,
+      "expected_half_round_trip": 8.6859375631,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 18216916,
+          "half_round_trip": 8.6865024567,
+          "interval": [
+            8.6626979032,
+            8.7103927162
+          ]
+        },
+        {
+          "total_clock_ticks": 18211912,
+          "half_round_trip": 8.6841163635,
+          "interval": [
+            8.6603180114,
+            8.7080003995
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        2,
+        4
+      ],
+      "negative_rate": 0.032702585415,
+      "expected_half_round_trip": 15.289311033,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 32065278,
+          "half_round_trip": 15.289916039,
+          "interval": [
+            15.248960278,
+            15.331019111
+          ]
+        },
+        {
+          "total_clock_ticks": 32055571,
+          "half_round_trip": 15.28528738,
+          "interval": [
+            15.244343638,
+            15.326378392
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        2,
+        6
+      ],
+      "negative_rate": 0.27273713307,
+      "expected_half_round_trip": 1.8332670523,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 3843422,
+          "half_round_trip": 1.8326864243,
+          "interval": [
+            1.8267736251,
+            1.8386209873
+          ]
+        },
+        {
+          "total_clock_ticks": 3847682,
+          "half_round_trip": 1.8347177505,
+          "interval": [
+            1.8287995544,
+            1.8406577296
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        2,
+        10
+      ],
+      "negative_rate": 0.5,
+      "expected_half_round_trip": 1.0,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2099272,
+          "half_round_trip": 1.0010108948,
+          "interval": [
+            0.99733827564,
+            1.0046975188
+          ]
+        },
+        {
+          "total_clock_ticks": 2099926,
+          "half_round_trip": 1.0013227463,
+          "interval": [
+            0.99764926877,
+            1.0050102316
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        2,
+        11
+      ],
+      "negative_rate": 0.4806088068,
+      "expected_half_round_trip": 1.040347145,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2181108,
+          "half_round_trip": 1.0400333405,
+          "interval": [
+            1.0362534797,
+            1.0438275701
+          ]
+        },
+        {
+          "total_clock_ticks": 2182251,
+          "half_round_trip": 1.0405783653,
+          "interval": [
+            1.0367970091,
+            1.0443740956
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "negative_rate": 0.14387135088,
+      "expected_half_round_trip": 3.4753270679,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 7296376,
+          "half_round_trip": 3.479183197,
+          "interval": [
+            3.4689386491,
+            3.4894648697
+          ]
+        },
+        {
+          "total_clock_ticks": 7284251,
+          "half_round_trip": 3.4734015465,
+          "interval": [
+            3.4631721226,
+            3.4836680411
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        3,
+        6
+      ],
+      "negative_rate": 0.11373385043,
+      "expected_half_round_trip": 4.3962285469,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 9209366,
+          "half_round_trip": 4.3913679123,
+          "interval": [
+            4.3787407909,
+            4.4040406686
+          ]
+        },
+        {
+          "total_clock_ticks": 9213688,
+          "half_round_trip": 4.3934288025,
+          "interval": [
+            4.3807963047,
+            4.4061069544
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        3,
+        8
+      ],
+      "negative_rate": 0.0,
+      "expected_half_round_trip": null,
+      "simulated_clock_readings": [
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        },
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        }
+      ]
+    },
+    {
+      "edge": [
+        3,
+        9
+      ],
+      "negative_rate": 0.0,
+      "expected_half_round_trip": null,
+      "simulated_clock_readings": [
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        },
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        }
+      ]
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "negative_rate": 0.039200376288,
+      "expected_half_round_trip": 12.754979604,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 26730179,
+          "half_round_trip": 12.745942593,
+          "interval": [
+            12.711592605,
+            12.780416158
+          ]
+        },
+        {
+          "total_clock_ticks": 26765312,
+          "half_round_trip": 12.762695312,
+          "interval": [
+            12.72830182,
+            12.79721254
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        4,
+        9
+      ],
+      "negative_rate": 0.14387135088,
+      "expected_half_round_trip": 3.4753270679,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 7283582,
+          "half_round_trip": 3.4730825424,
+          "interval": [
+            3.4628539531,
+            3.4833481996
+          ]
+        },
+        {
+          "total_clock_ticks": 7305041,
+          "half_round_trip": 3.483314991,
+          "interval": [
+            3.473059635,
+            3.4936075103
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        4,
+        11
+      ],
+      "negative_rate": 0.49818410153,
+      "expected_half_round_trip": 1.003645035,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2105497,
+          "half_round_trip": 1.0039792061,
+          "interval": [
+            1.0002984175,
+            1.0076740272
+          ]
+        },
+        {
+          "total_clock_ticks": 2104077,
+          "half_round_trip": 1.0033020973,
+          "interval": [
+            0.99962317214,
+            1.0069950488
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        5,
+        9
+      ],
+      "negative_rate": 0.097984621093,
+      "expected_half_round_trip": 5.1028415931,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 10707161,
+          "half_round_trip": 5.1055722237,
+          "interval": [
+            5.0910831609,
+            5.1201135845
+          ]
+        },
+        {
+          "total_clock_ticks": 10694652,
+          "half_round_trip": 5.0996074677,
+          "interval": [
+            5.0851339461,
+            5.1141332316
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        5,
+        11
+      ],
+      "negative_rate": 0.49999971528,
+      "expected_half_round_trip": 1.0000005694,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2099013,
+          "half_round_trip": 1.000887394,
+          "interval": [
+            0.99721511476,
+            1.0045736769
+          ]
+        },
+        {
+          "total_clock_ticks": 2100631,
+          "half_round_trip": 1.0016589165,
+          "interval": [
+            0.99798451367,
+            1.0053473302
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        6,
+        7
+      ],
+      "negative_rate": 0.12111905049,
+      "expected_half_round_trip": 4.1281697468,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 8648854,
+          "half_round_trip": 4.1240949631,
+          "interval": [
+            4.1121653088,
+            4.1360677588
+          ]
+        },
+        {
+          "total_clock_ticks": 8651258,
+          "half_round_trip": 4.1252412796,
+          "interval": [
+            4.1133086329,
+            4.1372170784
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        6,
+        8
+      ],
+      "negative_rate": 0.11373385043,
+      "expected_half_round_trip": 4.3962285469,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 9214279,
+          "half_round_trip": 4.3937106133,
+          "interval": [
+            4.3810773803,
+            4.406389503
+          ]
+        },
+        {
+          "total_clock_ticks": 9218105,
+          "half_round_trip": 4.3955349922,
+          "interval": [
+            4.3828969999,
+            4.4082186584
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        6,
+        10
+      ],
+      "negative_rate": 0.5,
+      "expected_half_round_trip": 1.0,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2094646,
+          "half_round_trip": 0.99880504608,
+          "interval": [
+            0.99513849921,
+            1.0024855773
+          ]
+        },
+        {
+          "total_clock_ticks": 2096091,
+          "half_round_trip": 0.99949407578,
+          "interval": [
+            0.99582563202,
+            1.0031765103
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        7,
+        8
+      ],
+      "negative_rate": 0.26398640557,
+      "expected_half_round_trip": 1.8940369256,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 3966720,
+          "half_round_trip": 1.8914794922,
+          "interval": [
+            1.8854105758,
+            1.897570721
+          ]
+        },
+        {
+          "total_clock_ticks": 3975722,
+          "half_round_trip": 1.8957719803,
+          "interval": [
+            1.8896916728,
+            1.9018746402
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        7,
+        10
+      ],
+      "negative_rate": 0.5,
+      "expected_half_round_trip": 1.0,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2099440,
+          "half_round_trip": 1.0010910034,
+          "interval": [
+            0.99741816378,
+            1.0047778487
+          ]
+        },
+        {
+          "total_clock_ticks": 2095528,
+          "half_round_trip": 0.99922561646,
+          "interval": [
+            0.99555791175,
+            1.0029073094
+          ]
+        }
+      ]
+    },
+    {
+      "edge": [
+        8,
+        9
+      ],
+      "negative_rate": 0.0,
+      "expected_half_round_trip": null,
+      "simulated_clock_readings": [
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        },
+        {
+          "negative_marks": 0,
+          "negative_rate_upper": 8.9575003255e-06,
+          "half_round_trip": null,
+          "interval": null
+        }
+      ]
+    },
+    {
+      "edge": [
+        10,
+        11
+      ],
+      "negative_rate": 0.5,
+      "expected_half_round_trip": 1.0,
+      "simulated_clock_readings": [
+        {
+          "total_clock_ticks": 2094518,
+          "half_round_trip": 0.99874401093,
+          "interval": [
+            0.99507763209,
+            1.0024243735
+          ]
+        },
+        {
+          "total_clock_ticks": 2099996,
+          "half_round_trip": 1.0013561249,
+          "interval": [
+            0.99768255549,
+            1.0050437024
+          ]
+        }
+      ]
+    }
+  ],
+  "triangle_readings": [
+    {
+      "triangle": [
+        0,
+        1,
+        5
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        1,
+        5
+      ],
+      "direct_minus_two_legs": 0.44155459929,
+      "simultaneous_lower_bounds": [
+        0.40970695495,
+        0.41596882043
+      ]
+    },
+    {
+      "triangle": [
+        0,
+        1,
+        7
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        0,
+        7
+      ],
+      "direct_minus_two_legs": 3.0349868316,
+      "simultaneous_lower_bounds": [
+        2.9969957444,
+        3.007034736
+      ]
+    },
+    {
+      "triangle": [
+        0,
+        5,
+        11
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        0,
+        5
+      ],
+      "direct_minus_two_legs": 0.98148038621,
+      "simultaneous_lower_bounds": [
+        0.96218209084,
+        0.9601426412
+      ]
+    },
+    {
+      "triangle": [
+        0,
+        7,
+        10
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        0,
+        7
+      ],
+      "direct_minus_two_legs": 4.5654094723,
+      "simultaneous_lower_bounds": [
+        4.5318173286,
+        4.5364852539
+      ]
+    },
+    {
+      "triangle": [
+        0,
+        10,
+        11
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        0,
+        11
+      ],
+      "direct_minus_two_legs": -0.95657967694,
+      "simultaneous_lower_bounds": [
+        -0.96578967107,
+        -0.97050399545
+      ]
+    },
+    {
+      "triangle": [
+        1,
+        5,
+        9
+      ],
+      "nonreturning_edges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        1,
+        7,
+        8
+      ],
+      "nonreturning_edges": [
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        1,
+        8,
+        9
+      ],
+      "nonreturning_edges": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        2,
+        3,
+        4
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        2,
+        4
+      ],
+      "direct_minus_two_legs": 3.1280464023,
+      "simultaneous_lower_bounds": [
+        3.0491026924,
+        3.0526751972
+      ]
+    },
+    {
+      "triangle": [
+        2,
+        3,
+        6
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        2,
+        3
+      ],
+      "direct_minus_two_legs": 2.4564419638,
+      "simultaneous_lower_bounds": [
+        2.4200362473,
+        2.4135533274
+      ]
+    },
+    {
+      "triangle": [
+        2,
+        4,
+        11
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        2,
+        4
+      ],
+      "direct_minus_two_legs": 13.245318853,
+      "simultaneous_lower_bounds": [
+        13.197458681,
+        13.192974493
+      ]
+    },
+    {
+      "triangle": [
+        2,
+        6,
+        10
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        2,
+        6
+      ],
+      "direct_minus_two_legs": -0.16673294767,
+      "simultaneous_lower_bounds": [
+        -0.18040947097,
+        -0.17938718747
+      ]
+    },
+    {
+      "triangle": [
+        2,
+        10,
+        11
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        2,
+        11
+      ],
+      "direct_minus_two_legs": -0.95965285503,
+      "simultaneous_lower_bounds": [
+        -0.9708684126,
+        -0.97325692489
+      ]
+    },
+    {
+      "triangle": [
+        3,
+        4,
+        9
+      ],
+      "nonreturning_edges": [
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        3,
+        6,
+        8
+      ],
+      "nonreturning_edges": [
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        3,
+        8,
+        9
+      ],
+      "nonreturning_edges": [
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "triangle": [
+        4,
+        5,
+        9
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        4,
+        5
+      ],
+      "direct_minus_two_legs": 4.1768109426,
+      "simultaneous_lower_bounds": [
+        4.1081308213,
+        4.1205610776
+      ]
+    },
+    {
+      "triangle": [
+        4,
+        5,
+        11
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        4,
+        5
+      ],
+      "direct_minus_two_legs": 10.751333999,
+      "simultaneous_lower_bounds": [
+        10.699344901,
+        10.715959441
+      ]
+    },
+    {
+      "triangle": [
+        6,
+        7,
+        8
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        6,
+        8
+      ],
+      "direct_minus_two_legs": -1.6259781254,
+      "simultaneous_lower_bounds": [
+        -1.6525610995,
+        -1.6561947187
+      ]
+    },
+    {
+      "triangle": [
+        6,
+        7,
+        10
+      ],
+      "nonreturning_edges": [],
+      "tested_edge": [
+        6,
+        7
+      ],
+      "direct_minus_two_legs": 2.1281697468,
+      "simultaneous_lower_bounds": [
+        2.1049018828,
+        2.1072248133
+      ]
+    }
+  ],
+  "nonreturning_native_edges": 5,
+  "triangles_with_all_three_finite_returns": 14,
+  "certified_triangle_violations_in_both_banks": 10
+}

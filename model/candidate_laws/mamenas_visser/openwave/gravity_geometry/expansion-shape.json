@@ -1,0 +1,544 @@
+{
+  "source_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "covariance_used": true,
+  "redshifts": [
+    0.51,
+    0.706,
+    0.934,
+    1.321,
+    1.484,
+    2.33
+  ],
+  "seed": 280028,
+  "constraints": [
+    {
+      "interval": [
+        0.0,
+        0.51
+      ],
+      "observable": "lower integral bound",
+      "value": -0.0174120687455,
+      "standard_error": 0.374369179392,
+      "violation_in_sigma": 0.0465104226096
+    },
+    {
+      "interval": [
+        0.0,
+        0.706
+      ],
+      "observable": "lower integral bound",
+      "value": -0.378236704045,
+      "standard_error": 0.410139273453,
+      "violation_in_sigma": 0.9222152779
+    },
+    {
+      "interval": [
+        0.51,
+        0.706
+      ],
+      "observable": "lower integral bound",
+      "value": -0.287561453718,
+      "standard_error": 0.274667158208,
+      "violation_in_sigma": 1.04694516663
+    },
+    {
+      "interval": [
+        0.51,
+        0.706
+      ],
+      "observable": "upper integral bound",
+      "value": 0.265865358014,
+      "standard_error": 0.234416977168,
+      "violation_in_sigma": -1.13415573064
+    },
+    {
+      "interval": [
+        0.51,
+        0.706
+      ],
+      "observable": "endpoint monotonicity",
+      "value": -0.17777594248,
+      "standard_error": 0.862437412659,
+      "violation_in_sigma": 0.206131992734
+    },
+    {
+      "interval": [
+        0.0,
+        0.934
+      ],
+      "observable": "lower integral bound",
+      "value": -0.928694757687,
+      "standard_error": 0.347504006077,
+      "violation_in_sigma": 2.67247209082
+    },
+    {
+      "interval": [
+        0.51,
+        0.934
+      ],
+      "observable": "lower integral bound",
+      "value": -0.455653898326,
+      "standard_error": 0.273113413144,
+      "violation_in_sigma": 1.66836880357
+    },
+    {
+      "interval": [
+        0.51,
+        0.934
+      ],
+      "observable": "upper integral bound",
+      "value": 0.182038968737,
+      "standard_error": 0.236297161877,
+      "violation_in_sigma": -0.770381528457
+    },
+    {
+      "interval": [
+        0.51,
+        0.934
+      ],
+      "observable": "endpoint monotonicity",
+      "value": -1.10560087516,
+      "standard_error": 0.755349907872,
+      "violation_in_sigma": 1.4636936652
+    },
+    {
+      "interval": [
+        0.706,
+        0.934
+      ],
+      "observable": "lower integral bound",
+      "value": -0.0548590213688,
+      "standard_error": 0.257695648035,
+      "violation_in_sigma": 0.212882995064
+    },
+    {
+      "interval": [
+        0.706,
+        0.934
+      ],
+      "observable": "upper integral bound",
+      "value": -0.0615263620792,
+      "standard_error": 0.231280555364,
+      "violation_in_sigma": 0.266024793924
+    },
+    {
+      "interval": [
+        0.706,
+        0.934
+      ],
+      "observable": "endpoint monotonicity",
+      "value": -0.92782493268,
+      "standard_error": 0.689639852436,
+      "violation_in_sigma": 1.34537603853
+    },
+    {
+      "interval": [
+        0.0,
+        1.321
+      ],
+      "observable": "lower integral bound",
+      "value": -0.103026009926,
+      "standard_error": 0.641390619748,
+      "violation_in_sigma": 0.160629118596
+    },
+    {
+      "interval": [
+        0.51,
+        1.321
+      ],
+      "observable": "lower integral bound",
+      "value": -0.131153599319,
+      "standard_error": 0.491746836632,
+      "violation_in_sigma": 0.266709594347
+    },
+    {
+      "interval": [
+        0.51,
+        1.321
+      ],
+      "observable": "upper integral bound",
+      "value": 0.178657884203,
+      "standard_error": 0.410919158968,
+      "violation_in_sigma": -0.434776233486
+    },
+    {
+      "interval": [
+        0.51,
+        1.321
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 0.11050374105,
+      "standard_error": 0.83126816252,
+      "violation_in_sigma": -0.132933926779
+    },
+    {
+      "interval": [
+        0.706,
+        1.321
+      ],
+      "observable": "lower integral bound",
+      "value": 0.121225683424,
+      "standard_error": 0.452703025129,
+      "violation_in_sigma": -0.267781915947
+    },
+    {
+      "interval": [
+        0.706,
+        1.321
+      ],
+      "observable": "upper integral bound",
+      "value": -0.0324797404502,
+      "standard_error": 0.378835895896,
+      "violation_in_sigma": 0.085735646495
+    },
+    {
+      "interval": [
+        0.706,
+        1.321
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 0.28827968353,
+      "standard_error": 0.772046890264,
+      "violation_in_sigma": -0.373396599566
+    },
+    {
+      "interval": [
+        0.934,
+        1.321
+      ],
+      "observable": "lower integral bound",
+      "value": 0.0235378211241,
+      "standard_error": 0.406360908828,
+      "violation_in_sigma": -0.0579234385316
+    },
+    {
+      "interval": [
+        0.934,
+        1.321
+      ],
+      "observable": "upper integral bound",
+      "value": 0.198289061679,
+      "standard_error": 0.358568741318,
+      "violation_in_sigma": -0.553001527546
+    },
+    {
+      "interval": [
+        0.934,
+        1.321
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 1.21610461621,
+      "standard_error": 0.650239643004,
+      "violation_in_sigma": -1.87024065557
+    },
+    {
+      "interval": [
+        0.0,
+        1.484
+      ],
+      "observable": "lower integral bound",
+      "value": 1.54397560568,
+      "standard_error": 1.68408340927,
+      "violation_in_sigma": -0.916804712392
+    },
+    {
+      "interval": [
+        0.51,
+        1.484
+      ],
+      "observable": "lower integral bound",
+      "value": 1.07690223346,
+      "standard_error": 1.22651429419,
+      "violation_in_sigma": -0.878018494004
+    },
+    {
+      "interval": [
+        0.51,
+        1.484
+      ],
+      "observable": "upper integral bound",
+      "value": -0.491723698396,
+      "standard_error": 0.816247090699,
+      "violation_in_sigma": 0.602420154386
+    },
+    {
+      "interval": [
+        0.51,
+        1.484
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 1.17562265284,
+      "standard_error": 1.44051287008,
+      "violation_in_sigma": -0.816113953061
+    },
+    {
+      "interval": [
+        0.706,
+        1.484
+      ],
+      "observable": "lower integral bound",
+      "value": 1.19929248886,
+      "standard_error": 1.10159235631,
+      "violation_in_sigma": -1.08868991509
+    },
+    {
+      "interval": [
+        0.706,
+        1.484
+      ],
+      "observable": "upper integral bound",
+      "value": -0.690795307743,
+      "standard_error": 0.794199777914,
+      "violation_in_sigma": 0.869800429255
+    },
+    {
+      "interval": [
+        0.706,
+        1.484
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 1.35339859532,
+      "standard_error": 1.40716984463,
+      "violation_in_sigma": -0.961787662298
+    },
+    {
+      "interval": [
+        0.934,
+        1.484
+      ],
+      "observable": "lower integral bound",
+      "value": 0.967997230813,
+      "standard_error": 0.977566256725,
+      "violation_in_sigma": -0.99021137867
+    },
+    {
+      "interval": [
+        0.934,
+        1.484
+      ],
+      "observable": "upper integral bound",
+      "value": -0.397053137659,
+      "standard_error": 0.779570451417,
+      "violation_in_sigma": 0.509322970025
+    },
+    {
+      "interval": [
+        0.934,
+        1.484
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 2.281223528,
+      "standard_error": 1.34420317073,
+      "violation_in_sigma": -1.69708238879
+    },
+    {
+      "interval": [
+        1.321,
+        1.484
+      ],
+      "observable": "lower integral bound",
+      "value": 0.750173486531,
+      "standard_error": 0.8728163472,
+      "violation_in_sigma": -0.859486063635
+    },
+    {
+      "interval": [
+        1.321,
+        1.484
+      ],
+      "observable": "upper integral bound",
+      "value": -0.677881696576,
+      "standard_error": 0.824900953859,
+      "violation_in_sigma": 0.821773442502
+    },
+    {
+      "interval": [
+        1.321,
+        1.484
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 1.06511891179,
+      "standard_error": 1.38828507119,
+      "violation_in_sigma": -0.767219164056
+    },
+    {
+      "interval": [
+        0.0,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 4.41188437163,
+      "standard_error": 0.794968591542,
+      "violation_in_sigma": -5.54975934719
+    },
+    {
+      "interval": [
+        0.51,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 2.66958713458,
+      "standard_error": 0.709754199911,
+      "violation_in_sigma": -3.76128402609
+    },
+    {
+      "interval": [
+        0.51,
+        2.33
+      ],
+      "observable": "upper integral bound",
+      "value": 0.707398499213,
+      "standard_error": 0.703889028919,
+      "violation_in_sigma": -1.00498582894
+    },
+    {
+      "interval": [
+        0.51,
+        2.33
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 4.27000266136,
+      "standard_error": 0.729816503081,
+      "violation_in_sigma": -5.85078940164
+    },
+    {
+      "interval": [
+        0.706,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 2.4143336893,
+      "standard_error": 0.684686140967,
+      "violation_in_sigma": -3.52619038833
+    },
+    {
+      "interval": [
+        0.706,
+        2.33
+      ],
+      "observable": "upper integral bound",
+      "value": 0.560433399033,
+      "standard_error": 0.63717916721,
+      "violation_in_sigma": -0.879553864712
+    },
+    {
+      "interval": [
+        0.706,
+        2.33
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 4.44777860384,
+      "standard_error": 0.661575219393,
+      "violation_in_sigma": -6.72301270281
+    },
+    {
+      "interval": [
+        0.934,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 1.79488265838,
+      "standard_error": 0.652717519075,
+      "violation_in_sigma": -2.74986131968
+    },
+    {
+      "interval": [
+        0.934,
+        2.33
+      ],
+      "observable": "upper integral bound",
+      "value": 1.12612304236,
+      "standard_error": 0.57424688459,
+      "violation_in_sigma": -1.96104336406
+    },
+    {
+      "interval": [
+        0.934,
+        2.33
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 5.37560353652,
+      "standard_error": 0.514234346852,
+      "violation_in_sigma": -10.4536065501
+    },
+    {
+      "interval": [
+        1.321,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 1.01262008018,
+      "standard_error": 0.677059451111,
+      "violation_in_sigma": -1.49561471821
+    },
+    {
+      "interval": [
+        1.321,
+        2.33
+      ],
+      "observable": "upper integral bound",
+      "value": 0.488851618062,
+      "standard_error": 0.612185706829,
+      "violation_in_sigma": -0.798534844261
+    },
+    {
+      "interval": [
+        1.321,
+        2.33
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 4.15949892031,
+      "standard_error": 0.6203952274,
+      "violation_in_sigma": -6.7045952912
+    },
+    {
+      "interval": [
+        1.484,
+        2.33
+      ],
+      "observable": "lower integral bound",
+      "value": 0.0524247199047,
+      "standard_error": 0.959481967369,
+      "violation_in_sigma": -0.0546385671515
+    },
+    {
+      "interval": [
+        1.484,
+        2.33
+      ],
+      "observable": "upper integral bound",
+      "value": 0.854544682322,
+      "standard_error": 0.850697422885,
+      "violation_in_sigma": -1.00452247689
+    },
+    {
+      "interval": [
+        1.484,
+        2.33
+      ],
+      "observable": "endpoint monotonicity",
+      "value": 3.09438000852,
+      "standard_error": 1.33002286034,
+      "violation_in_sigma": -2.32656152069
+    }
+  ],
+  "worst": [
+    0.0,
+    0.934,
+    "lower integral bound"
+  ],
+  "statistic": 2.67247209082,
+  "simultaneous_bonferroni_upper_tail": 0.192001325597,
+  "simultaneous_tail_mc": {
+    "exceed": 58511,
+    "draws": 524288,
+    "estimate": 0.111600875854,
+    "exact_binomial_99": [
+      0.110483317051,
+      0.112725490481
+    ]
+  }
+}

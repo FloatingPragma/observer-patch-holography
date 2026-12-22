@@ -1,0 +1,32 @@
+{
+  "headline": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+      "--check"
+    ]
+  ],
+  "full": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.flux_work.measure",
+      "--check"
+    ]
+  ],
+  "mutations": [
+    [
+      "-m",
+      "model.candidate_laws.mamenas_visser.openwave.row_22.flux_work.measure",
+      "--mutate"
+    ],
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/headline.py",
+      "--mutate"
+    ]
+  ],
+  "cross_review": [
+    [
+      "model/candidate_laws/mamenas_visser/openwave/row_22/flux_work/review/audit_check.py",
+      "."
+    ]
+  ]
+}

@@ -183,7 +183,7 @@ departure through the shared refund. An unmeasured delay at one
 of those operations, a history-dependent reference or a different
 unit for each role can change the inference.
 
-For a flat inertial home the [return bound](../../unison_thread/seat_twin/Twin.lean#L22)
+For a flat inertial home the [return bound](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/seat_twin/Twin.lean#L22)
 requires $\tau^2+4R^2\le D^2$ at speed unit one. Four versus
 three violates this even for $R=0$. To make the intervals overlap
 requires relative duration tolerances at least $1/7$ on both

@@ -1,0 +1,174 @@
+{
+  "archive_uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "archive_etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "rows_and_ports": [
+    [
+      6396870,
+      8
+    ],
+    [
+      6396871,
+      10
+    ]
+  ],
+  "source_unit": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "native_to_Lean_port_map": [
+    0,
+    1,
+    10,
+    11,
+    8,
+    2,
+    9,
+    3,
+    7,
+    5,
+    6,
+    4
+  ],
+  "finite_source_and_field_controls": {
+    "step_in_model_units": 0.25,
+    "declared_compensated_source_load": [
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333,
+      0.916666666667,
+      -0.083333333333,
+      -0.083333333333,
+      -0.083333333333
+    ],
+    "first_current_impulses_oriented_face_amplitude": [
+      0.0,
+      5.585053606382,
+      -5.585053606382
+    ],
+    "maximum_Gauss_and_Ampere_residual_bound": 5e-10
+  },
+  "ordinary_records": {
+    "sweeps": 1000,
+    "distinct_replayed_sign_bits_per_arm": 488000,
+    "replayed_detector_bits_per_arm": 48000,
+    "captured_sign_bytes_checked_with_shared_copies": 186,
+    "captured_detector_bits_checked": 240,
+    "all_records_equal": true,
+    "transcript_sha256": {
+      "ordinary": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19",
+      "plus_cycle": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19",
+      "minus_cycle": "44ade2712c4d753eecab6bc582a956692387649dfdfdbe78df8fcd07f3ca5b19"
+    }
+  },
+  "independent_winding_control": {
+    "winding_native_ports": [
+      1,
+      8,
+      9,
+      1
+    ],
+    "arms": [
+      "zero_current",
+      "plus_cycle",
+      "minus_cycle",
+      "reversed_winding",
+      "clear_blank"
+    ],
+    "face_phases_radians": [
+      0.0,
+      1.047197551197,
+      -1.047197551197,
+      -1.047197551197,
+      0.0
+    ],
+    "quadrature_plus_probabilities_X_Y": [
+      [
+        1.0,
+        0.5
+      ],
+      [
+        0.75,
+        0.933012701892
+      ],
+      [
+        0.75,
+        0.066987298108
+      ],
+      [
+        0.75,
+        0.066987298108
+      ],
+      [
+        1.0,
+        0.5
+      ]
+    ],
+    "fresh_scale_per_station_and_quadrature": 65536,
+    "station_plus_counts": [
+      [
+        [
+          65536,
+          32651
+        ],
+        [
+          49089,
+          61198
+        ],
+        [
+          49112,
+          4407
+        ],
+        [
+          49015,
+          4300
+        ],
+        [
+          65536,
+          32659
+        ]
+      ],
+      [
+        [
+          65536,
+          32485
+        ],
+        [
+          49190,
+          61042
+        ],
+        [
+          48973,
+          4385
+        ],
+        [
+          49166,
+          4345
+        ],
+        [
+          65536,
+          32914
+        ]
+      ]
+    ],
+    "simultaneous_99_probability_half_width": 0.007954783276
+  }
+}

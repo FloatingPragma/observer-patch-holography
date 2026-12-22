@@ -1,0 +1,120 @@
+{
+  "candidate": "Mamenas–Visser",
+  "date": "2026-11-29",
+  "payload_sha256": "aebd70bbcea6c2a91de7a6c722cffe86bee800b2d52d2978a81d681f4b0d5592",
+  "previous_source": "549905e0b56d5ce2dd7fbc0c8eec3200e2b28415",
+  "public_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "published_pin": "Interval Echo M10.4",
+  "report_sha256": "83f92bc2477edbd3ec55a4f9aa3306fae5e15bae7983585ad2e331daa4e52812",
+  "review_files_sha256": {
+    "reviews/charge_energy.md": "737bbb49017a68416a8ef5de53173d11cbaf98093263897ff1c7c71ca5fd91aa",
+    "reviews/charge_energy_check.py": "3b92a13637f1e538d10c5d1e55c63b23ce36afef8c7391047e85154d63d04b26",
+    "reviews/filing.md": "9a3db8ad44e2f2468538233d256ad7ed647592b025f14b31b65f9d482205d418",
+    "reviews/spin_loop.md": "e62507b7b15adedf6e14209915c63983e8d4f284686098ac646eb6c95d40a18d",
+    "reviews/spin_loop_check.py": "8dd066be5c4f445a9c96788d3c50ce22e19f85a6742a209da4a489639bf6dc37",
+    "reviews/stability_field.md": "817b0254f5f84e5902cf384f970aa1834420a1ea3bba1e943ddceac5f3a9cd40",
+    "reviews/stability_field_check.py": "66093c73671e807f6662884337e66c1af99bef4842f272a41c1ec78a3d6adfbb"
+  },
+  "rows": {
+    "OW-01": {
+      "grade": "partial",
+      "observed_study_sha256": {
+        "row_01/relational_charge": "9951ad1a4aa5b63d4d10ac4cb60af6c256c150c55d71a1bc0d459079e2eca7e6"
+      },
+      "payload_sha256": "021a2f1a8f19135f4e31ea916d786f98447013901700b5a515c6ae3a2ca7aa96",
+      "remaining": "The two textures still yield the same intrinsic electric readout. The half-charge test and whole-unit electric identification must refer to the same returned winding source.",
+      "reports": [
+        "reviews/charge_energy.md",
+        "reviews/charge_energy_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-02": {
+      "grade": "partial",
+      "observed_study_sha256": {
+        "row_02/balanced_work": "d8a5e1bfcf1dbf377bed906a81680639941e5660e43ee5b7f8625087adb3848d"
+      },
+      "payload_sha256": "ae475ab2a58cb0e07b4cda156d075e61eb43138d36b11c90d0632c768168181d",
+      "remaining": "The rest energy of the complete selected excitation must be distinguished from angular polarization and controller work. The 511 keV calibration must validate a second physical quantity on that source.",
+      "reports": [
+        "reviews/charge_energy.md",
+        "reviews/charge_energy_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-03": {
+      "grade": "partial",
+      "observed_study_sha256": {
+        "row_02/balanced_work": "d8a5e1bfcf1dbf377bed906a81680639941e5660e43ee5b7f8625087adb3848d"
+      },
+      "payload_sha256": "7e1978ca619ab23c3fe9cd8b7fe4fcca1be21eb30bc2bc27c5c03883c267f2b4",
+      "remaining": "An independent rest-energy measurement attached to the oscillator and a phase-lift determination still have to exclude equivalent clocks at the integer sampling times.",
+      "reports": [
+        "reviews/charge_energy.md",
+        "reviews/charge_energy_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-04": {
+      "grade": "demonstrated",
+      "observed_study_sha256": {
+        "row_04/orbital_line": "22824ebaff3cff86a43f39f8fb33c2e5d49a2f952a3f44aee376b89799fc9002"
+      },
+      "payload_sha256": "feb6a91c43951fd76fc77efd84308eb0367870f1425e5d0ae9807e0fae7769e4",
+      "remaining": "The known generator blocks and readout are supplied. This uniform rare mark and the original polarized source have separate preparations. The original endpoint rule lacks independent historical provenance and there is no new public confirmatory registration.",
+      "reports": [
+        "reviews/stability_field.md",
+        "reviews/stability_field_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-05": {
+      "grade": "open",
+      "observed_study_sha256": {
+        "row_05/stationary_current": "8fad01a05dfeb7386b07b616bbe538695b3649c0070af6384d51d06014219e08"
+      },
+      "payload_sha256": "0ccbc015d07707ca3991237bc8a906ae17dfc966b7cdd30f3d8f4cf23333af73",
+      "remaining": "Static magnetostatics, a moment near g=2 and a calibrated Larmor response of a stationary electron source remain open. Earlier transient transfer between faces is consistent with this single-port obstruction.",
+      "reports": [
+        "reviews/stability_field.md",
+        "reviews/stability_field_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-06": {
+      "grade": "open",
+      "observed_study_sha256": {
+        "row_06/transverse_doublet": "d4ded0550e089eb54b96cd27a6939750ffffb3b80fac2648ed2501ec2076ca3c"
+      },
+      "payload_sha256": "ff75bda66808cdbb97f8f2c3510e1ab7c6ea9efdb16b1c1fde579d3ca0f40a01",
+      "remaining": "Field angular momentum ℏ/2 on an identified electron requires a selected, repeatable field doublet in the physical frames. A transported receiver convention or a half-valued average does not discharge that premise.",
+      "reports": [
+        "reviews/spin_loop.md",
+        "reviews/spin_loop_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    },
+    "OW-07": {
+      "grade": "open",
+      "observed_study_sha256": {
+        "row_07/native_loop": "906d2737fc55f18b29bd09df8f60c4811cad96bbb8f78a2de30613b99a165bb6"
+      },
+      "payload_sha256": "e9c079f42635b92b247349bcf0ad9c4ca539a3360bc2a1aef2c5e13ab650da26",
+      "remaining": "The platform requires a negative sign under an actual full rotation of one complete excitation or an exchange of two complete excitations, or a dynamically selected half-turn for partial credit. This path-dependent loop does not supply any of those observations.",
+      "reports": [
+        "reviews/spin_loop.md",
+        "reviews/spin_loop_check.py",
+        "reviews/filing.md"
+      ],
+      "verdict": "HOLD"
+    }
+  },
+  "science_zip_sha256": "21c843fcf4f6145d4fafa75a9b2ab7d68b5f1c9f4562a49f3e283ac466a8a3f9",
+  "scope": "Local versioned electron follow-up, all seven full-credit filings held."
+}

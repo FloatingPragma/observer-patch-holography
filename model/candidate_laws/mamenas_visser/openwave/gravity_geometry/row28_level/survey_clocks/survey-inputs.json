@@ -1,0 +1,312 @@
+{
+  "released_inputs": {
+    "desi-0-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+      "sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+      "bytes": 472
+    },
+    "desi-0-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+      "sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+      "bytes": 2547
+    },
+    "desi-1-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_BGS_BRIGHT-21.35_GCcomb_mean.txt",
+      "sha256": "06fc72ca4f4b4a03973c514bf7568c856716ff76a8c05df02e42b93aca769d59",
+      "bytes": 63
+    },
+    "desi-1-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_BGS_BRIGHT-21.35_GCcomb_cov.txt",
+      "sha256": "06d7260009fa0030171753fe2f8ece92c5e167da5fdf57f3a98aa2dfe9dc142f",
+      "bytes": 15
+    },
+    "desi-2-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.4-0.6_mean.txt",
+      "sha256": "86336445497058eee24ecf255e8a7486d8b46d709daa7a919566a58818dbed0c",
+      "bytes": 98
+    },
+    "desi-2-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.4-0.6_cov.txt",
+      "sha256": "1fc0b21fd34a0e194f3fce2601ea3d1f411b03c7c1006c5b865b9f66991b8740",
+      "bytes": 62
+    },
+    "desi-3-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.6-0.8_mean.txt",
+      "sha256": "6d2f38d0727b2aefcd82fdd5a1c6df5a7d34ad8459437c195d575b5ad0c6ab32",
+      "bytes": 98
+    },
+    "desi-3-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG_GCcomb_z0.6-0.8_cov.txt",
+      "sha256": "16fa8c323f54139ef1249a24f8f9c8663dbac7890d5a6d9c3b97e84ee89847ae",
+      "bytes": 62
+    },
+    "desi-4-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG+ELG_LOPnotqso_GCcomb_mean.txt",
+      "sha256": "c34585b9afdb683e68c2522e9715950fd24b63435ceb8a94ae52acd5d2626f4a",
+      "bytes": 98
+    },
+    "desi-4-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_LRG+ELG_LOPnotqso_GCcomb_cov.txt",
+      "sha256": "8c8f5270dc3db24cbecd9aee1e463819a93e4fbfb0805fdf18357c39e5a8e95a",
+      "bytes": 62
+    },
+    "desi-5-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ELG_LOPnotqso_GCcomb_z1.1-1.6_mean.txt",
+      "sha256": "75d2dd246d2f17145f202fccf80da0bd723a67270a76f83b5be204161e204794",
+      "bytes": 98
+    },
+    "desi-5-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_ELG_LOPnotqso_GCcomb_z1.1-1.6_cov.txt",
+      "sha256": "8d1afedca817a80f44c9dd492101d6653f1f353a59da6f24a6bcb0f0d80ad6bc",
+      "bytes": 62
+    },
+    "desi-6-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_QSO_GCcomb_mean.txt",
+      "sha256": "9bffdd0bf27615ab5225e5232fcdf53e16318bf9d06b031a2756d6e89368dadd",
+      "bytes": 98
+    },
+    "desi-6-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_QSO_GCcomb_cov.txt",
+      "sha256": "7445c6bca01e2732b15ff29e832cc7b682c27d096f3b3ae8a171b63b20e8f6da",
+      "bytes": 62
+    },
+    "desi-7-mean.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_mean.txt",
+      "sha256": "9b4ab92080d038d0a0a5d76b9abead4e3919d7227e343d1e7feab7103e1f30cb",
+      "bytes": 99
+    },
+    "desi-7-cov.txt": {
+      "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_cov.txt",
+      "sha256": "02a049dbf3a1cd391189948516378a694abfd8d5b5cba1a15e97c6c5cf972357",
+      "bytes": 102
+    },
+    "sdss-DR12_LRG-mean.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR12_LRG_BAO_DMDH.txt",
+      "sha256": "ccdbe5ad44016ea09e10e30f0178eb75b756417730b7b53c611ac896623c5f81",
+      "bytes": 116
+    },
+    "sdss-DR12_LRG-cov.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR12_LRG_BAO_DMDH_covtot.txt",
+      "sha256": "fd2a67856f0ffa7267cff5245b579dcdb4b5cd461849377a2f8e9582a7679544",
+      "bytes": 216
+    },
+    "sdss-DR16_LRG-mean.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR16_LRG_BAO_DMDH.txt",
+      "sha256": "b3317e7590799fad71a9a707023d0743c14d87399d6bb4129965d6a5732d91be",
+      "bytes": 78
+    },
+    "sdss-DR16_LRG-cov.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR16_LRG_BAO_DMDH_covtot.txt",
+      "sha256": "1a45e106f8e2bbf8742a6c3d4a9c11bdc288801fc6824e0db8cfbab4290f6160",
+      "bytes": 81
+    },
+    "sdss-DR16_QSO-mean.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR16_QSO_BAO_DMDH.txt",
+      "sha256": "9d3a43515d009d5c836728d4af1f1d02887fcdd874aba098c597f1f47693bbe6",
+      "bytes": 47
+    },
+    "sdss-DR16_QSO-cov.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-only/sdss_DR16_QSO_BAO_DMDH_covtot.txt",
+      "sha256": "c0d8bab47132045139c5bbd0ebfd8464434e1354371ceeeca70bb90ecbcee383",
+      "bytes": 41
+    },
+    "des-all.csv": {
+      "url": "https://raw.githubusercontent.com/joezuntz/cosmosis-standard-library/a51c641cbd028f6d71629bd4072d2d0f6c6901c7/likelihood/bao/des/y6/chi2profile_dvdesy6_cosmoplanck18_covcosmolike.csv",
+      "sha256": "986ceaf170aef1329ef55ae170dfcff3e2b4a62030af2245914aba4d03f86254",
+      "bytes": 186810
+    },
+    "des-all-implementation.txt": {
+      "url": "https://raw.githubusercontent.com/joezuntz/cosmosis-standard-library/a51c641cbd028f6d71629bd4072d2d0f6c6901c7/likelihood/bao/des/y6/bao_y6_like.py",
+      "sha256": "ad1ed71c08291ffb36441a9249f3f2a340722666410b85205635482a60db0df8",
+      "bytes": 3219
+    },
+    "des-masked.csv": {
+      "url": "https://raw.githubusercontent.com/joezuntz/cosmosis-standard-library/a51c641cbd028f6d71629bd4072d2d0f6c6901c7/likelihood/bao/des/y6-no-desi/likelihood_DESY6_DR1tiles_noDESI.csv",
+      "sha256": "167e37fc8dd11b7a8b3f030fecd0b1378e4b950177700b940da7b7695a37ff92",
+      "bytes": 26011
+    },
+    "des-masked-implementation.txt": {
+      "url": "https://raw.githubusercontent.com/joezuntz/cosmosis-standard-library/a51c641cbd028f6d71629bd4072d2d0f6c6901c7/likelihood/bao/des/y6-no-desi/bao_y6_noDESI_like.py",
+      "sha256": "280534319ddbcc428657bcc0694b1d09834e8c83ebf153450e59722f0f7edcfc",
+      "bytes": 3720
+    },
+    "base_CMB.paramnames": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB.paramnames",
+      "sha256": "78250a33b4e09a1cf2946944493cf3013715f8139fb546cec595f01d3d24db2f",
+      "bytes": 2125
+    },
+    "base_CMB.likelihoods": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB.likelihoods",
+      "sha256": "b49c2d5f5a1715e6a5c00a6ee514c45787203ee260b24eb01a2e810c3cade65b",
+      "bytes": 123
+    },
+    "base_CMB.inputparams": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB.inputparams",
+      "sha256": "2973bacfce56480f95a85a818b1c9c53c1636831163d9fc367585631f5048f73",
+      "bytes": 4594
+    },
+    "base_CMB_1.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB_1.txt",
+      "sha256": "669695b372249458c1383b9843a032a326e07f20cab21863aa7c1dd4b79cdb19",
+      "bytes": 15532785
+    },
+    "base_CMB_2.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB_2.txt",
+      "sha256": "2bce1f4b070e093b8236afd21a848546ca6464777c3687661c971d69adaabf5f",
+      "bytes": 15367809
+    },
+    "base_CMB_3.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB_3.txt",
+      "sha256": "62923f827b9369406f9adb93a77db0dbe5102a2573b7f7f0c07716f8076db0f9",
+      "bytes": 15628530
+    },
+    "base_CMB_4.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB/base_CMB_4.txt",
+      "sha256": "8890331fe07db9acf114dbc1debe6a77ae498cf3f5010d77c516ed70a8c181fd",
+      "bytes": 15603489
+    },
+    "base_CMB_BAO.paramnames": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO.paramnames",
+      "sha256": "28d030380ebb0a88bf382e5e0138e9954edeeadbaf0c4999ece927db842578dd",
+      "bytes": 2425
+    },
+    "base_CMB_BAO.likelihoods": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO.likelihoods",
+      "sha256": "890c502e03a4e51f4cf39452e3697abf6dc990dfd9b6b8e1ec9c83795d770503",
+      "bytes": 312
+    },
+    "base_CMB_BAO.inputparams": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO.inputparams",
+      "sha256": "b50d68da5431600febfe4cd5cadb17956c866bda2b8fc0639531ab67171df03e",
+      "bytes": 5029
+    },
+    "base_CMB_BAO_1.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO_1.txt",
+      "sha256": "3482b2f543457bd453f8a984d68e1035ada5486b1db2b2c7b23d985c9b9dea39",
+      "bytes": 15934753
+    },
+    "base_CMB_BAO_2.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO_2.txt",
+      "sha256": "13c281045568ceb794b3774329ffeb875aee08cc930cb5d59d659e292667cb87",
+      "bytes": 16027611
+    },
+    "base_CMB_BAO_3.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO_3.txt",
+      "sha256": "e1c21b4e0480e795bc4114880adaae73048bac93c6e2d9b8af47cdfb33f0f9e5",
+      "bytes": 16018005
+    },
+    "base_CMB_BAO_4.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAO/base_CMB_BAO_4.txt",
+      "sha256": "4cbcb6b89e5e804ddc887f595c487e1fc92f9da08fc4ff38f10b2c73ca579570",
+      "bytes": 16251751
+    },
+    "base_CMB_BAOnoLya.paramnames": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya.paramnames",
+      "sha256": "048fc9ce2e2c50414d0a6787ccd1bc58c89f98f78e1effb1409ee5dccb931833",
+      "bytes": 2343
+    },
+    "base_CMB_BAOnoLya.likelihoods": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya.likelihoods",
+      "sha256": "81960b80ad40a2847175c668fee308a7700274e2055d08ffb6a327d4ed951630",
+      "bytes": 254
+    },
+    "base_CMB_BAOnoLya.inputparams": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya.inputparams",
+      "sha256": "a8666e250eec5f266291fd7348ae9d18e9c3d1d6a10c6e710f04fdb61801299d",
+      "bytes": 4909
+    },
+    "base_CMB_BAOnoLya_1.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya_1.txt",
+      "sha256": "b04b2ff23608a266fb39ba5a10918fe7e55807512a4e75b971244c8ff8bd420f",
+      "bytes": 30614328
+    },
+    "base_CMB_BAOnoLya_2.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya_2.txt",
+      "sha256": "f99b9e959002aeae591308494da27319533cf0a5fe9d1acbb291acde8c06d099",
+      "bytes": 30085575
+    },
+    "base_CMB_BAOnoLya_3.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya_3.txt",
+      "sha256": "5e51a9325e80edef3266d3f132d49a0fcdab820561144f90ad9b5d21b3c5392a",
+      "bytes": 30890472
+    },
+    "base_CMB_BAOnoLya_4.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/CMB_BAOnoLya/base_CMB_BAOnoLya_4.txt",
+      "sha256": "1b7fc13bdb902190bfaadd1a5fc17712c091464e31999c64f42ad63a589a3313",
+      "bytes": 30937542
+    },
+    "base_BAOonly_BBN.paramnames": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN.paramnames",
+      "sha256": "1c5f5856d6d74a8bf4fa3739832ce1b642a4de0d5f87740ad26dba296e20ce31",
+      "bytes": 672
+    },
+    "base_BAOonly_BBN.likelihoods": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN.likelihoods",
+      "sha256": "ef06a645121d425afc7e1b5266c0e41dd0428d12e7736ac539f47c15703d8ef6",
+      "bytes": 218
+    },
+    "base_BAOonly_BBN.inputparams": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN.inputparams",
+      "sha256": "90b2bd0125f9037b4a1ee3e1f4ee86847bf7e1d0ee9d82f20eeb840d7bd283fc",
+      "bytes": 2368
+    },
+    "base_BAOonly_BBN_1.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN_1.txt",
+      "sha256": "4c1152be4405a9c41795c18c4cdcffe74bc7631a9f845b224e7e95216627a44b",
+      "bytes": 1854399
+    },
+    "base_BAOonly_BBN_2.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN_2.txt",
+      "sha256": "4e2fe83dc11101c40629f92df86546a04a82d695c1c270861885e6768d765e6c",
+      "bytes": 1795185
+    },
+    "base_BAOonly_BBN_3.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN_3.txt",
+      "sha256": "212dd1d08f009c2b2a5ea73db82f7e3a7019ac0c50dad305d40876a20a8927e7",
+      "bytes": 1792266
+    },
+    "base_BAOonly_BBN_4.txt": {
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/mcmc/base/BAOonly_BBN/base_BAOonly_BBN_4.txt",
+      "sha256": "34bdbc9daed601da4405b1d2ef1c3abc92f0724604aa1e28d3fff6de07079c0e",
+      "bytes": 1799355
+    }
+  },
+  "sdss_projections": {
+    "CMB": {
+      "rows_per_chain": [
+        10545,
+        10433,
+        10610,
+        10593
+      ],
+      "uncompressed_sha256": "1dff4cf3ed157cbf39497bf78c43601c9d62f98023c6776644a2773bc279a9bb"
+    },
+    "CMB_BAO": {
+      "rows_per_chain": [
+        9953,
+        10011,
+        10005,
+        10151
+      ],
+      "uncompressed_sha256": "8f98b7bcbadeb86521b7c2a04c9ae7486ec9a2db69ba7f053adc704315a477bc"
+    },
+    "CMB_BAOnoLya": {
+      "rows_per_chain": [
+        19512,
+        19175,
+        19688,
+        19718
+      ],
+      "uncompressed_sha256": "878a43fd9d97c564398f295d55fe289d132be62ce31c3586a86878f9bbd121b2"
+    },
+    "BAOonly_BBN": {
+      "rows_per_chain": [
+        4447,
+        4305,
+        4298,
+        4315
+      ],
+      "uncompressed_sha256": "c17f5ad97c33842825558f7cef7cabf52e70e6875a890a11d83724bdea981259"
+    }
+  }
+}

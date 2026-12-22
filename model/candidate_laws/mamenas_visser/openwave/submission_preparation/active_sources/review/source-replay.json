@@ -1,0 +1,34 @@
+{
+  "frozen_sha256": "99ed20613a581a45f5cb411e09b99db89c45d5615d6309c4cf246ea6aaaf6b77",
+  "commit": "f3ab345f9e918d24bd7195aa3224c17e4d42fa83",
+  "tree": "e7978aa8e5e616c3dac5b680cbfb132353975057",
+  "sources": 182,
+  "bundles": {
+    "science": "9d87f1e3f487b1704534697210c48cb831fc9c377e3a8abe1cdd259aeb3bc08c",
+    "premise-tests": "b410ca90246bcdc1dc28ea214d438fb45ab150908f08036016a9de7676ae0365",
+    "observer-records": "c603e299b41d7651a5a7bb33d38b7b6342c2ca6a5481517ea62fe0608e126646",
+    "physical-observables": "784d46b3c8ee42f8cab85d10fbc5970b9d220d69052e70a03d75f38362f0bb35",
+    "active-sources": "09aa60dad36044dfe18e1575e8c966072016e886bf975836d3852ae6ee894019"
+  },
+  "previously_absent_heads_restored": {
+    "science": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+    "premise-tests": "617bf4cd082e68980583d4e9e87a7b0b67f9a7dc",
+    "observer-records": "aae30121de6306685c84b95a7e5ebb3dbc30a376",
+    "physical-observables": "a9e2e2a8d01ac3a155884d3eed0aa1c680a3199e",
+    "active-sources": "f3ab345f9e918d24bd7195aa3224c17e4d42fa83"
+  },
+  "bounded_replays": {
+    "19": "6212ab390bc3a33bc5df2589c4c4be5a070821132b7df35b943633f9b46cc10c",
+    "26": "1ec691a735780802508f8ea642da1de0874069757de4be22518a0d725181f5e6",
+    "27": "ee1e20889311aecedc5f562c0e3b98241e2eb5630fe2f43c68beea2313b1c75a",
+    "28": "7840a0c5a5b66fdce18cea4e0b4be7b9fa2564dab50d214e68f75fc0093c4a02",
+    "28_angular": "fc10de468e06b93dbf1f192bc08b210586bd4a41157e267074c60f6ebb07d3d3"
+  },
+  "rejected_changes": [
+    "winding/cohort size/kinetic/source/turn controls",
+    "correlated forest distance label exchange",
+    "two measured entropy counts exchanged before the scientific ceiling comparison",
+    "native receiver hand marks replaced by zero before the scientific phase comparison"
+  ],
+  "restored_independent_numbers": true
+}

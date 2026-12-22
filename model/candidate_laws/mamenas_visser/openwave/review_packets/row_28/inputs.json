@@ -1,0 +1,658 @@
+{
+  "pixel": "1.6309682414000000e+0",
+  "planck_length_m": "1.6162550000000000e-35",
+  "clock_windows": [
+    {
+      "joint_coverage_at_least": 0.95,
+      "absolute_clock_interval": [
+        60.8363793352,
+        116.123620665
+      ],
+      "first_clock_window_factor": [
+        1.3200499,
+        1.52369345
+      ]
+    },
+    {
+      "joint_coverage_at_least": 0.99,
+      "absolute_clock_interval": [
+        53.8603505592,
+        123.099649441
+      ],
+      "first_clock_window_factor": [
+        1.30189107,
+        1.56076949
+      ]
+    }
+  ],
+  "formation_levels": [
+    {
+      "level": 0,
+      "edges": 30,
+      "opposite": 14,
+      "opposite_marked": 14,
+      "four_signs_among_opposite": [
+        0,
+        3,
+        7,
+        3,
+        1
+      ],
+      "all_marks": 27,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            9,
+            30
+          ],
+          "cell": [
+            14,
+            20
+          ],
+          "disagreement": [
+            10,
+            30
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            14,
+            30
+          ],
+          "cell": [
+            18,
+            20
+          ],
+          "disagreement": [
+            6,
+            30
+          ]
+        },
+        "all_four": {
+          "edge": [
+            27,
+            30
+          ],
+          "cell": [
+            20,
+            20
+          ],
+          "disagreement": [
+            0,
+            30
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            10,
+            30
+          ],
+          "cell": [
+            15,
+            20
+          ],
+          "disagreement": [
+            11,
+            30
+          ]
+        }
+      }
+    },
+    {
+      "level": 1,
+      "edges": 120,
+      "opposite": 57,
+      "opposite_marked": 55,
+      "four_signs_among_opposite": [
+        2,
+        15,
+        16,
+        17,
+        7
+      ],
+      "all_marks": 84,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            28,
+            120
+          ],
+          "cell": [
+            44,
+            80
+          ],
+          "disagreement": [
+            46,
+            120
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            55,
+            120
+          ],
+          "cell": [
+            70,
+            80
+          ],
+          "disagreement": [
+            22,
+            120
+          ]
+        },
+        "all_four": {
+          "edge": [
+            84,
+            120
+          ],
+          "cell": [
+            79,
+            80
+          ],
+          "disagreement": [
+            3,
+            120
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            26,
+            120
+          ],
+          "cell": [
+            45,
+            80
+          ],
+          "disagreement": [
+            47,
+            120
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "edges": 480,
+      "opposite": 236,
+      "opposite_marked": 221,
+      "four_signs_among_opposite": [
+        15,
+        56,
+        85,
+        65,
+        15
+      ],
+      "all_marks": 336,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            125,
+            480
+          ],
+          "cell": [
+            188,
+            320
+          ],
+          "disagreement": [
+            178,
+            480
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            221,
+            480
+          ],
+          "cell": [
+            269,
+            320
+          ],
+          "disagreement": [
+            119,
+            480
+          ]
+        },
+        "all_four": {
+          "edge": [
+            336,
+            480
+          ],
+          "cell": [
+            312,
+            320
+          ],
+          "disagreement": [
+            24,
+            480
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            87,
+            480
+          ],
+          "cell": [
+            166,
+            320
+          ],
+          "disagreement": [
+            176,
+            480
+          ]
+        }
+      }
+    },
+    {
+      "level": 6,
+      "edges": 122880,
+      "opposite": 61623,
+      "opposite_marked": 57861,
+      "four_signs_among_opposite": [
+        3762,
+        15682,
+        23258,
+        15150,
+        3771
+      ],
+      "all_marks": 89511,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            30748,
+            122880
+          ],
+          "cell": [
+            47385,
+            81920
+          ],
+          "disagreement": [
+            45387,
+            122880
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            57861,
+            122880
+          ],
+          "cell": [
+            69720,
+            81920
+          ],
+          "disagreement": [
+            26152,
+            122880
+          ]
+        },
+        "all_four": {
+          "edge": [
+            89511,
+            122880
+          ],
+          "cell": [
+            80212,
+            81920
+          ],
+          "disagreement": [
+            4748,
+            122880
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            12428,
+            122880
+          ],
+          "cell": [
+            24786,
+            81920
+          ],
+          "disagreement": [
+            27370,
+            122880
+          ]
+        }
+      }
+    },
+    {
+      "level": 12,
+      "edges": 503316480,
+      "opposite": 251674156,
+      "opposite_marked": 235947488,
+      "four_signs_among_opposite": [
+        15726668,
+        62900723,
+        94397501,
+        62920933,
+        15728331
+      ],
+      "all_marks": 364939224,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            121222,
+            485120
+          ],
+          "cell": [
+            182194,
+            315040
+          ],
+          "disagreement": [
+            169754,
+            460040
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            227231,
+            485120
+          ],
+          "cell": [
+            267764,
+            315040
+          ],
+          "disagreement": [
+            99194,
+            460040
+          ]
+        },
+        "all_four": {
+          "edge": [
+            352133,
+            485120
+          ],
+          "cell": [
+            308539,
+            315040
+          ],
+          "disagreement": [
+            17599,
+            460040
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            45489,
+            485120
+          ],
+          "cell": [
+            88431,
+            315040
+          ],
+          "disagreement": [
+            91709,
+            460040
+          ]
+        }
+      }
+    },
+    {
+      "level": 13,
+      "edges": 2013265920,
+      "opposite": 1006642920,
+      "opposite_marked": 943740084,
+      "four_signs_among_opposite": [
+        62902836,
+        251640206,
+        377525346,
+        251658351,
+        62916181
+      ],
+      "all_marks": 1459699438,
+      "reciprocal_errors": 0,
+      "local_counts": {
+        "opposite_first": {
+          "edge": [
+            120853,
+            485120
+          ],
+          "cell": [
+            181532,
+            315040
+          ],
+          "disagreement": [
+            170077,
+            460040
+          ]
+        },
+        "opposite_four": {
+          "edge": [
+            226929,
+            485120
+          ],
+          "cell": [
+            267648,
+            315040
+          ],
+          "disagreement": [
+            99361,
+            460040
+          ]
+        },
+        "all_four": {
+          "edge": [
+            352204,
+            485120
+          ],
+          "cell": [
+            308539,
+            315040
+          ],
+          "disagreement": [
+            17444,
+            460040
+          ]
+        },
+        "opposite_four_movable": {
+          "edge": [
+            45614,
+            485120
+          ],
+          "cell": [
+            88767,
+            315040
+          ],
+          "disagreement": [
+            91713,
+            460040
+          ]
+        }
+      }
+    }
+  ],
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "full_gateway_file_counts": [
+    {
+      "level": 12,
+      "cells": 335544320,
+      "sha256": "3c6defbf09f4f8bcd497cbe581c852abe869d63080e7e893d1c97f52b8cb076b",
+      "first_positive": 246095248,
+      "four_positive": 328542309,
+      "root_face_counts_first_four": [
+        [
+          12284238,
+          16417643
+        ],
+        [
+          12345779,
+          16443221
+        ],
+        [
+          12338976,
+          16442525
+        ],
+        [
+          12291197,
+          16422451
+        ],
+        [
+          12273290,
+          16416169
+        ],
+        [
+          12294802,
+          16421779
+        ],
+        [
+          12332059,
+          16436795
+        ],
+        [
+          12275943,
+          16414943
+        ],
+        [
+          12327065,
+          16436478
+        ],
+        [
+          12285627,
+          16419371
+        ],
+        [
+          12283866,
+          16418531
+        ],
+        [
+          12340333,
+          16441870
+        ],
+        [
+          12344708,
+          16443102
+        ],
+        [
+          12289580,
+          16422609
+        ],
+        [
+          12278510,
+          16415550
+        ],
+        [
+          12325476,
+          16436344
+        ],
+        [
+          12292345,
+          16421493
+        ],
+        [
+          12286803,
+          16419855
+        ],
+        [
+          12326674,
+          16436290
+        ],
+        [
+          12277977,
+          16415290
+        ]
+      ]
+    },
+    {
+      "level": 13,
+      "cells": 1342177280,
+      "sha256": "9515b0bf1347efd3c75dca427424acd17d9bed747f71a704472324b413911d3d",
+      "first_positive": 984367163,
+      "four_positive": 1314155350,
+      "root_face_counts_first_four": [
+        [
+          49144527,
+          65675015
+        ],
+        [
+          49370161,
+          65770757
+        ],
+        [
+          49364358,
+          65769853
+        ],
+        [
+          49179360,
+          65688715
+        ],
+        [
+          49107470,
+          65662589
+        ],
+        [
+          49168928,
+          65687195
+        ],
+        [
+          49299554,
+          65743350
+        ],
+        [
+          49111507,
+          65660946
+        ],
+        [
+          49311833,
+          65744835
+        ],
+        [
+          49141111,
+          65675697
+        ],
+        [
+          49136707,
+          65673742
+        ],
+        [
+          49365528,
+          65768297
+        ],
+        [
+          49363665,
+          65769713
+        ],
+        [
+          49178564,
+          65688724
+        ],
+        [
+          49109435,
+          65661253
+        ],
+        [
+          49301682,
+          65744253
+        ],
+        [
+          49167064,
+          65687207
+        ],
+        [
+          49135513,
+          65676462
+        ],
+        [
+          49301158,
+          65744799
+        ],
+        [
+          49109038,
+          65661948
+        ]
+      ]
+    }
+  ],
+  "price_branch": {
+    "branch": "RC_LOAD",
+    "nats": "3.3029400955205262e+122",
+    "fractional_level": "2.0198565909307547e+2",
+    "relative_to_level202": "-1.9684400056481297e-2",
+    "log_nearest_level": 202,
+    "between_201_and_203": true
+  },
+  "price_pixel": "1.6309720958588974e+0"
+}

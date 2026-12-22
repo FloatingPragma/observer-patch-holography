@@ -1,0 +1,2995 @@
+{
+  "design_sha256": "b112ae815becb95c031410506700603ed848e3ec1170a75c967da88dcbc0692b",
+  "weak": {
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "orientation": [
+      {
+        "sweep": 1,
+        "pair": [
+          0,
+          10
+        ],
+        "bank": 130
+      },
+      {
+        "sweep": 1,
+        "pair": [
+          2,
+          10
+        ],
+        "bank": 76
+      }
+    ],
+    "original_gateway_minus_counts_sweep_one": 2,
+    "shared_minus_fraction_raising_less_lowering": {
+      "original": 0.0,
+      "positive": -0.3913182998727603,
+      "negative": 0.3913182998727603
+    },
+    "retained_signed_remote_means_real_peer_raising_lowering": [
+      0.3913182998727601,
+      -0.3913182998727605
+    ],
+    "retained_mean_randomized_ladder_or_native_real_source": -1.942890293094024e-16,
+    "protected_charge_commutator_norm": 0.0,
+    "controlled_receiver_registrations": {
+      "raising": {
+        "signed_click_counts_minus_zero_plus": [
+          15251,
+          9413,
+          40872
+        ],
+        "mean": 0.3909454345703125
+      },
+      "lowering": {
+        "signed_click_counts_minus_zero_plus": [
+          40804,
+          9313,
+          15419
+        ],
+        "mean": -0.3873443603515625
+      },
+      "native": {
+        "signed_click_counts_minus_zero_plus": [
+          22267,
+          20971,
+          22298
+        ],
+        "mean": 0.0004730224609375
+      }
+    },
+    "controlled_receiver_starts_per_arm": 65536,
+    "controlled_receiver_simultaneous_99_half_width": 0.013972072162467099,
+    "arms": {
+      "raising": {
+        "original": {
+          "eight_shot_count_probabilities": [
+            0.032040002300048054,
+            0.12562197949956286,
+            0.2342188865109706,
+            0.2677686902573435,
+            0.2015265867145716,
+            0.10047338884288713,
+            0.03198150878017167,
+            0.005890799033822608,
+            0.00047815806062184843
+          ],
+          "mean_minus_fraction": 0.36784862809612745,
+          "ordinary_signed_remote_mean": -3.3306690738754696e-16,
+          "retained_signed_remote_mean": 0.3913182998727601,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.2332499550243798,
+            0.1421817900784802,
+            0.62456825489714
+          ]
+        },
+        "positive": {
+          "eight_shot_count_probabilities": [
+            0.45402380553985633,
+            0.3053101056321035,
+            0.1723196534029385,
+            0.05557639808769198,
+            0.011202784923998043,
+            0.001445245327115525,
+            0.00011652984446053227,
+            5.3690161585024e-06,
+            1.0822567735006385e-07
+          ],
+          "mean_minus_fraction": 0.10868170012723971,
+          "ordinary_signed_remote_mean": 1.0000000000000004,
+          "retained_signed_remote_mean": 0.8913182998727603,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            3.875419590625481e-17,
+            0.10868170012723963,
+            0.8913182998727603
+          ]
+        },
+        "negative": {
+          "eight_shot_count_probabilities": [
+            0.00390625,
+            0.03125,
+            0.109375,
+            0.21875,
+            0.2734375,
+            0.21875,
+            0.109375,
+            0.03125,
+            0.00390625
+          ],
+          "mean_minus_fraction": 0.5,
+          "ordinary_signed_remote_mean": -1.0000000000000009,
+          "retained_signed_remote_mean": -0.10868170012723988,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.5000000000000002,
+            0.10868170012723966,
+            0.39131829987276034
+          ]
+        }
+      },
+      "lowering": {
+        "original": {
+          "eight_shot_count_probabilities": [
+            0.032040002300048054,
+            0.12562197949956286,
+            0.2342188865109706,
+            0.2677686902573435,
+            0.2015265867145716,
+            0.10047338884288713,
+            0.03198150878017167,
+            0.005890799033822608,
+            0.00047815806062184843
+          ],
+          "mean_minus_fraction": 0.36784862809612745,
+          "ordinary_signed_remote_mean": -3.3306690738754696e-16,
+          "retained_signed_remote_mean": -0.3913182998727605,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.6245682548971402,
+            0.14218179007848036,
+            0.23324995502437967
+          ]
+        },
+        "positive": {
+          "eight_shot_count_probabilities": [
+            0.00390625,
+            0.03125,
+            0.109375,
+            0.21875,
+            0.2734375,
+            0.21875,
+            0.109375,
+            0.03125,
+            0.00390625
+          ],
+          "mean_minus_fraction": 0.5,
+          "ordinary_signed_remote_mean": 1.0000000000000002,
+          "retained_signed_remote_mean": 0.10868170012723966,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.39131829987276034,
+            0.10868170012723974,
+            0.5
+          ]
+        },
+        "negative": {
+          "eight_shot_count_probabilities": [
+            0.45402380553985655,
+            0.3053101056321033,
+            0.1723196534029385,
+            0.05557639808769198,
+            0.011202784923998043,
+            0.001445245327115525,
+            0.00011652984446053227,
+            5.3690161585024e-06,
+            1.0822567735006385e-07
+          ],
+          "mean_minus_fraction": 0.1086817001272397,
+          "ordinary_signed_remote_mean": -1.000000000000001,
+          "retained_signed_remote_mean": -0.8913182998727608,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.8913182998727608,
+            0.1086817001272398,
+            -2.3197908108475713e-17
+          ]
+        }
+      },
+      "native": {
+        "original": {
+          "eight_shot_count_probabilities": [
+            0.18528105897338604,
+            0.34771378828897126,
+            0.2854899721851225,
+            0.1339435346184807,
+            0.03927649001288431,
+            0.007370951574189593,
+            0.0008645586566420722,
+            5.794651483317956e-05,
+            1.699175490335918e-06
+          ],
+          "mean_minus_fraction": 0.19001145317309387,
+          "ordinary_signed_remote_mean": -2.220446049250313e-16,
+          "retained_signed_remote_mean": -2.7755575615628914e-16,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.3419316551516197,
+            0.31613668969676123,
+            0.34193165515161944
+          ]
+        },
+        "positive": {
+          "eight_shot_count_probabilities": [
+            0.018841781358449845,
+            0.09690626606611066,
+            0.21805187089784758,
+            0.2803688278651495,
+            0.22530957689908815,
+            0.11588028430461622,
+            0.037249416101531645,
+            0.006842130261447375,
+            0.0005498462457590422
+          ],
+          "mean_minus_fraction": 0.39131829987276023,
+          "ordinary_signed_remote_mean": 1.0000000000000002,
+          "retained_signed_remote_mean": 0.4999999999999999,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.10868170012723985,
+            0.2826365997455207,
+            0.6086817001272398
+          ]
+        },
+        "negative": {
+          "eight_shot_count_probabilities": [
+            0.018841781358449845,
+            0.09690626606611065,
+            0.21805187089784753,
+            0.2803688278651494,
+            0.22530957689908804,
+            0.11588028430461615,
+            0.03724941610153161,
+            0.006842130261447369,
+            0.0005498462457590416
+          ],
+          "mean_minus_fraction": 0.39131829987276,
+          "ordinary_signed_remote_mean": -1.0000000000000004,
+          "retained_signed_remote_mean": -0.5000000000000007,
+          "retained_remote_click_probabilities_negative_zero_positive": [
+            0.6086817001272404,
+            0.2826365997455208,
+            0.10868170012723974
+          ]
+        }
+      }
+    }
+  },
+  "scalar": {
+    "archive_check_sweeps_for_terminals": [
+      1,
+      2,
+      213,
+      245,
+      1000
+    ],
+    "archive_check_sweeps_for_internal_and_shared": [
+      1,
+      2,
+      1000
+    ],
+    "receiver_clock_port": 4,
+    "held_clock_alignment": {
+      "compared_sweep_starts": 128,
+      "different_elapsed_visits_above_1e-10": 12,
+      "maximum_absolute_elapsed_visit_difference": 1.1836589732210996
+    },
+    "receiver_internal_contact": [
+      2,
+      10
+    ],
+    "contact_off_changed_receiver_bits_or_probabilities": 0,
+    "source_sweep_changed_receiver_bits": 0,
+    "held_impulses_with_changed_receiver_bank": 7,
+    "changed_receiver_banks_per_start": [
+      2,
+      8,
+      1,
+      10,
+      0,
+      2,
+      4,
+      0,
+      0,
+      8,
+      5,
+      3,
+      4,
+      8,
+      7,
+      2
+    ],
+    "held_impulses_with_nonzero_conditional_scalar_response": 7,
+    "held_largest_absolute_scalar_probability_difference": 0.15505626040332926,
+    "held_transient": {
+      "period_visits": 24,
+      "decay_visits": 64,
+      "coefficients": [
+        0.012607802652811861,
+        0.025720451430269756
+      ],
+      "training_gain": 0.00020099608088972398,
+      "held_mse_gains_odd_even_exact": [
+        -2.7995347115180995e-05,
+        -0.00011534084868176427,
+        -0.00020780976885037642
+      ],
+      "positive_on_all_three": false
+    },
+    "synthetic_transient": {
+      "period_visits": 12,
+      "decay_visits": 32,
+      "coefficients": [
+        -0.10693623882828561,
+        0.008192102685848199
+      ],
+      "training_gain": 0.0019462852034992737,
+      "held_mse_gains_odd_even_exact": [
+        0.0018805877888699006,
+        0.0033091609943048366,
+        0.0028825394343676147
+      ],
+      "positive_on_all_three": true
+    },
+    "blank": {
+      "period_visits": 6,
+      "decay_visits": 16,
+      "coefficients": [
+        -0.0,
+        0.0
+      ],
+      "training_gain": 0.0,
+      "held_mse_gains_odd_even_exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "positive_on_all_three": false
+    },
+    "trials": [
+      {
+        "park_sweep": 508,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              81,
+              81
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.2909944487360008,
+            "parked_receiver_visits": 3.2909944487360008,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 7.55316334821714,
+            "parked_receiver_visits": 7.55316334821714,
+            "ordinary_and_parked_sign_banks": [
+              72,
+              72
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.382319545806013,
+            "parked_receiver_visits": 10.382319545806013,
+            "ordinary_and_parked_sign_banks": [
+              20,
+              20
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 14.51528536294063,
+            "parked_receiver_visits": 14.51528536294063,
+            "ordinary_and_parked_sign_banks": [
+              194,
+              194
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.42295148678977,
+            "parked_receiver_visits": 18.42295148678977,
+            "ordinary_and_parked_sign_banks": [
+              121,
+              121
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 21.288976890574304,
+            "parked_receiver_visits": 21.288976890574304,
+            "ordinary_and_parked_sign_banks": [
+              80,
+              80
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 24.588014996251104,
+            "parked_receiver_visits": 24.588014996251104,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 26.887053101927904,
+            "parked_receiver_visits": 26.887053101927904,
+            "ordinary_and_parked_sign_banks": [
+              234,
+              234
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 30.020018919062522,
+            "parked_receiver_visits": 30.020018919062522,
+            "ordinary_and_parked_sign_banks": [
+              4,
+              4
+            ],
+            "paired_scalar_effect": -0.005193941980121204
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 32.74402606969079,
+            "parked_receiver_visits": 32.74402606969079,
+            "ordinary_and_parked_sign_banks": [
+              56,
+              56
+            ],
+            "paired_scalar_effect": 0.04032381831213797
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 37.21867949164766,
+            "parked_receiver_visits": 37.21867949164766,
+            "ordinary_and_parked_sign_banks": [
+              12,
+              29
+            ],
+            "paired_scalar_effect": -0.04181626332900286
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 41.35164530878228,
+            "parked_receiver_visits": 41.35164530878228,
+            "ordinary_and_parked_sign_banks": [
+              179,
+              179
+            ],
+            "paired_scalar_effect": -0.00010900347856760786
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 45.61381420826342,
+            "parked_receiver_visits": 45.61381420826342,
+            "ordinary_and_parked_sign_banks": [
+              142,
+              142
+            ],
+            "paired_scalar_effect": -0.009302340807010237
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 48.35063652970143,
+            "parked_receiver_visits": 48.35063652970143,
+            "ordinary_and_parked_sign_banks": [
+              175,
+              175
+            ],
+            "paired_scalar_effect": 0.00998026490338888
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 51.86215915785397,
+            "parked_receiver_visits": 51.86215915785397,
+            "ordinary_and_parked_sign_banks": [
+              128,
+              0
+            ],
+            "paired_scalar_effect": 0.09657670311511093
+          }
+        ]
+      },
+      {
+        "park_sweep": 538,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              100,
+              100
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.9076661238491397,
+            "parked_receiver_visits": 3.9076661238491397,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              64
+            ],
+            "paired_scalar_effect": 0.015493046178997605
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 8.169835023330279,
+            "parked_receiver_visits": 8.169835023330279,
+            "ordinary_and_parked_sign_banks": [
+              162,
+              162
+            ],
+            "paired_scalar_effect": 0.03572999760925991
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 12.998991220919152,
+            "parked_receiver_visits": 12.998991220919152,
+            "ordinary_and_parked_sign_banks": [
+              9,
+              73
+            ],
+            "paired_scalar_effect": -0.017910984433552136
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 15.906657344768291,
+            "parked_receiver_visits": 16.090316317989164,
+            "ordinary_and_parked_sign_banks": [
+              40,
+              32
+            ],
+            "paired_scalar_effect": 0.05389679786106553
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 19.16882624424943,
+            "parked_receiver_visits": 19.352485217470303,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              3
+            ],
+            "paired_scalar_effect": -0.03646466189499109
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.680348872401964,
+            "parked_receiver_visits": 22.864007845622837,
+            "ordinary_and_parked_sign_banks": [
+              143,
+              143
+            ],
+            "paired_scalar_effect": 0.022692909405576778
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 25.98415849194771,
+            "parked_receiver_visits": 26.167817465168582,
+            "ordinary_and_parked_sign_banks": [
+              58,
+              50
+            ],
+            "paired_scalar_effect": 0.04821790206391026
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.813314689536583,
+            "parked_receiver_visits": 30.813314689536583,
+            "ordinary_and_parked_sign_banks": [
+              21,
+              21
+            ],
+            "paired_scalar_effect": -0.01863564694993569
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 34.11712430908233,
+            "parked_receiver_visits": 34.287968111493456,
+            "ordinary_and_parked_sign_banks": [
+              31,
+              31
+            ],
+            "paired_scalar_effect": -0.00017797783867157246
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 37.5917777310392,
+            "parked_receiver_visits": 37.76262153345033,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              65
+            ],
+            "paired_scalar_effect": -0.10668113678916294
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 41.14494107925634,
+            "parked_receiver_visits": 41.132125908446596,
+            "ordinary_and_parked_sign_banks": [
+              21,
+              21
+            ],
+            "paired_scalar_effect": 0.08651394300008688
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 45.14494107925634,
+            "parked_receiver_visits": 45.132125908446596,
+            "ordinary_and_parked_sign_banks": [
+              132,
+              0
+            ],
+            "paired_scalar_effect": 0.15139314715841756
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 48.23626617632635,
+            "parked_receiver_visits": 48.656463707408875,
+            "ordinary_and_parked_sign_banks": [
+              17,
+              17
+            ],
+            "paired_scalar_effect": -0.10151487704209324
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 51.57694500206776,
+            "parked_receiver_visits": 51.564129831258015,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              128
+            ],
+            "paired_scalar_effect": -0.13438715245993207
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 54.44297040585229,
+            "parked_receiver_visits": 54.64263975751828,
+            "ordinary_and_parked_sign_banks": [
+              85,
+              84
+            ],
+            "paired_scalar_effect": 0.07979701438272971
+          }
+        ]
+      },
+      {
+        "park_sweep": 568,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              183,
+              183
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.920481294658657,
+            "parked_receiver_visits": 3.920481294658657,
+            "ordinary_and_parked_sign_banks": [
+              184,
+              184
+            ],
+            "paired_scalar_effect": 0.0020433650293287067
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 7.395134716615303,
+            "parked_receiver_visits": 7.395134716615303,
+            "ordinary_and_parked_sign_banks": [
+              46,
+              46
+            ],
+            "paired_scalar_effect": 0.0008392229169542631
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 11.486459813685087,
+            "parked_receiver_visits": 11.486459813685087,
+            "ordinary_and_parked_sign_banks": [
+              232,
+              232
+            ],
+            "paired_scalar_effect": -0.008296826740139835
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 15.973928406451705,
+            "parked_receiver_visits": 15.973928406451705,
+            "ordinary_and_parked_sign_banks": [
+              4,
+              4
+            ],
+            "paired_scalar_effect": -0.006048826217852077
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 19.236097305932617,
+            "parked_receiver_visits": 19.236097305932617,
+            "ordinary_and_parked_sign_banks": [
+              216,
+              216
+            ],
+            "paired_scalar_effect": 0.003759888259931232
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 24.06525350352149,
+            "parked_receiver_visits": 24.06525350352149,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              1
+            ],
+            "paired_scalar_effect": 0.0016115134376741094
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 28.369063123067008,
+            "parked_receiver_visits": 28.369063123067008,
+            "ordinary_and_parked_sign_banks": [
+              120,
+              120
+            ],
+            "paired_scalar_effect": 0.0030258512897423833
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 31.56772369565124,
+            "parked_receiver_visits": 31.56772369565124,
+            "ordinary_and_parked_sign_banks": [
+              48,
+              48
+            ],
+            "paired_scalar_effect": 0.012437730755995413
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 35.82989259513215,
+            "parked_receiver_visits": 35.82989259513215,
+            "ordinary_and_parked_sign_banks": [
+              80,
+              80
+            ],
+            "paired_scalar_effect": -0.014770141927524533
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 39.26290529702419,
+            "parked_receiver_visits": 39.26290529702419,
+            "ordinary_and_parked_sign_banks": [
+              249,
+              249
+            ],
+            "paired_scalar_effect": -0.004666011164239739
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 43.354230394093975,
+            "parked_receiver_visits": 43.354230394093975,
+            "ordinary_and_parked_sign_banks": [
+              9,
+              9
+            ],
+            "paired_scalar_effect": 0.004127093221326131
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 46.22025579787805,
+            "parked_receiver_visits": 46.22025579787805,
+            "ordinary_and_parked_sign_banks": [
+              179,
+              178
+            ],
+            "paired_scalar_effect": 0.007174947449381926
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 49.8785681930558,
+            "parked_receiver_visits": 49.8785681930558,
+            "ordinary_and_parked_sign_banks": [
+              162,
+              162
+            ],
+            "paired_scalar_effect": 0.025159436048616257
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 53.615390514493356,
+            "parked_receiver_visits": 53.615390514493356,
+            "ordinary_and_parked_sign_banks": [
+              136,
+              136
+            ],
+            "paired_scalar_effect": -0.010677894116898049
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 56.735541160817775,
+            "parked_receiver_visits": 56.735541160817775,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              64
+            ],
+            "paired_scalar_effect": -0.029219123218557203
+          }
+        ]
+      },
+      {
+        "park_sweep": 598,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.56597851902643,
+            "parked_receiver_visits": 3.56597851902643,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.002113420343462217
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 7.657303616096215,
+            "parked_receiver_visits": 7.657303616096215,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              1
+            ],
+            "paired_scalar_effect": 0.009478231036405955
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 11.593795289199534,
+            "parked_receiver_visits": 11.593795289199534,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              12
+            ],
+            "paired_scalar_effect": -0.012943867885936747
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 15.501461413048219,
+            "parked_receiver_visits": 15.288976890572485,
+            "ordinary_and_parked_sign_banks": [
+              4,
+              5
+            ],
+            "paired_scalar_effect": -0.19080449429516824
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 17.233512220616376,
+            "parked_receiver_visits": 17.021027698140642,
+            "ordinary_and_parked_sign_banks": [
+              136,
+              140
+            ],
+            "paired_scalar_effect": -0.14424656448385692
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 20.70816564257302,
+            "parked_receiver_visits": 20.495681120097288,
+            "ordinary_and_parked_sign_banks": [
+              80,
+              82
+            ],
+            "paired_scalar_effect": -0.08733924437748415
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 24.970334542053934,
+            "parked_receiver_visits": 24.32483731768616,
+            "ordinary_and_parked_sign_banks": [
+              36,
+              36
+            ],
+            "paired_scalar_effect": -0.004179657086459028
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 27.481857170205785,
+            "parked_receiver_visits": 26.403347243945973,
+            "ordinary_and_parked_sign_banks": [
+              103,
+              101
+            ],
+            "paired_scalar_effect": 0.009781260319318955
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 29.744026069686697,
+            "parked_receiver_visits": 28.914869872097825,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              64
+            ],
+            "paired_scalar_effect": -0.050553499827868054
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 34.21867949164334,
+            "parked_receiver_visits": 33.03502051842224,
+            "ordinary_and_parked_sign_banks": [
+              187,
+              170
+            ],
+            "paired_scalar_effect": 0.04942144751040378
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 37.70614808440996,
+            "parked_receiver_visits": 36.69333291359999,
+            "ordinary_and_parked_sign_banks": [
+              144,
+              0
+            ],
+            "paired_scalar_effect": 0.12994887942060887
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 41.613814208258646,
+            "parked_receiver_visits": 40.03401173934071,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              36
+            ],
+            "paired_scalar_effect": -0.08067714073571541
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 46.046826910150685,
+            "parked_receiver_visits": 42.545534367492564,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              65
+            ],
+            "paired_scalar_effect": -0.040952158925306494
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 49.52148033210733,
+            "parked_receiver_visits": 46.84934398703808,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": 0.045532929880815254
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 54.3506365296962,
+            "parked_receiver_visits": 51.678500184626955,
+            "ordinary_and_parked_sign_banks": [
+              4,
+              132
+            ],
+            "paired_scalar_effect": -0.07228484037668936
+          }
+        ]
+      },
+      {
+        "park_sweep": 628,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              168,
+              168
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 4.474653421956646,
+            "parked_receiver_visits": 4.474653421956646,
+            "ordinary_and_parked_sign_banks": [
+              12,
+              12
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 8.949306843913291,
+            "parked_receiver_visits": 8.949306843913291,
+            "ordinary_and_parked_sign_banks": [
+              197,
+              197
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 13.06945749023771,
+            "parked_receiver_visits": 13.06945749023771,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              1
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 16.422951486788406,
+            "parked_receiver_visits": 16.422951486788406,
+            "ordinary_and_parked_sign_banks": [
+              9,
+              9
+            ],
+            "paired_scalar_effect": -0.013904064138258287
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 19.08126388196615,
+            "parked_receiver_visits": 19.08126388196615,
+            "ordinary_and_parked_sign_banks": [
+              241,
+              241
+            ],
+            "paired_scalar_effect": 0.0006432287852804475
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.739576277143897,
+            "parked_receiver_visits": 22.739576277143897,
+            "ordinary_and_parked_sign_banks": [
+              142,
+              142
+            ],
+            "paired_scalar_effect": -0.001233793096984015
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.121895822949227,
+            "parked_receiver_visits": 26.121895822949227,
+            "ordinary_and_parked_sign_banks": [
+              50,
+              50
+            ],
+            "paired_scalar_effect": 0.002264984080092754
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.425705442494746,
+            "parked_receiver_visits": 30.425705442494746,
+            "ordinary_and_parked_sign_banks": [
+              54,
+              54
+            ],
+            "paired_scalar_effect": 0.00013721129481536476
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 34.33337156634343,
+            "parked_receiver_visits": 34.33337156634343,
+            "ordinary_and_parked_sign_banks": [
+              130,
+              130
+            ],
+            "paired_scalar_effect": -0.002414107207431959
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 37.31954761645193,
+            "parked_receiver_visits": 37.31954761645193,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.001818474393566897
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 41.807016209218546,
+            "parked_receiver_visits": 41.807016209218546,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": -0.005773896140416642
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 45.71468233306723,
+            "parked_receiver_visits": 45.71468233306723,
+            "ordinary_and_parked_sign_banks": [
+              40,
+              40
+            ],
+            "paired_scalar_effect": 0.0240279493053784
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 48.84287663633222,
+            "parked_receiver_visits": 48.84287663633222,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": 0.030100255385476782
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 51.999896488851846,
+            "parked_receiver_visits": 51.78741196637611,
+            "ordinary_and_parked_sign_banks": [
+              43,
+              43
+            ],
+            "paired_scalar_effect": -0.02063007343306581
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 56.47454991080849,
+            "parked_receiver_visits": 56.26206538833276,
+            "ordinary_and_parked_sign_banks": [
+              116,
+              116
+            ],
+            "paired_scalar_effect": -0.004610373273830551
+          }
+        ]
+      },
+      {
+        "park_sweep": 658,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.4746534219566456,
+            "parked_receiver_visits": 3.4746534219566456,
+            "ordinary_and_parked_sign_banks": [
+              4,
+              4
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.765647870692192,
+            "parked_receiver_visits": 6.765647870692192,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 11.423960265869937,
+            "parked_receiver_visits": 11.423960265869937,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.023661470580664663
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 14.898613687826582,
+            "parked_receiver_visits": 14.898613687826582,
+            "ordinary_and_parked_sign_banks": [
+              149,
+              149
+            ],
+            "paired_scalar_effect": 0.03415604270043741
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.556926083004328,
+            "parked_receiver_visits": 18.556926083004328,
+            "ordinary_and_parked_sign_banks": [
+              246,
+              246
+            ],
+            "paired_scalar_effect": 0.010623049465826928
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.81909498248524,
+            "parked_receiver_visits": 22.81909498248524,
+            "ordinary_and_parked_sign_banks": [
+              18,
+              18
+            ],
+            "paired_scalar_effect": -0.020775514856849732
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.910420079555024,
+            "parked_receiver_visits": 26.910420079555024,
+            "ordinary_and_parked_sign_banks": [
+              161,
+              161
+            ],
+            "paired_scalar_effect": -0.00986543060566954
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.172588979035936,
+            "parked_receiver_visits": 30.172588979035936,
+            "ordinary_and_parked_sign_banks": [
+              127,
+              123
+            ],
+            "paired_scalar_effect": 0.04267439365904727
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 33.81808620340371,
+            "parked_receiver_visits": 33.81808620340371,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.04296310698325082
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 38.08025510288462,
+            "parked_receiver_visits": 38.08025510288462,
+            "ordinary_and_parked_sign_banks": [
+              68,
+              68
+            ],
+            "paired_scalar_effect": -0.034706096376721354
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 42.55490852484127,
+            "parked_receiver_visits": 42.55490852484127,
+            "ordinary_and_parked_sign_banks": [
+              140,
+              140
+            ],
+            "paired_scalar_effect": 0.008672355490540276
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 45.72474354817086,
+            "parked_receiver_visits": 45.72474354817086,
+            "ordinary_and_parked_sign_banks": [
+              70,
+              70
+            ],
+            "paired_scalar_effect": 0.010756605847349276
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 49.59076895195494,
+            "parked_receiver_visits": 49.59076895195494,
+            "ordinary_and_parked_sign_banks": [
+              232,
+              232
+            ],
+            "paired_scalar_effect": 0.00423579553699005
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 52.53530428199883,
+            "parked_receiver_visits": 52.53530428199883,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.0357747746262916
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 55.797473181479745,
+            "parked_receiver_visits": 55.797473181479745,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              0
+            ],
+            "paired_scalar_effect": 0.0983595784101818
+          }
+        ]
+      },
+      {
+        "park_sweep": 688,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              255,
+              255
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 2.3695043749953584,
+            "parked_receiver_visits": 2.3695043749953584,
+            "ordinary_and_parked_sign_banks": [
+              8,
+              8
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.027816770173104,
+            "parked_receiver_visits": 6.027816770173104,
+            "ordinary_and_parked_sign_banks": [
+              54,
+              62
+            ],
+            "paired_scalar_effect": -0.004268741971730623
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.515285362939721,
+            "parked_receiver_visits": 10.515285362939721,
+            "ordinary_and_parked_sign_banks": [
+              40,
+              40
+            ],
+            "paired_scalar_effect": 0.0069467343493757605
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 14.777454262420633,
+            "parked_receiver_visits": 14.777454262420633,
+            "ordinary_and_parked_sign_banks": [
+              10,
+              10
+            ],
+            "paired_scalar_effect": -0.002597106503796594
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.543102133112825,
+            "parked_receiver_visits": 18.543102133112825,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              1
+            ],
+            "paired_scalar_effect": 0.026102989457730187
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 23.01775555506947,
+            "parked_receiver_visits": 23.01775555506947,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.016136306358597897
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 28.01775555506947,
+            "parked_receiver_visits": 28.01775555506947,
+            "ordinary_and_parked_sign_banks": [
+              195,
+              195
+            ],
+            "paired_scalar_effect": 0.004113140708235244
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 32.32156517461499,
+            "parked_receiver_visits": 32.492408977026116,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.05992847234873688
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 35.5837340740959,
+            "parked_receiver_visits": 35.75457787650703,
+            "ordinary_and_parked_sign_banks": [
+              154,
+              154
+            ],
+            "paired_scalar_effect": 0.0038674246501846734
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 39.307741224723486,
+            "parked_receiver_visits": 39.47858502713461,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.04099043390466495
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 44.13689742231236,
+            "parked_receiver_visits": 44.307741224723486,
+            "ordinary_and_parked_sign_banks": [
+              68,
+              77
+            ],
+            "paired_scalar_effect": -0.15190223948474937
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 47.123073472420856,
+            "parked_receiver_visits": 47.29391727483198,
+            "ordinary_and_parked_sign_banks": [
+              103,
+              239
+            ],
+            "paired_scalar_effect": -0.04732281655488849
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 52.123073472420856,
+            "parked_receiver_visits": 52.29391727483198,
+            "ordinary_and_parked_sign_banks": [
+              236,
+              236
+            ],
+            "paired_scalar_effect": -0.1284046680666049
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 56.03073959626954,
+            "parked_receiver_visits": 56.5977268943775,
+            "ordinary_and_parked_sign_banks": [
+              170,
+              171
+            ],
+            "paired_scalar_effect": -0.10116451064748369
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 59.72592119764249,
+            "parked_receiver_visits": 60.10924952252935,
+            "ordinary_and_parked_sign_banks": [
+              244,
+              244
+            ],
+            "paired_scalar_effect": 0.0008756621049391307
+          }
+        ]
+      },
+      {
+        "park_sweep": 718,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              110,
+              110
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 2.0785099262598123,
+            "parked_receiver_visits": 2.0785099262598123,
+            "ordinary_and_parked_sign_banks": [
+              91,
+              91
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 5.81533224769737,
+            "parked_receiver_visits": 5.81533224769737,
+            "ordinary_and_parked_sign_banks": [
+              34,
+              34
+            ],
+            "paired_scalar_effect": 0.0015123624073978639
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 9.893842173957182,
+            "parked_receiver_visits": 9.893842173957182,
+            "ordinary_and_parked_sign_banks": [
+              211,
+              211
+            ],
+            "paired_scalar_effect": -0.010872219179701898
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 12.801508297805867,
+            "parked_receiver_visits": 12.801508297805867,
+            "ordinary_and_parked_sign_banks": [
+              51,
+              51
+            ],
+            "paired_scalar_effect": -0.019329354588727716
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 15.459820692983612,
+            "parked_receiver_visits": 15.459820692983612,
+            "ordinary_and_parked_sign_banks": [
+              163,
+              163
+            ],
+            "paired_scalar_effect": 0.01497187617008829
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 19.551145790053397,
+            "parked_receiver_visits": 19.551145790053397,
+            "ordinary_and_parked_sign_banks": [
+              16,
+              16
+            ],
+            "paired_scalar_effect": -0.0009765818272064277
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 23.842140238788943,
+            "parked_receiver_visits": 23.842140238788943,
+            "ordinary_and_parked_sign_banks": [
+              157,
+              157
+            ],
+            "paired_scalar_effect": -0.018207564369009423
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 27.933465335858727,
+            "parked_receiver_visits": 27.933465335858727,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.007061553616328838
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 30.62864693723168,
+            "parked_receiver_visits": 30.62864693723168,
+            "ordinary_and_parked_sign_banks": [
+              96,
+              96
+            ],
+            "paired_scalar_effect": 0.054912068944069005
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 34.919641385967225,
+            "parked_receiver_visits": 34.919641385967225,
+            "ordinary_and_parked_sign_banks": [
+              138,
+              138
+            ],
+            "paired_scalar_effect": -0.005952478949662184
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 38.22345100551274,
+            "parked_receiver_visits": 38.22345100551274,
+            "ordinary_and_parked_sign_banks": [
+              181,
+              181
+            ],
+            "paired_scalar_effect": 0.0005002500070387568
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 41.868948229880516,
+            "parked_receiver_visits": 41.868948229880516,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": 0.0025854408152417756
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 45.34360165183716,
+            "parked_receiver_visits": 45.34360165183716,
+            "ordinary_and_parked_sign_banks": [
+              221,
+              221
+            ],
+            "paired_scalar_effect": -0.01211015464947555
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 50.34360165183716,
+            "parked_receiver_visits": 50.34360165183716,
+            "ordinary_and_parked_sign_banks": [
+              128,
+              128
+            ],
+            "paired_scalar_effect": 0.01559244964263066
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 55.00191404701491,
+            "parked_receiver_visits": 55.00191404701491,
+            "ordinary_and_parked_sign_banks": [
+              229,
+              229
+            ],
+            "paired_scalar_effect": 0.0005006067932482964
+          }
+        ]
+      },
+      {
+        "park_sweep": 748,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.1281943032649906,
+            "parked_receiver_visits": 3.1281943032649906,
+            "ordinary_and_parked_sign_banks": [
+              140,
+              140
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.3903632027459025,
+            "parked_receiver_visits": 6.3903632027459025,
+            "ordinary_and_parked_sign_banks": [
+              97,
+              97
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.652532102226814,
+            "parked_receiver_visits": 10.652532102226814,
+            "ordinary_and_parked_sign_banks": [
+              101,
+              101
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 15.298029326594587,
+            "parked_receiver_visits": 15.298029326594587,
+            "ordinary_and_parked_sign_banks": [
+              24,
+              24
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.772682748551233,
+            "parked_receiver_visits": 18.772682748551233,
+            "ordinary_and_parked_sign_banks": [
+              156,
+              156
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.680348872399918,
+            "parked_receiver_visits": 22.680348872399918,
+            "ordinary_and_parked_sign_banks": [
+              54,
+              54
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.971343321135464,
+            "parked_receiver_visits": 26.971343321135464,
+            "ordinary_and_parked_sign_banks": [
+              79,
+              79
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 29.270381426811582,
+            "parked_receiver_visits": 29.270381426811582,
+            "ordinary_and_parked_sign_banks": [
+              217,
+              217
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 31.270381426811582,
+            "parked_receiver_visits": 31.270381426811582,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 34.70339412870362,
+            "parked_receiver_visits": 34.70339412870362,
+            "ordinary_and_parked_sign_banks": [
+              247,
+              247
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 38.96556302818453,
+            "parked_receiver_visits": 38.96556302818453,
+            "ordinary_and_parked_sign_banks": [
+              168,
+              168
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 41.51872637640099,
+            "parked_receiver_visits": 41.51872637640099,
+            "ordinary_and_parked_sign_banks": [
+              176,
+              176
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 43.64692067966598,
+            "parked_receiver_visits": 43.64692067966598,
+            "ordinary_and_parked_sign_banks": [
+              66,
+              66
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 47.34210228103893,
+            "parked_receiver_visits": 47.34210228103893,
+            "ordinary_and_parked_sign_banks": [
+              228,
+              228
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 51.81675570299558,
+            "parked_receiver_visits": 51.81675570299558,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          }
+        ]
+      },
+      {
+        "park_sweep": 778,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              8,
+              8
+            ],
+            "paired_scalar_effect": -0.03184173973102329
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.645497224367773,
+            "parked_receiver_visits": 3.645497224367773,
+            "ordinary_and_parked_sign_banks": [
+              224,
+              224
+            ],
+            "paired_scalar_effect": 0.009466557376421176
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 7.369504374995358,
+            "parked_receiver_visits": 7.369504374995358,
+            "ordinary_and_parked_sign_banks": [
+              177,
+              176
+            ],
+            "paired_scalar_effect": 0.07112420722330284
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 9.802517076887398,
+            "parked_receiver_visits": 9.802517076887398,
+            "ordinary_and_parked_sign_banks": [
+              34,
+              34
+            ],
+            "paired_scalar_effect": 0.008371782919988338
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 13.739008749990717,
+            "parked_receiver_visits": 13.739008749990717,
+            "ordinary_and_parked_sign_banks": [
+              61,
+              61
+            ],
+            "paired_scalar_effect": -0.0023319504689441883
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.226477342757335,
+            "parked_receiver_visits": 18.226477342757335,
+            "ordinary_and_parked_sign_banks": [
+              44,
+              44
+            ],
+            "paired_scalar_effect": -0.02977705375817637
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.346627989081753,
+            "parked_receiver_visits": 22.346627989081753,
+            "ordinary_and_parked_sign_banks": [
+              221,
+              221
+            ],
+            "paired_scalar_effect": -0.05337077090652801
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 25.175784186670626,
+            "parked_receiver_visits": 25.175784186670626,
+            "ordinary_and_parked_sign_banks": [
+              154,
+              26
+            ],
+            "paired_scalar_effect": 0.06622215739585043
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 27.65043760862727,
+            "parked_receiver_visits": 27.65043760862727,
+            "ordinary_and_parked_sign_banks": [
+              115,
+              115
+            ],
+            "paired_scalar_effect": -0.011166908894707134
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 30.94947571430339,
+            "parked_receiver_visits": 30.94947571430339,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              64
+            ],
+            "paired_scalar_effect": -0.017264590371846057
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 34.94947571430339,
+            "parked_receiver_visits": 34.94947571430339,
+            "ordinary_and_parked_sign_banks": [
+              6,
+              134
+            ],
+            "paired_scalar_effect": -0.031149725882701373
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 38.47381351326521,
+            "parked_receiver_visits": 38.47381351326521,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              0
+            ],
+            "paired_scalar_effect": 0.056567147712711686
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 41.856133059070544,
+            "parked_receiver_visits": 41.856133059070544,
+            "ordinary_and_parked_sign_banks": [
+              38,
+              230
+            ],
+            "paired_scalar_effect": -0.04437683245726849
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 44.76379918291923,
+            "parked_receiver_visits": 44.76379918291923,
+            "ordinary_and_parked_sign_banks": [
+              25,
+              17
+            ],
+            "paired_scalar_effect": 0.07958357544004002
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 47.671465306767914,
+            "parked_receiver_visits": 47.671465306767914,
+            "ordinary_and_parked_sign_banks": [
+              253,
+              253
+            ],
+            "paired_scalar_effect": 0.010897968134675806
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 50.933634206248826,
+            "parked_receiver_visits": 50.933634206248826,
+            "ordinary_and_parked_sign_banks": [
+              65,
+              125
+            ],
+            "paired_scalar_effect": -0.0999723026641935
+          }
+        ]
+      },
+      {
+        "park_sweep": 808,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              9,
+              9
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 4.0913250970697845,
+            "parked_receiver_visits": 4.0913250970697845,
+            "ordinary_and_parked_sign_banks": [
+              10,
+              10
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 7.920481294658657,
+            "parked_receiver_visits": 7.920481294658657,
+            "ordinary_and_parked_sign_banks": [
+              72,
+              72
+            ],
+            "paired_scalar_effect": -0.01486281827915037
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.99899122091847,
+            "parked_receiver_visits": 10.99899122091847,
+            "ordinary_and_parked_sign_banks": [
+              135,
+              135
+            ],
+            "paired_scalar_effect": 0.009092621625029957
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 13.764639091610661,
+            "parked_receiver_visits": 13.764639091610661,
+            "ordinary_and_parked_sign_banks": [
+              128,
+              128
+            ],
+            "paired_scalar_effect": 0.025975319591197327
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 17.63066449539474,
+            "parked_receiver_visits": 17.63066449539474,
+            "ordinary_and_parked_sign_banks": [
+              128,
+              162
+            ],
+            "paired_scalar_effect": -0.02424671442187117
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 21.721989592464524,
+            "parked_receiver_visits": 21.721989592464524,
+            "ordinary_and_parked_sign_banks": [
+              24,
+              16
+            ],
+            "paired_scalar_effect": 0.03378566717061241
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.38030198764227,
+            "parked_receiver_visits": 26.38030198764227,
+            "ordinary_and_parked_sign_banks": [
+              44,
+              44
+            ],
+            "paired_scalar_effect": -0.03840646803116036
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.117124309079827,
+            "parked_receiver_visits": 30.117124309079827,
+            "ordinary_and_parked_sign_banks": [
+              201,
+              201
+            ],
+            "paired_scalar_effect": 0.00260300265812526
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 33.983149712863906,
+            "parked_receiver_visits": 33.983149712863906,
+            "ordinary_and_parked_sign_banks": [
+              220,
+              220
+            ],
+            "paired_scalar_effect": -0.004060550907354243
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 37.45780313482055,
+            "parked_receiver_visits": 37.45780313482055,
+            "ordinary_and_parked_sign_banks": [
+              104,
+              104
+            ],
+            "paired_scalar_effect": 0.025053133040682497
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 41.71997203430146,
+            "parked_receiver_visits": 41.71997203430146,
+            "ordinary_and_parked_sign_banks": [
+              84,
+              84
+            ],
+            "paired_scalar_effect": -0.001596188429879001
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 46.19462545625811,
+            "parked_receiver_visits": 46.19462545625811,
+            "ordinary_and_parked_sign_banks": [
+              168,
+              168
+            ],
+            "paired_scalar_effect": 0.03268736951519461
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 49.70614808440996,
+            "parked_receiver_visits": 49.70614808440996,
+            "ordinary_and_parked_sign_banks": [
+              161,
+              160
+            ],
+            "paired_scalar_effect": 0.05978178490713648
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 54.180801506366606,
+            "parked_receiver_visits": 54.180801506366606,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              2
+            ],
+            "paired_scalar_effect": -0.02312025479457669
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 58.25931143262642,
+            "parked_receiver_visits": 58.25931143262642,
+            "ordinary_and_parked_sign_banks": [
+              68,
+              4
+            ],
+            "paired_scalar_effect": 0.08395988941939381
+          }
+        ]
+      },
+      {
+        "park_sweep": 838,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.1201506463244186,
+            "parked_receiver_visits": 3.1201506463244186,
+            "ordinary_and_parked_sign_banks": [
+              241,
+              241
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.949306843913291,
+            "parked_receiver_visits": 6.949306843913291,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              64
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 11.778463041502164,
+            "parked_receiver_visits": 11.778463041502164,
+            "ordinary_and_parked_sign_banks": [
+              208,
+              208
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 16.095087831857654,
+            "parked_receiver_visits": 16.095087831857654,
+            "ordinary_and_parked_sign_banks": [
+              66,
+              66
+            ],
+            "paired_scalar_effect": 0.015728734146562874
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 19.924244029446527,
+            "parked_receiver_visits": 19.924244029446527,
+            "ordinary_and_parked_sign_banks": [
+              8,
+              8
+            ],
+            "paired_scalar_effect": -0.019160726536501322
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 23.228053648992045,
+            "parked_receiver_visits": 23.228053648992045,
+            "ordinary_and_parked_sign_banks": [
+              136,
+              136
+            ],
+            "paired_scalar_effect": -0.014316780879301994
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 27.531863268537563,
+            "parked_receiver_visits": 27.531863268537563,
+            "ordinary_and_parked_sign_banks": [
+              76,
+              76
+            ],
+            "paired_scalar_effect": -0.0016470222181890204
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 32.361019466126436,
+            "parked_receiver_visits": 32.361019466126436,
+            "ordinary_and_parked_sign_banks": [
+              18,
+              18
+            ],
+            "paired_scalar_effect": -0.0010021264497899565
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 36.65201391486198,
+            "parked_receiver_visits": 36.65201391486198,
+            "ordinary_and_parked_sign_banks": [
+              166,
+              134
+            ],
+            "paired_scalar_effect": 0.008947132447522654
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 40.55968003871067,
+            "parked_receiver_visits": 40.55968003871067,
+            "ordinary_and_parked_sign_banks": [
+              21,
+              21
+            ],
+            "paired_scalar_effect": 0.05192446908958359
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 44.112843386927125,
+            "parked_receiver_visits": 44.112843386927125,
+            "ordinary_and_parked_sign_banks": [
+              192,
+              128
+            ],
+            "paired_scalar_effect": 0.10409591844671773
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 47.84966570836468,
+            "parked_receiver_visits": 47.84966570836468,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.00975980229746239
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 51.32431913032133,
+            "parked_receiver_visits": 51.32431913032133,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.004187992408534957
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 54.58648802980224,
+            "parked_receiver_visits": 54.58648802980224,
+            "ordinary_and_parked_sign_banks": [
+              17,
+              1
+            ],
+            "paired_scalar_effect": 0.047652416101948994
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 58.35213590049443,
+            "parked_receiver_visits": 58.35213590049443,
+            "ordinary_and_parked_sign_banks": [
+              229,
+              229
+            ],
+            "paired_scalar_effect": 0.021068902889550024
+          }
+        ]
+      },
+      {
+        "park_sweep": 868,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              236,
+              236
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 3.303809619545518,
+            "parked_receiver_visits": 3.303809619545518,
+            "ordinary_and_parked_sign_banks": [
+              38,
+              38
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.6444884452862425,
+            "parked_receiver_visits": 6.6444884452862425,
+            "ordinary_and_parked_sign_banks": [
+              177,
+              177
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.722998371546055,
+            "parked_receiver_visits": 10.722998371546055,
+            "ordinary_and_parked_sign_banks": [
+              39,
+              39
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 14.843149017870473,
+            "parked_receiver_visits": 14.843149017870473,
+            "ordinary_and_parked_sign_banks": [
+              17,
+              17
+            ],
+            "paired_scalar_effect": 0.06563250976912882
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.709174421654552,
+            "parked_receiver_visits": 18.709174421654552,
+            "ordinary_and_parked_sign_banks": [
+              16,
+              16
+            ],
+            "paired_scalar_effect": -0.010934968287952263
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.62965571631321,
+            "parked_receiver_visits": 22.62965571631321,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              3
+            ],
+            "paired_scalar_effect": -0.07244411496679326
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.104309138269855,
+            "parked_receiver_visits": 26.104309138269855,
+            "ordinary_and_parked_sign_banks": [
+              109,
+              109
+            ],
+            "paired_scalar_effect": 0.09640977453876035
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.19563423533964,
+            "parked_receiver_visits": 30.19563423533964,
+            "ordinary_and_parked_sign_banks": [
+              16,
+              16
+            ],
+            "paired_scalar_effect": -0.08967163072182789
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 34.02479043292851,
+            "parked_receiver_visits": 34.02479043292851,
+            "ordinary_and_parked_sign_banks": [
+              112,
+              112
+            ],
+            "paired_scalar_effect": 0.07248270482641486
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 37.94527172758717,
+            "parked_receiver_visits": 37.94527172758717,
+            "ordinary_and_parked_sign_banks": [
+              8,
+              0
+            ],
+            "paired_scalar_effect": 0.09826472778527875
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 42.02378165384698,
+            "parked_receiver_visits": 42.02378165384698,
+            "ordinary_and_parked_sign_banks": [
+              148,
+              148
+            ],
+            "paired_scalar_effect": -0.003755960491667672
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 45.931447777695666,
+            "parked_receiver_visits": 45.49843507580363,
+            "ordinary_and_parked_sign_banks": [
+              222,
+              222
+            ],
+            "paired_scalar_effect": 0.03168615829072441
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 50.235257397241185,
+            "parked_receiver_visits": 49.418916370462284,
+            "ordinary_and_parked_sign_banks": [
+              86,
+              86
+            ],
+            "paired_scalar_effect": -0.0003096668999876447
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 53.801235916267615,
+            "parked_receiver_visits": 52.801235916267615,
+            "ordinary_and_parked_sign_banks": [
+              72,
+              200
+            ],
+            "paired_scalar_effect": -0.020174565688824215
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 57.06340481574853,
+            "parked_receiver_visits": 55.87974584252743,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              0
+            ],
+            "paired_scalar_effect": 0.14952918049082736
+          }
+        ]
+      },
+      {
+        "park_sweep": 898,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              209,
+              209
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 4.474653421956646,
+            "parked_receiver_visits": 4.474653421956646,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 8.736822321437558,
+            "parked_receiver_visits": 8.736822321437558,
+            "ordinary_and_parked_sign_banks": [
+              159,
+              159
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 10.460829472065143,
+            "parked_receiver_visits": 10.460829472065143,
+            "ordinary_and_parked_sign_banks": [
+              85,
+              85
+            ],
+            "paired_scalar_effect": -0.0005333472907321408
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 14.368495595913828,
+            "parked_receiver_visits": 14.368495595913828,
+            "ordinary_and_parked_sign_banks": [
+              10,
+              11
+            ],
+            "paired_scalar_effect": -0.01771050502249616
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.843149017870473,
+            "parked_receiver_visits": 18.843149017870473,
+            "ordinary_and_parked_sign_banks": [
+              128,
+              0
+            ],
+            "paired_scalar_effect": 0.12692566613962392
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 23.50146141304822,
+            "parked_receiver_visits": 23.50146141304822,
+            "ordinary_and_parked_sign_banks": [
+              115,
+              115
+            ],
+            "paired_scalar_effect": -0.029203083591993823
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 27.437953086151538,
+            "parked_receiver_visits": 27.437953086151538,
+            "ordinary_and_parked_sign_banks": [
+              48,
+              32
+            ],
+            "paired_scalar_effect": 0.13646917767029548
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 30.778631911892262,
+            "parked_receiver_visits": 30.96229088511336,
+            "ordinary_and_parked_sign_banks": [
+              44,
+              44
+            ],
+            "paired_scalar_effect": 0.011177611306157204
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 34.68629803574095,
+            "parked_receiver_visits": 34.86995700896205,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              48
+            ],
+            "paired_scalar_effect": -0.12016806438407404
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 38.41030518636853,
+            "parked_receiver_visits": 38.02697686148167,
+            "ordinary_and_parked_sign_banks": [
+              65,
+              77
+            ],
+            "paired_scalar_effect": -0.051724033830394846
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 42.34679685947185,
+            "parked_receiver_visits": 41.96346853458499,
+            "ordinary_and_parked_sign_banks": [
+              53,
+              55
+            ],
+            "paired_scalar_effect": -0.044029535001839926
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 46.07080401009944,
+            "parked_receiver_visits": 45.687475685212576,
+            "ordinary_and_parked_sign_banks": [
+              42,
+              40
+            ],
+            "paired_scalar_effect": 0.15505626040332926
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 50.16212910716922,
+            "parked_receiver_visits": 49.59514180906126,
+            "ordinary_and_parked_sign_banks": [
+              229,
+              129
+            ],
+            "paired_scalar_effect": 0.1295725747965853
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 53.89895142860678,
+            "parked_receiver_visits": 53.14830515727772,
+            "ordinary_and_parked_sign_banks": [
+              11,
+              11
+            ],
+            "paired_scalar_effect": 0.016060193942113034
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 58.0191020749312,
+            "parked_receiver_visits": 57.0559712811264,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              64
+            ],
+            "paired_scalar_effect": -0.02990479824442819
+          }
+        ]
+      },
+      {
+        "park_sweep": 928,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              8,
+              8
+            ],
+            "paired_scalar_effect": 0.008779254593205388
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 2.4330127018920393,
+            "parked_receiver_visits": 2.4330127018920393,
+            "ordinary_and_parked_sign_banks": [
+              160,
+              160
+            ],
+            "paired_scalar_effect": 0.005604296599393247
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 6.0913250970697845,
+            "parked_receiver_visits": 6.0913250970697845,
+            "ordinary_and_parked_sign_banks": [
+              33,
+              49
+            ],
+            "paired_scalar_effect": -0.02642487942240923
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 8.736822321437558,
+            "parked_receiver_visits": 8.736822321437558,
+            "ordinary_and_parked_sign_banks": [
+              16,
+              16
+            ],
+            "paired_scalar_effect": -0.010248948308408574
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 12.169835023329597,
+            "parked_receiver_visits": 12.169835023329597,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": 0.051255805997714024
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 15.865016624702548,
+            "parked_receiver_visits": 15.865016624702548,
+            "ordinary_and_parked_sign_banks": [
+              131,
+              195
+            ],
+            "paired_scalar_effect": -0.03135483091357105
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 18.298029326594587,
+            "parked_receiver_visits": 18.298029326594587,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.06833573871503025
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 23.12718552418346,
+            "parked_receiver_visits": 23.12718552418346,
+            "ordinary_and_parked_sign_banks": [
+              184,
+              184
+            ],
+            "paired_scalar_effect": -0.01401278947534316
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 25.389354423664372,
+            "parked_receiver_visits": 25.389354423664372,
+            "ordinary_and_parked_sign_banks": [
+              61,
+              61
+            ],
+            "paired_scalar_effect": -0.009912958710231196
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 28.25537982744845,
+            "parked_receiver_visits": 28.25537982744845,
+            "ordinary_and_parked_sign_banks": [
+              64,
+              80
+            ],
+            "paired_scalar_effect": -0.043161626535146436
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 31.730033249405096,
+            "parked_receiver_visits": 31.730033249405096,
+            "ordinary_and_parked_sign_banks": [
+              76,
+              68
+            ],
+            "paired_scalar_effect": 0.09831271927037018
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 36.163045951297136,
+            "parked_receiver_visits": 36.163045951297136,
+            "ordinary_and_parked_sign_banks": [
+              141,
+              157
+            ],
+            "paired_scalar_effect": -0.041310918923689835
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 40.466855570842654,
+            "parked_receiver_visits": 40.466855570842654,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": 0.007404989452003186
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 43.729024470323566,
+            "parked_receiver_visits": 43.729024470323566,
+            "ordinary_and_parked_sign_banks": [
+              83,
+              83
+            ],
+            "paired_scalar_effect": 5.765245947975117e-06
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 47.595049874107644,
+            "parked_receiver_visits": 47.595049874107644,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              0
+            ],
+            "paired_scalar_effect": 0.09528228932255212
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 51.544356718020936,
+            "parked_receiver_visits": 51.544356718020936,
+            "ordinary_and_parked_sign_banks": [
+              157,
+              145
+            ],
+            "paired_scalar_effect": 0.055372688543383466
+          }
+        ]
+      },
+      {
+        "park_sweep": 958,
+        "trace": [
+          {
+            "lag": 1,
+            "receiver_visits": 0.0,
+            "parked_receiver_visits": 0.0,
+            "ordinary_and_parked_sign_banks": [
+              201,
+              201
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 2,
+            "receiver_visits": 4.474653421956646,
+            "parked_receiver_visits": 4.474653421956646,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 3,
+            "receiver_visits": 9.303809619545518,
+            "parked_receiver_visits": 9.303809619545518,
+            "ordinary_and_parked_sign_banks": [
+              0,
+              0
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 4,
+            "receiver_visits": 13.594804068281064,
+            "parked_receiver_visits": 13.594804068281064,
+            "ordinary_and_parked_sign_banks": [
+              7,
+              7
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 5,
+            "receiver_visits": 15.856972967761976,
+            "parked_receiver_visits": 15.856972967761976,
+            "ordinary_and_parked_sign_banks": [
+              2,
+              2
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 6,
+            "receiver_visits": 18.552154569134927,
+            "parked_receiver_visits": 18.552154569134927,
+            "ordinary_and_parked_sign_banks": [
+              57,
+              57
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 7,
+            "receiver_visits": 22.459820692983612,
+            "parked_receiver_visits": 22.459820692983612,
+            "ordinary_and_parked_sign_banks": [
+              147,
+              147
+            ],
+            "paired_scalar_effect": -0.0
+          },
+          {
+            "lag": 8,
+            "receiver_visits": 26.57997133930803,
+            "parked_receiver_visits": 26.57997133930803,
+            "ordinary_and_parked_sign_banks": [
+              144,
+              144
+            ],
+            "paired_scalar_effect": -0.0052562796087123696
+          },
+          {
+            "lag": 9,
+            "receiver_visits": 29.57997133930803,
+            "parked_receiver_visits": 29.57997133930803,
+            "ordinary_and_parked_sign_banks": [
+              72,
+              72
+            ],
+            "paired_scalar_effect": 0.0007333446856873833
+          },
+          {
+            "lag": 10,
+            "receiver_visits": 32.487637463156716,
+            "parked_receiver_visits": 32.487637463156716,
+            "ordinary_and_parked_sign_banks": [
+              14,
+              14
+            ],
+            "paired_scalar_effect": -0.004889781075182046
+          },
+          {
+            "lag": 11,
+            "receiver_visits": 35.56614738941653,
+            "parked_receiver_visits": 35.56614738941653,
+            "ordinary_and_parked_sign_banks": [
+              32,
+              32
+            ],
+            "paired_scalar_effect": 0.0205946272085199
+          },
+          {
+            "lag": 12,
+            "receiver_visits": 39.68629803574095,
+            "parked_receiver_visits": 39.68629803574095,
+            "ordinary_and_parked_sign_banks": [
+              1,
+              1
+            ],
+            "paired_scalar_effect": -0.017258350809873736
+          },
+          {
+            "lag": 13,
+            "receiver_visits": 40.552323439525026,
+            "parked_receiver_visits": 40.552323439525026,
+            "ordinary_and_parked_sign_banks": [
+              169,
+              169
+            ],
+            "paired_scalar_effect": 0.009817728777733199
+          },
+          {
+            "lag": 14,
+            "receiver_visits": 42.45998956337371,
+            "parked_receiver_visits": 42.45998956337371,
+            "ordinary_and_parked_sign_banks": [
+              144,
+              16
+            ],
+            "paired_scalar_effect": 0.008386549593270343
+          },
+          {
+            "lag": 15,
+            "receiver_visits": 47.118301958551456,
+            "parked_receiver_visits": 47.118301958551456,
+            "ordinary_and_parked_sign_banks": [
+              46,
+              47
+            ],
+            "paired_scalar_effect": -0.01118785531608594
+          },
+          {
+            "lag": 16,
+            "receiver_visits": 50.89676500005362,
+            "parked_receiver_visits": 50.89676500005362,
+            "ordinary_and_parked_sign_banks": [
+              194,
+              194
+            ],
+            "paired_scalar_effect": 0.010929069741294409
+          }
+        ]
+      }
+    ]
+  }
+}

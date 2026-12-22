@@ -1,7 +1,7 @@
 # Unison Loom experiment plan
 
-Read [the premise map](../unison_weave/DESIGN.md), [the source and loop
-tests](../unison_weave/TRANSPORT.md) and the gauge paper's discrete action
+Read [the premise map](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/DESIGN.md), [the source and loop
+tests](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/TRANSPORT.md) and the gauge paper's discrete action
 and first order theorem together. Fix the icosahedral chart and ports.
 Keep Weave's enrollment, resets, local turns, contact schedule and consent.
 Replace the signed scalar drive by the oriented unit transfer along a remembered

@@ -158,7 +158,7 @@ forbidden paths by transitivity along B.
 In the first-reading comparison use the [opening commitment](../unison/versions.py)
 of B at i=0 and j=k=1. The ordinary return distance from
 B to 0 must exceed three labels and fit by the stop.
-The hand is [prepared](../unison_weave/law.py) at the
+The hand is [prepared](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py) at the
 opening by assumption. Only the opening rotations and
 initial carry enter the sign probability. A shared physical
 start of different clocks is unnecessary.

@@ -1,0 +1,1187 @@
+{
+ "native": {
+  "cases": 40,
+  "ordinary_per_success": {
+   "connected_entropy_nats": 0.04022602771657857,
+   "rail_contact_work": 3.2373046875,
+   "retained_head_work": 8.5
+  },
+  "joined": {
+   "location": "20/82/32",
+   "emitters": 1,
+   "visits": 4,
+   "L": 23,
+   "enrolled": 16384,
+   "arrivals": 570,
+   "appointments": 280350,
+   "words": [
+    4048,
+    4107,
+    4199,
+    4030
+   ],
+   "prediction": 0.036588458678164064,
+   "observed": [
+    0.02782839589663613,
+    0.04278165745173253
+   ],
+   "from_ordinary": [
+    0.03388979722114593,
+    0.04076487068345049
+   ]
+  },
+  "arms": {
+   "20/82/32:1/4/23/fresh": {
+    "exact": 0.036588458678164064,
+    "ordinary_record_forecast": [
+     0.03388979722114593,
+     0.04076487068345049
+    ],
+    "return_interval": [
+     0.030639799844202,
+     0.04134656252510255
+    ],
+    "connected_entropy": [
+     0.001472182460808828,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.11846917123509115,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.31100659572211914,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.7886432951258776
+   },
+   "20/82/32:4/4/23/fresh": {
+    "exact": 0.09009301150231204,
+    "ordinary_record_forecast": [
+     0.08514475894537113,
+     0.09759275703532415
+    ],
+    "return_interval": [
+     0.0855138609685429,
+     0.10231414918107758
+    ],
+    "connected_entropy": [
+     0.003624381640324155,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.29172101103172565,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.7657906207431623,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9709516610684702
+   },
+   "20/82/32:16/4/23/fresh": {
+    "exact": 0.18401765409678875,
+    "ordinary_record_forecast": [
+     0.17511644478617305,
+     0.19764886492874975
+    ],
+    "return_interval": [
+     0.1714483489416652,
+     0.19371060561512485
+    ],
+    "connected_entropy": [
+     0.007402599591960409,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.5954775327256101,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.5641473227315337,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9915988151123962
+   },
+   "20/82/32:4/4/3/short_clock": {
+    "exact": 0.02517135946233063,
+    "ordinary_record_forecast": [
+     0.022824591728256825,
+     0.028986090569770872
+    ],
+    "return_interval": [
+     0.020086410570131275,
+     0.02896337743090157
+    ],
+    "connected_entropy": [
+     0.0010126469699046551,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.08166573953064926,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.21395627279230475,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "20/82/32:4/2/23/single_pair": {
+    "exact": 0.2993478359088601,
+    "ordinary_record_forecast": [
+     0.2921845573271802,
+     0.3099960225753562
+    ],
+    "return_interval": [
+     0.28457175640644916,
+     0.3109282982748308
+    ],
+    "connected_entropy": [
+     0.012041675020610921,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.9687938043908559,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     2.5444447974214692,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "20/82/32:4/1/23/single_visit": {
+    "exact": 0.52110371127466,
+    "ordinary_record_forecast": [
+     0.5153477427152673,
+     0.5295084828215195
+    ],
+    "return_interval": [
+     0.5067082644674086,
+     0.5355046688832733
+    ],
+    "connected_entropy": [
+     0.02096176064674469,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.686644993145194,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     4.429418647170552,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "20/82/32:1/4/23/frozen": {
+    "exact": 0.004304839802307028,
+    "ordinary_record_forecast": [
+     0.0038940267032296417,
+     0.0049768943862421
+    ],
+    "return_interval": [
+     0.002372017317107587,
+     0.005988777482550833
+    ],
+    "connected_entropy": [
+     0.00017336060570670323,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0133571702840527,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.03659180430413825,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "20/82/32:4/4/23/double_probe": {
+    "exact": 0.0,
+    "ordinary_record_forecast": [
+     0.0,
+     0.0
+    ],
+    "return_interval": [
+     0.0,
+     0.00041544357239362006
+    ],
+    "connected_entropy": [
+     0.0,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "80/38/128:1/4/23/fresh": {
+    "exact": 0.11720252946187343,
+    "ordinary_record_forecast": [
+     0.11190757616191344,
+     0.12218502600346579
+    ],
+    "return_interval": [
+     0.11042589896220703,
+     0.129131265865937
+    ],
+    "connected_entropy": [
+     0.004714670144620401,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.37895929573535625,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.996219816071548,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9915523781130751
+   },
+   "80/38/128:4/4/23/fresh": {
+    "exact": 0.23392694712337272,
+    "ordinary_record_forecast": [
+     0.22405923356588625,
+     0.2432461449501434
+    ],
+    "return_interval": [
+     0.22030601612667028,
+     0.244651149408165
+    ],
+    "connected_entropy": [
+     0.009410176031416572,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.7570208211908778,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.9883744970377446,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9895299264866402
+   },
+   "80/38/128:16/4/23/fresh": {
+    "exact": 0.44897627254366373,
+    "ordinary_record_forecast": [
+     0.43151752465686705,
+     0.46528930596754986
+    ],
+    "return_interval": [
+     0.4327208787053635,
+     0.46138077980455566
+    ],
+    "connected_entropy": [
+     0.018060788553043248,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.453721055149657,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     3.8163093633159377,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9496029923608311
+   },
+   "80/38/128:4/4/3/short_clock": {
+    "exact": 0.14359649542092848,
+    "ordinary_record_forecast": [
+     0.133097567299118,
+     0.1537265180057007
+    ],
+    "return_interval": [
+     0.13376346032494735,
+     0.15398477638617075
+    ],
+    "connected_entropy": [
+     0.005778511275447717,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.4653260767083509,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.2205704524273737,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "80/38/128:4/2/23/single_pair": {
+    "exact": 0.4650358965587866,
+    "ordinary_record_forecast": [
+     0.4558013720850052,
+     0.47354901723971066
+    ],
+    "return_interval": [
+     0.45091397103619657,
+     0.4796664940561669
+    ],
+    "connected_entropy": [
+     0.018707716162052548,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.5053206897209463,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     3.9528055733210214,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "80/38/128:4/1/23/single_visit": {
+    "exact": 0.6360241669119719,
+    "ordinary_record_forecast": [
+     0.6303402641404741,
+     0.6412055696091694
+    ],
+    "return_interval": [
+     0.6171547019118007,
+     0.6449680941510796
+    ],
+    "connected_entropy": [
+     0.025584884603019317,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     2.0589184171083303,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     5.406197358807623,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "80/38/128:1/4/23/frozen": {
+    "exact": 0.027942975125034943,
+    "ordinary_record_forecast": [
+     0.02559107717269142,
+     0.030265751184016747
+    ],
+    "return_interval": [
+     0.02281757391754734,
+     0.0322103692711176
+    ],
+    "connected_entropy": [
+     0.0011249533807491138,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.09060079028384393,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.23751708687261602,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "80/38/128:4/4/23/double_probe": {
+    "exact": 0.0,
+    "ordinary_record_forecast": [
+     0.0,
+     0.0
+    ],
+    "return_interval": [
+     0.0,
+     0.00041544357239362006
+    ],
+    "connected_entropy": [
+     0.0,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "8/2:1/4/23/fresh": {
+    "exact": 0.09542453556424425,
+    "ordinary_record_forecast": [
+     0.08741049758661361,
+     0.10096624606893433
+    ],
+    "return_interval": [
+     0.08744657412543233,
+     0.10440752612195489
+    ],
+    "connected_entropy": [
+     0.0038363259300912,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.3089879809368483,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.8111199993970488,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9780749230781743
+   },
+   "8/2:4/4/23/fresh": {
+    "exact": 0.1936915286066172,
+    "ordinary_record_forecast": [
+     0.17918266972336702,
+     0.2038307224111154
+    ],
+    "return_interval": [
+     0.17949244086373417,
+     0.20213687879950099
+    ],
+    "connected_entropy": [
+     0.007790130395636195,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.6265970313770879,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.6464108233297012,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9926421219795616
+   },
+   "8/2:16/4/23/fresh": {
+    "exact": 0.37668865158067144,
+    "ordinary_record_forecast": [
+     0.34997677215699147,
+     0.3951685442016051
+    ],
+    "return_interval": [
+     0.35681744800698306,
+     0.384658835524459
+    ],
+    "connected_entropy": [
+     0.015151543827851565,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.2192177257386447,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     3.2018541560050275,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9652384518841653
+   },
+   "8/2:4/4/3/short_clock": {
+    "exact": 0.1024733586847616,
+    "ordinary_record_forecast": [
+     0.08887579232095576,
+     0.11239217405214777
+    ],
+    "return_interval": [
+     0.0926646751316604,
+     0.11004766787886905
+    ],
+    "connected_entropy": [
+     0.004122032137774275,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.3315020164993854,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.871015160824901,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "8/2:4/2/23/single_pair": {
+    "exact": 0.4258026934011203,
+    "ordinary_record_forecast": [
+     0.41052314325589107,
+     0.4361012329395156
+    ],
+    "return_interval": [
+     0.4089290549740385,
+     0.437408547397094
+    ],
+    "connected_entropy": [
+     0.017124962624826958,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.3784313833327104,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     3.6193143979811584,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "8/2:4/1/23/single_visit": {
+    "exact": 0.6113900377664596,
+    "ordinary_record_forecast": [
+     0.6014303846011229,
+     0.6179827098710886
+    ],
+    "return_interval": [
+     0.5951602214311903,
+     0.6232856087400551
+    ],
+    "connected_entropy": [
+     0.02459176112241329,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.9798818620140537,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     5.196813873958723,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "8/2:1/4/23/frozen": {
+    "exact": 0.019037322064187696,
+    "ordinary_record_forecast": [
+     0.016265971583320427,
+     0.021111562647441774
+    ],
+    "return_interval": [
+     0.015557383488469578,
+     0.02348812876115719
+    ],
+    "connected_entropy": [
+     0.0007646442295610625,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.06107217540196075,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.16181639878633378,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "8/2:4/4/23/double_probe": {
+    "exact": 0.0,
+    "ordinary_record_forecast": [
+     0.0,
+     0.0
+    ],
+    "return_interval": [
+     0.0,
+     0.00041544357239362006
+    ],
+    "connected_entropy": [
+     0.0,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/3:1/4/23/fresh": {
+    "exact": 0.0336391939915095,
+    "ordinary_record_forecast": [
+     0.03009699545624289,
+     0.03946545194825723
+    ],
+    "return_interval": [
+     0.03030024462828338,
+     0.0409541000877946
+    ],
+    "connected_entropy": [
+     0.0013522802397434035,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.10964709221417479,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.2859238123912212,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.7660343651678357
+   },
+   "24/3:4/4/23/fresh": {
+    "exact": 0.08468032553939676,
+    "ordinary_record_forecast": [
+     0.07800952133881396,
+     0.09527679896826644
+    ],
+    "return_interval": [
+     0.07613135312018707,
+     0.09211521804102157
+    ],
+    "connected_entropy": [
+     0.0034064830898974273,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.27509982202721517,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.7197725237216492,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9641735089305367
+   },
+   "24/3:16/4/23/fresh": {
+    "exact": 0.17428495982565093,
+    "ordinary_record_forecast": [
+     0.16241829817210474,
+     0.19342235852062645
+    ],
+    "return_interval": [
+     0.1668342535541518,
+     0.1888694913542847
+    ],
+    "connected_entropy": [
+     0.007011467981834935,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.5640983583900692,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.4814224352691983,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.9922076952263009
+   },
+   "24/3:4/4/3/short_clock": {
+    "exact": 0.022611246183520395,
+    "ordinary_record_forecast": [
+     0.019676763965325732,
+     0.027774889465890067
+    ],
+    "return_interval": [
+     0.020114195512693903,
+     0.028996594100612248
+    ],
+    "connected_entropy": [
+     0.0009096236917808843,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.07367542174965536,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.19219377533756582,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/3:4/2/23/single_pair": {
+    "exact": 0.29150649522104477,
+    "ordinary_record_forecast": [
+     0.2816554225010692,
+     0.30673435701797064
+    ],
+    "return_interval": [
+     0.2780091375246516,
+     0.3041926229356748
+    ],
+    "connected_entropy": [
+     0.011726901545493367,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.9447098452383074,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     2.477799208847547,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/3:4/1/23/single_visit": {
+    "exact": 0.5147985110807757,
+    "ordinary_record_forecast": [
+     0.5067309207858467,
+     0.5269527669803258
+    ],
+    "return_interval": [
+     0.5008765161726738,
+     0.5296851595618965
+    ],
+    "connected_entropy": [
+     0.020707845498979003,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.6669850318681796,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     4.375755820614819,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/3:1/4/23/frozen": {
+    "exact": 0.0038567780997748762,
+    "ordinary_record_forecast": [
+     0.0033460970188778968,
+     0.004762937648077225
+    ],
+    "return_interval": [
+     0.0021844892601781303,
+     0.005688208082299371
+    ],
+    "connected_entropy": [
+     0.0001556102433338118,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.013116401582053072,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.03278327028363078,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/3:4/4/23/double_probe": {
+    "exact": 0.0,
+    "ordinary_record_forecast": [
+     0.0,
+     0.0
+    ],
+    "return_interval": [
+     0.0,
+     0.00041544357239362006
+    ],
+    "connected_entropy": [
+     0.0,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/6:1/4/23/fresh": {
+    "exact": 0.001425882071933468,
+    "ordinary_record_forecast": [
+     0.0010968539840376438,
+     0.0019934248174071274
+    ],
+    "return_interval": [
+     0.0003802580056666371,
+     0.002303990229377522
+    ],
+    "connected_entropy": [
+     5.696334353338967e-05,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0038919969296671297,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.012118289242061554,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.18010618424700936
+   },
+   "24/6:4/4/23/fresh": {
+    "exact": 0.00552414847097755,
+    "ordinary_record_forecast": [
+     0.004280231660906283,
+     0.007628873030570053
+    ],
+    "return_interval": [
+     0.0034554038245991235,
+     0.007650790200661358
+    ],
+    "connected_entropy": [
+     0.00022224290120937676,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.01700009198435737,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.04695234199608691,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.34888344622097944
+   },
+   "24/6:16/4/23/fresh": {
+    "exact": 0.01969583760155984,
+    "ordinary_record_forecast": [
+     0.01563041404648446,
+     0.026180351683483965
+    ],
+    "return_interval": [
+     0.01668402914675637,
+     0.024862554543504008
+    ],
+    "connected_entropy": [
+     0.0007908118586226645,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.06313241145181792,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.16741586832191607,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": 0.6219557398522421
+   },
+   "24/6:4/4/3/short_clock": {
+    "exact": 0.0007515539807298055,
+    "ordinary_record_forecast": [
+     0.0005767698913989733,
+     0.0010549786939001828
+    ],
+    "return_interval": [
+     0.0001304951506031109,
+     0.0015738589604049132
+    ],
+    "connected_entropy": [
+     3.0317599116959624e-05,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.002560583395236904,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.006389257623885179,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/6:4/2/23/single_pair": {
+    "exact": 0.12470316030127468,
+    "ordinary_record_forecast": [
+     0.11643695754994254,
+     0.13600415289726447
+    ],
+    "return_interval": [
+     0.1134623049165257,
+     0.13237799982280304
+    ],
+    "connected_entropy": [
+     0.005015556860070278,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.4033488059027661,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     1.0599743940426836,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/6:4/1/23/single_visit": {
+    "exact": 0.3464364979855646,
+    "ordinary_record_forecast": [
+     0.33566340125344496,
+     0.36069375278208604
+    ],
+    "return_interval": [
+     0.33223182194164647,
+     0.35965036475649986
+    ],
+    "connected_entropy": [
+     0.01393496845044933,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     1.1212689703024097,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     2.9446842226152894,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/6:1/4/23/frozen": {
+    "exact": 0.00012535450956597407,
+    "ordinary_record_forecast": [
+     9.618455921015581e-05,
+     0.00017601803903297746
+    ],
+    "return_interval": [
+     7.245417194648486e-06,
+     0.0008873627032026264
+    ],
+    "connected_entropy": [
+     2.8114950549066714e-06,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     -8.304274008708035e-05,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0010657913454550265,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   },
+   "24/6:4/4/23/double_probe": {
+    "exact": 0.0,
+    "ordinary_record_forecast": [
+     0.0,
+     0.0
+    ],
+    "return_interval": [
+     0.0,
+     0.00041544357239362006
+    ],
+    "connected_entropy": [
+     0.0,
+     8.039112621375185e-06
+    ],
+    "local_rail_work": [
+     0.0,
+     0.0039507461511608475
+    ],
+    "persistent_head_work": [
+     0.0,
+     9.261117146549913e-05
+    ],
+    "square_root_fraction": null
+   }
+  }
+ },
+ "astronomy": {
+  "held_rings": 332,
+  "held_within_two": 70,
+  "ordinary_within_two": 26,
+  "median_absolute_kms": 19.027242707469384,
+  "ordinary_median_absolute_kms": 36.9452927484967,
+  "max_independent_speed_difference_kms": 0.001666009910815447,
+  "universal_homogeneous_stock_ratio": 55.701723207304404,
+  "compact_lenses": [
+   {
+    "radius_kpc": 291.07,
+    "measured": [
+     132.43,
+     19.22,
+     1.81
+    ],
+    "bin_edge_masses": [
+     1000000000.0,
+     31622776601.683792
+    ],
+    "finite_speed_range": [
+     11.083101362247373,
+     43.32697788878475
+    ],
+    "deep_compact_speed_range": [
+     58.5025026346636,
+     140.1090475894246
+    ],
+    "global_finite_compact_upper_kms": 43.985731777332326,
+    "all_clock_compact_upper_kms": 116.45177480794905,
+    "extent_bounds": {
+     "nominal_bin_ceiling": {
+      "minimum_total_mass_msun": 464485799696.49274,
+      "compact_total_mass_msun": 130674661201.33592,
+      "minimum_support_radius_kpc": 9.705178163183875,
+      "analytic_support_lower_kpc": 9.328022120225196,
+      "minimum_noncentral_fraction": 0.18951002683525267
+     },
+     "doubled_baryons": {
+      "minimum_total_mass_msun": 464485799696.49274,
+      "compact_total_mass_msun": 229830302571.31174,
+      "minimum_support_radius_kpc": 6.739843084087884,
+      "analytic_support_lower_kpc": 6.276242852070723,
+      "minimum_noncentral_fraction": 0.06660887614131815
+     },
+     "simultaneous_doubled": {
+      "minimum_total_mass_msun": 381485498091.986,
+      "compact_total_mass_msun": 229830302571.31174,
+      "minimum_support_radius_kpc": 4.971433813586814,
+      "analytic_support_lower_kpc": 4.499152621642572,
+      "minimum_noncentral_fraction": 0.043048563781291335
+     }
+    }
+   },
+   {
+    "radius_kpc": 291.07,
+    "measured": [
+     169.03,
+     18.72,
+     7.81
+    ],
+    "bin_edge_masses": [
+     31622776601.683792,
+     63095734448.019424
+    ],
+    "finite_speed_range": [
+     43.32697788878475,
+     57.292126784943086
+    ],
+    "deep_compact_speed_range": [
+     140.1090475894246,
+     167.33549919934845
+    ],
+    "global_finite_compact_upper_kms": 58.27712307097451,
+    "all_clock_compact_upper_kms": 139.38339640146063,
+    "extent_bounds": {
+     "nominal_bin_ceiling": {
+      "minimum_total_mass_msun": 896534751824.8217,
+      "compact_total_mass_msun": 229384436316.52777,
+      "minimum_support_radius_kpc": 12.71684245208489,
+      "analytic_support_lower_kpc": 12.271102180526364,
+      "minimum_noncentral_fraction": 0.1898257239658828
+     },
+     "doubled_baryons": {
+      "minimum_total_mass_msun": 896534751824.8217,
+      "compact_total_mass_msun": 405854615492.88354,
+      "minimum_support_radius_kpc": 9.249691183797527,
+      "analytic_support_lower_kpc": 8.703635661430583,
+      "minimum_noncentral_fraction": 0.06980714087193614
+     },
+     "simultaneous_doubled": {
+      "minimum_total_mass_msun": 793351420780.8569,
+      "compact_total_mass_msun": 405854615492.88354,
+      "minimum_support_radius_kpc": 7.9222937999243355,
+      "analytic_support_lower_kpc": 7.37092442814143,
+      "minimum_noncentral_fraction": 0.05512765256073827
+     }
+    }
+   },
+   {
+    "radius_kpc": 291.07,
+    "measured": [
+     218.5,
+     12.49,
+     7.13
+    ],
+    "bin_edge_masses": [
+     63095734448.019424,
+     125892541179.41661
+    ],
+    "finite_speed_range": [
+     57.292126784943086,
+     75.97136989590827
+    ],
+    "deep_compact_speed_range": [
+     167.33549919934845,
+     200.23982424413967
+    ],
+    "global_finite_compact_upper_kms": 77.44174008779407,
+    "all_clock_compact_upper_kms": 167.28922263771915,
+    "extent_bounds": {
+     "nominal_bin_ceiling": {
+      "minimum_total_mass_msun": 2276820594596.6646,
+      "compact_total_mass_msun": 405058682044.65247,
+      "minimum_support_radius_kpc": 19.825906963307357,
+      "analytic_support_lower_kpc": 19.303739485961927,
+      "minimum_noncentral_fraction": 0.26692052780633124
+     },
+     "doubled_baryons": {
+      "minimum_total_mass_msun": 2276820594596.6646,
+      "compact_total_mass_msun": 721284696586.414,
+      "minimum_support_radius_kpc": 16.1455729067177,
+      "analytic_support_lower_kpc": 15.511666447102053,
+      "minimum_noncentral_fraction": 0.11091273418222572
+     },
+     "simultaneous_doubled": {
+      "minimum_total_mass_msun": 2187828016616.6838,
+      "compact_total_mass_msun": 721284696586.414,
+      "minimum_support_radius_kpc": 15.609665218293623,
+      "analytic_support_lower_kpc": 14.974495060354721,
+      "minimum_noncentral_fraction": 0.10456739033107436
+     }
+    }
+   },
+   {
+    "radius_kpc": 291.07,
+    "measured": [
+     267.81,
+     9.78,
+     2.48
+    ],
+    "bin_edge_masses": [
+     125892541179.41661,
+     316227766016.83795
+    ],
+    "finite_speed_range": [
+     75.97136989590827,
+     111.20541344884964
+    ],
+    "deep_compact_speed_range": [
+     200.23982424413967,
+     255.4843752728089
+    ],
+    "global_finite_compact_upper_kms": 113.70571820949237,
+    "all_clock_compact_upper_kms": 214.65956513537907,
+    "extent_bounds": {
+     "nominal_bin_ceiling": {
+      "minimum_total_mass_msun": 4046865324154.081,
+      "compact_total_mass_msun": 873237446500.5371,
+      "minimum_support_radius_kpc": 22.957411280556055,
+      "analytic_support_lower_kpc": 22.297245313462238,
+      "minimum_noncentral_fraction": 0.18017202990006131
+     },
+     "doubled_baryons": {
+      "minimum_total_mass_msun": 4046865324154.081,
+      "compact_total_mass_msun": 1569230419194.395,
+      "minimum_support_radius_kpc": 17.82937295005095,
+      "analytic_support_lower_kpc": 17.025055475035526,
+      "minimum_noncentral_fraction": 0.070329686936687
+     },
+     "simultaneous_doubled": {
+      "minimum_total_mass_msun": 3961455947470.035,
+      "compact_total_mass_msun": 1569230419194.395,
+      "minimum_support_radius_kpc": 17.460647606930774,
+      "analytic_support_lower_kpc": 16.655306364022085,
+      "minimum_noncentral_fraction": 0.06790527214029299
+     }
+    }
+   }
+  ]
+ }
+}

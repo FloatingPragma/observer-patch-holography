@@ -1,0 +1,51 @@
+diff --git a/model/candidate_laws/mamenas_visser/SCORECARD.md b/model/candidate_laws/mamenas_visser/SCORECARD.md
+index b093455bca6231dbed4a0310cef3a139daffc169..17cdcb05cf00cf98b6330de4079c7666baba14c6 100644
+--- a/model/candidate_laws/mamenas_visser/SCORECARD.md
++++ b/model/candidate_laws/mamenas_visser/SCORECARD.md
+@@ -114,7 +114,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
+ 
+ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
+ 
+-**Mamenas-Visser law** · 3 of 31 assessed · 3 partial.
++**Mamenas-Visser law** · 4 of 31 assessed · 1 demonstrated, 3 partial.
+ 
+ ### PARTICLE - ELECTRON
+ 
+@@ -132,7 +132,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
+ 
+ | Requirement | Assessment |
+ | --- | --- |
+-| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) |  |
++| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Demonstrated**. Records on supplied settings · [Same-pair charge cancellation and conserved neutral observer-time energy export](openwave/row_08/matched_clock_wire/README.md) |
+ | [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) |  |
+ | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
+ | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
+diff --git a/model/candidate_laws/mamenas_visser/scorecard.json b/model/candidate_laws/mamenas_visser/scorecard.json
+index 84e6532bd78e5a97065df6bed377ffc4e0abb752..87f9f06a864561f95bc7f732c842cb139ec79e4f 100644
+--- a/model/candidate_laws/mamenas_visser/scorecard.json
++++ b/model/candidate_laws/mamenas_visser/scorecard.json
+@@ -1,3 +1,8 @@
+ {
+-  "assessed": ["OW-02", "OW-03", "OW-04"]
++  "assessed": [
++    "OW-02",
++    "OW-03",
++    "OW-04",
++    "OW-08"
++  ]
+ }
+diff --git a/model/evaluation/test_evaluation.py b/model/evaluation/test_evaluation.py
+index 3b9145ec170a35ecc15259fcd53b21ea6aaf78bd..a8773951f841803e9e9c76b0ec8ea22fab6a37fc 100644
+--- a/model/evaluation/test_evaluation.py
++++ b/model/evaluation/test_evaluation.py
+@@ -336,8 +336,8 @@ def test_template_is_blank_and_the_mamenas_visser_card_only_grades_its_studies()
+     assert template and set(template.values()) == {''}
+     card = folder / 'mamenas_visser' / 'SCORECARD.md'
+     assessed = [title.split(']')[0] for title, grade in grades(card).items() if grade]
+-    assert assessed == ['[OW-02', '[OW-03', '[OW-04']
+-    assert '3 of 31 assessed · 3 partial' in card.read_text()
++    assert assessed == ['[OW-02', '[OW-03', '[OW-04', '[OW-08']
++    assert '4 of 31 assessed · 1 demonstrated, 3 partial' in card.read_text()
+     assert any('**Partial**' in grade for grade in grades(folder / 'interval_echo' / 'SCORECARD.md').values())
+ 
+ 

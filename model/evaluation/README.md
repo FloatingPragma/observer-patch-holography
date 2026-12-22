@@ -1,14 +1,12 @@
 # Shared evaluation checks
 
-[evaluate.py](evaluate.py) holds the checks that a law under investigation uses to score itself against its own
-assessment. Cadence and Phase Ledger call them from their `evaluate_law.py`, which writes the law's EVALUATION.json and
-SCORECARD.md. The [Unison Spindle law](../candidate_laws/unison_spindle/README.md), the reference law of the Unison
-family of repair laws, keeps no assessment file: `python -m model` settles its stored runs again and compares them with
-the records.
+[Duet's evaluator](../candidate_laws/duet/evaluate_law.py) uses the [shared checks](evaluate.py)
+to verify its evidence and generate `EVALUATION.json` and [the scorecard](../candidate_laws/duet/SCORECARD.md).
+For [Unison Spindle](../candidate_laws/unison_spindle/README.md), `python -m model` settles its stored runs again
+and compares them with the records.
 
 ```sh
-python -m model.candidate_laws.cadence.evaluate_law --check
-python -m model.candidate_laws.phase_ledger.evaluate_law --check
+python -m model.candidate_laws.duet.evaluate_law --check
 python -m pytest -q model/evaluation
 ```
 

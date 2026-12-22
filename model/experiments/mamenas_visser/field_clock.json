@@ -1,0 +1,897 @@
+{
+  "schema": "oph.n4_register.field_clock.v1",
+  "seed": 76143,
+  "field_shots": 2000000,
+  "phase_shots": 16000000,
+  "phase_angle_allowance_joint_99pct": 0.0014204674861720188,
+  "compiled_cell_experiment": {
+    "cells": 20,
+    "shape": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "private_orders": [
+      0,
+      1,
+      -1
+    ],
+    "matched_sites_then_unmatched_and_timeout": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "local_publication_trace": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "source_scope": "Conditional on a prepared protected equal-coin packet",
+    "phase_one_tick_calibration": {
+      "quadratures": [
+        {
+          "born_probability": 0.95059339528791,
+          "yes": 15208899,
+          "no": 791101
+        },
+        {
+          "born_probability": 0.71671546350667,
+          "yes": 11465052,
+          "no": 4534948
+        }
+      ],
+      "angle": 0.44805879534937165
+    },
+    "stopping_reads": [
+      {
+        "accepted_counter": 1,
+        "phase_ticks": 1.0005106454429236,
+        "phase": {
+          "quadratures": [
+            {
+              "born_probability": 0.95059339528791,
+              "yes": 15209276,
+              "no": 790724
+            },
+            {
+              "born_probability": 0.71671546350667,
+              "yes": 11467264,
+              "no": 4532736
+            }
+          ],
+          "angle": 0.4482875945313786
+        },
+        "field_opportunities_probability": [
+          0.0,
+          0.5,
+          0.25,
+          0.125,
+          0.0625,
+          0.03125,
+          0.015625,
+          0.0078125,
+          0.00390625,
+          0.001953125,
+          0.0009765625,
+          0.00048828125,
+          0.000244140625
+        ],
+        "synchronized_periods_if_stopped": 2,
+        "every_opportunity_counts": [
+          [
+            206822,
+            104727,
+            104621,
+            69199,
+            105330,
+            69444,
+            69164,
+            128219,
+            1141980,
+            494
+          ],
+          [
+            200095,
+            89315,
+            90422,
+            52273,
+            89880,
+            52065,
+            52530,
+            105195,
+            1267738,
+            487
+          ],
+          [
+            199500,
+            89660,
+            89218,
+            52524,
+            89656,
+            52033,
+            52554,
+            105804,
+            1268547,
+            504
+          ]
+        ],
+        "on_accepted_counts": [
+          [
+            500304,
+            125612,
+            124502,
+            124502,
+            124329,
+            124248,
+            125528,
+            0,
+            750445,
+            530
+          ],
+          [
+            703994,
+            31309,
+            31265,
+            124958,
+            31095,
+            125102,
+            125058,
+            0,
+            826753,
+            466
+          ],
+          [
+            705272,
+            31177,
+            31253,
+            125439,
+            31218,
+            124480,
+            124883,
+            0,
+            825740,
+            538
+          ]
+        ],
+        "largest_probability_shift": 0.252481424334
+      },
+      {
+        "accepted_counter": 2,
+        "phase_ticks": 2.001354301554182,
+        "phase": {
+          "quadratures": [
+            {
+              "born_probability": 0.81213763150836,
+              "yes": 12992480,
+              "no": 3007520
+            },
+            {
+              "born_probability": 0.89060222605145,
+              "yes": 14249166,
+              "no": 1750834
+            }
+          ],
+          "angle": 0.89672439742165
+        },
+        "field_opportunities_probability": [
+          0.0,
+          0.0,
+          0.25,
+          0.25,
+          0.1875,
+          0.125,
+          0.078125,
+          0.046875,
+          0.02734375,
+          0.015625,
+          0.0087890625,
+          0.0048828125,
+          0.002685546875
+        ],
+        "synchronized_periods_if_stopped": 4,
+        "every_opportunity_counts": [
+          [
+            201857,
+            72315,
+            72731,
+            116750,
+            72378,
+            116295,
+            116931,
+            404186,
+            820185,
+            6372
+          ],
+          [
+            210787,
+            54628,
+            55207,
+            90840,
+            55210,
+            90307,
+            90855,
+            362176,
+            983654,
+            6336
+          ],
+          [
+            210116,
+            54864,
+            55052,
+            90803,
+            54691,
+            90797,
+            90962,
+            362637,
+            983764,
+            6314
+          ]
+        ],
+        "on_accepted_counts": [
+          [
+            124585,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1123016,
+            746130,
+            6269
+          ],
+          [
+            60261,
+            4419,
+            4243,
+            158097,
+            4366,
+            157853,
+            157560,
+            279755,
+            1167130,
+            6316
+          ],
+          [
+            60420,
+            4432,
+            4480,
+            157486,
+            4323,
+            157675,
+            157511,
+            280059,
+            1167365,
+            6249
+          ]
+        ],
+        "largest_probability_shift": 0.35856628418
+      },
+      {
+        "accepted_counter": 3,
+        "phase_ticks": 3.0014627870957797,
+        "phase": {
+          "quadratures": [
+            {
+              "born_probability": 0.61199522542601,
+              "yes": 9792353,
+              "no": 6207647
+            },
+            {
+              "born_probability": 0.9872956694675,
+              "yes": 15796546,
+              "no": 203454
+            }
+          ],
+          "angle": 1.3448318006721027
+        },
+        "field_opportunities_probability": [
+          0.0,
+          0.0,
+          0.0,
+          0.125,
+          0.1875,
+          0.1875,
+          0.15625,
+          0.1171875,
+          0.08203125,
+          0.0546875,
+          0.03515625,
+          0.02197265625,
+          0.013427734375
+        ],
+        "synchronized_periods_if_stopped": 6,
+        "every_opportunity_counts": [
+          [
+            143864,
+            70356,
+            70412,
+            73949,
+            70488,
+            74781,
+            74150,
+            529351,
+            853930,
+            38719
+          ],
+          [
+            83232,
+            51265,
+            51327,
+            66992,
+            51055,
+            67100,
+            67486,
+            530661,
+            992047,
+            38835
+          ],
+          [
+            83406,
+            50877,
+            51068,
+            67315,
+            50972,
+            67291,
+            67278,
+            530631,
+            992541,
+            38621
+          ]
+        ],
+        "on_accepted_counts": [
+          [
+            121763,
+            122939,
+            122050,
+            122982,
+            122469,
+            122485,
+            123080,
+            1103652,
+            0,
+            38580
+          ],
+          [
+            9532,
+            1289,
+            1250,
+            3155,
+            1288,
+            3094,
+            3081,
+            1036711,
+            901940,
+            38660
+          ],
+          [
+            9581,
+            1289,
+            1252,
+            3157,
+            1385,
+            3014,
+            3099,
+            1034432,
+            904069,
+            38722
+          ]
+        ],
+        "largest_probability_shift": 0.426635742187
+      }
+    ]
+  },
+  "analytic_refinements": [
+    {
+      "size": 16,
+      "booked_squared_contrast": 0.05958316227307744,
+      "accepted_counter": 8,
+      "phase_radians_per_tick": 0.12500000000000003,
+      "phase_calibration_at_half": {
+        "quadratures": [
+          {
+            "born_probability": 0.93879128094519,
+            "yes": 15018600,
+            "no": 981400
+          },
+          {
+            "born_probability": 0.7397127693021,
+            "yes": 11835852,
+            "no": 4164148
+          }
+        ],
+        "angle": 0.500172626879098
+      },
+      "unlabelled_phase_read": {
+        "quadratures": [
+          {
+            "born_probability": 0.77015115293407,
+            "yes": 12321813,
+            "no": 3678187
+          },
+          {
+            "born_probability": 0.92073549240395,
+            "yes": 14731134,
+            "no": 1268866
+          }
+        ],
+        "angle": 1.000020874750609
+      },
+      "inferred_chart_time": 0.9996757329468317,
+      "chart_time_interval": [
+        0.9954287832930535,
+        1.0039468735892
+      ],
+      "mode_reads": [
+        {
+          "fourier_indices": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999989622201241,
+          "phase_read_probability_allowance": 0.01341818406451349,
+          "discrete_spatial_allowance": 0.03027956707060529,
+          "synchronized_detector": {
+            "born_probability": 0.9997697047920967,
+            "yes": 1999548,
+            "no": 452
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.6581121205871797,
+            "yes": 1315971,
+            "no": 684029
+          },
+          "synchronized_error": 0.00023029520790329716,
+          "every_opportunity_error": 0.3418878794128203
+        },
+        {
+          "fourier_indices": [
+            1,
+            -1,
+            2,
+            1
+          ],
+          "continuum_at_one": 0.19541489419544736,
+          "continuum_from_phase_read": 0.1932818770039805,
+          "phase_read_probability_allowance": 0.03550117808079256,
+          "discrete_spatial_allowance": 0.5607854299286551,
+          "synchronized_detector": {
+            "born_probability": 0.15575462332626527,
+            "yes": 311387,
+            "no": 1688613
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.506563293471691,
+            "yes": 1011746,
+            "no": 988254
+          },
+          "synchronized_error": 0.039660270869182085,
+          "every_opportunity_error": 0.3111483992762437
+        },
+        {
+          "fourier_indices": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999958488848041,
+          "phase_read_probability_allowance": 0.02683636812902698,
+          "discrete_spatial_allowance": 0.24223653656484231,
+          "synchronized_detector": {
+            "born_probability": 0.9851269913465444,
+            "yes": 1970235,
+            "no": 29765
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.4816245613239223,
+            "yes": 962811,
+            "no": 1037189
+          },
+          "synchronized_error": 0.014873008653455644,
+          "every_opportunity_error": 0.5183754386760777
+        }
+      ]
+    },
+    {
+      "size": 32,
+      "booked_squared_contrast": 0.015060966963454553,
+      "accepted_counter": 16,
+      "phase_radians_per_tick": 0.06250000000000004,
+      "phase_calibration_at_half": {
+        "quadratures": [
+          {
+            "born_probability": 0.93879128094518,
+            "yes": 15018174,
+            "no": 981826
+          },
+          {
+            "born_probability": 0.7397127693021,
+            "yes": 11835959,
+            "no": 4164041
+          }
+        ],
+        "angle": 0.5002099098446318
+      },
+      "unlabelled_phase_read": {
+        "quadratures": [
+          {
+            "born_probability": 0.77015115293407,
+            "yes": 12321628,
+            "no": 3678372
+          },
+          {
+            "born_probability": 0.92073549240395,
+            "yes": 14732412,
+            "no": 1267588
+          }
+        ],
+        "angle": 1.0001266429950686
+      },
+      "inferred_chart_time": 0.9997069463355034,
+      "chart_time_interval": [
+        0.995460223943229,
+        1.0039778566137625
+      ],
+      "mode_reads": [
+        {
+          "fourier_indices": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999991523941696,
+          "phase_read_probability_allowance": 0.013417460354319925,
+          "discrete_spatial_allowance": 0.007569891767651322,
+          "synchronized_detector": {
+            "born_probability": 0.9999856570121249,
+            "yes": 1999976,
+            "no": 24
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.774798485016538,
+            "yes": 1549738,
+            "no": 450262
+          },
+          "synchronized_error": 1.4342987875060054e-05,
+          "every_opportunity_error": 0.22520151498346197
+        },
+        {
+          "fourier_indices": [
+            1,
+            -1,
+            2,
+            1
+          ],
+          "continuum_at_one": 0.19541489419544736,
+          "continuum_from_phase_read": 0.19348681088949565,
+          "phase_read_probability_allowance": 0.03549926332359911,
+          "discrete_spatial_allowance": 0.14019635748216377,
+          "synchronized_detector": {
+            "born_probability": 0.18527293541247628,
+            "yes": 370718,
+            "no": 1629282
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.48818745182610723,
+            "yes": 977121,
+            "no": 1022879
+          },
+          "synchronized_error": 0.010141958782971083,
+          "every_opportunity_error": 0.2927725576306599
+        },
+        {
+          "fourier_indices": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999966095795516,
+          "phase_read_probability_allowance": 0.02683492070863985,
+          "discrete_spatial_allowance": 0.06055913414121058,
+          "synchronized_detector": {
+            "born_probability": 0.9990790313119182,
+            "yes": 1998134,
+            "no": 1866
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.539297517005958,
+            "yes": 1079070,
+            "no": 920930
+          },
+          "synchronized_error": 0.0009209686880817802,
+          "every_opportunity_error": 0.46070248299404204
+        }
+      ]
+    },
+    {
+      "size": 64,
+      "booked_squared_contrast": 0.0037758545168975833,
+      "accepted_counter": 32,
+      "phase_radians_per_tick": 0.03125000000000001,
+      "phase_calibration_at_half": {
+        "quadratures": [
+          {
+            "born_probability": 0.93879128094519,
+            "yes": 15018029,
+            "no": 981971
+          },
+          {
+            "born_probability": 0.7397127693021,
+            "yes": 11834130,
+            "no": 4165870
+          }
+        ],
+        "angle": 0.5000179183853365
+      },
+      "unlabelled_phase_read": {
+        "quadratures": [
+          {
+            "born_probability": 0.77015115293407,
+            "yes": 12323111,
+            "no": 3676889
+          },
+          {
+            "born_probability": 0.92073549240395,
+            "yes": 14730892,
+            "no": 1269108
+          }
+        ],
+        "angle": 0.9998679937068449
+      },
+      "inferred_chart_time": 0.9998321629509097,
+      "chart_time_interval": [
+        0.9955834598555454,
+        1.004105074531875
+      ],
+      "mode_reads": [
+        {
+          "fourier_indices": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999997219804249,
+          "phase_read_probability_allowance": 0.013423747632199055,
+          "discrete_spatial_allowance": 0.0018924729419128306,
+          "synchronized_detector": {
+            "born_probability": 0.9999991043671999,
+            "yes": 1999997,
+            "no": 3
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.8683515166275168,
+            "yes": 1736395,
+            "no": 263605
+          },
+          "synchronized_error": 8.956328001463731e-07,
+          "every_opportunity_error": 0.13164848337248325
+        },
+        {
+          "fourier_indices": [
+            1,
+            -1,
+            2,
+            1
+          ],
+          "continuum_at_one": 0.19541489419544736,
+          "continuum_from_phase_read": 0.19430975915858137,
+          "phase_read_probability_allowance": 0.03551589789729084,
+          "discrete_spatial_allowance": 0.035049089370540944,
+          "synchronized_detector": {
+            "born_probability": 0.19286646737934354,
+            "yes": 385399,
+            "no": 1614601
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.4382817831762557,
+            "yes": 875542,
+            "no": 1124458
+          },
+          "synchronized_error": 0.002548426816103816,
+          "every_opportunity_error": 0.24286688898080835
+        },
+        {
+          "fourier_indices": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999988879220084,
+          "phase_read_probability_allowance": 0.02684749526439811,
+          "discrete_spatial_allowance": 0.015139783535302645,
+          "synchronized_detector": {
+            "born_probability": 0.999942628871385,
+            "yes": 1999886,
+            "no": 114
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.6487291316332566,
+            "yes": 1298305,
+            "no": 701695
+          },
+          "synchronized_error": 5.7371128615035794e-05,
+          "every_opportunity_error": 0.35127086836674337
+        }
+      ]
+    },
+    {
+      "size": 128,
+      "booked_squared_contrast": 0.0009446316143359937,
+      "accepted_counter": 64,
+      "phase_radians_per_tick": 0.015624999999999998,
+      "phase_calibration_at_half": {
+        "quadratures": [
+          {
+            "born_probability": 0.93879128094519,
+            "yes": 15020357,
+            "no": 979643
+          },
+          {
+            "born_probability": 0.7397127693021,
+            "yes": 11835328,
+            "no": 4164672
+          }
+        ],
+        "angle": 0.500009817373129
+      },
+      "unlabelled_phase_read": {
+        "quadratures": [
+          {
+            "born_probability": 0.77015115293407,
+            "yes": 12321576,
+            "no": 3678424
+          },
+          {
+            "born_probability": 0.92073549240395,
+            "yes": 14731468,
+            "no": 1268532
+          }
+        ],
+        "angle": 1.0000683647504578
+      },
+      "inferred_chart_time": 1.0000487290474174,
+      "chart_time_interval": [
+        0.9957993438155633,
+        1.004322327044985
+      ],
+      "mode_reads": [
+        {
+          "fourier_indices": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999999765644264,
+          "phase_read_probability_allowance": 0.013425904073554604,
+          "discrete_spatial_allowance": 0.00047311823547820764,
+          "synchronized_detector": {
+            "born_probability": 0.9999999440355715,
+            "yes": 2000000,
+            "no": 0
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.9287129989791393,
+            "yes": 1857033,
+            "no": 142967
+          },
+          "synchronized_error": 5.5964428535837385e-08,
+          "every_opportunity_error": 0.07128700102086072
+        },
+        {
+          "fourier_indices": [
+            1,
+            -1,
+            2,
+            1
+          ],
+          "continuum_at_one": 0.19541489419544736,
+          "continuum_from_phase_read": 0.19573619860466862,
+          "phase_read_probability_allowance": 0.03552160330483452,
+          "discrete_spatial_allowance": 0.008762272342635236,
+          "synchronized_detector": {
+            "born_probability": 0.1947769979920622,
+            "yes": 389750,
+            "no": 1610250
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.37647415359883185,
+            "yes": 752189,
+            "no": 1247811
+          },
+          "synchronized_error": 0.0006378962033851687,
+          "every_opportunity_error": 0.1810592594033845
+        },
+        {
+          "fourier_indices": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "continuum_at_one": 1.0,
+          "continuum_from_phase_read": 0.9999999062577083,
+          "phase_read_probability_allowance": 0.026851808147109208,
+          "discrete_spatial_allowance": 0.003784945883825661,
+          "synchronized_detector": {
+            "born_probability": 0.9999964174720085,
+            "yes": 1999994,
+            "no": 6
+          },
+          "every_opportunity_detector": {
+            "born_probability": 0.7710913231518326,
+            "yes": 1542244,
+            "no": 457756
+          },
+          "synchronized_error": 3.58252799148584e-06,
+          "every_opportunity_error": 0.2289086768481674
+        }
+      ]
+    }
+  ]
+}

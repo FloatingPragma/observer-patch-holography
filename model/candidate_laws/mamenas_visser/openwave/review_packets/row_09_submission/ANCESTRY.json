@@ -1,0 +1,42 @@
+{
+  "2b09a4b32adf80fc0da71e1bde102c001009fdea": {
+    "commit": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+    "committer_time": "2026-11-29T07:30:52+07:00",
+    "subject": "Add Mamenas-Visser law candidate",
+    "ancestor_of_workspace_HEAD": true,
+    "files": {
+      "model/experiments/mamenas_visser/defect_field.py": {
+        "sha256": "7b5dd895029e35a92104025374212ec39edbabb85404379c4353d256a564688a",
+        "git_blob": "48faca32fd69b71d374145cc04cfc879d06d976f"
+      },
+      "model/experiments/mamenas_visser/CLOCK_FIELD.md": {
+        "sha256": "bc524e913fb81b67b5ba9789440ea385a86a1f7fb97a4c81c263665993125c9e",
+        "git_blob": "5a54258620b56c8e416387b487b98bcbae7f6492"
+      },
+      "model/experiments/mamenas_visser/field_clock.py": {
+        "sha256": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+        "git_blob": "f48e95fbdae96d41c8f5ee621a01d8c6d4e8ea27"
+      }
+    }
+  },
+  "53732ce987d06eac90fadf7c7e46b23693bc310c": {
+    "commit": "53732ce987d06eac90fadf7c7e46b23693bc310c",
+    "committer_time": "2026-11-29T07:58:54+07:00",
+    "subject": "Repair CI after the Mamenas-Visser commit",
+    "ancestor_of_workspace_HEAD": true,
+    "files": {
+      "model/experiments/mamenas_visser/defect_field.py": {
+        "sha256": "35fa2337f556a204e339e6ef389fbe17585d1e41091f5ee78d7787bc6495a5d6",
+        "git_blob": "18da8abc2890ea1772ac5049b311ab453e60b3d0"
+      },
+      "model/experiments/mamenas_visser/CLOCK_FIELD.md": {
+        "sha256": "4a915632c04338b1ed30778b563767301724325766f9016d8e211bb9bb741c40",
+        "git_blob": "e36df3be3a885acb369f2dd9347be0cb9cf2e775"
+      },
+      "model/experiments/mamenas_visser/field_clock.py": {
+        "sha256": "858d8d5e88e1b4487d99f7ecf5874ee3c37d3825ae4fead0e5c00aba0f6299f4",
+        "git_blob": "f48e95fbdae96d41c8f5ee621a01d8c6d4e8ea27"
+      }
+    }
+  }
+}

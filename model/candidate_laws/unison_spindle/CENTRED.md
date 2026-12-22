@@ -222,7 +222,7 @@ It does not equate independent random runs.
 **The scope matters.** The order includes references through silent
 writes. It omits intra-write comparisons, field propagation,
 [consent aggregation](../unison_loom/CONSENT_ORDER.md) and final
-delivery operations. The [Rise exchange](../unison_rise/CAUSAL.md)
+delivery operations. The [Rise exchange](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/CAUSAL.md)
 shows how extra recorded signals change an order. The
 [Loom loop test](../unison_loom/PHASE_COPIES.md) shows why missing
 imports cannot be read unconditionally as physical silence. This
@@ -391,7 +391,7 @@ Keep Spindle as the main clock experiment and Loom as its simpler
 control. The extra hand frequency tests [clock ambiguities](CLOCK_TRIAL.md).
 It changes neither the order nor the analogue measurements on the
 paired runs. For those questions alone Loom gives the same evidence.
-[Arc](../unison/round_screen/README.md) and [Rise](../unison_rise/BALL.md)
+[Arc](../unison/round_screen/README.md) and [Rise](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/BALL.md)
 remain especially useful for testing actual returns. Rise measured
 alternating signs on two working clocks. The available two-station
 experiment by itself supplies no independent third direction.

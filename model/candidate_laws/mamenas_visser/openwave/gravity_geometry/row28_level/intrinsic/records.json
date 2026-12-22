@@ -1,0 +1,163 @@
+{
+  "law_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "model": {
+    "equal_herald_words": 2,
+    "eligible_words": 4094,
+    "min_unlike_seams_on_eligible_word": 5,
+    "min_joint_overlap_all_30": 0.60114214597,
+    "max_joint_overlap_all_30": 0.91012926481,
+    "quiet_channel_max_matrix_error_vs_projectors": 0,
+    "first_unlike_mark_entropy_nats_per_cell": 0.69280872979,
+    "first_unlike_seam_word_counts": [
+      2048,
+      1024,
+      512,
+      256,
+      128,
+      0,
+      0,
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "immediate_mark_measurement_by_copies_per_endpoint": {
+      "1": {
+        "x_click_mutual_information_nats_per_cell": 0.23948402743,
+        "unrestricted_Holevo_upper_nats_per_cell": 0.43759112563
+      },
+      "2": {
+        "x_click_mutual_information_nats_per_cell": 0.40994674132,
+        "unrestricted_Holevo_upper_nats_per_cell": 0.57587006247
+      },
+      "4": {
+        "x_click_mutual_information_nats_per_cell": 0.58878877256,
+        "unrestricted_Holevo_upper_nats_per_cell": 0.66298822711
+      },
+      "8": {
+        "x_click_mutual_information_nats_per_cell": 0.67695995148,
+        "unrestricted_Holevo_upper_nats_per_cell": 0.68962525383
+      },
+      "16": {
+        "x_click_mutual_information_nats_per_cell": 0.6921208319,
+        "unrestricted_Holevo_upper_nats_per_cell": 0.69271562454
+      }
+    },
+    "fixed_length_exact_M0_of_material_pair": 1
+  },
+  "screens": {
+    "6": {
+      "sampled_cells": 81920,
+      "eligible_cells": 81876,
+      "active_marks": 40869,
+      "active_fraction_on_eligible": 0.4991572622,
+      "sample_sha256": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56",
+      "archive_whole_file_sha256_manifest": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+    },
+    "12": {
+      "sampled_cells": 655360,
+      "eligible_cells": 655048,
+      "active_marks": 327419,
+      "active_fraction_on_eligible": 0.4998397064,
+      "sample_sha256": "c40e2acb82f1065054554a93a0c3745b5a9da356d482b8f21ed3368e137b4ab0",
+      "archive_whole_file_sha256_manifest": "86a95634e4414fe92f095c1a4c6599045bd5ecc3754072db77c7dae16e1d761e",
+      "heldout_log_score_above_fair_nats_per_eligible": 0.099367555946,
+      "within_class_cyclic_shift_score_nats": -0.12070013949,
+      "threshold_accuracy_on_eligible": 0.67492153247,
+      "Hoeffding_one_sided_99pct_margin_if_independent": 0.0072966591707,
+      "writer_replay_using_native_source_bits_and_fresh_sign_draws": {
+        "1": {
+          "erasures": 327448,
+          "wrong_nonerasures": 0,
+          "eligible": 655048,
+          "exact_erasure_probability": 0.5,
+          "exact_fair_bit_information_nats_per_all_cells": 0.34640436489
+        },
+        "2": {
+          "erasures": 163473,
+          "wrong_nonerasures": 0,
+          "eligible": 655048,
+          "exact_erasure_probability": 0.25,
+          "exact_fair_bit_information_nats_per_all_cells": 0.51960654734
+        },
+        "4": {
+          "erasures": 40763,
+          "wrong_nonerasures": 0,
+          "eligible": 655048,
+          "exact_erasure_probability": 0.0625,
+          "exact_fair_bit_information_nats_per_all_cells": 0.64950818418
+        },
+        "8": {
+          "erasures": 2587,
+          "wrong_nonerasures": 0,
+          "eligible": 655048,
+          "exact_erasure_probability": 0.00390625,
+          "exact_fair_bit_information_nats_per_all_cells": 0.69010244569
+        }
+      }
+    },
+    "13": {
+      "sampled_cells": 655360,
+      "eligible_cells": 655047,
+      "active_marks": 327857,
+      "active_fraction_on_eligible": 0.50050912377,
+      "sample_sha256": "7ba64618174c7fb21e52c288c72214340cc9e187a8dfcb4a79edd77058ec14ff",
+      "archive_whole_file_sha256_manifest": "e93b2fdab4f99412a773b5965841c22ce534dcd09cf11493928ec952f243b021",
+      "heldout_log_score_above_fair_nats_per_eligible": 0.099396257768,
+      "within_class_cyclic_shift_score_nats": -0.1217754483,
+      "threshold_accuracy_on_eligible": 0.6760827849,
+      "Hoeffding_one_sided_99pct_margin_if_independent": 0.0072966647403,
+      "writer_replay_using_native_source_bits_and_fresh_sign_draws": {
+        "1": {
+          "erasures": 327727,
+          "wrong_nonerasures": 0,
+          "eligible": 655047,
+          "exact_erasure_probability": 0.5,
+          "exact_fair_bit_information_nats_per_all_cells": 0.34640436489
+        },
+        "2": {
+          "erasures": 163525,
+          "wrong_nonerasures": 0,
+          "eligible": 655047,
+          "exact_erasure_probability": 0.25,
+          "exact_fair_bit_information_nats_per_all_cells": 0.51960654734
+        },
+        "4": {
+          "erasures": 40997,
+          "wrong_nonerasures": 0,
+          "eligible": 655047,
+          "exact_erasure_probability": 0.0625,
+          "exact_fair_bit_information_nats_per_all_cells": 0.64950818418
+        },
+        "8": {
+          "erasures": 2580,
+          "wrong_nonerasures": 0,
+          "eligible": 655047,
+          "exact_erasure_probability": 0.00390625,
+          "exact_fair_bit_information_nats_per_all_cells": 0.69010244569
+        }
+      }
+    }
+  }
+}

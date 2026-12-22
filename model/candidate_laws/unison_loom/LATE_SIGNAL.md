@@ -69,7 +69,7 @@ Here is how to select such comparisons without favouring a bit.
    end gets the extra unit. Its two signs are equiprobable.
    Reverse it. At each endpoint require that both intervening
    comparisons preserve their own gains under the opposite
-   choice. Check the ordinary [two-site equation](../chime/sphere.py)
+   choice. Check the ordinary [two-site equation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py)
    with the same other signs. If the held load changes by d,
    the alternative output must differ by d as well.
 3. The other partners then receive exactly their original

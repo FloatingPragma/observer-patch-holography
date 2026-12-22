@@ -1,0 +1,2786 @@
+{
+  "schema": "oph.mv.first_accessible_front.v1",
+  "geometric_receipt_sha256": "67e866e7c194b05396b0911fc168163951755e697203f7054c676a6e0c380070",
+  "boards": [
+    {
+      "cells": 1,
+      "ports": 12,
+      "edges": 30,
+      "zero_turn_gateways": [],
+      "reachable_ports": 12,
+      "component_ports_by_multiplicity": {
+        "12": 1
+      },
+      "geometric_radius": 3,
+      "material_radius": 3,
+      "inert_gateway_control": null,
+      "shells": [
+        {
+          "geometric_distance": 0,
+          "population": 1,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 1,
+          "first_accessible_stop": 0,
+          "first_probability_log10": -0.321540004506
+        },
+        {
+          "geometric_distance": 1,
+          "population": 5,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 0,
+          "first_accessible_stop": 1,
+          "first_probability_log10": -2.450066430748
+        },
+        {
+          "geometric_distance": 2,
+          "population": 5,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 3,
+          "first_accessible_stop": 2,
+          "first_probability_log10": -4.348933132726
+        },
+        {
+          "geometric_distance": 3,
+          "population": 1,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 2,
+          "first_accessible_stop": 3,
+          "first_probability_log10": -5.845215323849
+        }
+      ]
+    },
+    {
+      "cells": 20,
+      "ports": 240,
+      "edges": 630,
+      "zero_turn_gateways": [
+        [
+          3,
+          48
+        ],
+        [
+          37,
+          50
+        ],
+        [
+          62,
+          229
+        ],
+        [
+          85,
+          194
+        ],
+        [
+          87,
+          204
+        ],
+        [
+          108,
+          231
+        ],
+        [
+          123,
+          168
+        ],
+        [
+          157,
+          170
+        ]
+      ],
+      "reachable_ports": 192,
+      "component_ports_by_multiplicity": {
+        "24": 2,
+        "192": 1
+      },
+      "geometric_radius": 14,
+      "material_radius": 15,
+      "inert_gateway_control": {
+        "seam": [
+          3,
+          48
+        ],
+        "ab_negative_if_opposed": 0.5,
+        "remote_orthogonal_native_and_exchanged": [
+          0.0,
+          1.0
+        ]
+      },
+      "shells": [
+        {
+          "geometric_distance": 0,
+          "population": 1,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 1,
+          "first_accessible_stop": 0,
+          "first_probability_log10": -0.321540004506
+        },
+        {
+          "geometric_distance": 1,
+          "population": 6,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 0,
+          "first_accessible_stop": 1,
+          "first_probability_log10": -3.772285725482
+        },
+        {
+          "geometric_distance": 2,
+          "population": 10,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 3,
+          "first_accessible_stop": 2,
+          "first_probability_log10": -6.993371722194
+        },
+        {
+          "geometric_distance": 3,
+          "population": 9,
+          "unreachable": 1,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 2,
+          "first_accessible_stop": 3,
+          "first_probability_log10": -9.811873208051
+        },
+        {
+          "geometric_distance": 4,
+          "population": 17,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 13,
+          "first_accessible_stop": 4,
+          "first_probability_log10": -14.047000282528
+        },
+        {
+          "geometric_distance": 5,
+          "population": 21,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 12,
+          "first_accessible_stop": 5,
+          "first_probability_log10": -17.196716007839
+        },
+        {
+          "geometric_distance": 6,
+          "population": 18,
+          "unreachable": 2,
+          "longer_first_paths": 1,
+          "maximum_extra_offers": 5,
+          "recipient": 23,
+          "first_accessible_stop": 6,
+          "first_probability_log10": -20.043242953462
+        },
+        {
+          "geometric_distance": 7,
+          "population": 28,
+          "unreachable": 6,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 5,
+          "recipient": 25,
+          "first_accessible_stop": 7,
+          "first_probability_log10": -24.501852237164
+        },
+        {
+          "geometric_distance": 8,
+          "population": 27,
+          "unreachable": 6,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 3,
+          "recipient": 26,
+          "first_accessible_stop": 8,
+          "first_probability_log10": -27.722938233876
+        },
+        {
+          "geometric_distance": 9,
+          "population": 22,
+          "unreachable": 6,
+          "longer_first_paths": 3,
+          "maximum_extra_offers": 4,
+          "recipient": 27,
+          "first_accessible_stop": 9,
+          "first_probability_log10": -30.498094908098
+        },
+        {
+          "geometric_distance": 10,
+          "population": 31,
+          "unreachable": 10,
+          "longer_first_paths": 10,
+          "maximum_extra_offers": 4,
+          "recipient": 97,
+          "first_accessible_stop": 13,
+          "first_probability_log10": -45.05790591844
+        },
+        {
+          "geometric_distance": 11,
+          "population": 23,
+          "unreachable": 6,
+          "longer_first_paths": 9,
+          "maximum_extra_offers": 3,
+          "recipient": 96,
+          "first_accessible_stop": 14,
+          "first_probability_log10": -48.14820766516
+        },
+        {
+          "geometric_distance": 12,
+          "population": 12,
+          "unreachable": 1,
+          "longer_first_paths": 3,
+          "maximum_extra_offers": 3,
+          "recipient": 107,
+          "first_accessible_stop": 15,
+          "first_probability_log10": -51.034859902982
+        },
+        {
+          "geometric_distance": 13,
+          "population": 13,
+          "unreachable": 0,
+          "longer_first_paths": 4,
+          "maximum_extra_offers": 2,
+          "recipient": 156,
+          "first_accessible_stop": 13,
+          "first_probability_log10": -45.925688791819
+        },
+        {
+          "geometric_distance": 14,
+          "population": 2,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 159,
+          "first_accessible_stop": 14,
+          "first_probability_log10": -48.880098617584
+        }
+      ]
+    },
+    {
+      "cells": 80,
+      "ports": 960,
+      "edges": 2520,
+      "zero_turn_gateways": [
+        [
+          1,
+          38
+        ],
+        [
+          3,
+          192
+        ],
+        [
+          13,
+          302
+        ],
+        [
+          15,
+          216
+        ],
+        [
+          27,
+          36
+        ],
+        [
+          48,
+          87
+        ],
+        [
+          73,
+          86
+        ],
+        [
+          98,
+          133
+        ],
+        [
+          111,
+          132
+        ],
+        [
+          145,
+          194
+        ],
+        [
+          147,
+          180
+        ],
+        [
+          157,
+          182
+        ],
+        [
+          169,
+          206
+        ],
+        [
+          171,
+          384
+        ],
+        [
+          204,
+          231
+        ],
+        [
+          218,
+          229
+        ],
+        [
+          240,
+          279
+        ],
+        [
+          242,
+          937
+        ],
+        [
+          254,
+          277
+        ],
+        [
+          264,
+          735
+        ],
+        [
+          266,
+          913
+        ],
+        [
+          291,
+          324
+        ],
+        [
+          303,
+          792
+        ],
+        [
+          314,
+          325
+        ],
+        [
+          337,
+          794
+        ],
+        [
+          339,
+          372
+        ],
+        [
+          349,
+          374
+        ],
+        [
+          351,
+          840
+        ],
+        [
+          361,
+          770
+        ],
+        [
+          363,
+          828
+        ],
+        [
+          385,
+          842
+        ],
+        [
+          398,
+          421
+        ],
+        [
+          411,
+          420
+        ],
+        [
+          432,
+          471
+        ],
+        [
+          444,
+          939
+        ],
+        [
+          446,
+          469
+        ],
+        [
+          456,
+          927
+        ],
+        [
+          458,
+          865
+        ],
+        [
+          481,
+          518
+        ],
+        [
+          483,
+          672
+        ],
+        [
+          493,
+          734
+        ],
+        [
+          495,
+          696
+        ],
+        [
+          507,
+          516
+        ],
+        [
+          528,
+          567
+        ],
+        [
+          553,
+          566
+        ],
+        [
+          578,
+          613
+        ],
+        [
+          591,
+          612
+        ],
+        [
+          625,
+          674
+        ],
+        [
+          627,
+          660
+        ],
+        [
+          637,
+          662
+        ],
+        [
+          649,
+          686
+        ],
+        [
+          651,
+          864
+        ],
+        [
+          684,
+          711
+        ],
+        [
+          698,
+          709
+        ],
+        [
+          720,
+          759
+        ],
+        [
+          745,
+          758
+        ],
+        [
+          768,
+          807
+        ],
+        [
+          782,
+          805
+        ],
+        [
+          816,
+          855
+        ],
+        [
+          830,
+          853
+        ],
+        [
+          877,
+          902
+        ],
+        [
+          888,
+          903
+        ],
+        [
+          915,
+          948
+        ],
+        [
+          925,
+          950
+        ]
+      ],
+      "reachable_ports": 48,
+      "component_ports_by_multiplicity": {
+        "24": 20,
+        "48": 4,
+        "72": 4
+      },
+      "geometric_radius": 31,
+      "material_radius": 12,
+      "inert_gateway_control": {
+        "seam": [
+          1,
+          38
+        ],
+        "ab_negative_if_opposed": 0.5,
+        "remote_orthogonal_native_and_exchanged": [
+          0.0,
+          1.0
+        ]
+      },
+      "shells": [
+        {
+          "geometric_distance": 0,
+          "population": 1,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 1,
+          "first_accessible_stop": 0,
+          "first_probability_log10": -0.321540004506
+        },
+        {
+          "geometric_distance": 1,
+          "population": 6,
+          "unreachable": 1,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 0,
+          "first_accessible_stop": 1,
+          "first_probability_log10": -4.374345716809
+        },
+        {
+          "geometric_distance": 2,
+          "population": 10,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 3,
+          "first_accessible_stop": 2,
+          "first_probability_log10": -8.19749170485
+        },
+        {
+          "geometric_distance": 3,
+          "population": 8,
+          "unreachable": 6,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 2,
+          "first_accessible_stop": 3,
+          "first_probability_log10": -11.618053182035
+        },
+        {
+          "geometric_distance": 4,
+          "population": 13,
+          "unreachable": 8,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 22,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 5,
+          "population": 20,
+          "unreachable": 15,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 12,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 6,
+          "population": 16,
+          "unreachable": 13,
+          "longer_first_paths": 1,
+          "maximum_extra_offers": 5,
+          "recipient": 13,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 7,
+          "population": 26,
+          "unreachable": 16,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 5,
+          "recipient": 21,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 8,
+          "population": 41,
+          "unreachable": 31,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 3,
+          "recipient": 60,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 9,
+          "population": 35,
+          "unreachable": 33,
+          "longer_first_paths": 1,
+          "maximum_extra_offers": 1,
+          "recipient": 63,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 10,
+          "population": 42,
+          "unreachable": 42,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 62,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 11,
+          "population": 46,
+          "unreachable": 46,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 74,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 12,
+          "population": 31,
+          "unreachable": 31,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 108,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 13,
+          "population": 47,
+          "unreachable": 47,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 109,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 14,
+          "population": 45,
+          "unreachable": 45,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 121,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 15,
+          "population": 40,
+          "unreachable": 40,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 122,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 16,
+          "population": 56,
+          "unreachable": 56,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 265,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 17,
+          "population": 48,
+          "unreachable": 48,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 264,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 18,
+          "population": 39,
+          "unreachable": 39,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 275,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 19,
+          "population": 55,
+          "unreachable": 55,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 369,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 20,
+          "population": 46,
+          "unreachable": 46,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 411,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 21,
+          "population": 41,
+          "unreachable": 41,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 410,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 22,
+          "population": 52,
+          "unreachable": 52,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 409,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 23,
+          "population": 30,
+          "unreachable": 30,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 408,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 24,
+          "population": 27,
+          "unreachable": 27,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 481,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 25,
+          "population": 42,
+          "unreachable": 42,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 480,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 26,
+          "population": 32,
+          "unreachable": 32,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 483,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 27,
+          "population": 27,
+          "unreachable": 27,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 482,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 28,
+          "population": 13,
+          "unreachable": 13,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 584,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 29,
+          "population": 9,
+          "unreachable": 9,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 634,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 30,
+          "population": 11,
+          "unreachable": 11,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 624,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 31,
+          "population": 5,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 627,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        }
+      ]
+    },
+    {
+      "cells": 320,
+      "ports": 3840,
+      "edges": 10080,
+      "zero_turn_gateways": [
+        [
+          1,
+          38
+        ],
+        [
+          3,
+          768
+        ],
+        [
+          13,
+          146
+        ],
+        [
+          15,
+          792
+        ],
+        [
+          25,
+          170
+        ],
+        [
+          27,
+          36
+        ],
+        [
+          49,
+          1202
+        ],
+        [
+          51,
+          864
+        ],
+        [
+          61,
+          1226
+        ],
+        [
+          63,
+          84
+        ],
+        [
+          73,
+          86
+        ],
+        [
+          75,
+          876
+        ],
+        [
+          98,
+          241
+        ],
+        [
+          99,
+          132
+        ],
+        [
+          109,
+          134
+        ],
+        [
+          111,
+          168
+        ],
+        [
+          121,
+          1166
+        ],
+        [
+          123,
+          156
+        ],
+        [
+          144,
+          183
+        ],
+        [
+          158,
+          181
+        ],
+        [
+          192,
+          231
+        ],
+        [
+          204,
+          339
+        ],
+        [
+          206,
+          229
+        ],
+        [
+          216,
+          363
+        ],
+        [
+          217,
+          230
+        ],
+        [
+          240,
+          1011
+        ],
+        [
+          253,
+          278
+        ],
+        [
+          255,
+          348
+        ],
+        [
+          264,
+          279
+        ],
+        [
+          266,
+          337
+        ],
+        [
+          289,
+          326
+        ],
+        [
+          300,
+          327
+        ],
+        [
+          301,
+          362
+        ],
+        [
+          313,
+          350
+        ],
+        [
+          315,
+          324
+        ],
+        [
+          338,
+          373
+        ],
+        [
+          351,
+          372
+        ],
+        [
+          386,
+          421
+        ],
+        [
+          398,
+          529
+        ],
+        [
+          399,
+          420
+        ],
+        [
+          408,
+          423
+        ],
+        [
+          410,
+          553
+        ],
+        [
+          435,
+          468
+        ],
+        [
+          445,
+          470
+        ],
+        [
+          447,
+          540
+        ],
+        [
+          458,
+          469
+        ],
+        [
+          459,
+          528
+        ],
+        [
+          482,
+          1729
+        ],
+        [
+          483,
+          624
+        ],
+        [
+          492,
+          555
+        ],
+        [
+          494,
+          517
+        ],
+        [
+          505,
+          542
+        ],
+        [
+          507,
+          516
+        ],
+        [
+          541,
+          566
+        ],
+        [
+          552,
+          567
+        ],
+        [
+          577,
+          770
+        ],
+        [
+          579,
+          612
+        ],
+        [
+          589,
+          614
+        ],
+        [
+          591,
+          720
+        ],
+        [
+          601,
+          782
+        ],
+        [
+          603,
+          744
+        ],
+        [
+          625,
+          662
+        ],
+        [
+          637,
+          734
+        ],
+        [
+          639,
+          1608
+        ],
+        [
+          649,
+          722
+        ],
+        [
+          651,
+          660
+        ],
+        [
+          673,
+          818
+        ],
+        [
+          675,
+          1536
+        ],
+        [
+          685,
+          842
+        ],
+        [
+          687,
+          708
+        ],
+        [
+          697,
+          710
+        ],
+        [
+          699,
+          1548
+        ],
+        [
+          732,
+          759
+        ],
+        [
+          746,
+          757
+        ],
+        [
+          780,
+          807
+        ],
+        [
+          794,
+          805
+        ],
+        [
+          816,
+          855
+        ],
+        [
+          828,
+          927
+        ],
+        [
+          830,
+          853
+        ],
+        [
+          840,
+          915
+        ],
+        [
+          866,
+          901
+        ],
+        [
+          878,
+          937
+        ],
+        [
+          888,
+          903
+        ],
+        [
+          890,
+          925
+        ],
+        [
+          913,
+          950
+        ],
+        [
+          939,
+          948
+        ],
+        [
+          960,
+          999
+        ],
+        [
+          962,
+          3745
+        ],
+        [
+          972,
+          1107
+        ],
+        [
+          974,
+          997
+        ],
+        [
+          984,
+          1131
+        ],
+        [
+          986,
+          3757
+        ],
+        [
+          1010,
+          1045
+        ],
+        [
+          1020,
+          3003
+        ],
+        [
+          1022,
+          1117
+        ],
+        [
+          1032,
+          1047
+        ],
+        [
+          1034,
+          1105
+        ],
+        [
+          1056,
+          2931
+        ],
+        [
+          1058,
+          3649
+        ],
+        [
+          1068,
+          1095
+        ],
+        [
+          1070,
+          3673
+        ],
+        [
+          1080,
+          2943
+        ],
+        [
+          1082,
+          1093
+        ],
+        [
+          1119,
+          1140
+        ],
+        [
+          1129,
+          1142
+        ],
+        [
+          1155,
+          1188
+        ],
+        [
+          1178,
+          1189
+        ],
+        [
+          1179,
+          1320
+        ],
+        [
+          1203,
+          3168
+        ],
+        [
+          1213,
+          1310
+        ],
+        [
+          1215,
+          3192
+        ],
+        [
+          1224,
+          1299
+        ],
+        [
+          1250,
+          1285
+        ],
+        [
+          1262,
+          1321
+        ],
+        [
+          1263,
+          1284
+        ],
+        [
+          1275,
+          3132
+        ],
+        [
+          1297,
+          1334
+        ],
+        [
+          1308,
+          1335
+        ],
+        [
+          1345,
+          3170
+        ],
+        [
+          1347,
+          1380
+        ],
+        [
+          1357,
+          1382
+        ],
+        [
+          1359,
+          1488
+        ],
+        [
+          1369,
+          3182
+        ],
+        [
+          1371,
+          1512
+        ],
+        [
+          1393,
+          1430
+        ],
+        [
+          1395,
+          3360
+        ],
+        [
+          1405,
+          1502
+        ],
+        [
+          1407,
+          3384
+        ],
+        [
+          1417,
+          1490
+        ],
+        [
+          1419,
+          1428
+        ],
+        [
+          1441,
+          3074
+        ],
+        [
+          1443,
+          3312
+        ],
+        [
+          1453,
+          3098
+        ],
+        [
+          1455,
+          1476
+        ],
+        [
+          1465,
+          1478
+        ],
+        [
+          1467,
+          3324
+        ],
+        [
+          1500,
+          1527
+        ],
+        [
+          1514,
+          1525
+        ],
+        [
+          1537,
+          3362
+        ],
+        [
+          1550,
+          1681
+        ],
+        [
+          1561,
+          3374
+        ],
+        [
+          1563,
+          1704
+        ],
+        [
+          1586,
+          1621
+        ],
+        [
+          1598,
+          1693
+        ],
+        [
+          1599,
+          1620
+        ],
+        [
+          1635,
+          1668
+        ],
+        [
+          1645,
+          3290
+        ],
+        [
+          1658,
+          1669
+        ],
+        [
+          1659,
+          1692
+        ],
+        [
+          1728,
+          1767
+        ],
+        [
+          1740,
+          1875
+        ],
+        [
+          1742,
+          1765
+        ],
+        [
+          1752,
+          1899
+        ],
+        [
+          1754,
+          3565
+        ],
+        [
+          1776,
+          3747
+        ],
+        [
+          1778,
+          1813
+        ],
+        [
+          1788,
+          3771
+        ],
+        [
+          1790,
+          1885
+        ],
+        [
+          1800,
+          1815
+        ],
+        [
+          1802,
+          1873
+        ],
+        [
+          1824,
+          3699
+        ],
+        [
+          1826,
+          3457
+        ],
+        [
+          1836,
+          1863
+        ],
+        [
+          1838,
+          3481
+        ],
+        [
+          1848,
+          3711
+        ],
+        [
+          1850,
+          1861
+        ],
+        [
+          1887,
+          1908
+        ],
+        [
+          1897,
+          1910
+        ],
+        [
+          1921,
+          1958
+        ],
+        [
+          1923,
+          2688
+        ],
+        [
+          1933,
+          2066
+        ],
+        [
+          1935,
+          2712
+        ],
+        [
+          1945,
+          2090
+        ],
+        [
+          1947,
+          1956
+        ],
+        [
+          1969,
+          2930
+        ],
+        [
+          1971,
+          2784
+        ],
+        [
+          1981,
+          2954
+        ],
+        [
+          1983,
+          2004
+        ],
+        [
+          1993,
+          2006
+        ],
+        [
+          1995,
+          2796
+        ],
+        [
+          2018,
+          2161
+        ],
+        [
+          2019,
+          2052
+        ],
+        [
+          2029,
+          2054
+        ],
+        [
+          2031,
+          2088
+        ],
+        [
+          2041,
+          2894
+        ],
+        [
+          2043,
+          2076
+        ],
+        [
+          2064,
+          2103
+        ],
+        [
+          2078,
+          2101
+        ],
+        [
+          2112,
+          2151
+        ],
+        [
+          2124,
+          2259
+        ],
+        [
+          2126,
+          2149
+        ],
+        [
+          2136,
+          2283
+        ],
+        [
+          2137,
+          2150
+        ],
+        [
+          2160,
+          3123
+        ],
+        [
+          2173,
+          2198
+        ],
+        [
+          2175,
+          2268
+        ],
+        [
+          2184,
+          2199
+        ],
+        [
+          2186,
+          2257
+        ],
+        [
+          2209,
+          2246
+        ],
+        [
+          2220,
+          2247
+        ],
+        [
+          2221,
+          2282
+        ],
+        [
+          2233,
+          2270
+        ],
+        [
+          2235,
+          2244
+        ],
+        [
+          2258,
+          2293
+        ],
+        [
+          2271,
+          2292
+        ],
+        [
+          2306,
+          2341
+        ],
+        [
+          2318,
+          2449
+        ],
+        [
+          2319,
+          2340
+        ],
+        [
+          2328,
+          2343
+        ],
+        [
+          2330,
+          2473
+        ],
+        [
+          2355,
+          2388
+        ],
+        [
+          2365,
+          2390
+        ],
+        [
+          2367,
+          2460
+        ],
+        [
+          2378,
+          2389
+        ],
+        [
+          2379,
+          2448
+        ],
+        [
+          2402,
+          3265
+        ],
+        [
+          2403,
+          2544
+        ],
+        [
+          2412,
+          2475
+        ],
+        [
+          2414,
+          2437
+        ],
+        [
+          2425,
+          2462
+        ],
+        [
+          2427,
+          2436
+        ],
+        [
+          2461,
+          2486
+        ],
+        [
+          2472,
+          2487
+        ],
+        [
+          2497,
+          2690
+        ],
+        [
+          2499,
+          2532
+        ],
+        [
+          2509,
+          2534
+        ],
+        [
+          2511,
+          2640
+        ],
+        [
+          2521,
+          2702
+        ],
+        [
+          2523,
+          2664
+        ],
+        [
+          2545,
+          2582
+        ],
+        [
+          2557,
+          2654
+        ],
+        [
+          2559,
+          3528
+        ],
+        [
+          2569,
+          2642
+        ],
+        [
+          2571,
+          2580
+        ],
+        [
+          2593,
+          2738
+        ],
+        [
+          2595,
+          3456
+        ],
+        [
+          2605,
+          2762
+        ],
+        [
+          2607,
+          2628
+        ],
+        [
+          2617,
+          2630
+        ],
+        [
+          2619,
+          3468
+        ],
+        [
+          2652,
+          2679
+        ],
+        [
+          2666,
+          2677
+        ],
+        [
+          2700,
+          2727
+        ],
+        [
+          2714,
+          2725
+        ],
+        [
+          2736,
+          2775
+        ],
+        [
+          2748,
+          2847
+        ],
+        [
+          2750,
+          2773
+        ],
+        [
+          2760,
+          2835
+        ],
+        [
+          2786,
+          2821
+        ],
+        [
+          2798,
+          2857
+        ],
+        [
+          2808,
+          2823
+        ],
+        [
+          2810,
+          2845
+        ],
+        [
+          2833,
+          2870
+        ],
+        [
+          2859,
+          2868
+        ],
+        [
+          2880,
+          2919
+        ],
+        [
+          2904,
+          3051
+        ],
+        [
+          2905,
+          2918
+        ],
+        [
+          2941,
+          3038
+        ],
+        [
+          2952,
+          3027
+        ],
+        [
+          2977,
+          3014
+        ],
+        [
+          2988,
+          3015
+        ],
+        [
+          2989,
+          3050
+        ],
+        [
+          3072,
+          3111
+        ],
+        [
+          3084,
+          3219
+        ],
+        [
+          3086,
+          3109
+        ],
+        [
+          3096,
+          3243
+        ],
+        [
+          3122,
+          3157
+        ],
+        [
+          3134,
+          3229
+        ],
+        [
+          3144,
+          3159
+        ],
+        [
+          3146,
+          3217
+        ],
+        [
+          3180,
+          3207
+        ],
+        [
+          3194,
+          3205
+        ],
+        [
+          3231,
+          3252
+        ],
+        [
+          3241,
+          3254
+        ],
+        [
+          3264,
+          3303
+        ],
+        [
+          3276,
+          3411
+        ],
+        [
+          3278,
+          3301
+        ],
+        [
+          3288,
+          3435
+        ],
+        [
+          3314,
+          3349
+        ],
+        [
+          3326,
+          3421
+        ],
+        [
+          3336,
+          3351
+        ],
+        [
+          3338,
+          3409
+        ],
+        [
+          3372,
+          3399
+        ],
+        [
+          3386,
+          3397
+        ],
+        [
+          3423,
+          3444
+        ],
+        [
+          3433,
+          3446
+        ],
+        [
+          3470,
+          3601
+        ],
+        [
+          3483,
+          3624
+        ],
+        [
+          3505,
+          3542
+        ],
+        [
+          3516,
+          3543
+        ],
+        [
+          3517,
+          3614
+        ],
+        [
+          3552,
+          3591
+        ],
+        [
+          3576,
+          3615
+        ],
+        [
+          3577,
+          3590
+        ],
+        [
+          3603,
+          3636
+        ],
+        [
+          3626,
+          3637
+        ],
+        [
+          3651,
+          3684
+        ],
+        [
+          3661,
+          3686
+        ],
+        [
+          3663,
+          3792
+        ],
+        [
+          3675,
+          3816
+        ],
+        [
+          3697,
+          3734
+        ],
+        [
+          3709,
+          3806
+        ],
+        [
+          3721,
+          3794
+        ],
+        [
+          3723,
+          3732
+        ],
+        [
+          3759,
+          3780
+        ],
+        [
+          3769,
+          3782
+        ],
+        [
+          3804,
+          3831
+        ],
+        [
+          3818,
+          3829
+        ]
+      ],
+      "reachable_ports": 48,
+      "component_ports_by_multiplicity": {
+        "12": 16,
+        "24": 114,
+        "36": 4,
+        "48": 12,
+        "96": 2
+      },
+      "geometric_radius": 64,
+      "material_radius": 12,
+      "inert_gateway_control": {
+        "seam": [
+          1,
+          38
+        ],
+        "ab_negative_if_opposed": 0.5,
+        "remote_orthogonal_native_and_exchanged": [
+          0.0,
+          1.0
+        ]
+      },
+      "shells": [
+        {
+          "geometric_distance": 0,
+          "population": 1,
+          "unreachable": 0,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 1,
+          "first_accessible_stop": 0,
+          "first_probability_log10": -0.321540004506
+        },
+        {
+          "geometric_distance": 1,
+          "population": 6,
+          "unreachable": 1,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 0,
+          "first_accessible_stop": 1,
+          "first_probability_log10": -4.976405708137
+        },
+        {
+          "geometric_distance": 2,
+          "population": 10,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 3,
+          "first_accessible_stop": 2,
+          "first_probability_log10": -9.401611687505
+        },
+        {
+          "geometric_distance": 3,
+          "population": 8,
+          "unreachable": 6,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 2,
+          "first_accessible_stop": 3,
+          "first_probability_log10": -13.424233156019
+        },
+        {
+          "geometric_distance": 4,
+          "population": 13,
+          "unreachable": 8,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 22,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 5,
+          "population": 20,
+          "unreachable": 15,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": 0,
+          "recipient": 12,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 6,
+          "population": 16,
+          "unreachable": 13,
+          "longer_first_paths": 1,
+          "maximum_extra_offers": 5,
+          "recipient": 13,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 7,
+          "population": 26,
+          "unreachable": 16,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 5,
+          "recipient": 21,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 8,
+          "population": 41,
+          "unreachable": 31,
+          "longer_first_paths": 5,
+          "maximum_extra_offers": 3,
+          "recipient": 147,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 9,
+          "population": 32,
+          "unreachable": 30,
+          "longer_first_paths": 1,
+          "maximum_extra_offers": 1,
+          "recipient": 144,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 10,
+          "population": 31,
+          "unreachable": 31,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 82,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 11,
+          "population": 50,
+          "unreachable": 50,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 72,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 12,
+          "population": 43,
+          "unreachable": 43,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 73,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 13,
+          "population": 52,
+          "unreachable": 52,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 81,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 14,
+          "population": 73,
+          "unreachable": 73,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 87,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 15,
+          "population": 47,
+          "unreachable": 47,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 84,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 16,
+          "population": 55,
+          "unreachable": 55,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 58,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 17,
+          "population": 80,
+          "unreachable": 80,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 48,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 18,
+          "population": 71,
+          "unreachable": 71,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 49,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 19,
+          "population": 66,
+          "unreachable": 66,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 57,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 20,
+          "population": 89,
+          "unreachable": 89,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 243,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 21,
+          "population": 70,
+          "unreachable": 70,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 433,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 22,
+          "population": 73,
+          "unreachable": 73,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 444,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 23,
+          "population": 112,
+          "unreachable": 112,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 454,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 24,
+          "population": 70,
+          "unreachable": 70,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 504,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 25,
+          "population": 73,
+          "unreachable": 73,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 480,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 26,
+          "population": 102,
+          "unreachable": 102,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 481,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 27,
+          "population": 73,
+          "unreachable": 73,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 482,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 28,
+          "population": 91,
+          "unreachable": 91,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 995,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 29,
+          "population": 115,
+          "unreachable": 115,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1118,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 30,
+          "population": 70,
+          "unreachable": 70,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1088,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 31,
+          "population": 87,
+          "unreachable": 87,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1076,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 32,
+          "population": 108,
+          "unreachable": 108,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1069,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 33,
+          "population": 78,
+          "unreachable": 78,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1068,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 34,
+          "population": 96,
+          "unreachable": 96,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1079,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 35,
+          "population": 101,
+          "unreachable": 101,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1094,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 36,
+          "population": 79,
+          "unreachable": 79,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1064,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 37,
+          "population": 89,
+          "unreachable": 89,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1057,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 38,
+          "population": 103,
+          "unreachable": 103,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1056,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 39,
+          "population": 83,
+          "unreachable": 83,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1067,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 40,
+          "population": 91,
+          "unreachable": 91,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1450,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 41,
+          "population": 103,
+          "unreachable": 103,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1440,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 42,
+          "population": 73,
+          "unreachable": 73,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1441,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 43,
+          "population": 81,
+          "unreachable": 81,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1449,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 44,
+          "population": 104,
+          "unreachable": 104,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1632,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 45,
+          "population": 94,
+          "unreachable": 94,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2005,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 46,
+          "population": 63,
+          "unreachable": 63,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2006,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 47,
+          "population": 74,
+          "unreachable": 74,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1993,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 48,
+          "population": 66,
+          "unreachable": 66,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1992,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 49,
+          "population": 65,
+          "unreachable": 65,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1995,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 50,
+          "population": 75,
+          "unreachable": 75,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1994,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 51,
+          "population": 68,
+          "unreachable": 68,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2065,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 52,
+          "population": 54,
+          "unreachable": 54,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1945,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 53,
+          "population": 57,
+          "unreachable": 57,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1933,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 54,
+          "population": 50,
+          "unreachable": 50,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1932,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 55,
+          "population": 40,
+          "unreachable": 40,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1935,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 56,
+          "population": 42,
+          "unreachable": 42,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1934,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 57,
+          "population": 34,
+          "unreachable": 34,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1958,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 58,
+          "population": 27,
+          "unreachable": 27,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1921,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 59,
+          "population": 34,
+          "unreachable": 34,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1920,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 60,
+          "population": 8,
+          "unreachable": 8,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 1923,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 61,
+          "population": 13,
+          "unreachable": 13,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2506,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 62,
+          "population": 15,
+          "unreachable": 15,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2496,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 63,
+          "population": 5,
+          "unreachable": 5,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2497,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        },
+        {
+          "geometric_distance": 64,
+          "population": 1,
+          "unreachable": 1,
+          "longer_first_paths": 0,
+          "maximum_extra_offers": null,
+          "recipient": 2505,
+          "first_accessible_stop": null,
+          "first_probability_log10": null
+        }
+      ]
+    }
+  ]
+}

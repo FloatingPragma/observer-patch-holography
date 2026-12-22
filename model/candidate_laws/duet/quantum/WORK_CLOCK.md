@@ -92,7 +92,7 @@ of binomial laws. Replacing the mixture by a binomial at the mean
 rate would give the wrong uncertainty.
 
 On port 1 the turn preserves the score-one plane. In the
-[port construction](../../chime/ports.py) the two opposite triplet
+[port construction](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) the two opposite triplet
 projectors sum to $I-nn^\top$ for the unit axis $n$ of port 1.
 This is the triplet part of [Duet's score](../candidate.py).
 The pulse acts separately on the two projectors and on the doublet.

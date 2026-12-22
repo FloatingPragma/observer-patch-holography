@@ -1,0 +1,151 @@
+{
+  "source": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "ranks": {
+    "native": {
+      "rank": 6,
+      "commutator_rank": 6,
+      "central_dimension": 0
+    },
+    "quadrupole": {
+      "rank": 11,
+      "commutator_rank": 11,
+      "central_dimension": 0
+    },
+    "paper": {
+      "rank": 12,
+      "commutator_rank": 11,
+      "central_dimension": 1
+    }
+  },
+  "brackets_checked_per_menu": 66,
+  "port_rotation_identities_per_menu": 720,
+  "ordinary_central_shift_checks": 1296,
+  "central_shift_maximum_residual": 0.0,
+  "records": {
+    "enrollment": [
+      {
+        "row": 7940505,
+        "port": 3,
+        "ordered_pair": [
+          3,
+          0
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.0
+      },
+      {
+        "row": 7940505,
+        "port": 1,
+        "ordered_pair": [
+          2,
+          1
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.181848669
+      },
+      {
+        "row": 7940493,
+        "port": 0,
+        "ordered_pair": [
+          3,
+          0
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.0
+      },
+      {
+        "row": 7940493,
+        "port": 2,
+        "ordered_pair": [
+          2,
+          1
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.178731987
+      },
+      {
+        "row": 7940500,
+        "port": 2,
+        "ordered_pair": [
+          2,
+          1
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.179692964
+      },
+      {
+        "row": 7940506,
+        "port": 0,
+        "ordered_pair": [
+          3,
+          0
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.0
+      },
+      {
+        "row": 7940506,
+        "port": 2,
+        "ordered_pair": [
+          1,
+          2
+        ],
+        "checked_reader_bits": 2000,
+        "held_forecast_rms_difference": 0.213124949
+      }
+    ],
+    "held_dates_per_port": 500,
+    "reader_bits_verified_all_dates": 14000,
+    "held_observations_per_station": 3500,
+    "prediction_difference_squared_sum": 71.362933414,
+    "held_by_direction_of_forecast_change": {
+      "lower": {
+        "bookings": 930,
+        "clicks_A_B": [
+          795,
+          810
+        ],
+        "observed_click_fractions_A_B": [
+          0.85483871,
+          0.870967742
+        ],
+        "native_mean_click_probability": 0.863048803,
+        "paper_mean_click_probability": 0.711178322
+      },
+      "unchanged": {
+        "bookings": 1681,
+        "clicks_A_B": [
+          1137,
+          1132
+        ],
+        "observed_click_fractions_A_B": [
+          0.676383105,
+          0.673408685
+        ],
+        "native_mean_click_probability": 0.673027491,
+        "paper_mean_click_probability": 0.673027491
+      },
+      "higher": {
+        "bookings": 889,
+        "clicks_A_B": [
+          428,
+          416
+        ],
+        "observed_click_fractions_A_B": [
+          0.48143982,
+          0.467941507
+        ],
+        "native_mean_click_probability": 0.479249466,
+        "paper_mean_click_probability": 0.636008048
+      }
+    },
+    "calibrated_forecast_amplitude_A_B": [
+      0.039137356,
+      -0.044439411
+    ],
+    "simultaneous_99_half_width": 0.204887353,
+    "forecast_native": 0,
+    "forecast_paper_insertion": 1
+  }
+}

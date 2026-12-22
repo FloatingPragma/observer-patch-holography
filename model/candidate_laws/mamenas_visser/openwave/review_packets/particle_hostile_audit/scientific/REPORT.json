@@ -1,0 +1,131 @@
+{
+  "schema": "oph.mv.hostile_particle_scientific_audit.v1",
+  "auditor": "Codex /root/hostile_particle_audit",
+  "producer_author": false,
+  "prior_PASS_assumed": false,
+  "scope": "Independent hostile scientific reread and bounded checks of frozen OW08/09. Custody/public freshness/publication checks are separately audited by root. No frozen artifact is edited.",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "immutable_source_blobs_verified": 170,
+  "working_source_mismatches": [
+    "model/candidate_laws/mamenas_visser/openwave/AGENTS.md"
+  ],
+  "working_mismatch_scope": "Only AGENTS.md research guidance differs; numerical/source/reader/Lean bytes used by the matched calculation match the immutable source closure.",
+  "bindings": {
+    "OW-08": {
+      "payload_manifest_sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+      "root_review_sha256": "4c8988c7aab8b170de8714ad6d8a4cbfab6ecf63a1af3c8b05f28d147d6069b7"
+    },
+    "OW-09": {
+      "payload_manifest_sha256": "bc45b1612ce214a5e17e156faed2dbb2aa544dc323d5981f2b38cbce87794a02",
+      "root_review_sha256": "69b43680cc5e59541eb62fd5da0e3cc3b6863701cb848f6abaccdf7149b54467"
+    }
+  },
+  "inspected_file_sha256": {
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "openwave/mamenas_visser/row_09_submission/ANCESTRY.md": "9f6e642ebda168610a6207d740332eb2a9dc241c605a472527a9c1a6677360a8",
+    "openwave/mamenas_visser/row_09_submission/CHOICES.md": "4d5afd75ae476f4de7e3d4054b5f9ae19d04205760a39c2bc7f707d3058fef51",
+    "openwave/mamenas_visser/row_09_submission/CENSUS.md": "546ec4636af398a3cf5cc980f529b4354ee0f65d6c44a40786cb9be28b38d505",
+    "openwave/mamenas_visser/row_09_submission/SOURCE_JOIN.md": "55fe7ffb513cf2ed96e89dc1db473f3216f7c1b1f242267d6a37e6c32224e6ad",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/DESIGN.md": "1b024f966b1d0846abad0b3d42d5efab497d382f87a14e75dec45819c656c1b5",
+    "model/candidate_laws/mamenas_visser/openwave/row_30/native_record/DESIGN.md": "78e87f420c94020d87b304151446357eb4420dc888f817d4eab6d3cb12d84ecb",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/PROTOCOL.md": "5c715c0380bb1e5af85436b919a4804eca0cb603a799e89bc1809c6539f16fc1",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/PROOF.md": "9041bbe534b24e3d0b535fa9c59acd5ec160dfc39d62ada099be44994b27fe3f"
+  },
+  "findings": [
+    {
+      "id": "HS-09-A6",
+      "severity": "full-credit blocker pending provenance resolution",
+      "status": "OPEN",
+      "items": [
+        "A6",
+        "G8",
+        "F3"
+      ],
+      "claim_affected": "Unconditional full-credit expectation, not the demonstrated finite same-ejectum neutral/current/transport calculation",
+      "evidence": [
+        "row_09_submission/CHOICES.md:7 admits target-aware choice among source tasks",
+        "row_09_submission/CENSUS.md:7 states census was organized after scientific search",
+        "row_09_submission/CENSUS.md:20 admits selection of existing weak-source task after seeking light products",
+        "row_09_submission/ANCESTRY.md:5-9 establishes prior2/N task value but not an independently fixed selector of that task/menu",
+        "OPENWAVE_SUBMISSION_GUIDELINES.md:187-190 expressly includes choice among several source tasks",
+        "OPENWAVE_SUBMISSION_GUIDELINES.md:194-197 requires OPEN for unknown origin;7.35 excludes a later rule as independent origin"
+      ],
+      "reason": "A complete acquired census prevents winner-only output deletion. It does not by itself establish independent origin of the choice of that census. The existing guide compatibility condition permits other settings with the same source/current/axial interface. The original task fixes2/N after that task is selected; the record needs an independent source for selecting that task/menu, or a theorem that removes the target dependence.",
+      "countercheck": "MATCHED_ALTERNATIVE.json: setting1.3, outside the original task menu, has complete source law, emission0.5, exact zero source charge marker and accepted same axial guide. Its equal-clock/same-rod curvature ratio is0.8304934773535687, unlike the filed weak ratios. This proves compatibility does not uniquely fix the menu. It does not disprove the existential existence of light products.",
+      "resolution": "Locate immutable independently specified pre-OW09 requirements fixing the complete task/menu and its tie-breaks, or prove the row result independent of the admitted deciding source-task/controller choice. If actual deciding selection is confirmed target-driven, A6 is FAIL; this audit conservatively records OPEN until the original reviewer response is assessed."
+    }
+  ],
+  "OW08_scientific_verdict": "PASS at the explicitly bounded opposite-source-defect disappearance plus same positive observer-time-generator export scope. No fresh mathematical failure found.",
+  "OW09_finite_measurement_verdict": "PASS for same-source neutral calibrated current and native finite transport-curvature inference; numerical values reproduced.",
+  "OW09_full_credit_verdict": "OPEN on HS-09-A6; final root audit must assess any exact independent menu-selector evidence supplied in response.",
+  "rejected_nonfindings": [
+    "Demanding charge alone generate energy, all charged ground pairs radiate or a definite SM electron/positron mass would add unsupported requirements to literal OW08.",
+    "Finite Stone plus measured source-time family closes its generator premise; an unrelated conserved work meter alone is not a countermodel of that exact premise.",
+    "This audit does not impose eV neutrino masses, universal Standard Model currents or full Lorentz covariance on the literal OW09 test.",
+    "The R/L filter changes polarization and can exchange energy; this is explicitly disclosed. The proven response is finite fixed-code transport curvature, not an unchanged-f or free intrinsic mass claim."
+  ],
+  "checks": [
+    {
+      "row": "OW-08",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.3435273750073975,
+      "stdout": "{\n  \"files_verified\": 117,\n  \"component_reviews\": 5,\n  \"charge_departure\": {\n    \"probabilities\": {\n      \"high_high\": 4.8225308641975306e-05,\n      \"two_excited\": 0.00019290123456790122,\n      \"any_positive\": 0.0009645061728395061\n    },\n    \"high_pair_counts\": [\n      845,\n      841\n    ]\n  },\n  \"source_time\": {\n    \"original_start_banks\": 2380,\n    \"coordinate_derived_native_gaps\": [\n      0.8804367060312083,\n      0.33629689676091323\n    ],\n    \"process_probability_residual_max\": 5.245803791353865e-13,\n    \"computed_common_clock_rates\": [\n      2.6180339887499633,\n      1.0\n    ],\n    \"record_rate_intersections_99\": {\n      \"926101\": {\n        \"0\": [\n          2.610264251033892,\n          2.624129621621844\n        ],\n        \"1\": [\n          0.9957846960491179,\n          1.0034486985593785\n        ]\n      },\n      \"926113\": {\n        \"0\": [\n          2.6123218514526925,\n          2.6262079989180895\n        ],\n        \"1\": [\n          0.9963325603587941,\n          1.0040062057400787\n        ]\n      }\n    }\n  },\n  \"recipient_context\": {\n    \"original_start_banks\": 960,\n    \"measured_clock_order_gap_lower_min\": 0.03540039085790346,\n    \"same_spectrum_implies_same_flow\": false\n  },\n  \"same_pair_export\": {\n    \"included\": true,\n    \"original_start_banks\": 38,\n    \"qualified_charged_collection_draws\": 4973097,\n    \"matched_endpoint_operator_residual\": 0.0\n  },\n  \"primary_changed_law\": {\n    \"banks\": 1996,\n    \"models\": {\n      \"native\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": true\n      },\n      \"zero_generator\": {\n        \"charged_material_collection_probability\": 0.0030863844318031806,\n        \"positive_source_generator_energy\": false\n      }\n    }\n  },\n  \"scientific_primary\": \"PASS: complete literal OW-08 primary on the declared finite source/time/wire construction\",\n  \"filing_status\": \"HOLD for public pre-run registration and any claimed confirmatory run, anonymous source and hosted simulator verification, and owner-authorized release/pin move. No PR or push.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "row": "OW-08",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-q",
+        "test_ow08_filing.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5377708750020247,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 6 tests in 0.413s\n\nOK\n"
+    },
+    {
+      "row": "OW-09",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "headline.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5993647090072045,
+      "stdout": "{\n  \"files_verified\": 121,\n  \"bound_component_reviews\": 3,\n  \"charge\": {\n    \"complete_banks\": 340,\n    \"zero_current_interval_absolute_max\": 0.00048125512813991614,\n    \"zero_voltage_interval_absolute_max\": 0.0026085225549550184,\n    \"held_unit_standard_voltage_intervals\": [\n      [\n        -0.052433165773,\n        -0.047656711885\n      ],\n      [\n        -0.052268746384,\n        -0.047492595299\n      ]\n    ],\n    \"actual_donor_retained\": true\n  },\n  \"lightness\": {\n    \"recounted_banks\": 404,\n    \"all_weak_reference_ratio_upper\": 0.21129333873380424,\n    \"finest_weak_reference_ratio_upper\": 0.0525065043207843,\n    \"heavy_same_source_ratio_lower\": 3.569849495286451,\n    \"native_source_current_joins\": 12,\n    \"clock_and_rod_factors_retained\": true\n  },\n  \"scientific_verdict\": \"PASS: complete literal OW-09 on declared finite native source/current/operational-inertia construction\",\n  \"filing_verdict\": \"HOLD\",\n  \"submittable\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "row": "OW-09",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-q",
+        "test_ow09_filing.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7604352499911329,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 4 tests in 0.658s\n\nOK\n"
+    }
+  ],
+  "matched_alternative": "MATCHED_ALTERNATIVE.json",
+  "matched_alternative_sha256": "8296a62e5ba8dd8650944f58ca6e60e66a8de93592b079b34918172058cd1db4",
+  "matched_code_sha256": "0d588d1a8b0cebcd0f1f4fd58ff3777da560198840e9ba17ce480b5642138e11",
+  "no_frozen_edits": true,
+  "upstream_actions": [],
+  "report_markdown_sha256": "d9be142f2dc8c73073681f213abd580ead646aa80806c306b2a2bf27abf1bfe9"
+}

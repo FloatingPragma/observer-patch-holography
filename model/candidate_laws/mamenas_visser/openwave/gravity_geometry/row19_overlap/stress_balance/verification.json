@@ -1,0 +1,31 @@
+{
+  "format": "oph.mv.ow19.stress_balance.verification.v1",
+  "python_offline": "3.13.7",
+  "native_python": "Python 3.12.6",
+  "complete_original_start_stations": 4,
+  "design_family_checks": 858,
+  "precision_family_checks": 486,
+  "lean_declarations_checked_without_sorry": 8,
+  "mutation_rejections": [
+    "opposite rotor mark changed",
+    "one original impulse count removed or added",
+    "one independent clock reading changed",
+    "source arms exchanged",
+    "physical route angle halved"
+  ],
+  "markdown_file_links_checked": 38,
+  "contents_sha256": {
+    "DESIGN.md": "0253027aebdd3cadbe164dc5615399688b640cca4b6a45078b6b56b01b7d5a1b",
+    "PRECISION.md": "299db276936ecbffca119761c3134a1d52eacf186ff2a40bf09a5db33441713b",
+    "PROOF.md": "7361c3ed94c3a62475db2248fc417cb0fba730a7dae270695580b1b1f9ddb2b2",
+    "README.md": "7ee292141a8ca31ef18bc48f24f70e5e639002754ddb75ec5e04540e2a722054",
+    "StressBalance.lean": "946994f5838ec88af144cb64534ee31163533f63a3e7e569ace11187e8a72384",
+    "acquire.py": "e12dacde436706125c63b3e07b8476e203c7d4d807e7e0846da6303b5c4d338c",
+    "certify.py": "bea087f23c8cb5aec6ec7f3000b64a632b1e50524aefec9e41f302a204734a05",
+    "check.py": "489e5ed2294cb07ba2cd17653d8d1440c66e60f55b74901f6152a4333fad8cb8",
+    "instrument.json": "0f101c113182570b2e76d41999c82d94f127b1185e2c6bc6015340d65eea7ef5",
+    "law.py": "1e09713385b218bf4c58a46ec41f32e3ed4b99e9878a96d559a1387e6d3053a4",
+    "records.json": "e509e2cf02893c913792a51495166293fac8c8195dad89ac05d72a83f4c671a2",
+    "results.json": "0d08c75c16939d7c9a29168430eb3d85a90f881d9a3bd4c1891c35063561b4e8"
+  }
+}

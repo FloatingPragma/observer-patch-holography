@@ -1,0 +1,89 @@
+{
+  "row": 27,
+  "kind": "known-result local reproduction; no public G1 registration or award",
+  "science_source": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "public_rer_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "openwave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "submitted": false,
+  "working_directory": "row_27/submission",
+  "command": "python3 -I -B headline.py",
+  "environment": {
+    "python": "3.13.7",
+    "implementation": "CPython",
+    "os": "Darwin",
+    "release": "24.3.0",
+    "machine": "arm64",
+    "dependencies": "Python standard library",
+    "network": "none"
+  },
+  "measured_wall_seconds": 0.059634,
+  "exit_status": 0,
+  "isolated_copy_files": [
+    "headline.py",
+    "inputs.json"
+  ],
+  "input_bytes": 12985,
+  "input_sha256": "3f4cda79e91e9710d5f3c64bc80ec4018429db60a97581834323e393e243d65a",
+  "checker_sha256": "6dc364f27b5b943e2c01c63346022ad39e52894983ed046e3696f484a5899a65",
+  "extraction_sha256": "4ea67a4b003ba69981ae9683642948333a3aa0e82b0ae32db4fe4ffc6ab668db",
+  "corrupted_copy_exit": 1,
+  "results": {
+    "area": {
+      "amplitude": -0.02568482198315771,
+      "amplitude_draw_99": [
+        -0.025924501094876037,
+        -0.02544365885253067
+      ],
+      "pinching": -4.163857656106517e-17,
+      "wait": 0.02568482198315771,
+      "wait_draw_99": [
+        0.024796341086900223,
+        0.026643993177546885
+      ]
+    },
+    "histories": 24576,
+    "probe": {
+      "internal": {
+        "curve_99_allowance": 0.17155711711749705,
+        "curve_error": 0.03206380208333333,
+        "forecast": -0.08333333333333333,
+        "forecast_99": [
+          -0.08539421842665718,
+          -0.07989852484446025
+        ],
+        "held": -0.081298828125,
+        "held_99": [
+          -0.12887186133739226,
+          -0.03337949646352334
+        ],
+        "held_hits": [
+          3023,
+          4096,
+          3356,
+          4096
+        ]
+      },
+      "polarimeter": {
+        "curve_99_allowance": 0.17155711711749705,
+        "curve_error": 0.029622395833333336,
+        "forecast": -0.08333333333333333,
+        "forecast_99": [
+          -0.08539421842665718,
+          -0.07989852484446025
+        ],
+        "held": -0.081298828125,
+        "held_99": [
+          -0.12887186133739226,
+          -0.03337949646352334
+        ],
+        "held_hits": [
+          3023,
+          4096,
+          3356,
+          4096
+        ]
+      }
+    },
+    "row": 27
+  }
+}

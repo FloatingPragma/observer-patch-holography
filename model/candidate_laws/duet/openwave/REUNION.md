@@ -58,7 +58,7 @@ Suppose also that each departure and return is described using a
 flat inertial frame at the home of departure and a timelike
 traveller. With home duration $D$, carried duration $\tau$ and
 displacement $R$ at a split in that frame, the [finite return
-bound](../../unison_thread/seat_twin/Twin.lean#L22) gives
+bound](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/seat_twin/Twin.lean#L22) gives
 $\tau^2+4R^2\le D^2$ in units with limiting speed one. Only
 $\tau\le D$ is needed. The two tests would force
 

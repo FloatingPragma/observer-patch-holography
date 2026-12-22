@@ -1,0 +1,5 @@
+# Spatial and electric records on the converted cohort
+
+Keep the charged-transfer experiment and all its fitted-free decisions. On independent launches, select each of the three frozen converter pairs with a read-pulse phase of π/2 after 1,024 identical services. Compare terminal address and an independent loop pointer on the same launch. The source is the original charged circular preparation and the two policies are deferred equality and equality every turn. Count all three output addresses and every refusal.
+
+Use the five proper 72-degree address rotations around physical port 0 on the material sector-0 triplet and on the supplied spin lift. Include a charge −1 link under both ±π/3 flux and a zero-flux control. The spin pointer measures X. The electric pointer measures Y. Evaluate the conditional signed mean on the actual converted cohort. A vanishing converted cohort refuses. Use the predeclared 2²⁶ trials per setting, simultaneous 99% uncertainty allocation, and dedicated random seeds 9248793 and 9248794. These controls ask whether the charged-spinor tags and the native vector carry different measured angular signs on the transferred material.

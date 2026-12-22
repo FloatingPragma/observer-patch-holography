@@ -1,0 +1,148 @@
+{
+  "schema": "mv.ow02.forward-anchor.v1",
+  "anchor_MeV": 0.511,
+  "tag_names_terminal_middle": [
+    1,
+    2
+  ],
+  "predictions": [
+    {
+      "terminal_chart": "independent_charts",
+      "middle_chart": "independent_charts",
+      "dimensionless_gaps": [
+        0.00019508703203920406,
+        0.04033918797322354
+      ],
+      "middle_to_terminal": 206.77534304339156,
+      "predicted_MeV": 105.6622002951731,
+      "held_travel": {
+        "A": {
+          "estimated_MeV": 105.66266498135909,
+          "interval": [
+            105.64539280770343,
+            105.67993784867268
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": true
+        },
+        "B": {
+          "estimated_MeV": 105.66244062021052,
+          "interval": [
+            105.64516841495349,
+            105.679713519978
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": true
+        }
+      },
+      "forecast_minus_physical_keV": 3.8247951730880914,
+      "fixed_forecast_in_physical_1sigma": false
+    },
+    {
+      "terminal_chart": "L12",
+      "middle_chart": "L12",
+      "dimensionless_gaps": [
+        0.0001940537346438836,
+        0.040358534089215144
+      ],
+      "middle_to_terminal": 207.97607509733754,
+      "predicted_MeV": 106.27577437473948,
+      "held_travel": {
+        "A": {
+          "estimated_MeV": 106.27632570357,
+          "interval": [
+            106.25891612979919,
+            106.29373597631107
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        },
+        "B": {
+          "estimated_MeV": 106.27594341892194,
+          "interval": [
+            106.25853390808481,
+            106.29335362818743
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        }
+      },
+      "forecast_minus_physical_keV": 617.3988747394787,
+      "fixed_forecast_in_physical_1sigma": false
+    },
+    {
+      "terminal_chart": "L13",
+      "middle_chart": "L13",
+      "dimensionless_gaps": [
+        0.00019276685783822098,
+        0.04038271003200938
+      ],
+      "middle_to_terminal": 209.489901349642,
+      "predicted_MeV": 107.04933958966706,
+      "held_travel": {
+        "A": {
+          "estimated_MeV": 107.04923292220607,
+          "interval": [
+            107.03164874226377,
+            107.06681780841836
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        },
+        "B": {
+          "estimated_MeV": 107.04928432579217,
+          "interval": [
+            107.03170017550619,
+            107.06686918150211
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        }
+      },
+      "forecast_minus_physical_keV": 1390.964089667051,
+      "fixed_forecast_in_physical_1sigma": false
+    },
+    {
+      "terminal_chart": "independent_charts",
+      "middle_chart": "L12",
+      "dimensionless_gaps": [
+        0.00019508703203920406,
+        0.040358534089215144
+      ],
+      "middle_to_terminal": 206.87450963478096,
+      "predicted_MeV": 105.71287442337308,
+      "held_travel": {
+        "A": {
+          "estimated_MeV": 105.71370499514899,
+          "interval": [
+            105.69642274498335,
+            105.73098793998207
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        },
+        "B": {
+          "estimated_MeV": 105.71299839040479,
+          "interval": [
+            105.69571620686959,
+            105.730281269193
+          ],
+          "covers_fixed_booking_forecast": true,
+          "covers_physical_1sigma_band": false
+        }
+      },
+      "forecast_minus_physical_keV": 54.498923373074604,
+      "fixed_forecast_in_physical_1sigma": false
+    }
+  ],
+  "external_muon_MeV_one_sigma": [
+    105.6583755,
+    2.3e-06
+  ],
+  "input_sha256": {
+    "protocol": "4e4ac9f2c09538e84dba7866206fb20fd12ef4c6b72aa2e54c11ddc37993941b",
+    "daughter_order": "84b0f2df846e648099a739a981e0f1ce3d3c3e4382d1e3f5d1ebe389196d30a6",
+    "bookings": "440378f9c1b876845605450a370220c61eb48afe30c1e47c6a3c6c52131f460b",
+    "travel": "7d23bec21e41294c94ea4d5d3cfb652d212dcb782613e4b4cacc0b56fba0a607"
+  }
+}

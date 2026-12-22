@@ -1,0 +1,9 @@
+# First exit with every sign retained
+
+Use the same two-colour alternating one-dimer preparation, O then D schedule and gap-at-least-two boundary as the original 12-port release. Repeat on its 24-port route. Record the first exterior gap at complete cycles, including all surviving starts and both sharp comparison outcomes. Compare three services on separately prepared copies.
+
+1. Retain both live outputs in the original triplet. After the candidate's two endpoint services apply their posted inverse rotations immediately. This is an additional local control. The two sector labels are certain on this stock.
+2. Move the two marks to the second triplet and leave the blanks in the first. Read the two occupied sector addresses, with no rotation compensation. The source is changed. Use the same spatial preparation, calendar and binary spatial monitoring.
+3. In the echoed instrument replace the sharp comparison with a partially resolving sign. Its Kraus operators are P₊ + P₋/2 and √3 P₋/2. Include the fresh-comparison stationary-delivery case.
+
+Compute the distribution of every first-exit time from the within-core transition matrix, its mean and the never-exits probability. Compare full site words before collecting by separation. A discrepancy between the two complete-sign spatial laws defeats the source transfer. An exterior never reached on the live apparatus or a mean that is insensitive to changed interchange defeats the proposed interpretation. The existing first-refusal, inventory and fragment records supply the baseline. A physical halo lifetime requires a species, a matched decay event and an independent time calibration. This is a local development design. The parity-sum identity, earlier baseline and direction of the control were known. No prospective filing is claimed.

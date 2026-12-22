@@ -1,0 +1,128 @@
+{
+  "schema": "mv.ow04.source_history.v1",
+  "hashes": "Git object bytes and exact UTF-8 decoded body text, with no newline appended. Issue or discussion last-edit metadata is separate from thread activity.",
+  "cutoff_utc": "2026-11-29T00:30:52Z",
+  "author_and_thread_records": {
+    "mamenas_issue": {
+      "author": "piotr-mamenas",
+      "created_utc": "2026-08-31T12:24:13Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/issues/760",
+      "api": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/issues/760",
+      "body_sha256_utf8": "c8e1bf45de28fab1ee656317a8ef761a5184121b50cc129cd26b7c462fa3ab5c"
+    },
+    "observer_separation": {
+      "author": "piotr-mamenas",
+      "created_utc": "2026-09-07T14:20:07Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/issues/760#issuecomment-5571986173",
+      "api": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/issues/comments/5571986173",
+      "body_sha256_utf8": "aba388f7124c4a5f15d657babc03d30dd92ecdbdbb2a936f4fc97a762e7976d9"
+    },
+    "readback_ladder": {
+      "author": "piotr-mamenas",
+      "created_utc": "2026-09-08T10:51:51Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/issues/760#issuecomment-5584000359",
+      "api": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/issues/comments/5584000359",
+      "body_sha256_utf8": "4c3a51ac1b83124a1315c84be1f5b8895f9e6ce7358e2f7d62913840579c5827"
+    },
+    "off_tracker": {
+      "author": "muellerberndt",
+      "created_utc": "2026-09-21T00:40:29Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/issues/760#issuecomment-5753944471",
+      "api": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/issues/comments/5753944471",
+      "body_sha256_utf8": "6ad3e352ce8a9896887fb8f9b23cd8f125bf7a6930e24a3b28ac7ffcb53cde3e"
+    },
+    "attribution": {
+      "author": "muellerberndt",
+      "created_utc": "2026-11-29T00:48:26Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/issues/760#issuecomment-7248363888",
+      "api": "https://api.github.com/repos/FloatingPragma/observer-patch-holography/issues/comments/7248363888",
+      "body_sha256_utf8": "52a786670848b0c3035ccdd8c54230cfaf940bfb46570bb22075909760affd87"
+    },
+    "mamenas_discussion": {
+      "author": "piotr-mamenas",
+      "created_utc": "2026-08-02T17:40:26Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/discussions/668",
+      "api": "graphql:discussion:668",
+      "body_sha256_utf8": "2a7fdf22313dda6cc5d322c91f85f8bd197cbc27be67649593c631e3e08240b8"
+    },
+    "carrier_triplets": {
+      "author": "dmobius3",
+      "created_utc": "2026-09-12T18:50:32Z",
+      "last_edited_utc": null,
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/discussions/786",
+      "api": "graphql:discussion:786",
+      "body_sha256_utf8": "a801ccfc076e48d930a935046f0dc09f5820ed147031df5bbea73e7623eab1ed"
+    }
+  },
+  "git_records": [
+    {
+      "commit": "d1108910a827557d95858d0decd79e579af49b34",
+      "path": "flagship/from_observer_consensus_to_standard_physics.tex",
+      "lines": "3581-L3584",
+      "git_blob": "86b8ee764b8030d07ef39d6d200d1dff77ffa665",
+      "git_committer_time": "2026-11-28T18:23:02+07:00",
+      "sha256": "01cf3cedcc4c62d33bd1bc0bd2970a446dac7ab49f3f5a311637bc8f47cd2f4c",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/d1108910a827557d95858d0decd79e579af49b34/flagship/from_observer_consensus_to_standard_physics.tex#L3581-L3584"
+    },
+    {
+      "commit": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+      "path": "model/candidate_laws/mamenas_visser/SPEC.md",
+      "lines": "14-L21",
+      "git_blob": "dcff18b89302d0a3098c6ad5aa1eed19c873e566",
+      "git_committer_time": "2026-11-29T07:30:52+07:00",
+      "sha256": "144bf3605378f7d7aa3d273cb18762a8c78b0c796a7aa317ca4dfea95a9f1b2d",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/candidate_laws/mamenas_visser/SPEC.md#L14-L21"
+    },
+    {
+      "commit": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+      "path": "model/candidate_laws/mamenas_visser/candidate.py",
+      "lines": "112-L153",
+      "git_blob": "431b490713c40f873d7d3041a211ae3030c5b2e7",
+      "git_committer_time": "2026-11-29T07:30:52+07:00",
+      "sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/candidate_laws/mamenas_visser/candidate.py#L112-L153"
+    },
+    {
+      "commit": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+      "path": "model/experiments/mamenas_visser/__main__.py",
+      "lines": "113-L149",
+      "git_blob": "79e617371f57ce1b11f1474dfcbffce7937bedc6",
+      "git_committer_time": "2026-11-29T07:30:52+07:00",
+      "sha256": "9d153f983b240f7c7f8308b8adf642b083f90a5093c6dc5877f715e10d39c3c7",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/experiments/mamenas_visser/__main__.py#L113-L149"
+    },
+    {
+      "commit": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+      "path": "model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md",
+      "lines": "3-L13",
+      "git_blob": "90030ce60280969a367f762d266688688e1d9787",
+      "git_committer_time": "2026-11-29T07:30:52+07:00",
+      "sha256": "5917ecadf77423941e07e8e724bb78fa51c758a1034ea03c7ae3d7b1692a3fd4",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/2b09a4b32adf80fc0da71e1bde102c001009fdea/model/candidate_laws/mamenas_visser/openwave/row_04/DESIGN.md#L3-L13"
+    },
+    {
+      "commit": "b16e9ab219709446f099f806a08fa9483d4f752c",
+      "path": "docs/MODEL_CANDIDATES.md",
+      "lines": "195-L216",
+      "git_blob": "190797629c80e3b6a7f5dd0b32f54cb30dcfb152",
+      "git_committer_time": "2026-10-11T16:50:37+02:00",
+      "sha256": "9b216655e1f1b2f4d4c2afa862d5238e4f9284c8d7e591ddeebe319e2ab43832",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/b16e9ab219709446f099f806a08fa9483d4f752c/docs/MODEL_CANDIDATES.md#L195-L216"
+    },
+    {
+      "commit": "44f7680df55b4e68b89c301896df3e10237f046d",
+      "path": "model/candidate_laws/interval_echo/openwave/row_30_selective/PROTOCOL.md",
+      "lines": "1-L16",
+      "git_blob": "33cfdfcc546d3de4963f0579404c5752d6480451",
+      "git_committer_time": "2026-11-21T17:38:04+07:00",
+      "sha256": "6514822767043ce397a2f313bbfe9e2fcb93c4b1a309d0279298f6f47f3bdb9f",
+      "url": "https://github.com/FloatingPragma/observer-patch-holography/blob/44f7680df55b4e68b89c301896df3e10237f046d/model/candidate_laws/interval_echo/openwave/row_30_selective/PROTOCOL.md#L1-L16"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ the rate inferred at rest also accounts for the travelling hands.
 
 Use all eight [Loom settlements](manifest.json), manifest SHA-256
 `e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902`.
-The [two receivers](../unison_dwell/read.py) at addresses
+The [two receivers](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_dwell/read.py) at addresses
 0 and 79 on level 1, and 0 and 319 on level 2, compare the
 same active history. The [delivery rule](../unison/versions.py)
 keeps the final sign local. The pooled results below are an
@@ -55,7 +55,7 @@ writes. Keep all three [ordered port turns](law.py) per write.
 Only their opening differences matter. No evolved link, remote
 trajectory or extrapolation of the active transport beyond
 write 52 enters this calculation. Delivery has just the
-[central increment](../unison_weave/law.py).
+[central increment](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py).
 
 The central increment commutes with the port turns. Apply the
 turns to the reset word alone. Call the resulting components

@@ -14,7 +14,7 @@ models. There is no estimate here of timeout probability.
 ## Instrument and cost
 
 Keep d = 2⁴⁴ number levels and normalize the truncated thermal input. Use the
-[integrated gates](../../chime_v2/CUTOFF.md#what-is-finite) in edge then pin
+[integrated gates](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/CUTOFF.md#what-is-finite) in edge then pin
 order at opening, followed by nonzero load displacements, the pulse, rates
 and closing edge then pin gates. Use increasing index within each group.
 After each gate project its operated outputs onto the kept levels. Retain

@@ -1,0 +1,4708 @@
+{
+  "1": {
+    "diameter": 3,
+    "from_zero": 3,
+    "shells": [
+      {
+        "hops": 1,
+        "pairs": 30,
+        "example_and_degrees": [
+          0,
+          1,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "8/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "-2/3"
+          },
+          "cyclic": {
+            "pair": "19/6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "-1/6"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "19/6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "-1/6"
+          },
+          "cyclic": {
+            "pair": "41/12",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "1/12"
+          }
+        }
+      },
+      {
+        "hops": 2,
+        "pairs": 30,
+        "example_and_degrees": [
+          0,
+          2,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          }
+        }
+      },
+      {
+        "hops": 3,
+        "pairs": 6,
+        "example_and_degrees": [
+          0,
+          3,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "9/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "7/6"
+          },
+          "cyclic": {
+            "pair": "9/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "7/6"
+          }
+        }
+      }
+    ]
+  },
+  "20": {
+    "diameter": 16,
+    "from_zero": 14,
+    "shells": [
+      {
+        "hops": 1,
+        "pairs": 630,
+        "example_and_degrees": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-2/3"
+          },
+          "cyclic": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          },
+          "cyclic": {
+            "pair": "15/4",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "1/12"
+          }
+        }
+      },
+      {
+        "hops": 2,
+        "pairs": 900,
+        "example_and_degrees": [
+          0,
+          2,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          }
+        }
+      },
+      {
+        "hops": 3,
+        "pairs": 1178,
+        "example_and_degrees": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          },
+          "cyclic": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          }
+        }
+      },
+      {
+        "hops": 4,
+        "pairs": 1692,
+        "example_and_degrees": [
+          0,
+          12,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "5",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "5/3"
+          },
+          "cyclic": {
+            "pair": "5",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "5/3"
+          }
+        }
+      },
+      {
+        "hops": 5,
+        "pairs": 1854,
+        "example_and_degrees": [
+          0,
+          23,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "11/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "13/6"
+          },
+          "cyclic": {
+            "pair": "11/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "13/6"
+          }
+        }
+      },
+      {
+        "hops": 6,
+        "pairs": 2600,
+        "example_and_degrees": [
+          0,
+          25,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          },
+          "cyclic": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          }
+        }
+      },
+      {
+        "hops": 7,
+        "pairs": 3326,
+        "example_and_degrees": [
+          0,
+          26,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "13/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "19/6"
+          },
+          "cyclic": {
+            "pair": "13/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "19/6"
+          }
+        }
+      },
+      {
+        "hops": 8,
+        "pairs": 2896,
+        "example_and_degrees": [
+          0,
+          27,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          },
+          "cyclic": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          }
+        }
+      },
+      {
+        "hops": 9,
+        "pairs": 2868,
+        "example_and_degrees": [
+          0,
+          38,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "15/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "25/6"
+          },
+          "cyclic": {
+            "pair": "15/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "25/6"
+          }
+        }
+      },
+      {
+        "hops": 10,
+        "pairs": 3156,
+        "example_and_degrees": [
+          0,
+          104,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "25/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "14/3"
+          },
+          "cyclic": {
+            "pair": "25/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "14/3"
+          }
+        }
+      },
+      {
+        "hops": 11,
+        "pairs": 2800,
+        "example_and_degrees": [
+          0,
+          97,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "17/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "31/6"
+          },
+          "cyclic": {
+            "pair": "17/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "31/6"
+          }
+        }
+      },
+      {
+        "hops": 12,
+        "pairs": 2308,
+        "example_and_degrees": [
+          0,
+          96,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "28/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "17/3"
+          },
+          "cyclic": {
+            "pair": "28/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "17/3"
+          }
+        }
+      },
+      {
+        "hops": 13,
+        "pairs": 1304,
+        "example_and_degrees": [
+          0,
+          107,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "19/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "37/6"
+          },
+          "cyclic": {
+            "pair": "19/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "37/6"
+          }
+        }
+      },
+      {
+        "hops": 14,
+        "pairs": 862,
+        "example_and_degrees": [
+          0,
+          156,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "10",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "20/3"
+          },
+          "cyclic": {
+            "pair": "10",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "20/3"
+          }
+        }
+      },
+      {
+        "hops": 15,
+        "pairs": 292,
+        "example_and_degrees": [
+          2,
+          156,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "21/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "43/6"
+          },
+          "cyclic": {
+            "pair": "21/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "43/6"
+          }
+        }
+      },
+      {
+        "hops": 16,
+        "pairs": 14,
+        "example_and_degrees": [
+          12,
+          146,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "11",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "23/3"
+          },
+          "cyclic": {
+            "pair": "11",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "23/3"
+          }
+        }
+      }
+    ]
+  },
+  "80": {
+    "diameter": 35,
+    "from_zero": 32,
+    "shells": [
+      {
+        "hops": 1,
+        "pairs": 2520,
+        "example_and_degrees": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-2/3"
+          },
+          "cyclic": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          },
+          "cyclic": {
+            "pair": "15/4",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "1/12"
+          }
+        }
+      },
+      {
+        "hops": 2,
+        "pairs": 3600,
+        "example_and_degrees": [
+          0,
+          2,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          }
+        }
+      },
+      {
+        "hops": 3,
+        "pairs": 4704,
+        "example_and_degrees": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          },
+          "cyclic": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          }
+        }
+      },
+      {
+        "hops": 4,
+        "pairs": 6672,
+        "example_and_degrees": [
+          0,
+          36,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "16/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "5/3"
+          },
+          "cyclic": {
+            "pair": "16/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "5/3"
+          }
+        }
+      },
+      {
+        "hops": 5,
+        "pairs": 6988,
+        "example_and_degrees": [
+          0,
+          22,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "35/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "13/6"
+          },
+          "cyclic": {
+            "pair": "35/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "13/6"
+          }
+        }
+      },
+      {
+        "hops": 6,
+        "pairs": 9504,
+        "example_and_degrees": [
+          0,
+          12,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          },
+          "cyclic": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          }
+        }
+      },
+      {
+        "hops": 7,
+        "pairs": 12684,
+        "example_and_degrees": [
+          0,
+          13,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "41/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "19/6"
+          },
+          "cyclic": {
+            "pair": "41/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "19/6"
+          }
+        }
+      },
+      {
+        "hops": 8,
+        "pairs": 12960,
+        "example_and_degrees": [
+          0,
+          21,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          },
+          "cyclic": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          }
+        }
+      },
+      {
+        "hops": 9,
+        "pairs": 16100,
+        "example_and_degrees": [
+          0,
+          60,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "47/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "25/6"
+          },
+          "cyclic": {
+            "pair": "47/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "25/6"
+          }
+        }
+      },
+      {
+        "hops": 10,
+        "pairs": 17816,
+        "example_and_degrees": [
+          0,
+          63,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "8",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "14/3"
+          },
+          "cyclic": {
+            "pair": "8",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "14/3"
+          }
+        }
+      },
+      {
+        "hops": 11,
+        "pairs": 16420,
+        "example_and_degrees": [
+          0,
+          108,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "53/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "31/6"
+          },
+          "cyclic": {
+            "pair": "53/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "31/6"
+          }
+        }
+      },
+      {
+        "hops": 12,
+        "pairs": 20056,
+        "example_and_degrees": [
+          0,
+          109,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "9",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "17/3"
+          },
+          "cyclic": {
+            "pair": "9",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "17/3"
+          }
+        }
+      },
+      {
+        "hops": 13,
+        "pairs": 21538,
+        "example_and_degrees": [
+          0,
+          121,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "19/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "37/6"
+          },
+          "cyclic": {
+            "pair": "19/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "37/6"
+          }
+        }
+      },
+      {
+        "hops": 14,
+        "pairs": 20432,
+        "example_and_degrees": [
+          0,
+          122,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "31/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "20/3"
+          },
+          "cyclic": {
+            "pair": "31/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "20/3"
+          }
+        }
+      },
+      {
+        "hops": 15,
+        "pairs": 22840,
+        "example_and_degrees": [
+          0,
+          123,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "65/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "43/6"
+          },
+          "cyclic": {
+            "pair": "65/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "43/6"
+          }
+        }
+      },
+      {
+        "hops": 16,
+        "pairs": 22554,
+        "example_and_degrees": [
+          0,
+          158,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "11",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "23/3"
+          },
+          "cyclic": {
+            "pair": "11",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "23/3"
+          }
+        }
+      },
+      {
+        "hops": 17,
+        "pairs": 21694,
+        "example_and_degrees": [
+          0,
+          265,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "23/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "49/6"
+          },
+          "cyclic": {
+            "pair": "23/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "49/6"
+          }
+        }
+      },
+      {
+        "hops": 18,
+        "pairs": 23388,
+        "example_and_degrees": [
+          0,
+          264,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "37/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "26/3"
+          },
+          "cyclic": {
+            "pair": "37/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "26/3"
+          }
+        }
+      },
+      {
+        "hops": 19,
+        "pairs": 21952,
+        "example_and_degrees": [
+          0,
+          275,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "25/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "55/6"
+          },
+          "cyclic": {
+            "pair": "25/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "55/6"
+          }
+        }
+      },
+      {
+        "hops": 20,
+        "pairs": 20958,
+        "example_and_degrees": [
+          0,
+          369,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "13",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "29/3"
+          },
+          "cyclic": {
+            "pair": "13",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "29/3"
+          }
+        }
+      },
+      {
+        "hops": 21,
+        "pairs": 21994,
+        "example_and_degrees": [
+          0,
+          411,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "83/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "61/6"
+          },
+          "cyclic": {
+            "pair": "83/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "61/6"
+          }
+        }
+      },
+      {
+        "hops": 22,
+        "pairs": 20522,
+        "example_and_degrees": [
+          0,
+          410,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "14",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "32/3"
+          },
+          "cyclic": {
+            "pair": "14",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "32/3"
+          }
+        }
+      },
+      {
+        "hops": 23,
+        "pairs": 19298,
+        "example_and_degrees": [
+          0,
+          409,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "29/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "67/6"
+          },
+          "cyclic": {
+            "pair": "29/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "67/6"
+          }
+        }
+      },
+      {
+        "hops": 24,
+        "pairs": 18082,
+        "example_and_degrees": [
+          0,
+          408,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "46/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "35/3"
+          },
+          "cyclic": {
+            "pair": "46/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "35/3"
+          }
+        }
+      },
+      {
+        "hops": 25,
+        "pairs": 14924,
+        "example_and_degrees": [
+          0,
+          481,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "95/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "73/6"
+          },
+          "cyclic": {
+            "pair": "95/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "73/6"
+          }
+        }
+      },
+      {
+        "hops": 26,
+        "pairs": 14950,
+        "example_and_degrees": [
+          0,
+          480,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "16",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "38/3"
+          },
+          "cyclic": {
+            "pair": "16",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "38/3"
+          }
+        }
+      },
+      {
+        "hops": 27,
+        "pairs": 13882,
+        "example_and_degrees": [
+          0,
+          483,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "101/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "79/6"
+          },
+          "cyclic": {
+            "pair": "101/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "79/6"
+          }
+        }
+      },
+      {
+        "hops": 28,
+        "pairs": 9968,
+        "example_and_degrees": [
+          0,
+          482,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "17",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "41/3"
+          },
+          "cyclic": {
+            "pair": "17",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "41/3"
+          }
+        }
+      },
+      {
+        "hops": 29,
+        "pairs": 8616,
+        "example_and_degrees": [
+          0,
+          584,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "107/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "85/6"
+          },
+          "cyclic": {
+            "pair": "107/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "85/6"
+          }
+        }
+      },
+      {
+        "hops": 30,
+        "pairs": 6018,
+        "example_and_degrees": [
+          0,
+          627,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "55/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "44/3"
+          },
+          "cyclic": {
+            "pair": "55/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "44/3"
+          }
+        }
+      },
+      {
+        "hops": 31,
+        "pairs": 3636,
+        "example_and_degrees": [
+          0,
+          624,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "37/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "91/6"
+          },
+          "cyclic": {
+            "pair": "37/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "91/6"
+          }
+        }
+      },
+      {
+        "hops": 32,
+        "pairs": 2446,
+        "example_and_degrees": [
+          0,
+          629,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "19",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "47/3"
+          },
+          "cyclic": {
+            "pair": "19",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "47/3"
+          }
+        }
+      },
+      {
+        "hops": 33,
+        "pairs": 522,
+        "example_and_degrees": [
+          4,
+          629,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "39/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "97/6"
+          },
+          "cyclic": {
+            "pair": "39/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "97/6"
+          }
+        }
+      },
+      {
+        "hops": 34,
+        "pairs": 80,
+        "example_and_degrees": [
+          300,
+          866,
+          6,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "62/3",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "50/3"
+          },
+          "cyclic": {
+            "pair": "62/3",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "50/3"
+          }
+        }
+      },
+      {
+        "hops": 35,
+        "pairs": 2,
+        "example_and_degrees": [
+          387,
+          733,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "41/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "103/6"
+          },
+          "cyclic": {
+            "pair": "41/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "103/6"
+          }
+        }
+      }
+    ]
+  },
+  "320": {
+    "diameter": 67,
+    "from_zero": 64,
+    "shells": [
+      {
+        "hops": 1,
+        "pairs": 10080,
+        "example_and_degrees": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-2/3"
+          },
+          "cyclic": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7/2",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "-1/6"
+          },
+          "cyclic": {
+            "pair": "15/4",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "1/12"
+          }
+        }
+      },
+      {
+        "hops": 2,
+        "pairs": 14400,
+        "example_and_degrees": [
+          0,
+          2,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "2/3"
+          }
+        }
+      },
+      {
+        "hops": 3,
+        "pairs": 18824,
+        "example_and_degrees": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          },
+          "cyclic": {
+            "pair": "29/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "7/6"
+          }
+        }
+      },
+      {
+        "hops": 4,
+        "pairs": 26752,
+        "example_and_degrees": [
+          0,
+          36,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "16/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "5/3"
+          },
+          "cyclic": {
+            "pair": "16/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "5/3"
+          }
+        }
+      },
+      {
+        "hops": 5,
+        "pairs": 28132,
+        "example_and_degrees": [
+          0,
+          22,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "35/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "13/6"
+          },
+          "cyclic": {
+            "pair": "35/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "13/6"
+          }
+        }
+      },
+      {
+        "hops": 6,
+        "pairs": 38424,
+        "example_and_degrees": [
+          0,
+          12,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          },
+          "cyclic": {
+            "pair": "6",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "8/3"
+          }
+        }
+      },
+      {
+        "hops": 7,
+        "pairs": 52292,
+        "example_and_degrees": [
+          0,
+          13,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "41/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "19/6"
+          },
+          "cyclic": {
+            "pair": "41/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "19/6"
+          }
+        }
+      },
+      {
+        "hops": 8,
+        "pairs": 56104,
+        "example_and_degrees": [
+          0,
+          21,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          },
+          "cyclic": {
+            "pair": "7",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "11/3"
+          }
+        }
+      },
+      {
+        "hops": 9,
+        "pairs": 70964,
+        "example_and_degrees": [
+          0,
+          147,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "15/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "25/6"
+          },
+          "cyclic": {
+            "pair": "15/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "25/6"
+          }
+        }
+      },
+      {
+        "hops": 10,
+        "pairs": 76300,
+        "example_and_degrees": [
+          0,
+          144,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "25/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "14/3"
+          },
+          "cyclic": {
+            "pair": "25/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "14/3"
+          }
+        }
+      },
+      {
+        "hops": 11,
+        "pairs": 71768,
+        "example_and_degrees": [
+          0,
+          82,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "53/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "31/6"
+          },
+          "cyclic": {
+            "pair": "53/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "31/6"
+          }
+        }
+      },
+      {
+        "hops": 12,
+        "pairs": 90040,
+        "example_and_degrees": [
+          0,
+          72,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "9",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "17/3"
+          },
+          "cyclic": {
+            "pair": "9",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "17/3"
+          }
+        }
+      },
+      {
+        "hops": 13,
+        "pairs": 99872,
+        "example_and_degrees": [
+          0,
+          73,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "59/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "37/6"
+          },
+          "cyclic": {
+            "pair": "59/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "37/6"
+          }
+        }
+      },
+      {
+        "hops": 14,
+        "pairs": 96718,
+        "example_and_degrees": [
+          0,
+          81,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "10",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "20/3"
+          },
+          "cyclic": {
+            "pair": "10",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "20/3"
+          }
+        }
+      },
+      {
+        "hops": 15,
+        "pairs": 116072,
+        "example_and_degrees": [
+          0,
+          87,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "21/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "43/6"
+          },
+          "cyclic": {
+            "pair": "21/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "43/6"
+          }
+        }
+      },
+      {
+        "hops": 16,
+        "pairs": 116714,
+        "example_and_degrees": [
+          0,
+          84,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "34/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "23/3"
+          },
+          "cyclic": {
+            "pair": "34/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "23/3"
+          }
+        }
+      },
+      {
+        "hops": 17,
+        "pairs": 111122,
+        "example_and_degrees": [
+          0,
+          58,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "71/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "49/6"
+          },
+          "cyclic": {
+            "pair": "71/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "49/6"
+          }
+        }
+      },
+      {
+        "hops": 18,
+        "pairs": 134426,
+        "example_and_degrees": [
+          0,
+          48,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "12",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "26/3"
+          },
+          "cyclic": {
+            "pair": "12",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "26/3"
+          }
+        }
+      },
+      {
+        "hops": 19,
+        "pairs": 140798,
+        "example_and_degrees": [
+          0,
+          49,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "77/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "55/6"
+          },
+          "cyclic": {
+            "pair": "77/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "55/6"
+          }
+        }
+      },
+      {
+        "hops": 20,
+        "pairs": 131852,
+        "example_and_degrees": [
+          0,
+          57,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "13",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "29/3"
+          },
+          "cyclic": {
+            "pair": "13",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "29/3"
+          }
+        }
+      },
+      {
+        "hops": 21,
+        "pairs": 152328,
+        "example_and_degrees": [
+          0,
+          243,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "27/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "61/6"
+          },
+          "cyclic": {
+            "pair": "27/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "61/6"
+          }
+        }
+      },
+      {
+        "hops": 22,
+        "pairs": 150814,
+        "example_and_degrees": [
+          0,
+          454,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "43/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "32/3"
+          },
+          "cyclic": {
+            "pair": "43/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "32/3"
+          }
+        }
+      },
+      {
+        "hops": 23,
+        "pairs": 145010,
+        "example_and_degrees": [
+          0,
+          504,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "29/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "67/6"
+          },
+          "cyclic": {
+            "pair": "29/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "67/6"
+          }
+        }
+      },
+      {
+        "hops": 24,
+        "pairs": 166890,
+        "example_and_degrees": [
+          0,
+          480,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "46/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "35/3"
+          },
+          "cyclic": {
+            "pair": "46/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "35/3"
+          }
+        }
+      },
+      {
+        "hops": 25,
+        "pairs": 169536,
+        "example_and_degrees": [
+          0,
+          481,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "31/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "73/6"
+          },
+          "cyclic": {
+            "pair": "31/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "73/6"
+          }
+        }
+      },
+      {
+        "hops": 26,
+        "pairs": 158754,
+        "example_and_degrees": [
+          0,
+          482,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "49/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "38/3"
+          },
+          "cyclic": {
+            "pair": "49/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "38/3"
+          }
+        }
+      },
+      {
+        "hops": 27,
+        "pairs": 176524,
+        "example_and_degrees": [
+          0,
+          483,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "101/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "79/6"
+          },
+          "cyclic": {
+            "pair": "101/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "79/6"
+          }
+        }
+      },
+      {
+        "hops": 28,
+        "pairs": 173758,
+        "example_and_degrees": [
+          0,
+          626,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "52/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "41/3"
+          },
+          "cyclic": {
+            "pair": "52/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "41/3"
+          }
+        }
+      },
+      {
+        "hops": 29,
+        "pairs": 168472,
+        "example_and_degrees": [
+          0,
+          1116,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "35/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "85/6"
+          },
+          "cyclic": {
+            "pair": "35/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "85/6"
+          }
+        }
+      },
+      {
+        "hops": 30,
+        "pairs": 184132,
+        "example_and_degrees": [
+          0,
+          1076,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "55/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "44/3"
+          },
+          "cyclic": {
+            "pair": "55/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "44/3"
+          }
+        }
+      },
+      {
+        "hops": 31,
+        "pairs": 183876,
+        "example_and_degrees": [
+          0,
+          1069,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "37/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "91/6"
+          },
+          "cyclic": {
+            "pair": "37/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "91/6"
+          }
+        }
+      },
+      {
+        "hops": 32,
+        "pairs": 173516,
+        "example_and_degrees": [
+          0,
+          1068,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "58/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "47/3"
+          },
+          "cyclic": {
+            "pair": "58/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "47/3"
+          }
+        }
+      },
+      {
+        "hops": 33,
+        "pairs": 186472,
+        "example_and_degrees": [
+          0,
+          1079,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "39/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "97/6"
+          },
+          "cyclic": {
+            "pair": "39/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "97/6"
+          }
+        }
+      },
+      {
+        "hops": 34,
+        "pairs": 183446,
+        "example_and_degrees": [
+          0,
+          1091,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "20",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "50/3"
+          },
+          "cyclic": {
+            "pair": "20",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "50/3"
+          }
+        }
+      },
+      {
+        "hops": 35,
+        "pairs": 176060,
+        "example_and_degrees": [
+          0,
+          1092,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "41/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "103/6"
+          },
+          "cyclic": {
+            "pair": "41/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "103/6"
+          }
+        }
+      },
+      {
+        "hops": 36,
+        "pairs": 184276,
+        "example_and_degrees": [
+          0,
+          1064,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "64/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "53/3"
+          },
+          "cyclic": {
+            "pair": "64/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "53/3"
+          }
+        }
+      },
+      {
+        "hops": 37,
+        "pairs": 183694,
+        "example_and_degrees": [
+          0,
+          1057,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "43/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "109/6"
+          },
+          "cyclic": {
+            "pair": "43/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "109/6"
+          }
+        }
+      },
+      {
+        "hops": 38,
+        "pairs": 174450,
+        "example_and_degrees": [
+          0,
+          1056,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "67/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "56/3"
+          },
+          "cyclic": {
+            "pair": "67/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "56/3"
+          }
+        }
+      },
+      {
+        "hops": 39,
+        "pairs": 179634,
+        "example_and_degrees": [
+          0,
+          1067,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "45/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "115/6"
+          },
+          "cyclic": {
+            "pair": "45/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "115/6"
+          }
+        }
+      },
+      {
+        "hops": 40,
+        "pairs": 176354,
+        "example_and_degrees": [
+          0,
+          1484,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "70/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "59/3"
+          },
+          "cyclic": {
+            "pair": "70/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "59/3"
+          }
+        }
+      },
+      {
+        "hops": 41,
+        "pairs": 167852,
+        "example_and_degrees": [
+          0,
+          1450,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "143/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "121/6"
+          },
+          "cyclic": {
+            "pair": "143/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "121/6"
+          }
+        }
+      },
+      {
+        "hops": 42,
+        "pairs": 168068,
+        "example_and_degrees": [
+          0,
+          1440,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "24",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "62/3"
+          },
+          "cyclic": {
+            "pair": "24",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "62/3"
+          }
+        }
+      },
+      {
+        "hops": 43,
+        "pairs": 167616,
+        "example_and_degrees": [
+          0,
+          1441,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "149/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "127/6"
+          },
+          "cyclic": {
+            "pair": "149/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "127/6"
+          }
+        }
+      },
+      {
+        "hops": 44,
+        "pairs": 158828,
+        "example_and_degrees": [
+          0,
+          1449,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "25",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "65/3"
+          },
+          "cyclic": {
+            "pair": "25",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "65/3"
+          }
+        }
+      },
+      {
+        "hops": 45,
+        "pairs": 155724,
+        "example_and_degrees": [
+          0,
+          1632,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "155/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "133/6"
+          },
+          "cyclic": {
+            "pair": "155/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "133/6"
+          }
+        }
+      },
+      {
+        "hops": 46,
+        "pairs": 152920,
+        "example_and_degrees": [
+          0,
+          2006,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "79/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "68/3"
+          },
+          "cyclic": {
+            "pair": "79/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "68/3"
+          }
+        }
+      },
+      {
+        "hops": 47,
+        "pairs": 144324,
+        "example_and_degrees": [
+          0,
+          1993,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "161/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "139/6"
+          },
+          "cyclic": {
+            "pair": "161/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "139/6"
+          }
+        }
+      },
+      {
+        "hops": 48,
+        "pairs": 137512,
+        "example_and_degrees": [
+          0,
+          1992,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "27",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "71/3"
+          },
+          "cyclic": {
+            "pair": "27",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "71/3"
+          }
+        }
+      },
+      {
+        "hops": 49,
+        "pairs": 135232,
+        "example_and_degrees": [
+          0,
+          1995,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "167/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "145/6"
+          },
+          "cyclic": {
+            "pair": "167/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "145/6"
+          }
+        }
+      },
+      {
+        "hops": 50,
+        "pairs": 127026,
+        "example_and_degrees": [
+          0,
+          1994,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "28",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "74/3"
+          },
+          "cyclic": {
+            "pair": "28",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "74/3"
+          }
+        }
+      },
+      {
+        "hops": 51,
+        "pairs": 119838,
+        "example_and_degrees": [
+          0,
+          2064,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "173/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "151/6"
+          },
+          "cyclic": {
+            "pair": "173/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "151/6"
+          }
+        }
+      },
+      {
+        "hops": 52,
+        "pairs": 115566,
+        "example_and_degrees": [
+          0,
+          2066,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "88/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "77/3"
+          },
+          "cyclic": {
+            "pair": "88/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "77/3"
+          }
+        }
+      },
+      {
+        "hops": 53,
+        "pairs": 105764,
+        "example_and_degrees": [
+          0,
+          1933,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "179/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "157/6"
+          },
+          "cyclic": {
+            "pair": "179/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "157/6"
+          }
+        }
+      },
+      {
+        "hops": 54,
+        "pairs": 96914,
+        "example_and_degrees": [
+          0,
+          1932,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "30",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "80/3"
+          },
+          "cyclic": {
+            "pair": "30",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "80/3"
+          }
+        }
+      },
+      {
+        "hops": 55,
+        "pairs": 91270,
+        "example_and_degrees": [
+          0,
+          1935,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "185/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "163/6"
+          },
+          "cyclic": {
+            "pair": "185/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "163/6"
+          }
+        }
+      },
+      {
+        "hops": 56,
+        "pairs": 81182,
+        "example_and_degrees": [
+          0,
+          1934,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "31",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "83/3"
+          },
+          "cyclic": {
+            "pair": "31",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "83/3"
+          }
+        }
+      },
+      {
+        "hops": 57,
+        "pairs": 72162,
+        "example_and_degrees": [
+          0,
+          1957,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "63/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "169/6"
+          },
+          "cyclic": {
+            "pair": "63/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "169/6"
+          }
+        }
+      },
+      {
+        "hops": 58,
+        "pairs": 61772,
+        "example_and_degrees": [
+          0,
+          1958,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "97/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "86/3"
+          },
+          "cyclic": {
+            "pair": "97/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "86/3"
+          }
+        }
+      },
+      {
+        "hops": 59,
+        "pairs": 49420,
+        "example_and_degrees": [
+          0,
+          1921,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "197/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "175/6"
+          },
+          "cyclic": {
+            "pair": "197/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "175/6"
+          }
+        }
+      },
+      {
+        "hops": 60,
+        "pairs": 40584,
+        "example_and_degrees": [
+          0,
+          1920,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "33",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "89/3"
+          },
+          "cyclic": {
+            "pair": "33",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "89/3"
+          }
+        }
+      },
+      {
+        "hops": 61,
+        "pairs": 29674,
+        "example_and_degrees": [
+          0,
+          1923,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "203/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "181/6"
+          },
+          "cyclic": {
+            "pair": "203/6",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "181/6"
+          }
+        }
+      },
+      {
+        "hops": 62,
+        "pairs": 18756,
+        "example_and_degrees": [
+          0,
+          2499,
+          5,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "11/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "103/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "92/3"
+          },
+          "cyclic": {
+            "pair": "103/3",
+            "single_a": "5/3",
+            "single_b": "2",
+            "excess_over_native_single_pins": "92/3"
+          }
+        }
+      },
+      {
+        "hops": 63,
+        "pairs": 12748,
+        "example_and_degrees": [
+          0,
+          2496,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "69/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "187/6"
+          },
+          "cyclic": {
+            "pair": "69/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "187/6"
+          }
+        }
+      },
+      {
+        "hops": 64,
+        "pairs": 6714,
+        "example_and_degrees": [
+          0,
+          2501,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "35",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "95/3"
+          },
+          "cyclic": {
+            "pair": "35",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "95/3"
+          }
+        }
+      },
+      {
+        "hops": 65,
+        "pairs": 2542,
+        "example_and_degrees": [
+          4,
+          2501,
+          5,
+          5
+        ],
+        "native": {
+          "trace": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "10/3",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "71/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "193/6"
+          },
+          "cyclic": {
+            "pair": "71/2",
+            "single_a": "5/3",
+            "single_b": "5/3",
+            "excess_over_native_single_pins": "193/6"
+          }
+        }
+      },
+      {
+        "hops": 66,
+        "pairs": 1196,
+        "example_and_degrees": [
+          96,
+          2546,
+          6,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "110/3",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "98/3"
+          },
+          "cyclic": {
+            "pair": "110/3",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "98/3"
+          }
+        }
+      },
+      {
+        "hops": 67,
+        "pairs": 26,
+        "example_and_degrees": [
+          1200,
+          3458,
+          6,
+          6
+        ],
+        "native": {
+          "trace": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          },
+          "cyclic": {
+            "pair": "4",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "0"
+          }
+        },
+        "changed_flux": {
+          "trace": {
+            "pair": "223/6",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "199/6"
+          },
+          "cyclic": {
+            "pair": "223/6",
+            "single_a": "2",
+            "single_b": "2",
+            "excess_over_native_single_pins": "199/6"
+          }
+        }
+      }
+    ]
+  },
+  "simulated_edge_assays": {
+    "draws": {
+      "220617": {
+        "host": {
+          "negative": 0,
+          "positive": 65536
+        },
+        "pin_to_host": {
+          "negative": 21939,
+          "positive": 43597
+        },
+        "trace": {
+          "negative": 0,
+          "positive": 65536
+        },
+        "cyclic": {
+          "negative": 32740,
+          "positive": 32796
+        },
+        "flux_host": {
+          "negative": 32782,
+          "positive": 32754
+        },
+        "flux_pin_to_host": {
+          "negative": 43529,
+          "positive": 22007
+        },
+        "flux_trace": {
+          "negative": 32764,
+          "positive": 32772
+        },
+        "flux_cyclic": {
+          "negative": 48994,
+          "positive": 16542
+        }
+      },
+      "220657": {
+        "host": {
+          "negative": 0,
+          "positive": 65536
+        },
+        "pin_to_host": {
+          "negative": 21580,
+          "positive": 43956
+        },
+        "trace": {
+          "negative": 0,
+          "positive": 65536
+        },
+        "cyclic": {
+          "negative": 32969,
+          "positive": 32567
+        },
+        "flux_host": {
+          "negative": 32946,
+          "positive": 32590
+        },
+        "flux_pin_to_host": {
+          "negative": 43752,
+          "positive": 21784
+        },
+        "flux_trace": {
+          "negative": 32834,
+          "positive": 32702
+        },
+        "flux_cyclic": {
+          "negative": 49095,
+          "positive": 16441
+        }
+      }
+    },
+    "shots_per_edge_type": 65536,
+    "negative_probabilities": {
+      "host": "0",
+      "pin_to_host": "1/3",
+      "trace": "0",
+      "cyclic": "1/2",
+      "flux_host": "1/2",
+      "flux_pin_to_host": "2/3",
+      "flux_trace": "1/2",
+      "flux_cyclic": "3/4"
+    },
+    "simultaneous_99pct_half_width": 0.007847045736
+  }
+}

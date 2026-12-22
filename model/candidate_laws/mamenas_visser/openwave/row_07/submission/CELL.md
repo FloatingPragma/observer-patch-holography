@@ -1,0 +1,1 @@
+Two independently prepared dimers each yield an internal minus sign. Coherent exchange of both whole dimers gives +1, with both observers resolving the sign. Recording a vacancy gives zero. Supplying a symmetric phase only on simultaneous crossings gives −1 while preserving the one-lane tests. The measured physical full turn is positive. A native fermionic sign remains open.

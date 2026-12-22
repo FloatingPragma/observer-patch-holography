@@ -1,0 +1,1 @@
+Four unfiltered level-13 returns carry a rest-frame line on the repeated service word. Two-stock readings inside the word distinguish a uniform single-source turn from a turn confined to warm pairs. A change by one whole turn per booking remains invisible. Recoil weighs the selected transition on its guide. Independent whole-source rest energy remains open.

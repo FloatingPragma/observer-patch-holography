@@ -1,0 +1,48 @@
+Mamenas–Visser gravity research, 2026-11-29
+RER checkout 6bf94c39e82f255cdcab6e01a8593a3ba70c69d3
+
+Offline replay with the formation disk disabled, from the law directory
+  MV_ARCHIVE=/missing-formation-usb ../../../.venv/bin/python -B openwave/gravity_geometry/replay_research.py --portable
+Verified seven numbered gravity statements and 44 bound files on the published constructions. Lake built the 5 cited modules and their dependencies.
+The flagship executable independently reproduced all four level-202 quantities.
+Lean verified exterior identifiability, score recovery, and the competing ruler implications.
+Verified the independent DESI amplitude comparison on 59891 released rows.
+Lean checked finite signal intervals, radar compatibility, and the native polarization cut.
+All 768 coupled histories have identical source, terminal and internal records after a 65,536-sweep shift.
+Signed clocks and both marginals checked. Local collar contrast 0.05770187 nats, [0.05704641657, 0.05836137188].
+Independently verified 6144 long flights, eight recovered path lengths, the fixed-marginal source contrast, all eight held timing histograms and 24576 independent-probe histories.
+Lean verified thirteen implications for native reach, source and independent probe responses, and travel at equal service parity.
+Verified product word distributions, changed comparator, 74 galaxy records, both orbit transfers, 19 two-radius comparisons and four last-radius and eight matched lensing stacks.
+Lean verified Composition.lean
+row_21 and radar_frames: reproduced both results.json files
+row_29 and maxwell_modes: reproduced both results.json files
+row_30 and phase_shell: reproduced both results.json files
+Verified the recorded Einstein premises, four row packets, astronomical comparisons and adjacent wave results.
+
+Source timing and independent midpoint probe
+Conditional first-arrival medians were 43 and 43 sweeps with both 99% intervals [42, 43]. The eighth-to-thirty-second-mark median was 3 in both arms, intervals [2, 3].
+The pure-source CDF forecasts have maximum held error 0.036784 over four clocks and both mixtures. The simultaneous 99% allowance was 0.130079.
+The separate probe used 24,576 launches across twelve arms on the measured 6 + 6 link path. At sweep 96, all 4,096 probe-on launches in each mixture hit both detectors. Without the probe 3,023 and 3,356 hit respectively.
+Probe contrast change -0.08129883 [-0.12887186, -0.03337950], four pure controls predict -0.08333333 [-0.08539422, -0.07989852]. Largest held interaction CDF discrepancy 0.032064 on internal marks and 0.029622 on the passive polarimeter.
+Lean checked independentProbeTransfer and quietPairOnly. The assert_no_sorry check passed for all thirteen native-signal implications.
+
+Independent raw-archive verification
+USB reference reader: 90 files, 41,985,358,014 bytes. Independent recount: all 12 detector tables match. See usb-verification.txt.
+Whole-board comparison: 47,185,920 services, 10,272 common chamber outcomes, 90 negative boundary words, every one of the 81,901 outside materials preserved.
+Original level 6: 81,920 cell-local sources excluded at 12 links, final shared-sign reach at most 9 links.
+Original level 12: 1,310,720 cell origins (15,728,640 ports). Complete incident components span at most 2 cells. Final shared-sign reach at most 3 links.
+Original level 13: 1,310,720 cell origins (15,728,640 ports). Complete incident components span at most 2 cells. Final shared-sign reach at most 3 links.
+
+The combined archive replay also completed the original acquisitions, four row reductions, galaxy and lensing comparisons and original related wave records from RER.
+  .venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/gravity_geometry/replay_research.py
+  Verified the recorded Einstein premises, four row packets, astronomical comparisons and adjacent wave results.
+
+Regression tests for adjacent geometry and wave rows
+  OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q -p no:cacheprovider model/candidate_laws/mamenas_visser/openwave/{row_21,row_29,row_30}
+18 passed, including the moving-radar, homogeneous Maxwell-mode and free-rest-gap comparisons.
+The three supplemental row modules independently reproduced radar_frames/results.json, maxwell_modes/results.json and phase_shell/results.json. Lean also checked the supplemental radar-frame, Maxwell-mode and matter-wave source files.
+
+Law-level review
+Candidate SCORECARD.md and EVALUATION.json match the canonical evaluator. OW-19, OW-26, OW-27, OW-28, G1 through G6, PATCH-10 and the joint Einstein identification are open. OW-21 and OW-30 are partial. OW-29 is open.
+Three candidate and scorecard regression tests passed. Checked 1,084 relative links across 72 local documents and all 25 selected heading and line references.
+The final combined portable replay completed with exit code 0 from the candidate directory with the USB path disabled.

@@ -1,0 +1,130 @@
+{
+  "records_sha256": "727799d90b34ec1456feec47b4561f33cddd18122c86f0bb7b33c3f88f450eb4",
+  "scope": "Exact affine squared dispersion on finite native prefixes without length corrections",
+  "prefix_lengths": [
+    8,
+    6,
+    4
+  ],
+  "lowest_line_on_each_prefix": {
+    "record_boxes": [
+      {
+        "wave_number_squared": [
+          "0.0986948977",
+          "0.0987355751"
+        ],
+        "frequency_squared": [
+          "995.8838948372",
+          "995.8848976675"
+        ]
+      },
+      {
+        "wave_number_squared": [
+          "0.1542244911",
+          "0.1542611095"
+        ],
+        "frequency_squared": [
+          "997.6209778510",
+          "997.6219492930"
+        ]
+      },
+      {
+        "wave_number_squared": [
+          "0.2741933326",
+          "0.2742250804"
+        ],
+        "frequency_squared": [
+          "1001.3032386017",
+          "1001.3041711164"
+        ]
+      }
+    ],
+    "successive_speed_squared": [
+      [
+        "31.2434504560",
+        "31.3225519212"
+      ],
+      [
+        "30.6772602900",
+        "30.7106227762"
+      ]
+    ],
+    "separation_lower": "0.5328276798",
+    "additional_squared_frequency_tolerance_lower": "0.0101164981",
+    "offset_squared_from_first_two": [
+      "992.7912446610",
+      "992.8013285196"
+    ],
+    "held_frequency_squared_forecast": [
+      "1001.3579904661",
+      "1001.3907578361"
+    ],
+    "held_frequency_squared_record": [
+      "1001.3032386017",
+      "1001.3041711164"
+    ]
+  },
+  "three_lowest_lines_on_eight_dimers": {
+    "record_boxes": [
+      {
+        "wave_number_squared": [
+          "0.0986948977",
+          "0.0987355751"
+        ],
+        "frequency_squared": [
+          "995.8838948372",
+          "995.8848976675"
+        ]
+      },
+      {
+        "wave_number_squared": [
+          "0.3948199108",
+          "0.3948650908"
+        ],
+        "frequency_squared": [
+          "1005.0328648634",
+          "1005.0338309356"
+        ]
+      },
+      {
+        "wave_number_squared": [
+          "0.8883228223",
+          "0.8883738057"
+        ],
+        "frequency_squared": [
+          "1019.3109794421",
+          "1019.3120115363"
+        ]
+      }
+    ],
+    "successive_speed_squared": [
+      [
+        "30.8875349832",
+        "30.9031414074"
+      ],
+      [
+        "28.9272329870",
+        "28.9369195338"
+      ]
+    ],
+    "separation_lower": "1.9506154494",
+    "additional_squared_frequency_tolerance_lower": "0.1805138262",
+    "offset_squared_from_first_two": [
+      "992.8326553993",
+      "992.8364555608"
+    ],
+    "held_frequency_squared_forecast": [
+      "1020.2707576498",
+      "1020.2899969002"
+    ],
+    "held_frequency_squared_record": [
+      "1019.3109794421",
+      "1019.3120115363"
+    ]
+  },
+  "counts_with_resolved_k_at_most_half": {
+    "4": 0,
+    "6": 1,
+    "8": 1
+  }
+}

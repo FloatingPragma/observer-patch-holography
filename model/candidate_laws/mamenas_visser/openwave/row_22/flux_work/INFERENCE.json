@@ -1,0 +1,209 @@
+{
+ "number_of_reserved_tests": 131072,
+ "records_sha256": "0effbae4739847719c57a30bad57b4f1f5e8a998d24baccb734df40f71fab135",
+ "simultaneous_confidence": 0.99,
+ "station": {
+  "729911": {
+   "native_single_visitor_odd_lower": 0.9999999990057072,
+   "parity_phase_originals": {
+    "balanced/1": [
+     -6.847725662284532e-06,
+     -1.0,
+     1670189573,
+     1670262824
+    ],
+    "balanced/2": [
+     -1.0,
+     0.0001199820658386308,
+     159166,
+     158357
+    ],
+    "inverse/1": [
+     -2.5569892228460844e-05,
+     1.0,
+     1670284709,
+     1670249283
+    ],
+    "inverse/2": [
+     -1.0,
+     0.0024993688462509045,
+     158236,
+     158440
+    ]
+   },
+   "spatial": {
+    "20": {
+     "all_consecutive_work_increments_enclosure": [
+      0.9961420584192613,
+      1.0034165330108213
+     ],
+     "audited_material_transpositions": 73270736,
+     "diameter": 5,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 1760630714,
+     "uncoupled_Gauss": [
+      201,
+      3895
+     ],
+     "work_at_diameter": [
+      4.997681043389987,
+      5.001591971924334
+     ]
+    },
+    "320": {
+     "all_consecutive_work_increments_enclosure": [
+      0.971201662240869,
+      1.0275285594391868
+     ],
+     "audited_material_transpositions": 1056119090,
+     "diameter": 23,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 25349013678,
+     "uncoupled_Gauss": [
+      82,
+      4014
+     ],
+     "work_at_diameter": [
+      22.985646254371062,
+      23.013540874603365
+     ]
+    },
+    "80": {
+     "all_consecutive_work_increments_enclosure": [
+      0.9894595246924904,
+      1.0107093363731536
+     ],
+     "audited_material_transpositions": 280898040,
+     "diameter": 11,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 6744124462,
+     "uncoupled_Gauss": [
+      82,
+      4014
+     ],
+     "work_at_diameter": [
+      10.994834306882598,
+      11.005345026271081
+     ]
+    }
+   },
+   "untuned_tracial_odd": 0.9981783839175478
+  },
+  "729937": {
+   "native_single_visitor_odd_lower": 0.9999999990057072,
+   "parity_phase_originals": {
+    "balanced/1": [
+     -6.145373276145172e-06,
+     -1.0,
+     1670199602,
+     1670266122
+    ],
+    "balanced/2": [
+     -1.0,
+     0.0016397785037651769,
+     158687,
+     158558
+    ],
+    "inverse/1": [
+     7.133637182965558e-06,
+     1.0,
+     1670255957,
+     1670224820
+    ],
+    "inverse/2": [
+     -1.0,
+     -0.005536541171733411,
+     158265,
+     158944
+    ]
+   },
+   "spatial": {
+    "20": {
+     "all_consecutive_work_increments_enclosure": [
+      0.9964658612412602,
+      1.003740801689153
+     ],
+     "audited_material_transpositions": 73142188,
+     "diameter": 5,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 1757927220,
+     "uncoupled_Gauss": [
+      234,
+      3862
+     ],
+     "work_at_diameter": [
+      4.998215793928497,
+      5.002127041094518
+     ]
+    },
+    "320": {
+     "all_consecutive_work_increments_enclosure": [
+      0.9710445264205774,
+      1.028543243646297
+     ],
+     "audited_material_transpositions": 1051773330,
+     "diameter": 23,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 25244324593,
+     "uncoupled_Gauss": [
+      83,
+      4013
+     ],
+     "work_at_diameter": [
+      22.986900249709002,
+      23.01479596115211
+     ]
+    },
+    "80": {
+     "all_consecutive_work_increments_enclosure": [
+      0.9897037456076117,
+      1.0109996190692758
+     ],
+     "audited_material_transpositions": 283358198,
+     "diameter": 11,
+     "joint_gauss_originals": [
+      4096,
+      0,
+      0
+     ],
+     "lower_Gauss": 0.9958383178274581,
+     "raw_routing_offers": 6802471053,
+     "uncoupled_Gauss": [
+      81,
+      4015
+     ],
+     "work_at_diameter": [
+      10.995142901924112,
+      11.005653926755274
+     ]
+    }
+   },
+   "untuned_tracial_odd": 0.9981779750669375
+  }
+ }
+}

@@ -1,0 +1,11 @@
+# Measured decay recoil, colour separation work and matter-wave coherence on the proposed M10 law
+
+This historical amendment would accompany the local Mamenas–Visser nomination and proposed M10.6–M10.8 tasks. Both simulated laboratories used the same six-level law. M10's current published pin is Interval Echo. The three investigations have the following local Partial assessments. An award request would require the remaining evidence below. [Official tests](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#simplest-test-per-criterion)
+
+| Proposed task | Text for research review |
+| --- | --- |
+| M10.6 · Neutral decay | The collected neutral excitation recoils against a measured support. Its positive guide branch gives an inertial coefficient of 1.21074. Actual unsorted arrivals split equally between the two principal temporal signs. A separate material clock resolves the dependence of the guide rate on its pace. The missing observable is an intrinsic light-mass bound for the released material. |
+| M10.7 · Colour | Two co-polarized pins require rising work at every measured separation on a supported cycle. Independent stations resolve six successive increases. Finite ground bounds settle the last three. The ninth increase is over 2,326 times smaller than the first, and three works occur at one physical rod length. Sustained physical string tension remains open. |
+| M10.8 · Matter waves | A freely serviced sharp sector mark crosses between owners. Observers recover a phase by correlating the current owner with the parked flag. Its matched standing–moving material receiver excludes an undamped relative beat in all 36 tested windows. A coherent translation passes them all. A previously prepared guide realizes a finite shell. A freely propagating source supplying that shell remains open. |
+
+The local platform amendment includes a small headless replay and a findings note. The full repository records distinguish exact instrument probabilities, simulated counts and the claims obtained by finite implication. The benchmarks were known during this work. The historical data are available for scientific review. The current draft requests no scoring change.

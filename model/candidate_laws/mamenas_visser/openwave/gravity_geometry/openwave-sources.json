@@ -1,0 +1,126 @@
+{
+  "openwave": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "rer": "53732ce987d06eac90fadf7c7e46b23693bc310c",
+  "source_documents": {
+    "MODELS.md": {
+      "url": "https://raw.githubusercontent.com/openwave-labs/openwave/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md",
+      "sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+      "entries": {
+        "19": {
+          "matrix": {
+            "line": 76,
+            "text": "| Dark matter candidate | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | static |"
+          },
+          "criterion": {
+            "line": 121,
+            "text": "| Dark matter candidate | a stable neutral massive state |"
+          },
+          "M10": {
+            "line": 454,
+            "text": "| Dark matter candidate | 🚧 [not yet tested]<br>Author's construction, not run in-platform: an isolated, stationary neutral band on an eight-cell periodic source, 0.0896 source units above the ground state. The band is flat in momentum; no abundance and no cosmological identity<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |"
+          }
+        },
+        "26": {
+          "matrix": {
+            "line": 85,
+            "text": "| Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |"
+          },
+          "criterion": {
+            "line": 130,
+            "text": "| Gravity: Newton limit (GEM) | attractive 1/r² between masses, via the GEM route; the strength (G) credited only when it follows from the model's own mechanism, never fitted |"
+          },
+          "M10": {
+            "line": 462,
+            "text": "| Gravity: Newton limit (GEM) | 🚧 [not yet tested]<br>Author's construction, not run in-platform: positive energy gives mutual attraction through a declared energy-lapse coupling. A tested failure on strength: the one unit attachment gives a Newton constant 1.18 × 10⁴⁰ times too large and light at 0.00196 c, and no length unit repairs it while the electron anchor is kept<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |"
+          }
+        },
+        "27": {
+          "matrix": {
+            "line": 86,
+            "text": "| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | both |"
+          },
+          "criterion": {
+            "line": 131,
+            "text": "| Gravity: local metric phenomena | light bending, gravitational time dilation / Shapiro delay |"
+          },
+          "M10": {
+            "line": 463,
+            "text": "| Gravity: local metric phenomena | 🚧 [not yet tested]<br>Author's construction, not run in-platform: on one finite source a wave passing a mass bends inward, arrives late and is redshifted, and nearby clocks run slow. The coupling of light to the geometry is declared, so the size of the bending is encoded, and its unit attachment fails G and c<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |"
+          }
+        },
+        "28": {
+          "matrix": {
+            "line": 87,
+            "text": "| Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | static |"
+          },
+          "criterion": {
+            "line": 132,
+            "text": "| Cosmology: Λ / cosmic acceleration | Λ from the model's own mechanism, never fitted; every remaining gap and a falsification named |"
+          },
+          "M10": {
+            "line": 464,
+            "text": "| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested]<br>Author's construction, not run in-platform: a declared capacity law gives w = −1, and four capacity histories are compared with fifteen chronometer rows. H₀ and the matter fraction are supplied, and neither a horizon nor an amplitude for Λ is selected, so Λ is not derived<br>[`m10_theory_canonical.md`](openwave/xperiments/m10_oph/research/m10_theory_canonical.md) |"
+          }
+        }
+      }
+    },
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md": {
+      "url": "https://raw.githubusercontent.com/openwave-labs/openwave/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/m10_theory_canonical.md",
+      "sha256": "7465aa203e9492a14766b91f791e51ef863c5cedd8bc43d5cca51f717a3ee89d",
+      "entries": {
+        "pin": "| Pinned candidate (M10.4) | [Interval Echo at `09f062f77f7f540f2783f128ae6314c5d8b818ea`](https://github.com/FloatingPragma/observer-patch-holography/tree/09f062f77f7f540f2783f128ae6314c5d8b818ea/model/candidate_laws/interval_echo/openwave/row_04), with the pair's eleven written seam records (§ 1.3), adopted on 2026-11-25 in the review of [pull request #749](https://github.com/openwave-labs/openwave/pull/749) ([maintainer review](findings/m10_4_maintainer_review.md)). The law and the board are the same bytes as at the M10.3 pin. Row 4 is the one row computed on it. |"
+      }
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md": {
+      "url": "https://raw.githubusercontent.com/openwave-labs/openwave/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md",
+      "sha256": "54cf2e31971b5050576bb7f1978d78add1d9c091defad4242e27515d7b55cddb",
+      "entries": {
+        "decision": [
+          "# M10.2 maintainer review: the static results recomputed, and the three row decisions",
+          "## 1. The equations",
+          "## 2. Equation-to-code map",
+          "## 3. Reproduction",
+          "## 4. Results",
+          "## 5. The three rows",
+          "## 6. Not computed, not run",
+          "## 7. Minimal inspection set",
+          "## 8. Audit"
+        ]
+      }
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md": {
+      "url": "https://raw.githubusercontent.com/openwave-labs/openwave/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md",
+      "sha256": "88ac00e0fd5be7ecebf3a6ca4b6238c0f9186eb0ab4c857fd7669cbba8180ef4",
+      "entries": {
+        "decision": [
+          "# M10.3 maintainer review: the free pair recomputed, the pin adopted, row 4 at partial",
+          "## 1. The equations",
+          "## 2. Equation-to-code map",
+          "## 3. Reproduction",
+          "## 4. Results",
+          "## 5. The two decisions",
+          "## 6. Not computed, not run",
+          "## 7. Minimal inspection set",
+          "## 8. Audit"
+        ]
+      }
+    },
+    "openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md": {
+      "url": "https://raw.githubusercontent.com/openwave-labs/openwave/88bc21747808ac6acca23d35e8f2c2372a4906e5/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md",
+      "sha256": "5332d6a56520cc5b172928dfba31d839427cd43a530fc473f28769d900aecaad",
+      "entries": {
+        "decision": [
+          "# M10.4 maintainer review: the connected release recomputed, the pin moved, row 4 at partial",
+          "## 1. The equations",
+          "## 2. Equation-to-code map",
+          "## 3. Reproduction",
+          "## 4. Results",
+          "## 5. The two decisions",
+          "## 6. Not computed, not run",
+          "## 7. Minimal inspection set",
+          "## 8. Audit"
+        ]
+      }
+    }
+  }
+}

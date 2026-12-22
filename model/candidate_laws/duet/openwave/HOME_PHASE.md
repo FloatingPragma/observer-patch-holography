@@ -154,7 +154,7 @@ destructive detector contributes no ticks to this interval.
 ## 2b · A bound that allows a distribution of home durations
 
 In a flat frame with inertial home and timelike traveller the
-[return inequality](../../unison_thread/seat_twin/Twin.lean#L22)
+[return inequality](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_thread/seat_twin/Twin.lean#L22)
 requires $D\ge\tau$. The arm where 0 waits requires $D\ge2$.
 For $2\le D\le16$, $\sin(d+\omega D)$ is at least
 $s=\sin(d+2\omega)$, by concavity and comparison of the endpoints.

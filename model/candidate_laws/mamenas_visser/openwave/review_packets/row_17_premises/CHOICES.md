@@ -1,0 +1,5 @@
+# Choices that can change OW-17
+
+The earlier winding and herald, native clock orientation, cold opening, matched fragment transfer and isotope anchor are declared. The pulse energy and isotope assignment were a retrospective trial. Two- and three-mark formation and the preselected two-colour dimer are independently counted. The four-mark admission probability is 8281/68719476736. Both unfiltered four-mark banks yielded zero; its follow-on daughter tables are conditional simulated preparations. Retaining both signs, parking the turn, separating the same colours, dephasing them and changing the cold aperture all give distinct tests.
+
+For the shared meter classification the selector uses the earlier cell cycle and counts. Aligning its ordinary axes or bypassing transport changes the invariant readings. The unconditioned, arbitrary-offer premise is required. A fixed material-plus-clock cycle determines a different question. [Controls](CONTROLS.md) · [Method](METHOD_NOTE.md) · [Original designs and alternatives](source.tar.gz)

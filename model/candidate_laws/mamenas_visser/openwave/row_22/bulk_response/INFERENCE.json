@@ -1,0 +1,459 @@
+{
+ "bulk": [
+  {
+   "largest_abs_cut_minus_independent_negative": 0.0002295374870300293,
+   "largest_abs_reset_connected": 0.0002366862445821738,
+   "largest_absolute_face_Y": 0.00022304058074951172,
+   "live_connected_range": [
+    0.759311423313866,
+    0.7616329274194928
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.01679590344429016,
+    0.019723325967788696
+   ],
+   "separation": 1,
+   "smallest_Bell_trace_minus_dephased": 0.02250012755393982,
+   "smallest_face_X_trace_minus_cyclic": 0.03425705432891846,
+   "source_free_edges_faces": [
+    21,
+    12
+   ],
+   "station": "431221"
+  },
+  {
+   "largest_abs_cut_minus_independent_negative": 0.00018349289894104004,
+   "largest_abs_reset_connected": 0.00019127452654910115,
+   "largest_absolute_face_Y": 0.0004156529903411865,
+   "live_connected_range": [
+    0.7567881578298348,
+    0.7607453145335619
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.018053770065307617,
+    0.02307504415512085
+   ],
+   "separation": 2,
+   "smallest_Bell_trace_minus_dephased": 0.024065375328063965,
+   "smallest_face_X_trace_minus_cyclic": 0.03659602999687195,
+   "source_free_edges_faces": [
+    20,
+    10
+   ],
+   "station": "431221"
+  },
+  {
+   "largest_abs_cut_minus_independent_negative": 0.0002171248197555542,
+   "largest_abs_reset_connected": 0.000285139638445564,
+   "largest_absolute_face_Y": 0.00016131997108459473,
+   "live_connected_range": [
+    0.7577825456396763,
+    0.7599339544777841
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.01918935775756836,
+    0.021586522459983826
+   ],
+   "separation": 3,
+   "smallest_Bell_trace_minus_dephased": 0.025645717978477478,
+   "smallest_face_X_trace_minus_cyclic": 0.041262656450271606,
+   "source_free_edges_faces": [
+    20,
+    10
+   ],
+   "station": "431221"
+  },
+  {
+   "largest_abs_cut_minus_independent_negative": 0.00015439093112945557,
+   "largest_abs_reset_connected": 0.00021544644189130935,
+   "largest_absolute_face_Y": 0.0002136826515197754,
+   "live_connected_range": [
+    0.759263550406672,
+    0.7615357188569121
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.016809746623039246,
+    0.019825175404548645
+   ],
+   "separation": 1,
+   "smallest_Bell_trace_minus_dephased": 0.022546663880348206,
+   "smallest_face_X_trace_minus_cyclic": 0.03415638208389282,
+   "source_free_edges_faces": [
+    21,
+    12
+   ],
+   "station": "431251"
+  },
+  {
+   "largest_abs_cut_minus_independent_negative": 0.00021526217460632324,
+   "largest_abs_reset_connected": 0.0002603838393255842,
+   "largest_absolute_face_Y": 0.0002601444721221924,
+   "live_connected_range": [
+    0.7568104846716128,
+    0.760631068401759
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.017991378903388977,
+    0.02312377095222473
+   ],
+   "separation": 2,
+   "smallest_Bell_trace_minus_dephased": 0.024029120802879333,
+   "smallest_face_X_trace_minus_cyclic": 0.03647196292877197,
+   "source_free_edges_faces": [
+    20,
+    10
+   ],
+   "station": "431251"
+  },
+  {
+   "largest_abs_cut_minus_independent_negative": 0.00021745264530181885,
+   "largest_abs_reset_connected": 0.00018344453224017343,
+   "largest_absolute_face_Y": 0.00028195977210998535,
+   "live_connected_range": [
+    0.7577234852684134,
+    0.7597638384035514
+   ],
+   "negative_cyclic_minus_trace_range": [
+    0.019187316298484802,
+    0.021551057696342468
+   ],
+   "separation": 3,
+   "smallest_Bell_trace_minus_dephased": 0.025688156485557556,
+   "smallest_face_X_trace_minus_cyclic": 0.041305482387542725,
+   "source_free_edges_faces": [
+    20,
+    10
+   ],
+   "station": "431251"
+  }
+ ],
+ "conditional_clouds": [
+  {
+   "both_admitted": 92285,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998299377967239,
+   "distance": 1,
+   "old_remote_trace": 0.11101229854890138,
+   "source": "cyclic",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 91646,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998287521427659,
+   "distance": 1,
+   "old_remote_trace": 0.11137322259425142,
+   "source": "trace",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92135,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998296609512499,
+   "distance": 14,
+   "old_remote_trace": 0.11187845303867404,
+   "source": "cyclic",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92237,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998298493041314,
+   "distance": 14,
+   "old_remote_trace": 0.11080497673258198,
+   "source": "trace",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92386,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998301236996046,
+   "distance": 3,
+   "old_remote_trace": 0.1134441464818092,
+   "source": "cyclic",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92188,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998297588728999,
+   "distance": 3,
+   "old_remote_trace": 0.11274086542139836,
+   "source": "trace",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92260,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.999829891718321,
+   "distance": 32,
+   "old_remote_trace": 0.11227003226087715,
+   "source": "cyclic",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92210,
+   "both_volume_defects": 1,
+   "conditional_volume_lower": 0.9997974940091079,
+   "distance": 32,
+   "old_remote_trace": 0.11102080624187256,
+   "source": "trace",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92056,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998295147832902,
+   "distance": 64,
+   "old_remote_trace": 0.11180482914923291,
+   "source": "cyclic",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 91805,
+   "both_volume_defects": 1,
+   "conditional_volume_lower": 0.9997966007349778,
+   "distance": 64,
+   "old_remote_trace": 0.10943404398150655,
+   "source": "trace",
+   "station": "431261"
+  },
+  {
+   "both_admitted": 92465,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998302688257469,
+   "distance": 1,
+   "old_remote_trace": 0.11037080584405687,
+   "source": "cyclic",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 91881,
+   "both_volume_defects": 1,
+   "conditional_volume_lower": 0.9997967689618946,
+   "distance": 1,
+   "old_remote_trace": 0.11220470316530147,
+   "source": "trace",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 91939,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998292978452359,
+   "distance": 14,
+   "old_remote_trace": 0.11134692640036382,
+   "source": "cyclic",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 91617,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998286979414444,
+   "distance": 14,
+   "old_remote_trace": 0.11160128770716585,
+   "source": "trace",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 92128,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998296480097796,
+   "distance": 3,
+   "old_remote_trace": 0.1119087700244366,
+   "source": "cyclic",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 92072,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998295444071821,
+   "distance": 3,
+   "old_remote_trace": 0.1103865758099399,
+   "source": "trace",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 91754,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998289536945976,
+   "distance": 32,
+   "old_remote_trace": 0.11036589342783225,
+   "source": "cyclic",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 92194,
+   "both_volume_defects": 4,
+   "conditional_volume_lower": 0.9997217196717287,
+   "distance": 32,
+   "old_remote_trace": 0.11017796223463201,
+   "source": "trace",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 92719,
+   "both_volume_defects": 0,
+   "conditional_volume_lower": 0.9998307337581703,
+   "distance": 64,
+   "old_remote_trace": 0.11071839018149489,
+   "source": "cyclic",
+   "station": "431291"
+  },
+  {
+   "both_admitted": 92558,
+   "both_volume_defects": 2,
+   "conditional_volume_lower": 0.9997709237125822,
+   "distance": 64,
+   "old_remote_trace": 0.11167468394471895,
+   "source": "trace",
+   "station": "431291"
+  }
+ ],
+ "cross_tile_bridge": [
+  {
+   "admitted": 92038,
+   "bridge_conditional_half_width": 0.009233988732944037,
+   "changed_centre_XY": [
+    -0.4998893439769745,
+    0.866052508354187
+   ],
+   "conditional_both_volume": 0.555390164931876,
+   "parked_both_volume": 1.0,
+   "station": "431261"
+  },
+  {
+   "admitted": 91883,
+   "bridge_conditional_half_width": 0.009241773987836634,
+   "changed_centre_XY": [
+    -0.49988916516304016,
+    0.8660277128219604
+   ],
+   "conditional_both_volume": 0.5558808484703373,
+   "parked_both_volume": 1.0,
+   "station": "431291"
+  }
+ ],
+ "direct_trajectories": [
+  {
+   "edge": [
+    2,
+    3
+   ],
+   "max_trajectory_minus_exact": 0.0001980291987705024,
+   "negative_cyclic_minus_trace": 0.017829418182373047,
+   "separation": 1,
+   "station": "431301",
+   "trace_fidelity_difference": 0.035164833068847656
+  },
+  {
+   "edge": [
+    1,
+    5
+   ],
+   "max_trajectory_minus_exact": 0.0001498482008759905,
+   "negative_cyclic_minus_trace": 0.01813197135925293,
+   "separation": 2,
+   "station": "431301",
+   "trace_fidelity_difference": 0.035950422286987305
+  },
+  {
+   "edge": [
+    1,
+    5
+   ],
+   "max_trajectory_minus_exact": 0.00020617708524317546,
+   "negative_cyclic_minus_trace": 0.019309520721435547,
+   "separation": 3,
+   "station": "431301",
+   "trace_fidelity_difference": 0.03866434097290039
+  },
+  {
+   "edge": [
+    2,
+    3
+   ],
+   "max_trajectory_minus_exact": 0.0003950017196054645,
+   "negative_cyclic_minus_trace": 0.01773810386657715,
+   "separation": 1,
+   "station": "431331",
+   "trace_fidelity_difference": 0.034665584564208984
+  },
+  {
+   "edge": [
+    1,
+    5
+   ],
+   "max_trajectory_minus_exact": 0.0001796505232636858,
+   "negative_cyclic_minus_trace": 0.01814579963684082,
+   "separation": 2,
+   "station": "431331",
+   "trace_fidelity_difference": 0.03609824180603027
+  },
+  {
+   "edge": [
+    1,
+    5
+   ],
+   "max_trajectory_minus_exact": 0.00031190648714451985,
+   "negative_cyclic_minus_trace": 0.019036293029785156,
+   "separation": 3,
+   "station": "431331",
+   "trace_fidelity_difference": 0.03886604309082031
+  }
+ ],
+ "maximum_family_size": 32768,
+ "posted_zero_pilot": [
+  {
+   "admissions_across_all_edges": [
+    7450358,
+    7461652
+   ],
+   "separation": 1,
+   "station": "431341"
+  },
+  {
+   "admissions_across_all_edges": [
+    7449604,
+    7464157
+   ],
+   "separation": 2,
+   "station": "431341"
+  },
+  {
+   "admissions_across_all_edges": [
+    7449449,
+    7462054
+   ],
+   "separation": 3,
+   "station": "431341"
+  },
+  {
+   "admissions_across_all_edges": [
+    7450529,
+    7461693
+   ],
+   "separation": 1,
+   "station": "431371"
+  },
+  {
+   "admissions_across_all_edges": [
+    7450621,
+    7465040
+   ],
+   "separation": 2,
+   "station": "431371"
+  },
+  {
+   "admissions_across_all_edges": [
+    7450071,
+    7462626
+   ],
+   "separation": 3,
+   "station": "431371"
+  }
+ ],
+ "receipt_sha256": "e4edbdb7e639d99e388bc4edd489b04bc62a2fdfdf09176e4280c3ca72e5bb67",
+ "simultaneous_level": 0.99,
+ "trajectory_half_width": 0.0013678641720985788,
+ "unit_probability_half_width": 0.0003419660430246447
+}

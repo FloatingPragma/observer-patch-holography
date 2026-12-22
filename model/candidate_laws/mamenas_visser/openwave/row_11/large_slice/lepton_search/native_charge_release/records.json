@@ -1,0 +1,271 @@
+{
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "archive_uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "archive_etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "rows": [
+    6396870,
+    6396871
+  ],
+  "ports": [
+    8,
+    10
+  ],
+  "sweep": 1,
+  "owner_sector_words": [
+    256,
+    1788
+  ],
+  "original_gateway_byte": 3,
+  "negative_count": 2,
+  "dated_service_and_control_probabilities": {
+    "archived_X_preloaded/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.6199770937
+    },
+    "archived_X_preloaded/retained": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.8099885468
+    },
+    "marked_Y_preloaded/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.6199770937
+    },
+    "marked_Y_preloaded/retained": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.3099885468
+    },
+    "X_peer_clear/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "X_peer_clear/retained": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.5,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "Y_peer_clear/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "Y_peer_clear/retained": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "source_blank_peer_clear/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "source_blank_peer_clear/retained": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.0
+    },
+    "source_blank_preloaded/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.6199770937
+    },
+    "source_blank_preloaded/retained": {
+      "signed_current_minus_zero_plus": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.3099885468
+    },
+    "reverse_X_launch/posted": {
+      "signed_current_minus_zero_plus": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.0,
+      "X_reader_click_at_preloaded_B_with_zero_current": 1.0
+    },
+    "reverse_X_launch/retained": {
+      "signed_current_minus_zero_plus": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "joint_directed_current_and_transported_X_tag": 0.5,
+      "X_reader_click_at_preloaded_B_with_zero_current": 0.5
+    }
+  },
+  "calibrated_native_coulomb_clock": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "regional_orbital_comparison": {
+    "local_ports_A_B": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "source_launches": {
+      "X": {
+        "before_odd_rates_A_B": [
+          0.4995034867,
+          0.0015745205
+        ],
+        "posted_odd_rate_changes_A_B": [
+          -0.0382364496,
+          0.0378194896
+        ],
+        "fresh_booking_mean_odd_rate_changes_A_B": [
+          -0.0283708396,
+          0.0283320713
+        ],
+        "fresh_booking_negative_sign_chance": 0.1900114532
+      },
+      "Y": {
+        "before_odd_rates_A_B": [
+          0.241677809,
+          0.0015745205
+        ],
+        "posted_odd_rate_changes_A_B": [
+          -0.0508371008,
+          0.0378194896
+        ],
+        "fresh_booking_mean_odd_rate_changes_A_B": [
+          -0.0660348429,
+          0.0551675769
+        ],
+        "fresh_booking_negative_sign_chance": 0.4134450434
+      },
+      "Z": {
+        "before_odd_rates_A_B": [
+          0.2588187044,
+          0.0015745205
+        ],
+        "posted_odd_rate_changes_A_B": [
+          0.0890735504,
+          0.0378194896
+        ],
+        "fresh_booking_mean_odd_rate_changes_A_B": [
+          0.1117751027,
+          0.0535503962
+        ],
+        "fresh_booking_negative_sign_chance": 0.3965435034
+      }
+    },
+    "all_nine_settings_operator_balance": [
+      {
+        "region_operator_norm": 0.0,
+        "balance_operator_norm": 0.0
+      },
+      {
+        "region_operator_norm": 0.2254311281,
+        "balance_operator_norm": 0.4508622563
+      },
+      {
+        "region_operator_norm": 0.3229237174,
+        "balance_operator_norm": 0.6458474348
+      },
+      {
+        "region_operator_norm": 0.3998923842,
+        "balance_operator_norm": 0.7997847685
+      },
+      {
+        "region_operator_norm": 0.4660857801,
+        "balance_operator_norm": 0.9321715603
+      },
+      {
+        "region_operator_norm": 0.4660857801,
+        "balance_operator_norm": 0.9321715603
+      },
+      {
+        "region_operator_norm": 0.4660857801,
+        "balance_operator_norm": 0.9321715603
+      },
+      {
+        "region_operator_norm": 0.4660857801,
+        "balance_operator_norm": 0.9321715603
+      },
+      {
+        "region_operator_norm": 0.4660857801,
+        "balance_operator_norm": 0.9321715603
+      }
+    ],
+    "original_word_worst_case_balance_error": 0.6458474348
+  },
+  "two_separate_endpoint_work_stores": {
+    "maximum_probability_per_store_of_changed_rung_by_sector": [
+      0.0,
+      0.0
+    ],
+    "meter_control_ground_to_top_and_store_minus_two_probability": 1.0
+  },
+  "instrument_branches_checked": 126
+}

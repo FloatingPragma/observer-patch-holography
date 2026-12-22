@@ -1,0 +1,6600 @@
+{
+  "schema": "oph.mv.same-product-flight.v1",
+  "shots_per_bank": 17179869184,
+  "bank_outcomes": [
+    "plus",
+    "minus",
+    "accepted orthogonal",
+    "divider refusal",
+    "wire timeout",
+    "no emission"
+  ],
+  "signed_radius_99": 3.9813576e-05,
+  "ordinary_control": {
+    "orientations_and_settings": 120,
+    "maximum_blank_probability_operator_error": 0.0,
+    "deliberate_delivery_exchange_readout_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "summary": "A neutral released product has different propagation frequencies at the two flight settings.",
+  "labs": [
+    {
+      "seed": 923481,
+      "clock_seed": 1023484,
+      "idle_clock": [
+        {
+          "frequency_interval": [
+            -5.4044113e-05,
+            5.8565685e-05
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "draws": [
+                17179869184,
+                0,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.5,
+                0.5,
+                0.0
+              ],
+              "draws": [
+                8589915172,
+                8589954012,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "frequency_interval": [
+            -5.6113629e-05,
+            5.6496169e-05
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "draws": [
+                17179869184,
+                0,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.5,
+                0.5,
+                0.0
+              ],
+              "draws": [
+                8589932949,
+                8589936235,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "active_clock": [
+        {
+          "frequency_interval": [
+            0.880384360007,
+            0.880496970461
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                0.818407248568,
+                0.181592751432,
+                0.0
+              ],
+              "draws": [
+                14060071383,
+                3119797801,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.114491473428,
+                0.885508526572,
+                0.0
+              ],
+              "draws": [
+                1966965459,
+                15212903725,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "frequency_interval": [
+            1.760813626805,
+            1.760926236757
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                0.405532703763,
+                0.594467296237,
+                0.0
+              ],
+              "draws": [
+                6967030368,
+                10212838816,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.009005163019,
+                0.990994836981,
+                0.0
+              ],
+              "draws": [
+                154713364,
+                17025155820,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "panels": [
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.087559439011,
+                5.7530927e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.785398163397,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.785398163397,
+              "lower_lab_frequency": -0.785398163397,
+              "upper_lab_frequency": 0.785398163397,
+              "lower_lab_interval_99": [
+                -0.793607491449,
+                -0.777116726105
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.616850275068
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.785398163397,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.785398163397,
+              "lower_lab_frequency": -0.785398163397,
+              "upper_lab_frequency": 0.785398163397,
+              "lower_lab_interval_99": [
+                -0.793678582593,
+                -0.777184389285
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.616850275068
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000488139709,
+                0.0,
+                0.0,
+                0.0,
+                0.000488139709,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3934482853,
+                897438348,
+                3758111351,
+                0,
+                0,
+                8589836632
+              ],
+              "Y": [
+                2415924309,
+                2415872736,
+                3758087162,
+                0,
+                0,
+                8589984977
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3934430997,
+                897412242,
+                3758112125,
+                0,
+                0,
+                8589913820
+              ],
+              "Y": [
+                2416029904,
+                2415897951,
+                3758027844,
+                0,
+                0,
+                8589913485
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3934399441,
+                897410108,
+                3758135277,
+                0,
+                0,
+                8589924358
+              ],
+              "Y": [
+                2415928785,
+                2415968225,
+                3758065839,
+                0,
+                0,
+                8589906335
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2543464956,
+                1784322075,
+                234846667,
+                4026493738,
+                776322,
+                8589965426
+              ],
+              "Y": [
+                2164008337,
+                2163994945,
+                234848344,
+                4026363267,
+                777974,
+                8589876317
+              ],
+              "X_Y_per_start": [
+                0.044187767964,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2424027990,
+                1887164049,
+                251610385,
+                4026383065,
+                777516,
+                8589906179
+              ],
+              "Y": [
+                2155502914,
+                2155558247,
+                251601474,
+                4026496068,
+                780483,
+                8589929998
+              ],
+              "X_Y_per_start": [
+                0.031245470373,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2423960875,
+                1887246517,
+                251630552,
+                4026410619,
+                778184,
+                8589842437
+              ],
+              "Y": [
+                2155602042,
+                2155505373,
+                251606663,
+                4026393452,
+                778338,
+                8589983316
+              ],
+              "X_Y_per_start": [
+                0.031245470373,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2242830560,
+                2052972378,
+                14670980,
+                4278122829,
+                1411127,
+                8589861310
+              ],
+              "Y": [
+                2147883335,
+                2147885147,
+                14676020,
+                4278136934,
+                1412987,
+                8589874761
+              ],
+              "X_Y_per_start": [
+                0.011045340758,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2146912243,
+                2146888082,
+                16771191,
+                4278039222,
+                1410382,
+                8589848064
+              ],
+              "Y": [
+                2146915337,
+                2146838485,
+                16772732,
+                4278013264,
+                1408384,
+                8589920982
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2146868336,
+                2146908399,
+                16770025,
+                4278019603,
+                1410716,
+                8589892105
+              ],
+              "Y": [
+                2146882859,
+                2146798827,
+                16775155,
+                4278056831,
+                1413103,
+                8589942409
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.871156785532,
+                0.890505430421
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.785398163397,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.876701108566,
+              "lower_lab_frequency": 0.443953950481,
+              "upper_lab_frequency": 2.197356167613,
+              "lower_lab_interval_99": [
+                0.437427977137,
+                0.452622561709
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.57807368318
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.785398163397,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.876701108566,
+              "lower_lab_frequency": 0.443953950481,
+              "upper_lab_frequency": 2.197356167613,
+              "lower_lab_interval_99": [
+                0.436898986803,
+                0.452089109069
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.57807368318
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177285266,
+                0.0,
+                0.000399497077,
+                0.0,
+                0.0,
+                0.0,
+                0.000399497077,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3934409522,
+                897433431,
+                3758121354,
+                0,
+                0,
+                8589904877
+              ],
+              "Y": [
+                2416020655,
+                2415882529,
+                3758104935,
+                0,
+                0,
+                8589861065
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3934460972,
+                897378044,
+                3758079868,
+                0,
+                0,
+                8589950300
+              ],
+              "Y": [
+                2415982050,
+                2415938502,
+                3757969880,
+                0,
+                0,
+                8589978752
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3934385869,
+                897404978,
+                3758016233,
+                0,
+                0,
+                8590062104
+              ],
+              "Y": [
+                2415965588,
+                2415951320,
+                3758057250,
+                0,
+                0,
+                8589895026
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2405710365,
+                1922258124,
+                234850679,
+                4026444357,
+                777358,
+                8589828301
+              ],
+              "Y": [
+                1871343245,
+                2456585782,
+                234855339,
+                4026416041,
+                778457,
+                8589890320
+              ],
+              "X_Y_per_start": [
+                0.028139411236,
+                -0.034069522641
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2326431558,
+                1984599086,
+                251643342,
+                4026424368,
+                777717,
+                8589993113
+              ],
+              "Y": [
+                1948624558,
+                2362508540,
+                251627426,
+                4026391941,
+                778082,
+                8589938637
+              ],
+              "X_Y_per_start": [
+                0.019897568503,
+                -0.024090790491
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2326417315,
+                1984604523,
+                251591199,
+                4026466551,
+                778780,
+                8590010816
+              ],
+              "Y": [
+                1948646745,
+                2362444698,
+                251621472,
+                4026434641,
+                778333,
+                8589943295
+              ],
+              "X_Y_per_start": [
+                0.019897568503,
+                -0.024090790491
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2129913980,
+                2165888522,
+                14678062,
+                4278115356,
+                1410155,
+                8589863109
+              ],
+              "Y": [
+                2054759331,
+                2241044429,
+                14672561,
+                4277949892,
+                1411253,
+                8590031718
+              ],
+              "X_Y_per_start": [
+                -0.002086846955,
+                -0.01084641057
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2179714666,
+                2114417156,
+                16389757,
+                4278013465,
+                1410101,
+                8589924039
+              ],
+              "Y": [
+                2123091352,
+                2170991382,
+                16391701,
+                4278046430,
+                1411874,
+                8589936445
+              ],
+              "X_Y_per_start": [
+                0.003802427477,
+                -0.002774126833
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2179713348,
+                2114364865,
+                16399323,
+                4277971923,
+                1410432,
+                8590009293
+              ],
+              "Y": [
+                2123193988,
+                2170972526,
+                16391818,
+                4277928938,
+                1412065,
+                8589969849
+              ],
+              "X_Y_per_start": [
+                0.003802427477,
+                -0.002774126833
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 80,
+          "size": 16,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999698684177,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.104889640176,
+                5.7530927e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.392699081699,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.392699081699,
+              "lower_lab_frequency": -0.392699081699,
+              "upper_lab_frequency": 0.392699081699,
+              "lower_lab_interval_99": [
+                -0.408102171497,
+                -0.375407247387
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.154212568767
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.392699081699,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.392699081699,
+              "lower_lab_frequency": -0.392699081699,
+              "upper_lab_frequency": 0.392699081699,
+              "lower_lab_interval_99": [
+                -0.408607290383,
+                -0.375955104839
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.154212568767
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00781014597,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00781014597
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000487987041,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000487987041,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3355394631,
+                1207998031,
+                4026531905,
+                0,
+                0,
+                8589944617
+              ],
+              "Y": [
+                2281716690,
+                2281711694,
+                4026473913,
+                0,
+                0,
+                8589966887
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3355457230,
+                1207994171,
+                4026602850,
+                0,
+                0,
+                8589814933
+              ],
+              "Y": [
+                2281698639,
+                2281697450,
+                4026425226,
+                0,
+                0,
+                8590047869
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3355449968,
+                1207929101,
+                4026561125,
+                0,
+                0,
+                8589928990
+              ],
+              "Y": [
+                2281695910,
+                2281679144,
+                4026597117,
+                0,
+                0,
+                8589897013
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2423537512,
+                1886891603,
+                251576402,
+                4026213017,
+                1615872,
+                8590034778
+              ],
+              "Y": [
+                2155117227,
+                2155182558,
+                251585839,
+                4026291907,
+                1617513,
+                8590074140
+              ],
+              "X_Y_per_start": [
+                0.031240583881,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2401876297,
+                1906074082,
+                254031324,
+                4026315078,
+                1616085,
+                8589956318
+              ],
+              "Y": [
+                2153962131,
+                2154024449,
+                254017043,
+                4026366413,
+                1617710,
+                8589881438
+              ],
+              "X_Y_per_start": [
+                0.028862536031,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2401867657,
+                1906046130,
+                254044712,
+                4026293304,
+                1616721,
+                8590000660
+              ],
+              "Y": [
+                2153971990,
+                2154041720,
+                254028827,
+                4026318729,
+                1616932,
+                8589890986
+              ],
+              "X_Y_per_start": [
+                0.028862536031,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2213797361,
+                2079617888,
+                15726059,
+                4277864359,
+                2928127,
+                8589935390
+              ],
+              "Y": [
+                2146760452,
+                2146667196,
+                15718628,
+                4277808759,
+                2929661,
+                8589984488
+              ],
+              "X_Y_per_start": [
+                0.00780779265,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2193879752,
+                2098994620,
+                16239925,
+                4277826743,
+                2929885,
+                8589998259
+              ],
+              "Y": [
+                2146421550,
+                2146426906,
+                16244355,
+                4277923117,
+                2928006,
+                8589925250
+              ],
+              "X_Y_per_start": [
+                0.005520943129,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2193848859,
+                2099008190,
+                16248741,
+                4277830422,
+                2930501,
+                8590002471
+              ],
+              "Y": [
+                2146401103,
+                2146465694,
+                16250439,
+                4277797552,
+                2930630,
+                8590023766
+              ],
+              "X_Y_per_start": [
+                0.005520943129,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 80,
+          "size": 16,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999698684177,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.866259492983,
+                0.893303285321
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.392699081699,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.581216066285,
+              "lower_lab_frequency": 0.739438992761,
+              "upper_lab_frequency": 1.901871125332,
+              "lower_lab_interval_99": [
+                0.728583540969,
+                0.751369863384
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.228398769311
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.392699081699,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.581216066285,
+              "lower_lab_frequency": 0.739438992761,
+              "upper_lab_frequency": 1.901871125332,
+              "lower_lab_interval_99": [
+                0.726797679929,
+                0.749515142927
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.228398769311
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00781014597,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00781014597
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177229819,
+                0.0,
+                0.000399372131,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000399372131,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3355414770,
+                1207978494,
+                4026565373,
+                0,
+                0,
+                8589910547
+              ],
+              "Y": [
+                2281681771,
+                2281797150,
+                4026442667,
+                0,
+                0,
+                8589947596
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3355547479,
+                1207893627,
+                4026525449,
+                0,
+                0,
+                8589902629
+              ],
+              "Y": [
+                2281755691,
+                2281691575,
+                4026567443,
+                0,
+                0,
+                8589854475
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3355484922,
+                1208015415,
+                4026420338,
+                0,
+                0,
+                8589948509
+              ],
+              "Y": [
+                2281675261,
+                2281677394,
+                4026503581,
+                0,
+                0,
+                8590012948
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2326147822,
+                1984362489,
+                251597876,
+                4026270483,
+                1617126,
+                8589873388
+              ],
+              "Y": [
+                1948341947,
+                2362130844,
+                251573628,
+                4026339449,
+                1613804,
+                8589869512
+              ],
+              "X_Y_per_start": [
+                0.019894456714,
+                -0.024087022922
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2311861702,
+                1996144902,
+                254062887,
+                4026258717,
+                1617331,
+                8589923645
+              ],
+              "Y": [
+                1962763479,
+                2345123527,
+                254024421,
+                4026324285,
+                1615708,
+                8590017764
+              ],
+              "X_Y_per_start": [
+                0.018380081369,
+                -0.022253507477
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2311898393,
+                1996045862,
+                254055185,
+                4026330982,
+                1618913,
+                8589919849
+              ],
+              "Y": [
+                1962761804,
+                2345185163,
+                254051308,
+                4026311370,
+                1617313,
+                8589942226
+              ],
+              "X_Y_per_start": [
+                0.018380081369,
+                -0.022253507477
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2134107466,
+                2159380174,
+                15722341,
+                4277884404,
+                2929710,
+                8589845089
+              ],
+              "Y": [
+                2080894194,
+                2212544131,
+                15715738,
+                4277868200,
+                2933551,
+                8589913370
+              ],
+              "X_Y_per_start": [
+                -0.001475162122,
+                -0.007667171758
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2144308975,
+                2148655762,
+                16149897,
+                4277918267,
+                2933554,
+                8589902729
+              ],
+              "Y": [
+                2094951484,
+                2198057484,
+                16141576,
+                4277748097,
+                2931917,
+                8590038626
+              ],
+              "X_Y_per_start": [
+                -0.000255834923,
+                -0.005995869931
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2144355458,
+                2148654093,
+                16149484,
+                4277749809,
+                2930030,
+                8590030310
+              ],
+              "Y": [
+                2095041208,
+                2197960592,
+                16149499,
+                4277806275,
+                2930302,
+                8589981308
+              ],
+              "X_Y_per_start": [
+                -0.000255834923,
+                -0.005995869931
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 320,
+          "size": 32,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999397459145,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.125968866877,
+                5.7530927e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.196349540849,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.196349540849,
+              "lower_lab_frequency": -0.196349540849,
+              "upper_lab_frequency": 0.196349540849,
+              "lower_lab_interval_99": [
+                -0.238955412779,
+                -0.15452303166
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.038553142192
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.196349540849,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.196349540849,
+              "lower_lab_frequency": -0.196349540849,
+              "upper_lab_frequency": 0.196349540849,
+              "lower_lab_interval_99": [
+                -0.234611018186,
+                -0.147697619302
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.038553142192
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00780779265,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00780779265
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000487693008,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000487693008,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2973903095,
+                1455277895,
+                4160704646,
+                0,
+                0,
+                8589983548
+              ],
+              "Y": [
+                2214587385,
+                2214493859,
+                4160798681,
+                0,
+                0,
+                8589989259
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2973818786,
+                1455331823,
+                4160767209,
+                0,
+                0,
+                8589951366
+              ],
+              "Y": [
+                2214607769,
+                2214675239,
+                4160641995,
+                0,
+                0,
+                8589944181
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2973905703,
+                1455353528,
+                4160696818,
+                0,
+                0,
+                8589913135
+              ],
+              "Y": [
+                2214623512,
+                2214537900,
+                4160713213,
+                0,
+                0,
+                8589994559
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2340094373,
+                1960665480,
+                259889216,
+                4026045699,
+                3234668,
+                8589939748
+              ],
+              "Y": [
+                2150464944,
+                2150417877,
+                259897598,
+                4025995387,
+                3235763,
+                8589857615
+              ],
+              "X_Y_per_start": [
+                0.022083772514,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2336297666,
+                1964071391,
+                260213070,
+                4026109231,
+                3231109,
+                8589946717
+              ],
+              "Y": [
+                2150219553,
+                2150240860,
+                260204702,
+                4026029449,
+                3232897,
+                8589941723
+              ],
+              "X_Y_per_start": [
+                0.021659439018,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2336212994,
+                1964189804,
+                260241169,
+                4026116454,
+                3233079,
+                8589875684
+              ],
+              "Y": [
+                2150199814,
+                2150190004,
+                260208001,
+                4026060631,
+                3239830,
+                8589970904
+              ],
+              "X_Y_per_start": [
+                0.021659439018,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2192609006,
+                2097777188,
+                16232785,
+                4277469216,
+                5866036,
+                8589914953
+              ],
+              "Y": [
+                2145163684,
+                2145202220,
+                16231720,
+                4277560988,
+                5857034,
+                8589853538
+              ],
+              "X_Y_per_start": [
+                0.005517616535,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2188840233,
+                2101380585,
+                16321344,
+                4277604432,
+                5858314,
+                8589864276
+              ],
+              "Y": [
+                2145070161,
+                2145088616,
+                16317164,
+                4277535007,
+                5863005,
+                8589995231
+              ],
+              "X_Y_per_start": [
+                0.005097612985,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2188871904,
+                2101325518,
+                16315248,
+                4277609287,
+                5859471,
+                8589887756
+              ],
+              "Y": [
+                2145054604,
+                2145115301,
+                16312900,
+                4277506123,
+                5863765,
+                8590016491
+              ],
+              "X_Y_per_start": [
+                0.005097612985,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 320,
+          "size": 32,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999397459145,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.860917530751,
+                0.89892558226
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.196349540849,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.479391232722,
+              "lower_lab_frequency": 0.841263826325,
+              "upper_lab_frequency": 1.800046291768,
+              "lower_lab_interval_99": [
+                0.824745796675,
+                0.860705016741
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.067443967844
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.196349540849,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.479391232722,
+              "lower_lab_frequency": 0.841263826325,
+              "upper_lab_frequency": 1.800046291768,
+              "lower_lab_interval_99": [
+                0.823464776766,
+                0.859328015986
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.067443967844
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00780779265,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00780779265
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177123031,
+                0.0,
+                0.000399131493,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000399131493,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2973873926,
+                1455367960,
+                4160642344,
+                0,
+                0,
+                8589984954
+              ],
+              "Y": [
+                2214632360,
+                2214550843,
+                4160825838,
+                0,
+                0,
+                8589860143
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2973836358,
+                1455357153,
+                4160763500,
+                0,
+                0,
+                8589912173
+              ],
+              "Y": [
+                2214505093,
+                2214582686,
+                4160785381,
+                0,
+                0,
+                8589996024
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2973865202,
+                1455377665,
+                4160715351,
+                0,
+                0,
+                8589910966
+              ],
+              "Y": [
+                2214622821,
+                2214633103,
+                4160675899,
+                0,
+                0,
+                8589937361
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2271235646,
+                2029622190,
+                259905087,
+                4026033211,
+                3232402,
+                8589840648
+              ],
+              "Y": [
+                2004089102,
+                2296623536,
+                259886985,
+                4026094178,
+                3237977,
+                8589937406
+              ],
+              "X_Y_per_start": [
+                0.014063266489,
+                -0.017026965206
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2268625794,
+                2031759053,
+                260199208,
+                4026066563,
+                3231492,
+                8589987074
+              ],
+              "Y": [
+                2006776868,
+                2293646636,
+                260216273,
+                4026024576,
+                3235882,
+                8589968949
+              ],
+              "X_Y_per_start": [
+                0.013793044766,
+                -0.016699796844
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2268729919,
+                2031789330,
+                260182579,
+                4025960115,
+                3235733,
+                8589971508
+              ],
+              "Y": [
+                2006784179,
+                2293650511,
+                260232502,
+                4026069920,
+                3236958,
+                8589895114
+              ],
+              "X_Y_per_start": [
+                0.013793044766,
+                -0.016699796844
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2136227962,
+                2154133598,
+                16235614,
+                4277493337,
+                5859654,
+                8589919019
+              ],
+              "Y": [
+                2098699140,
+                2191702671,
+                16238447,
+                4277419577,
+                5862520,
+                8589946829
+              ],
+              "X_Y_per_start": [
+                -0.001042468631,
+                -0.005418242462
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2138076536,
+                2152233159,
+                16297734,
+                4277556945,
+                5864032,
+                8589840778
+              ],
+              "Y": [
+                2101229932,
+                2189051971,
+                16292979,
+                4277532423,
+                5858374,
+                8589903505
+              ],
+              "X_Y_per_start": [
+                -0.000818526589,
+                -0.005111290608
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2138143580,
+                2152174439,
+                16293035,
+                4277476897,
+                5862103,
+                8589919130
+              ],
+              "Y": [
+                2101236876,
+                2189031588,
+                16299346,
+                4277533024,
+                5863044,
+                8589905306
+              ],
+              "X_Y_per_start": [
+                -0.000818526589,
+                -0.005111290608
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": true,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177285266,
+                0.0,
+                0.000399497077,
+                0.0,
+                0.0,
+                0.0,
+                0.000399497077,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2415891047,
+                2415924156,
+                3758113386,
+                0,
+                0,
+                8589940595
+              ],
+              "Y": [
+                2415849157,
+                2415909369,
+                3758072022,
+                0,
+                0,
+                8590038636
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2415938767,
+                2415925704,
+                3758183472,
+                0,
+                0,
+                8589821241
+              ],
+              "Y": [
+                2416021777,
+                2415879346,
+                3758042364,
+                0,
+                0,
+                8589925697
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2415840219,
+                2415901177,
+                3758102590,
+                0,
+                0,
+                8590025198
+              ],
+              "Y": [
+                2415889001,
+                2415881440,
+                3758090990,
+                0,
+                0,
+                8590007753
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2163949680,
+                2163951073,
+                234847244,
+                4026379583,
+                779166,
+                8589962438
+              ],
+              "Y": [
+                2163908790,
+                2163893641,
+                234853676,
+                4026473093,
+                778829,
+                8589961155
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2155625788,
+                2155539534,
+                251630800,
+                4026355447,
+                777736,
+                8589939879
+              ],
+              "Y": [
+                2155519342,
+                2155561577,
+                251611248,
+                4026482381,
+                779111,
+                8589915525
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2155522209,
+                2155581468,
+                251636019,
+                4026427596,
+                776193,
+                8589925699
+              ],
+              "Y": [
+                2155632913,
+                2155599448,
+                251633763,
+                4026301049,
+                778100,
+                8589923911
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2147859591,
+                2147894281,
+                14676085,
+                4278072940,
+                1411135,
+                8589955152
+              ],
+              "Y": [
+                2147835871,
+                2147946050,
+                14676858,
+                4277994981,
+                1410394,
+                8590005030
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2147099957,
+                2147037089,
+                16392528,
+                4278071876,
+                1409167,
+                8589858567
+              ],
+              "Y": [
+                2147031188,
+                2147099884,
+                16388897,
+                4277979307,
+                1410787,
+                8589959121
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2147067815,
+                2147038851,
+                16390015,
+                4278025875,
+                1410908,
+                8589935720
+              ],
+              "Y": [
+                2147077231,
+                2146978268,
+                16397003,
+                4278096776,
+                1409454,
+                8589910452
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "cold",
+          "recorded_path": false,
+          "emitted_fraction": 0.0,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "separate_delivery",
+          "recorded_path": false,
+          "emitted_fraction": 0.0,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 923493,
+      "clock_seed": 1023496,
+      "idle_clock": [
+        {
+          "frequency_interval": [
+            -4.7376542e-05,
+            6.5233256e-05
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "draws": [
+                17179869184,
+                0,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.5,
+                0.5,
+                0.0
+              ],
+              "draws": [
+                8589857898,
+                8590011286,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "frequency_interval": [
+            -4.8828358e-05,
+            6.378144e-05
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "draws": [
+                17179869184,
+                0,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.5,
+                0.5,
+                0.0
+              ],
+              "draws": [
+                8589870369,
+                8589998815,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "active_clock": [
+        {
+          "frequency_interval": [
+            0.880390959149,
+            0.880503569623
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                0.818407248568,
+                0.181592751432,
+                0.0
+              ],
+              "draws": [
+                14060026670,
+                3119842514,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.114491473428,
+                0.885508526572,
+                0.0
+              ],
+              "draws": [
+                1966930580,
+                15212938604,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "frequency_interval": [
+            1.760816727146,
+            1.760929337119
+          ],
+          "banks": {
+            "X": {
+              "probability": [
+                0.405532703763,
+                0.594467296237,
+                0.0
+              ],
+              "draws": [
+                6967004518,
+                10212864666,
+                0
+              ]
+            },
+            "Y": {
+              "probability": [
+                0.009005163019,
+                0.990994836981,
+                0.0
+              ],
+              "draws": [
+                154719966,
+                17025149218,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "panels": [
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.088481654635,
+                6.4507348e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.785398163397,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.785398163397,
+              "lower_lab_frequency": -0.785398163397,
+              "upper_lab_frequency": 0.785398163397,
+              "lower_lab_interval_99": [
+                -0.793904997149,
+                -0.777418181093
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.616850275068
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.785398163397,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.785398163397,
+              "lower_lab_frequency": -0.785398163397,
+              "upper_lab_frequency": 0.785398163397,
+              "lower_lab_interval_99": [
+                -0.793775585023,
+                -0.777285174088
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.616850275068
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000488139709,
+                0.0,
+                0.0,
+                0.0,
+                0.000488139709,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3934347516,
+                897426624,
+                3758166502,
+                0,
+                0,
+                8589928542
+              ],
+              "Y": [
+                2415889886,
+                2415915167,
+                3758066239,
+                0,
+                0,
+                8589997892
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3934507101,
+                897359867,
+                3758010427,
+                0,
+                0,
+                8589991789
+              ],
+              "Y": [
+                2415924578,
+                2415903451,
+                3758170421,
+                0,
+                0,
+                8589870734
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3934329256,
+                897407247,
+                3758165000,
+                0,
+                0,
+                8589967681
+              ],
+              "Y": [
+                2415911607,
+                2415935001,
+                3758121085,
+                0,
+                0,
+                8589901491
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2543449699,
+                1784367109,
+                234858482,
+                4026384695,
+                777936,
+                8590031263
+              ],
+              "Y": [
+                2163886742,
+                2163918455,
+                234822180,
+                4026477488,
+                778084,
+                8589986235
+              ],
+              "X_Y_per_start": [
+                0.044187767964,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2423964801,
+                1887135889,
+                251623072,
+                4026420003,
+                777793,
+                8589947626
+              ],
+              "Y": [
+                2155643197,
+                2155521285,
+                251645180,
+                4026468348,
+                777513,
+                8589813661
+              ],
+              "X_Y_per_start": [
+                0.031245470373,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2423940377,
+                1887158928,
+                251624111,
+                4026376579,
+                777476,
+                8589991713
+              ],
+              "Y": [
+                2155438219,
+                2155656463,
+                251604878,
+                4026443519,
+                778872,
+                8589947233
+              ],
+              "X_Y_per_start": [
+                0.031245470373,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2242769346,
+                2052964446,
+                14678941,
+                4278078897,
+                1410921,
+                8589966633
+              ],
+              "Y": [
+                2147852152,
+                2147873397,
+                14671940,
+                4278000651,
+                1413126,
+                8590057918
+              ],
+              "X_Y_per_start": [
+                0.011045340758,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2146861143,
+                2146915544,
+                16772152,
+                4278102428,
+                1409286,
+                8589808631
+              ],
+              "Y": [
+                2146814801,
+                2146849915,
+                16776533,
+                4277957350,
+                1411529,
+                8590059056
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2146841133,
+                2146873282,
+                16779590,
+                4278050695,
+                1411428,
+                8589913056
+              ],
+              "Y": [
+                2146942025,
+                2146842999,
+                16775996,
+                4278020856,
+                1411527,
+                8589875781
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.870607726359,
+                0.889931209451
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.785398163397,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.876701108566,
+              "lower_lab_frequency": 0.443953950481,
+              "upper_lab_frequency": 2.197356167613,
+              "lower_lab_interval_99": [
+                0.436002759419,
+                0.451177331544
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.57807368318
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.785398163397,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.876701108566,
+              "lower_lab_frequency": 0.443953950481,
+              "upper_lab_frequency": 2.197356167613,
+              "lower_lab_interval_99": [
+                0.435992888585,
+                0.451170875854
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.57807368318
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177285266,
+                0.0,
+                0.000399497077,
+                0.0,
+                0.0,
+                0.0,
+                0.000399497077,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3934377096,
+                897460851,
+                3758137980,
+                0,
+                0,
+                8589893257
+              ],
+              "Y": [
+                2415950799,
+                2415925948,
+                3758071332,
+                0,
+                0,
+                8589921105
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3934476295,
+                897365402,
+                3758146918,
+                0,
+                0,
+                8589880569
+              ],
+              "Y": [
+                2415942555,
+                2415908201,
+                3758098653,
+                0,
+                0,
+                8589919775
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3934351665,
+                897404764,
+                3758107141,
+                0,
+                0,
+                8590005614
+              ],
+              "Y": [
+                2415947016,
+                2415941492,
+                3758088478,
+                0,
+                0,
+                8589892198
+              ],
+              "X_Y_per_start": [
+                0.176776695297,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2405634549,
+                1922290171,
+                234858164,
+                4026376399,
+                777520,
+                8589932381
+              ],
+              "Y": [
+                1871224854,
+                2456660746,
+                234833320,
+                4026414892,
+                778177,
+                8589957195
+              ],
+              "X_Y_per_start": [
+                0.028139411236,
+                -0.034069522641
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2326434046,
+                1984552627,
+                251618999,
+                4026522266,
+                778149,
+                8589963097
+              ],
+              "Y": [
+                1948611065,
+                2362544037,
+                251644853,
+                4026367689,
+                778258,
+                8589923282
+              ],
+              "X_Y_per_start": [
+                0.019897568503,
+                -0.024090790491
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2326423370,
+                1984666754,
+                251609524,
+                4026404137,
+                778635,
+                8589986764
+              ],
+              "Y": [
+                1948624333,
+                2362497813,
+                251623816,
+                4026420341,
+                776141,
+                8589926740
+              ],
+              "X_Y_per_start": [
+                0.019897568503,
+                -0.024090790491
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2130003212,
+                2165825423,
+                14677177,
+                4278051641,
+                1411823,
+                8589899908
+              ],
+              "Y": [
+                2054739735,
+                2241076551,
+                14670978,
+                4277997173,
+                1407842,
+                8589976905
+              ],
+              "X_Y_per_start": [
+                -0.002086846955,
+                -0.01084641057
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2179740848,
+                2114343592,
+                16391584,
+                4278002410,
+                1408063,
+                8589982687
+              ],
+              "Y": [
+                2123211414,
+                2170843249,
+                16391795,
+                4278144091,
+                1411112,
+                8589867523
+              ],
+              "X_Y_per_start": [
+                0.003802427477,
+                -0.002774126833
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2179829250,
+                2114303070,
+                16385551,
+                4277943189,
+                1410591,
+                8589997533
+              ],
+              "Y": [
+                2123170177,
+                2170856840,
+                16387327,
+                4278041838,
+                1409581,
+                8590003421
+              ],
+              "X_Y_per_start": [
+                0.003802427477,
+                -0.002774126833
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 80,
+          "size": 16,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999698684177,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.110552371779,
+                6.4507348e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.392699081699,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.392699081699,
+              "lower_lab_frequency": -0.392699081699,
+              "upper_lab_frequency": 0.392699081699,
+              "lower_lab_interval_99": [
+                -0.409030243863,
+                -0.376412337783
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.154212568767
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.392699081699,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.392699081699,
+              "lower_lab_frequency": -0.392699081699,
+              "upper_lab_frequency": 0.392699081699,
+              "lower_lab_interval_99": [
+                -0.409882359839,
+                -0.377340912468
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.154212568767
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00781014597,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00781014597
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000487987041,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000487987041,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3355408277,
+                1207946317,
+                4026499929,
+                0,
+                0,
+                8590014661
+              ],
+              "Y": [
+                2281651885,
+                2281728559,
+                4026575436,
+                0,
+                0,
+                8589913304
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3355425614,
+                1207984016,
+                4026454987,
+                0,
+                0,
+                8590004567
+              ],
+              "Y": [
+                2281729996,
+                2281685362,
+                4026641220,
+                0,
+                0,
+                8589812606
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3355460211,
+                1207945777,
+                4026548013,
+                0,
+                0,
+                8589915183
+              ],
+              "Y": [
+                2281768383,
+                2281753170,
+                4026383748,
+                0,
+                0,
+                8589963883
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2423659738,
+                1886863249,
+                251567535,
+                4026270349,
+                1619179,
+                8589889134
+              ],
+              "Y": [
+                2155234938,
+                2155231634,
+                251587499,
+                4026275157,
+                1620839,
+                8589919117
+              ],
+              "X_Y_per_start": [
+                0.031240583881,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2401844905,
+                1906036254,
+                254034468,
+                4026320189,
+                1619122,
+                8590014246
+              ],
+              "Y": [
+                2153934438,
+                2153931922,
+                254055362,
+                4026403380,
+                1618281,
+                8589925801
+              ],
+              "X_Y_per_start": [
+                0.028862536031,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2401945414,
+                1906033545,
+                254024155,
+                4026330594,
+                1618337,
+                8589917139
+              ],
+              "Y": [
+                2154033668,
+                2154040409,
+                254057604,
+                4026329406,
+                1618610,
+                8589789487
+              ],
+              "X_Y_per_start": [
+                0.028862536031,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2213757246,
+                2079670496,
+                15715736,
+                4277828366,
+                2929310,
+                8589968030
+              ],
+              "Y": [
+                2146656743,
+                2146765205,
+                15717971,
+                4277795036,
+                2934014,
+                8590000215
+              ],
+              "X_Y_per_start": [
+                0.00780779265,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2193816987,
+                2099019620,
+                16245167,
+                4277894351,
+                2932255,
+                8589960804
+              ],
+              "Y": [
+                2146366077,
+                2146491830,
+                16243826,
+                4277976357,
+                2934751,
+                8589856343
+              ],
+              "X_Y_per_start": [
+                0.005520943129,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2193809262,
+                2099053187,
+                16238155,
+                4277898938,
+                2930761,
+                8589938881
+              ],
+              "Y": [
+                2146435357,
+                2146448034,
+                16236675,
+                4277865710,
+                2933449,
+                8589949959
+              ],
+              "X_Y_per_start": [
+                0.005520943129,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 80,
+          "size": 16,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999698684177,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.867126863614,
+                0.894217054727
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.392699081699,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.581216066285,
+              "lower_lab_frequency": 0.739438992761,
+              "upper_lab_frequency": 1.901871125332,
+              "lower_lab_interval_99": [
+                0.728646381295,
+                0.751433967559
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.228398769311
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.392699081699,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.581216066285,
+              "lower_lab_frequency": 0.739438992761,
+              "upper_lab_frequency": 1.901871125332,
+              "lower_lab_interval_99": [
+                0.727956964987,
+                0.750716251213
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.228398769311
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00781014597,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00781014597
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177229819,
+                0.0,
+                0.000399372131,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000399372131,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                3355522570,
+                1207936837,
+                4026544093,
+                0,
+                0,
+                8589865684
+              ],
+              "Y": [
+                2281691778,
+                2281738016,
+                4026569816,
+                0,
+                0,
+                8589869574
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                3355505655,
+                1207888198,
+                4026520988,
+                0,
+                0,
+                8589954343
+              ],
+              "Y": [
+                2281690630,
+                2281700770,
+                4026567045,
+                0,
+                0,
+                8589910739
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                3355420514,
+                1207910680,
+                4026595419,
+                0,
+                0,
+                8589942571
+              ],
+              "Y": [
+                2281596939,
+                2281704409,
+                4026617066,
+                0,
+                0,
+                8589950770
+              ],
+              "X_Y_per_start": [
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2326141026,
+                1984407465,
+                251598156,
+                4026236151,
+                1616356,
+                8589870030
+              ],
+              "Y": [
+                1948212240,
+                2362153878,
+                251576887,
+                4026347540,
+                1617433,
+                8589961206
+              ],
+              "X_Y_per_start": [
+                0.019894456714,
+                -0.024087022922
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2311886448,
+                1996130408,
+                254043125,
+                4026375162,
+                1616821,
+                8589817220
+              ],
+              "Y": [
+                1962788038,
+                2345137302,
+                254053735,
+                4026234254,
+                1619465,
+                8590036390
+              ],
+              "X_Y_per_start": [
+                0.018380081369,
+                -0.022253507477
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2311932302,
+                1996074244,
+                254058880,
+                4026209728,
+                1615788,
+                8589978242
+              ],
+              "Y": [
+                1962850381,
+                2345229361,
+                254041357,
+                4026168479,
+                1616289,
+                8589963317
+              ],
+              "X_Y_per_start": [
+                0.018380081369,
+                -0.022253507477
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2134072650,
+                2159399376,
+                15718044,
+                4277781226,
+                2934505,
+                8589963383
+              ],
+              "Y": [
+                2080831388,
+                2212602649,
+                15711917,
+                4277927646,
+                2930689,
+                8589864895
+              ],
+              "X_Y_per_start": [
+                -0.001475162122,
+                -0.007667171758
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2144300467,
+                2148727406,
+                16143925,
+                4277855830,
+                2930514,
+                8589911042
+              ],
+              "Y": [
+                2094961481,
+                2198033153,
+                16150182,
+                4277905391,
+                2930010,
+                8589888967
+              ],
+              "X_Y_per_start": [
+                -0.000255834923,
+                -0.005995869931
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2144299810,
+                2148689078,
+                16146288,
+                4277908670,
+                2932519,
+                8589892819
+              ],
+              "Y": [
+                2094955961,
+                2197992862,
+                16143136,
+                4277850342,
+                2930088,
+                8589996795
+              ],
+              "X_Y_per_start": [
+                -0.000255834923,
+                -0.005995869931
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 320,
+          "size": 32,
+          "rest_turn": 0.0,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999397459145,
+          "initial_lab_frequencies": [
+            0.0,
+            0.0
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.0,
+              "lower_lab_frequency": 0.0,
+              "upper_lab_frequency": 0.0,
+              "lower_lab_interval_99": [
+                -0.127897845477,
+                6.4507348e-05
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.196349540849,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.196349540849,
+              "lower_lab_frequency": -0.196349540849,
+              "upper_lab_frequency": 0.196349540849,
+              "lower_lab_interval_99": [
+                -0.236865490576,
+                -0.151262760954
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.038553142192
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.196349540849,
+              "clock_offset": 0.0,
+              "envelope_phase": 0.196349540849,
+              "lower_lab_frequency": -0.196349540849,
+              "upper_lab_frequency": 0.196349540849,
+              "lower_lab_interval_99": [
+                -0.235847782076,
+                -0.149643196461
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.038553142192
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00780779265,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00780779265
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.000487693008,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000487693008,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2973790718,
+                1455385797,
+                4160801880,
+                0,
+                0,
+                8589890789
+              ],
+              "Y": [
+                2214580666,
+                2214566214,
+                4160753722,
+                0,
+                0,
+                8589968582
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2973808548,
+                1455333105,
+                4160719760,
+                0,
+                0,
+                8590007771
+              ],
+              "Y": [
+                2214480149,
+                2214612520,
+                4160889931,
+                0,
+                0,
+                8589886584
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2973817352,
+                1455316134,
+                4160748200,
+                0,
+                0,
+                8589987498
+              ],
+              "Y": [
+                2214514433,
+                2214582843,
+                4160814101,
+                0,
+                0,
+                8589957807
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2340140047,
+                1960652158,
+                259900899,
+                4026059427,
+                3232959,
+                8589883694
+              ],
+              "Y": [
+                2150392869,
+                2150421723,
+                259901489,
+                4025994431,
+                3233899,
+                8589924773
+              ],
+              "X_Y_per_start": [
+                0.022083772514,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2336295346,
+                1964179221,
+                260193807,
+                4025992790,
+                3231116,
+                8589976904
+              ],
+              "Y": [
+                2150228091,
+                2150222079,
+                260213131,
+                4026049469,
+                3234550,
+                8589921864
+              ],
+              "X_Y_per_start": [
+                0.021659439018,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2336202950,
+                1964190472,
+                260221285,
+                4026023501,
+                3236024,
+                8589994952
+              ],
+              "Y": [
+                2150248105,
+                2150234706,
+                260207282,
+                4026067329,
+                3234781,
+                8589876981
+              ],
+              "X_Y_per_start": [
+                0.021659439018,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2192567350,
+                2097738985,
+                16235964,
+                4277466618,
+                5858303,
+                8590001964
+              ],
+              "Y": [
+                2145235417,
+                2145113244,
+                16231738,
+                4277528542,
+                5860814,
+                8589899429
+              ],
+              "X_Y_per_start": [
+                0.005517616535,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2188861303,
+                2101363153,
+                16313670,
+                4277502051,
+                5865192,
+                8589963815
+              ],
+              "Y": [
+                2145099723,
+                2145141320,
+                16306291,
+                4277537905,
+                5860509,
+                8589923436
+              ],
+              "X_Y_per_start": [
+                0.005097612985,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2188820557,
+                2101330074,
+                16305333,
+                4277442014,
+                5853414,
+                8590117792
+              ],
+              "Y": [
+                2145134530,
+                2145045321,
+                16312861,
+                4277511331,
+                5862068,
+                8590003073
+              ],
+              "X_Y_per_start": [
+                0.005097612985,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 320,
+          "size": 32,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": false,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.125
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": -0.125
+            }
+          ],
+          "wire_completion": 0.999397459145,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [
+            {
+              "winding": 0,
+              "wave_number": 0.0,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.440218353016,
+              "lower_lab_frequency": 0.880436706031,
+              "upper_lab_frequency": 1.760873412062,
+              "lower_lab_interval_99": [
+                0.862619268234,
+                0.900772434089
+              ],
+              "lower_lab_squared_minus_rest_squared": 0.0
+            },
+            {
+              "winding": 1,
+              "wave_number": 0.196349540849,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.479391232722,
+              "lower_lab_frequency": 0.841263826325,
+              "upper_lab_frequency": 1.800046291768,
+              "lower_lab_interval_99": [
+                0.822884904622,
+                0.858698431089
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.067443967844
+            },
+            {
+              "winding": -1,
+              "wave_number": -0.196349540849,
+              "clock_offset": 1.320655059047,
+              "envelope_phase": 0.479391232722,
+              "lower_lab_frequency": 0.841263826325,
+              "upper_lab_frequency": 1.800046291768,
+              "lower_lab_interval_99": [
+                0.825699999636,
+                0.861721809483
+              ],
+              "lower_lab_squared_minus_rest_squared": -0.067443967844
+            }
+          ],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.00780779265,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.00780779265
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177123031,
+                0.0,
+                0.000399131493,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.000399131493,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2973832234,
+                1455329016,
+                4160776116,
+                0,
+                0,
+                8589931818
+              ],
+              "Y": [
+                2214654423,
+                2214667209,
+                4160788242,
+                0,
+                0,
+                8589759310
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2973768309,
+                1455377261,
+                4160790607,
+                0,
+                0,
+                8589933007
+              ],
+              "Y": [
+                2214603409,
+                2214610509,
+                4160688954,
+                0,
+                0,
+                8589966312
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2973880833,
+                1455338539,
+                4160658515,
+                0,
+                0,
+                8589991297
+              ],
+              "Y": [
+                2214607021,
+                2214538231,
+                4160754071,
+                0,
+                0,
+                8589969861
+              ],
+              "X_Y_per_start": [
+                0.088388347648,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2271196143,
+                2029597965,
+                259909322,
+                4025998906,
+                3236061,
+                8589930787
+              ],
+              "Y": [
+                2004129687,
+                2296646454,
+                259893793,
+                4026055711,
+                3233684,
+                8589909855
+              ],
+              "X_Y_per_start": [
+                0.014063266489,
+                -0.017026965206
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2268707393,
+                2031744148,
+                260215279,
+                4026027658,
+                3233805,
+                8589940901
+              ],
+              "Y": [
+                2006732576,
+                2293685996,
+                260221062,
+                4025972985,
+                3231937,
+                8590024628
+              ],
+              "X_Y_per_start": [
+                0.013793044766,
+                -0.016699796844
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2268714868,
+                2031769770,
+                260215426,
+                4025987875,
+                3233408,
+                8589947837
+              ],
+              "Y": [
+                2006828744,
+                2293706736,
+                260203468,
+                4026005915,
+                3231270,
+                8589893051
+              ],
+              "X_Y_per_start": [
+                0.013793044766,
+                -0.016699796844
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2136184259,
+                2154135645,
+                16231865,
+                4277560648,
+                5860269,
+                8589896498
+              ],
+              "Y": [
+                2098589720,
+                2191727080,
+                16228925,
+                4277600086,
+                5859608,
+                8589863765
+              ],
+              "X_Y_per_start": [
+                -0.001042468631,
+                -0.005418242462
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2138115651,
+                2152150811,
+                16295963,
+                4277469273,
+                5866365,
+                8589971121
+              ],
+              "Y": [
+                2101248684,
+                2189027510,
+                16298794,
+                4277455031,
+                5866967,
+                8589972198
+              ],
+              "X_Y_per_start": [
+                -0.000818526589,
+                -0.005111290608
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2137987470,
+                2152273481,
+                16297257,
+                4277548825,
+                5862558,
+                8589899593
+              ],
+              "Y": [
+                2101204952,
+                2189058318,
+                16297951,
+                4277532321,
+                5862015,
+                8589913627
+              ],
+              "X_Y_per_start": [
+                -0.000818526589,
+                -0.005111290608
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "hot",
+          "recorded_path": true,
+          "emitted_fraction": 0.5,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.125,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.25,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 0.880436706031
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.007811367593,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007811367593
+              ],
+              "moving_landed_clock_energy_given_admission": 1.320655059047
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.000177285266,
+                0.0,
+                0.000399497077,
+                0.0,
+                0.0,
+                0.0,
+                0.000399497077,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": 1.240714597092
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                2415955882,
+                2415907576,
+                3758145489,
+                0,
+                0,
+                8589860237
+              ],
+              "Y": [
+                2415882783,
+                2415956340,
+                3758141230,
+                0,
+                0,
+                8589888831
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                2415905052,
+                2415936331,
+                3758032258,
+                0,
+                0,
+                8589995543
+              ],
+              "Y": [
+                2415980274,
+                2415952454,
+                3758056568,
+                0,
+                0,
+                8589879888
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                2415958691,
+                2415966116,
+                3758131523,
+                0,
+                0,
+                8589812854
+              ],
+              "Y": [
+                2415873667,
+                2415995283,
+                3758143934,
+                0,
+                0,
+                8589856300
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                2163924533,
+                2163936083,
+                234849011,
+                4026424912,
+                778260,
+                8589956385
+              ],
+              "Y": [
+                2163926042,
+                2163912362,
+                234865259,
+                4026382625,
+                778443,
+                8590004453
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                2155644893,
+                2155453281,
+                251611494,
+                4026402744,
+                778943,
+                8589977829
+              ],
+              "Y": [
+                2155590675,
+                2155536954,
+                251651595,
+                4026388855,
+                777572,
+                8589923533
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                2155535878,
+                2155630475,
+                251619463,
+                4026326485,
+                780143,
+                8589976740
+              ],
+              "Y": [
+                2155546422,
+                2155598379,
+                251630082,
+                4026384696,
+                778172,
+                8589931433
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                2147952099,
+                2147935316,
+                14676870,
+                4277979585,
+                1409943,
+                8589915371
+              ],
+              "Y": [
+                2147912173,
+                2147820779,
+                14672124,
+                4277996516,
+                1408877,
+                8590058715
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                2147094865,
+                2147046928,
+                16389716,
+                4277965467,
+                1412154,
+                8589960054
+              ],
+              "Y": [
+                2147027063,
+                2147063913,
+                16392945,
+                4278051566,
+                1411657,
+                8589922040
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                2147117197,
+                2147139388,
+                16387105,
+                4278079157,
+                1409302,
+                8589737035
+              ],
+              "Y": [
+                2147052806,
+                2147073109,
+                16394083,
+                4278050269,
+                1410053,
+                8589888864
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "cold",
+          "recorded_path": false,
+          "emitted_fraction": 0.0,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 20,
+          "size": 8,
+          "rest_turn": 1.414213562373,
+          "preparation": "separate_delivery",
+          "recorded_path": false,
+          "emitted_fraction": 0.0,
+          "source_and_split": [
+            {
+              "emitter_sign": 1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": 1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": 1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            },
+            {
+              "emitter_sign": -1,
+              "splitter_sign": -1,
+              "weight_per_start": 0.0,
+              "path_X_per_start": 0.0
+            }
+          ],
+          "wire_completion": 0.999855051941,
+          "initial_lab_frequencies": [
+            0.880436706031,
+            1.760873412062
+          ],
+          "spectrum": [],
+          "positions": [
+            {
+              "stop": 0,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 1,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            },
+            {
+              "stop": 2,
+              "unconditional_moving_weight_at_owner": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "moving_landed_clock_energy_given_admission": null
+            }
+          ],
+          "quadrature_banks": [
+            {
+              "stop": 0,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 0,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 1,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 0,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": 1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "stop": 2,
+              "winding": -1,
+              "X": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "Y": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17179869184
+              ],
+              "X_Y_per_start": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

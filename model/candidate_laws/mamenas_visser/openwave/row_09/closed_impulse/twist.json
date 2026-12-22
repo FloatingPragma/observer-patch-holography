@@ -1,0 +1,2914 @@
+{
+  "schema": "oph.mv.same-emission-half-flux.v1",
+  "trials_per_original_bank": 4398046511104,
+  "mean_family": 512,
+  "enrolled_sites": 32,
+  "bare_difference": 0.003970630639,
+  "planted_extra_phase": 0.001613165765,
+  "alternative_difference": 0.005583796405,
+  "labs": [
+    {
+      "seed": 912733,
+      "studies": {
+        "native/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099509965314,
+                1065151820251,
+                0,
+                12885148448,
+                12941508,
+                3219318819,
+                11854563264,
+                6387855694,
+                1099512120184,
+                1065153050892,
+                0,
+                12884846384,
+                12938184,
+                3219257667,
+                11854808782,
+                6387875713
+              ],
+              "estimated_component": 0.636807468226,
+              "interval": [
+                0.636754029531,
+                0.636860906922
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510981194,
+                1065151265374,
+                0,
+                12884810389,
+                12939863,
+                3219218346,
+                12430820520,
+                5811788440,
+                1099511190006,
+                1065153931247,
+                0,
+                12884794614,
+                12940006,
+                3219290466,
+                12430731401,
+                5811809238
+              ],
+              "estimated_component": 0.771016511527,
+              "interval": [
+                0.770963072866,
+                0.771069950189
+              ]
+            },
+            "phase_interval": [
+              0.880366547025,
+              0.880517013009
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510886557,
+                1065153551532,
+                138472860,
+                12833003094,
+                12884553,
+                3206399417,
+                11793902952,
+                6375142616,
+                1099511674863,
+                1065151044230,
+                138491949,
+                12832769365,
+                12885166,
+                3206311096,
+                11793861663,
+                6375229191
+              ],
+              "estimated_component": 0.633754561587,
+              "interval": [
+                0.633701014936,
+                0.633808108238
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511480997,
+                1065151455319,
+                138484617,
+                12832869891,
+                12882769,
+                3206398949,
+                12391325356,
+                5777590999,
+                1099512959399,
+                1065151206069,
+                138496484,
+                12833114337,
+                12885446,
+                3206351462,
+                12391551494,
+                5777457516
+              ],
+              "estimated_component": 0.773548157456,
+              "interval": [
+                0.77349461065,
+                0.773601704263
+              ]
+            },
+            "phase_interval": [
+              0.884332424616,
+              0.884483134254
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003815411607,
+              0.004116587228
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511282726,
+                1065152375489,
+                138471205,
+                12833062975,
+                12881727,
+                3206366778,
+                11793877583,
+                6375284001,
+                1099511670623,
+                1065151648028,
+                138462386,
+                12832918045,
+                12887006,
+                3206248959,
+                11793966368,
+                6375107205
+              ],
+              "estimated_component": 0.633756344622,
+              "interval": [
+                0.633702798044,
+                0.633809891201
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511642611,
+                1065152193260,
+                138475524,
+                12832911902,
+                12890550,
+                3206454713,
+                12391432870,
+                5777676404,
+                1099511663301,
+                1065151534646,
+                138477749,
+                12832904934,
+                12890357,
+                3206281394,
+                12391433198,
+                5777647691
+              ],
+              "estimated_component": 0.773525774579,
+              "interval": [
+                0.773472227967,
+                0.77357932119
+              ]
+            },
+            "phase_interval": [
+              0.88431685903,
+              0.884467570979
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003799846021,
+              0.004101023954
+            ]
+          }
+        },
+        "native/wrap": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510612389,
+                1065154216393,
+                0,
+                12884997845,
+                12937250,
+                3219284326,
+                11855038176,
+                6387917240,
+                1099509977634,
+                1065151717224,
+                0,
+                12884798437,
+                12939469,
+                3219316565,
+                11854739584,
+                6388018572
+              ],
+              "estimated_component": 0.63680854408,
+              "interval": [
+                0.636755105831,
+                0.636861982329
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510770547,
+                1065153157283,
+                0,
+                12884898127,
+                12942080,
+                3219245008,
+                12430833870,
+                5811893265,
+                1099510244356,
+                1065152787533,
+                0,
+                12884886828,
+                12941108,
+                3219201131,
+                12430913514,
+                5811796454
+              ],
+              "estimated_component": 0.771016459491,
+              "interval": [
+                0.770963021039,
+                0.771069897942
+              ]
+            },
+            "phase_interval": [
+              0.8803656849,
+              0.880516149842
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511571901,
+                1065152102548,
+                138494996,
+                12832965054,
+                12888053,
+                3206347943,
+                11793944000,
+                6375214584,
+                1099512447467,
+                1065150931457,
+                138483854,
+                12832926808,
+                12877420,
+                3206327431,
+                11793750045,
+                6375237543
+              ],
+              "estimated_component": 0.633745567722,
+              "interval": [
+                0.633692021078,
+                0.633799114366
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512475710,
+                1065152442278,
+                138461113,
+                12832958578,
+                12890486,
+                3206349094,
+                12391389861,
+                5777608769,
+                1099511080640,
+                1065151157662,
+                138468404,
+                12832984641,
+                12880192,
+                3206294443,
+                12391436296,
+                5777632937
+              ],
+              "estimated_component": 0.773530862025,
+              "interval": [
+                0.773477315323,
+                0.773584408726
+              ]
+            },
+            "phase_interval": [
+              0.884328419359,
+              0.884479131788
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003812269517,
+              0.004113446888
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099513324853,
+                1065151149119,
+                138458481,
+                12833097189,
+                12888168,
+                3206324458,
+                11793793268,
+                6375319091,
+                1099512197411,
+                1065150426188,
+                138479882,
+                12832881097,
+                12890455,
+                3206259266,
+                11793927739,
+                6375094439
+              ],
+              "estimated_component": 0.633749604432,
+              "interval": [
+                0.63369605778,
+                0.633803151085
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512802273,
+                1065151513960,
+                138466764,
+                12832612982,
+                12887006,
+                3206177196,
+                12391666530,
+                5777672678,
+                1099510035752,
+                1065152873189,
+                138470855,
+                12833025187,
+                12891764,
+                3206362080,
+                12391409937,
+                5777642951
+              ],
+              "estimated_component": 0.773534274893,
+              "interval": [
+                0.77348072843,
+                0.773587821356
+              ]
+            },
+            "phase_interval": [
+              0.884327460248,
+              0.884478171618
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003811310406,
+              0.004112486718
+            ]
+          }
+        },
+        "planted/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510188870,
+                1065153145404,
+                0,
+                12884783552,
+                12945693,
+                3219400830,
+                11854793604,
+                6387827415,
+                1099511567381,
+                1065152048658,
+                0,
+                12885044571,
+                12938158,
+                3219236627,
+                11854725351,
+                6387864990
+              ],
+              "estimated_component": 0.636816412806,
+              "interval": [
+                0.63676297419,
+                0.636869851423
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511163689,
+                1065152250877,
+                0,
+                12884789842,
+                12934111,
+                3219257963,
+                12430817344,
+                5811814591,
+                1099512174149,
+                1065151866851,
+                0,
+                12884909736,
+                12935776,
+                3219228803,
+                12430645540,
+                5811721832
+              ],
+              "estimated_component": 0.771018069452,
+              "interval": [
+                0.77096463068,
+                0.771071508223
+              ]
+            },
+            "phase_interval": [
+              0.880360643155,
+              0.880511108204
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511726622,
+                1065150111371,
+                138470593,
+                12832957911,
+                12887954,
+                3206376244,
+                11788440069,
+                6380627729,
+                1099512602989,
+                1065152860833,
+                138476977,
+                12832808432,
+                12895663,
+                3206385635,
+                11788405046,
+                6380477036
+              ],
+              "estimated_component": 0.632491605048,
+              "interval": [
+                0.632438058259,
+                0.632545151836
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511364008,
+                1065152382835,
+                138476250,
+                12832906461,
+                12892741,
+                3206221894,
+                12395842837,
+                5773221265,
+                1099511362900,
+                1065152165235,
+                138467750,
+                12832841055,
+                12890700,
+                3206320223,
+                12395859877,
+                5773295073
+              ],
+              "estimated_component": 0.774556975638,
+              "interval": [
+                0.774503429048,
+                0.774610522229
+              ]
+            },
+            "phase_interval": [
+              0.885948732321,
+              0.886099420325
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.005437624117,
+              0.005738777171
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512053456,
+                1065151695117,
+                138476641,
+                12832920510,
+                12890877,
+                3206278579,
+                11788483975,
+                6380556580,
+                1099512007417,
+                1065151395322,
+                138486702,
+                12832752015,
+                12883346,
+                3206357454,
+                11788634276,
+                6380638837
+              ],
+              "estimated_component": 0.632495944425,
+              "interval": [
+                0.632442397904,
+                0.632549490945
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511480986,
+                1065150922984,
+                138469519,
+                12833062012,
+                12881179,
+                3206320090,
+                12395860031,
+                5773279065,
+                1099511134805,
+                1065153621017,
+                138483938,
+                12832870402,
+                12891533,
+                3206275030,
+                12395685115,
+                5773273398
+              ],
+              "estimated_component": 0.774548237341,
+              "interval": [
+                0.774494690661,
+                0.774601784021
+              ]
+            },
+            "phase_interval": [
+              0.88593984393,
+              0.886090532374
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.005428735726,
+              0.005729889219
+            ]
+          }
+        },
+        "disconnected/wrap": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511973241,
+                1065150939534,
+                0,
+                12884893145,
+                12943007,
+                3219241317,
+                11854831647,
+                6387903214,
+                1099510504513,
+                1065153450545,
+                0,
+                12884795826,
+                12940981,
+                3219305130,
+                11854974745,
+                6387814259
+              ],
+              "estimated_component": 0.636826239328,
+              "interval": [
+                0.636772800941,
+                0.636879677716
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511178356,
+                1065151664755,
+                0,
+                12884787733,
+                12943405,
+                3219270427,
+                12430807683,
+                5811701093,
+                1099512390790,
+                1065152033389,
+                0,
+                12884990051,
+                12934423,
+                3219209995,
+                12430781625,
+                5811817379
+              ],
+              "estimated_component": 0.771024185981,
+              "interval": [
+                0.770970747288,
+                0.771077624673
+              ]
+            },
+            "phase_interval": [
+              0.880356962916,
+              0.880507425913
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511747124,
+                1065152224252,
+                0,
+                12885016820,
+                12937846,
+                3219324961,
+                11854827010,
+                6387831748,
+                1099510903001,
+                1065151950883,
+                0,
+                12884953922,
+                12937744,
+                3219225122,
+                11854724662,
+                6387906009
+              ],
+              "estimated_component": 0.636814314289,
+              "interval": [
+                0.63676087573,
+                0.636867752849
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510650386,
+                1065151868434,
+                0,
+                12884963045,
+                12945193,
+                3219284366,
+                12430595896,
+                5811845830,
+                1099511312058,
+                1065153299481,
+                0,
+                12884728019,
+                12945611,
+                3219365984,
+                12430875118,
+                5811831683
+              ],
+              "estimated_component": 0.771007172105,
+              "interval": [
+                0.770953733442,
+                0.771060610767
+              ]
+            },
+            "phase_interval": [
+              0.880355320852,
+              0.880505787215
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0,
+            "difference_from_zero_flux": [
+              -0.00015210506,
+              0.000148824299
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510965320,
+                1065152849891,
+                0,
+                12884801879,
+                12941152,
+                3219345420,
+                11854675605,
+                6387776922,
+                1099509834559,
+                1065153302419,
+                0,
+                12884871094,
+                12934852,
+                3219228486,
+                11854964603,
+                6388018902
+              ],
+              "estimated_component": 0.636813530079,
+              "interval": [
+                0.636760091627,
+                0.636866968531
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099513530993,
+                1065150206644,
+                0,
+                12884740070,
+                12943662,
+                3219357848,
+                12430741648,
+                5811889534,
+                1099511546940,
+                1065151782261,
+                0,
+                12884916075,
+                12936267,
+                3219231101,
+                12430899298,
+                5811788763
+              ],
+              "estimated_component": 0.771013416157,
+              "interval": [
+                0.770959977619,
+                0.771066854695
+              ]
+            },
+            "phase_interval": [
+              0.880359902357,
+              0.88051036768
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0,
+            "difference_from_zero_flux": [
+              -0.000147523556,
+              0.000153404764
+            ]
+          }
+        },
+        "dephased/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510991521,
+                1065152641275,
+                0,
+                12885048992,
+                12936431,
+                3219200311,
+                9121388795,
+                9121201877,
+                1099511079002,
+                1065152452316,
+                0,
+                12884762058,
+                12941723,
+                3219203946,
+                9121473233,
+                9121189624
+              ],
+              "estimated_component": 2.7404767e-05,
+              "interval": [
+                -2.6033819e-05,
+                8.0843353e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099513273981,
+                1065150630269,
+                0,
+                12884985906,
+                12942790,
+                3219289289,
+                9121171325,
+                9121419928,
+                1099510866718,
+                1065152261205,
+                0,
+                12884947487,
+                12947385,
+                3219311926,
+                9121212125,
+                9121250770
+              ],
+              "estimated_component": -1.6730193e-05,
+              "interval": [
+                -7.0168925e-05,
+                3.6708539e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099513771775,
+                1065150506412,
+                138475608,
+                12832838885,
+                12887941,
+                3206260910,
+                9084399562,
+                9084623342,
+                1099511718695,
+                1065151273787,
+                138473619,
+                12832902355,
+                12884172,
+                3206357403,
+                9084494970,
+                9084641668
+              ],
+              "estimated_component": -2.1664987e-05,
+              "interval": [
+                -7.5211621e-05,
+                3.1881647e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511982539,
+                1065151834832,
+                138458711,
+                12832825412,
+                12889509,
+                3206317993,
+                9084589917,
+                9084591012,
+                1099511209461,
+                1065152243977,
+                138487013,
+                12832835387,
+                12889689,
+                3206286216,
+                9084481465,
+                9084587971
+              ],
+              "estimated_component": -6.292326e-06,
+              "interval": [
+                -5.9838893e-05,
+                4.7254241e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510997679,
+                1065152132544,
+                138469277,
+                12833084119,
+                12887625,
+                3206353993,
+                9084535990,
+                9084599725,
+                1099512053621,
+                1065151727747,
+                138470902,
+                12832971949,
+                12888355,
+                3206262574,
+                9084518055,
+                9084556949
+              ],
+              "estimated_component": -6.001579e-06,
+              "interval": [
+                -5.9548175e-05,
+                4.7545018e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510038137,
+                1065154313247,
+                138495467,
+                12833024901,
+                12889498,
+                3206333559,
+                9084529980,
+                9084473410,
+                1099510568000,
+                1065152078368,
+                138490952,
+                12833043219,
+                12883651,
+                3206312074,
+                9084560326,
+                9084476315
+              ],
+              "estimated_component": 8.220989e-06,
+              "interval": [
+                -4.5325733e-05,
+                6.1767711e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503
+          }
+        }
+      }
+    },
+    {
+      "seed": 912737,
+      "studies": {
+        "native/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512251803,
+                1065151719819,
+                0,
+                12884960850,
+                12941140,
+                3219349309,
+                11854582527,
+                6387946696,
+                1099510680277,
+                1065152269289,
+                0,
+                12884918769,
+                12942231,
+                3219306861,
+                11854708041,
+                6387933492
+              ],
+              "estimated_component": 0.63679288259,
+              "interval": [
+                0.636739443944,
+                0.636846321236
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510354087,
+                1065151686070,
+                0,
+                12884961231,
+                12938902,
+                3219306830,
+                12430662451,
+                5811617797,
+                1099513141379,
+                1065151998447,
+                0,
+                12884943569,
+                12942122,
+                3219297842,
+                12430837897,
+                5811822480
+              ],
+              "estimated_component": 0.771027091424,
+              "interval": [
+                0.770973652609,
+                0.771080530239
+              ]
+            },
+            "phase_interval": [
+              0.88038453033,
+              0.880534996344
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511930213,
+                1065153528639,
+                138480833,
+                12832883763,
+                12884527,
+                3206303596,
+                11793849440,
+                6375197707,
+                1099511433973,
+                1065150454721,
+                138491434,
+                12832770146,
+                12886104,
+                3206333386,
+                11793848352,
+                6375234270
+              ],
+              "estimated_component": 0.633747251256,
+              "interval": [
+                0.6336937046,
+                0.633800797912
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510507774,
+                1065153015903,
+                138470525,
+                12833004357,
+                12887540,
+                3206333604,
+                12391574433,
+                5777565593,
+                1099511303544,
+                1065152093368,
+                138461754,
+                12832989876,
+                12889496,
+                3206294287,
+                12391382401,
+                5777736649
+              ],
+              "estimated_component": 0.773530893409,
+              "interval": [
+                0.773477346849,
+                0.77358443997
+              ]
+            },
+            "phase_interval": [
+              0.884327137117,
+              0.88447784924
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003792140772,
+              0.004093318911
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512343017,
+                1065151752188,
+                138481754,
+                12832882947,
+                12881765,
+                3206276935,
+                11794003763,
+                6375192412,
+                1099511879834,
+                1065151103397,
+                138494036,
+                12833020031,
+                12893181,
+                3206355431,
+                11793783803,
+                6375166610
+              ],
+              "estimated_component": 0.633756474074,
+              "interval": [
+                0.633702927431,
+                0.633810020718
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510848607,
+                1065152530030,
+                138479023,
+                12833025815,
+                12888206,
+                3206231591,
+                12391404011,
+                5777504856,
+                1099512988825,
+                1065150787788,
+                138496586,
+                12833155440,
+                12892860,
+                3206306715,
+                12391358070,
+                5777612681
+              ],
+              "estimated_component": 0.773538383403,
+              "interval": [
+                0.773484836563,
+                0.773591930243
+              ]
+            },
+            "phase_interval": [
+              0.88432475043,
+              0.88447546117
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003789754085,
+              0.00409093084
+            ]
+          }
+        },
+        "native/wrap": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512060781,
+                1065150788712,
+                0,
+                12884895400,
+                12940598,
+                3219344046,
+                11854862645,
+                6387971694,
+                1099511224143,
+                1065152863574,
+                0,
+                12884798943,
+                12938122,
+                3219255462,
+                11854701992,
+                6387864992
+              ],
+              "estimated_component": 0.636807354541,
+              "interval": [
+                0.636753916064,
+                0.636860793019
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511680284,
+                1065151595834,
+                0,
+                12884840383,
+                12936719,
+                3219222362,
+                12430833486,
+                5811727980,
+                1099511500873,
+                1065152418687,
+                0,
+                12884837390,
+                12940694,
+                3219363931,
+                12430846208,
+                5811766273
+              ],
+              "estimated_component": 0.771029462625,
+              "interval": [
+                0.770976023981,
+                0.771082901269
+              ]
+            },
+            "phase_interval": [
+              0.880374883018,
+              0.880525347031
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510930056,
+                1065152358222,
+                138489997,
+                12833001533,
+                12884983,
+                3206408990,
+                11794096986,
+                6375290063,
+                1099512837465,
+                1065150371340,
+                138487962,
+                12833024468,
+                12890748,
+                3206316328,
+                11793862421,
+                6375259542
+              ],
+              "estimated_component": 0.633749057278,
+              "interval": [
+                0.633695510902,
+                0.633802603655
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510344167,
+                1065150069590,
+                138487140,
+                12833073990,
+                12889147,
+                3206316174,
+                12391680421,
+                5777347714,
+                1099512878022,
+                1065153565274,
+                138477574,
+                12833259960,
+                12886074,
+                3206267936,
+                12391362315,
+                5777605606
+              ],
+              "estimated_component": 0.773561920302,
+              "interval": [
+                0.773508373547,
+                0.773615467056
+              ]
+            },
+            "phase_interval": [
+              0.884345405239,
+              0.884496113112
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003820058207,
+              0.004121230094
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512683494,
+                1065151071611,
+                138475426,
+                12832986598,
+                12891757,
+                3206389108,
+                11793571818,
+                6375139300,
+                1099511492669,
+                1065152007172,
+                138486821,
+                12833108338,
+                12882006,
+                3206367362,
+                11793833037,
+                6375124587
+              ],
+              "estimated_component": 0.633747990839,
+              "interval": [
+                0.633694443843,
+                0.633801537834
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512366250,
+                1065150785553,
+                138474513,
+                12833084857,
+                12888799,
+                3206357638,
+                12391491138,
+                5777637149,
+                1099511851365,
+                1065151718541,
+                138479153,
+                12833025933,
+                12890382,
+                3206369322,
+                12391471237,
+                5777619274
+              ],
+              "estimated_component": 0.773534754256,
+              "interval": [
+                0.773481207665,
+                0.773588300846
+              ]
+            },
+            "phase_interval": [
+              0.884329011841,
+              0.884479723978
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.003803664809,
+              0.004104840961
+            ]
+          }
+        },
+        "planted/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512239757,
+                1065153743370,
+                0,
+                12884837975,
+                12942170,
+                3219317494,
+                11854750937,
+                6387966258,
+                1099509267264,
+                1065151643235,
+                0,
+                12884904194,
+                12940634,
+                3219289903,
+                11855011300,
+                6387656613
+              ],
+              "estimated_component": 0.636831599392,
+              "interval": [
+                0.636778160902,
+                0.636885037881
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512461888,
+                1065151470500,
+                0,
+                12885022345,
+                12937904,
+                3219290782,
+                12430667526,
+                5811760816,
+                1099512477180,
+                1065150683657,
+                0,
+                12884872918,
+                12936008,
+                3219244497,
+                12430793750,
+                5811891333
+              ],
+              "estimated_component": 0.771008823988,
+              "interval": [
+                0.7709553853,
+                0.771062262676
+              ]
+            },
+            "phase_interval": [
+              0.880343046692,
+              0.880493511308
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511568958,
+                1065152046630,
+                138472204,
+                12832905193,
+                12890504,
+                3206267705,
+                11788617106,
+                6380481809,
+                1099512003482,
+                1065151506896,
+                138492184,
+                12833037264,
+                12889632,
+                3206312536,
+                11788481921,
+                6380537080
+              ],
+              "estimated_component": 0.632508550563,
+              "interval": [
+                0.632455003899,
+                0.632562097228
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510631384,
+                1065150850026,
+                138474566,
+                12832961579,
+                12888108,
+                3206357058,
+                12395838261,
+                5773240284,
+                1099513294941,
+                1065152449252,
+                138509458,
+                12832830120,
+                12888638,
+                3206302835,
+                12395747647,
+                5773246947
+              ],
+              "estimated_component": 0.774554957302,
+              "interval": [
+                0.774501410605,
+                0.774608504
+              ]
+            },
+            "phase_interval": [
+              0.885934330985,
+              0.886085017773
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.005440819677,
+              0.005741971081
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511232105,
+                1065152613463,
+                138487709,
+                12833008680,
+                12884539,
+                3206334396,
+                11788620764,
+                6380518200,
+                1099512050682,
+                1065151618769,
+                138491251,
+                12832842677,
+                12892413,
+                3206251348,
+                11788315748,
+                6380348360
+              ],
+              "estimated_component": 0.632513435181,
+              "interval": [
+                0.632459888284,
+                0.632566982078
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511663434,
+                1065152954516,
+                138480678,
+                12833005790,
+                12887431,
+                3206284779,
+                12395717432,
+                5773303622,
+                1099511199748,
+                1065150997022,
+                138491767,
+                12833016100,
+                12888416,
+                3206289207,
+                12396017885,
+                5773313277
+              ],
+              "estimated_component": 0.774550163171,
+              "interval": [
+                0.774496616678,
+                0.774603709663
+              ]
+            },
+            "phase_interval": [
+              0.885927515115,
+              0.8860782022
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503,
+            "difference_from_zero_flux": [
+              0.005434003807,
+              0.005735155508
+            ]
+          }
+        },
+        "disconnected/wrap": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511682110,
+                1065151230709,
+                0,
+                12884810800,
+                12932854,
+                3219361075,
+                11854724309,
+                6387990468,
+                1099513560300,
+                1065150582715,
+                0,
+                12884715559,
+                12943279,
+                3219170659,
+                11854752153,
+                6388054114
+              ],
+              "estimated_component": 0.636788021116,
+              "interval": [
+                0.636734582726,
+                0.636841459506
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099509195712,
+                1065154125089,
+                0,
+                12884820814,
+                12937237,
+                3219353936,
+                12430859949,
+                5811868778,
+                1099511945830,
+                1065151559628,
+                0,
+                12885000358,
+                12942106,
+                3219289114,
+                12430700174,
+                5811912379
+              ],
+              "estimated_component": 0.771002252298,
+              "interval": [
+                0.770948813777,
+                0.77105569082
+              ]
+            },
+            "phase_interval": [
+              0.88037245949,
+              0.880522928256
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511701956,
+                1065151661414,
+                0,
+                12884853828,
+                12939002,
+                3219336479,
+                11854593435,
+                6387843707,
+                1099512119992,
+                1065151896150,
+                0,
+                12884897008,
+                12932757,
+                3219239391,
+                11854770081,
+                6387725904
+              ],
+              "estimated_component": 0.636819367799,
+              "interval": [
+                0.636765928979,
+                0.636872806619
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512236418,
+                1065150954802,
+                0,
+                12885059071,
+                12939196,
+                3219232634,
+                12430698489,
+                5811799700,
+                1099512154159,
+                1065151454067,
+                0,
+                12884860144,
+                12939412,
+                3219263301,
+                12431055491,
+                5811864220
+              ],
+              "estimated_component": 0.771018752056,
+              "interval": [
+                0.770965313591,
+                0.771072190521
+              ]
+            },
+            "phase_interval": [
+              0.880358799713,
+              0.88050926435
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0,
+            "difference_from_zero_flux": [
+              -0.000164128542,
+              0.000136804861
+            ]
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511439169,
+                1065152346544,
+                0,
+                12885158381,
+                12936798,
+                3219254498,
+                11854650633,
+                6387844828,
+                1099511119867,
+                1065151846026,
+                0,
+                12884881404,
+                12929560,
+                3219243451,
+                11854884635,
+                6387975310
+              ],
+              "estimated_component": 0.636807409239,
+              "interval": [
+                0.636753970728,
+                0.63686084775
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512145759,
+                1065151910740,
+                0,
+                12884882453,
+                12936967,
+                3219267802,
+                12430790240,
+                5811687364,
+                1099511903863,
+                1065151339539,
+                0,
+                12884824108,
+                12942136,
+                3219285673,
+                12430841132,
+                5811753328
+              ],
+              "estimated_component": 0.771031920827,
+              "interval": [
+                0.770978482108,
+                0.771085359545
+              ]
+            },
+            "phase_interval": [
+              0.88037640631,
+              0.880526870158
+            ],
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0,
+            "difference_from_zero_flux": [
+              -0.000146521946,
+              0.000154410668
+            ]
+          }
+        },
+        "dephased/uniform": {
+          "0": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511062475,
+                1065153310983,
+                0,
+                12884701167,
+                12941138,
+                3219279102,
+                9121361762,
+                9121233530,
+                1099511566840,
+                1065151158040,
+                0,
+                12884854394,
+                12938089,
+                3219371114,
+                9121246150,
+                9121486320
+              ],
+              "estimated_component": -6.519559e-06,
+              "interval": [
+                -5.995809e-05,
+                4.6918972e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512650274,
+                1065152690761,
+                0,
+                12884809188,
+                12939077,
+                3219325246,
+                9121315304,
+                9121389073,
+                1099510254057,
+                1065151278121,
+                0,
+                12884816081,
+                12935907,
+                3219354124,
+                9121354050,
+                9121399841
+              ],
+              "estimated_component": -6.963459e-06,
+              "interval": [
+                -6.0401895e-05,
+                4.6474977e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 1.0
+          },
+          "1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099511630698,
+                1065151075893,
+                138485938,
+                12832995725,
+                12888154,
+                3206268810,
+                9084470645,
+                9084468826,
+                1099511945672,
+                1065152277445,
+                138469323,
+                12833039760,
+                12887536,
+                3206303363,
+                9084594369,
+                9084708947
+              ],
+              "estimated_component": -6.593959e-06,
+              "interval": [
+                -6.0140532e-05,
+                4.6952614e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099510470008,
+                1065151604522,
+                138469588,
+                12832987725,
+                12886697,
+                3206310211,
+                9084570598,
+                9084512592,
+                1099514290136,
+                1065150709745,
+                138502946,
+                12832820451,
+                12894105,
+                3206211571,
+                9084480767,
+                9084789442
+              ],
+              "estimated_component": -1.4658662e-05,
+              "interval": [
+                -6.8205153e-05,
+                3.888783e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503
+          },
+          "-1": {
+            "X": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512041210,
+                1065151079815,
+                138484158,
+                12833067667,
+                12886383,
+                3206280057,
+                9084429965,
+                9084702287,
+                1099512460981,
+                1065151420151,
+                138479779,
+                12832821924,
+                12886407,
+                3206272868,
+                9084563382,
+                9084634070
+              ],
+              "estimated_component": -2.0058606e-05,
+              "interval": [
+                -7.3605115e-05,
+                3.3487902e-05
+              ]
+            },
+            "Y": {
+              "labels": [
+                "ABplus/no_release",
+                "ABplus/address_filter_refused",
+                "ABplus/lower_band",
+                "ABplus/first_divider",
+                "ABplus/wire_timeout",
+                "ABplus/second_divider",
+                "ABplus/plus",
+                "ABplus/minus",
+                "ABminus/no_release",
+                "ABminus/address_filter_refused",
+                "ABminus/lower_band",
+                "ABminus/first_divider",
+                "ABminus/wire_timeout",
+                "ABminus/second_divider",
+                "ABminus/plus",
+                "ABminus/minus"
+              ],
+              "draws": [
+                1099512409391,
+                1065152277468,
+                138467508,
+                12833015910,
+                12890950,
+                3206360027,
+                9084486405,
+                9084484283,
+                1099510741540,
+                1065151401195,
+                138481931,
+                12832997825,
+                12890125,
+                3206415587,
+                9084531745,
+                9084659214
+              ],
+              "estimated_component": -7.3301e-06,
+              "interval": [
+                -6.0876733e-05,
+                4.6216532e-05
+              ]
+            },
+            "phase_interval": null,
+            "gauge_operator_max_error": 0.0,
+            "upper_band_weight": 0.995969741503
+          }
+        }
+      }
+    }
+  ],
+  "sources": {
+    "TWIST_DESIGN.md": "5fbfed4baecb8e1df6cadae90902784bfa645a287632c70c789b0ac2c33fd2d2",
+    "twist.py": "656f2a186d706b2b7160bfc55d17a2337700b7e223f90e3117befb895c4bf538",
+    "instrument.py": "3a1796d99d60124057b463a184fc3e19cc0ca29b05d35f83444ff540529f6c38",
+    "__main__.py": "75ef37afc99a59fedc8f41c103b8e04d3fa2ced33e453828f17c3d9eda5f3796",
+    "results.json": "e6a366b47ae5b67ec5a8c48d7bfe887d4c314e7b5055c17a670e8b9a5aa27cf0"
+  }
+}

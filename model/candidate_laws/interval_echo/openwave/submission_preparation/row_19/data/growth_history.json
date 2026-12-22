@@ -1,0 +1,1319 @@
+{
+  "scope": "Retrospective positive-history compatibility and conditional mean-vector certificates; no native astronomical formation law or alternate-sky likelihood is demonstrated.",
+  "sha256": {
+    "code/cosmology/collective_lensing/growth_history/study.py": "7d16a9bcbf3fc744a31c6293253593037609b12e41fd560a5b73a0fae05aac19",
+    "code/cosmology/collective_lensing/growth_history/projection.py": "68903b54126d7593449452276382f140718b38204ec96f3b55263c4d90d9f460",
+    "code/cosmology/collective_lensing/growth_history/certify.py": "d4fd93679fdb8b2ebc76a9090ae4e5a83802e6f9b9fed0640cc1490e30845cd9",
+    "code/cosmology/collective_lensing/growth_history/PROTOCOL.md": "e0b38ad1bb7086ab462338abc19148f8491224eb557c1f447a3a2cb2352474b7",
+    "code/cosmology/collective_lensing/growth_history/PROOF.md": "590b3605c8d0ab93c735eb13c84b09879d5a42ed32803be9896fddfc2920a326",
+    "code/cosmology/collective_lensing/measure.py": "cb3466ffa0d8a08ec547bdff19c09e87671f0ddead9d7f240c134c2e65ffeff3",
+    "code/cosmology/collective_lensing/results.json": "ff3ceed8063ac0e2766b2be86a6dd6d546c1023d99e83a7e54b5572a85ffd3ca",
+    "code/cosmology/collective_lensing/provenance.json": "5ece2b9a3ded5b12c95601a10f94306d3ca2d482e68536cce63ca0a39f4d2ffc",
+    "code/cosmology/collective_lensing/growth_history/certificate.json": "9007b3fb5c28ff5e3aaa591edcfaf5b29786d8e00956c1bf0f8430123e79fa89"
+  },
+  "parent_manifest_sha256": "d1d8f0ab754f308b2dd777deaad8077164c5be95249dcdbeb404a638203eb963",
+  "ACT": {
+    "observed": [
+      2.3539357784253006e-07,
+      1.8220095624128719e-07,
+      1.3675302889432174e-07,
+      1.0000686982781453e-07,
+      7.578060729648841e-08,
+      6.166749254915386e-08,
+      4.39141155867052e-08,
+      4.091085811026312e-08,
+      2.49262270728749e-08,
+      1.558125490238122e-08
+    ],
+    "effective_covariance": [
+      [
+        2.5699302110163253e-16,
+        1.0543841008899303e-17,
+        -1.560758201815311e-18,
+        5.9231927106345985e-18,
+        4.226871608900491e-18,
+        1.3400439588660894e-18,
+        -1.0654136667290361e-18,
+        -5.9726306258951175e-19,
+        2.2149086047908876e-18,
+        1.0554096400781605e-18
+      ],
+      [
+        1.0543841008899303e-17,
+        9.770056443183453e-17,
+        5.499233806306628e-18,
+        3.405234738465926e-18,
+        1.774358183659265e-18,
+        1.776931354361743e-18,
+        -2.3378396336162405e-18,
+        -3.7134852581154655e-19,
+        -7.994455982985771e-19,
+        -3.7916407425162127e-19
+      ],
+      [
+        -1.560758201815311e-18,
+        5.499233806306628e-18,
+        4.9402027657281365e-17,
+        5.231170241194898e-18,
+        2.84147307668737e-20,
+        2.2548756125612254e-18,
+        9.840031932567309e-20,
+        1.285435979755933e-18,
+        5.3172531081720985e-19,
+        9.854236550803427e-19
+      ],
+      [
+        5.9231927106345985e-18,
+        3.405234738465926e-18,
+        5.231170241194898e-18,
+        3.032281096796498e-17,
+        9.792569113456445e-19,
+        4.618639894049192e-19,
+        9.483044110980741e-19,
+        9.833624559686488e-19,
+        5.694615527275499e-19,
+        1.3018118165739306e-18
+      ],
+      [
+        4.226871608900491e-18,
+        1.774358183659265e-18,
+        2.84147307668737e-20,
+        9.792569113456445e-19,
+        2.2932244966827666e-17,
+        1.01246441068422e-18,
+        1.639204969973739e-18,
+        3.9651877377649207e-19,
+        6.76046845052198e-19,
+        8.012576608791152e-19
+      ],
+      [
+        1.3400439588660894e-18,
+        1.776931354361743e-18,
+        2.2548756125612254e-18,
+        4.618639894049192e-19,
+        1.01246441068422e-18,
+        2.329922234279479e-17,
+        2.1097578773080904e-18,
+        4.8956641665228914e-20,
+        2.9510583984778428e-19,
+        6.913794374292535e-19
+      ],
+      [
+        -1.0654136667290361e-18,
+        -2.3378396336162405e-18,
+        9.840031932567309e-20,
+        9.483044110980741e-19,
+        1.639204969973739e-18,
+        2.1097578773080904e-18,
+        1.5817585816875745e-17,
+        9.479658480444965e-19,
+        7.423224616071795e-19,
+        7.986593857620757e-19
+      ],
+      [
+        -5.9726306258951175e-19,
+        -3.7134852581154655e-19,
+        1.285435979755933e-18,
+        9.833624559686488e-19,
+        3.9651877377649207e-19,
+        4.8956641665228914e-20,
+        9.479658480444965e-19,
+        1.0582917350851918e-17,
+        5.673874835971872e-19,
+        1.1312193219694962e-18
+      ],
+      [
+        2.2149086047908876e-18,
+        -7.994455982985771e-19,
+        5.3172531081720985e-19,
+        5.694615527275499e-19,
+        6.76046845052198e-19,
+        2.9510583984778428e-19,
+        7.423224616071795e-19,
+        5.673874835971872e-19,
+        7.531012786934323e-18,
+        3.3666639096158926e-19
+      ],
+      [
+        1.0554096400781605e-18,
+        -3.7916407425162127e-19,
+        9.854236550803427e-19,
+        1.3018118165739306e-18,
+        8.012576608791152e-19,
+        6.913794374292535e-19,
+        7.986593857620757e-19,
+        1.1312193219694962e-18,
+        3.3666639096158926e-19,
+        6.854635288595517e-18
+      ]
+    ],
+    "centers": [
+      52.99999999999999,
+      83.5,
+      123.00000000000003,
+      172.0,
+      231.5,
+      301.5,
+      382.5,
+      476.0,
+      582.0000000000001,
+      700.5
+    ],
+    "threshold": 19,
+    "covariance_scope": "Published lens-only Gaussian compression; source-specific reconstruction and non-Gaussian sampling covariance are not supplied."
+  },
+  "controls": {
+    "released_CAMB_reference": {
+      "amplitude": 0.9848432725286329,
+      "covariance_distance": 13.686538565263767,
+      "predicted": [
+        2.103124721457647e-07,
+        1.7936382738847565e-07,
+        1.4125724533477857e-07,
+        1.0669594456850812e-07,
+        7.95111382365634e-08,
+        5.950557263756555e-08,
+        4.468095685848043e-08,
+        3.338644060481778e-08,
+        2.4972715557481666e-08,
+        1.8914042445007903e-08
+      ]
+    },
+    "released_CAMB_reference_fixed": {
+      "predicted": [
+        2.1354917885134883e-07,
+        1.8212423478098227e-07,
+        1.4343119283547904e-07,
+        1.0833799401864329e-07,
+        8.073481380688594e-08,
+        6.042136276646547e-08,
+        4.536859630848664e-08,
+        3.390025757001566e-08,
+        2.5357045383843672e-08,
+        1.920512935672006e-08
+      ],
+      "covariance_distance": 14.056914362143832
+    }
+  },
+  "representatives": {
+    "two_bump": {
+      "angular_centers": [
+        0.006,
+        0.025
+      ],
+      "coefficients": [
+        7.70205e-08,
+        1.601137e-07
+      ],
+      "log_half_width": 0.5,
+      "amplitude_origin": "Selected after examining ACT; this is a compatibility witness, not an independent OPH prediction.",
+      "limber": {
+        "predicted": [
+          2.1302563650192207e-07,
+          1.8397684460938342e-07,
+          1.426281271214747e-07,
+          1.0087214614194968e-07,
+          7.277266968625741e-08,
+          5.919040412960312e-08,
+          4.934681871067258e-08,
+          3.788822609039594e-08,
+          2.6167666191115567e-08,
+          1.5805584084685205e-08
+        ],
+        "covariance_distance": 6.915012376891985,
+        "component_predicted": [
+          [
+            7.632081185037889e-08,
+            7.531697359508018e-08,
+            7.33994070071177e-08,
+            7.012698968474784e-08,
+            6.501126774323691e-08,
+            5.777932946060304e-08,
+            4.845348301863002e-08,
+            3.746450180828653e-08,
+            2.6025018838783692e-08,
+            1.572649935365628e-08
+          ],
+          [
+            1.3670482465154322e-07,
+            1.0865987101430327e-07,
+            6.922872011435703e-08,
+            3.074515645720187e-08,
+            7.761401943020507e-09,
+            1.4110746690000876e-09,
+            8.933356920425624e-10,
+            4.237242821094097e-10,
+            1.4264735233187726e-10,
+            7.908473102892111e-11
+          ]
+        ]
+      },
+      "full_spherical": {
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "covariance_distance": 6.9149245368980194,
+        "official_minus_two_loglike": 6.9149245368980194,
+        "method": "Direct double-radial/angular covariance projection of the specified stationary isotropic compact-covariance field; retains unequal-time cross terms and does not invoke Limber.",
+        "configuration": {
+          "radial": 96,
+          "separation": 96,
+          "angular": 768,
+          "orientation": 192,
+          "overlap_points": 8193,
+          "maximum_correlation_angle_rad": 0.07140689506766465,
+          "minimum_spectrum": 1.1442247803036048e-08
+        }
+      },
+      "numerical_checks": {
+        "coarse": {
+          "radial": 64,
+          "separation": 64,
+          "angular": 512,
+          "orientation": 128,
+          "overlap_points": 4097,
+          "maximum_correlation_angle_rad": 0.07140689506766465,
+          "minimum_spectrum": 1.1441891579047033e-08
+        },
+        "max_relative_band_refinement": 2.438090084177766e-05,
+        "max_relative_limber_difference": 0.00048679651220257425
+      }
+    }
+  },
+  "models": {
+    "atomic/1": {
+      "side_mpc": 0.45107391896596005,
+      "history": {
+        "core_peak_g": 87.9601070612691,
+        "peak_redshift": 0.003956083975773252,
+        "core_g_upper_from_rational_enclosures": 114.82959012956108,
+        "fixed_mean_nonnegative_density_admitted": false,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              45.59836027493112,
+              123.94919414287405
+            ],
+            "redshift": [
+              0.010270430569387675,
+              0.028036839074365515
+            ],
+            "expected_active_template_pools_in_full_shell": 986.7617380038342
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              10.943606465983468,
+              29.74780659428977
+            ],
+            "redshift": [
+              0.0024603375076418885,
+              0.0066946088234488
+            ],
+            "expected_active_template_pools_in_full_shell": 13.640994266165
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": false,
+        "predicted": null,
+        "prediction_absolute_error_upper_from_positive_extension": [
+          2.4800060974871527e-25,
+          1.5697729738742214e-25,
+          1.063026989805883e-25,
+          7.59046121518373e-26,
+          5.633839777273707e-26,
+          4.321541993282145e-26,
+          3.4045584462590716e-26,
+          2.7346962739146e-26,
+          2.2356803918755685e-26,
+          1.856921187107929e-26
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 0.0001301882031062425,
+        "expected_active_pools_to_last_scattering": 1454986377.3734944,
+        "ACT_area_scaled_expected_pools": 334646866.79590374,
+        "mean_active_compactness_2GM_over_c2R": 6.267599675951652e-05,
+        "minimum_active_compactness_2GM_over_c2R": 6.210861201553516e-05,
+        "zero_active_full_volume_log_probability_interval": [
+          -1455240964.7295444,
+          -1454749202.8176324
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/2": {
+      "side_mpc": 0.5683169157841982,
+      "history": {
+        "core_peak_g": 39.15452802018299,
+        "peak_redshift": 0.004985379458578548,
+        "core_g_upper_from_rational_enclosures": 51.18709740975579,
+        "fixed_mean_nonnegative_density_admitted": false,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              57.45027230940648,
+              156.1660312586835
+            ],
+            "redshift": [
+              0.012948172487485112,
+              0.03538679215373616
+            ],
+            "expected_active_template_pools_in_full_shell": 493.38086753721655
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              13.788065354257554,
+              37.47984750208404
+            ],
+            "redshift": [
+              0.00310029770169294,
+              0.008438164397743489
+            ],
+            "expected_active_template_pools_in_full_shell": 6.8204971128344845
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": false,
+        "predicted": null,
+        "prediction_absolute_error_upper_from_positive_extension": [
+          5.56740519361584e-25,
+          3.524008354818328e-25,
+          2.386406222950726e-25,
+          1.7039947294553946e-25,
+          1.2647496660501912e-25,
+          9.701498460913604e-26,
+          7.642947489071494e-26,
+          6.139163227776259e-26,
+          5.01891452509125e-26,
+          4.168631952846854e-26
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 3.254715544480403e-05,
+        "expected_active_pools_to_last_scattering": 363747764.1180894,
+        "ACT_area_scaled_expected_pools": 83661985.74716055,
+        "mean_active_compactness_2GM_over_c2R": 0.00019898345996754294,
+        "minimum_active_compactness_2GM_over_c2R": 0.0001971821295431114,
+        "zero_active_full_volume_log_probability_interval": [
+          -363826303.76523757,
+          -363671408.59981954
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/4": {
+      "side_mpc": 0.71603406140303,
+      "history": {
+        "core_peak_g": 17.426108488895924,
+        "peak_redshift": 0.0062828828998884685,
+        "core_g_upper_from_rational_enclosures": 22.82174868597782,
+        "fixed_mean_nonnegative_density_admitted": false,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              72.38276860658267,
+              196.75676459682956
+            ],
+            "redshift": [
+              0.016326822777110537,
+              0.044685035808256134
+            ],
+            "expected_active_template_pools_in_full_shell": 246.69043374414548
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              17.37186446557984,
+              47.221623503239094
+            ],
+            "redshift": [
+              0.003906874199352195,
+              0.010636977372562292
+            ],
+            "expected_active_template_pools_in_full_shell": 3.4102485560790674
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": false,
+        "predicted": null,
+        "prediction_absolute_error_upper_from_positive_extension": [
+          1.2498379343084095e-24,
+          7.911116883898264e-25,
+          5.357291090531096e-25,
+          3.825331871258626e-25,
+          2.839261837536186e-25,
+          2.1779088057015485e-25,
+          1.7157805781268767e-25,
+          1.3781930396919251e-25,
+          1.1267061664029038e-25,
+          9.358245300364694e-26
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 8.136801944717504e-06,
+        "expected_active_pools_to_last_scattering": 90937087.25120616,
+        "ACT_area_scaled_expected_pools": 20915530.067777418,
+        "mean_active_compactness_2GM_over_c2R": 0.0006317324301801713,
+        "minimum_active_compactness_2GM_over_c2R": 0.0006260135686800512,
+        "zero_active_full_volume_log_probability_interval": [
+          -90961619.7031252,
+          -90912830.8037842
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/8": {
+      "side_mpc": 0.9021461444116212,
+      "history": {
+        "core_peak_g": 7.7539124401377295,
+        "peak_redshift": 0.007918423816373555,
+        "core_g_upper_from_rational_enclosures": 10.177470610646289,
+        "fixed_mean_nonnegative_density_admitted": false,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              91.19654935453154,
+              247.89792292859158
+            ],
+            "redshift": [
+              0.02059149229005832,
+              0.05646131568639545
+            ],
+            "expected_active_template_pools_in_full_shell": 123.34521677965297
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              21.887171845087572,
+              59.49550150286198
+            ],
+            "redshift": [
+              0.004923539350792493,
+              0.013410605882371772
+            ],
+            "expected_active_template_pools_in_full_shell": 1.7051242767619224
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": false,
+        "predicted": null,
+        "prediction_absolute_error_upper_from_positive_extension": [
+          2.8057887437335626e-24,
+          1.7759840771263532e-24,
+          1.2026700923455169e-24,
+          8.587571884959454e-25,
+          6.373921518616288e-25,
+          4.889235511400091e-25,
+          3.851793661142889e-25,
+          3.093935950663302e-25,
+          2.529367522308201e-25,
+          2.1008531269608223e-25
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 2.034202121618076e-06,
+        "expected_active_pools_to_last_scattering": 22734290.090502385,
+        "ACT_area_scaled_expected_pools": 5228886.720815549,
+        "mean_active_compactness_2GM_over_c2R": 0.0020056243739857106,
+        "minimum_active_compactness_2GM_over_c2R": 0.001987468130175628,
+        "zero_active_full_volume_log_probability_interval": [
+          -22741991.70232231,
+          -22726624.165221453
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/16": {
+      "side_mpc": 1.1366327649803751,
+      "history": {
+        "core_peak_g": 3.449199280870733,
+        "peak_redshift": 0.009980741755937774,
+        "core_g_upper_from_rational_enclosures": 4.5400427938849255,
+        "fixed_mean_nonnegative_density_admitted": false,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              114.90043679909024,
+              312.331769432974
+            ],
+            "redshift": [
+              0.02597718131213422,
+              0.07139792573945714
+            ],
+            "expected_active_template_pools_in_full_shell": 61.67260836668499
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              27.57610483178166,
+              74.95962466391376
+            ],
+            "redshift": [
+              0.006205156689321222,
+              0.01691042190348658
+            ],
+            "expected_active_template_pools_in_full_shell": 0.8525621380610532
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": false,
+        "predicted": null,
+        "prediction_absolute_error_upper_from_positive_extension": [
+          6.2987798964647424e-24,
+          3.9869476368913804e-24,
+          2.6999018428112604e-24,
+          1.927843828913904e-24,
+          1.4308963500110448e-24,
+          1.0975957622279497e-24,
+          8.646980472896587e-25,
+          6.945648210511931e-25,
+          5.678235517862148e-25,
+          4.716253663459171e-25
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 5.085507348343019e-07,
+        "expected_active_pools_to_last_scattering": 5683574.807337592,
+        "ACT_area_scaled_expected_pools": 1307222.2056876463,
+        "mean_active_compactness_2GM_over_c2R": 0.006367458776616397,
+        "minimum_active_compactness_2GM_over_c2R": 0.006309816310986355,
+        "zero_active_full_volume_log_probability_interval": [
+          -5685997.508260653,
+          -5681157.037889391
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/64": {
+      "side_mpc": 1.8042918654946982,
+      "history": {
+        "core_peak_g": 0.6817267941756054,
+        "peak_redshift": 0.015862727449084242,
+        "core_g_upper_from_rational_enclosures": 0.9045493791060887,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              182.39305591543956,
+              495.79572953205394
+            ],
+            "redshift": [
+              0.04138982882470949,
+              0.11456146755684406
+            ],
+            "expected_active_template_pools_in_full_shell": 15.418152091360074
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              43.77433341970549,
+              118.99097508769295
+            ],
+            "redshift": [
+              0.009858626834463206,
+              0.026908004962496776
+            ],
+            "expected_active_template_pools_in_full_shell": 0.21314053451096168
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          3.174385069561939e-23,
+          2.009295015813559e-23,
+          1.3606648017520233e-23,
+          9.715720770599041e-24,
+          7.211263267216406e-24,
+          5.5315341340731706e-24,
+          4.3578036002436776e-24,
+          3.500386160540939e-24,
+          2.861650406211936e-24,
+          2.376842096348586e-24
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 3.178443050978846e-08,
+        "expected_active_pools_to_last_scattering": 355223.5325544576,
+        "ACT_area_scaled_expected_pools": 81701.41248752525,
+        "mean_active_compactness_2GM_over_c2R": 0.06417994987671972,
+        "minimum_active_compactness_2GM_over_c2R": 0.06359895034680038,
+        "zero_active_full_volume_log_probability_interval": [
+          -355463.7375433442,
+          -354983.5020913391
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "atomic/256": {
+      "side_mpc": 2.8641347333388243,
+      "history": {
+        "core_peak_g": 0.13443747280861806,
+        "peak_redshift": 0.025229570781945595,
+        "core_g_upper_from_rational_enclosures": 0.18066034774598289,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              289.5309215529774,
+              787.0266428344598
+            ],
+            "redshift": [
+              0.06609954512114402,
+              0.18516264674105098
+            ],
+            "expected_active_template_pools_in_full_shell": 3.8545380226524424
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              69.48742117271458,
+              188.88639428027037
+            ],
+            "redshift": [
+              0.015671288233697435,
+              0.04287881450099917
+            ],
+            "expected_active_template_pools_in_full_shell": 0.05328513362514738
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          1.599789691444436e-22,
+          1.012621148011135e-22,
+          6.857320317646803e-23,
+          4.896416028034642e-23,
+          3.6342486448176096e-23,
+          2.787718279806701e-23,
+          2.196195207650518e-23,
+          1.764083932161683e-23,
+          1.4421813107278135e-23,
+          1.1978532536553242e-23
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 1.986527056590588e-09,
+        "expected_active_pools_to_last_scattering": 22201.47245802625,
+        "ACT_area_scaled_expected_pools": 5106.3386653460375,
+        "mean_active_compactness_2GM_over_c2R": 0.6468933261523485,
+        "minimum_active_compactness_2GM_over_c2R": 0.6410372181442856,
+        "zero_active_full_volume_log_probability_interval": [
+          -22225.304192754702,
+          -22177.65880108837
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/1": {
+      "side_mpc": 2.402985221966416,
+      "history": {
+        "core_peak_g": 0.2491923491993165,
+        "peak_redshift": 0.02114904691810178,
+        "core_g_upper_from_rational_enclosures": 0.33302414226628074,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              242.91403532649986,
+              660.3088081056832
+            ],
+            "redshift": [
+              0.05531063519530974,
+              0.15411345135216348
+            ],
+            "expected_active_template_pools_in_full_shell": 6.526786007192918
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              58.299368478359966,
+              158.47411394536394
+            ],
+            "redshift": [
+              0.013140143604810903,
+              0.0359143734987439
+            ],
+            "expected_active_template_pools_in_full_shell": 0.09022628976343486
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          8.653956136069682e-23,
+          5.477706878728971e-23,
+          3.7094219044701197e-23,
+          2.648683746193025e-23,
+          1.9659226789632443e-23,
+          1.5079976975839092e-23,
+          1.1880172184441244e-23,
+          9.542694924786467e-24,
+          7.801384063194818e-24,
+          6.479707657837202e-24
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 5.695719016542329e-09,
+        "expected_active_pools_to_last_scattering": 63655.48782982531,
+        "ACT_area_scaled_expected_pools": 14640.762200859823,
+        "mean_active_compactness_2GM_over_c2R": 0.2689186626807908,
+        "minimum_active_compactness_2GM_over_c2R": 0.26648423234993146,
+        "zero_active_full_volume_log_probability_interval": [
+          -63712.81387712221,
+          -63598.201206950536
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/2": {
+      "side_mpc": 3.027571642255293,
+      "history": {
+        "core_peak_g": 0.11059987642692871,
+        "peak_redshift": 0.026676547638311694,
+        "core_g_upper_from_rational_enclosures": 0.1489182956701193,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              306.0525042507273,
+              831.9369608591368
+            ],
+            "redshift": [
+              0.06993735631216583,
+              0.1962946573207448
+            ],
+            "expected_active_template_pools_in_full_shell": 3.2633930035315664
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              73.45260102017455,
+              199.6648706061928
+            ],
+            "redshift": [
+              0.016569095897697887,
+              0.04535284363501927
+            ],
+            "expected_active_template_pools_in_full_shell": 0.045113144880820355
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          1.9427474193462792e-22,
+          1.229703587037038e-22,
+          8.327370417489552e-23,
+          5.946093823070774e-23,
+          4.413347087895863e-23,
+          3.385340287490545e-23,
+          2.66700841670719e-23,
+          2.1422625267843707e-23,
+          1.7513514649017266e-23,
+          1.45464515100937e-23
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 1.4239297844239058e-09,
+        "expected_active_pools_to_last_scattering": 15913.872295959332,
+        "ACT_area_scaled_expected_pools": 3660.1906280706467,
+        "mean_active_compactness_2GM_over_c2R": 0.853763523965495,
+        "minimum_active_compactness_2GM_over_c2R": 0.8460346895385845,
+        "zero_active_full_volume_log_probability_interval": [
+          -15931.929799644311,
+          -15895.829070272624
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/4": {
+      "side_mpc": 3.8145012286065874,
+      "history": {
+        "core_peak_g": 0.049042844729626014,
+        "peak_redshift": 0.033659423139212497,
+        "core_g_upper_from_rational_enclosures": 0.0666599126621212,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              385.60199111023405,
+              1048.1748854525754
+            ],
+            "redshift": [
+              0.08852137302126334,
+              0.25088218972410586
+            ],
+            "expected_active_template_pools_in_full_shell": 1.631696501749559
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              92.54447786645616,
+              251.5619725086181
+            ],
+            "redshift": [
+              0.020897374580825398,
+              0.057307694350665114
+            ],
+            "expected_active_template_pools_in_full_shell": 0.02255657244018591
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          4.361320442861302e-22,
+          2.7605911810240166e-22,
+          1.8694314286772544e-22,
+          1.3348529143565192e-22,
+          9.90762910515637e-23,
+          7.5998318952047e-23,
+          5.987231388515857e-23,
+          4.8092167097997066e-23,
+          3.931651057902931e-23,
+          3.265567912241006e-23
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 3.559824498920171e-10,
+        "expected_active_pools_to_last_scattering": 3978.4681163027117,
+        "ACT_area_scaled_expected_pools": 915.0476667496238,
+        "mean_active_compactness_2GM_over_c2R": 2.7105302129402826,
+        "minimum_active_compactness_2GM_over_c2R": 2.685992693314393,
+        "zero_active_full_volume_log_probability_interval": [
+          -3984.1563726840964,
+          -3972.78535518676
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/8": {
+      "side_mpc": 4.805970384251762,
+      "history": {
+        "core_peak_g": 0.0217220296925953,
+        "peak_redshift": 0.04248785419747235,
+        "core_g_upper_from_rational_enclosures": 0.029877676793350304,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              485.82806461993323,
+              1320.6175998117915
+            ],
+            "redshift": [
+              0.11219142459440501,
+              0.3221662870285966
+            ],
+            "expected_active_template_pools_in_full_shell": 0.8158482508744868
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              116.59873550878397,
+              316.9482239548299
+            ],
+            "redshift": [
+              0.026363587182245726,
+              0.07247241069635973
+            ],
+            "expected_active_template_pools_in_full_shell": 0.0112782862200889
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          9.79083329636381e-22,
+          6.197317625917402e-22,
+          4.196731635970805e-22,
+          2.9966434548560193e-22,
+          2.2241875184742775e-22,
+          1.7061045649175237e-22,
+          1.3440879935265008e-22,
+          1.0796326412751414e-22,
+          8.826258146293287e-23,
+          7.330952051239424e-23
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 8.899561294625927e-11,
+        "expected_active_pools_to_last_scattering": 994.6170343647867,
+        "ACT_area_scaled_expected_pools": 228.76191790390095,
+        "mean_active_compactness_2GM_over_c2R": 8.605396992319541,
+        "minimum_active_compactness_2GM_over_c2R": 8.527495223661647,
+        "zero_active_full_volume_log_probability_interval": [
+          -996.4089371953465,
+          -992.827290956574
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/16": {
+      "side_mpc": 6.05514324692783,
+      "history": {
+        "core_peak_g": 0.009607484514021901,
+        "peak_redshift": 0.05365910466277114,
+        "core_g_upper_from_rational_enclosures": 0.01341375151178574,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              612.1050047022723,
+              1663.8739113910253
+            ],
+            "redshift": [
+              0.14243783440661908,
+              0.41643703939868604
+            ],
+            "expected_active_template_pools_in_full_shell": 0.40792412543811085
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              146.90520112854534,
+              399.3297387338461
+            ],
+            "redshift": [
+              0.03327132081431542,
+              0.09174633429594531
+            ],
+            "expected_active_template_pools_in_full_shell": 0.005639143110056445
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          2.1979677526889254e-21,
+          1.3912507630985805e-21,
+          9.421343948302184e-22,
+          6.727237080551678e-22,
+          4.993132140606729e-22,
+          3.830075237617186e-22,
+          3.0173755155700445e-22,
+          2.4236933246064285e-22,
+          1.9814279536007857e-22,
+          1.6457430861494926e-22
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 2.2248903295721723e-11,
+        "expected_active_pools_to_last_scattering": 248.65425925233563,
+        "ACT_area_scaled_expected_pools": 57.190479628037195,
+        "mean_active_compactness_2GM_over_c2R": 27.32043242797704,
+        "minimum_active_compactness_2GM_over_c2R": 27.07310972937952,
+        "zero_active_full_volume_log_probability_interval": [
+          -249.21876037864445,
+          -248.0906124262357
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/64": {
+      "side_mpc": 9.611940753596185,
+      "history": {
+        "core_peak_g": 0.0018688394323976133,
+        "peak_redshift": 0.08577156828862427,
+        "core_g_upper_from_rational_enclosures": 0.0027226459831121565,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              971.6561277329067,
+              2641.2351955272416
+            ],
+            "redshift": [
+              0.23137374947069297,
+              0.7186886036884557
+            ],
+            "expected_active_template_pools_in_full_shell": 0.10198103135933756
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              233.1974706558976,
+              633.896446926538
+            ],
+            "redshift": [
+              0.053069171452950835,
+              0.1477069609787915
+            ],
+            "expected_active_template_pools_in_full_shell": 0.0014097857775114834
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          1.1077063329422898e-20,
+          7.011464472623678e-21,
+          4.7480598127950995e-21,
+          3.3903150345199515e-21,
+          2.516380909866127e-21,
+          1.9302369614675824e-21,
+          1.5206619675711794e-21,
+          1.2214648925090305e-21,
+          9.985771127840126e-22,
+          8.294025409124314e-22
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 1.3905564587555865e-12,
+        "expected_active_pools_to_last_scattering": 15.540891234261851,
+        "ACT_area_scaled_expected_pools": 3.574404983880226,
+        "mean_active_compactness_2GM_over_c2R": 275.3727028999916,
+        "minimum_active_compactness_2GM_over_c2R": 272.8798463106608,
+        "zero_active_full_volume_log_probability_interval": [
+          -15.596921662356984,
+          -15.484995175584704
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    },
+    "mapped_baryons/256": {
+      "side_mpc": 15.25800486117886,
+      "history": {
+        "core_peak_g": 0.00035968121460266776,
+        "peak_redshift": 0.13775411470698426,
+        "core_g_upper_from_rational_enclosures": 0.0005606448512723902,
+        "fixed_mean_nonnegative_density_admitted": true,
+        "radial_bumps": [
+          {
+            "theta": 0.006,
+            "chi_mpc": [
+              1542.4079590582303,
+              4192.69952717859
+            ],
+            "redshift": [
+              0.3824712518466444,
+              1.3512041355967228
+            ],
+            "expected_active_template_pools_in_full_shell": 0.025495257839833523
+          },
+          {
+            "theta": 0.025,
+            "chi_mpc": [
+              370.17791017397525,
+              1006.2478865228617
+            ],
+            "redshift": [
+              0.08490426289479289,
+              0.24016625193744767
+            ],
+            "expected_active_template_pools_in_full_shell": 0.00035244644437785875
+          }
+        ],
+        "formula": "g_core(chi)^2=f(chi/L)/[P0 A_grav^2 L (1+z)^2 (1-chi/chi_star)^2]",
+        "normalization_extension": "g^2=(1-epsilon) a(chi)^2+epsilon+g_core^2; a=(1-(chi/r_anchor)^2)^2 on 0<=chi<=r_anchor, zero outside; epsilon=10^-120, r_anchor=L*10^-9. Bump and anchor supports are disjoint."
+      },
+      "bounded_fixed_mean": {
+        "admitted": true,
+        "predicted": [
+          2.129219868213662e-07,
+          1.8389285770991766e-07,
+          1.4257224825673784e-07,
+          1.0084466580803145e-07,
+          7.276348131199437e-08,
+          5.9187347279062e-08,
+          4.934461622468627e-08,
+          3.788643729931958e-08,
+          2.6166388459279663e-08,
+          1.5804746182680833e-08
+        ],
+        "prediction_absolute_error_upper_from_positive_extension": [
+          5.58249010075542e-20,
+          3.533556669866871e-20,
+          2.3928722003708366e-20,
+          1.70861171014321e-20,
+          1.2681765104424513e-20,
+          9.727784710666986e-21,
+          7.663656086548384e-21,
+          6.155797315647557e-21,
+          5.032513294521452e-21,
+          4.179926878170394e-21
+        ],
+        "interpretation": "The listed ten-band vector is the core witness; the positive g(0)=1 extension has the separately bounded negligible perturbation."
+      },
+      "parent_diagnostics": {
+        "active_pool_number_density_mpc_minus3": 8.690977871555189e-14,
+        "expected_active_pools_to_last_scattering": 0.9713057026255975,
+        "ACT_area_scaled_expected_pools": 0.22340031160388743,
+        "mean_active_compactness_2GM_over_c2R": 2775.582918678716,
+        "minimum_active_compactness_2GM_over_c2R": 2750.456498756918,
+        "zero_active_full_volume_log_probability_interval": [
+          -0.9768685433208362,
+          -0.9657640210914537
+        ],
+        "weak_field_projection_requires_compactness_much_less_than_one": true
+      }
+    }
+  },
+  "chi_star_mpc": 13869.673203115226,
+  "conclusion": "A fixed-growth wrong-shape result does not exclude arbitrary positive growth. Atomic/64 admits this bounded fixed-mean core, subject to its source history and parent physical/covariance limitations. The exact high-redshift-only continuum certificate is expressly a Limber statement."
+}

@@ -1,0 +1,38 @@
+{
+  "verdict": "PASS for formatting and exact conditional column proposal; no evidence award or maintainer action claimed",
+  "upstream_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "upstream_MODELS_git_blob": "442b165745c1a8d8a147578e53f7ac8a6cd5351f",
+  "upstream_MODELS_sha256": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+  "official_linter_sha256": "2d4e15d89cb37ada9367b7bcd58bb28cfbbafe1fd35da7052fab9249dd251af7",
+  "official_linter_exit": 0,
+  "official_linter_stdout": "summary cells: 217 | status icons: 217 | tests: 31 | models: M10,M4,M5,M6,M7,M8,M9 | live docs scanned for stated counts: 45\nlimit 65 | max 65  median 18\nclean\n",
+  "live_docs_checked": 45,
+  "proposal_sha256": "031a545f8a5f16f2120a53ecb504e53feedfafa9a8fc6718d785fa975bc7668c",
+  "patch_sha256": "87e99dc4fa7f2e9238e6d861a92734568fc99981bc116f7ff91baa0f3e669076",
+  "patch_application_exact": true,
+  "proposed_model_order": [
+    "M5",
+    "M7",
+    "M4",
+    "M6",
+    "M10",
+    "M8",
+    "M9"
+  ],
+  "m10_cells": 31,
+  "m10_counts": {
+    "🚧": 29,
+    "✅": 2
+  },
+  "official_prose_word_counts": {
+    "Antimatter + annihilation": 54,
+    "Neutrinos (neutral states)": 55
+  },
+  "cell_prose_matches_packet_CELL": {
+    "08": true,
+    "09": true
+  },
+  "other_model_entries_unchanged": 402,
+  "other_model_section_bytes_unchanged": true,
+  "scope": "Maintainer-only replacement conditional on a new source/pin decision. Author-side changes remain restricted to the nominated column cells. Public source/release, canonical briefing integration and evidence acceptance are outside this format check."
+}

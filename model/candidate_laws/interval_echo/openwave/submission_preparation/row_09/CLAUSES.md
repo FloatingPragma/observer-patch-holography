@@ -1,0 +1,17 @@
+# Row 9 · Evidence for the three parts of the criterion
+
+OpenWave asks for “light charge-0 states released in decays.” The proposed source is the compact native echo. Each positive clause below uses the same preparation, opening and joint detector at a given length. [Official wording](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L111) · [Candidate](PIN.md)
+
+| Clause | Observers' records and finite implication |
+| --- | --- |
+| Released in a decay | The source reads upper at launch and lower at the terminal appointment. Only the excited parent supplied odd guide parity. Completed periods and the parent read preserve it. A linear single-mode absorber followed by a calibrated complete vacuum read selects one incident excitation. With nuisance and opening errors included, the accepted light component exceeds both cold and the cut that reconnects at readout by at least 0.00158054 and 0.00040568 per original start. |
+| Light | An isolated parent and independent period-mean energy instruments use the compact calendar including its waits. The selected mode costs 0.016019 and 0.008272 native energy units on 23 and 45 dimers. Both are below 0.024145, one tenth of the measured parent gap. The complete read distinguishes a single-mode contribution from residual bright absorption. |
+| Charge zero | The aperture and its complement are separately read on that same clock branch. A material-source probe couples to the signed change across the opening. Zero transferred charge gives an exact in-phase return that preserves the subsequent clock and vacuum read. Both signs register on the same apparatus and are separated by an independent quadrature calibration. |
+
+[Native compact instrument and full banks](snapshot/model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/README.md) · [Independent electric-source coupling](snapshot/model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/README.md) · [Finite charge and parity implications](snapshot/Lean/SourceLaw/IntervalEchoHeadCharge.lean)
+
+On this construction these records establish a single parent-linked light product with zero charge under the calibrated native probe. The final detector keeps the guide connected. A free exterior species and event-by-event work allocation go beyond that observable. A late local read gives a separate check with one inconclusive 45-dimer sign. On the official M10.4 candidate the zero-inventory region has the empty material law. The open filing question is how the upper-parent preparation, usable route and clock window are fixed on a successor. [Adverse controls](CONTROLS.md) · [Registration terms](TASK_DRAFT.md)
+
+## Preparation dependence on the proposed material
+
+A sharp rail read followed by an exchange-energy read gives either parent energy on half of all launches, with the same reservoir in each bank. Including every rail sign and the instrument allowance, the lower excess of one neutral light product over cold and cut is 0.00079025 on 23 dimers and 0.00020282 on 45. A separately prepared product bath also passes with the antecedent narrow clock at both lengths. Pooling all positive eligible Fourier bins retains a positive bound on 23 dimers. On 45 the pooled detector’s spectral contamination leaves that comparison inconclusive. The registered narrow clock, prepared guard and same-event balance define the claim. [Parent read and proof](parent_preparation/README.md) · [Clock and stock variants](confirmation/README.md)

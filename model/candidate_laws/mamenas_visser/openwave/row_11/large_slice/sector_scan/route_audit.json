@@ -1,0 +1,21 @@
+{
+  "schema": "oph.mamenas-visser.lss202.route-audit.v1",
+  "six_owner_route": {
+    "route_ports": 22,
+    "owners": 6,
+    "equal_gateway_bank_pairs": 288,
+    "replayed_owner_sweeps": 288,
+    "replayed_detector_bits": 6912,
+    "minimum_replayed_detector_margin": 0.000004448160555114988,
+    "fragment_sha256": "c90fd61330f5808062ee050977c62b744238ec41d129494ebb85c448b3b3d123"
+  },
+  "fourteen_owner_route": {
+    "route_ports": 44,
+    "owners": 14,
+    "equal_gateway_bank_pairs": 28,
+    "replayed_owner_sweeps": 14,
+    "replayed_detector_bits": 336,
+    "minimum_replayed_detector_margin": 0.00200986489755961,
+    "fragment_sha256": "9791002f38219ebac6114e2749731fd40bcce32fe46f4cccc2e3e60e49154e5d"
+  }
+}

@@ -1,0 +1,547 @@
+{
+ "schema": "mv.standing.paired.subword.v1",
+ "word_opportunities": 84,
+ "seeds": [
+  725301,
+  725302
+ ],
+ "shots_per_joint_bank": 262144,
+ "family_signed_means": 10880,
+ "simultaneous_99_modulus_radius": 0.014922181201332095,
+ "source_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+ "counts_uncompressed_sha256": "3a53455b7d7721fc9ce35023185109a2cb3ba01f5416bcb16ec3cc41970dba46",
+ "labs": [
+  {
+   "1": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2261875094,
+      "largest_other": 0.0002630081,
+      "resolved": true,
+      "full_word_minus_launch": 0.002482735
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.4251060305,
+      "largest_other": 0.0004264164,
+      "resolved": true,
+      "full_word_minus_launch": 0.0018978531
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.2262269418,
+      "largest_other": 0.0002591934,
+      "resolved": true,
+      "full_word_minus_launch": 0.0011594233
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.4252178427,
+      "largest_other": 0.0003229331,
+      "resolved": true,
+      "full_word_minus_launch": 0.0020162146
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2262840144,
+      "largest_other": 0.0003137949,
+      "resolved": true,
+      "full_word_minus_launch": 0.0024120956
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.425044621,
+      "largest_other": 0.0003071491,
+      "resolved": true,
+      "full_word_minus_launch": 0.0007966509
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2261661515,
+      "largest_other": 0.0002991333,
+      "resolved": true,
+      "full_word_minus_launch": 0.0003100248
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.4251747554,
+      "largest_other": 0.0004657655,
+      "resolved": true,
+      "full_word_minus_launch": 0.0020267282
+     }
+    }
+   },
+   "2": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1035386312,
+      "largest_other": 0.0002408656,
+      "resolved": true,
+      "full_word_minus_launch": 0.001457459
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5535454243,
+      "largest_other": 0.0004667448,
+      "resolved": true,
+      "full_word_minus_launch": 0.0026025631
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1035957837,
+      "largest_other": 0.0002629268,
+      "resolved": true,
+      "full_word_minus_launch": 0.0006032772
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5532087843,
+      "largest_other": 0.0005025669,
+      "resolved": true,
+      "full_word_minus_launch": 0.0025332003
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1036019977,
+      "largest_other": 0.0002566794,
+      "resolved": true,
+      "full_word_minus_launch": 0.001916091
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5535364829,
+      "largest_other": 0.0004828143,
+      "resolved": true,
+      "full_word_minus_launch": 0.0018090395
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1036253652,
+      "largest_other": 0.0002679817,
+      "resolved": true,
+      "full_word_minus_launch": 0.0016913956
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.553569242,
+      "largest_other": 0.0004167453,
+      "resolved": true,
+      "full_word_minus_launch": 0.0012505285
+     }
+    }
+   },
+   "4": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.129033025,
+      "largest_other": 0.0003012545,
+      "resolved": true,
+      "full_word_minus_launch": 0.0026910952
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5561497208,
+      "largest_other": 0.0004669881,
+      "resolved": true,
+      "full_word_minus_launch": 0.0025780271
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1290205799,
+      "largest_other": 0.0002495055,
+      "resolved": true,
+      "full_word_minus_launch": 0.0024537075
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5560573908,
+      "largest_other": 0.0004013301,
+      "resolved": true,
+      "full_word_minus_launch": 0.0029039469
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1289276089,
+      "largest_other": 0.0002368872,
+      "resolved": true,
+      "full_word_minus_launch": 0.0013139016
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5562140152,
+      "largest_other": 0.0004932694,
+      "resolved": true,
+      "full_word_minus_launch": 0.0015053029
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1288766686,
+      "largest_other": 0.0003110966,
+      "resolved": true,
+      "full_word_minus_launch": 0.0026370404
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5559729738,
+      "largest_other": 0.0003903545,
+      "resolved": true,
+      "full_word_minus_launch": 0.0031742614
+     }
+    }
+   },
+   "10": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1839064872,
+      "largest_other": 0.0003017516,
+      "resolved": true,
+      "full_word_minus_launch": 0.0029573747
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2204515922,
+      "largest_other": 0.0003841803,
+      "resolved": true,
+      "full_word_minus_launch": 0.0040266962
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1840482422,
+      "largest_other": 0.0002892071,
+      "resolved": true,
+      "full_word_minus_launch": 0.0019912866
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.2204180904,
+      "largest_other": 0.0003160167,
+      "resolved": true,
+      "full_word_minus_launch": 0.0018682283
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1838904586,
+      "largest_other": 0.0003761648,
+      "resolved": true,
+      "full_word_minus_launch": 0.0017896176
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.2203254723,
+      "largest_other": 0.000383518,
+      "resolved": true,
+      "full_word_minus_launch": 0.0025693763
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1839575313,
+      "largest_other": 0.0002701043,
+      "resolved": true,
+      "full_word_minus_launch": 0.0022136422
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2200601397,
+      "largest_other": 0.0004900903,
+      "resolved": true,
+      "full_word_minus_launch": 0.0023427739
+     }
+    }
+   }
+  },
+  {
+   "1": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.226220039,
+      "largest_other": 0.0002869674,
+      "resolved": true,
+      "full_word_minus_launch": 0.0009577625
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.4253073867,
+      "largest_other": 0.0003881023,
+      "resolved": true,
+      "full_word_minus_launch": 0.0005172538
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.226253894,
+      "largest_other": 0.0002629251,
+      "resolved": true,
+      "full_word_minus_launch": 0.0029481465
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.4250928896,
+      "largest_other": 0.0003906533,
+      "resolved": true,
+      "full_word_minus_launch": 0.0004973757
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2261595419,
+      "largest_other": 0.0002707279,
+      "resolved": true,
+      "full_word_minus_launch": 0.001785751
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.4252538394,
+      "largest_other": 0.0003663882,
+      "resolved": true,
+      "full_word_minus_launch": 0.0023150153
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2263154285,
+      "largest_other": 0.0003121301,
+      "resolved": true,
+      "full_word_minus_launch": 0.0004391046
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.4251981568,
+      "largest_other": 0.0004164748,
+      "resolved": true,
+      "full_word_minus_launch": 0.0043892597
+     }
+    }
+   },
+   "2": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1036176392,
+      "largest_other": 0.0001952595,
+      "resolved": true,
+      "full_word_minus_launch": 0.0011246566
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5534619118,
+      "largest_other": 0.0004288132,
+      "resolved": true,
+      "full_word_minus_launch": 0.0056303549
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1036028835,
+      "largest_other": 0.0001974106,
+      "resolved": true,
+      "full_word_minus_launch": 0.0006376138
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.553488204,
+      "largest_other": 0.0004830518,
+      "resolved": true,
+      "full_word_minus_launch": 0.0076267161
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1036330511,
+      "largest_other": 0.0002544377,
+      "resolved": true,
+      "full_word_minus_launch": 0.001967293
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5535267074,
+      "largest_other": 0.0004512574,
+      "resolved": true,
+      "full_word_minus_launch": 0.0028976964
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1036201146,
+      "largest_other": 0.0002164651,
+      "resolved": true,
+      "full_word_minus_launch": 0.0016375007
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5536411428,
+      "largest_other": 0.0004054839,
+      "resolved": true,
+      "full_word_minus_launch": 0.0027473078
+     }
+    }
+   },
+   "4": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1289370996,
+      "largest_other": 0.0002355654,
+      "resolved": true,
+      "full_word_minus_launch": 0.001580192
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5562844782,
+      "largest_other": 0.0005020018,
+      "resolved": true,
+      "full_word_minus_launch": 0.0008044762
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1288365073,
+      "largest_other": 0.000239794,
+      "resolved": true,
+      "full_word_minus_launch": 0.0004051848
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5563357376,
+      "largest_other": 0.0005219667,
+      "resolved": true,
+      "full_word_minus_launch": 0.0043561187
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1289040029,
+      "largest_other": 0.0002808666,
+      "resolved": true,
+      "full_word_minus_launch": 0.0019092741
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.5562532474,
+      "largest_other": 0.00051458,
+      "resolved": true,
+      "full_word_minus_launch": 0.0011981429
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1289373753,
+      "largest_other": 0.0002699557,
+      "resolved": true,
+      "full_word_minus_launch": 0.0012349548
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.5562344688,
+      "largest_other": 0.0004797367,
+      "resolved": true,
+      "full_word_minus_launch": 0.0021510631
+     }
+    }
+   },
+   "10": {
+    "native": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1838215496,
+      "largest_other": 0.0002460703,
+      "resolved": true,
+      "full_word_minus_launch": 0.0004466944
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2201276237,
+      "largest_other": 0.0003381985,
+      "resolved": true,
+      "full_word_minus_launch": 0.0036758879
+     }
+    },
+    "one_warm": {
+     "cold": {
+      "winning_harmonic": 1,
+      "amplitude": 0.1840697065,
+      "largest_other": 0.000341409,
+      "resolved": true,
+      "full_word_minus_launch": 0.0025943335
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.2201144988,
+      "largest_other": 0.0003393763,
+      "resolved": true,
+      "full_word_minus_launch": 0.0029338618
+     }
+    },
+    "pair_warm": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1839947055,
+      "largest_other": 0.0003789139,
+      "resolved": true,
+      "full_word_minus_launch": 0.0006231983
+     },
+     "warm": {
+      "winning_harmonic": 1,
+      "amplitude": 0.2204641533,
+      "largest_other": 0.0004693834,
+      "resolved": true,
+      "full_word_minus_launch": 0.0024874196
+     }
+    },
+    "every_booking_pair": {
+     "cold": {
+      "winning_harmonic": 0,
+      "amplitude": 0.1838866058,
+      "largest_other": 0.0003377017,
+      "resolved": true,
+      "full_word_minus_launch": 0.0020882881
+     },
+     "warm": {
+      "winning_harmonic": 0,
+      "amplitude": 0.2204254446,
+      "largest_other": 0.0003340283,
+      "resolved": true,
+      "full_word_minus_launch": 0.0011605962
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "scope": "Independent replay of the staged Mamenas–Visser downloads. The common source review binds the scientific claims; this record binds the portable deliverables.",
+  "date": "2026-11-29",
+  "auditor": "Codex independent delivery reviewer",
+  "payload_sha256": "b542d17f162ae709a1f50edaa9540b0e1adf53997ce4779444bf1afe8c91e113",
+  "delivery_sha256": "de4ccbdbad8f33291a08a63e31c497e66bb4801187734639a2e16b0562ef27ab",
+  "review_sha256": "891e81a3db4b27347aa0174fa3b3a27124ab922dce32a02fccf9a4d164c7a6c6",
+  "rows": {
+    "OW-01": {
+      "archive": "openwave/mamenas_visser/row_01/OW-01.zip",
+      "sha256": "8518231ea398a553853d26e949357b5f1c33ce3c5651025920a3566c96c98b9b",
+      "bytes": 139595,
+      "archive_members": 32,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.058,
+      "headline_output_sha256": "7e7986fb44ef40ec4b15d49f72e179a5cf5449c6a27d60365a62c1e52a4efc1b"
+    },
+    "OW-02": {
+      "archive": "openwave/mamenas_visser/row_02/OW-02.zip",
+      "sha256": "29e21870d3bda88e335c92c3decb26c86a13386ee89e03026fdae6e54eef1884",
+      "bytes": 200544,
+      "archive_members": 37,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.239,
+      "headline_output_sha256": "e41c4826f0e5bbf2b25ae11b32ad8f2e16836dae8343d196e66416fa4337b41c"
+    },
+    "OW-03": {
+      "archive": "openwave/mamenas_visser/row_03/OW-03.zip",
+      "sha256": "2f418201827dc2a32cd16f06c73e0ffb1f38dbee1b2ffc9f4abc9eaf353b1b26",
+      "bytes": 254240,
+      "archive_members": 36,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.17,
+      "headline_output_sha256": "5cb7cd7ab9899125cbe9b66928357781a392afb70965717cb7d14cc916ce6a69"
+    },
+    "OW-04": {
+      "archive": "openwave/mamenas_visser/row_04/OW-04.zip",
+      "sha256": "26526001c12a459965c1fc9bcc94fe03a34ba2ebf4f1c369a114e11c6a44e908",
+      "bytes": 233179,
+      "archive_members": 33,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.085,
+      "headline_output_sha256": "4c9322e173838c27c466082ee7e5b92c041322f8c58edc83ef7f2de357dbb76a"
+    },
+    "OW-05": {
+      "archive": "openwave/mamenas_visser/row_05/OW-05.zip",
+      "sha256": "1ee1e89e4cc7de99b803a6d020caa8fb6b0f2d6c89aa471076bb0b5732e682dd",
+      "bytes": 142991,
+      "archive_members": 32,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.094,
+      "headline_output_sha256": "290f0fbb60f821a0b1f02d27abd6ddeb5903319e010501dc79c7b9b842a51182"
+    },
+    "OW-06": {
+      "archive": "openwave/mamenas_visser/row_06/OW-06.zip",
+      "sha256": "a28eef0a0cb81a3f672d6c13e297c934caaae220125b53bb0a44d61f084ecc8f",
+      "bytes": 124967,
+      "archive_members": 31,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.134,
+      "headline_output_sha256": "04b8abe11c8fc1552dd6a66452b14f292a418040c581d660af19e8231a3b6f0c"
+    },
+    "OW-07": {
+      "archive": "openwave/mamenas_visser/row_07/OW-07.zip",
+      "sha256": "9e75395d468e32b7d9d1b9d4a91f97fbff6035453f96fc23894028d67c343658",
+      "bytes": 678718,
+      "archive_members": 32,
+      "member_digests_verified": true,
+      "clean_offline_headline": "passed",
+      "seconds": 0.13,
+      "headline_output_sha256": "cb415180f786dd903ca9d23aae0c636669eb4018841ee5f12cc06a504713cd8f"
+    }
+  },
+  "source_recovery": {
+    "source_commit": "549905e0b56d5ce2dd7fbc0c8eec3200e2b28415",
+    "bundle_sha256": "0d6bcbca7f257f5d3e95e3abbd552de903505cfc231e80b55701b7ae9a4fcb5d",
+    "git_bundle_verified": true,
+    "inventory_files_verified": 1055,
+    "full_scientific_commands_passed": 9,
+    "verifier_recovered_from": "OW-01.zip"
+  }
+}

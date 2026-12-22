@@ -24,7 +24,7 @@ Follow one hand in a common frame between sharp projections. Include
 the port turns on either side of a quiet comparison, a hold or a move.
 On the doublet D the two endpoints get inverse turns. The three
 material port labels in the L0 graph are 0, 1 and 5. In the
-[port basis](../../chime/ports.py) put
+[port basis](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) put
 
 $$
 g=(1-\sqrt5)/2,\quad d=\sqrt{1+g^2},\qquad

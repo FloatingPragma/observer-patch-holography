@@ -1,0 +1,430 @@
+{
+  "uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\"",
+  "capture": {
+    "owners": "0015eb6c84c6ca2b4cc4d06ac793ea35d5ac90e039b864a91262b46eaa03b6bb921b34901e103e3c13fb51050e03fdf85f19bef20015eb6c84c6ca2b4cc4d06ac793ea35d5ac90e039b864a91262b46eaa03b6bb921b34901e103e3c13fb51050e03fdf85f19bef3",
+    "words": "0001fc06",
+    "sign1": "0000000000000030000000000000000004010000002000007b442900e9000003f800faedca30bd791a400000000004000047000000bc009700d700220015eb7c0319",
+    "click1": "4003080203010200",
+    "sign2": "d089ac00007142b2702724a42c004a00390a01c5000d00803baa760041007eaf8838114b938a683280b540080000bc2843c1006304fe261c40f500f60072bd8caf4c",
+    "click2": "f703570523090a08",
+    "sign1000": "f351103000282026c72b729000fe08547401080524f07a92e00ae45a70181457e112f638b2b0d86200d60292df9190c7d5712483e63800aff2ab002b9e75f95857fe",
+    "click1000": "76099607fe0b7e0c",
+    "click213": "970616063a0d1b0f",
+    "click245": "d70fc70f230fb307"
+  },
+  "result": {
+    "owner_rows": [
+      6396870,
+      6396871
+    ],
+    "gateway_ports": [
+      8,
+      10
+    ],
+    "receiver_spectators": [
+      2,
+      6
+    ],
+    "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "original_gateway_minus_counts": [
+      2,
+      6
+    ],
+    "native_internal_bytes_verified": 120,
+    "native_shared_gateway_bytes_verified": 4,
+    "native_terminal_reader_bits_verified": 96,
+    "sign_probabilities": [
+      0.19001145317309387,
+      0.4134450434242648,
+      0.3965435034026413
+    ],
+    "spectator_clicks_given_shared_negative_count": [
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.0564238302744835
+      ]
+    ],
+    "spectator_clicks_by_launch": [
+      [
+        0.012252933276520881,
+        0.0564238302744835
+      ],
+      [
+        0.012252933276520883,
+        0.05642383027448351
+      ],
+      [
+        0.01225293327652089,
+        0.05642383027448353
+      ]
+    ],
+    "both_spectators_by_launch": [
+      0.0006913574275589853,
+      0.0006913574275589853,
+      0.0006913574275589856
+    ],
+    "donor_out_by_in_and_both_spectators": [
+      [
+        0.0003295109712698842,
+        0.00017812287342709818,
+        0.00026059594009661576
+      ],
+      [
+        0.0001808165434363916,
+        0.00048494355103122184,
+        2.8162362830758486e-05
+      ],
+      [
+        0.00018102991285270955,
+        2.829100310066526e-05,
+        0.0004025991246316113
+      ]
+    ],
+    "minimum_terminal_probability_across_81_bank_input_output_combinations": 0.001631623953546924,
+    "parked_first_gateway_spectator_clicks_all_launches": [
+      0.012252933276520883,
+      0.0564238302744835
+    ],
+    "maximum_overlap_change_at_first_common_turn": 1.6653345369377348e-16,
+    "one_negative_clock_gap_rad": 0.2273855325136358,
+    "maximum_booked_ruler_change_at_first_common_turn": 1.1102230246251565e-16,
+    "station_counts_by_input_for_daughters_0_1_2_plus_other": [
+      [
+        [
+          2826,
+          1533,
+          1566,
+          8382683
+        ],
+        [
+          1495,
+          4068,
+          209,
+          8382836
+        ],
+        [
+          2241,
+          221,
+          3411,
+          8382735
+        ]
+      ],
+      [
+        [
+          2678,
+          1501,
+          1494,
+          8382935
+        ],
+        [
+          1418,
+          4209,
+          241,
+          8382740
+        ],
+        [
+          2222,
+          241,
+          3442,
+          8382703
+        ]
+      ]
+    ],
+    "station_starts_per_input": 8388608,
+    "simultaneous_99_probability_margin": 0.0007107960988745912,
+    "marked_spectator_flight": {
+      "stopped_pair_response_rank": {
+        "sweeps": [
+          679,
+          556,
+          979
+        ],
+        "starts_per_cell_per_lab": 262144,
+        "predicted_pair_response": [
+          [
+            0.9481835947804186,
+            0.02202418929871495,
+            0.015420685338351645
+          ],
+          [
+            0.06768784133545795,
+            0.9698579000501013,
+            0.08195735595193596
+          ],
+          [
+            0.027012027478081926,
+            0.012699074153925223,
+            0.9225006286485276
+          ]
+        ],
+        "per_entry_simultaneous_99_error": 0.003952048203910883,
+        "laboratories": [
+          {
+            "click_counts": [
+              [
+                248424,
+                5815,
+                4024
+              ],
+              [
+                17902,
+                254438,
+                21440
+              ],
+              [
+                7040,
+                3197,
+                241866
+              ]
+            ],
+            "least_singular_value_99_lower": 0.8818112510552365
+          },
+          {
+            "click_counts": [
+              [
+                248627,
+                5793,
+                3981
+              ],
+              [
+                17620,
+                254323,
+                21608
+              ],
+              [
+                7143,
+                3273,
+                241681
+              ]
+            ],
+            "least_singular_value_99_lower": 0.8809305146209399
+          }
+        ]
+      },
+      "first_two_station_double_click_against_four_native_zeros_for_tags_1_2": [
+        245,
+        213
+      ],
+      "snapshots_verified": {
+        "1": {
+          "native_click_words": [
+            [
+              832,
+              520
+            ],
+            [
+              259,
+              2
+            ]
+          ],
+          "native_shared_byte": 3
+        },
+        "2": {
+          "native_click_words": [
+            [
+              1015,
+              1367
+            ],
+            [
+              2339,
+              2058
+            ]
+          ],
+          "native_shared_byte": 175
+        },
+        "213": {
+          "native_click_words": [
+            [
+              1687,
+              1558
+            ],
+            [
+              3386,
+              3867
+            ]
+          ],
+          "native_shared_byte": 76
+        },
+        "245": {
+          "native_click_words": [
+            [
+              4055,
+              4039
+            ],
+            [
+              3875,
+              1971
+            ]
+          ],
+          "native_shared_byte": 0
+        },
+        "1000": {
+          "native_click_words": [
+            [
+              2422,
+              1942
+            ],
+            [
+              3070,
+              3198
+            ]
+          ],
+          "native_shared_byte": 87
+        }
+      },
+      "number_of_held_clock_appointments": 500,
+      "matched_pair_discrimination": [
+        {
+          "launches": [
+            0,
+            1
+          ],
+          "predicted_mean_absolute_pair_contrast": 0.36171883213023165,
+          "held_reader_A_B": [
+            0.384,
+            0.378
+          ]
+        },
+        {
+          "launches": [
+            0,
+            2
+          ],
+          "predicted_mean_absolute_pair_contrast": 0.3591352259153904,
+          "held_reader_A_B": [
+            0.332,
+            0.36
+          ]
+        },
+        {
+          "launches": [
+            1,
+            2
+          ],
+          "predicted_mean_absolute_pair_contrast": 0.31981566720102816,
+          "held_reader_A_B": [
+            0.34,
+            0.326
+          ]
+        }
+      ],
+      "simultaneous_99_margin_per_reader": 0.16840518799343554,
+      "number_of_parked_dates_with_any_different_peer_rate": 0
+    },
+    "prepared_common_clock_rungs": {
+      "rung_phases_rad": [
+        -0.2273855325136357,
+        0.0,
+        0.2273855325136357
+      ],
+      "first_gateway_minus_probability": 0.3117980885188575,
+      "daughter_lower_middle_upper_and_two_middle_products": {
+        "active_first_gateway": [
+          1.2439373252841675e-05,
+          0.0007731409320994458,
+          0.01240741475505725
+        ],
+        "parked_first_gateway": [
+          1.7777602541584914e-05,
+          0.0009122954585171051,
+          0.011704095106244745
+        ],
+        "all_turns_parked": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "fresh_starts_per_station_arm": 536870912,
+      "stations": [
+        {
+          "phase_readings_radians": [
+            -0.22745290127926038,
+            -1.7616897819603895e-05,
+            0.2274308397697086
+          ],
+          "rung_counts_by_arm": {
+            "active_first_gateway": [
+              6689,
+              414881,
+              6662116,
+              529787226
+            ],
+            "parked_first_gateway": [
+              9575,
+              490555,
+              6279222,
+              530091560
+            ],
+            "all_turns_parked": [
+              0,
+              0,
+              0,
+              536870912
+            ]
+          }
+        },
+        {
+          "phase_readings_radians": [
+            -0.22740882329453455,
+            6.826966990355046e-05,
+            0.227392423794336
+          ],
+          "rung_counts_by_arm": {
+            "active_first_gateway": [
+              6742,
+              415663,
+              6664032,
+              529784475
+            ],
+            "parked_first_gateway": [
+              9374,
+              489605,
+              6281309,
+              530090624
+            ],
+            "all_turns_parked": [
+              0,
+              0,
+              0,
+              536870912
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

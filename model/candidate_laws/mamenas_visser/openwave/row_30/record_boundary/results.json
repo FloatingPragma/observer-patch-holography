@@ -1,0 +1,322 @@
+{
+  "schema": "oph.mv.shared_boundary_sign.v1",
+  "shots_per_bank": 4294967296,
+  "bins": [
+    "no emission or blank exposure rejected",
+    "another gate",
+    "registered gate plus",
+    "registered gate minus"
+  ],
+  "boards": [
+    {
+      "cells": 1,
+      "live_material_ports": 12,
+      "component_owners": 1,
+      "one_sided_boundary_gates": 0,
+      "ports_with_a_possible_material_or_incident_notice": 12,
+      "owners_with_a_possible_material_or_incident_notice": 1,
+      "gates_with_two_always_blank_endpoints": 0,
+      "registered_boundary": null
+    },
+    {
+      "cells": 20,
+      "live_material_ports": 192,
+      "component_owners": 16,
+      "one_sided_boundary_gates": 8,
+      "ports_with_a_possible_material_or_incident_notice": 200,
+      "owners_with_a_possible_material_or_incident_notice": 20,
+      "gates_with_two_always_blank_endpoints": 122,
+      "registered_boundary": {
+        "interior_port": 3,
+        "outside_port": 48,
+        "earliest_stop": 3,
+        "negative_per_emitted": 1.61e-10,
+        "terminal_outside_material_excitation": 0
+      }
+    },
+    {
+      "cells": 80,
+      "live_material_ports": 48,
+      "component_owners": 4,
+      "one_sided_boundary_gates": 6,
+      "ports_with_a_possible_material_or_incident_notice": 54,
+      "owners_with_a_possible_material_or_incident_notice": 9,
+      "gates_with_two_always_blank_endpoints": 2391,
+      "registered_boundary": {
+        "interior_port": 1,
+        "outside_port": 38,
+        "earliest_stop": 1,
+        "negative_per_emitted": 0.00018926027,
+        "terminal_outside_material_excitation": 0
+      }
+    },
+    {
+      "cells": 320,
+      "live_material_ports": 48,
+      "component_owners": 4,
+      "one_sided_boundary_gates": 6,
+      "ports_with_a_possible_material_or_incident_notice": 54,
+      "owners_with_a_possible_material_or_incident_notice": 9,
+      "gates_with_two_always_blank_endpoints": 9951,
+      "registered_boundary": {
+        "interior_port": 1,
+        "outside_port": 38,
+        "earliest_stop": 1,
+        "negative_per_emitted": 4.7315067e-05,
+        "terminal_outside_material_excitation": 0
+      }
+    }
+  ],
+  "labs": [
+    {
+      "seed": 3009917,
+      "settings": [
+        {
+          "cells": 20,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499206349206,
+            0.000793650713,
+            8.1e-11
+          ],
+          "counts": [
+            2147450383,
+            2144110025,
+            3406888,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 20,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499206349206,
+            0.000793650794,
+            0.0
+          ],
+          "counts": [
+            2147462735,
+            2144093536,
+            3411025,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 80,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499801587302,
+            0.000103782564,
+            9.4630135e-05
+          ],
+          "counts": [
+            2147477345,
+            2146638877,
+            445375,
+            405699
+          ],
+          "negative_interval_99": [
+            9.3874522e-05,
+            9.5046297e-05
+          ]
+        },
+        {
+          "cells": 80,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499801587302,
+            0.000198412698,
+            0.0
+          ],
+          "counts": [
+            2147498708,
+            2146615992,
+            852596,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 320,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499950396825,
+            2.5945641e-05,
+            2.3657534e-05
+          ],
+          "counts": [
+            2147474350,
+            2147280460,
+            111129,
+            101357
+          ],
+          "negative_interval_99": [
+            2.330735e-05,
+            2.3893182e-05
+          ]
+        },
+        {
+          "cells": 320,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499950396825,
+            4.9603175e-05,
+            0.0
+          ],
+          "counts": [
+            2147498243,
+            2147256013,
+            213040,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 3009941,
+      "settings": [
+        {
+          "cells": 20,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499206349206,
+            0.000793650713,
+            8.1e-11
+          ],
+          "counts": [
+            2147484989,
+            2144074317,
+            3407990,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 20,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499206349206,
+            0.000793650794,
+            0.0
+          ],
+          "counts": [
+            2147412907,
+            2144149144,
+            3405245,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 80,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499801587302,
+            0.000103782564,
+            9.4630135e-05
+          ],
+          "counts": [
+            2147448810,
+            2146665696,
+            446152,
+            406638
+          ],
+          "negative_interval_99": [
+            9.4092472e-05,
+            9.5265602e-05
+          ]
+        },
+        {
+          "cells": 80,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499801587302,
+            0.000198412698,
+            0.0
+          ],
+          "counts": [
+            2147430985,
+            2146684193,
+            852118,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        },
+        {
+          "cells": 320,
+          "preparation": "actual emission",
+          "probabilities": [
+            0.5,
+            0.499950396825,
+            2.5945641e-05,
+            2.3657534e-05
+          ],
+          "counts": [
+            2147496609,
+            2147257923,
+            111224,
+            101540
+          ],
+          "negative_interval_99": [
+            2.3349694e-05,
+            2.3936054e-05
+          ]
+        },
+        {
+          "cells": 320,
+          "preparation": "matched blank",
+          "probabilities": [
+            0.5,
+            0.499950396825,
+            4.9603175e-05,
+            0.0
+          ],
+          "counts": [
+            2147470694,
+            2147283431,
+            213171,
+            0
+          ],
+          "negative_interval_99": [
+            0.0,
+            2.363e-09
+          ]
+        }
+      ]
+    }
+  ]
+}

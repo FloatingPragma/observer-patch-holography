@@ -1,0 +1,77 @@
+{
+  "source_row_port": [
+    6396870,
+    8
+  ],
+  "peer_row_port": [
+    6396871,
+    10
+  ],
+  "capture_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+  "original_internal_booking_bytes_verified": 180,
+  "original_shared_exchange_bytes_verified": 3,
+  "original_detector_bits_verified": 240,
+  "coulomb_clock_on_X": {
+    "calibration_edge": [
+      0,
+      1
+    ],
+    "clock_gain": 0.1815927514,
+    "dark_probabilities_original_mark": [
+      0.0907963757,
+      0.0605309171
+    ],
+    "dark_probabilities_fresh_clear_reference": [
+      0.0605309171,
+      0.0907963757
+    ],
+    "source_minus_clear_reference_coulomb_units": 1.0,
+    "scope": "Calibrated finite Coulomb-source family. On the original marked peer the excess relative to that peer's marked inventory is zero. No SI conversion."
+  },
+  "recorded_epochs": [
+    {
+      "sweep": 1,
+      "recorded_shared_byte": 3,
+      "original_minus_signs": 2,
+      "exchange_expectation": 0.619977094,
+      "calculated_internal_pair_spin_0_1_2_weights": [
+        0.206659031,
+        0.190011453,
+        0.603329516
+      ]
+    },
+    {
+      "sweep": 2,
+      "recorded_shared_byte": 175,
+      "original_minus_signs": 6,
+      "exchange_expectation": 0.028130744,
+      "calculated_internal_pair_spin_0_1_2_weights": [
+        0.009376915,
+        0.485934628,
+        0.504688457
+      ]
+    },
+    {
+      "sweep": 1000,
+      "recorded_shared_byte": 87,
+      "original_minus_signs": 5,
+      "exchange_expectation": 0.277158354,
+      "calculated_internal_pair_spin_0_1_2_weights": [
+        0.092386118,
+        0.361420823,
+        0.546193059
+      ]
+    }
+  ],
+  "replayed_gateway_signs": 8000,
+  "replayed_minus": 2623,
+  "exchange_expectation_min_mean_max": [
+    7.26e-07,
+    0.344313715,
+    0.999762285
+  ],
+  "odd_herald_internal_j": 1,
+  "single_triplet_internal_casimir_J2": 2,
+  "two_identical_independent_X_preparations_exchange_expectation": 1,
+  "scope": "Original X launch, independently prepared sharp marked source and peer. The internal angular chart labels the antisymmetric correlation of two marks. Physical field spin, statistics of whole identified carriers and signed electron vs positron calibration require separate source premises."
+}

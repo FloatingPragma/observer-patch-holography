@@ -1,0 +1,492 @@
+{
+  "booking": {
+    "owner_row": 7961444,
+    "internal_ports": [
+      8,
+      9
+    ],
+    "sweep_1_and_2_internal_bytes": [
+      54,
+      78
+    ],
+    "intervening_gateway_ports": [
+      8,
+      10
+    ],
+    "intervening_gateway_byte": 42,
+    "archive_inputs": {
+      "donor_row_port": [
+        7961449,
+        10
+      ],
+      "receiver_row_port": [
+        7961444,
+        8
+      ],
+      "source_receipt_sha256": "4c6e24b9b8059bd1921f1f86474f14100731b3dc9fe2ead848e133bae7b62dfe",
+      "archive_shared_byte": 42,
+      "archived_click_words_donor_receiver": [
+        [
+          1371,
+          3739
+        ],
+        [
+          1231,
+          3310
+        ]
+      ],
+      "independent_archive_counts": {
+        "internal_bank_bytes": 60,
+        "shared_bank_bytes": 1,
+        "terminal_bits": 48
+      },
+      "first_receiving_seam_following_sweep": [
+        8,
+        9
+      ],
+      "marked_partner_port": 9,
+      "original_second_booking_byte": 78,
+      "second_sign_bank_sha256": "2e545bb566446ae450dea2e9937232e1f984df67c7dc9c9d270aaa97eeeac107"
+    }
+  },
+  "fixed_plane_test": {
+    "distinct_nonparallel_rotation_axes_cross_norm_max": 0.326777405257,
+    "trace_free_gram_eigenvalues": [
+      0.001712081251,
+      0.0051251059,
+      0.260765023382,
+      0.262119010376,
+      0.262477104633,
+      0.267250259062,
+      0.958702801184,
+      0.958708943969
+    ],
+    "lower_endpoint_checked_by_factorization": 0.000856,
+    "factorized_identity_residual_maximum_row_sum": 0.0,
+    "lower_bound_on_average_axial_leakage_for_any_fixed_complex_two_plane": 0.00014266666666666667
+  },
+  "transported_plane_calibration": {
+    "calibration_shots_per_station_and_setting": 16777216,
+    "bank_seeds": [
+      845221,
+      845229
+    ],
+    "simultaneous_99_probability_margin": 0.000557322338,
+    "simultaneous_99_upper_bound_for_leakage_with_transported_axes": 3.1409953e-05
+  },
+  "held": [
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7157293,
+          1445495,
+          8177409,
+          7226955,
+          8179572,
+          3592114
+        ],
+        [
+          7156310,
+          1443651,
+          8173815,
+          7227623,
+          8178262,
+          3590520
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.00081174334,
+        0.00081174334
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          3.7881e-08,
+          3.7881e-08
+        ],
+        [
+          9.676e-08,
+          9.676e-08
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 501,
+      "recorded_internal_and_gateway_words": [
+        62,
+        17
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7314921,
+          1215190,
+          8242203,
+          7038498,
+          8178353,
+          3703750
+        ],
+        [
+          7319839,
+          1217566,
+          8239527,
+          7038725,
+          8175569,
+          3702029
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.0,
+        0.0
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          8.569e-08,
+          8.569e-08
+        ],
+        [
+          5.098e-09,
+          5.098e-09
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 503,
+      "recorded_internal_and_gateway_words": [
+        1,
+        131
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7517794,
+          960751,
+          8293993,
+          6782493,
+          8191517,
+          3798685
+        ],
+        [
+          7517425,
+          962471,
+          8297086,
+          6778572,
+          8191166,
+          3798757
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.001125732563,
+        0.001125732563
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          1.1915e-08,
+          1.1915e-08
+        ],
+        [
+          6.325e-08,
+          6.325e-08
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 505,
+      "recorded_internal_and_gateway_words": [
+        200,
+        155
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7160291,
+          1444772,
+          8176477,
+          7222523,
+          8182078,
+          3587571
+        ],
+        [
+          7155486,
+          1442868,
+          8173701,
+          7221966,
+          8178970,
+          3590434
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.00081174334,
+        0.00081174334
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          2.07144e-07,
+          2.07144e-07
+        ],
+        [
+          1.903e-09,
+          1.903e-09
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 509,
+      "recorded_internal_and_gateway_words": [
+        66,
+        10
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7520741,
+          960283,
+          8293937,
+          6782882,
+          8191726,
+          3802826
+        ],
+        [
+          7519144,
+          962403,
+          8298414,
+          6781407,
+          8189669,
+          3799884
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.001125732563,
+        0.001125732563
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          1.13116e-07,
+          1.13116e-07
+        ],
+        [
+          1.331e-08,
+          1.331e-08
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 513,
+      "recorded_internal_and_gateway_words": [
+        89,
+        159
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7077454,
+          1586778,
+          8115760,
+          7318461,
+          8194930,
+          3488084
+        ],
+        [
+          7073955,
+          1583351,
+          8117426,
+          7315868,
+          8196075,
+          3490556
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.002169263424,
+        0.002169263424
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          1.2861e-08,
+          1.2861e-08
+        ],
+        [
+          3.074e-08,
+          3.074e-08
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 517,
+      "recorded_internal_and_gateway_words": [
+        141,
+        2
+      ]
+    },
+    {
+      "six_calibration_minus_counts_by_station": [
+        [
+          7318388,
+          1217961,
+          8239994,
+          7037411,
+          8175294,
+          3704225
+        ],
+        [
+          7319294,
+          1217470,
+          8239266,
+          7038365,
+          8176841,
+          3701433
+        ]
+      ],
+      "frozen_axis_leakage_per_circular_offer": [
+        0.0,
+        0.0
+      ],
+      "transported_axis_leakage_per_circular_offer_by_station": [
+        [
+          2.7449e-08,
+          2.7449e-08
+        ],
+        [
+          3.91e-09,
+          3.91e-09
+        ]
+      ],
+      "independent_transported_axial_click_counts_by_station_and_tag": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "independent_99_upper_bound_by_station_and_tag": [
+        [
+          4.115354e-06,
+          4.115354e-06
+        ],
+        [
+          4.115354e-06,
+          4.115354e-06
+        ]
+      ],
+      "sweep": 521,
+      "recorded_internal_and_gateway_words": [
+        113,
+        88
+      ]
+    }
+  ]
+}

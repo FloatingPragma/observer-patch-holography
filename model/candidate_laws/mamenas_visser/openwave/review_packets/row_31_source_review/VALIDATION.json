@@ -1,0 +1,116 @@
+{
+  "source_sha256": "3b8ebe9dd0f77972ed043b9a057c02f469537feb16df20b5a48a0eef198e2471",
+  "previous_sha256": "fa487efa1353399bf9d86432ce46c3e12d16fe0123fed3568f287538869d0872",
+  "clean_extraction": true,
+  "network_required": false,
+  "python": "3.12.6",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "system": "Darwin arm64",
+  "commands": [
+    {
+      "job": "headline",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/headline.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.27,
+      "output": "{\n  \"311941\": {\n    \"binding_intervals\": [\n      [\n        0.24504713162,\n        0.245962034285\n      ],\n      [\n        0.108062333995,\n        0.108876575607\n      ],\n      [\n        0.0596313386527,\n        0.0604099915339\n      ]\n    ],\n    \"transition_13_14\": [\n      [\n        1.17950287355,\n        1.18375086202\n      ],\n      [\n        1.24365389194,\n        1.24802691479\n      ]\n    ],\n    \"mean_radii\": [\n      16.6265491932,\n      67.6667795894,\n      153.168056972,\n      259.320132742\n    ]\n  },\n  \"311957\": {\n    \"binding_intervals\": [\n      [\n        0.245017553102,\n        0.245966613198\n      ],\n      [\n        0.108024129524,\n        0.10886876138\n      ],\n      [\n        0.059598115996,\n        0.0604058333547\n      ]\n    ],\n    \"transition_13_14\": [\n      [\n        1.17943465093,\n        1.18384122942\n      ],\n      [\n        1.24357655744,\n        1.24811282385\n      ]\n    ],\n    \"mean_radii\": [\n      16.6266439261,\n      67.6692005417,\n      153.126870124,\n      259.370213294\n    ]\n  }\n}"
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.coulomb_spectrum",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 10.809,
+      "output": "All finite source controls, local material banks and three successive hydrogenic binding comparisons pass."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.coulomb_spectrum.controls",
+        "--check"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 12.766,
+      "output": "131,072 full source trajectories and three relocated one-tag controls reproduced."
+    },
+    {
+      "job": "cross_review",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/review/audit_check.py",
+        "."
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 26.589,
+      "output": "Independent supports: 36 radial settings / two actual postings, 1434 direct complex eigenphases, max phase difference 5.8e-13.\nThree-coordinate ratios and first two absolute dipoles: {\"29/balanced\": [2.100701801, 6.0607406, 1.3626802], \"29/sharp\": [1.219600685, 1.452374, 0.9683452], \"59/balanced\": [1.394496989, 5.3164232, 2.9631951], \"59/sharp\": [1.138241693, 1.4173853, 0.6573573]}\nFour local radial bindings pass the registered test. The supplied chart, source and clock remain material to upstream full credit."
+    },
+    {
+      "job": "full",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.three_coordinate_orbitals"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 36.266,
+      "output": "Cubic source, angular work and coincidence instrument verified on both guide products."
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.coulomb_spectrum",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 1.053,
+      "output": "FAIL: source-off radial probe has no negative standing binding"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/headline.py",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.153,
+      "output": "FAIL: parked source has no four bound readings"
+    },
+    {
+      "job": "mutations",
+      "arguments": [
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_31.three_coordinate_orbitals",
+        "--mutate"
+      ],
+      "return_code": 1,
+      "elapsed_seconds": 0.895,
+      "output": "Parked material coincidence hand, code error 1.01163"
+    },
+    {
+      "job": "previous full manifest",
+      "arguments": [
+        "verify_manifest.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.038,
+      "output": "Verified 34 packet files."
+    },
+    {
+      "job": "packaged entry point",
+      "arguments": [
+        "replay.py"
+      ],
+      "return_code": 0,
+      "elapsed_seconds": 0.235,
+      "output": "{\n  \"311941\": {\n    \"binding_intervals\": [\n      [\n        0.24504713162,\n        0.245962034285\n      ],\n      [\n        0.108062333995,\n        0.108876575607\n      ],\n      [\n        0.0596313386527,\n        0.0604099915339\n      ]\n    ],\n    \"transition_13_14\": [\n      [\n        1.17950287355,\n        1.18375086202\n      ],\n      [\n        1.24365389194,\n        1.24802691479\n      ]\n    ],\n    \"mean_radii\": [\n      16.6265491932,\n      67.6667795894,\n      153.168056972,\n      259.320132742\n    ]\n  },\n  \"311957\": {\n    \"binding_intervals\": [\n      [\n        0.245017553102,\n        0.245966613198\n      ],\n      [\n        0.108024129524,\n        0.10886876138\n      ],\n      [\n        0.059598115996,\n        0.0604058333547\n      ]\n    ],\n    \"transition_13_14\": [\n      [\n        1.17943465093,\n        1.18384122942\n      ],\n      [\n        1.24357655744,\n        1.24811282385\n      ]\n    ],\n    \"mean_radii\": [\n      16.6266439261,\n      67.6692005417,\n      153.126870124,\n      259.370213294\n    ]\n  }\n}"
+    }
+  ]
+}

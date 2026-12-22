@@ -1,0 +1,39 @@
+{
+  "preparation": "one load on one cell, all seam memories blank",
+  "seam_dwell": "address one contact while other contacts and references are parked",
+  "triangle_addresses": [
+    0,
+    1,
+    5
+  ],
+  "finite_field_prime": 97,
+  "image_of_exp_i_pi_over_16": 19,
+  "triangle_lie_determinant_mod_prime": 89,
+  "triangle_effect_determinant_mod_prime": 66,
+  "one_cell_unitary_lie_dimension": 144,
+  "one_cell_reversible_response_dimension": 143,
+  "one_cell_address_effect_span_dimension": 144,
+  "interference_at_t_pi_over_16": {
+    "active_addresses_in_order": [
+      0,
+      1,
+      5
+    ],
+    "native": [
+      0.448825579546,
+      0.546370740554,
+      0.004803679899
+    ],
+    "idle_middle_contact": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "exchange_only_control": [
+      0.992794480151,
+      0.00240183995,
+      0.004803679899
+    ],
+    "other_nine_addresses_each": 0
+  }
+}

@@ -1,0 +1,80 @@
+--- propagation.cpp
++++ tagged.cpp
+@@ -6,6 +6,7 @@
+ #include <atomic>
+ #include <cmath>
+ #include <cstdint>
++#include <cstdlib>
+ #include <fstream>
+ #include <iostream>
+ #include <stdexcept>
+@@ -110,6 +111,7 @@
+   uint64_t seed;
+ };
+ struct Records {
++  std::vector<uint8_t> public_tape;
+   uint16_t source_pair = 65535, precursor_minus = 65535;
+   std::array<std::vector<uint16_t>, 8> cells;
+ };
+@@ -130,6 +132,8 @@
+     touched[m.incumbent] = 1;
+   }
+   Records rec;
++  const bool keep_tape = std::getenv("MV_LOG_SERVICE") != nullptr;
++  if (keep_tape) rec.public_tape.assign((j.horizon * m.count + 7) / 8, 0);
+   int channels = m.shots == 1 ? 8 : 4;
+   for (int k = 0; k < channels; ++k)
+     rec.cells[k].assign(m.cells, k == 2 || k == 3 ? 0 : j.horizon + 1);
+@@ -168,7 +172,10 @@
+         if (j.env != 5 || j.mode < 4 || m.probe_cell == j.source)
+           throw std::runtime_error("separate probe requires a distinct collar in the calibrated host");
+         int probe_port = 12 * m.probe_cell;
+-        sector[probe_port] ^= 1;
++        // The two conjugate circular eigenlines are physical launch preparations.
++        const char *helicity = std::getenv("MV_RAY_HELICITY");
++        if (!helicity) throw std::runtime_error("missing launch helicity");
++        v[probe_port] = m.eigen[std::stoi(helicity) == 0 ? 0 : 2];
+         touched[probe_port] = 1;
+       }
+     }
+@@ -183,6 +190,10 @@
+       int count = m.shots == 8 ? rng.eight(prob) : (rng.unit() < prob);
+       if (!count)
+         continue;
++      if (keep_tape && t > 0) {
++        int bit = (t - 1) * m.count + idx;
++        rec.public_tape[bit / 8] |= uint8_t(1u << (bit % 8));
++      }
+       if (t > 0) {
+         int ca = a / 12, cb = b / 12;
+         if (ca == cb) {
+@@ -236,6 +247,16 @@
+   }
+   Input m;
+   load(m, argv[1]);
++  if (std::getenv("MV_CALIBRATE_HELICITY")) {
++    for (int h = 0; h < 2; ++h) {
++      Random rng{881403u + 983u * unsigned(h)};
++      const double p = minus_prob(m.eigen[0], m.eigen[h ? 2 : 0], true);
++      int hits = 0;
++      for (int i = 0; i < 8192; ++i) hits += rng.unit() < p;
++      std::cout << h << " " << p << " " << hits << "\n";
++    }
++    return 0;
++  }
+   if (argc >= 7) {
+     m.shots = std::stoi(argv[5]);
+     m.incumbent = 12 * std::stoi(argv[6]);
+@@ -275,6 +296,12 @@
+       for (const auto &a : r.cells)
+         f.write(reinterpret_cast<const char *>(a.data()), a.size() * 2);
+     }
++    if (std::getenv("MV_LOG_SERVICE")) {
++      std::ofstream tape(std::string(argv[3]) + "/" + j.tag + ".bits", std::ios::binary);
++      for (const auto &r : data)
++        tape.write(reinterpret_cast<const char *>(r.public_tape.data()), r.public_tape.size());
++      if (!tape) throw std::runtime_error("cannot save public signs");
++    }
+     if (!f)
+       throw std::runtime_error("cannot save receipts");
+     std::cout << j.tag << " " << j.reps << "\n" << std::flush;

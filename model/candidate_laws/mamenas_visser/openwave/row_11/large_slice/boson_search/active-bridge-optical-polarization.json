@@ -1,0 +1,347 @@
+{
+  "target": {
+    "low_and_high_rows": [
+      9322116,
+      9322124
+    ],
+    "low_and_high_ports": [
+      8,
+      10
+    ],
+    "lower_gateway_slot": 0,
+    "owner_addresses": [
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357558827429",
+      "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357558827437"
+    ],
+    "sector_words": [
+      142,
+      575
+    ],
+    "original_reader_words": {
+      "1": [
+        [
+          3100,
+          3072
+        ],
+        [
+          1472,
+          1472
+        ]
+      ],
+      "1000": [
+        [
+          3884,
+          3882
+        ],
+        [
+          1487,
+          1487
+        ]
+      ]
+    },
+    "source_nomination_section_sha256": "97e63cfc00303da89772acb87b4114384ba1d0ef637b52921f277491b709256d",
+    "enrollment_sha256": "54d1f4b0a085f9eeac83fbc5e929648c982b9a0c50c1cfe4f65846434dad3cd5",
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "word_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+    "reader_words_sha256": {
+      "1": "2aba601101867f0fb92fe2008b8169b77b59d80afb500cc948674ee59a7e25b0",
+      "1000": "edf6809f31914a0b6ed5b3aa768751824ea1b2a52cfa99bc44bee9c98c5de044"
+    },
+    "nominated_owners": 78,
+    "unique_active_links": 78
+  },
+  "physical_chart_h_v_chord": [
+    [
+      0.32331790743,
+      0.946290405074,
+      -0.0
+    ],
+    [
+      -0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      -0.946290405074,
+      0.32331790743,
+      0.0
+    ]
+  ],
+  "interpreted_mode": "single-booking controlled transverse launch at the active gateway after the original internal sweep",
+  "original_terminal_bits_verified": 96,
+  "independent_fresh_station_seeds": [
+    353041,
+    353053
+  ],
+  "fresh_trials_per_station_per_launch_per_booking": 512,
+  "exact_helicity_sign_and_terminal_probability_gap_all_1000_bookings": 0,
+  "simultaneous_99_fresh_probability_contrast_margin": 0.005513911,
+  "windows": [
+    {
+      "sweeps": [
+        1,
+        500
+      ],
+      "opposed_launches": {
+        "H/V": {
+          "mean_absolute_native_terminal_probability_gap": 0.077757633,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            0.076785156,
+            0.078476562
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              166528,
+              178059
+            ],
+            [
+              166268,
+              178416
+            ]
+          ]
+        },
+        "D/A": {
+          "mean_absolute_native_terminal_probability_gap": 0.078237765,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            0.078699219,
+            0.077792969
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              177832,
+              167115
+            ],
+            [
+              177422,
+              167353
+            ]
+          ]
+        },
+        "R/L": {
+          "mean_absolute_native_terminal_probability_gap": 0.0,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            -0.000378906,
+            -0.001851562
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              172177,
+              172274
+            ],
+            [
+              172193,
+              172667
+            ]
+          ]
+        }
+      },
+      "rms_singular_values_terminal_stokes_jacobian": [
+        0.069297419,
+        0.055131393,
+        0.0
+      ]
+    },
+    {
+      "sweeps": [
+        501,
+        1000
+      ],
+      "opposed_launches": {
+        "H/V": {
+          "mean_absolute_native_terminal_probability_gap": 0.074046513,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            0.075109375,
+            0.076460938
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              172632,
+              183106
+            ],
+            [
+              171978,
+              183152
+            ]
+          ]
+        },
+        "D/A": {
+          "mean_absolute_native_terminal_probability_gap": 0.079483792,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            0.080824219,
+            0.080972656
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              182635,
+              173358
+            ],
+            [
+              182649,
+              172836
+            ]
+          ]
+        },
+        "R/L": {
+          "mean_absolute_native_terminal_probability_gap": 0.0,
+          "terminal_gap_same_fixed_comparison_bank": 0,
+          "fresh_station_signed_probability_contrasts": [
+            0.000542969,
+            -8.2031e-05
+          ],
+          "fresh_unweighted_terminal_clicks_by_station_and_launch": [
+            [
+              178104,
+              177965
+            ],
+            [
+              178196,
+              178217
+            ]
+          ]
+        }
+      },
+      "rms_singular_values_terminal_stokes_jacobian": [
+        0.066186276,
+        0.05592039,
+        0.0
+      ]
+    }
+  ],
+  "prepared_references": {
+    "scope": "Fresh source AND receiving preparations on the existing clear gateway. The archived launch and receiving references are real.",
+    "launch_order": [
+      "H",
+      "V",
+      "D",
+      "A",
+      "R",
+      "L"
+    ],
+    "trials_per_setting_per_station": 262144,
+    "fresh_station_seeds": [
+      881711,
+      881719
+    ],
+    "prepared_terminal_response_rank_at_unpolarized_input": 3,
+    "simultaneous_99_margin_on_48_terminal_probabilities": 0.004182041,
+    "receiving_references": {
+      "H": {
+        "terminal_probabilities_launch_order_H_V_D_A_R_L": [
+          0.895465531,
+          0.908559482,
+          0.908458461,
+          0.908458461,
+          0.908458461,
+          0.908458461
+        ],
+        "fresh_terminal_counts_by_station": [
+          [
+            234725,
+            238086,
+            237892,
+            237844,
+            238005,
+            238309
+          ],
+          [
+            234622,
+            238168,
+            238263,
+            238202,
+            238224,
+            238041
+          ]
+        ]
+      },
+      "D": {
+        "terminal_probabilities_launch_order_H_V_D_A_R_L": [
+          0.783024086,
+          0.783024086,
+          0.947732765,
+          0.646477734,
+          0.783024086,
+          0.783024086
+        ],
+        "fresh_terminal_counts_by_station": [
+          [
+            205517,
+            205365,
+            248500,
+            169315,
+            205366,
+            205174
+          ],
+          [
+            205378,
+            205496,
+            248318,
+            169729,
+            205377,
+            205544
+          ]
+        ]
+      },
+      "R": {
+        "terminal_probabilities_launch_order_H_V_D_A_R_L": [
+          0.883995136,
+          0.883995136,
+          0.883995136,
+          0.883995136,
+          0.947732765,
+          0.807361169
+        ],
+        "fresh_terminal_counts_by_station": [
+          [
+            231360,
+            231464,
+            231730,
+            231886,
+            248604,
+            211479
+          ],
+          [
+            232041,
+            231832,
+            231921,
+            231596,
+            248439,
+            211557
+          ]
+        ]
+      },
+      "L": {
+        "terminal_probabilities_launch_order_H_V_D_A_R_L": [
+          0.883995136,
+          0.883995136,
+          0.883995136,
+          0.883995136,
+          0.807361169,
+          0.947732765
+        ],
+        "fresh_terminal_counts_by_station": [
+          [
+            231634,
+            231859,
+            231733,
+            231674,
+            211836,
+            248334
+          ],
+          [
+            231675,
+            232168,
+            231729,
+            231881,
+            211775,
+            248401
+          ]
+        ]
+      }
+    }
+  }
+}

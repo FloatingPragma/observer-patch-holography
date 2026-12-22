@@ -1,0 +1,1061 @@
+{
+ "schema": "mv.ow07.retained-two-core.v1",
+ "shots_per_setting": 67108864,
+ "source_port": 4,
+ "triangle": [
+  4,
+  2,
+  3
+ ],
+ "protocol_sha256": "8b34db034702cb852fec0740a09c3a2f35853cbd4c1dfdca6f4fe31140236918",
+ "raw_sha256_uncompressed": "574cb99828dfb5e7aff0f32c650b3bc7aa5e63c5d310484be8120c56fb85536a",
+ "confidence": 0.99,
+ "labs": [
+  {
+   "seed": 732031,
+   "clock_stops": {
+    "1": 4,
+    "2": 8,
+    "3": 10,
+    "6": 21
+   },
+   "banks": {
+    "forward/bell/home/0": {
+     "both_source_heralds": 2379395,
+     "three_moves": 298308,
+     "route_probability": [
+      0.12436179,
+      0.12638571
+     ],
+     "per_original_pair": [
+      0.00440696,
+      0.00448353
+     ],
+     "joint_bell_passes": 33046,
+     "joint_bell_interval": [
+      0.10808795,
+      0.11350784
+     ]
+    },
+    "forward/bell/crossed/0": {
+     "both_source_heralds": 2377755,
+     "three_moves": 297151,
+     "route_probability": [
+      0.12396271,
+      0.12598456
+     ],
+     "per_original_pair": [
+      0.0043898,
+      0.00446622
+     ],
+     "joint_bell_passes": 297151,
+     "joint_bell_interval": [
+      0.99995417,
+      1.0
+     ]
+    },
+    "forward/bell/fresh/0": {
+     "both_source_heralds": 2374434,
+     "three_moves": 0,
+     "route_probability": [
+      0.0,
+      5.74e-06
+     ],
+     "per_original_pair": [
+      0.0,
+      2.1e-07
+     ],
+     "joint_bell_passes": 0,
+     "joint_bell_interval": null
+    },
+    "forward/identical/registered/0": {
+     "both_source_heralds": 2377046,
+     "three_moves": 296891,
+     "route_probability": [
+      0.1238907,
+      0.12591235
+     ],
+     "per_original_pair": [
+      0.00438594,
+      0.00446233
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 296891,
+       "minus": 0,
+       "X_or_Y": [
+        0.99990827,
+        1.0
+       ]
+      }
+     }
+    },
+    "forward/identical/registered/1": {
+     "both_source_heralds": 2377753,
+     "three_moves": 296093,
+     "route_probability": [
+      0.1235194,
+      0.12553816
+     ],
+     "per_original_pair": [
+      0.0043741,
+      0.00445038
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148162,
+       "minus": 147931,
+       "X_or_Y": [
+        -0.00788433,
+        0.00944457
+       ]
+      }
+     }
+    },
+    "forward/identical/odd_contact/0": {
+     "both_source_heralds": 2375988,
+     "three_moves": 297580,
+     "route_probability": [
+      0.12423488,
+      0.12625938
+     ],
+     "per_original_pair": [
+      0.00439616,
+      0.00447264
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 297580,
+       "X_or_Y": [
+        -1.0,
+        -0.99990849
+       ]
+      }
+     }
+    },
+    "forward/identical/odd_contact/1": {
+     "both_source_heralds": 2376127,
+     "three_moves": 296830,
+     "route_probability": [
+      0.12391307,
+      0.12593526
+     ],
+     "per_original_pair": [
+      0.00438503,
+      0.00446141
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148276,
+       "minus": 148554,
+       "X_or_Y": [
+        -0.00959019,
+        0.00771716
+       ]
+      }
+     }
+    },
+    "forward/opposite/registered/0": {
+     "both_source_heralds": 2381337,
+     "three_moves": 297802,
+     "route_probability": [
+      0.12404856,
+      0.12606948
+     ],
+     "per_original_pair": [
+      0.00439946,
+      0.00447596
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 149192,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981747,
+        1.0
+       ]
+      },
+      "++-11": {
+       "plus": 0,
+       "minus": 148610,
+       "X_or_Y": [
+        -1.0,
+        -0.99981676
+       ]
+      }
+     }
+    },
+    "forward/opposite/registered/1": {
+     "both_source_heralds": 2380255,
+     "three_moves": 297048,
+     "route_probability": [
+      0.12378931,
+      0.12580889
+     ],
+     "per_original_pair": [
+      0.00438827,
+      0.00446468
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74413,
+       "minus": 74234,
+       "X_or_Y": [
+        -0.01102625,
+        0.01343439
+       ]
+      },
+      "++-11": {
+       "plus": 74323,
+       "minus": 74078,
+       "X_or_Y": [
+        -0.01058969,
+        0.01389121
+       ]
+      }
+     }
+    },
+    "forward/opposite/odd_contact/0": {
+     "both_source_heralds": 2378060,
+     "three_moves": 297287,
+     "route_probability": [
+      0.12400379,
+      0.1260258
+     ],
+     "per_original_pair": [
+      0.00439181,
+      0.00446825
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 148632,
+       "X_or_Y": [
+        -1.0,
+        -0.99981678
+       ]
+      },
+      "++-11": {
+       "plus": 148655,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981681,
+        1.0
+       ]
+      }
+     }
+    },
+    "forward/opposite/odd_contact/1": {
+     "both_source_heralds": 2376704,
+     "three_moves": 296836,
+     "route_probability": [
+      0.12388548,
+      0.12590724
+     ],
+     "per_original_pair": [
+      0.00438512,
+      0.0044615
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74217,
+       "minus": 74094,
+       "X_or_Y": [
+        -0.01141492,
+        0.01307343
+       ]
+      },
+      "++-11": {
+       "plus": 74492,
+       "minus": 74033,
+       "X_or_Y": [
+        -0.00914522,
+        0.01532537
+       ]
+      }
+     }
+    },
+    "reverse/bell/home/0": {
+     "both_source_heralds": 2381096,
+     "three_moves": 297322,
+     "route_probability": [
+      0.12386024,
+      0.12587995
+     ],
+     "per_original_pair": [
+      0.00439233,
+      0.00446878
+     ],
+     "joint_bell_passes": 32997,
+     "joint_bell_interval": [
+      0.10828391,
+      0.11371712
+     ]
+    },
+    "reverse/bell/crossed/0": {
+     "both_source_heralds": 2376857,
+     "three_moves": 296873,
+     "route_probability": [
+      0.12389301,
+      0.12591476
+     ],
+     "per_original_pair": [
+      0.00438567,
+      0.00446206
+     ],
+     "joint_bell_passes": 296873,
+     "joint_bell_interval": [
+      0.99995413,
+      1.0
+     ]
+    },
+    "reverse/bell/fresh/0": {
+     "both_source_heralds": 2376395,
+     "three_moves": 0,
+     "route_probability": [
+      0.0,
+      5.73e-06
+     ],
+     "per_original_pair": [
+      0.0,
+      2.1e-07
+     ],
+     "joint_bell_passes": 0,
+     "joint_bell_interval": null
+    },
+    "reverse/identical/registered/0": {
+     "both_source_heralds": 2374773,
+     "three_moves": 297592,
+     "route_probability": [
+      0.12430352,
+      0.12632901
+     ],
+     "per_original_pair": [
+      0.00439634,
+      0.00447282
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 297592,
+       "minus": 0,
+       "X_or_Y": [
+        0.99990849,
+        1.0
+       ]
+      }
+     }
+    },
+    "reverse/identical/registered/1": {
+     "both_source_heralds": 2377554,
+     "three_moves": 296539,
+     "route_probability": [
+      0.12371668,
+      0.1257369
+     ],
+     "per_original_pair": [
+      0.00438072,
+      0.00445706
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148415,
+       "minus": 148124,
+       "X_or_Y": [
+        -0.00767665,
+        0.0096392
+       ]
+      }
+     }
+    },
+    "reverse/identical/odd_contact/0": {
+     "both_source_heralds": 2375514,
+     "three_moves": 297301,
+     "route_probability": [
+      0.12414264,
+      0.1261667
+     ],
+     "per_original_pair": [
+      0.00439202,
+      0.00446846
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 297301,
+       "X_or_Y": [
+        -1.0,
+        -0.9999084
+       ]
+      }
+     }
+    },
+    "reverse/identical/odd_contact/1": {
+     "both_source_heralds": 2379203,
+     "three_moves": 297978,
+     "route_probability": [
+      0.12423361,
+      0.12625672
+     ],
+     "per_original_pair": [
+      0.00440207,
+      0.00447859
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148496,
+       "minus": 149482,
+       "X_or_Y": [
+        -0.01194575,
+        0.00532814
+       ]
+      }
+     }
+    },
+    "reverse/opposite/registered/0": {
+     "both_source_heralds": 2376693,
+     "three_moves": 297253,
+     "route_probability": [
+      0.1240609,
+      0.12608388
+     ],
+     "per_original_pair": [
+      0.00439131,
+      0.00446774
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148415,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981652,
+        1.0
+       ]
+      },
+      "++-11": {
+       "plus": 0,
+       "minus": 148838,
+       "X_or_Y": [
+        -1.0,
+        -0.99981704
+       ]
+      }
+     }
+    },
+    "reverse/opposite/registered/1": {
+     "both_source_heralds": 2374713,
+     "three_moves": 296947,
+     "route_probability": [
+      0.12403599,
+      0.12605965
+     ],
+     "per_original_pair": [
+      0.00438677,
+      0.00446316
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74068,
+       "minus": 74188,
+       "X_or_Y": [
+        -0.01305578,
+        0.01143712
+       ]
+      },
+      "++-11": {
+       "plus": 74040,
+       "minus": 74651,
+       "X_or_Y": [
+        -0.01633719,
+        0.00811964
+       ]
+      }
+     }
+    },
+    "reverse/opposite/odd_contact/0": {
+     "both_source_heralds": 2375658,
+     "three_moves": 297969,
+     "route_probability": [
+      0.12441532,
+      0.12644122
+     ],
+     "per_original_pair": [
+      0.00440193,
+      0.00447846
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 148778,
+       "X_or_Y": [
+        -1.0,
+        -0.99981696
+       ]
+      },
+      "++-11": {
+       "plus": 149191,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981747,
+        1.0
+       ]
+      }
+     }
+    },
+    "reverse/opposite/odd_contact/1": {
+     "both_source_heralds": 2375650,
+     "three_moves": 297451,
+     "route_probability": [
+      0.12419845,
+      0.12622284
+     ],
+     "per_original_pair": [
+      0.00439425,
+      0.00447071
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74605,
+       "minus": 74163,
+       "X_or_Y": [
+        -0.00925453,
+        0.01519606
+       ]
+      },
+      "++-11": {
+       "plus": 74146,
+       "minus": 74537,
+       "X_or_Y": [
+        -0.01485829,
+        0.00959932
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 732047,
+   "clock_stops": {
+    "1": 2,
+    "2": 3,
+    "3": 5,
+    "6": 10
+   },
+   "banks": {
+    "forward/bell/home/0": {
+     "both_source_heralds": 2377336,
+     "three_moves": 297598,
+     "route_probability": [
+      0.12417194,
+      0.12619542
+     ],
+     "per_original_pair": [
+      0.00439643,
+      0.00447291
+     ],
+     "joint_bell_passes": 33090,
+     "joint_bell_interval": [
+      0.10849247,
+      0.11392765
+     ]
+    },
+    "forward/bell/crossed/0": {
+     "both_source_heralds": 2376898,
+     "three_moves": 296058,
+     "route_probability": [
+      0.12354919,
+      0.12556852
+     ],
+     "per_original_pair": [
+      0.00437358,
+      0.00444986
+     ],
+     "joint_bell_passes": 296058,
+     "joint_bell_interval": [
+      0.999954,
+      1.0
+     ]
+    },
+    "forward/bell/fresh/0": {
+     "both_source_heralds": 2379792,
+     "three_moves": 0,
+     "route_probability": [
+      0.0,
+      5.73e-06
+     ],
+     "per_original_pair": [
+      0.0,
+      2.1e-07
+     ],
+     "joint_bell_passes": 0,
+     "joint_bell_interval": null
+    },
+    "forward/identical/registered/0": {
+     "both_source_heralds": 2377275,
+     "three_moves": 296704,
+     "route_probability": [
+      0.12380038,
+      0.1258213
+     ],
+     "per_original_pair": [
+      0.00438316,
+      0.00445953
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 296704,
+       "minus": 0,
+       "X_or_Y": [
+        0.99990821,
+        1.0
+       ]
+      }
+     }
+    },
+    "forward/identical/registered/1": {
+     "both_source_heralds": 2376852,
+     "three_moves": 296303,
+     "route_probability": [
+      0.1236543,
+      0.12567438
+     ],
+     "per_original_pair": [
+      0.00437721,
+      0.00445353
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 147902,
+       "minus": 148401,
+       "X_or_Y": [
+        -0.01034537,
+        0.00697736
+       ]
+      }
+     }
+    },
+    "forward/identical/odd_contact/0": {
+     "both_source_heralds": 2375404,
+     "three_moves": 296958,
+     "route_probability": [
+      0.1240045,
+      0.12602764
+     ],
+     "per_original_pair": [
+      0.00438693,
+      0.00446333
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 296958,
+       "X_or_Y": [
+        -1.0,
+        -0.99990829
+       ]
+      }
+     }
+    },
+    "forward/identical/odd_contact/1": {
+     "both_source_heralds": 2376519,
+     "three_moves": 296941,
+     "route_probability": [
+      0.12393916,
+      0.12596137
+     ],
+     "per_original_pair": [
+      0.00438668,
+      0.00446307
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148448,
+       "minus": 148493,
+       "X_or_Y": [
+        -0.0088036,
+        0.00850053
+       ]
+      }
+     }
+    },
+    "forward/opposite/registered/0": {
+     "both_source_heralds": 2377318,
+     "three_moves": 297153,
+     "route_probability": [
+      0.12398635,
+      0.12600855
+     ],
+     "per_original_pair": [
+      0.00438983,
+      0.00446625
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148694,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981686,
+        1.0
+       ]
+      },
+      "++-11": {
+       "plus": 0,
+       "minus": 148459,
+       "X_or_Y": [
+        -1.0,
+        -0.99981657
+       ]
+      }
+     }
+    },
+    "forward/opposite/registered/1": {
+     "both_source_heralds": 2378125,
+     "three_moves": 297703,
+     "route_probability": [
+      0.12417472,
+      0.12619789
+     ],
+     "per_original_pair": [
+      0.00439799,
+      0.00447448
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 75030,
+       "minus": 74446,
+       "X_or_Y": [
+        -0.00828967,
+        0.01610284
+       ]
+      },
+      "++-11": {
+       "plus": 73951,
+       "minus": 74276,
+       "X_or_Y": [
+        -0.01443998,
+        0.01005526
+       ]
+      }
+     }
+    },
+    "forward/opposite/odd_contact/0": {
+     "both_source_heralds": 2377507,
+     "three_moves": 297979,
+     "route_probability": [
+      0.1243227,
+      0.12634716
+     ],
+     "per_original_pair": [
+      0.00440208,
+      0.00447861
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 148965,
+       "X_or_Y": [
+        -1.0,
+        -0.99981719
+       ]
+      },
+      "++-11": {
+       "plus": 149014,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981725,
+        1.0
+       ]
+      }
+     }
+    },
+    "forward/opposite/odd_contact/1": {
+     "both_source_heralds": 2376918,
+     "three_moves": 297621,
+     "route_probability": [
+      0.12420343,
+      0.12622731
+     ],
+     "per_original_pair": [
+      0.00439677,
+      0.00447325
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74843,
+       "minus": 74054,
+       "X_or_Y": [
+        -0.00692145,
+        0.01751831
+       ]
+      },
+      "++-11": {
+       "plus": 74549,
+       "minus": 74175,
+       "X_or_Y": [
+        -0.00971265,
+        0.01474159
+       ]
+      }
+     }
+    },
+    "reverse/bell/home/0": {
+     "both_source_heralds": 2374583,
+     "three_moves": 297759,
+     "route_probability": [
+      0.12438355,
+      0.12640968
+     ],
+     "per_original_pair": [
+      0.00439882,
+      0.00447532
+     ],
+     "joint_bell_passes": 32874,
+     "joint_bell_interval": [
+      0.10771611,
+      0.11313299
+     ]
+    },
+    "reverse/bell/crossed/0": {
+     "both_source_heralds": 2376647,
+     "three_moves": 297003,
+     "route_probability": [
+      0.12395848,
+      0.12598077
+     ],
+     "per_original_pair": [
+      0.0043876,
+      0.004464
+     ],
+     "joint_bell_passes": 297003,
+     "joint_bell_interval": [
+      0.99995415,
+      1.0
+     ]
+    },
+    "reverse/bell/fresh/0": {
+     "both_source_heralds": 2377799,
+     "three_moves": 0,
+     "route_probability": [
+      0.0,
+      5.73e-06
+     ],
+     "per_original_pair": [
+      0.0,
+      2.1e-07
+     ],
+     "joint_bell_passes": 0,
+     "joint_bell_interval": null
+    },
+    "reverse/identical/registered/0": {
+     "both_source_heralds": 2377088,
+     "three_moves": 297351,
+     "route_probability": [
+      0.12408136,
+      0.12610432
+     ],
+     "per_original_pair": [
+      0.00439276,
+      0.00446921
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 297351,
+       "minus": 0,
+       "X_or_Y": [
+        0.99990841,
+        1.0
+       ]
+      }
+     }
+    },
+    "reverse/identical/registered/1": {
+     "both_source_heralds": 2377706,
+     "three_moves": 297679,
+     "route_probability": [
+      0.12418656,
+      0.12620998
+     ],
+     "per_original_pair": [
+      0.00439763,
+      0.00447412
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148680,
+       "minus": 148999,
+       "X_or_Y": [
+        -0.00971289,
+        0.00756975
+       ]
+      }
+     }
+    },
+    "reverse/identical/odd_contact/0": {
+     "both_source_heralds": 2378224,
+     "three_moves": 297130,
+     "route_probability": [
+      0.12392945,
+      0.12595087
+     ],
+     "per_original_pair": [
+      0.00438948,
+      0.0044659
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 297130,
+       "X_or_Y": [
+        -1.0,
+        -0.99990835
+       ]
+      }
+     }
+    },
+    "reverse/identical/odd_contact/1": {
+     "both_source_heralds": 2378162,
+     "three_moves": 297245,
+     "route_probability": [
+      0.12398087,
+      0.12600267
+     ],
+     "per_original_pair": [
+      0.00439119,
+      0.00446762
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148741,
+       "minus": 148504,
+       "X_or_Y": [
+        -0.00785035,
+        0.00944492
+       ]
+      }
+     }
+    },
+    "reverse/opposite/registered/0": {
+     "both_source_heralds": 2375539,
+     "three_moves": 297059,
+     "route_probability": [
+      0.12403982,
+      0.12606315
+     ],
+     "per_original_pair": [
+      0.00438843,
+      0.00446484
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 148632,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981678,
+        1.0
+       ]
+      },
+      "++-11": {
+       "plus": 0,
+       "minus": 148427,
+       "X_or_Y": [
+        -1.0,
+        -0.99981653
+       ]
+      }
+     }
+    },
+    "reverse/opposite/registered/1": {
+     "both_source_heralds": 2375375,
+     "three_moves": 297803,
+     "route_probability": [
+      0.12436051,
+      0.12638615
+     ],
+     "per_original_pair": [
+      0.00439947,
+      0.00447597
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74095,
+       "minus": 74323,
+       "X_or_Y": [
+        -0.01377579,
+        0.0107037
+       ]
+      },
+      "++-11": {
+       "plus": 74714,
+       "minus": 74671,
+       "X_or_Y": [
+        -0.01191225,
+        0.01248788
+       ]
+      }
+     }
+    },
+    "reverse/opposite/odd_contact/0": {
+     "both_source_heralds": 2375427,
+     "three_moves": 296997,
+     "route_probability": [
+      0.12401966,
+      0.1260429
+     ],
+     "per_original_pair": [
+      0.00438751,
+      0.00446391
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 0,
+       "minus": 148446,
+       "X_or_Y": [
+        -1.0,
+        -0.99981656
+       ]
+      },
+      "++-11": {
+       "plus": 148551,
+       "minus": 0,
+       "X_or_Y": [
+        0.99981668,
+        1.0
+       ]
+      }
+     }
+    },
+    "reverse/opposite/odd_contact/1": {
+     "both_source_heralds": 2377451,
+     "three_moves": 298559,
+     "route_probability": [
+      0.12456875,
+      0.12659493
+     ],
+     "per_original_pair": [
+      0.00441069,
+      0.00448729
+     ],
+     "prepared_sign_bank": {
+      "+++11": {
+       "plus": 74687,
+       "minus": 74617,
+       "X_or_Y": [
+        -0.01173458,
+        0.01267217
+       ]
+      },
+      "++-11": {
+       "plus": 74837,
+       "minus": 74418,
+       "X_or_Y": [
+        -0.00939834,
+        0.01501232
+       ]
+      }
+     }
+    }
+   }
+  }
+ ]
+}

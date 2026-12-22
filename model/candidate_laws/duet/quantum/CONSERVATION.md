@@ -104,7 +104,7 @@ load question gives the quiet turn times $R$. Hence every incident
 turn preserves the top space.
 
 Every home sees ports 0, 1 and 5. At angle $\pi/6$ each turn has
-distinct phases on its two rank-one [port projectors](../../chime/ports.py)
+distinct phases on its two rank-one [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 and their joint complement. Within each block the three port lines
 are distinct and pairwise nonorthogonal. Their squared overlaps are
 $(1+n\cdot n')^2/4$ on the triplet and $(1+m\cdot m')/2$ on the

@@ -1,0 +1,457 @@
+{
+  "schema": "oph.mv.maintenance.comparison.v1",
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "levels_in_raw_counts": [
+    "0",
+    "1",
+    "2",
+    "6",
+    "12",
+    "13"
+  ],
+  "first_sweep_cells_read": 1677803940,
+  "timing": "Five already-completed internal bookings per port after the initial matching and before any intercell visit",
+  "active_booking": "A negative public AB sign selects squared contrast 2; a positive sign selects 0",
+  "coverage": "Bonferroni family of 36 two-sided bounds over levels 12 and 13, conditional on enrollments under the independent-draw experiment",
+  "computed_probabilities": {
+    "vacancy": {
+      "mean_active_turns": 2.5,
+      "both": 0.5355168063469342,
+      "reader_click": 0.6670803702770532,
+      "both_by_active_count": [
+        0.0,
+        0.222656071889183,
+        0.6754586379189881,
+        0.6682193668001113,
+        0.4346886093114838,
+        0.4130343499075657
+      ],
+      "port0_only_first_seam_both": 0.3281564181310875,
+      "pinch_control_both": 0.0
+    },
+    "excess": {
+      "mean_active_turns": 2.5,
+      "both": 0.04718428093616511,
+      "reader_click": 0.1723320840289284,
+      "both_by_active_count": [
+        0.0,
+        0.006007217037287895,
+        0.028444516883121565,
+        0.058155880244425244,
+        0.09518431726921088,
+        0.13793534714932146
+      ],
+      "port0_only_first_seam_both": 0.007079708866970283,
+      "pinch_control_both": 0.0
+    }
+  },
+  "observer_counts": {
+    "12": {
+      "vacancy": {
+        "pooled": {
+          "exposures": 983536,
+          "reader_A": 656352,
+          "reader_B": 656344,
+          "both": 527032,
+          "both_fraction": 0.5358543052821656,
+          "joint_99pct": [
+            0.534025444,
+            0.537682499
+          ]
+        },
+        "active_turns": 2458963,
+        "mean_active_turns": 2.5001250589708968,
+        "mean_turns_joint_99pct": [
+          2.489500491509696,
+          2.5107496264320974
+        ],
+        "by_active_count": [
+          {
+            "exposures": 30541,
+            "reader_A": 0,
+            "reader_B": 0,
+            "both": 0,
+            "both_fraction": 0.0,
+            "joint_99pct": [
+              0.0,
+              0.000290775
+            ]
+          },
+          {
+            "exposures": 153967,
+            "reader_A": 67921,
+            "reader_B": 68112,
+            "both": 34289,
+            "both_fraction": 0.22270356634863314,
+            "joint_99pct": [
+              0.218862358,
+              0.226577747
+            ]
+          },
+          {
+            "exposures": 306971,
+            "reader_A": 239505,
+            "reader_B": 239480,
+            "both": 207173,
+            "both_fraction": 0.6748943711295203,
+            "joint_99pct": [
+              0.671814238,
+              0.677964078
+            ]
+          },
+          {
+            "exposures": 307857,
+            "reader_A": 241877,
+            "reader_B": 241845,
+            "both": 206383,
+            "both_fraction": 0.6703859259331443,
+            "joint_99pct": [
+              0.667299505,
+              0.673462218
+            ]
+          },
+          {
+            "exposures": 153517,
+            "reader_A": 90971,
+            "reader_B": 90695,
+            "both": 66584,
+            "both_fraction": 0.4337239523961516,
+            "joint_99pct": [
+              0.429126747,
+              0.43832906
+            ]
+          },
+          {
+            "exposures": 30683,
+            "reader_A": 16078,
+            "reader_B": 16212,
+            "both": 12603,
+            "both_fraction": 0.41074862301600235,
+            "joint_99pct": [
+              0.40055037,
+              0.421000182
+            ]
+          }
+        ],
+        "port0_only_first_seam": {
+          "exposures": 2626,
+          "reader_A": 1512,
+          "reader_B": 1522,
+          "both": 890,
+          "both_fraction": 0.3389185072353389,
+          "joint_99pct": [
+            0.305758118,
+            0.373207807
+          ]
+        }
+      },
+      "excess": {
+        "pooled": {
+          "exposures": 981558,
+          "reader_A": 168726,
+          "reader_B": 169293,
+          "both": 46228,
+          "both_fraction": 0.047096554661059255,
+          "joint_99pct": [
+            0.046322966,
+            0.047878589
+          ]
+        },
+        "active_turns": 2454001,
+        "mean_active_turns": 2.500107991580732,
+        "mean_turns_joint_99pct": [
+          2.489472724386185,
+          2.510743258775279
+        ],
+        "by_active_count": [
+          {
+            "exposures": 30613,
+            "reader_A": 0,
+            "reader_B": 0,
+            "both": 0,
+            "both_fraction": 0.0,
+            "joint_99pct": [
+              0.0,
+              0.000290091
+            ]
+          },
+          {
+            "exposures": 153435,
+            "reader_A": 10992,
+            "reader_B": 10869,
+            "both": 899,
+            "both_fraction": 0.00585915860136214,
+            "joint_99pct": [
+              0.005176942,
+              0.006600645
+            ]
+          },
+          {
+            "exposures": 306287,
+            "reader_A": 42251,
+            "reader_B": 42804,
+            "both": 8801,
+            "both_fraction": 0.028734487588438294,
+            "joint_99pct": [
+              0.027649597,
+              0.029847573
+            ]
+          },
+          {
+            "exposures": 307434,
+            "reader_A": 63229,
+            "reader_B": 63397,
+            "both": 17769,
+            "both_fraction": 0.0577977712289467,
+            "joint_99pct": [
+              0.056279349,
+              0.059342536
+            ]
+          },
+          {
+            "exposures": 153255,
+            "reader_A": 41878,
+            "reader_B": 41813,
+            "both": 14536,
+            "both_fraction": 0.09484845518906398,
+            "joint_99pct": [
+              0.092148618,
+              0.097596716
+            ]
+          },
+          {
+            "exposures": 30534,
+            "reader_A": 10376,
+            "reader_B": 10410,
+            "both": 4223,
+            "both_fraction": 0.13830484050566583,
+            "joint_99pct": [
+              0.131215759,
+              0.14561121
+            ]
+          }
+        ],
+        "port0_only_first_seam": {
+          "exposures": 2513,
+          "reader_A": 221,
+          "reader_B": 222,
+          "both": 23,
+          "both_fraction": 0.00915240748109829,
+          "joint_99pct": [
+            0.003778122,
+            0.018213583
+          ]
+        }
+      }
+    },
+    "13": {
+      "vacancy": {
+        "pooled": {
+          "exposures": 3931078,
+          "reader_A": 2623764,
+          "reader_B": 2624449,
+          "both": 2107463,
+          "both_fraction": 0.5361030740168473,
+          "joint_99pct": [
+            0.535188527,
+            0.537017453
+          ]
+        },
+        "active_turns": 9829145,
+        "mean_active_turns": 2.500368855565827,
+        "mean_turns_joint_99pct": [
+          2.4950545006110803,
+          2.5056832105205737
+        ],
+        "by_active_count": [
+          {
+            "exposures": 123036,
+            "reader_A": 0,
+            "reader_B": 0,
+            "both": 0,
+            "both_fraction": 0.0,
+            "joint_99pct": [
+              0.0,
+              7.2186e-05
+            ]
+          },
+          {
+            "exposures": 612656,
+            "reader_A": 270946,
+            "reader_B": 271246,
+            "both": 136373,
+            "both_fraction": 0.22259310281789454,
+            "joint_99pct": [
+              0.220664476,
+              0.224530015
+            ]
+          },
+          {
+            "exposures": 1229381,
+            "reader_A": 959938,
+            "reader_B": 960351,
+            "both": 831641,
+            "both_fraction": 0.6764713298806473,
+            "joint_99pct": [
+              0.674935828,
+              0.678004205
+            ]
+          },
+          {
+            "exposures": 1229532,
+            "reader_A": 964340,
+            "reader_B": 963784,
+            "both": 821950,
+            "both_fraction": 0.6685063910496026,
+            "joint_99pct": [
+              0.666961446,
+              0.670048829
+            ]
+          },
+          {
+            "exposures": 613234,
+            "reader_A": 363572,
+            "reader_B": 364184,
+            "both": 266874,
+            "both_fraction": 0.4351911342163024,
+            "joint_99pct": [
+              0.432889833,
+              0.437494369
+            ]
+          },
+          {
+            "exposures": 123239,
+            "reader_A": 64968,
+            "reader_B": 64884,
+            "both": 50625,
+            "both_fraction": 0.41078716964597245,
+            "joint_99pct": [
+              0.405695433,
+              0.415892158
+            ]
+          }
+        ],
+        "port0_only_first_seam": {
+          "exposures": 10153,
+          "reader_A": 5818,
+          "reader_B": 5882,
+          "both": 3366,
+          "both_fraction": 0.3315276273022752,
+          "joint_99pct": [
+            0.314652626,
+            0.348707191
+          ]
+        }
+      },
+      "excess": {
+        "pooled": {
+          "exposures": 3931769,
+          "reader_A": 675797,
+          "reader_B": 677003,
+          "both": 185286,
+          "both_fraction": 0.047125352481287686,
+          "joint_99pct": [
+            0.04673779,
+            0.047515022
+          ]
+        },
+        "active_turns": 9829660,
+        "mean_active_turns": 2.5000604053798683,
+        "mean_turns_joint_99pct": [
+          2.494746517438905,
+          2.5053742933208314
+        ],
+        "by_active_count": [
+          {
+            "exposures": 123333,
+            "reader_A": 0,
+            "reader_B": 0,
+            "both": 0,
+            "both_fraction": 0.0,
+            "joint_99pct": [
+              0.0,
+              7.2012e-05
+            ]
+          },
+          {
+            "exposures": 614100,
+            "reader_A": 43550,
+            "reader_B": 43612,
+            "both": 3624,
+            "both_fraction": 0.005901319003419638,
+            "joint_99pct": [
+              0.005552545,
+              0.006264853
+            ]
+          },
+          {
+            "exposures": 1227268,
+            "reader_A": 170387,
+            "reader_B": 170985,
+            "both": 35212,
+            "both_fraction": 0.028691369774165056,
+            "joint_99pct": [
+              0.028146686,
+              0.029243083
+            ]
+          },
+          {
+            "exposures": 1230204,
+            "reader_A": 253564,
+            "reader_B": 253587,
+            "both": 71346,
+            "both_fraction": 0.057995259322844016,
+            "joint_99pct": [
+              0.057232082,
+              0.058765012
+            ]
+          },
+          {
+            "exposures": 613908,
+            "reader_A": 166702,
+            "reader_B": 167431,
+            "both": 58142,
+            "both_fraction": 0.09470800185044013,
+            "joint_99pct": [
+              0.093354719,
+              0.096073367
+            ]
+          },
+          {
+            "exposures": 122956,
+            "reader_A": 41594,
+            "reader_B": 41388,
+            "both": 16962,
+            "both_fraction": 0.1379517876313478,
+            "joint_99pct": [
+              0.134399691,
+              0.141557815
+            ]
+          }
+        ],
+        "port0_only_first_seam": {
+          "exposures": 10262,
+          "reader_A": 878,
+          "reader_B": 864,
+          "both": 66,
+          "both_fraction": 0.006431494835314753,
+          "joint_99pct": [
+            0.003946437,
+            0.009815003
+          ]
+        }
+      }
+    }
+  },
+  "forecast": {
+    "training_level": 12,
+    "held_level": 13,
+    "held_ports": 7862847,
+    "brier_mean_squared_click_error": {
+      "count_only": 0.19609267968192448,
+      "sector_and_count": 0.12722985070271786,
+      "port_sector_and_mask": 0.08385869673964644,
+      "registered_gates_without_a_fit": 0.08382695879892228
+    }
+  }
+}

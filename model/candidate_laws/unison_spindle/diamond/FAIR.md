@@ -23,7 +23,7 @@ to the low-address home exactly when its opening reading
 exceeds the other reading. Reversing any subset of these
 winners swaps the two final loads on each chosen edge.
 It preserves all earlier contacts of this write and the
-[stopping flag](../../chime/sphere.py) because the flag
+[stopping flag](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) because the flag
 depends only on whether a vacancy and a double are present.
 It can change later writes. The first write is omitted
 because its differences also prepare the initial links.

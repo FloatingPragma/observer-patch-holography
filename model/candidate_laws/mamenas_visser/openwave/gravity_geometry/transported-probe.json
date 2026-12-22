@@ -1,0 +1,966 @@
+{
+  "seed": 26027067,
+  "screens_per_arm": 4096,
+  "pointer_copies_per_word_stop": 512,
+  "zero_displacements_empirical_familywise_99_upper": 0.00182829292746,
+  "tick_click_probabilities": [
+    0.594467296237,
+    0.108895839213
+  ],
+  "arms": [
+    {
+      "launch": 1,
+      "load": 0.0,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            7304,
+            8850,
+            5942,
+            7014,
+            6576,
+            7086,
+            5516,
+            7409,
+            6501,
+            6623,
+            6079,
+            7170
+          ],
+          "launch_ticks": 8850,
+          "launch_squared_ticks": 23476,
+          "passive_pointer_banks": [
+            {
+              "hits": 2693283,
+              "mean_ticks": 2.16034998071,
+              "conditional_99_halfwidth": 0.00359819854743
+            },
+            {
+              "hits": 493544,
+              "mean_ticks": 2.16114885664,
+              "conditional_99_halfwidth": 0.0196427281086
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            14030,
+            15526,
+            12985,
+            13748,
+            13404,
+            13685,
+            12267,
+            14366,
+            13223,
+            13241,
+            13169,
+            13902
+          ],
+          "launch_ticks": 15526,
+          "launch_squared_ticks": 67956,
+          "passive_pointer_banks": [
+            {
+              "hits": 4725530,
+              "mean_ticks": 3.79046637295,
+              "conditional_99_halfwidth": 0.00476588193589
+            },
+            {
+              "hits": 865607,
+              "mean_ticks": 3.79035218411,
+              "conditional_99_halfwidth": 0.0260171643755
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            27771,
+            29071,
+            26749,
+            27455,
+            27135,
+            27235,
+            25988,
+            28086,
+            26826,
+            26773,
+            26830,
+            27495
+          ],
+          "launch_ticks": 29071,
+          "launch_squared_ticks": 225001,
+          "passive_pointer_banks": [
+            {
+              "hits": 8848704,
+              "mean_ticks": 7.09776786015,
+              "conditional_99_halfwidth": 0.00652143956712
+            },
+            {
+              "hits": 1622252,
+              "mean_ticks": 7.10357750269,
+              "conditional_99_halfwidth": 0.0356008326402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "launch": 1,
+      "load": 0.25,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 1029,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            6812,
+            8856,
+            5794,
+            6998,
+            6486,
+            6963,
+            5562,
+            7382,
+            6554,
+            6663,
+            5968,
+            7034
+          ],
+          "launch_ticks": 8856,
+          "launch_squared_ticks": 23442,
+          "passive_pointer_banks": [
+            {
+              "hits": 2693420,
+              "mean_ticks": 2.16045987185,
+              "conditional_99_halfwidth": 0.00359941806909
+            },
+            {
+              "hits": 494206,
+              "mean_ticks": 2.16404764691,
+              "conditional_99_halfwidth": 0.0196493855323
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 1034,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            13581,
+            15550,
+            12781,
+            13692,
+            13335,
+            13675,
+            12174,
+            14402,
+            13313,
+            13301,
+            13035,
+            13787
+          ],
+          "launch_ticks": 15550,
+          "launch_squared_ticks": 67760,
+          "passive_pointer_banks": [
+            {
+              "hits": 4733381,
+              "mean_ticks": 3.79676385735,
+              "conditional_99_halfwidth": 0.0047695640497
+            },
+            {
+              "hits": 867005,
+              "mean_ticks": 3.7964737986,
+              "conditional_99_halfwidth": 0.0260372652008
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 1014,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 1,
+          "full_detector_counts": [
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            27269,
+            28935,
+            26432,
+            27256,
+            27024,
+            27209,
+            25786,
+            28256,
+            26915,
+            26846,
+            26704,
+            27334
+          ],
+          "launch_ticks": 28935,
+          "launch_squared_ticks": 222627,
+          "passive_pointer_banks": [
+            {
+              "hits": 8805216,
+              "mean_ticks": 7.06288504243,
+              "conditional_99_halfwidth": 0.00650616737993
+            },
+            {
+              "hits": 1611572,
+              "mean_ticks": 7.05681152075,
+              "conditional_99_halfwidth": 0.0355174610818
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "launch": 2,
+      "load": 0.0,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            7305,
+            6216,
+            8747,
+            7115,
+            7231,
+            5613,
+            7185,
+            6869,
+            6546,
+            5899,
+            6797,
+            6711
+          ],
+          "launch_ticks": 8747,
+          "launch_squared_ticks": 22915,
+          "passive_pointer_banks": [
+            {
+              "hits": 2663375,
+              "mean_ticks": 2.13636002227,
+              "conditional_99_halfwidth": 0.00357719859755
+            },
+            {
+              "hits": 487015,
+              "mean_ticks": 2.13255942817,
+              "conditional_99_halfwidth": 0.0195280884353
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            14252,
+            13136,
+            15689,
+            13655,
+            13668,
+            11972,
+            13760,
+            13951,
+            13395,
+            12272,
+            13903,
+            13581
+          ],
+          "launch_ticks": 15689,
+          "launch_squared_ticks": 69123,
+          "passive_pointer_banks": [
+            {
+              "hits": 4774582,
+              "mean_ticks": 3.8298122149,
+              "conditional_99_halfwidth": 0.00479083396714
+            },
+            {
+              "hits": 873141,
+              "mean_ticks": 3.82334234402,
+              "conditional_99_halfwidth": 0.0261533786392
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            28036,
+            26852,
+            29093,
+            27263,
+            27390,
+            25714,
+            27358,
+            27671,
+            26873,
+            26027,
+            27458,
+            27389
+          ],
+          "launch_ticks": 29093,
+          "launch_squared_ticks": 224909,
+          "passive_pointer_banks": [
+            {
+              "hits": 8856155,
+              "mean_ticks": 7.1037444945,
+              "conditional_99_halfwidth": 0.00652390670855
+            },
+            {
+              "hits": 1622190,
+              "mean_ticks": 7.10330601478,
+              "conditional_99_halfwidth": 0.0356143008766
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "launch": 2,
+      "load": 0.25,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 1003,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            6472,
+            5359,
+            8831,
+            7103,
+            7259,
+            5353,
+            7236,
+            6756,
+            6583,
+            5556,
+            6719,
+            6693
+          ],
+          "launch_ticks": 8831,
+          "launch_squared_ticks": 23275,
+          "passive_pointer_banks": [
+            {
+              "hits": 2688565,
+              "mean_ticks": 2.15656555434,
+              "conditional_99_halfwidth": 0.00359433399911
+            },
+            {
+              "hits": 493358,
+              "mean_ticks": 2.16033439291,
+              "conditional_99_halfwidth": 0.0196216313651
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 1001,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            13392,
+            12423,
+            15736,
+            13648,
+            13633,
+            11753,
+            13960,
+            13806,
+            13498,
+            12031,
+            13693,
+            13551
+          ],
+          "launch_ticks": 15736,
+          "launch_squared_ticks": 69668,
+          "passive_pointer_banks": [
+            {
+              "hits": 4790206,
+              "mean_ticks": 3.84234461796,
+              "conditional_99_halfwidth": 0.00479800462213
+            },
+            {
+              "hits": 876765,
+              "mean_ticks": 3.83921125025,
+              "conditional_99_halfwidth": 0.0261925235681
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 1065,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 2,
+          "full_detector_counts": [
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            27195,
+            25964,
+            29307,
+            27310,
+            27287,
+            25503,
+            27685,
+            27487,
+            27168,
+            25492,
+            27197,
+            27121
+          ],
+          "launch_ticks": 29307,
+          "launch_squared_ticks": 228663,
+          "passive_pointer_banks": [
+            {
+              "hits": 8918783,
+              "mean_ticks": 7.15397998724,
+              "conditional_99_halfwidth": 0.00654785676655
+            },
+            {
+              "hits": 1636805,
+              "mean_ticks": 7.16730272133,
+              "conditional_99_halfwidth": 0.035745045323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "launch": 3,
+      "load": 0.0,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            7182,
+            6114,
+            5857,
+            9294,
+            6642,
+            5901,
+            6715,
+            6826,
+            6623,
+            6502,
+            6294,
+            6992
+          ],
+          "launch_ticks": 9294,
+          "launch_squared_ticks": 25142,
+          "passive_pointer_banks": [
+            {
+              "hits": 2827209,
+              "mean_ticks": 2.26777539108,
+              "conditional_99_halfwidth": 0.0036873539074
+            },
+            {
+              "hits": 517889,
+              "mean_ticks": 2.26775164974,
+              "conditional_99_halfwidth": 0.0201294312386
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            14093,
+            13053,
+            12736,
+            16185,
+            13404,
+            12427,
+            13419,
+            13886,
+            13483,
+            13160,
+            13347,
+            13627
+          ],
+          "launch_ticks": 16185,
+          "launch_squared_ticks": 72347,
+          "passive_pointer_banks": [
+            {
+              "hits": 4927196,
+              "mean_ticks": 3.95222773973,
+              "conditional_99_halfwidth": 0.0048659746314
+            },
+            {
+              "hits": 903332,
+              "mean_ticks": 3.95554381974,
+              "conditional_99_halfwidth": 0.0265635749134
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 0,
+          "signed_source_probability": 0.0,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            27876,
+            26728,
+            26197,
+            29709,
+            27071,
+            26217,
+            26826,
+            27544,
+            27188,
+            27128,
+            27040,
+            27324
+          ],
+          "launch_ticks": 29709,
+          "launch_squared_ticks": 233053,
+          "passive_pointer_banks": [
+            {
+              "hits": 9040605,
+              "mean_ticks": 7.25169647502,
+              "conditional_99_halfwidth": 0.00659261183003
+            },
+            {
+              "hits": 1657208,
+              "mean_ticks": 7.25664413795,
+              "conditional_99_halfwidth": 0.0359893652326
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "launch": 3,
+      "load": 0.25,
+      "records": [
+        {
+          "sweeps": 1,
+          "source_z_yes": 1017,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            6551,
+            5446,
+            5946,
+            9275,
+            6733,
+            5609,
+            6796,
+            6858,
+            6890,
+            6583,
+            6249,
+            6992
+          ],
+          "launch_ticks": 9275,
+          "launch_squared_ticks": 25071,
+          "passive_pointer_banks": [
+            {
+              "hits": 2823408,
+              "mean_ticks": 2.26472651345,
+              "conditional_99_halfwidth": 0.00368358289561
+            },
+            {
+              "hits": 518122,
+              "mean_ticks": 2.26877191882,
+              "conditional_99_halfwidth": 0.0201088451152
+            }
+          ]
+        },
+        {
+          "sweeps": 2,
+          "source_z_yes": 1012,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            13350,
+            12414,
+            12954,
+            16201,
+            13641,
+            12067,
+            13688,
+            13945,
+            13844,
+            13119,
+            13489,
+            13656
+          ],
+          "launch_ticks": 16201,
+          "launch_squared_ticks": 72101,
+          "passive_pointer_banks": [
+            {
+              "hits": 4933365,
+              "mean_ticks": 3.95717604966,
+              "conditional_99_halfwidth": 0.00486837921472
+            },
+            {
+              "hits": 903256,
+              "mean_ticks": 3.95521102811,
+              "conditional_99_halfwidth": 0.0265767016421
+            }
+          ]
+        },
+        {
+          "sweeps": 4,
+          "source_z_yes": 1020,
+          "signed_source_probability": 0.25,
+          "initial_launch_port": 3,
+          "full_detector_counts": [
+            0,
+            0,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete_position_records": 4096,
+          "inward_displacements": 0,
+          "outward_displacements": 0,
+          "native_ticks_per_port": [
+            27046,
+            26165,
+            26573,
+            29898,
+            27417,
+            25720,
+            27439,
+            27666,
+            27739,
+            26789,
+            27316,
+            27326
+          ],
+          "launch_ticks": 29898,
+          "launch_squared_ticks": 235952,
+          "passive_pointer_banks": [
+            {
+              "hits": 9101782,
+              "mean_ticks": 7.30076808419,
+              "conditional_99_halfwidth": 0.00661354872182
+            },
+            {
+              "hits": 1665735,
+              "mean_ticks": 7.29398248327,
+              "conditional_99_halfwidth": 0.0361036606689
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "fixed_screen_calibration": {
+    "carrier_level": 202,
+    "assigned_proper_screen_area_m2": "3.52057427445725E+53",
+    "areal_radius_of_round_screen_m": "1.67379329414064E+26",
+    "if_screen_is_the_de_sitter_horizon": {
+      "Lambda_m_minus_2": "1.07082279492284E-52",
+      "H_Lambda_km_s_Mpc": "5.52674496898220E+1"
+    }
+  },
+  "exact_ingoing_front_controls": {
+    "initial_areal_radius_in_screen_radius_units": 1,
+    "elapsed_in_time_units": "2 log(3/2)",
+    "integrated_de_sitter_controls": [
+      {
+        "rate_in_inverse_time_units": "1/2",
+        "initial_areal_drift_in_speed_units": "-1/2",
+        "final_areal_radius_in_screen_radius_units": "1/2"
+      },
+      {
+        "rate_in_inverse_time_units": "1",
+        "initial_areal_drift_in_speed_units": "0",
+        "final_areal_radius_in_screen_radius_units": "1"
+      },
+      {
+        "rate_in_inverse_time_units": "3/2",
+        "initial_areal_drift_in_speed_units": "1/2",
+        "final_areal_radius_in_screen_radius_units": "43/24"
+      }
+    ]
+  },
+  "exact_shell_controls": {
+    "first_horizon_area_over_4pi": 4225,
+    "held_horizon_area_over_4pi": 4225,
+    "changed_clock_area_ratio": "9/16",
+    "doubled_ruler_area_ratio": 4
+  },
+  "exact_diamond_controls": {
+    "area_at_duration_t": 25,
+    "area_at_duration_2t": 64,
+    "reconstructed_horizon_area": 100,
+    "held_area_at_duration_4t": "160000/1681",
+    "area_remainder_bound_at_4t": "400/81"
+  },
+  "lss202_fixed_address_record_ceiling": {
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "run_receipt_sha256": "251bd6ef79e2211621868676e83b8ed80daa4804561efd6c6476280a41d76e25",
+    "source_arrays_sha256": {
+      "owner_bytes": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+      "words": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+      "sign_banks": "114142e8117792208a4c5a784c0faa4004c76eddeae169f7fee14ddccdf9e3f2",
+      "click_words": "df1f7ebba8127da8f0ef4468270fa6f9dd031ec91eb5f90e5cfbf03d4df4a558"
+    },
+    "center_records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+    "center_clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+    "core_owners": 10003960,
+    "sweeps": 1000,
+    "center_reference_visits": 3599.93901066,
+    "matched_center_readings_on_smaller_run": {
+      "sha256": "1b2281c256a9f66d1888666a8db17febe3d697bd16b58f52d35b4770dd8cf2f2",
+      "topology_digest": "190ae110262dee883df8d1dac4c449a7ac9629e8a3dd56d06f42b80cd8e5a802",
+      "compared_center_sweep": 1,
+      "nonreturning_edges": 5,
+      "fully_ranged_triangles": 14,
+      "triangle_violations": 10,
+      "simultaneous_confidence": 0.99
+    },
+    "center_bit_ceiling": 288012,
+    "center_nats_ceiling": "199634.7057674310",
+    "pooled_bit_ceiling_including_word_padding": 2961332223360,
+    "pooled_nats_ceiling_including_word_padding": "2052639081323.298",
+    "level202_target_nats": "3.369254034015016E+122",
+    "target_to_pooled_ceiling_ratio": "1.641425453052819E+110"
+  },
+  "conditional_lss202_diamond_resolution": {
+    "clock_assignment": "one Planck time per reference visit",
+    "longer_diamond_span_upper_reference_visits": 3600,
+    "fractional_area_ratio_deficit_upper": "1.6E-116"
+  },
+  "matched_archive_aperture": {
+    "two_way_owner_offsets": [
+      -12,
+      -5,
+      0,
+      1
+    ],
+    "eligible_writers_in_aperture": 4,
+    "completed_messages_if_all_aperture_receipts_are_pooled": 16
+  },
+  "matched_archive_null_front": {
+    "incoming_material_receipt_sha256": "b2e766930eb78e053acd637f277a51673e9d613935e24b24d8ca2449ad54680b",
+    "chord_and_angular_receipt_sha256": "768e57342fc67d2c3e076dfd6835339a454cab22dcba1d30054b05cb520a913e",
+    "ingoing_null_areal_drift": null
+  }
+}

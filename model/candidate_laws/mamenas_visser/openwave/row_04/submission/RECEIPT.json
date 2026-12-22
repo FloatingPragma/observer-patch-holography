@@ -1,0 +1,56 @@
+{
+  "schema": "mv.openwave.local.research.packet.v1",
+  "row": "OW-04",
+  "date": "2026-11-29",
+  "official_OpenWave_head": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "official_M10_pin_Interval_Echo": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "public_RER_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "historical_MV_seam_source": "2b09a4b32adf80fc0da71e1bde102c001009fdea",
+  "local_prepared_source_ancestor": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "source_overlay": "Current law-local research; the new study is absent from the prepared registration pin.",
+  "requested_award": null,
+  "expected_full_credit": false,
+  "verdict": "HOLD",
+  "release_authorization": null,
+  "filing_url": null,
+  "inputs": {
+    "history.json.gz": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json",
+      "source_sha256": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+      "packaged_sha256": "184eadf034f2611fb4ce087b0125b5d728a4493a0a82f668dcee516395fe1911"
+    },
+    "pilots.json.gz": {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_04/local_pilots/results.json",
+      "source_sha256": "3641d562ec85b04955e9eb8cb9df9adf1f82ec7c1406051c6dda80801015f710",
+      "packaged_sha256": "be76daeb072e2f52f1b26f8a5b5da0be494d496f36b367c57d7635fc99c3aa98"
+    }
+  },
+  "queue": "Historical endpoint choice and advance registration unresolved; freeze a genuinely new test before any outcome claimed as prospective.",
+  "contrast_settings": [
+    "0",
+    "sqrt(2)"
+  ],
+  "source_open_scope": "Stationary occupied-sector service, no local quadrupole, sharp source, calibrated tracial peers, repeatable preparation, shared booked comparisons.",
+  "headline": {
+    "native_and_controls_at_150": [
+      {
+        "native": 60,
+        "quarter_exchange": 0,
+        "sector_erasure": 0
+      },
+      {
+        "native": 60,
+        "quarter_exchange": 0,
+        "sector_erasure": 0
+      }
+    ],
+    "six_local_pilots_per_setting": 6,
+    "finite_one_port_banks": 2880,
+    "smooth_active_local_return": 0.7037037037037037,
+    "deficient_peer_true_pair_return": 0.25,
+    "sharp_home_lower": 0.9269645278618887,
+    "sharp_host_upper": 0.739702138804778,
+    "full_credit": "HOLD"
+  },
+  "science_source_manifest_sha256": "4cfdfc23f13aed63f596a5078ae4fc2b857b680e575fae1bfca45020fd217ffd"
+}

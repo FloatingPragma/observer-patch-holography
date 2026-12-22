@@ -1,0 +1,53 @@
+{
+  "classification": "offline, pre-registration historical reproduction",
+  "public_parent": "9ade2801a7d0b5ebe16a9fc01923b93926246833",
+  "proposed_source": "e2810645c67ca634a05ea005f84bf95dc922d66d",
+  "source_lineage_after_public_parent": [
+    "228efd6e783fc134ef755716f327336a6715d5b0",
+    "e2810645c67ca634a05ea005f84bf95dc922d66d"
+  ],
+  "source_manifest_entries_verified": 46,
+  "bound_release_artifacts_verified": 6,
+  "headline": {
+    "source_columns": [
+      14,
+      15
+    ],
+    "resolved_releases": 32,
+    "unresolved_strengths": [
+      0
+    ],
+    "commissioning_exhaustion": 7.964339699111335e-27,
+    "minimum_calculated_signed_weight": 0.999999500949,
+    "minimum_calculated_click_probability": 0.124999937619,
+    "minimum_signed_weight_after_allowance": 0.999999498949,
+    "maximum_observed_swap_weight": 0.410438892525,
+    "largest_signed_weight_drift_below": 2e-10,
+    "commuting_control_maximum_two_port_probability": 0.366307750126
+  },
+  "coherent_flight_at_37": {
+    "signed_weight": {
+      "observed_minimum": 0.021882839306,
+      "observed_maximum": 0.514993370987,
+      "launches_rejecting_0p98": 32
+    },
+    "two_tip_occupancy": {
+      "observed_minimum": 0.414087435669,
+      "observed_maximum": 0.744749531062,
+      "launches_rejecting_0p98": 32
+    }
+  },
+  "staged_platform_check": {
+    "public_OpenWave_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
+    "only_touched_path_export": true,
+    "verified_base_blobs": 2,
+    "two_patch_application": "passed in order",
+    "staged_script_and_control": "matched the frozen evidence",
+    "files_after_applying_patches": 8
+  },
+  "wall_seconds": {
+    "headline": 0.269,
+    "coherent_control": 0.196,
+    "complete_wrapper": 1.791
+  }
+}

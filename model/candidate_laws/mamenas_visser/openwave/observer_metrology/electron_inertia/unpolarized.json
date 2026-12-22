@@ -1,0 +1,837 @@
+{
+  "schema": "oph.mv.unpolarized_motion.v1",
+  "seeds": [
+    41473541,
+    41473543
+  ],
+  "protocol_sha256": "99acb7410caf2378f7ae6e139342b73258c77156ab0b34509ecd6c51070f053b",
+  "base_motion_sha256": "5fbed8cef1191dfd0e3705c6e8037b78f0f5799d4a4306c926452e7f3b335d18",
+  "counts_sha256": "459c2f61667e17d07bd2d13e774ab2d0c9990c05e0651798342008e00fb2dfdb",
+  "shots_per_lag": 274877906944,
+  "joint_signs_then_refusals": [
+    "LL",
+    "LR",
+    "RL",
+    "RR",
+    "L then refused",
+    "R then refused",
+    "first refused"
+  ],
+  "parked_outcomes": [
+    "hold then hold",
+    "hold then refused",
+    "first refused"
+  ],
+  "family_error_probability": 0.01,
+  "correlation_budget": 65536,
+  "motion": {
+    "A": {
+      "L12/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0346297763497,
+          -0.542672662317
+        ],
+        "speed_magnitude": 0.442934332309,
+        "speed_interval": [
+          0.442892022114,
+          0.442976636212
+        ],
+        "rest_gap": 0.000194060467668,
+        "gap_interval": [
+          0.000194037411411,
+          0.000194083531221
+        ],
+        "last_opportunity_at_lag_and_double": [
+          332728,
+          665450
+        ],
+        "physical": {
+          "MeV_c2": 0.508047234999,
+          "counting_interval": [
+            0.507963724337,
+            0.508130769802
+          ],
+          "with_one_anchor_uncertainty": [
+            0.50796371328,
+            0.508130780863
+          ]
+        }
+      },
+      "L12/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.454951967773,
+          0.979622483125
+        ],
+        "speed_magnitude": 0.51958433042,
+        "speed_interval": [
+          0.519566915241,
+          0.519601744601
+        ],
+        "rest_gap": 0.0403602410875,
+        "gap_interval": [
+          0.0403583882169,
+          0.0403620941654
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2610,
+          5202
+        ],
+        "physical": {
+          "MeV_c2": 105.66247281,
+          "counting_interval": [
+            105.652807043,
+            105.672139465
+          ],
+          "with_one_anchor_uncertainty": [
+            105.652804743,
+            105.672141766
+          ]
+        }
+      },
+      "L12/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0346800592092,
+          -0.542679995752
+        ],
+        "speed_magnitude": 0.442947280314,
+        "speed_interval": [
+          0.442905176742,
+          0.442989377657
+        ],
+        "rest_gap": 0.00019405341041,
+        "gap_interval": [
+          0.0001940304679,
+          0.000194076360144
+        ],
+        "last_opportunity_at_lag_and_double": [
+          665450,
+          1330894
+        ],
+        "physical": {
+          "MeV_c2": 0.508028759209,
+          "counting_interval": [
+            0.507945547163,
+            0.508111995181
+          ],
+          "with_one_anchor_uncertainty": [
+            0.507945536106,
+            0.508112006242
+          ]
+        }
+      },
+      "L12/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.454911478112,
+          0.979588990225
+        ],
+        "speed_magnitude": 0.519599754511,
+        "speed_interval": [
+          0.519582468149,
+          0.51961703989
+        ],
+        "rest_gap": 0.0403586760247,
+        "gap_interval": [
+          0.040356836938,
+          0.0403605153157
+        ],
+        "last_opportunity_at_lag_and_double": [
+          5202,
+          10405
+        ],
+        "physical": {
+          "MeV_c2": 105.6583755,
+          "counting_interval": [
+            105.6583755,
+            105.6583755
+          ],
+          "with_one_anchor_uncertainty": [
+            105.6583732,
+            105.6583778
+          ]
+        }
+      },
+      "L13/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0445875697233,
+          -0.544458288125
+        ],
+        "speed_magnitude": 0.445308165609,
+        "speed_interval": [
+          0.445265588382,
+          0.445350736463
+        ],
+        "rest_gap": 0.000192772639264,
+        "gap_interval": [
+          0.000192749654054,
+          0.000192795631768
+        ],
+        "last_opportunity_at_lag_and_double": [
+          332728,
+          665450
+        ],
+        "physical": {
+          "MeV_c2": 0.504675720608,
+          "counting_interval": [
+            0.50459254958,
+            0.504758915755
+          ],
+          "with_one_anchor_uncertainty": [
+            0.504592538596,
+            0.504758926743
+          ]
+        }
+      },
+      "L13/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.45553422397,
+          0.980066286634
+        ],
+        "speed_magnitude": 0.519357885716,
+        "speed_interval": [
+          0.51934046468,
+          0.519375305753
+        ],
+        "rest_gap": 0.0403843440476,
+        "gap_interval": [
+          0.0403824892363,
+          0.0403861990668
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2610,
+          5202
+        ],
+        "physical": {
+          "MeV_c2": 105.725573978,
+          "counting_interval": [
+            105.715900255,
+            105.735248592
+          ],
+          "with_one_anchor_uncertainty": [
+            105.715897954,
+            105.735250893
+          ]
+        }
+      },
+      "L13/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0446358661376,
+          -0.544468878316
+        ],
+        "speed_magnitude": 0.445318619577,
+        "speed_interval": [
+          0.445276248654,
+          0.44536098419
+        ],
+        "rest_gap": 0.000192766994522,
+        "gap_interval": [
+          0.000192744121598,
+          0.000192789874667
+        ],
+        "last_opportunity_at_lag_and_double": [
+          665450,
+          1330894
+        ],
+        "physical": {
+          "MeV_c2": 0.504660942761,
+          "counting_interval": [
+            0.50457806636,
+            0.504743843068
+          ],
+          "with_one_anchor_uncertainty": [
+            0.504578055376,
+            0.504743854056
+          ]
+        }
+      },
+      "L13/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.455492449392,
+          0.980033791781
+        ],
+        "speed_magnitude": 0.519374056591,
+        "speed_interval": [
+          0.519356764518,
+          0.519391347681
+        ],
+        "rest_gap": 0.0403826984272,
+        "gap_interval": [
+          0.0403808574294,
+          0.0403845396297
+        ],
+        "last_opportunity_at_lag_and_double": [
+          5202,
+          10405
+        ],
+        "physical": {
+          "MeV_c2": 105.72126577,
+          "counting_interval": [
+            105.711628405,
+            105.730904014
+          ],
+          "with_one_anchor_uncertainty": [
+            105.711626104,
+            105.730906315
+          ]
+        }
+      },
+      "independent_charts/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0266372259136,
+          -0.540974478332
+        ],
+        "speed_magnitude": 0.441045510025,
+        "speed_interval": [
+          0.44100341041,
+          0.441087603412
+        ],
+        "rest_gap": 0.000195093861749,
+        "gap_interval": [
+          0.000195070747303,
+          0.000195116983495
+        ],
+        "last_opportunity_at_lag_and_double": [
+          332728,
+          665450
+        ],
+        "physical": {
+          "MeV_c2": 0.510752644359,
+          "counting_interval": [
+            0.510668858075,
+            0.510836454805
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510668846958,
+            0.510836465925
+          ]
+        }
+      },
+      "independent_charts/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.454485981552,
+          0.979263979709
+        ],
+        "speed_magnitude": 0.519765077087,
+        "speed_interval": [
+          0.519747666563,
+          0.519782486613
+        ],
+        "rest_gap": 0.04034101455,
+        "gap_interval": [
+          0.0403391632245,
+          0.0403428660827
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2610,
+          5202
+        ],
+        "physical": {
+          "MeV_c2": 105.612138039,
+          "counting_interval": [
+            105.602478611,
+            105.621798355
+          ],
+          "with_one_anchor_uncertainty": [
+            105.602476312,
+            105.621800654
+          ]
+        }
+      },
+      "independent_charts/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0266909086525,
+          -0.540983217824
+        ],
+        "speed_magnitude": 0.441059488604,
+        "speed_interval": [
+          0.44101759561,
+          0.441101375433
+        ],
+        "rest_gap": 0.000195086185368,
+        "gap_interval": [
+          0.00019506318562,
+          0.000195109192343
+        ],
+        "last_opportunity_at_lag_and_double": [
+          665450,
+          1330894
+        ],
+        "physical": {
+          "MeV_c2": 0.510732547714,
+          "counting_interval": [
+            0.510649062611,
+            0.510816056762
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510649051495,
+            0.510816067882
+          ]
+        }
+      },
+      "independent_charts/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.454440188181,
+          0.979229662277
+        ],
+        "speed_magnitude": 0.519782946338,
+        "speed_interval": [
+          0.519765664613,
+          0.51980022708
+        ],
+        "rest_gap": 0.0403391903073,
+        "gap_interval": [
+          0.04033735277,
+          0.0403410280487
+        ],
+        "last_opportunity_at_lag_and_double": [
+          5202,
+          10405
+        ],
+        "physical": {
+          "MeV_c2": 105.6073622,
+          "counting_interval": [
+            105.597739085,
+            105.616986192
+          ],
+          "with_one_anchor_uncertainty": [
+            105.597736787,
+            105.616988491
+          ]
+        }
+      }
+    },
+    "B": {
+      "L12/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0346285662282,
+          -0.542672339616
+        ],
+        "speed_magnitude": 0.442934077876,
+        "speed_interval": [
+          0.442891767718,
+          0.442976381743
+        ],
+        "rest_gap": 0.000194060606349,
+        "gap_interval": [
+          0.000194037550089,
+          0.000194083669906
+        ],
+        "last_opportunity_at_lag_and_double": [
+          259527,
+          519052
+        ],
+        "physical": {
+          "MeV_c2": 0.508049084148,
+          "counting_interval": [
+            0.50796557328,
+            0.508132619158
+          ],
+          "with_one_anchor_uncertainty": [
+            0.507965562222,
+            0.508132630219
+          ]
+        }
+      },
+      "L12/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.454952695672,
+          0.979621824807
+        ],
+        "speed_magnitude": 0.519583900448,
+        "speed_interval": [
+          0.519566485254,
+          0.519601314643
+        ],
+        "rest_gap": 0.0403602868379,
+        "gap_interval": [
+          0.0403584339632,
+          0.04036213992
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2037,
+          4058
+        ],
+        "physical": {
+          "MeV_c2": 105.662901656,
+          "counting_interval": [
+            105.653235858,
+            105.672568343
+          ],
+          "with_one_anchor_uncertainty": [
+            105.653233558,
+            105.672570643
+          ]
+        }
+      },
+      "L12/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0346800314028,
+          -0.542680584815
+        ],
+        "speed_magnitude": 0.442947041052,
+        "speed_interval": [
+          0.44290493745,
+          0.442989138425
+        ],
+        "rest_gap": 0.000194053540815,
+        "gap_interval": [
+          0.000194030598267,
+          0.000194076490588
+        ],
+        "last_opportunity_at_lag_and_double": [
+          519052,
+          1038099
+        ],
+        "physical": {
+          "MeV_c2": 0.508030586638,
+          "counting_interval": [
+            0.507947374296,
+            0.508113822906
+          ],
+          "with_one_anchor_uncertainty": [
+            0.507947363239,
+            0.508113833967
+          ]
+        }
+      },
+      "L12/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.45490922815,
+          0.97958921313
+        ],
+        "speed_magnitude": 0.519600864044,
+        "speed_interval": [
+          0.519583577719,
+          0.519618149385
+        ],
+        "rest_gap": 0.0403585579724,
+        "gap_interval": [
+          0.0403567188961,
+          0.040360397253
+        ],
+        "last_opportunity_at_lag_and_double": [
+          4058,
+          8115
+        ],
+        "physical": {
+          "MeV_c2": 105.6583755,
+          "counting_interval": [
+            105.6583755,
+            105.6583755
+          ],
+          "with_one_anchor_uncertainty": [
+            105.6583732,
+            105.6583778
+          ]
+        }
+      },
+      "L13/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0445850095012,
+          -0.54445897566
+        ],
+        "speed_magnitude": 0.44530711766,
+        "speed_interval": [
+          0.445264540433,
+          0.445349688514
+        ],
+        "rest_gap": 0.00019277320513,
+        "gap_interval": [
+          0.000192750219825,
+          0.000192796197729
+        ],
+        "last_opportunity_at_lag_and_double": [
+          259527,
+          519052
+        ],
+        "physical": {
+          "MeV_c2": 0.50467867826,
+          "counting_interval": [
+            0.504595506736,
+            0.504761873904
+          ],
+          "with_one_anchor_uncertainty": [
+            0.504595495752,
+            0.504761884892
+          ]
+        }
+      },
+      "L13/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.455536585566,
+          0.980066109004
+        ],
+        "speed_magnitude": 0.519356727418,
+        "speed_interval": [
+          0.519339306342,
+          0.519374147495
+        ],
+        "rest_gap": 0.0403844673818,
+        "gap_interval": [
+          0.0403826125595,
+          0.040386322412
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2037,
+          4058
+        ],
+        "physical": {
+          "MeV_c2": 105.726206123,
+          "counting_interval": [
+            105.716532341,
+            105.735880795
+          ],
+          "with_one_anchor_uncertainty": [
+            105.716530039,
+            105.735883097
+          ]
+        }
+      },
+      "L13/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0446359209241,
+          -0.544467597355
+        ],
+        "speed_magnitude": 0.445319142569,
+        "speed_interval": [
+          0.445276771736,
+          0.445361507091
+        ],
+        "rest_gap": 0.000192766712132,
+        "gap_interval": [
+          0.000192743839305,
+          0.000192789592181
+        ],
+        "last_opportunity_at_lag_and_double": [
+          519052,
+          1038099
+        ],
+        "physical": {
+          "MeV_c2": 0.504661679643,
+          "counting_interval": [
+            0.504578803348,
+            0.504744579845
+          ],
+          "with_one_anchor_uncertainty": [
+            0.504578792364,
+            0.504744590833
+          ]
+        }
+      },
+      "L13/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.455491546048,
+          0.980033285614
+        ],
+        "speed_magnitude": 0.519374430079,
+        "speed_interval": [
+          0.519357138015,
+          0.519391721158
+        ],
+        "rest_gap": 0.0403826586606,
+        "gap_interval": [
+          0.0403808176659,
+          0.0403844998599
+        ],
+        "last_opportunity_at_lag_and_double": [
+          4058,
+          8115
+        ],
+        "physical": {
+          "MeV_c2": 105.721470905,
+          "counting_interval": [
+            105.711833538,
+            105.731109151
+          ],
+          "with_one_anchor_uncertainty": [
+            105.711831237,
+            105.731111452
+          ]
+        }
+      },
+      "independent_charts/32/terminal": {
+        "winding": 1,
+        "lag_pairs": 65536,
+        "A_n_and_A_2n": [
+          0.0266371799939,
+          -0.54097501433
+        ],
+        "speed_magnitude": 0.441045287109,
+        "speed_interval": [
+          0.441003187458,
+          0.441087380533
+        ],
+        "rest_gap": 0.000195093984167,
+        "gap_interval": [
+          0.000195070869681,
+          0.000195117105954
+        ],
+        "last_opportunity_at_lag_and_double": [
+          259527,
+          519052
+        ],
+        "physical": {
+          "MeV_c2": 0.510754458845,
+          "counting_interval": [
+            0.510670672259,
+            0.510838269593
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510670661143,
+            0.510838280713
+          ]
+        }
+      },
+      "independent_charts/32/middle": {
+        "winding": 256,
+        "lag_pairs": 512,
+        "A_n_and_A_2n": [
+          -0.454482904452,
+          0.979263513546
+        ],
+        "speed_magnitude": 0.519766500654,
+        "speed_interval": [
+          0.519749090174,
+          0.519783910136
+        ],
+        "rest_gap": 0.0403408631644,
+        "gap_interval": [
+          0.0403390118519,
+          0.0403427146841
+        ],
+        "last_opportunity_at_lag_and_double": [
+          2037,
+          4058
+        ],
+        "physical": {
+          "MeV_c2": 105.612050637,
+          "counting_interval": [
+            105.602391246,
+            105.621710917
+          ],
+          "with_one_anchor_uncertainty": [
+            105.602388947,
+            105.621713216
+          ]
+        }
+      },
+      "independent_charts/64/terminal": {
+        "winding": 1,
+        "lag_pairs": 131072,
+        "A_n_and_A_2n": [
+          0.0266897164562,
+          -0.540985664345
+        ],
+        "speed_magnitude": 0.441058153161,
+        "speed_interval": [
+          0.441016260023,
+          0.441100040134
+        ],
+        "rest_gap": 0.000195086918713,
+        "gap_interval": [
+          0.000195063918763,
+          0.000195109925889
+        ],
+        "last_opportunity_at_lag_and_double": [
+          519052,
+          1038099
+        ],
+        "physical": {
+          "MeV_c2": 0.510735961542,
+          "counting_interval": [
+            0.510652475644,
+            0.510819471386
+          ],
+          "with_one_anchor_uncertainty": [
+            0.510652464528,
+            0.510819482506
+          ]
+        }
+      },
+      "independent_charts/64/middle": {
+        "winding": 256,
+        "lag_pairs": 1024,
+        "A_n_and_A_2n": [
+          -0.454441560919,
+          0.979229990355
+        ],
+        "speed_magnitude": 0.519782325833,
+        "speed_interval": [
+          0.51976504409,
+          0.519799606592
+        ],
+        "rest_gap": 0.0403392562902,
+        "gap_interval": [
+          0.0403374187475,
+          0.0403410940371
+        ],
+        "last_opportunity_at_lag_and_double": [
+          4058,
+          8115
+        ],
+        "physical": {
+          "MeV_c2": 105.607843854,
+          "counting_interval": [
+            105.598220701,
+            105.617467882
+          ],
+          "with_one_anchor_uncertainty": [
+            105.598218403,
+            105.617470182
+          ]
+        }
+      }
+    }
+  },
+  "free": {
+    "A": {
+      "opposite_sign_pairs": 0,
+      "massive_branch": null,
+      "parked_returned_hold_pairs": 10425974351613
+    },
+    "B": {
+      "opposite_sign_pairs": 0,
+      "massive_branch": null,
+      "parked_returned_hold_pairs": 10425974072270
+    }
+  }
+}

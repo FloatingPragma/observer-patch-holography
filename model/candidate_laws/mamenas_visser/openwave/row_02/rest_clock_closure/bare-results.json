@@ -1,0 +1,212 @@
+{
+  "count_means_reserved": 32768,
+  "count_means_used": 2320,
+  "finite_count_family": 0.99,
+  "labs": [
+    {
+      "sources": [
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            0,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            0,
+            2,
+            false
+          ],
+          "joint_lower_requirement": 0.8353113470761702,
+          "joint_upper_requirement": 0.5279448935291419,
+          "phase_flip_rung_changes_at_matched_8": [
+            0.006684303283691406,
+            0.004645824432373047
+          ],
+          "port": 1,
+          "receiver_rung_range_all_standards": [
+            0.4454958438873291,
+            0.5228366851806641
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            2,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            1,
+            2,
+            true
+          ],
+          "joint_lower_requirement": 0.4863628107462807,
+          "joint_upper_requirement": 0.36013462965978915,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.012673616409301758,
+            -0.013386249542236328
+          ],
+          "port": 2,
+          "receiver_rung_range_all_standards": [
+            0.4508488178253174,
+            0.5178227424621582
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            0,
+            0,
+            false
+          ],
+          "from_wait_phase_reverse_upper": [
+            8,
+            0,
+            false
+          ],
+          "joint_lower_requirement": 0.4851255926412635,
+          "joint_upper_requirement": 0.3409967882313191,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.012944936752319336,
+            -0.01804804801940918
+          ],
+          "port": 4,
+          "receiver_rung_range_all_standards": [
+            0.5053732395172119,
+            0.6053755283355713
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            1,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            1,
+            1,
+            true
+          ],
+          "joint_lower_requirement": 0.48780015889573475,
+          "joint_upper_requirement": 0.3587114187271703,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.0007042884826660156,
+            -0.0020461082458496094
+          ],
+          "port": 10,
+          "receiver_rung_range_all_standards": [
+            0.4638793468475342,
+            0.5082168579101562
+          ]
+        }
+      ],
+      "station": "A"
+    },
+    {
+      "sources": [
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            0,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            0,
+            2,
+            false
+          ],
+          "joint_lower_requirement": 0.8323839241744042,
+          "joint_upper_requirement": 0.5277217300023752,
+          "phase_flip_rung_changes_at_matched_8": [
+            0.00804448127746582,
+            0.0042247772216796875
+          ],
+          "port": 1,
+          "receiver_rung_range_all_standards": [
+            0.445296049118042,
+            0.5222642421722412
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            2,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            1,
+            2,
+            true
+          ],
+          "joint_lower_requirement": 0.48537441500913503,
+          "joint_upper_requirement": 0.35855583296852134,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.01303720474243164,
+            -0.012728452682495117
+          ],
+          "port": 2,
+          "receiver_rung_range_all_standards": [
+            0.45121312141418457,
+            0.5175220966339111
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            0,
+            0,
+            false
+          ],
+          "from_wait_phase_reverse_upper": [
+            8,
+            0,
+            false
+          ],
+          "joint_lower_requirement": 0.48379078935707087,
+          "joint_upper_requirement": 0.34128559224510413,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.012789011001586914,
+            -0.01731252670288086
+          ],
+          "port": 4,
+          "receiver_rung_range_all_standards": [
+            0.5057685375213623,
+            0.6056644916534424
+          ]
+        },
+        {
+          "common_passive_gap_exists_within_outer_bounds": false,
+          "from_wait_phase_reverse_lower": [
+            8,
+            1,
+            true
+          ],
+          "from_wait_phase_reverse_upper": [
+            1,
+            1,
+            true
+          ],
+          "joint_lower_requirement": 0.4887964998255869,
+          "joint_upper_requirement": 0.35864745729559216,
+          "phase_flip_rung_changes_at_matched_8": [
+            -0.0011065006256103516,
+            -0.001764535903930664
+          ],
+          "port": 10,
+          "receiver_rung_range_all_standards": [
+            0.46338629722595215,
+            0.50799560546875
+          ]
+        }
+      ],
+      "station": "B"
+    }
+  ],
+  "ledger_uncompressed_sha256": "dd2afd2f0c170d4a257db782c0a34deb777b5f7b1535e01259801b099ff79fba",
+  "original_starts": 3254779904,
+  "radius_rungs_or_probability_difference": 0.0027357283441971575
+}

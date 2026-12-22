@@ -117,6 +117,9 @@ def carrier_checks(cand):
     if iso is None:
         return out
     out['seam_cptp'] = seam_channel_check(cand)
+    # A seam-only law such as Mamenas–Visser has no booked port generator.
+    if not hasattr(cand, 'BOOKED_CELL') and hasattr(cand, 'seam_kraus'):
+        return out
     hand, cell = cand.BOOKED_CELL, carrier.cell()
     if tuple(hand.LABELLING) != tuple(cand.LABELLING):
         fail('the booked hand uses different port labels')

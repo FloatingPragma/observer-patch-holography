@@ -1,0 +1,3220 @@
+{
+  "schema": "mv.ow05.crossed_verifier.v1",
+  "seeds": [
+    805461,
+    805487
+  ],
+  "shots": 8388608,
+  "stops": [
+    2,
+    7,
+    12
+  ],
+  "alpha": 0.01,
+  "looks": 4096,
+  "count_sha256": "6a8ba7a1eff06ad7ecdf80c34140e98af73a9d8cdbeada0da33e86712db3d25d",
+  "precision_shots": 536870912,
+  "precision_seeds": [
+    805489,
+    805507
+  ],
+  "precision": {
+    "boundary/2/verifier1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.4875519283,
+            "joint": -0.0010909461,
+            "selected_spin": -0.0022375997
+          },
+          {
+            "selected": 0.154250683,
+            "joint": -0.0010818742,
+            "selected_spin": -0.0070137403
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 0.3333012453,
+          "joint": -9.0718e-06,
+          "selected_spin": 0.0047761406
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.4875482679,
+            "joint": -0.0010503668,
+            "selected_spin": -0.0021543852
+          },
+          {
+            "selected": 0.1542161254,
+            "joint": -0.0010853866,
+            "selected_spin": -0.0070380873
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 0.3333321426,
+          "joint": 3.50198e-05,
+          "selected_spin": 0.0048837022
+        }
+      }
+    ],
+    "boundary/2/verifier-1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.1542943141,
+            "joint": 0.001077778,
+            "selected_spin": 0.0069852088
+          },
+          {
+            "selected": 0.48756171,
+            "joint": 0.0010857409,
+            "selected_spin": 0.0022268788
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": -0.3332673959,
+          "joint": -7.9629e-06,
+          "selected_spin": 0.0047583299
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.154270196,
+            "joint": 0.0010641465,
+            "selected_spin": 0.0068979396
+          },
+          {
+            "selected": 0.4876370102,
+            "joint": 0.0010715458,
+            "selected_spin": 0.0021974251
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": -0.3333668142,
+          "joint": -7.3993e-06,
+          "selected_spin": 0.0047005145
+        }
+      }
+    ],
+    "parked/2/verifier1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.5000014781,
+            "joint": 1.27521e-05,
+            "selected_spin": 2.55042e-05
+          },
+          {
+            "selected": 0.1666744707,
+            "joint": -4.1353e-06,
+            "selected_spin": -2.48108e-05
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 0.3333270074,
+          "joint": 1.68874e-05,
+          "selected_spin": 5.0315e-05
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.5000204558,
+            "joint": 8.1298e-06,
+            "selected_spin": 1.62589e-05
+          },
+          {
+            "selected": 0.1666424197,
+            "joint": 3.6714e-06,
+            "selected_spin": 2.20316e-05
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 0.333378036,
+          "joint": 4.4584e-06,
+          "selected_spin": -5.7728e-06
+        }
+      }
+    ],
+    "parked/2/verifier-1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.1666839819,
+            "joint": 1.87019e-05,
+            "selected_spin": 0.0001121997
+          },
+          {
+            "selected": 0.5000360577,
+            "joint": -2.99381e-05,
+            "selected_spin": -5.9872e-05
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": -0.3333520758,
+          "joint": 4.864e-05,
+          "selected_spin": 0.0001720717
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.1666788321,
+            "joint": 1.35838e-05,
+            "selected_spin": 8.14969e-05
+          },
+          {
+            "selected": 0.4999892394,
+            "joint": -1.03443e-05,
+            "selected_spin": -2.0689e-05
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": -0.3333104073,
+          "joint": 2.39281e-05,
+          "selected_spin": 0.0001021859
+        }
+      }
+    ],
+    "erased/2/verifier1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.2375866102,
+            "joint": -0.0010733626,
+            "selected_spin": -0.0045177741
+          },
+          {
+            "selected": 0.2375981707,
+            "joint": -0.0010683748,
+            "selected_spin": -0.0044965615
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": -1.15605e-05,
+          "joint": -4.9878e-06,
+          "selected_spin": -2.12125e-05
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.2375708301,
+            "joint": -0.0010778412,
+            "selected_spin": -0.0045369255
+          },
+          {
+            "selected": 0.2375485144,
+            "joint": -0.0010621654,
+            "selected_spin": -0.0044713618
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 2.23157e-05,
+          "joint": -1.56758e-05,
+          "selected_spin": -6.55637e-05
+        }
+      }
+    ],
+    "erased/2/verifier-1": [
+      {
+        "per_hand": [
+          {
+            "selected": 0.237609447,
+            "joint": 0.0010659391,
+            "selected_spin": 0.0044860973
+          },
+          {
+            "selected": 0.2375710121,
+            "joint": 0.0010674281,
+            "selected_spin": 0.0044930905
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 3.84349e-05,
+          "joint": -1.489e-06,
+          "selected_spin": -6.9932e-06
+        }
+      },
+      {
+        "per_hand": [
+          {
+            "selected": 0.2376108329,
+            "joint": 0.0010487095,
+            "selected_spin": 0.0044135593
+          },
+          {
+            "selected": 0.2375502625,
+            "joint": 0.0010561146,
+            "selected_spin": 0.0044458574
+          }
+        ],
+        "positive_minus_negative": {
+          "selected": 6.05704e-05,
+          "joint": -7.4051e-06,
+          "selected_spin": -3.22981e-05
+        }
+      }
+    ]
+  },
+  "entries": {
+    "boundary/2": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0829846038,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.0829846038,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0829096599,
+                  "joint": -5.0037e-06,
+                  "selected_spin": -6.03508e-05
+                },
+                {
+                  "selected": 0.0830188153,
+                  "joint": 0.0001130476,
+                  "selected_spin": 0.0013617109
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001091554,
+                "joint": -0.0001180513,
+                "selected_spin": -0.0014220617
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0828570785,
+                  "joint": 5.54096e-05,
+                  "selected_spin": 0.0006687376
+                },
+                {
+                  "selected": 0.0831015017,
+                  "joint": -0.0001294277,
+                  "selected_spin": -0.0015574649
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002444232,
+                "joint": 0.0001848373,
+                "selected_spin": 0.0022262025
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.4875789267,
+                "joint": -0.0010740253,
+                "selected_spin": -0.0022027722
+              },
+              {
+                "selected": 0.1542455933,
+                "joint": -0.0010740253,
+                "selected_spin": -0.0069630858
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.3333333333,
+              "joint": 0.0,
+              "selected_spin": 0.0047603136
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.4873720469,
+                  "joint": -0.0010283122,
+                  "selected_spin": -0.0021099122
+                },
+                {
+                  "selected": 0.1540475882,
+                  "joint": -0.0010832083,
+                  "selected_spin": -0.0070316471
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.3333244586,
+                "joint": 5.48961e-05,
+                "selected_spin": 0.0049217349
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.4878989284,
+                  "joint": -0.0011154115,
+                  "selected_spin": -0.0022861528
+                },
+                {
+                  "selected": 0.154319797,
+                  "joint": -0.0008960846,
+                  "selected_spin": -0.005806673
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.3335791314,
+                "joint": -0.0002193269,
+                "selected_spin": 0.0035205202
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.1542455933,
+                "joint": 0.0010740253,
+                "selected_spin": 0.0069630858
+              },
+              {
+                "selected": 0.4875789267,
+                "joint": 0.0010740253,
+                "selected_spin": 0.0022027722
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.3333333333,
+              "joint": -0.0,
+              "selected_spin": 0.0047603136
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1542516444,
+                  "joint": 0.0009978194,
+                  "selected_spin": 0.0064687764
+                },
+                {
+                  "selected": 0.4875408091,
+                  "joint": 0.0010601439,
+                  "selected_spin": 0.0021744721
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.3332891647,
+                "joint": -6.23245e-05,
+                "selected_spin": 0.0042943043
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1539757256,
+                  "joint": 0.0010896955,
+                  "selected_spin": 0.0070770603
+                },
+                {
+                  "selected": 0.4878457951,
+                  "joint": 0.0011465152,
+                  "selected_spin": 0.002350159
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.3338700696,
+                "joint": -5.68197e-05,
+                "selected_spin": 0.0047269012
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "boundary/7": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0789013683,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.0789013683,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.07871272,
+                  "joint": -0.0001012767,
+                  "selected_spin": -0.0012866619
+                },
+                {
+                  "selected": 0.0787728895,
+                  "joint": -4.89643e-05,
+                  "selected_spin": -0.0006215886
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -6.01695e-05,
+                "joint": -5.23123e-05,
+                "selected_spin": -0.0006650733
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.078990376,
+                  "joint": 4.11254e-05,
+                  "selected_spin": 0.0005206376
+                },
+                {
+                  "selected": 0.079082769,
+                  "joint": 4.83002e-05,
+                  "selected_spin": 0.0006107547
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -9.2393e-05,
+                "joint": -7.1748e-06,
+                "selected_spin": -9.01171e-05
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2798604193,
+                "joint": -0.0020181171,
+                "selected_spin": -0.0072111559
+              },
+              {
+                "selected": 0.2798604193,
+                "joint": -0.0020181171,
+                "selected_spin": -0.0072111559
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2794119698,
+                  "joint": -0.0022071518,
+                  "selected_spin": -0.0078992743
+                },
+                {
+                  "selected": 0.2797016062,
+                  "joint": -0.0019810852,
+                  "selected_spin": -0.0070828525
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002896364,
+                "joint": -0.0002260666,
+                "selected_spin": -0.0008164218
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2801038445,
+                  "joint": -0.0020162595,
+                  "selected_spin": -0.0071982571
+                },
+                {
+                  "selected": 0.2797855397,
+                  "joint": -0.0017888396,
+                  "selected_spin": -0.00639361
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0003183048,
+                "joint": -0.0002274199,
+                "selected_spin": -0.0008046471
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2798604193,
+                "joint": 0.0020181171,
+                "selected_spin": 0.0072111559
+              },
+              {
+                "selected": 0.2798604193,
+                "joint": 0.0020181171,
+                "selected_spin": 0.0072111559
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2798356823,
+                  "joint": 0.0018682219,
+                  "selected_spin": 0.0066761389
+                },
+                {
+                  "selected": 0.2795725603,
+                  "joint": 0.0019380649,
+                  "selected_spin": 0.0069322428
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002631219,
+                "joint": -6.9843e-05,
+                "selected_spin": -0.0002561039
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2799961088,
+                  "joint": 0.0017996682,
+                  "selected_spin": 0.0064274757
+                },
+                {
+                  "selected": 0.2800567051,
+                  "joint": 0.0020177218,
+                  "selected_spin": 0.0072046901
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -6.05962e-05,
+                "joint": -0.0002180536,
+                "selected_spin": -0.0007772144
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "boundary/12": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0711764881,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.0711764881,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0713267691,
+                  "joint": -1.10983e-05,
+                  "selected_spin": -0.0001555975
+                },
+                {
+                  "selected": 0.0710649195,
+                  "joint": -1.71539e-05,
+                  "selected_spin": -0.0002413831
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002618496,
+                "joint": 6.0556e-06,
+                "selected_spin": 8.57856e-05
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0711618847,
+                  "joint": -1.10896e-05,
+                  "selected_spin": -0.0001558361
+                },
+                {
+                  "selected": 0.0713336759,
+                  "joint": 6.75891e-05,
+                  "selected_spin": 0.0009475062
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001717912,
+                "joint": -7.86787e-05,
+                "selected_spin": -0.0011033422
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.23781586,
+                "joint": -0.002037988,
+                "selected_spin": -0.0085696051
+              },
+              {
+                "selected": 0.23781586,
+                "joint": -0.002037988,
+                "selected_spin": -0.0085696051
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2382710734,
+                  "joint": -0.0020876797,
+                  "selected_spin": -0.008761784
+                },
+                {
+                  "selected": 0.2376369841,
+                  "joint": -0.0021210439,
+                  "selected_spin": -0.0089255631
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0006340893,
+                "joint": 3.33642e-05,
+                "selected_spin": 0.0001637791
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.238017962,
+                  "joint": -0.0019661713,
+                  "selected_spin": -0.0082606004
+                },
+                {
+                  "selected": 0.2382816286,
+                  "joint": -0.0019438671,
+                  "selected_spin": -0.0081578556
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002636666,
+                "joint": -2.23041e-05,
+                "selected_spin": -0.0001027447
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.23781586,
+                "joint": 0.002037988,
+                "selected_spin": 0.0085696051
+              },
+              {
+                "selected": 0.23781586,
+                "joint": 0.002037988,
+                "selected_spin": 0.0085696051
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2382276507,
+                  "joint": 0.0019603575,
+                  "selected_spin": 0.0082289249
+                },
+                {
+                  "selected": 0.2379452772,
+                  "joint": 0.0019935265,
+                  "selected_spin": 0.0083780881
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002823735,
+                "joint": -3.3169e-05,
+                "selected_spin": -0.0001491631
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.23766375,
+                  "joint": 0.0019836017,
+                  "selected_spin": 0.0083462528
+                },
+                {
+                  "selected": 0.2375908128,
+                  "joint": 0.0019771421,
+                  "selected_spin": 0.008321627
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 7.29372e-05,
+                "joint": 6.4596e-06,
+                "selected_spin": 2.46258e-05
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "internal/2": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.4814157076,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.4814157076,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.4818441816,
+                  "joint": 0.00025704,
+                  "selected_spin": 0.0005334505
+                },
+                {
+                  "selected": 0.4811976702,
+                  "joint": 1.7523e-05,
+                  "selected_spin": 3.64153e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0006465113,
+                "joint": 0.000239517,
+                "selected_spin": 0.0004970351
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.4814717965,
+                  "joint": -0.0001345034,
+                  "selected_spin": -0.0002793589
+                },
+                {
+                  "selected": 0.4816888286,
+                  "joint": 8.5804e-06,
+                  "selected_spin": 1.78132e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002170321,
+                "joint": -0.0001430838,
+                "selected_spin": -0.0002971721
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.4814157076,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.4814157076,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.481711807,
+                  "joint": -3.43323e-05,
+                  "selected_spin": -7.12714e-05
+                },
+                {
+                  "selected": 0.4810718595,
+                  "joint": -0.0001624073,
+                  "selected_spin": -0.0003375947
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0006399475,
+                "joint": 0.000128075,
+                "selected_spin": 0.0002663233
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.4814493379,
+                  "joint": 0.0003884674,
+                  "selected_spin": 0.0008068708
+                },
+                {
+                  "selected": 0.4815815992,
+                  "joint": -0.0001176072,
+                  "selected_spin": -0.0002442104
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001322613,
+                "joint": 0.0005060747,
+                "selected_spin": 0.0010510812
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "internal/7": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0808785395,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.0808785395,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0807546177,
+                  "joint": 1.57281e-05,
+                  "selected_spin": 0.0001947635
+                },
+                {
+                  "selected": 0.0809107501,
+                  "joint": -0.0001603206,
+                  "selected_spin": -0.0019814504
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001561324,
+                "joint": 0.0001760487,
+                "selected_spin": 0.002176214
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.081010243,
+                  "joint": -9.6545e-06,
+                  "selected_spin": -0.0001191758
+                },
+                {
+                  "selected": 0.0809078305,
+                  "joint": -8.83312e-05,
+                  "selected_spin": -0.0010917513
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001024126,
+                "joint": 7.86768e-05,
+                "selected_spin": 0.0009725755
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2890219882,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.2890219882,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2889846142,
+                  "joint": 5.25627e-05,
+                  "selected_spin": 0.0001818875
+                },
+                {
+                  "selected": 0.289646702,
+                  "joint": 0.0001634993,
+                  "selected_spin": 0.0005644784
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0006620878,
+                "joint": -0.0001109366,
+                "selected_spin": -0.0003825909
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2891124934,
+                  "joint": -3.25557e-05,
+                  "selected_spin": -0.0001126055
+                },
+                {
+                  "selected": 0.2890119205,
+                  "joint": -0.000234885,
+                  "selected_spin": -0.0008127175
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001005729,
+                "joint": 0.0002023294,
+                "selected_spin": 0.000700112
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2890219882,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.2890219882,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2893695747,
+                  "joint": 0.0001423389,
+                  "selected_spin": 0.000491893
+                },
+                {
+                  "selected": 0.289089696,
+                  "joint": -1.53746e-05,
+                  "selected_spin": -5.31827e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002798786,
+                "joint": 0.0001577135,
+                "selected_spin": 0.0005450758
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.28874348,
+                  "joint": -3.5045e-05,
+                  "selected_spin": -0.0001213706
+                },
+                {
+                  "selected": 0.2891622583,
+                  "joint": -5.57491e-05,
+                  "selected_spin": -0.0001927954
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0004187782,
+                "joint": 2.07042e-05,
+                "selected_spin": 7.14247e-05
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "internal/12": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0730439515,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.0730439515,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0731547646,
+                  "joint": -4.61477e-05,
+                  "selected_spin": -0.0006308223
+                },
+                {
+                  "selected": 0.0730559684,
+                  "joint": -6.07781e-05,
+                  "selected_spin": -0.0008319386
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 9.87962e-05,
+                "joint": 1.46304e-05,
+                "selected_spin": 0.0002011163
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0729136649,
+                  "joint": -1.71616e-05,
+                  "selected_spin": -0.0002353691
+                },
+                {
+                  "selected": 0.0729400594,
+                  "joint": 9.37349e-05,
+                  "selected_spin": 0.0012850949
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -2.63945e-05,
+                "joint": -0.0001108965,
+                "selected_spin": -0.001520464
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2461139872,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.2461139872,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2463602636,
+                  "joint": -4.11239e-05,
+                  "selected_spin": -0.000166926
+                },
+                {
+                  "selected": 0.245833478,
+                  "joint": 4.90211e-05,
+                  "selected_spin": 0.0001994076
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0005267856,
+                "joint": -9.0145e-05,
+                "selected_spin": -0.0003663336
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2462624628,
+                  "joint": -2.68199e-05,
+                  "selected_spin": -0.0001089079
+                },
+                {
+                  "selected": 0.2459703644,
+                  "joint": -0.0002363381,
+                  "selected_spin": -0.0009608396
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002920984,
+                "joint": 0.0002095181,
+                "selected_spin": 0.0008519317
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2461139872,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.2461139872,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2464232175,
+                  "joint": 1.788e-06,
+                  "selected_spin": 7.2559e-06
+                },
+                {
+                  "selected": 0.2459208442,
+                  "joint": 4.78745e-05,
+                  "selected_spin": 0.0001946743
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0005023734,
+                "joint": -4.60864e-05,
+                "selected_spin": -0.0001874184
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2461278956,
+                  "joint": 0.0001486659,
+                  "selected_spin": 0.000604019
+                },
+                {
+                  "selected": 0.2461798372,
+                  "joint": -6.76483e-05,
+                  "selected_spin": -0.0002747924
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -5.19416e-05,
+                "joint": 0.0002163143,
+                "selected_spin": 0.0008788114
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "parked/2": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0837256265,
+                  "joint": -7.54949e-05,
+                  "selected_spin": -0.000901694
+                },
+                {
+                  "selected": 0.0834990145,
+                  "joint": 2.57323e-05,
+                  "selected_spin": 0.0003081743
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.000226612,
+                "joint": -0.0001012271,
+                "selected_spin": -0.0012098683
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0832596275,
+                  "joint": -0.000112972,
+                  "selected_spin": -0.0013568638
+                },
+                {
+                  "selected": 0.0833727838,
+                  "joint": -4.54441e-05,
+                  "selected_spin": -0.0005450714
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001131564,
+                "joint": -6.75279e-05,
+                "selected_spin": -0.0008117924
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.5,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.1666666667,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.3333333333,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.5000400689,
+                  "joint": -7.22672e-05,
+                  "selected_spin": -0.0001445227
+                },
+                {
+                  "selected": 0.1669924801,
+                  "joint": -4.2902e-06,
+                  "selected_spin": -2.56907e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.3330475888,
+                "joint": -6.7977e-05,
+                "selected_spin": -0.000118832
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.5000153802,
+                  "joint": 6.50975e-05,
+                  "selected_spin": 0.0001301909
+                },
+                {
+                  "selected": 0.1662347887,
+                  "joint": 8.5887e-06,
+                  "selected_spin": 5.16658e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.3337805915,
+                "joint": 5.65088e-05,
+                "selected_spin": 7.85251e-05
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.1666666667,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.5,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.3333333333,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.166516634,
+                  "joint": -6.57808e-05,
+                  "selected_spin": -0.0003950405
+                },
+                {
+                  "selected": 0.4996611783,
+                  "joint": 0.0001595718,
+                  "selected_spin": 0.00031936
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.3331445443,
+                "joint": -0.0002253526,
+                "selected_spin": -0.0007144005
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1668725498,
+                  "joint": -9.90098e-05,
+                  "selected_spin": -0.0005933256
+                },
+                {
+                  "selected": 0.5000910679,
+                  "joint": 9.55408e-05,
+                  "selected_spin": 0.0001910468
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.3332185182,
+                "joint": -0.0001945506,
+                "selected_spin": -0.0007843725
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "parked/7": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0834061986,
+                  "joint": 2.25301e-05,
+                  "selected_spin": 0.0002701254
+                },
+                {
+                  "selected": 0.0831160082,
+                  "joint": -5.0063e-06,
+                  "selected_spin": -6.02322e-05
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002901905,
+                "joint": 2.75364e-05,
+                "selected_spin": 0.0003303576
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0832874934,
+                  "joint": -8.12414e-05,
+                  "selected_spin": -0.0009754337
+                },
+                {
+                  "selected": 0.0834648349,
+                  "joint": -3.575e-07,
+                  "selected_spin": -4.2833e-06
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001773416,
+                "joint": -8.08839e-05,
+                "selected_spin": -0.0009711504
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3337390091,
+                  "joint": 1.25135e-05,
+                  "selected_spin": 3.74949e-05
+                },
+                {
+                  "selected": 0.3329934294,
+                  "joint": 0.0001669724,
+                  "selected_spin": 0.0005014286
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0007455797,
+                "joint": -0.0001544589,
+                "selected_spin": -0.0004639337
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3337261277,
+                  "joint": -7.26425e-05,
+                  "selected_spin": -0.000217671
+                },
+                {
+                  "selected": 0.3333867518,
+                  "joint": -8.01277e-05,
+                  "selected_spin": -0.0002403446
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0003393759,
+                "joint": 7.4852e-06,
+                "selected_spin": 2.26736e-05
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3331242802,
+                  "joint": -6.4397e-06,
+                  "selected_spin": -1.93314e-05
+                },
+                {
+                  "selected": 0.3330015866,
+                  "joint": -3.57743e-05,
+                  "selected_spin": -0.0001074297
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001226936,
+                "joint": 2.93345e-05,
+                "selected_spin": 8.80984e-05
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3330385059,
+                  "joint": -6.3305e-05,
+                  "selected_spin": -0.0001900832
+                },
+                {
+                  "selected": 0.3335466828,
+                  "joint": -8.33135e-05,
+                  "selected_spin": -0.0002497808
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0005081768,
+                "joint": 2.00085e-05,
+                "selected_spin": 5.96975e-05
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "parked/12": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.0833333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": -0.0,
+              "selected_spin": -0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.083280544,
+                  "joint": 3.00292e-05,
+                  "selected_spin": 0.0003605785
+                },
+                {
+                  "selected": 0.0835141603,
+                  "joint": 5.82698e-05,
+                  "selected_spin": 0.0006977232
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002336163,
+                "joint": -2.82406e-05,
+                "selected_spin": -0.0003371447
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0835355772,
+                  "joint": 0.0001125893,
+                  "selected_spin": 0.0013478012
+                },
+                {
+                  "selected": 0.0834088482,
+                  "joint": -8.29651e-05,
+                  "selected_spin": -0.0009946793
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001267289,
+                "joint": 0.0001955544,
+                "selected_spin": 0.0023424805
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3337271666,
+                  "joint": 6.57978e-05,
+                  "selected_spin": 0.0001971605
+                },
+                {
+                  "selected": 0.3332656529,
+                  "joint": 0.0001243985,
+                  "selected_spin": 0.0003732712
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0004615136,
+                "joint": -5.86007e-05,
+                "selected_spin": -0.0001761107
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3328618131,
+                  "joint": -4.3646e-05,
+                  "selected_spin": -0.0001311236
+                },
+                {
+                  "selected": 0.3337592733,
+                  "joint": -8.94331e-05,
+                  "selected_spin": -0.0002679569
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0008974602,
+                "joint": 4.57871e-05,
+                "selected_spin": 0.0001368333
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.3333333333,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": -0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3332221407,
+                  "joint": -0.0001637499,
+                  "selected_spin": -0.0004914137
+                },
+                {
+                  "selected": 0.3334710704,
+                  "joint": 6.79741e-05,
+                  "selected_spin": 0.0002038382
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0002489297,
+                "joint": -0.000231724,
+                "selected_spin": -0.0006952518
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.3331484275,
+                  "joint": -9.287e-06,
+                  "selected_spin": -2.78764e-05
+                },
+                {
+                  "selected": 0.3336182571,
+                  "joint": -3.61675e-05,
+                  "selected_spin": -0.0001084099
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0004698296,
+                "joint": 2.68806e-05,
+                "selected_spin": 8.05336e-05
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "erased/2": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2496553377,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.2496553377,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2495247441,
+                  "joint": 0.0001034254,
+                  "selected_spin": 0.0004144896
+                },
+                {
+                  "selected": 0.2493964203,
+                  "joint": -0.0002463664,
+                  "selected_spin": -0.0009878504
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001283238,
+                "joint": 0.0003497918,
+                "selected_spin": 0.0014023401
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2496863946,
+                  "joint": 7.11602e-05,
+                  "selected_spin": 0.0002849982
+                },
+                {
+                  "selected": 0.2495039711,
+                  "joint": 0.0001187322,
+                  "selected_spin": 0.0004758731
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001824235,
+                "joint": -4.75721e-05,
+                "selected_spin": -0.0001908749
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2375829939,
+                "joint": -0.0010740253,
+                "selected_spin": -0.0045206321
+              },
+              {
+                "selected": 0.2375829939,
+                "joint": -0.0010740253,
+                "selected_spin": -0.0045206321
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2376854345,
+                  "joint": -0.0009857659,
+                  "selected_spin": -0.0041473552
+                },
+                {
+                  "selected": 0.2372436121,
+                  "joint": -0.0010821435,
+                  "selected_spin": -0.0045613179
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0004418224,
+                "joint": 9.63776e-05,
+                "selected_spin": 0.0004139626
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2373774611,
+                  "joint": -0.0011256268,
+                  "selected_spin": -0.004741928
+                },
+                {
+                  "selected": 0.2375702603,
+                  "joint": -0.001099556,
+                  "selected_spin": -0.0046283401
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001927992,
+                "joint": -2.60709e-05,
+                "selected_spin": -0.0001135879
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2375829939,
+                "joint": 0.0010740253,
+                "selected_spin": 0.0045206321
+              },
+              {
+                "selected": 0.2375829939,
+                "joint": 0.0010740253,
+                "selected_spin": 0.0045206321
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2375729274,
+                  "joint": 0.000942683,
+                  "selected_spin": 0.0039679732
+                },
+                {
+                  "selected": 0.2376615365,
+                  "joint": 0.000996354,
+                  "selected_spin": 0.0041923232
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -8.86091e-05,
+                "joint": -5.3671e-05,
+                "selected_spin": -0.00022435
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2380882394,
+                  "joint": 0.0008063769,
+                  "selected_spin": 0.0033868826
+                },
+                {
+                  "selected": 0.2378285203,
+                  "joint": 0.0011597675,
+                  "selected_spin": 0.0048764864
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002597191,
+                "joint": -0.0003533906,
+                "selected_spin": -0.0014896038
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "erased/7": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2461768694,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              },
+              {
+                "selected": 0.2461768694,
+                "joint": 0.0,
+                "selected_spin": 0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2462081028,
+                  "joint": 0.0001208943,
+                  "selected_spin": 0.000491025
+                },
+                {
+                  "selected": 0.2459679741,
+                  "joint": 0.0001101456,
+                  "selected_spin": 0.0004478046
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002401287,
+                "joint": 1.07487e-05,
+                "selected_spin": 4.32204e-05
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2461545175,
+                  "joint": 0.0001319892,
+                  "selected_spin": 0.0005362047
+                },
+                {
+                  "selected": 0.2458162577,
+                  "joint": -5.26415e-05,
+                  "selected_spin": -0.0002141496
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0003382598,
+                "joint": 0.0001846307,
+                "selected_spin": 0.0007503543
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2073547318,
+                "joint": -0.0015480007,
+                "selected_spin": -0.0074654709
+              },
+              {
+                "selected": 0.2073547318,
+                "joint": -0.0015480007,
+                "selected_spin": -0.0074654709
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2077943478,
+                  "joint": -0.001674997,
+                  "selected_spin": -0.0080608399
+                },
+                {
+                  "selected": 0.2074507235,
+                  "joint": -0.0014727351,
+                  "selected_spin": -0.0070992044
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0003436244,
+                "joint": -0.0002022619,
+                "selected_spin": -0.0009616355
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2069118766,
+                  "joint": -0.0014928583,
+                  "selected_spin": -0.0072149473
+                },
+                {
+                  "selected": 0.2075331847,
+                  "joint": -0.0014530922,
+                  "selected_spin": -0.0070017341
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.000621308,
+                "joint": -3.97661e-05,
+                "selected_spin": -0.0002132133
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2073547318,
+                "joint": 0.0015480007,
+                "selected_spin": 0.0074654709
+              },
+              {
+                "selected": 0.2073547318,
+                "joint": 0.0015480007,
+                "selected_spin": 0.0074654709
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2075865406,
+                  "joint": 0.0014143452,
+                  "selected_spin": 0.00681328
+                },
+                {
+                  "selected": 0.2074227581,
+                  "joint": 0.0017459593,
+                  "selected_spin": 0.0084173953
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001637825,
+                "joint": -0.0003316141,
+                "selected_spin": -0.0016041153
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.20734623,
+                  "joint": 0.0015916426,
+                  "selected_spin": 0.0076762555
+                },
+                {
+                  "selected": 0.2070985049,
+                  "joint": 0.0015780814,
+                  "selected_spin": 0.0076199556
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0002477251,
+                "joint": 1.35612e-05,
+                "selected_spin": 5.62999e-05
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "erased/12": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.2405201844,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              },
+              {
+                "selected": 0.2405201844,
+                "joint": -0.0,
+                "selected_spin": -0.0
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2405399086,
+                  "joint": 0.0001194108,
+                  "selected_spin": 0.0004964284
+                },
+                {
+                  "selected": 0.240437807,
+                  "joint": -8.93629e-05,
+                  "selected_spin": -0.0003716676
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0001021016,
+                "joint": 0.0002087738,
+                "selected_spin": 0.000868096
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.2406341708,
+                  "joint": -0.0002605397,
+                  "selected_spin": -0.0010827211
+                },
+                {
+                  "selected": 0.2406835085,
+                  "joint": -2.43124e-05,
+                  "selected_spin": -0.0001010142
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -4.93377e-05,
+                "joint": -0.0002362272,
+                "selected_spin": -0.0009817069
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.1762145431,
+                "joint": -0.0015202684,
+                "selected_spin": -0.008627372
+              },
+              {
+                "selected": 0.1762145431,
+                "joint": -0.0015202684,
+                "selected_spin": -0.008627372
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1761257729,
+                  "joint": -0.0015489557,
+                  "selected_spin": -0.0087945998
+                },
+                {
+                  "selected": 0.1762391621,
+                  "joint": -0.0015408084,
+                  "selected_spin": -0.0087427127
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": -0.0001133891,
+                "joint": -8.1473e-06,
+                "selected_spin": -5.18871e-05
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1759457418,
+                  "joint": -0.0016243985,
+                  "selected_spin": -0.0092323829
+                },
+                {
+                  "selected": 0.1758625255,
+                  "joint": -0.0015869324,
+                  "selected_spin": -0.0090237099
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 8.32163e-05,
+                "joint": -3.7466e-05,
+                "selected_spin": -0.000208673
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.1762145431,
+                "joint": 0.0015202684,
+                "selected_spin": 0.008627372
+              },
+              {
+                "selected": 0.1762145431,
+                "joint": 0.0015202684,
+                "selected_spin": 0.008627372
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": 0.0
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1761970453,
+                  "joint": 0.001682736,
+                  "selected_spin": 0.0095503076
+                },
+                {
+                  "selected": 0.1761699258,
+                  "joint": 0.0015673869,
+                  "selected_spin": 0.0088970175
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 2.71195e-05,
+                "joint": 0.0001153491,
+                "selected_spin": 0.0006532901
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.1760485734,
+                  "joint": 0.0013124373,
+                  "selected_spin": 0.0074549727
+                },
+                {
+                  "selected": 0.1759928475,
+                  "joint": 0.0015503915,
+                  "selected_spin": 0.0088094005
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 5.57259e-05,
+                "joint": -0.0002379542,
+                "selected_spin": -0.0013544278
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "host/2": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "host/7": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "host/12": {
+      "verifiers": {
+        "0": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": -0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        },
+        "-1": {
+          "law": {
+            "per_hand": [
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              },
+              {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            ],
+            "positive_minus_negative": {
+              "selected": 0.0,
+              "joint": 0.0,
+              "selected_spin": null
+            }
+          },
+          "stations": [
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            },
+            {
+              "per_hand": [
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                },
+                {
+                  "selected": 0.0,
+                  "joint": 0.0,
+                  "selected_spin": null
+                }
+              ],
+              "positive_minus_negative": {
+                "selected": 0.0,
+                "joint": 0.0,
+                "selected_spin": null
+              }
+            }
+          ]
+        }
+      },
+      "cartesian_signed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cartesian_optimal_posted_word": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "local preview, no upstream registration or PR",
+  "base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "illustrative_slot": "M10.5",
+  "source_commit": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "registration_tree": "dfcfce539acadaa7cc1fd696f03c2b605d4306cc",
+  "evidence_tree": "a7219033e11ed4ba3c009a69d644b05c5290186a",
+  "patch_sha256": {
+    "01-task.patch": "f171e43cb17a34621a03b07e4df122b4a0561f0063cb7cba740f4fb29c8d113a",
+    "02-reproductions.patch": "342618643a0ff2f844a184b44a94f2de1ce2f916bfc568eccd0f50a8c2a6decc"
+  },
+  "clean_patch_application": "fresh index at the public base; both patches applied in sequence, resulting tree verified",
+  "in_platform_layout_replay": "all four headline scripts returned zero in local upstream tree",
+  "official_linters": {
+    "check_roadmaps.py": {
+      "exit": 0,
+      "output": "\n8 roadmap(s) | 31 scoped table(s) | caps {'description': 65, 'title': 15, 'other': 35, 'blockquote': 50, 'intro': 80, 'changelog': 200}\nclean\n"
+    },
+    "check_models_md.py": {
+      "exit": 0,
+      "output": "summary cells: 217 | status icons: 217 | tests: 31 | models: M10,M4,M5,M6,M7,M8,M9 | live docs scanned for stated counts: 27\nlimit 65 | max 65  median 21\nclean\n"
+    }
+  },
+  "published_action": null
+}

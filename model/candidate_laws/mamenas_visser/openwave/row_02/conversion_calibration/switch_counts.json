@@ -1,0 +1,909 @@
+{
+  "source_sha256": "3106e8c9b91677100dd03c012d3b5e9b4794a868c495341ffcbc3797093f97a9",
+  "contrast": 0.022081729585890518,
+  "starts_per_panel": 262144,
+  "stations": [
+    {
+      "seed": 284021,
+      "calibration": {
+        "photon": {
+          "positive_x_y": [
+            246272,
+            193830
+          ],
+          "interval": [
+            0.4877342767725528,
+            0.5099103441149424
+          ]
+        },
+        "store_01": {
+          "positive_x_y": [
+            257971,
+            164176
+          ],
+          "interval": [
+            0.24409037127220515,
+            0.26627312680813287
+          ]
+        },
+        "store_12": {
+          "positive_x_y": [
+            258108,
+            163898
+          ],
+          "interval": [
+            0.24178195736037872,
+            0.26395410505184563
+          ]
+        },
+        "switch_01": {
+          "positive_x_y": [
+            258034,
+            163672
+          ],
+          "interval": [
+            0.24024306362052275,
+            0.2624368691582868
+          ]
+        }
+      },
+      "panels": [
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131444
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 130700
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131018
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131126
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131339
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 130805
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130987
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 131157
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131498
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 130646
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130724
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 131420
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131085
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 131059
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130771
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131373
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131192
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 130952
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131142
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 131002
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130995
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131149
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131192
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 130952
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 284023,
+      "calibration": {
+        "photon": {
+          "positive_x_y": [
+            246088,
+            193825
+          ],
+          "interval": [
+            0.4883587199606236,
+            0.5105625368644983
+          ]
+        },
+        "store_01": {
+          "positive_x_y": [
+            258058,
+            163680
+          ],
+          "interval": [
+            0.24025877489655478,
+            0.2624483083430761
+          ]
+        },
+        "store_12": {
+          "positive_x_y": [
+            258120,
+            163762
+          ],
+          "interval": [
+            0.2407534585541317,
+            0.26292938167341223
+          ]
+        },
+        "switch_01": {
+          "positive_x_y": [
+            258055,
+            163478
+          ],
+          "interval": [
+            0.23876705169124093,
+            0.26096555954944084
+          ]
+        }
+      },
+      "panels": [
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131509
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 130635
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130978
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131166
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 1,
+          "neighbor": 0,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131050
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 131094
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131138
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 131006
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131170
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 130974
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 2,
+          "neighbor": 3,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130890
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 131254
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131217
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 130927
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131130
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131014
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 4,
+          "neighbor": 3,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131320
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 130824
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "switch_one_store_one",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130874
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 131270
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "switch_idle_store_two",
+          "store_before": 2,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 130916
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 2,
+              "switch": 0,
+              "count": 131228
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "empty_switch",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "converter_off",
+          "store_before": 1,
+          "switch_before": 1,
+          "rows": [
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 1,
+              "count": 262144
+            }
+          ]
+        },
+        {
+          "port": 10,
+          "neighbor": 0,
+          "mode": "changed_converter_one",
+          "store_before": 1,
+          "switch_before": 0,
+          "rows": [
+            {
+              "sector": 0,
+              "photons": 1,
+              "store": 0,
+              "switch": 0,
+              "count": 131244
+            },
+            {
+              "sector": 1,
+              "photons": 0,
+              "store": 1,
+              "switch": 0,
+              "count": 130900
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

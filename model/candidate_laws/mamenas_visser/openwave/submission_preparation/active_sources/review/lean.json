@@ -1,0 +1,74 @@
+{
+  "row19_overlap/stress_balance/StressBalance.lean": {
+    "sha256": "946994f5838ec88af144cb64534ee31163533f63a3e7e569ace11187e8a72384",
+    "theorems": [
+      "native_pair_sum",
+      "closed_recoil",
+      "two_rotor_energy",
+      "local_impulse_price",
+      "address_only",
+      "face_pair_and_torque",
+      "stress_sign_ambiguity",
+      "active_threshold"
+    ]
+  },
+  "row26_stationarity/proper_ball/ProperBall.lean": {
+    "sha256": "823eebf28291d94d5f2a025fd7dda9336ad35e48b0fb620552360a8cda464e85",
+    "theorems": [
+      "comparison_cancels",
+      "omitted_bit_cancels",
+      "recover_anchor_path",
+      "parity_entropy_slope",
+      "no_constant_area_price",
+      "two_deformation_test",
+      "no_three_geodesic_match",
+      "finite_gibbs",
+      "same_moments_ceiling",
+      "local_modular_readout"
+    ]
+  },
+  "row27_metric/source_rays/SourceRays.lean": {
+    "sha256": "038618bb9d9334124cd14c67fc8b54b308b3d8cd4fff080760c5242a88e6f6ff",
+    "theorems": [
+      "antipodal_generator",
+      "inert_handoff",
+      "complete_interior",
+      "visits_middle",
+      "quiet_ceiling",
+      "no_time_relabel",
+      "coincident_cancel",
+      "source_interaction",
+      "finite_clock_calibration",
+      "local_private_advantage",
+      "common_attenuation",
+      "outlet_fraction",
+      "mixture_minor"
+    ]
+  },
+  "row28_level/survey_clocks/SurveyClocks.lean": {
+    "sha256": "b636c428c4ff5f76a73563ab6a06a0b85517ad25449eff959dd578735783f376",
+    "theorems": [
+      "self_word_pass",
+      "thinned_survival",
+      "silent_contact",
+      "no_common_stopping_time",
+      "ancillary_cancels",
+      "stopped_word_odds",
+      "acoustic_scale_freedom",
+      "shape_ratio_does_not_price_scale",
+      "antipodal_terms",
+      "complete_word_floor"
+    ]
+  },
+  "row28_level/level202_gateway/Level202.lean": {
+    "sha256": "b2ff44d29bb0ff3bb031057b0a3d5f0a32961f2dd61f4ce6e12809e121845b46",
+    "theorems": [
+      "reciprocal_witness_addresses",
+      "different_port_loses",
+      "both_drives_zero",
+      "all_gates_cannot_finish",
+      "oriented_density",
+      "nonnegative_remainder"
+    ]
+  }
+}

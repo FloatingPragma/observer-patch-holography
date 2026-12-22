@@ -1,0 +1,89 @@
+{
+  "cell": {
+    "local_masks": 4096,
+    "minimum_bonds_at_local_load": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      5,
+      8,
+      11,
+      15,
+      20,
+      25,
+      30
+    ],
+    "independence_number": 3,
+    "one_double_kinetic_upper": "19/4",
+    "cell_face_incidence": [
+      5,
+      2
+    ]
+  },
+  "uniform": {
+    "density_partitions": 2048,
+    "cell_width": "1/4096",
+    "exp_terms": 21,
+    "worst_numeric_bin": [
+      "1/4",
+      "1025/4096"
+    ],
+    "largest_numeric_enclosure": 2.7966226182917557,
+    "certified_ceiling": "14/5",
+    "smallest_taylor_margin": 0.3086266708082001
+  },
+  "lensing": {
+    "radius_kpc": 291.07,
+    "input_table_sha256": "2d2f446b70fbc74d8fa6fe66b51f69ac7615dcec1214a4f75bb62f900c947c71",
+    "optical_mass_allowance": "1001/999",
+    "cases": {
+      "two_stat_plus_systematic": [
+        {
+          "total_over_doubled_baryons": 7.344165816865295,
+          "required_over_reference_cap": 2.6229163631661767,
+          "after_25_percent_lensing_reduction": 1.9671872723746326
+        },
+        {
+          "total_over_doubled_baryons": 7.1045595869137435,
+          "required_over_reference_cap": 2.5373427096120516,
+          "after_25_percent_lensing_reduction": 1.9030070322090384
+        },
+        {
+          "total_over_doubled_baryons": 9.042715006553532,
+          "required_over_reference_cap": 3.229541073769119,
+          "after_25_percent_lensing_reduction": 2.422155805326839
+        },
+        {
+          "total_over_doubled_baryons": 6.398656320285845,
+          "required_over_reference_cap": 2.2852344001020874,
+          "after_25_percent_lensing_reduction": 1.7139258000765656
+        }
+      ],
+      "simultaneous_four_normal_95": [
+        {
+          "total_over_doubled_baryons": 6.031815733759124,
+          "required_over_reference_cap": 2.154219904913973,
+          "after_25_percent_lensing_reduction": 1.6156649286854796
+        },
+        {
+          "total_over_doubled_baryons": 6.286886739000166,
+          "required_over_reference_cap": 2.2453166925000594,
+          "after_25_percent_lensing_reduction": 1.6839875193750444
+        },
+        {
+          "total_over_doubled_baryons": 8.689268396714688,
+          "required_over_reference_cap": 3.103310141683817,
+          "after_25_percent_lensing_reduction": 2.327482606262863
+        },
+        {
+          "total_over_doubled_baryons": 6.263612229574653,
+          "required_over_reference_cap": 2.237004367705233,
+          "after_25_percent_lensing_reduction": 1.6777532757789249
+        }
+      ]
+    }
+  }
+}

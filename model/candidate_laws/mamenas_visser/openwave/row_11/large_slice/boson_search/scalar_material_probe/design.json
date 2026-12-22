@@ -1,0 +1,13 @@
+{
+  "first_gateway": [6396870, 6396871],
+  "second_gateway": [7961447, 7961450],
+  "source_sweeps": [516, 545, 574, 603, 632, 661, 690, 719, 748, 777, 806, 835, 864, 893, 922, 951],
+  "next_appointments_per_source": 12,
+  "clock_match": "Use the same receiver appointment before its turn. The two arms must share the integer histogram of nonzero receiver clock increments since their own source-sweep end.",
+  "source_change": "Omit the donor-port side of the same internal source turn used in the earlier study once. Preserve the native booking rule and shared draws. Repeat with only the receiving gateway turn removed.",
+  "material_probe": "Compare a single receiving marked orbital with its copy under an added controlled use of the native gateway rotation at posted count 4. Calibrate the Ramsey minus probability using fixed and transverse axes. On separate copies compare the scalar native sign against a supplied trace-selective phase of pi.",
+  "orientation_control": "Preselected simultaneous cyclic permutations of the two marked receiver orbitals. Average three independently oriented material-probe settings. Verify the full contrast range at fixed trace scalar with separate jointly rotated calibration stocks.",
+  "readout_shots_per_lab_arm": 262144,
+  "readout_seeds": [63968707961447, 63968717961450],
+  "calibration_seeds": [63968707961453, 63968717961457]
+}

@@ -1,0 +1,90 @@
+{
+  "execution": "Complete finite matrix probabilities and deterministic permutation of saved tapes; no fresh draws and no producer/reviewer imports beyond candidate law.",
+  "edges": 60,
+  "settings": [
+    0.0,
+    0.816496580927726,
+    1.4142135623730951
+  ],
+  "complete_donor_output_residual_max": 5.982097494069415e-17,
+  "added_gate_unitarity_residual_max": 4.4283785050406595e-17,
+  "counterexample": {
+    "launch": [
+      0,
+      1
+    ],
+    "service": [
+      0,
+      10
+    ],
+    "active_contrast": 1.4142135623730951,
+    "home_plus": 0.770833333333333,
+    "neighbor_plus": 0.7291666666666665,
+    "other10_plus": 0.6666666666666666,
+    "threshold": 0.8333333333333334,
+    "native_home_plus": 0.9999999999999996,
+    "native_neighbor_plus": 0.6666666666666665,
+    "first_appointment_probability_lower": 0.022222222222222223,
+    "four_obstructing_orientations": [
+      {
+        "service": [
+          0,
+          10
+        ],
+        "home_plus": 0.770833333333333,
+        "neighbor_plus": 0.7291666666666665
+      },
+      {
+        "service": [
+          10,
+          0
+        ],
+        "home_plus": 0.7708333333333333,
+        "neighbor_plus": 0.7291666666666665
+      },
+      {
+        "service": [
+          0,
+          11
+        ],
+        "home_plus": 0.7708333333333334,
+        "neighbor_plus": 0.7291666666666666
+      },
+      {
+        "service": [
+          11,
+          0
+        ],
+        "home_plus": 0.7708333333333334,
+        "neighbor_plus": 0.7291666666666667
+      }
+    ]
+  },
+  "full_swap_mobility": [
+    {
+      "seed": 640411,
+      "sharp_mark_survives_every_flight": true,
+      "home_orientation_counts": {
+        "0": 60,
+        "1": 47,
+        "11": 14,
+        "37": 3,
+        "150": 3
+      },
+      "total_orientations": 60
+    },
+    {
+      "seed": 640412,
+      "sharp_mark_survives_every_flight": true,
+      "home_orientation_counts": {
+        "0": 60,
+        "1": 52,
+        "11": 15,
+        "37": 6,
+        "150": 5
+      },
+      "total_orientations": 60
+    }
+  ],
+  "source_record_sha256": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd"
+}

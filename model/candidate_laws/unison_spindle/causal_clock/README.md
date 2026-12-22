@@ -268,7 +268,7 @@ still needs its own account of how comparisons reach it.
 Across the twelve originals and twelve changed inputs,
 [all 7,680 local seals](placement.json) agree with each run's
 public packet set and import distances. This uses the existing
-[seal verification](../../unison_rise/consensus.py) on all 320
+[seal verification](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_rise/consensus.py) on all 320
 homes per run. The matching records are available after delivery.
 The observers' private final signs and clock origins can differ.
 No common time before their emergence is assumed.

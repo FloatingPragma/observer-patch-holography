@@ -1,0 +1,152 @@
+{
+  "scientific_source": "70ae33a1b49ee1e8fa7d8dbb188962c4c1f94555",
+  "python": "3.12.6",
+  "rows": {
+    "19": {
+      "verified_extraction_from_scientific_commit": true,
+      "clean_headline_exit": 0,
+      "clean_seconds": 0.313,
+      "repeat_stdout_identical": true,
+      "receipt_results_agree": true,
+      "stdout_sha256": "cc27c8afa1d03c6a0df07a2908e1d0974581cf713982fd0b602d1c854458b6c5",
+      "altered_input_exit": 1,
+      "altered_measurement": {
+        "change": "Held terminal response made identical in both source mixtures.",
+        "exit": 1,
+        "observed_gate": "remote source transfer",
+        "disposable_custody_digest_updated": false
+      },
+      "cell_words": 60,
+      "file_sha256": {
+        "CELL.md": "48fd6c716a715c8dd45c12ea80afbb3004b834e45c3784222aa3ad4978893eea",
+        "CHECKLIST.md": "8bc7220b9a6c3b83351a501e529244f73fc0537ac1efed3112e2a08cf2cff522",
+        "CLAUSES.md": "e38235eaec2ea119df341e11cac46eaed1dc0bb2263ee5ac99e772af3537222c",
+        "CONTROLS.md": "ab9290c5aebc0e641855a064e34655484be84ddccabda69937bfa844d837239a",
+        "DESIGN.md": "c25c06884b17a17b533e13079e5d28cb4e35c020d6b23e148340801b82f315b8",
+        "EXTRACT.py": "0771b95c451a567a9c2f92b2d3fe96c36bcd774e48145a1afd01c29404ea1d5e",
+        "MANIFEST.sha256": "449afc288c22c79c249190d8fe3545339ee27c73f57c56206cf2a309ac049df4",
+        "METHOD_NOTE.md": "3b8255cd607ac9c12ca1d2b63b1e3de527a73f13649199244bad3906eed70d2d",
+        "PIN.md": "b9dc288b1d276db4ca61b53663d894c1e4490e9f8df8675dea2a7ee77e4d84ce",
+        "PREREG.json": "cd30ea8f99002c11db1d172aa6f46daec2816981cc09b3f4562561ca231cf651",
+        "PR_DRAFT.md": "96cac93ba940de4a9304d97792d4aa5ded93fee3b3619bb54fd35d633d34e5f8",
+        "README.md": "b5a606d3003cbcb912ea7824daca6cf563264e3ff8401751b187bb0d078c0868",
+        "RECEIPT.json": "2fb3064ff2be89c50661960d845cec128b1e139ec63813e3efbdf2356993daa3",
+        "SOURCES.json": "feb480f40f65b6a91d6c49fd9d9595957b588f5dc02d5b30b7fc9b7442471f1d",
+        "SOURCE_FILES.sha256": "71916d9b62454301764f7cac8d437820d6f158cc259f5f56e0f43060f2a63920",
+        "TASK.md": "acc041724b337c3074f06d9b6599cc30a1b7b7c0870fed269935f809799761f6",
+        "headline.py": "d42d3b88bb56329e27a659d8f033fb1d68cd5f4f0b9502c66ca96572dbe07ecb",
+        "inputs-sparc.json.gz": "f139e950237b9f2babca03420ba67dc641c647cdb377eef4f43931c7cf2430f1",
+        "inputs.json": "9feb60f469161b1a1187b8efabc3c7ce0e6f44b04d767a1c3e023f5f773e4e84"
+      }
+    },
+    "26": {
+      "verified_extraction_from_scientific_commit": true,
+      "clean_headline_exit": 0,
+      "clean_seconds": 0.043,
+      "repeat_stdout_identical": true,
+      "receipt_results_agree": true,
+      "stdout_sha256": "e8e27794feff5d5f3d5843523fb221181afa9f8034a60f8fcc6ac3e8f8872556",
+      "altered_input_exit": 1,
+      "altered_measurement": {
+        "change": "One held arm retains the ordinary material-label counts of its paired low arm.",
+        "exit": 1,
+        "observed_gate": "assert band[0] < float(v) < band[1]",
+        "disposable_custody_digest_updated": true
+      },
+      "cell_words": 47,
+      "file_sha256": {
+        "CELL.md": "c0638a5ed2957b39bf780719a76f3951e420541a51a01b0ad94b7c8c52aec466",
+        "CHECKLIST.md": "1f3fd0ab727d63685aca196f88b5b2e02b807689c5bcf1a0cb673efa0d997344",
+        "CLAUSES.md": "97795fd658d5324afcb2a9361f73abb53f01b3ab1b8abad6c4ac83fc6fd4634a",
+        "CONTROLS.md": "6a556d4be534cb92211a2903b08f6983745dcb892d5ee29dc3d760a746db8073",
+        "DESIGN.md": "30a3131e8c4ec9d1a3c5bcf3646a6eeffacfa40aad434c8dcb6343439c5cf0ac",
+        "EXTRACT.py": "60173901c964709b06953f9212e340bddf99e93cbd948eab16c2c84a44143d3e",
+        "MANIFEST.sha256": "d2b4f40edd475879454b17b98e1d3a5fd4b6ac2db85cbd28b40086f272042f93",
+        "METHOD_NOTE.md": "dfb7a811c3017239cf8a98c748fa7924983c11ae615e73ff99e106cee404f1d4",
+        "PIN.md": "9a011053a299c1b280e48370386b250c6aa847046ac1074bae4d7fa6057e1d5a",
+        "PREREG.json": "34b13cc5621fe3eb133db849a20b4ce0f628a47da84a55a970c3ca568e4d1546",
+        "PR_DRAFT.md": "a63c68546cafe517802b2ab864444e1907e18752b71fc5170e8c021d84b5e2b4",
+        "README.md": "0a6039093baa073a9901bb0d6b6e5c944406d809b4140d69ed126d3b5dea84fc",
+        "RECEIPT.json": "17f1b1fb850daef8ab801866cf2994bb1a5b88971fc9f78210b746937db03dbc",
+        "SOURCES.json": "624fc6bca9a3423539357484253639adc685cdf123bdd4bf60da2f5b0999fe5b",
+        "SOURCE_FILES.sha256": "76be78ffb8adc293c7db52817a9ccf4d79e977561da262feac0d0b6aef385e0f",
+        "TASK.md": "b511939f12efc6c16c434e67ebc9469066a3c05caddd332fb34067d0a85b6181",
+        "headline.py": "1b5bbc18b42d25d7d911bb364abed589e2c59fd1d4508b4d17dd35a33ba960f4",
+        "inputs.json": "d9f8d70a79cc2e8a59ba55eb4f8da53dc00a4ec7ba9164869fe693677fb092f6"
+      }
+    },
+    "27": {
+      "verified_extraction_from_scientific_commit": true,
+      "clean_headline_exit": 0,
+      "clean_seconds": 0.121,
+      "repeat_stdout_identical": true,
+      "receipt_results_agree": true,
+      "stdout_sha256": "d132500e021fb43b7f0448e435dedde8a8e81f3eba0ade0ed32e726ebd4fc58d",
+      "altered_input_exit": 1,
+      "altered_measurement": {
+        "change": "The two held source-only histories have identical time distributions.",
+        "exit": 1,
+        "observed_gate": "AssertionError",
+        "disposable_custody_digest_updated": true
+      },
+      "cell_words": 51,
+      "file_sha256": {
+        "CELL.md": "5d591c878bf267303a3b492639581a85b82c7181d3e18d936bf72016959bf952",
+        "CHECKLIST.md": "7b4cc6a77aa8d070bfb49cd24c00aad9f2df1044477278229c2bee7adaa2bb9a",
+        "CLAUSES.md": "3ad1c11140d906c835027e9a29d82a8645bce52e031903fc7e4e3e8efd851a49",
+        "CONTROLS.md": "5d758128861a1e1519e7612869c29c2ae888c396ffc6252c13a6045424696fef",
+        "DESIGN.md": "5bf923858f483c87ab1e73359222a0ede4fbd9821dbcab0f2c18294b0f8948e6",
+        "EXTRACT.py": "4ea67a4b003ba69981ae9683642948333a3aa0e82b0ae32db4fe4ffc6ab668db",
+        "MANIFEST.sha256": "bca04be8917b6ced0c5e67cf6c4b611e12c1b1a6e54e71042a0f4babf9b0c1c1",
+        "METHOD_NOTE.md": "99a0a685394374344e7cc7b272b051f88c5024ce1d9967e4413155ae370c2a27",
+        "PIN.md": "675cf14fe9663e954f422ca82f290bc703d3a2a8cdfdeb69156826cc5ae0d4d6",
+        "PREREG.json": "17df204057e32e77b2589d406837d882e97ed39e4cdfedce3ddc54640c1936b1",
+        "PR_DRAFT.md": "45d7bc011a8b542f300a54aeeb39122cc275f61e4220ce811bab39e76a4426e2",
+        "README.md": "dc5dc83da87ac39495801a500ebb4164bb59dd64bd92a17bb8adc4e39f6c08e9",
+        "RECEIPT.json": "cf85769fdbf6a5dac8eacd5528d8171b4d1a175cdcab8d9452a335411e52dad2",
+        "SOURCES.json": "f7bb54ff75ccea799fab9a744855e388cd27af6c8f9f1ce11de90e97ffde5fbe",
+        "SOURCE_FILES.sha256": "4ec783f986390522919d5120935fb998f95df9940f21fce7a07f41e95fe1b6b3",
+        "TASK.md": "d21bb13ca7ebebdb82767ec7970f44ac0876842cbc64b4945d7d30e19659e306",
+        "headline.py": "6dc364f27b5b943e2c01c63346022ad39e52894983ed046e3696f484a5899a65",
+        "inputs.json": "3f4cda79e91e9710d5f3c64bc80ec4018429db60a97581834323e393e243d65a"
+      }
+    },
+    "28": {
+      "verified_extraction_from_scientific_commit": true,
+      "clean_headline_exit": 0,
+      "clean_seconds": 0.167,
+      "repeat_stdout_identical": true,
+      "receipt_results_agree": true,
+      "stdout_sha256": "6018da28292b1f5a327973c782cea5549f6e3108b52b4a06c9fe7051bd808a85",
+      "altered_input_exit": 1,
+      "altered_measurement": {
+        "change": "Every H0 sample is reduced by 3% with all chain labels, weights and dark-energy fractions retained.",
+        "exit": 1,
+        "observed_gate": "released weighted amplitude discrepancy",
+        "disposable_custody_digest_updated": false
+      },
+      "cell_words": 59,
+      "file_sha256": {
+        "CELL.md": "4470d3335d1b3887b2f5cdfa511b9f4843788849a918d1d315243563df497548",
+        "CHECKLIST.md": "515679512059724b419da9271087016cec5195d93798398c9a851396483d3c4c",
+        "CLAUSES.md": "13618bac297fc2a050e87bf93bc6fd149f31cc7cbef56695f5fca604c2d7c8e6",
+        "CONTROLS.md": "4cb882efc3e1cb32b71dacc24e0e62e613d2bf791d2d7193e5bceefa5d219653",
+        "DESIGN.md": "aa97c0984ce87695f1c666ea2ba39e02bfaf2008ed23aec34bb6a3956cd2d43f",
+        "EXTRACT.py": "50f13b6b902ca680ab94e6bbc1826f4d2c6a0917abe7e468bcbe9b7efd1f7aa3",
+        "MANIFEST.sha256": "3e08896c2bf688fc38441204ecc73452c3573aa0204691d013facfaec862b7c4",
+        "METHOD_NOTE.md": "2d5f0e62caf7cbed8ea41fc78c35dedd7c7ab7a550f7443724b0ff5544d05582",
+        "PIN.md": "f5855b55d28a65a008c7f37ba9a95cef144a6fbbf249031e0471d8a0c8e45654",
+        "PREREG.json": "1f174b81579e88d233d889645aaec30b3fd83ad5c482dca602d4b46f7e86aeb2",
+        "PR_DRAFT.md": "cbed439b5ca322e566fd9e8387e920e6496b0a8a7b7f7028b94811102d071a0e",
+        "README.md": "515b8283460b0027e92608eb1824ff77bfd41425f4d93c6a8108c61b6b6c9605",
+        "RECEIPT.json": "b6497b63a3f798d695feaacd1801fcef817d2a549a600fee131da653cf035817",
+        "SOURCES.json": "c6c4894e0548df937f1ba06d411f1bc331f7dbfc6bf474c6ef78ffe8751d7baf",
+        "SOURCE_FILES.sha256": "8c24af9af02fa238f9d5d9ff009bdd4c66825f5ce119a678c374cbf8cce8474f",
+        "TASK.md": "157387e9537e6cf4c9d5bb69dbc7b6a33023621473ff67e7627818199d0d5a91",
+        "headline.py": "4bba5abf353edf5552f60b13365e949bb0f30778012824d9c6eb21e817d86b7f",
+        "inputs-desi.txt.gz": "4068590852fb763e917e914160174cde451e57d4468f9f4febb8b1ff9a18ecc4",
+        "inputs.json": "6d0a16a65f9d93fd7543f4f4ccf52c80399268f10aaf46504586da7de21aa3c7"
+      }
+    }
+  }
+}

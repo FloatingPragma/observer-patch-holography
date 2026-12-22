@@ -44,7 +44,7 @@ same S and K for a ring and a path with different seam cuts.
 
 [Spindle](../../model/candidate_laws/unison_spindle/law.py) uses the
 [Loom opening](../../model/candidate_laws/unison_loom/law.py). At total
-20 the [stopping rule](../../model/candidate_laws/chime/sphere.py) skips
+20 the [stopping rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) skips
 repair on the all-single opening. To keep its probability fixed, move
 mass between two active strings. Exchange `11` inside for `02` outside,
 keeping the remaining loads identical and both sets of counts at

@@ -1,0 +1,42 @@
+{
+  "units": "1e122 times Lambda times Planck length squared",
+  "rows": 59891,
+  "weight": 169444,
+  "posterior_mean": 2.9677036022648537,
+  "posterior_sd": 0.03977658418420323,
+  "weighted_95_interval": [
+    2.8899743161519553,
+    3.0453023296649833
+  ],
+  "whole_screen": 2.797289211682925,
+  "loss_fraction_needed_at_mean": 0.05742298201608609,
+  "loss_fraction_for_95_interval": [
+    0.032071255426394885,
+    0.08144121375605495
+  ],
+  "isolation_fraction_mean": 0.125,
+  "amplitude_at_mean_loss": 3.1969019562090573,
+  "whole_offset_posterior_sd": -4.28428921379344,
+  "at_mean_loss_offset_posterior_sd": 5.76214269387231,
+  "variance_of_isolated_fraction": 1.8909140209225187e-124,
+  "probability_bound_enough_accessible_pixels_under_source_preparation": 9.965985309109097e-122,
+  "held_if_transferred": {
+    "12": {
+      "projected_amplitude_if_fraction_transfers": 3.1802199986269737,
+      "projected_band": [
+        3.148480298496192,
+        3.214146108097273
+      ],
+      "minimal_excluded_fraction_exceeds_posterior_ceiling": true
+    },
+    "13": {
+      "projected_amplitude_if_fraction_transfers": 3.202620922141453,
+      "projected_band": [
+        3.1697211713997016,
+        3.2377478915148785
+      ],
+      "minimal_excluded_fraction_exceeds_posterior_ceiling": true
+    }
+  },
+  "posterior_columns_sha256": "4068590852fb763e917e914160174cde451e57d4468f9f4febb8b1ff9a18ecc4"
+}

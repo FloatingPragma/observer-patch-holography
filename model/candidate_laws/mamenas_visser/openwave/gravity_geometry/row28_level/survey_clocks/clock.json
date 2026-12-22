@@ -1,0 +1,150 @@
+{
+  "chronometers": {
+    "0.0": {
+      "clock_only": 0.0,
+      "all_marks": 0.6841403241983034,
+      "unfinished_fraction": 1.0,
+      "estimates": [
+        [
+          0.0,
+          0.6838445709446621
+        ],
+        [
+          0.0,
+          0.6842492552497913
+        ]
+      ]
+    },
+    "0.0280084320703": {
+      "clock_only": 0.018737728978541132,
+      "all_marks": 0.4481868825419575,
+      "unfinished_fraction": 0.07946381783801258,
+      "estimates": [
+        [
+          0.018767184367922508,
+          0.44696998720412134
+        ],
+        [
+          0.018623578026342347,
+          0.4477845589458579
+        ]
+      ]
+    },
+    "0.0576302322861": {
+      "clock_only": 0.020047206520153384,
+      "all_marks": 0.3295547857297171,
+      "unfinished_fraction": 0.0067348855872284485,
+      "estimates": [
+        [
+          0.020277432056457392,
+          0.3302015099215418
+        ],
+        [
+          0.01996120316767328,
+          0.3291089506385674
+        ]
+      ]
+    },
+    "0.0666610273355": {
+      "clock_only": 0.020140658282784166,
+      "all_marks": 0.30519381908871934,
+      "unfinished_fraction": 0.0032538174823147793,
+      "estimates": [
+        [
+          0.02014152558098852,
+          0.3055882718410657
+        ],
+        [
+          0.02016301054993061,
+          0.3057321011698705
+        ]
+      ]
+    },
+    "0.1096827878469": {
+      "clock_only": 0.020473063215159945,
+      "all_marks": 0.22630872686262413,
+      "unfinished_fraction": 0.0001075045503385017,
+      "estimates": [
+        [
+          0.020836486555159444,
+          0.2286970838944679
+        ],
+        [
+          0.020397361024522335,
+          0.2258348230003125
+        ]
+      ]
+    },
+    "0.1681667299059": {
+      "clock_only": 0.020920325794107995,
+      "all_marks": 0.16799693976092267,
+      "unfinished_fraction": 1.0397262603809289e-06,
+      "estimates": [
+        [
+          0.021183643133214636,
+          0.16893239774057553
+        ],
+        [
+          0.020872485342737362,
+          0.16779277372962093
+        ]
+      ]
+    },
+    "0.1815927514319": {
+      "clock_only": 0.02102578258887034,
+      "all_marks": 0.15866163494050547,
+      "unfinished_fraction": 3.550219350158786e-07,
+      "estimates": [
+        [
+          0.021096706328786914,
+          0.1594469840001055
+        ],
+        [
+          0.020975992852468046,
+          0.15885933247892847
+        ]
+      ]
+    }
+  },
+  "formation": {
+    "0": {
+      "gateways": 30,
+      "clock_triplets": [
+        {
+          "duration_nats_per_triangle": 0.02263091341141802,
+          "all_marks_nats_per_triangle": 0.5090663108437842,
+          "unfinished_probability_by_cap": 0.2667312167331278,
+          "silent_gateways": 8
+        },
+        {
+          "duration_nats_per_triangle": 0.02179003166384627,
+          "all_marks_nats_per_triangle": 0.6598928133444583,
+          "unfinished_probability_by_cap": 0.28130277373073875,
+          "silent_gateways": 8
+        }
+      ]
+    },
+    "6": {
+      "gateways": 122880,
+      "clock_triplets": [
+        {
+          "duration_nats_per_triangle": 0.006636034452605966,
+          "all_marks_nats_per_triangle": 0.8776807349717548,
+          "unfinished_probability_by_cap": 0.7839748749715278,
+          "silent_gateways": 96332
+        },
+        {
+          "duration_nats_per_triangle": 0.006494437201080692,
+          "all_marks_nats_per_triangle": 0.9114980095493941,
+          "unfinished_probability_by_cap": 0.7854930062581494,
+          "silent_gateways": 96332
+        }
+      ]
+    }
+  },
+  "joint_information_error_per_gate_99": 0.005624566123239797,
+  "joint_CDF_error_99": 0.011927610801566353,
+  "universal_first_click_duration_upper_nats_per_triangle": 0.04901949453091716,
+  "cap": 256,
+  "shots_per_source_arm_per_bank": 32768
+}

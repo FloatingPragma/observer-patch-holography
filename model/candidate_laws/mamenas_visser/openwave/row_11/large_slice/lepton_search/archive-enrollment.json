@@ -1,0 +1,671 @@
+{
+  "schema": "oph.mamenas-visser.lss202.archive-donor-enrollment.v1",
+  "archive": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/full.records.npz",
+  "core_owners": 10003960,
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "initial_words_sha256": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+  "click_sweep_sha256": {
+    "47": "3c226a40ba9eacb805dd85a7021bd874352398c3f6cf30c1df25b84468afd686",
+    "101": "f560e7fbf4c393926867191c94b7b43f1c5d2bdf1e4e38b0b2b4653c966a32a5",
+    "250": "2b525399103a136c776caa387c8b5e2fa212998abcc4b51efa8cce203d3741f0",
+    "500": "4efcc2e83d86cf57ac7d848ad229b923285d759d6f613a8f86609b975b03a2a8",
+    "601": "bd8dab899388a612e68420c8eee9ab7531b5fa36fa40799c1f6f0ba8dbf0dfc0",
+    "750": "5095ea0d43d3671592933f1c021b96d03990dc227728c4bebcbff8d38ea0688c",
+    "899": "efcf460a062ebc14a2f2e2367eb7926f109438790eab1588eca020d16abeae1f",
+    "1000": "edf6809f31914a0b6ed5b3aa768751824ea1b2a52cfa99bc44bee9c98c5de044"
+  },
+  "discovery_sweeps": [
+    47,
+    101,
+    250,
+    500
+  ],
+  "held_sweeps": [
+    601,
+    750,
+    899,
+    1000
+  ],
+  "required_two_station_clicks_per_panel": 3,
+  "station_mask_axes": [
+    "marked_or_clear_control",
+    "station_A_or_B"
+  ],
+  "control": "lowest clear source port with the same gateway status",
+  "tally": {
+    "singleton_donors": 29380,
+    "marked_port_discovery_pass": 9469,
+    "marked_port_held_confirmation": 3584,
+    "clear_control_confirmation": 3938,
+    "two_clear_gateway_receivers": 12830,
+    "marked_nonneighbor_with_clear_receiver": 1234,
+    "marked_nonneighbor_with_two_separate_clear_receivers": 314,
+    "confirmed_mark_with_three_clear_receivers": 55
+  },
+  "shortlist": [
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381923468",
+      "radius_from_center": 2464,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381923457",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381923462",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381923471",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          127,
+          119
+        ],
+        [
+          214,
+          244
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357403488803",
+      "radius_from_center": 2415,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357403488802",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357403488801",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357403488800",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          223,
+          255
+        ],
+        [
+          55,
+          89
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499312319",
+      "radius_from_center": 2175,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499312317",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499312318",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499312316",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          239,
+          255
+        ],
+        [
+          219,
+          58
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499463582",
+      "radius_from_center": 1667,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499463570",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499463583",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499463577",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          238,
+          239
+        ],
+        [
+          172,
+          190
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499519779",
+      "radius_from_center": 1908,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499519778",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499519777",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499519776",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          255,
+          255
+        ],
+        [
+          39,
+          115
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357500760787",
+      "radius_from_center": 1594,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357500760785",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357500760786",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357500760784",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          187,
+          251
+        ],
+        [
+          121,
+          120
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502422284",
+      "radius_from_center": 2083,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502422278",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502422287",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357502422273",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          254,
+          222
+        ],
+        [
+          103,
+          117
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520673199",
+      "radius_from_center": 942,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520673198",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520673197",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520673196",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          253,
+          237
+        ],
+        [
+          226,
+          139
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520829144",
+      "radius_from_center": 1562,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520829168",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520829012",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357520829147",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          191,
+          254
+        ],
+        [
+          247,
+          63
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545592426",
+      "radius_from_center": 671,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545592437",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545592427",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545592429",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          127,
+          127
+        ],
+        [
+          183,
+          187
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545971589",
+      "radius_from_center": 575,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545971597",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545971591",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545971634",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          190,
+          190
+        ],
+        [
+          190,
+          251
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546042450",
+      "radius_from_center": 1153,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546042462",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546043169",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546042451",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          255,
+          255
+        ],
+        [
+          198,
+          238
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546160923",
+      "radius_from_center": 384,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546160921",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546160922",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546160920",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          223,
+          223
+        ],
+        [
+          171,
+          194
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546289172",
+      "radius_from_center": 1150,
+      "marked_port": 10,
+      "control_port": 1,
+      "marked_gateway": {
+        "source_port": 10,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546289175",
+        "receiver_port": 8,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 1,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546289204",
+          "receiver_port": 2,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 3,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357546289352",
+          "receiver_port": 0,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          219,
+          255
+        ],
+        [
+          126,
+          108
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548548245",
+      "radius_from_center": 291,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548548278",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548548253",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548548247",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          254,
+          190
+        ],
+        [
+          120,
+          94
+        ]
+      ],
+      "mark_passes_both_panels": true
+    },
+    {
+      "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548648046",
+      "radius_from_center": 79,
+      "marked_port": 8,
+      "control_port": 0,
+      "marked_gateway": {
+        "source_port": 8,
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548648047",
+        "receiver_port": 10,
+        "geometry": "nonneighbor",
+        "receiver_in_reported_core": true,
+        "receiver_clear": true
+      },
+      "clear_gateway_receivers": [
+        {
+          "source_port": 2,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548648034",
+          "receiver_port": 1,
+          "geometry": "antipodal"
+        },
+        {
+          "source_port": 0,
+          "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548648041",
+          "receiver_port": 3,
+          "geometry": "antipodal"
+        }
+      ],
+      "station_masks": [
+        [
+          190,
+          190
+        ],
+        [
+          214,
+          182
+        ]
+      ],
+      "mark_passes_both_panels": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "scope": "Local producer verification on the registered Mamenas\u2013Visser Gibbs preparation and native 20-cell carrier.",
+  "date": "2026-11-29",
+  "verdict": "HOLD",
+  "checked_sha256": {
+    "DESIGN.md": "485a75ad48f0380194ba8aa14203a8e2c7b76abb0d30137291552232207cb139",
+    "PROOF.md": "bcf372f07c0c080c82fa2e697c8fabeac136e07c121113b9f2adc33108fc4a53",
+    "README.md": "3169c31a86446c18259792187de59fd64ab1238dd818e644520a2e72d64e79f1",
+    "TaggedVolume.lean": "e5ffa5e1be9ed9b4870d8f50ee18682c4def7f124ce679139c2866ade72f71f8",
+    "acquire.py": "e4fdc4e7931f9c9a069aeda1715593a588ae0b80724af25381008baee08b52e4",
+    "check.py": "85c9029d4dd39e2d0fb9758cb524beb209e67f29661e152b8d562722ffd8d3e2",
+    "experiment.py": "15038504191070bd9919f324a3e8515b6daafe068fb8019dc49d4c327911dec0",
+    "instrument.json": "d45b83e924377b7fb816185336b55deb57e366a7f57999abf5723be91243b195",
+    "records.json": "177d9e1570240cdfcd5139a580609da7d89c583f2aa494a4b92eb4a60afc2481",
+    "results.json": "8a698ee798597f44424ff97960bc2463343b66b3192f69b91a6f70486d1f3167"
+  },
+  "offline": {
+    "command": "python3 -I -B check.py",
+    "python": "3.13.7",
+    "exit": 0,
+    "emit_equals_deposited_results": true
+  },
+  "reacquisition": {
+    "command": "../../../../../../../.venv/bin/python -B acquire.py",
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "exit": 0,
+    "exact_instrument_and_counts": true
+  },
+  "lean": {
+    "version": "4.29.1",
+    "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/tagged_volume/TaggedVolume.lean",
+    "exit": 0,
+    "assert_no_sorry": [
+      "source_sign_recovers",
+      "source_purity_recovers",
+      "sign_forgotten",
+      "unitary_purity",
+      "differential_work",
+      "site_rates",
+      "hotter_link",
+      "negative_paid_response",
+      "closed_itinerary",
+      "euclidean_fork"
+    ]
+  },
+  "altered_observations": {
+    "cross_only_feedback_supplied_as_native": {
+      "exit": 1,
+      "rejection": "Changed a donor/receiver event"
+    },
+    "dimmed_receiver_supplied_as_native": {
+      "exit": 1,
+      "rejection": "The private pulse and adjacency ruler disagree"
+    }
+  },
+  "ruff": {
+    "check": 0,
+    "format_check": 0
+  },
+  "consent": "Local study, without an external filing."
+}

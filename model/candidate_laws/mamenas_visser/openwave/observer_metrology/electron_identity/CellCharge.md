@@ -1,0 +1,32 @@
+# Every conserved meter on the complete registered cell
+
+**Exactly 4,096 independent Hermitian meters on the twelve delivered registers keep the same mean for every preparation under each individually selectable native internal service.** A basis is given by the projectors on the $2^{12}$ possible sector words. The statement holds at each fixed common contrast $0<s\leq\sqrt 2$ for the registered $Q_p=0$ law. It allows a joint measurement on all twelve ports, arbitrary source entanglement and arbitrary dependence on the sector word. The comparison includes every input, every individual edge and both material triplets. [Registered product service](../../../candidate.py) · [Physical angle and coordinate identities](../conserved_charge/README.md)
+
+## Isolating a rotation at one port
+
+An all-input invariant $Q$ obeys $\mathcal T_e^*(Q)=Q$ for every edge $e$. The adjoint of the native service ends in the sector pinch on each addressed endpoint. Thus $Q$ commutes with every local sector projection. On any fixed sector word $z$, each edge acts by a unitary product $G_e$ on the twelve qutrits and the equation becomes $G_e^\dagger Q_zG_e=Q_z$. Equivalently $Q_z$ commutes with $G_e$, its inverse and every product of such matrices. The inverses in the proof are algebraic consequences of this fixed-point equation. The experimental schedule uses the forward services only.
+
+At any chosen port $p$, take two incident edges $e=(p,q)$ and $f=(p,r)$ which put $p$ in the same position in their native orientation. At least three of its five edges share one orientation. In each triplet, with port vector $v$ and neighbour $w$, the local rotation axis is proportional to $v+w+\epsilon(s/2)v\times w$ for this common sign $\epsilon$. All incident neighbours have the same positive longitudinal projection $v\cdot(v+w)=2+2x$ in the corresponding golden-coordinate frame. Thus two parallel axes would be equal before normalization. Taking their difference and dotting with $w_q-w_r$ gives $\|w_q-w_r\|^2>0$, which rules that out. [Finite geometry and one-triplet commutant](../conserved_charge/LocalCharge.lean) · [Exact coordinate check](../conserved_charge/__main__.py)
+
+Let $U,V$ be the resulting rotations at $p$, through angles $\alpha,\beta$. In both triplets the native angle is
+
+$$
+0<\gamma(s)=\frac{\pi}{5}\frac{\|v+w\|\,s\sqrt{4+s^2}}8
+<\frac{\pi\sqrt3}{5}<\frac{\pi}{2}.
+$$
+
+Here $\|v+w\|<4$ and $s\sqrt{4+s^2}\leq\sqrt{12}$. In particular neither of these turns preserves any real line other than its own axis. They cannot commute because then $U$ would preserve the axis of $V$.
+
+The group commutator $G_eG_fG_e^{-1}G_f^{-1}$ acts at $p$ as $C=UVU^{-1}V^{-1}$ and acts as the identity at every other port. The $q$ component consists of one unitary and its inverse, as does the $r$ component. We have just shown $C\ne I$. To exclude a half turn, write $C=U(VU^{-1}V^{-1})$. Each factor has rotation angle $\alpha<\pi/2$. Choose their unit quaternions with positive scalar part $c=\cos(\alpha/2)$ and imaginary part of length $t=\sin(\alpha/2)$. The scalar part of the product is at least $c^2-t^2=\cos\alpha>0$, regardless of the two axes. The resulting rotation angle is strictly between zero and $\pi$. [Formal spectator cancellation and scalar bound](BondRecords.lean)
+
+The axis $n$ of $C$ cannot be the axis of both $U$ and $V$. Choose one of those two turns, $T$, which carries $n$ to a nonparallel axis. This follows from its strict angle between zero and $\pi$ and its unique invariant real line. Conjugating the isolated group commutator by the global edge word containing $T$ isolates $TCT^{-1}$ at the same port. Thus $Q_z$ commutes with two *isolated* rotations at $p$ with equal angles strictly between zero and $\pi$ and nonparallel axes. This uses no locality or support assumption on $Q_z$.
+
+Write $Q_z$ as a matrix in all the other slots, with three-by-three matrix blocks at $p$. Every such block commutes with both isolated rotations. For a rotation $R$ with angle $\theta\in(0,\pi)$, $(R-R^{-1})/(2\sin\theta)$ is the cross-product generator of its axis. In coordinates adapted to two nonparallel axes, commuting with the two rotations implies commuting with the standard $x$ and $z$ rotation generators. Their common complex commutant consists exactly of scalars. Each block is therefore proportional to the identity at $p$. Repeating for every port makes $Q_z$ scalar on the entire word. Conversely, each native Kraus branch preserves each sector at its original address, so every function of $z$ is fixed. This proves both the classification and dimension. [Scalar commutant proof](../conserved_charge/LocalCharge.lean)
+
+## Measurements and scope
+
+Both independent process-tomography banks resolve the two surviving local directions at maximal contrast even when a chosen partner is kept idle. Separately, the finite matrix audit checks spectator cancellation, the nonzero isolated angle and two nonparallel isolated axes for each of the twelve ports and both triplets at $s=0.125,0.5,1,\sqrt2$. These 96 calculations are calibration checks on the registered matrices. The proof above establishes the result on the entire positive interval. As $s$ approaches zero the rotations become arbitrarily weak. The theorem supplies no uniform detector sensitivity there. [Measured spectra](results.json) · [Finite matrix receipts](algebra.json) · [Audit code](universal.py)
+
+The theorem also constrains regional charges if the proposed decomposition is $Q=\sum_j Q_j$ with each $Q_j$ supported in a **disjoint** region of the twelve delivered registers, as an operator identity on the full product. Taking the normalized partial trace over all sites outside region $j$ leaves $Q_j$ plus a scalar from the other terms. The partial trace of a function of the sector word is a function of the local sector labels. Thus each such regional charge has stationary readings, up to its offset. Under this specific decomposition, two regions cannot register the loss and gain of that charge.
+
+A fixed total by itself leaves room for motion. On a restricted excitation sector it can even be scalar while oppositely signed local records move. Overlapping density terms may compensate and a measured current can have a return flux. A field component outside the twelve delivered registers also changes the operator and its domain. These alternatives require their own source and current measurements. [Two-reader electron experiment](README.md)

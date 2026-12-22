@@ -1,0 +1,13 @@
+# Row 27 · Can one geometry explain bending, redshift and delay?
+
+The full argument uses **Gravity Theorem 3.1, Corollary 3.2, Theorem 4.1 and Section 5** in the [unified gravity paper](../../reverse-engineering-reality/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf). The [method note](METHOD_NOTE.md) maps each implication to its observer records, Lean declaration, executable evidence and source assumptions. For the full row, native clocks, light and material probes must be identified with one common source-dependent geometry. The [compiled reference check](../GRAVITY_THEOREMS.json) binds the numbered results.
+
+**Draft for scientific review. Filing verdict HOLD.**
+
+On the spherical branch a mass calibrated by ordinary free fall predicts the angle at the outer mirror, the material clocks' frequency ratio and the excess round-trip time. For the held 30° launch the readings are 0.31292047 radians, 0.9604420751 and 0.78721815 outer-clock units. Changing the angular propagation law preserves the radial and material clock readings yet changes the inferred bending. This shows why an independent attachment of light to the metric matters. [Full spherical and material replays](README.md) · [Observer geometry and finite theorem](METHOD_NOTE.md)
+
+A separate experiment gives the native material probe an exterior five-port clock with two incommensurate beat frequencies. If one distribution of elapsed time were the sole source of the change in pulse transfer, reproducing both exact ordinary phases at one appointment would force the same ordinary elapsed time almost surely. The source nevertheless changes the receiving port's probability by −2.662143544 parts per million. Finite-precision clocks allow near-recurrences. The method quantifies what timing range and accuracy a physical test would need. This isolates a material response and keeps open both source-dependent scattering and the derivation of a universal optical geometry. [Clock experiment and controls](README.md)
+
+[Proposed cell wording, retaining the official mark](CELL.md)
+
+**Experiment needed for full credit.** On one candidate, measure mass by free release, certify a lightlike probe with material emitter, receiver and local clocks, then predict angle, redshift and matched-blank radar duration on held paths. Alter angular propagation while preserving radial calibration. Failing any one observable outside the propagated error budget defeats the universal coupling. [Platform criterion](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L131)

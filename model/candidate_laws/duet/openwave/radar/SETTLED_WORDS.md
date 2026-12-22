@@ -68,7 +68,7 @@ $|M/W|$ increases strictly with score. Thus $X_x$ commutes with each
 filter. Cancel the filters on both-ready quiet loads to expose every
 edge turn.
 
-With the [port matrices](../../../chime/ports.py) write $J_p=P_p$
+With the [port matrices](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py) write $J_p=P_p$
 on T and $J_p=-Q_p$ on D, where $P_p,Q_p$ are rank-one projections.
 The edge turn is the exponential of $i\pi/6$ times
 $J_p^{(i)}-J_p^{(j)}$. The five possible integer eigenvalues from

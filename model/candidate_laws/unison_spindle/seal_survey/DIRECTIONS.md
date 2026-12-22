@@ -32,7 +32,7 @@ $$
  U_j(z)=I+(e^{iz}-1)P_j+(e^{-iz}-1)Q_j .
 $$
 
-The two projectors are fixed by the [port prescription](../../chime/ports.py).
+The two projectors are fixed by the [port prescription](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 Products always follow appointment order. Port ordering permutes
 the arguments. These vectors are computed from reports. Neither
 reader loads the simulator hand. An independent [forward polynomial](../clock.py)

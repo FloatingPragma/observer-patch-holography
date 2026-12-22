@@ -1,3 +1,0 @@
-# One shared-initialization comparison
-
-**2a · 2b.** The first selection is on the opening write. The required reversal therefore changes the link preparation. Keep that result and its failed shared-initialization condition. Restrict the identical [first-witness rule](PLAN.md) to writes after one on that same ordinary delivery. Its first path is at write 2 around corner 3, vacancy 224 to 160, alternative 224 to 208 to 192 to 176 to 160. Detector 163 is the nearest outside home with lowest index. Fix this one additional intervention before its run. Require identical preparation and gains through write 1, the same order on write 2 and only the prescribed circulation in the gain difference. Keep the result unconditionally. No further alternatives.

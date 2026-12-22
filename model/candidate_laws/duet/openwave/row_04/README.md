@@ -83,7 +83,7 @@ the return stopping rule.
 **1 · What can change.** Equal loads stay equal. Zero electric records
 leave every face stable. A reserve payment moves exactly one half above
 the minimum to its neighbour. Induction leaves one holder after every
-operation, including refused offers. The [port projectors](../../../chime/ports.py)
+operation, including refused offers. The [port projectors](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 are block diagonal. The readiness filters are scalar on the upper doublet.
 All doublet preparations, either turn sign, rotations within that doublet
 and arbitrary initial holder positions therefore give the same two rates

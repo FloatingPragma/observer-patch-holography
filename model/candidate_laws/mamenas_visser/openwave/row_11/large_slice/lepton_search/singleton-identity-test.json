@@ -1,0 +1,101 @@
+{
+  "complete_first_booking_instruments": {
+    "donor_inventory_sha256": "64b1dd93b9900c334bc9b3b0962e695b68eeb9c4ee58f0a420b3fc8a96d0e336",
+    "largest_numerically_zero_singular_value": 5.263908447637007e-16,
+    "marked_peer_gateways": 3666,
+    "operator_commutant_dimensions": {
+      "1": 1209,
+      "2": 2375,
+      "5": 82
+    },
+    "rank_threshold": 1e-10,
+    "smallest_positive_singular_value": 0.015879813060955292,
+    "strict_three_role_gateways_by_dimension": {
+      "1": 776
+    }
+  },
+  "controls": {
+    "one_repeated_axis_dimension": 5,
+    "three_orthogonal_axes_dimension": 3
+  },
+  "scope": "One marked orbital at an enrolled native Mamenas\u2013Visser gateway. Dimensions concern operators compatible with the listed reader effects.",
+  "two_original_bookings": {
+    "X_to_Y_Z_likelihood_ratios": [
+      74.13462429487618,
+      94.86804029489912
+    ],
+    "archive_excerpt_sha256": "82048bf2383541c9ea2b4b1f80f68bf362855e68035678454c42042dff9e7c3c",
+    "booking_records": [
+      {
+        "cumulative_likelihood_relative_to_X": [
+          1.0,
+          0.516420418633486,
+          0.6965827475492421
+        ],
+        "original_shared_negative_count": 2,
+        "original_source_reader_bits": [
+          1,
+          0
+        ],
+        "shared_minus_probabilities_XYZ": [
+          0.19001145317309387,
+          0.4134450434242648,
+          0.39654350340264133
+        ],
+        "source_click_probabilities_XYZ": [
+          0.5883275210766301,
+          0.7584619145868343,
+          0.6532105643365356
+        ],
+        "sweep": 1
+      },
+      {
+        "cumulative_likelihood_relative_to_X": [
+          1.0,
+          0.013488973735435996,
+          0.010540957701787462
+        ],
+        "original_shared_negative_count": 6,
+        "original_source_reader_bits": [
+          1,
+          1
+        ],
+        "shared_minus_probabilities_XYZ": [
+          0.48593462800390635,
+          0.2563203900778077,
+          0.257744981918286
+        ],
+        "source_click_probabilities_XYZ": [
+          0.8575820901424733,
+          0.6527997948375799,
+          0.489618115019947
+        ],
+        "sweep": 2
+      }
+    ],
+    "commutator_singular_values": [
+      1.9987099359672713,
+      1.7679390204020933,
+      1.7647680758180149,
+      1.600904036318176,
+      1.1987433076906617,
+      0.937843383516347,
+      0.932895170916534,
+      0.1241812683991239,
+      1.1956830867280207e-16
+    ],
+    "minimum_absolute_off_diagonal_ray_overlap": 0.27298327657546906,
+    "observed_branch_operator_commutant_dimension": 1,
+    "rays_smallest_spanning_singular_value": 0.07182333789031851,
+    "row_ports": [
+      [
+        6396870,
+        8
+      ],
+      [
+        6396871,
+        10
+      ]
+    ]
+  }
+}

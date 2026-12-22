@@ -1,0 +1,59 @@
+{
+  "row": "OW-22",
+  "filing_type": "unfiled full-criterion assessment",
+  "candidate": "Mamenas–Visser at Q=0",
+  "candidate_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "official_M10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "reviewer": "Codex independent colour reviewer",
+  "date": "2026-11-29, Asia/Bangkok",
+  "scientific_manifest_sha256": "260df74a9b21e2d1d0f8bf22742d83f30e8130117037e278f6e9d32dac792708",
+  "audit_target_sha256": "8867261a1cef876adbf8a833247936f8ea48d5bb215fe75ce10d987a0c13f7e2",
+  "source_attachment_sha256": "3d3a7fbe413c39708030e408d7d79be4b5aa3479cc4069185c241a7e791368b2",
+  "draft_sha256": "1e7ae45da0eb189d3b82d30e08e93b290c865ecae10751963cddd5235792afe5",
+  "cell_sha256": "9ba3abdf09c0fc13650e1f13ae6b0efe3214585a578793be86ad7cedb8e0ef41",
+  "local_component": "Open",
+  "scientific_component_review": "PASS on the stated finite domain",
+  "row_verdict": "HOLD",
+  "single_row_package_verdict": "HOLD",
+  "expected_full_credit": false,
+  "physical_blocker": "The colour-dependent mechanical potential and its slope near 1 GeV/fm remain open.",
+  "independent_check": "Independent six-level SWAP compression bounds every allowed interior on paths. A correlated marginal-only source challenges the exact pure-pair premise. Independent all-pairs BFS and a separate SciPy distance census match 121 shells and 1,936 debit fields. The hostile unit-tail test fails on the native meter. Changed-flux excesses at one hop are −1/6 and 1/12, then 2/3 at two hops and 7/6 at three. Simulated station frequency errors are below 0.00405 against a simultaneous 0.00785 width. All three historical row receipts replay from the isolated attachment.",
+  "producer_imports_by_independent_checker": [],
+  "findings": [
+    {
+      "id": "COL-01",
+      "issue": "The standalone CELL.npz uses a different one-cell numbering. The extracted Gauss replay originally lacked DESIGN.sha256.",
+      "status": "Verified",
+      "retest": "The primary cell matches carrier.py:CELL_SEAMS. Each federation matches its archived arrays. The source attachment includes the Gauss manifest and replays on a clean extraction.",
+      "version": "260df74a9b21e2d1d0f8bf22742d83f30e8130117037e278f6e9d32dac792708"
+    },
+    {
+      "id": "COL-02",
+      "issue": "A sentence fragment in the README and draft could be read as an affirmative mechanical slope.",
+      "status": "Verified",
+      "retest": "Both now state the missing mechanical potential and strength. Direct colour measurement and the comparison debit are scoped separately.",
+      "version": "260df74a9b21e2d1d0f8bf22742d83f30e8130117037e278f6e9d32dac792708"
+    },
+    {
+      "id": "COL-03",
+      "issue": "The diagnostic mutation and native source checker needed narrower descriptions.",
+      "status": "Verified",
+      "retest": "The simulator note distinguishes changed headline work from the two pre-existing named sign banks. The native source checker covers geometry and both direct contacts. Independent six-level compression checks the unrestricted-interior floor.",
+      "version": "260df74a9b21e2d1d0f8bf22742d83f30e8130117037e278f6e9d32dac792708"
+    }
+  ],
+  "open_release_items": [
+    "G1",
+    "G7",
+    "G8",
+    "E2",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "outgoing_upstream_diff": null,
+  "public_packet_commit": null,
+  "owner_release": false
+}

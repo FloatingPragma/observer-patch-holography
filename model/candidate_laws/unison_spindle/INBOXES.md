@@ -21,7 +21,7 @@ incompatible on this assignment.
 checks the active histories and the [local seals](../unison/versions.py).
 Each seal commits to the set of newly received origins at every
 delivery write. Recover the two arrivals from the verified
-[flood routes](../chime/delivery.py) and check the distances again
+[flood routes](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/delivery.py) and check the distances again
 by growing a separate set of reachable addresses. Examples from
 the last active packets of L2-6093 follow.
 

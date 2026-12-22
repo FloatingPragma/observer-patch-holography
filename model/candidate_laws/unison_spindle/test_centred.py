@@ -23,7 +23,8 @@ def test_four_points():
     for row in saved('centred_order').values():
         cert = row['obstruction']
         path = next(p for p in row['files'] if p.endswith('/home.json'))
-        log = json.loads((order.LAWS/path).read_bytes())
+        base = order.SUPPORT if path.startswith('unison_rise/') else order.LAWS
+        log = json.loads((base/path).read_bytes())
         nodes = cert['cycle']
         assert len(set(nodes)) == 4
         T = row['writes']

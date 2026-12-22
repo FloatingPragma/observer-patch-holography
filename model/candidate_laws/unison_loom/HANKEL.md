@@ -39,7 +39,7 @@ of the declared Gaussian instrument. Integrate out the electric and
 loop reports, other hand readings and subsequent commitments.
 Conditioning on their values could change the experiment.
 
-This proves that the [isolated sign argument](../unison_weave/HANKEL.md)
+This proves that the [isolated sign argument](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/HANKEL.md)
 applies to Loom. It uses no assumption that a transported hand has the
 same dynamics. The [occurrence test](test_loom_hankel.py) independently
 follows the two ends of all exchanges and compares the selected sign
@@ -68,9 +68,9 @@ turns and the clock preserve that relation.
 Each family spans the space. A pulse has three frequencies
 \(-1,0,1\) on the doublet ray, the complement and the triplet ray,
 respectively. Conjugation therefore uses harmonics from −2 to 2.
-The [exact Fourier calculation](../unison_weave/hankel.py) gives
+The [exact Fourier calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/hankel.py) gives
 24-row minors **4, 35, 93, 54, 88, 70 modulo 101**, in lexicographic
-order of the six permutations of \((0,1,5)\). The [reduction](../unison_weave/ALGEBRA.md)
+order of the six permutations of \((0,1,5)\). The [reduction](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md)
 preserves the defining algebraic identities. Nonzero minors give a
 lower bound on the original rank. The clock and change of analyser
 phase act by invertible common conjugations. Pulling an effect back
@@ -122,7 +122,7 @@ twelve by the modular bracket calculation and the traceless block
 upper bound.
 
 Requiring the [proper cell turns](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L252)
-to act by inner conjugation, the [completion proof](../unison_weave/EXTENSION.md)
+to act by inner conjugation, the [completion proof](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/EXTENSION.md)
 now applies in these sign coordinates. Only the three recovered slopes,
 their order and labelled cell incidence enter the completion. The
 remaining nine matrices are used for validation. The resulting Gram

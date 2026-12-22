@@ -1,0 +1,41 @@
+{
+  "schema": "oph.mv.local_packet_validation.v1",
+  "scope": "Local component verification; both scientific full-row verdicts HOLD",
+  "pytest": {
+    "command": "python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "passed": 238,
+    "seconds": 20.2,
+    "exit_code": 0
+  },
+  "metrology_replays": {
+    "studies": 17,
+    "electron_calibration": true,
+    "new_source_closure_audits": 2,
+    "exit_code": 0
+  },
+  "formal_proofs": [
+    "row_08/charge_closure/ChargeClosure.lean",
+    "row_09/product_intertwiner/RecordTransfer.lean"
+  ],
+  "repository_checks": {
+    "evaluation": true,
+    "observables": true,
+    "private_links": true,
+    "docs_policy": true,
+    "diff_whitespace": true
+  },
+  "atlas": {
+    "rendered_control_combinations": 52,
+    "source_links": 19,
+    "visual_browser_check": "Unavailable computer-use browser host; no visual verification claimed"
+  },
+  "publication": "No PR, push, upstream task registration, pin change or cell award",
+  "independent_packet_review": {
+    "verdict": "HOLD",
+    "pytest": "253 passed in 18.56s",
+    "isolated_offline_replays": true,
+    "source_and_manifest_checks": true,
+    "both_added_lean_proofs_compiled": true,
+    "no_author_payload_defects_requiring_correction": true
+  }
+}

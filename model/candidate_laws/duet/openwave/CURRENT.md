@@ -120,7 +120,7 @@ On their common range the assignment $H_{\rm wait}v\mapsto H_pv$
 is well defined and similar to $\operatorname{Ad}_{U_p}$. Thus all
 three actions are recovered in one basis. This is matrix inversion
 in the analysis. The observer never undoes a filter. The known
-[Chime carrier](../../chime/PORTS.md) has $H=P\oplus(-Q)$ with
+[Chime carrier](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/PORTS.md) has $H=P\oplus(-Q)$ with
 rank-one projectors on triplet and doublet. For the inferred action
 $T$, the eigenangles are $k\pi/6$, $k=0,\pm1,\pm2$. Hence
 

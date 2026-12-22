@@ -13,7 +13,7 @@ project on the invariant axis and $B=I-A$. The doublet
 has one common phase. Write $x$ for the angle on $B$ and
 $y$ for the angle on the doublet. The free generator is
 $G(x,y)=xB\oplus yI$. Let $H=P\oplus(-Q)$ come from the
-[first local port](../../chime/ports.py). Its measured
+[first local port](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py). Its measured
 angle $z$ is the opening difference divided by $\sqrt{12}$,
 positive in the lower home's convention for a positive
 difference. Reverse its sign at the other end.

@@ -1,0 +1,160 @@
+{
+  "schema": "openwave.research-receipt/1",
+  "candidate": "Mamenas–Visser Q=0",
+  "row": "OW-01",
+  "normative_clause": "integer topological charge; a split e → e/2 + e/2 impossible",
+  "registered_public_column": "Interval Echo",
+  "public_OpenWave_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "RER_base_commit": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "evidence_version": "content-addressed local working-tree snapshot",
+  "observed_on": "2026-11-29",
+  "time_zone": "Asia/Bangkok",
+  "source_files_manifest": {
+    "root": "RER",
+    "local_file": "SOURCE_FILES.sha256",
+    "sha256": "1a064319c6e3a206ce1de62aaab8bf791daf721da0d3ae33bbd436f89900a0b2",
+    "method": "Observed project file reads and imported module sources, augmented with the candidate, protocol and immediate test sources. Entry paths are relative to RER."
+  },
+  "artifact_sha256": {
+    "headline.py": "10ddc4aa254eaae0bb346553f8ef60edefa1b067b443a1a20895aa9687ca2a12",
+    "inputs.json": "a808b4b59ca1d58a759f01859b5b3da6fdb4f3a61b4e909a04c83e3d43725cab",
+    "words.json.gz": "b3f47ab0a9f13435cf2bad531f9aa19f29a598be5624868439c66f0244f9325e"
+  },
+  "core_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "measurement_source_sha256": "f0f63febe70ed409b8102c48ff1a82c8b54454140a978d67c483a33ee97db63c",
+  "candidate_grade": "Partial",
+  "filing_decision": "HOLD",
+  "upstream_mark_requested": null,
+  "prospective_seeds_opened": false,
+  "result": "A complete native adaptive tape has the same probability law on both signed winding textures.",
+  "row_disposition": "Zero electric impulse on either original texture; an electric transport coupling for the signed winding remains open.",
+  "physical_preparation_and_readout": "Impulses and terminal linear/circular comparison, coupled to all 3 bookings on face (0,5,1).",
+  "execution_method": "Full conditional three-qutrit enumeration with explicit sector labels; independent fresh conditional self comparisons; deposited two-stock cross comparison retained.",
+  "calibrations": "regional rotor gain two bins per sector-one marker; circular and real references; archived 90-booking releases.",
+  "targeted_control": "Covariant first-triplet quadrupoles at ±1, real and circular standards, single marked opposite sector.",
+  "sampling": "32 two-sample differences; Hoeffding with joint 99% coverage; separate linear model calculation.",
+  "data_origin": "Exact or floating-point finite model probabilities; seeded aggregate multinomial or binomial simulations for separate observers. No physical laboratory observation.",
+  "development_seeds": [
+    740121,
+    740127
+  ],
+  "known_before_run": "The opposite winding, real-polarizer null, circular reference contrast, integer-sector arm and conjugation symmetry were already known. The two adaptive-repair distributions under nonzero quadrupoles and their numerical distances were computed here.",
+  "pre_acquisition_upstream_task": null,
+  "code_and_design_frozen_publicly_before_run": false,
+  "author_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_01.record_charge.measure",
+    "virtual_env_python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "exit": 0,
+    "checks": "saved JSON text and (where applicable) decompressed complete count table match the independent working-copy rerun byte-for-byte",
+    "explicit_first_record_flag": "--write",
+    "default_mode": "read-only",
+    "regression_test_count": 2,
+    "regression_failures": 0
+  },
+  "headless_isolated": {
+    "command": "python3 -I -B headline.py",
+    "python": "3.13.7",
+    "elapsed_seconds": 0.285,
+    "exit": 0,
+    "mutations_expected_nonzero": {
+      "scientific": 1,
+      "denominator": 1
+    },
+    "result": [
+      [
+        740121,
+        "0/0",
+        {
+          "record": 0.0,
+          "with_linear": 0.0,
+          "with_circular": 0.317483539
+        }
+      ],
+      [
+        740121,
+        "0/1",
+        {
+          "record": 0.0,
+          "with_linear": 0.0,
+          "with_circular": 0.189272014
+        }
+      ],
+      [
+        740121,
+        "1/0",
+        {
+          "record": 0.01216269,
+          "with_linear": 0.02754757,
+          "with_circular": 0.329498651
+        }
+      ],
+      [
+        740121,
+        "-1/0",
+        {
+          "record": 0.01216269,
+          "with_linear": 0.02754757,
+          "with_circular": 0.34158534
+        }
+      ],
+      [
+        740127,
+        "0/0",
+        {
+          "record": 0.0,
+          "with_linear": 0.0,
+          "with_circular": 0.318556356
+        }
+      ],
+      [
+        740127,
+        "0/1",
+        {
+          "record": 0.0,
+          "with_linear": 0.0,
+          "with_circular": 0.190500589
+        }
+      ],
+      [
+        740127,
+        "1/0",
+        {
+          "record": 0.011084445,
+          "with_linear": 0.026907064,
+          "with_circular": 0.330053419
+        }
+      ],
+      [
+        740127,
+        "-1/0",
+        {
+          "record": 0.011084445,
+          "with_linear": 0.026907064,
+          "with_circular": 0.342182731
+        }
+      ]
+    ]
+  },
+  "mutations": {
+    "scientific": "Set reported native record TV to 0.5",
+    "denominator": "Increase shots per arm by 10"
+  },
+  "reproducibility": "Isolated offline headline uses stdlib and bounded adjacent inputs. The authors’ full source and regressions use the RER tree; no reviewer code imported.",
+  "open_gates": [
+    "prospective public timing",
+    "independent outgoing audit and candidate pin",
+    "full physical criterion",
+    "owner release and maintainer decision"
+  ],
+  "full_inputs": {
+    "results": "inputs.json",
+    "raw_counts": "words.json.gz",
+    "numerical_source": "../record_charge/measure.py",
+    "design": "../record_charge/DESIGN.md",
+    "scope": "METHOD_NOTE.md",
+    "prior_knowledge": "PREREG.json",
+    "checklist": "CHECKLIST.md"
+  }
+}

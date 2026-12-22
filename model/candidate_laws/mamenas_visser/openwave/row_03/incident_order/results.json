@@ -1,0 +1,569 @@
+{
+  "candidate_sha256": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+  "port": 0,
+  "ordered_incident_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "booking": {
+    "shots_each": 3145728,
+    "plus_aa_bb_ab": [
+      3145728,
+      2096284,
+      2097227
+    ],
+    "squared_contrast_numerator": 2095116,
+    "squared_contrast_denominator": 3145728,
+    "squared_contrast_99pct_halfwidth": 0.004495718
+  },
+  "sectors": [
+    {
+      "radians_per_visit": 0.4480476893,
+      "isotropic": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.846635896,
+            0.153364104
+          ],
+          "independent_swap_plus_minus": [
+            0.9644090756,
+            0.0355909244
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.0272366377,
+            0.9727633623
+          ],
+          "independent_swap_plus_minus": [
+            0.8840898736,
+            0.1159101264
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.4573442145,
+            0.5426557855
+          ],
+          "independent_swap_plus_minus": [
+            0.7431476324,
+            0.2568523676
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.3377114982,
+            0.6622885018
+          ],
+          "independent_swap_plus_minus": [
+            0.668638528,
+            0.331361472
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.3333621436,
+            0.6666378564
+          ],
+          "independent_swap_plus_minus": [
+            0.6666666676,
+            0.3333333324
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.3333333333,
+            0.6666666667
+          ],
+          "independent_swap_plus_minus": [
+            0.6666666667,
+            0.3333333333
+          ]
+        }
+      },
+      "repeated_order": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.8812202584,
+            0.1187797416
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.0590478739,
+            0.9409521261
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.5961452156,
+            0.4038547844
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.0369535244,
+            0.9630464756
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.1291620394,
+            0.8708379606
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.9898217021,
+            0.0101782979
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        }
+      },
+      "radial_control": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.8123319084,
+            0.1876680916
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.0482198699,
+            0.9517801301
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.4004893612,
+            0.5995106388
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.8478377645,
+            0.1521622355
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.0010285565,
+            0.9989714435
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.9836275905,
+            0.0163724095
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        }
+      },
+      "uniform_host_linear_yes_no": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "shared_order_pure_twins_swap_plus_minus": [
+        1,
+        0
+      ],
+      "example_shared_order": {
+        "indices": [
+          7,
+          0,
+          0,
+          9,
+          1,
+          4,
+          4,
+          6,
+          0,
+          6,
+          9,
+          7,
+          3,
+          0,
+          9,
+          6
+        ],
+        "terminal_yes_probability": 0.4176714168,
+        "terminal_sampled_yes": false
+      },
+      "frobenius_upper_bounds": {
+        "16": 1.447881156,
+        "64": 0.448254678,
+        "256": 0.011154875,
+        "1024": 7e-09
+      }
+    },
+    {
+      "radians_per_visit": 0.1711389888,
+      "isotropic": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.9820272204,
+            0.0179727796
+          ],
+          "independent_swap_plus_minus": [
+            0.9890224531,
+            0.0109775469
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.8543721533,
+            0.1456278467
+          ],
+          "independent_swap_plus_minus": [
+            0.958859394,
+            0.041140606
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.0577357307,
+            0.9422642693
+          ],
+          "independent_swap_plus_minus": [
+            0.8697216205,
+            0.1302783795
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.2772585991,
+            0.7227414009
+          ],
+          "independent_swap_plus_minus": [
+            0.7275424668,
+            0.2724575332
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.3423568227,
+            0.6576431773
+          ],
+          "independent_swap_plus_minus": [
+            0.6674838721,
+            0.3325161279
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.3333348635,
+            0.6666651365
+          ],
+          "independent_swap_plus_minus": [
+            0.6666666667,
+            0.3333333333
+          ]
+        }
+      },
+      "repeated_order": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.981482403,
+            0.018517597
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.7336595676,
+            0.2663404324
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.049463679,
+            0.950536321
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.1129486737,
+            0.8870513263
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.9815731737,
+            0.0184268263
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.7348257642,
+            0.2651742358
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        }
+      },
+      "radial_control": {
+        "0": {
+          "linear_yes_no": [
+            1.0,
+            -0.0
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            -0.0
+          ]
+        },
+        "1": {
+          "linear_yes_no": [
+            0.970996272,
+            0.029003728
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "4": {
+          "linear_yes_no": [
+            0.6001599444,
+            0.3998400556
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "16": {
+          "linear_yes_no": [
+            0.8459288127,
+            0.1540711873
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "64": {
+          "linear_yes_no": [
+            0.001820392,
+            0.998179608
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "256": {
+          "linear_yes_no": [
+            0.9711380627,
+            0.0288619373
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        },
+        "1024": {
+          "linear_yes_no": [
+            0.6018169095,
+            0.3981830905
+          ],
+          "independent_swap_plus_minus": [
+            1.0,
+            0.0
+          ]
+        }
+      },
+      "uniform_host_linear_yes_no": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "shared_order_pure_twins_swap_plus_minus": [
+        1,
+        0
+      ],
+      "example_shared_order": {
+        "indices": [
+          7,
+          0,
+          0,
+          9,
+          1,
+          4,
+          4,
+          6,
+          0,
+          6,
+          9,
+          7,
+          3,
+          0,
+          9,
+          6
+        ],
+        "terminal_yes_probability": 0.0770151358,
+        "terminal_sampled_yes": false
+      },
+      "frobenius_upper_bounds": {
+        "16": 2.218393487,
+        "64": 1.327440708,
+        "256": 0.352281801,
+        "1024": 0.004622836
+      }
+    }
+  ]
+}

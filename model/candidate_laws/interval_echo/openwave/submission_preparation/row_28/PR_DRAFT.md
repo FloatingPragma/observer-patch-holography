@@ -1,0 +1,9 @@
+# Row 28 · Horizon capacity and cosmic acceleration
+
+**Draft for scientific review. Filing verdict HOLD.**
+
+A spacetime-constant vacuum term is permitted by the conserved Einstein balance. Measuring a de Sitter horizon capacity in a measured area unit would also determine its value. Under one specified repair-pricing law and the horizon identification, the vacuum term is fixed before fitting any DESI distance. Fitting total matter to the 13 distances gives χ² = 17.27. Calibrating matter only at the highest radial redshift gives 31.34. Repeating the latter calibration with its measured uncertainty gives a tail probability of about 0.14 at the all-data estimate. The numerical results are compatible at this sensitivity. The clock and ruler calibrations, independent source of matter, and selection of a physical horizon remain part of the scientific claim. The finite native boundary test directly detects transmission across the nominated cut. [Full likelihood, controls and covariance](README.md) · [Capacity and observer derivation](METHOD_NOTE.md)
+
+[Proposed cell wording, retaining the official mark](CELL.md)
+
+**Experiment needed for full credit.** Let the candidate's own propagation and recovery records select the causal boundary, enroll its senders and receivers, and count distinguishable joint messages that survive its allowed continuations. Repeat with one boundary message erased and one boundary seam reopened. Measure the area unit on ordinary records. Use the resulting capacity to fix Λ, then predict independent expansion readings, propagating any external ruler and matter uncertainties. A transmissive nominated horizon or unequal capacities behind identical enrolled readouts falsifies that attachment. [Platform criterion](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L132)

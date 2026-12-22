@@ -1,0 +1,99 @@
+diff --git a/openwave/xperiments/m10_oph/research/data/m10_7_registration.json b/openwave/xperiments/m10_oph/research/data/m10_7_registration.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..cfe487cd4ec6d9770af60decdc324a81f19e16e0
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/data/m10_7_registration.json
+@@ -0,0 +1,29 @@
++{
++  "prospective_task_number": "M10.7",
++  "row": 30,
++  "candidate": "11284e0c67e12d48436aa81ca00cf1a6f1f0cb54",
++  "author_public_prerequisite": "d1108910a827557d95858d0decd79e579af49b34",
++  "canonical_pin_at_preparation": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
++  "platform_base": "c9b5707ac03285eb4c885115245ac2cd5e90273d",
++  "author_terms": "openwave/interval_echo/row_30/PREREG.json",
++  "terms_sha256": {
++    "TASK_DRAFT.md": "f0fd3e06ba57d62bddea2e60e996ab93025dca88c8bcaf5be4c486e5d100b637",
++    "PIN.md": "54c392d3bc3a9864faec474bc3b4a65399a63dd6f9c343d6aabb3d535da68524",
++    "DESIGN.md": "4c85af820d732bb6061890f97174320dd966ecc399930fec4498d4e4deb308d6",
++    "CLAUSES.md": "054186111e70f7171c642e1b8d8fd96c69d1fb788c0ecc7cb2bd877d1f825fd0",
++    "CONTROLS.md": "bbe4ef232856f73ce6237908db5105b2990e59d26121586d7ccd75f945c45348"
++  },
++  "candidate_confirmation_files": {
++    "confirmation/README.md": "00dab3d1e109849cf66df2f9a9be6da7dccaf29ae0adfbae30a8a2dbce4196ae",
++    "confirmation/__init__.py": "c020dfec8762f2a9f7196c15f1438ca0bf51fe44255680e1428d654928ed42e2",
++    "confirmation/adversarial.py": "79153edbce5e450c7f62cca3d0cbbf8de178b6cf4ebf7dab298e016e9bc308e1",
++    "confirmation/development.json": "0791ecc57e34195de185dce8752d82703f1d96991553b5f0c7687c44cfd6b72e",
++    "confirmation/finite_source.py": "512efba2c9655c75eb3fc78e56626d93e81ce5b795f84860c7b23338be153cb6",
++    "confirmation/pipeline.py": "87a06ec10c5abfceecb72ccbd6b31ef7eb115c0a0516b0e7de2e18abfa769334",
++    "confirmation/power.py": "22a96a44ad9bb192a700923c3f686c88e73588d16ebeb00804f8d98f2a378aa4",
++    "confirmation/reader.py": "3986ebe16347fac9aedcc60813f7effae0bf6cdeb4c18d86f07db7a248c18d8a",
++    "confirmation/run.py": "4eb07221a8a3b2c14fbabc455327554ad8e563e13de8d2e8f5f44a2a792b915f",
++    "confirmation/terms.py": "2982da688ab26555baee2547270a0345cc4e4624fcc568a57e58640c920a4406"
++  },
++  "held_observations_collected": false
++}
+diff --git a/openwave/xperiments/m10_oph/research/m10_roadmap.md b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+index 9a2f0be5056699db6f63a6c0faaf5c4665791266..a0ec8b00473cbe8483672548b85f00bbdbf0a74d 100644
+--- a/openwave/xperiments/m10_oph/research/m10_roadmap.md
++++ b/openwave/xperiments/m10_oph/research/m10_roadmap.md
+@@ -19,6 +19,7 @@
+ | --- | --- | --- | --- |
+ | 🚧 [M10.5](tasks/m10_5_task_details.md) | Free return of a signed spectroscopy excitation | Replay the independently specified source and compare signed detector records across free exposures. | Registered terms and pinned source |
+ | 🚧 [M10.6](tasks/m10_6_task_details.md) | Light neutral release on a measured parent | Measure the remnant, signed charge balance, light clock and terminal vacuum on one registered flight. | Owner nomination and published task terms |
++| 🚧 [M10.7](tasks/m10_7_task_details.md) | Common-speed dispersion on native prisms | Resolve independently timed and spatially counted long waves with calibrated finite-size bounds. | Owner nomination and published task terms |
+ 
+ ## STATUS AT A GLANCE (2026-11-25)
+ 
+diff --git a/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md b/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..05b97d1adc71177cd0f847ce0ca6bac907265208
+--- /dev/null
++++ b/openwave/xperiments/m10_oph/research/tasks/m10_7_task_details.md
+@@ -0,0 +1,46 @@
++# M10.7 · Common-speed dispersion on native prisms
++
++## Revision and release order
++
++This proposed task uses row 30 on `11284e0c67e12d48436aa81ca00cf1a6f1f0cb54`. The candidate is available in the local review bundle. An owner release makes the immutable author links below public. The current registered M10 pin is `09f062f77f7f540f2783f128ae6314c5d8b818ea`. The task number is provisional until allocation. Each candidate change requires its own scope and carryover decision. All exposed inputs described here are development evidence. The future bank opens only after the task and matching author terms are published. [Exact term and code digests](../data/m10_7_registration.json) · [Candidate source](https://github.com/FloatingPragma/observer-patch-holography/tree/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30)
++
++The held reader requires registration payload SHA-256 `7ba03d73527de0c3a8b0d9f884ef95fe1a721ff39ea9ec179a30f1927aaa3714`. Its source revision is `11284e0c67e12d48436aa81ca00cf1a6f1f0cb54` and its task-terms SHA-256 is `f0fd3e06ba57d62bddea2e60e996ab93025dca88c8bcaf5be4c486e5d100b637`.
++
++
++**Local proposal for a prospective task.** Select the electrical prism as the single candidate family. The criterion is an emergent relation between ordinary frequency and wave number of moving matter. The current official cell is 🚧. This draft leaves the task number, exact revision and nomination open. The acquisition below is reserved for the exact authorized public freeze. [Criterion](https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L136) · [Proposed source](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/PIN.md)
++
++## Source and prior knowledge
++
++The native prism local benches and exact modal calculations at $L=1,2,4,8$ are exposed. The initial four 180-dimer lines and the subsequent five-arm development replay are exposed. The latter resolves five low waves at 45 dimers and ten at 180. All calibration, scout, centering, time, position and changed-law counts on those sizes are development inputs. The independently sampled 23/45-dimer fixed carrier, its massive-speed rejection and all released-wall cohorts use other constructions. The wall’s reserved 22-dimer preparation is independent of this task. The proposed source keeps the native cell incidence, exchange $J=1/2$, private degree-five offset $V=32$, unlike cost $C=65/2$, route and exact swapped guard. One dimer of the physical ruler is two contact hops. One clock unit is the phase advance of a separate isolated equal-degree reference dimer. [Prism proof](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/source_refs/model/candidate_laws/interval_echo/openwave/row_30_native_wall/clocked_guard/REFINEMENT.md) · [Known prism outcomes](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/prism_lines.json) · [Other studies](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/README.md)
++
++Freeze the following new arms together. In the native massive arms use the declared intra dwell 1/8 and active inter-dimer dwell $(1-1/(2L))(1/8)/C$. Choose $L=3,6$, the first unused positive integer scale and its unused double. Use $N=16L^2$ dimers, the smallest power-of-two multiplier in $N=A L^2$ that bounds the macro mesh by 0.20 at the shorter scale using $3\pi L/(N+1)$. The reference uses 64 full-duty prism dimers. These geometries, settings and new count banks are reserved.
++
++| Arm | Scale and length | Operation and purpose |
++| --- | --- | --- |
++| Critical reference | $L=1$, 64 dimers | Full active duty. One separate clock-and-fringe line calibrates the reference speed and one later line tests it. |
++| Native mass, shorter | $L=3$, 144 dimers | Declared native schedule. Test the finite and common-reference shells. |
++| Native mass, longer | $L=6$, 576 dimers | Same rule with its own clock and angular calibration. |
++| Changed ordering, shorter | $L=3$, 144 dimers | Keep native half-link waits, dwells, reads and route. Shift only the binary unlike cost to $195/8$. |
++| Changed ordering, longer | $L=6$, 576 dimers | Same matched change. The native reference and gate remain fixed. |
++
++Use the equal mixture of sharp orientations for the four-outcome reference acquisition. On every admitted one-double-per-dimer preparation, including a recorded fine orientation, the comparison of the two signs has the same distribution. [Exact conditional sign law](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/source_preparation/README.md) Keep the same actual contact addresses, native phase guard, binary alphabet and observer sign conventions in all arms. Store quiet and refused reads. Shuttered contact-hop calibration copies determine the false-handoff rate. A planted sign/fringe pair with known phase and a deliberately shifted held clock record test the decoder. The ordering-cost control preserves the ratio of conditional unlike return phases, hence the guard, while changing the coefficients. It tests the native frequency prediction and the common-gap premise with live motion.
++
++## Appointments and independence
++
++1. **Clock, ruler and angles.** Use fresh isolated benches for both quadratures of the intra and the ordering rotations and the actual independent elapsed clock in each appointment class. Include each of the four private waits and both swaps, with quarter-swap clock reads. A short physical pulse of 1/16 native time on every consecutive rail contact gives open and shuttered amount-arrival counts. Retain both outcomes for each branch. Verify end corrections and the full mode matrix against native binary columns and the exact open recurrence. The emitting calculation may evaluate the known finite operator with certified arithmetic. The phase decoder receives counts and declared public appointments.
++2. **Scouts.** For each arm retain the four outcomes of the two signs at $s=8j$ calendar periods for $0\le j<2^{17}$, averaged over a uniform choice of address and quadrature. The declared rotation-angle range puts all positive phase lines below $\pi/8$. Apply a Hann window and sixteenfold frequency subdivision. Keep peaks above $0.30/N$ amplitude and $0.25/N$ prominence. The reference uses the fourth and fifth positive peaks ordered by phase. For either scaled arm, inspect every tag in the predeclared raw phase range $[\max(0,d_-+0.0002/L),\min(0.25,d_++0.08/L)]$, using its **isolated** measured phase-gap interval $[d_-,d_+]$. Retain out-of-window, unresolved, unmatched and aliased records. Actual spatial enrollment comes from the separate spatial read.
++3. **Separately acquired time and position.** Use two signed triangular timers of size $M=2^{26}$ and the cosine sign comparison. At each raw tag, take a separate zero-delay centering census at 401 equally spaced offsets in $[-10^{-5},10^{-5}]$. Select the first maximum in ascending offset order. Fresh independent time and position banks use this center. A seeded control puts the raw tag on a timer zero. Require one source phase pair within $10^{-5}$ of the raw scout tag and distance at least $2\times10^{-5}$ to every other pair by the native finite source enclosure. The terminal time lag is $\ell=\lfloor\pi/(2\,\mathrm{tag})\rfloor$. Verify that the isolated tag interval remains in the principal positive range at that lag. Read independent zero-delay and $\ell$-delay temporal totals. Two separately seeded spatial banks compare both orientation quadratures at every legal receiver against both quadratures on source dimers $\lfloor j N/9\rfloor$ for $j=1,\ldots,8$. Each first checks ordinary $q$ with nearest neighbors. When that interval is below $\pi/8$, use the eight-dimer neighbors to refine $q$ on its principal branch. The two spatial banks must agree at their separately used even and odd sites. Other phases retain their nearest-neighbor read and their alias disposition. A singular ratio is a refusal. The final line record pairs one phase tag with its complete time and spatial banks. The reported spatial result comes from the recorded fringes.
++4. **Simulated count budget.** Use $2^{19}$ trials per scout appointment, $2^{30}$ per ruler comparison and $2^{52}$ for each isolated or held two-sign comparison. These are marginal multinomial draws from the complete calculated observer law. Freeze outcome grouping, rounding and source arithmetic with the environment. Keep full counts and use 99% simultaneous signed Hoeffding allowances with a cap of $2^{26}$ held comparisons. The nearest other pole is at least $10^{-5}$ from any grid center. Bound its filter tail by $(M\sin(10^{-5}/2))^{-4}$ and use outward intervals on the monotone finite-end root equation. Certify the signed probability error from long-delay source arithmetic at or below $2^{-31}$, or retain the failed precision gate. Use separate streams with seed $30831700+100000t+1000a+b$ for the declared scale $t$, table-arm index $a$ and bank index $b$. The arm indices are 0 through 4 in table order. Bank indices 0 through 8 denote scout, ruler, clock, coupling, handoff, centering, time, even-position and odd-position counts. Archive those indices. A laboratory acquisition would have its own repetitions, apparatus uncertainty and power.
++
++The independently measured fourth reference line fixes $c_0$ on the local full-duty ruler. The fifth is a held reference comparison. All native massive predictions use only that independent speed, the isolated local rotations and their own complete clock. The macro gap uses the independently observed local phase difference; the finite correction and scale drift follow from the exact guard and measured inputs. The readout keeps separate the exact lattice prediction, the material-speed approximation and the common-speed limit. [Finite method](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/METHOD_NOTE.md) · [Source and aperture controls](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/DESIGN.md)
++
++## Rejecting outcomes
++
++- Require each native scale to resolve at least five distinct extended lines with their complete $k=Lq$ intervals in $[0.15,0.50]$. Require at least two further resolved lines in $[0.75,0.95]$ and preserve all additional records. An unresolved predeclared interval falls short of the stated comparison.
++- Require every enrolled native line to intersect the independently calibrated exact lattice prediction and, in the low window, its bounded finite comparison to $(c_0 k)^2+m^2$ with the specified drift and quartic terms. At least two low lines per scale must exclude the parabolic frequency tangent with the same isolated mass and material speed. Compare the unchanged exact common-speed square at each scale and report all failures and compatible cases separately.
++- Require nonzero moving contrast in both ordering-cost control arms, with lower simultaneous adjacent signed contrast above 0.01 and a matching shuttered zero. The native predictions must fail on the changed law for at least five enrolled low lines per scale. The changed angle and clock must explain the changed source’s own line intervals. The macro gaps of the control must exclude the native independently calibrated gap interval at both scales. Keep all held comparisons and any missed controls.
++- A changed preparation, loss of the native guard, failure of the independent ruler or clock, unresolved temporal or spatial modes, or hidden use of held outcomes invalidates the claim with its failure retained. A coefficient selected from held frequencies is not an independent prediction.
++
++Exact candidate, reducer implementation, planted controls, local input and held seeds, code hashes and tasks require published freeze before any confirmatory execution. Local predecessor results and the scope of the present review remain part of the record. Filing checklist · Review
++
++The executable reader includes the source interval certificate, raw-count decoder, planted controls and a geometry-only power calculation. The independent banks expose failures of the uncorrected limit and changed-contact forecast at the development sizes. [Instrument and exposures](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/confirmation/README.md) · [Development receipts](https://github.com/FloatingPragma/observer-patch-holography/blob/11284e0c67e12d48436aa81ca00cf1a6f1f0cb54/openwave/interval_echo/row_30/confirmation/development.json)

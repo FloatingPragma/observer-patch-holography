@@ -1,0 +1,47 @@
+{
+  "title": "Rest mass from a reflected probe",
+  "question": "Can two observers weigh a sphere excitation from the energy and wavelength of light scattered back from it?",
+  "targets": [
+    "e",
+    "mu",
+    "tau",
+    "photon",
+    "Z"
+  ],
+  "readout": "At four archived level-13 ports each station scanned a counterpropagating optical mode at two incident energies and in both directions. Split-path vacuum clocks measured the incoming and reflected probe energies. Translation fringes gave the signed momenta. The scan retains all transmitted, reflected and source-refused starts.",
+  "result": "Ports 1, 2, 4 and 10 gave optical recoil masses of 0.76983, 0.45645, 0.32004 and 0.47530 in chart units. Each is consistent with its independently measured resting line. A calibrated retarder shifted port 4's resting frequency from 0.32004 to 0.50754, while its optical recoil mass stayed near 0.32004.",
+  "scope": "The source and two sweeps come from measured sphere bookings. Weak rebooking, a translating axial guide, the light–matter contact, optical vacuum reference and long periodic clock replay are laboratory interventions. The PDG Z mass sets the conditional physical unit on a separately tested field chart. The gapless control uses a zero-frequency optical comparison mode.",
+  "remaining": "Measuring physical charge, spatial spin, a species-selecting interaction and this recoil on the same freely travelling candidate would connect the mass to a particle name. The conditional Z assignment and the physical probing interaction need their own production and coupling records.",
+  "rows": [
+    {
+      "label": "Four returned modes",
+      "measurement": "Finite optical recoil masses 0.76983, 0.45645, 0.32004 and 0.47530, measured in chart units on ports 1, 2, 4 and 10.",
+      "interpretation": "Eight measurements per mode, covering both stations and both probe energies and directions, intersect the independent resting-line interval."
+    },
+    {
+      "label": "Charged lepton families",
+      "measurement": "The largest permitted ratio among these four masses is 2.4091. PDG muon/electron and tau/muon ratios are 206.768 and 16.818.",
+      "interpretation": "Every assignment of two different charged-lepton generations to these four modes fails this held ratio check under one common mass unit."
+    },
+    {
+      "label": "Independent Z standard",
+      "measurement": "149.644, 88.728, 62.211 and 92.390 GeV/c² for the four ports, in address order.",
+      "interpretation": "This conversion assumes the separately supplied neutral field branch gives the physical Z reference. These values characterize the measured modes; species also require charge, spin and current records."
+    },
+    {
+      "label": "Gapless and parked controls",
+      "measurement": "The zero-turn material admits mass zero with simultaneous upper bound 0.000231 in chart units. Parked massive material returns the incident optical frequency.",
+      "interpretation": "The zero-winding optical output is a comparison mode. A finite photon momentum and an identified electromagnetic current would establish a photon assignment."
+    },
+    {
+      "label": "Standing energy and repair effort",
+      "measurement": "Ports 4 and 10 both book two services and weigh 0.32004 and 0.47530. A circular retarder adds 0.1875 to the host-referenced line at port 4.",
+      "interpretation": "The optical mass tracks momentum recoil while the reference line also responds to a uniform energy offset. The counted service total alone cannot assign the mass."
+    },
+    {
+      "label": "Rest mass at matched repair count",
+      "measurement": "Ports 4 and 10 each booked two services per word. Optical recoil gave 0.32004 and 0.47530 chart units, a 48.5% difference.",
+      "interpretation": "Counting service events alone is insufficient to determine the mass on this guide. The directions and composition of the two booked rotations differ."
+    }
+  ]
+}

@@ -9,7 +9,7 @@ model predictions. The tests use separately recorded outcomes.
 ## What enters
 
 Apply the [24-write window](PLAN.md) including every shorter run. Use
-the [received](../unison_dwell/read.py) triangles, ordered partners,
+the [received](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_dwell/read.py) triangles, ordered partners,
 opening loads, local transaction words and contrast
 \(z=\sqrt{s}(\mathrm{lo}-\mathrm{hi})/2\), \(s=h=1/3\). The contrast
 cancels the incoming electric component. In the ideal noise model it

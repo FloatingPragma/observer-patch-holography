@@ -10,6 +10,8 @@ carries. From the records of these exchanges, observers can build a
 candidate picture of a curved three-dimensional interior and follow
 motion in it on their own clocks. The final law remains open.
 
+**What Duet assumes.** The [measurement code](candidate.py#L275) uses Born probabilities and specifies how each answer updates the hand. The [instrument checks](quantum/INSTRUMENT.md) test the consequences of those choices. Deriving the choices from repair remains part of the [search for a complete law](../README.md#criteria-for-one-law).
+
 ## What the observers do
 
 On the smallest complete sphere, 20 observers each have three neighbours.

@@ -1,0 +1,379 @@
+{
+  "archive": {
+    "owner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "sector_word": 1024,
+    "clock_port": 0,
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "records_sha256": "6410ef579b976b896acb78f245e57b56a9f3ab054d9ba98ba051248376a58b1a",
+    "clock_sha256": "bce8be45af570adfc6b4f25c6940e9b22f0a4537bbba1387c51e33a9cf0bec5e",
+    "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04"
+  },
+  "ruler": {
+    "clock_unit": "auxiliary half-rate ticks",
+    "completions_or_negative_mark_challenges_per_edge": 1048576,
+    "seeds": [
+      202611302801,
+      202611302802
+    ],
+    "simultaneous_confidence": 0.99,
+    "ordinary_control_expected_half_return": 1.25,
+    "ordinary_control_union_interval": [
+      1.2415227851405282,
+      1.2587773364761377
+    ],
+    "ordinary_control_total_face_area_interval": [
+      13.34873220191434,
+      13.722349043415248
+    ]
+  },
+  "transport_matching": {
+    "receipt_sha256": "09285cb66d83fc760ece8ab0546188783569345c1b20eecd76c3dcd58865c6ae",
+    "matched_pre_gateway_cuts": {
+      "T": {
+        "launch_sweep": 130,
+        "peer_commit_sweep": 133,
+        "return_sweep": 135,
+        "matched_echo_and_withheld_arms": 2
+      },
+      "2T": {
+        "launch_sweep": 130,
+        "peer_commit_sweep": 135,
+        "return_sweep": 140,
+        "matched_echo_and_withheld_arms": 2
+      }
+    }
+  },
+  "calibrated_proper_waist_areas": {
+    "T": null,
+    "2T": null
+  },
+  "transverse_topology": {
+    "owner_address_offsets_from_center": [
+      1,
+      -1,
+      -4,
+      -3,
+      -5
+    ],
+    "booked_gateway_endpoint_ports": [
+      [
+        8,
+        10
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "one_way_gateway_hops": 4,
+    "round_trip_dependency_lower_bound_in_sweeps": 8
+  },
+  "pre_gateway_center_faces": {
+    "sweeps": 1000,
+    "sweeps_with_all_direct_edges_returning": 999,
+    "sweeps_with_a_certified_triangle_violation": 1000,
+    "sweeps_with_a_certified_finite_triangle_violation": 1000,
+    "minimum_best_finite_violation_relative_tolerance": 0.12089724282983569,
+    "minimum_best_violation_relative_tolerance": 0.12089724282983569,
+    "smallest_relative_violation_witness": {
+      "sweep": 461,
+      "face": [
+        4,
+        5,
+        11
+      ],
+      "long_side_lower": 3.0051962706985744,
+      "other_two_sides_sum_upper": 2.3569299900666074
+    },
+    "sweeps_with_a_provably_collapsed_face_after_local_path_replacement": 1000,
+    "minimum_provably_collapsed_faces_with_local_paths": 1,
+    "sweeps_with_a_provably_collapsed_face_even_with_extra_paths": 831,
+    "fixed_collapsed_faces_on_every_sweep": [],
+    "checkpoints": {
+      "1": {
+        "native_center_clock_reference_visits": 1.078509926,
+        "fully_ranged_faces": 14,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 10,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          1,
+          7,
+          8
+        ],
+        "long_side_lower": 30851.49263899922,
+        "other_two_sides_sum_upper": 3.8051835561147023
+      },
+      "100": {
+        "native_center_clock_reference_visits": 357.245165373,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 13,
+        "certified_collapsed_faces_after_path_replacement": 9,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          0,
+          7,
+          10
+        ],
+        "long_side_lower": 16.336527924618164,
+        "other_two_sides_sum_upper": 2.0115481182373203
+      },
+      "130": {
+        "native_center_clock_reference_visits": 472.291811837,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 8,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          3,
+          6,
+          8
+        ],
+        "long_side_lower": 40.31955290709504,
+        "other_two_sides_sum_upper": 2.0589571998327614
+      },
+      "132": {
+        "native_center_clock_reference_visits": 479.290803058,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          3,
+          8,
+          9
+        ],
+        "long_side_lower": 41.479203016341685,
+        "other_two_sides_sum_upper": 2.797031754537916
+      },
+      "133": {
+        "native_center_clock_reference_visits": 483.156828461,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 12,
+        "certified_collapsed_faces_after_path_replacement": 7,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          0,
+          1,
+          5
+        ],
+        "long_side_lower": 22.677589507827236,
+        "other_two_sides_sum_upper": 2.7608587630591543
+      },
+      "135": {
+        "native_center_clock_reference_visits": 491.539148007,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 6,
+        "certified_collapsed_faces_even_with_extra_paths": 1,
+        "largest_gap_witness_face": [
+          4,
+          5,
+          11
+        ],
+        "long_side_lower": 14.249639920248802,
+        "other_two_sides_sum_upper": 2.058043456500301
+      },
+      "140": {
+        "native_center_clock_reference_visits": 510.786484178,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 11,
+        "certified_collapsed_faces_after_path_replacement": 7,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          0,
+          7,
+          10
+        ],
+        "long_side_lower": 67.18509950483498,
+        "other_two_sides_sum_upper": 2.011479662002323
+      },
+      "500": {
+        "native_center_clock_reference_visits": 1811.782392055,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 8,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 0,
+        "largest_gap_witness_face": [
+          3,
+          4,
+          9
+        ],
+        "long_side_lower": 5.30420195403796,
+        "other_two_sides_sum_upper": 2.397425817419288
+      },
+      "1000": {
+        "native_center_clock_reference_visits": 3599.93901066,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 8,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 0,
+        "largest_gap_witness_face": [
+          3,
+          8,
+          9
+        ],
+        "long_side_lower": 125.82672413228919,
+        "other_two_sides_sum_upper": 2.833790878787366
+      }
+    }
+  },
+  "post_gateway_center_faces": {
+    "sweeps": 1000,
+    "sweeps_with_all_direct_edges_returning": 999,
+    "sweeps_with_a_certified_triangle_violation": 1000,
+    "sweeps_with_a_certified_finite_triangle_violation": 1000,
+    "minimum_best_finite_violation_relative_tolerance": 0.1204508841915584,
+    "minimum_best_violation_relative_tolerance": 0.1204508841915584,
+    "smallest_relative_violation_witness": {
+      "sweep": 461,
+      "face": [
+        4,
+        5,
+        11
+      ],
+      "long_side_lower": 3.005644726048498,
+      "other_two_sides_sum_upper": 2.359418157929978
+    },
+    "sweeps_with_a_provably_collapsed_face_after_local_path_replacement": 1000,
+    "minimum_provably_collapsed_faces_with_local_paths": 1,
+    "sweeps_with_a_provably_collapsed_face_even_with_extra_paths": 831,
+    "fixed_collapsed_faces_on_every_sweep": [],
+    "checkpoints": {
+      "1": {
+        "native_center_clock_reference_visits": 1.078509926,
+        "fully_ranged_faces": 14,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 10,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          1,
+          7,
+          8
+        ],
+        "long_side_lower": 30851.49263899922,
+        "other_two_sides_sum_upper": 3.804617317647578
+      },
+      "100": {
+        "native_center_clock_reference_visits": 357.245165373,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 13,
+        "certified_collapsed_faces_after_path_replacement": 9,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          0,
+          7,
+          10
+        ],
+        "long_side_lower": 16.336676623392446,
+        "other_two_sides_sum_upper": 2.011765454167521
+      },
+      "130": {
+        "native_center_clock_reference_visits": 472.291811837,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 8,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          3,
+          6,
+          8
+        ],
+        "long_side_lower": 40.31475463344911,
+        "other_two_sides_sum_upper": 2.0571270811567555
+      },
+      "132": {
+        "native_center_clock_reference_visits": 479.290803058,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          3,
+          8,
+          9
+        ],
+        "long_side_lower": 41.45254124215083,
+        "other_two_sides_sum_upper": 2.7958996545071617
+      },
+      "133": {
+        "native_center_clock_reference_visits": 483.156828461,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 12,
+        "certified_collapsed_faces_after_path_replacement": 7,
+        "certified_collapsed_faces_even_with_extra_paths": 3,
+        "largest_gap_witness_face": [
+          0,
+          1,
+          5
+        ],
+        "long_side_lower": 22.672957988762032,
+        "other_two_sides_sum_upper": 2.760308269043521
+      },
+      "135": {
+        "native_center_clock_reference_visits": 491.539148007,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 10,
+        "certified_collapsed_faces_after_path_replacement": 6,
+        "certified_collapsed_faces_even_with_extra_paths": 1,
+        "largest_gap_witness_face": [
+          4,
+          5,
+          11
+        ],
+        "long_side_lower": 14.227640588829674,
+        "other_two_sides_sum_upper": 2.055711658757343
+      },
+      "140": {
+        "native_center_clock_reference_visits": 510.786484178,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 11,
+        "certified_collapsed_faces_after_path_replacement": 7,
+        "certified_collapsed_faces_even_with_extra_paths": 2,
+        "largest_gap_witness_face": [
+          0,
+          7,
+          10
+        ],
+        "long_side_lower": 67.17724458696867,
+        "other_two_sides_sum_upper": 2.011490193459385
+      },
+      "500": {
+        "native_center_clock_reference_visits": 1811.782392055,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 8,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 0,
+        "largest_gap_witness_face": [
+          3,
+          4,
+          9
+        ],
+        "long_side_lower": 5.302394311958858,
+        "other_two_sides_sum_upper": 2.398436369453985
+      },
+      "1000": {
+        "native_center_clock_reference_visits": 3599.93901066,
+        "fully_ranged_faces": 20,
+        "certified_finite_direct_triangle_violations": 8,
+        "certified_collapsed_faces_after_path_replacement": 5,
+        "certified_collapsed_faces_even_with_extra_paths": 0,
+        "largest_gap_witness_face": [
+          3,
+          8,
+          9
+        ],
+        "long_side_lower": 126.06149089291992,
+        "other_two_sides_sum_upper": 2.832473570798782
+      }
+    }
+  }
+}

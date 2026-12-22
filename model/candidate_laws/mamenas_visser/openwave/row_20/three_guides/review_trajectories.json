@@ -1,0 +1,267 @@
+{
+  "schema": "oph.mv.row20.three-guides.review-trajectories.v1",
+  "primary_sha256": "bc01b133881344bcd91e3ab0a32fe9151b46ee0f2a563803cb49079d636e2e28",
+  "sampler_sha256": "64b8b15172949fd074e803b6fff7fd0457930aae558a023a26c9dc5605bbc5d3",
+  "family_confidence": 0.99,
+  "rate_count": 18,
+  "boards": {
+    "20": {
+      "source_seed": 202930,
+      "source_launches": 8192,
+      "source_boundary_exits": 8192,
+      "half": 29,
+      "targets": [
+        {
+          "coordinate": [
+            6,
+            0,
+            0
+          ],
+          "source_ever_hit": 322,
+          "source_never_hit": 7870,
+          "source_hit_interval": [
+            0.0322990848384973,
+            0.04725560540661787
+          ],
+          "receiver_seed": 202931,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2689,
+          "returned": 5503,
+          "first_holds": 4139,
+          "escape_interval": [
+            0.3104554088040558,
+            0.3463874328113511
+          ],
+          "finite_hit": 0.04381991177357982,
+          "finite_escape": 0.33300319816849944,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            6,
+            6,
+            0
+          ],
+          "source_ever_hit": 227,
+          "source_never_hit": 7965,
+          "source_hit_interval": [
+            0.021864133372287497,
+            0.034522783340366396
+          ],
+          "receiver_seed": 202932,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2754,
+          "returned": 5438,
+          "first_holds": 4099,
+          "escape_interval": [
+            0.31827418592860496,
+            0.35442167778262285
+          ],
+          "finite_hit": 0.027873710355508736,
+          "finite_escape": 0.3331094235398874,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            6,
+            6,
+            6
+          ],
+          "source_ever_hit": 176,
+          "source_never_hit": 8016,
+          "source_hit_interval": [
+            0.016374239957921137,
+            0.027575851383927725
+          ],
+          "receiver_seed": 202933,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2752,
+          "returned": 5440,
+          "first_holds": 4085,
+          "escape_interval": [
+            0.3180335227944419,
+            0.354174555598917
+          ],
+          "finite_hit": 0.020994269845911205,
+          "finite_escape": 0.33320947751378716,
+          "hit_covered": true,
+          "escape_covered": true
+        }
+      ]
+    },
+    "80": {
+      "source_seed": 202934,
+      "source_launches": 8192,
+      "source_boundary_exits": 8192,
+      "half": 59,
+      "targets": [
+        {
+          "coordinate": [
+            16,
+            0,
+            0
+          ],
+          "source_ever_hit": 123,
+          "source_never_hit": 8069,
+          "source_hit_interval": [
+            0.010801420613062098,
+            0.02022510256288844
+          ],
+          "receiver_seed": 202935,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2720,
+          "returned": 5472,
+          "first_holds": 4150,
+          "escape_interval": [
+            0.314183647769176,
+            0.3502198657311393
+          ],
+          "finite_hit": 0.015107097101086776,
+          "finite_escape": 0.3313758876660229,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            16,
+            16,
+            0
+          ],
+          "source_ever_hit": 63,
+          "source_never_hit": 8129,
+          "source_hit_interval": [
+            0.004787822315542061,
+            0.011611482413850334
+          ],
+          "receiver_seed": 202936,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2754,
+          "returned": 5438,
+          "first_holds": 4085,
+          "escape_interval": [
+            0.31827418592860496,
+            0.35442167778262285
+          ],
+          "finite_hit": 0.009302410460427258,
+          "finite_escape": 0.331465662295675,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            16,
+            16,
+            16
+          ],
+          "source_ever_hit": 54,
+          "source_never_hit": 8138,
+          "source_hit_interval": [
+            0.003934846454215682,
+            0.0102711293655736
+          ],
+          "receiver_seed": 202937,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2659,
+          "returned": 5533,
+          "first_holds": 4144,
+          "escape_interval": [
+            0.30684869036307444,
+            0.3426773723541486
+          ],
+          "finite_hit": 0.006751535727132631,
+          "finite_escape": 0.33154675618863116,
+          "hit_covered": true,
+          "escape_covered": true
+        }
+      ]
+    },
+    "320": {
+      "source_seed": 202938,
+      "source_launches": 8192,
+      "source_boundary_exits": 8192,
+      "half": 119,
+      "targets": [
+        {
+          "coordinate": [
+            32,
+            0,
+            0
+          ],
+          "source_ever_hit": 54,
+          "source_never_hit": 8138,
+          "source_hit_interval": [
+            0.003934846454215682,
+            0.0102711293655736
+          ],
+          "receiver_seed": 202939,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2732,
+          "returned": 5460,
+          "first_holds": 4068,
+          "escape_interval": [
+            0.3156271884203208,
+            0.35170303687197096
+          ],
+          "finite_hit": 0.007547062535313063,
+          "finite_escape": 0.33054368674547774,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            32,
+            32,
+            0
+          ],
+          "source_ever_hit": 42,
+          "source_never_hit": 8150,
+          "source_hit_interval": [
+            0.002832284283258819,
+            0.008449963479897273
+          ],
+          "receiver_seed": 202940,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2649,
+          "returned": 5543,
+          "first_holds": 4124,
+          "escape_interval": [
+            0.30564672701865153,
+            0.34144040947678
+          ],
+          "finite_hit": 0.004659177599362977,
+          "finite_escape": 0.3305872004026304,
+          "hit_covered": true,
+          "escape_covered": true
+        },
+        {
+          "coordinate": [
+            32,
+            32,
+            32
+          ],
+          "source_ever_hit": 22,
+          "source_never_hit": 8170,
+          "source_hit_interval": [
+            0.001137847923551569,
+            0.005275348490642158
+          ],
+          "receiver_seed": 202941,
+          "receiver_starts": 8192,
+          "escaped_before_next_visit": 2726,
+          "returned": 5466,
+          "first_holds": 4058,
+          "escape_interval": [
+            0.31490539366429465,
+            0.3509614757255053
+          ],
+          "finite_hit": 0.003386685750093556,
+          "finite_escape": 0.3306265594253881,
+          "hit_covered": true,
+          "escape_covered": true
+        }
+      ]
+    }
+  }
+}

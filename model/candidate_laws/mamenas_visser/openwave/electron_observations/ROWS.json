@@ -1,0 +1,154 @@
+{
+  "studies": {
+    "row_01/conserved_transport": {
+      "commands": [
+        [
+          "row_01.conserved_transport.measure"
+        ]
+      ]
+    },
+    "row_02/rest_reference": {
+      "commands": [
+        [
+          "row_02.rest_reference"
+        ],
+        [
+          "row_02.rest_reference.orbit"
+        ]
+      ]
+    },
+    "row_04/sphere_coincidence": {
+      "commands": [
+        [
+          "row_04.sphere_coincidence.measure"
+        ],
+        [
+          "row_04.sphere_coincidence.measure",
+          "--long"
+        ],
+        [
+          "row_04.sphere_coincidence.contact"
+        ]
+      ],
+      "replays": [
+        "headline.py",
+        "contact_headline.py"
+      ]
+    },
+    "row_06/dark_shell": {
+      "commands": [
+        [
+          "row_06.dark_shell.measure"
+        ]
+      ]
+    },
+    "row_06/charged_singleton": {
+      "commands": [
+        [
+          "row_06.charged_singleton.measure"
+        ]
+      ]
+    }
+  },
+  "rows": {
+    "OW-01": {
+      "grade": "partial",
+      "study": "row_01/conserved_transport",
+      "cell": "A negative native comparison and matching neutral orbital readings select exactly one material unit from a population admitting zero, one and two. On this source the calibrated rotor winds once and stationary daughter meters exclude two half units. Cutting, doubling or reversing the rotor pulse gives winding 0, +2 or −1. The effective electron’s primitive electric coupling is open.",
+      "measured": "A same-pair negative SWAP and agreement of two neutral orbital readers eliminate the zero- and two-mark sectors on the full two-register input space. The surviving material carries exactly one conserved sector unit. The registered regional contacts and compact phase instrument then return one winding and no static half-unit daughters. Roughly nine percent of the original gateway-mixture starts pass the herald. The all-orbital theorem also applies to the independently read marked ports of the sphere study. This transfer is a consequence of the unit-sector reading on that same material. A subsequent mixed-seam experiment records the one mark, a changed orbital projection and the comparison sign on the same starts for all 22 charged sphere preparations.",
+      "control": "A sacrificial comparison on other copies, relabeled orbital readers, known zero and double loads, and a genuine crossing during exposure all test the interpretation. Half impulses occur on about half the crossing trials. On identical selected material the compact meter can give 0, +1, +2 or −1 as its supplied pulse changes.",
+      "remaining": "The finite claim of unit charge and exclusion of static splitting is demonstrated on this calibrated material domain. The full electron criterion needs the effective electric current to implement the measured material charge and its primitive compact coupling, or a theorem forcing that identification with this preparation. The apparatus supplies the rotor interaction.",
+      "choice": "The agreed orbital label can be taken in any common basis. The negative contact and calibrated meter have distinct functions. A native current unit is selected before the rotor is coupled. The native seam equations admit the other calibrated pulses on the identical input.",
+      "equation": "P_{\\rm agree}(P_0\\otimes P_0+P_1\\otimes P_1)P_-=0,\\quad P_{\\rm agree}=\\sum_j T_j\\otimes T_j,\\quad Z(\\theta)=\\langle e^{i\\theta Q/e}\\rangle.",
+      "support": [
+        "row_04/sphere_coincidence",
+        "row_06/charged_singleton"
+      ],
+      "draft_mark": "⚠️"
+    },
+    "OW-02": {
+      "grade": "partial",
+      "study": "row_02/rest_reference",
+      "cell": "A complementary read of the sector pointers resolves an imposed differential phase on four sphere returns. A uniform 3/8 shift leaves every fixed-number two-rail record unchanged. Combining two calibrated interferometers recovers the parked reference rate. The exposed material and its pointer can still be rephased together. Independent rest energy and a second prediction on one physical scale remain open.",
+      "measured": "Both laboratories read an imposed difference between material chambers on the four unfiltered returns. A uniform addition to the energy of every occupied material is invisible in a chamber pair carrying one total excitation. A supplied converter and calibrated pointer can detect a common shift. On port 1 both canonical optical rates cover zero and exclude the independently measured positive transition frequency.",
+      "control": "A sharp retained sector pointer destroys the phase fringe. Reading in a complementary basis recovers interference on the same unread native channel. A cyclic orbit measurement separates the signed orbital overlap from the candidate rest phase. Retuning the converter pointer can cancel an actual imposed material bias.",
+      "remaining": "The calibrated two-material measurement identifies differential insertion phase. A true rest weighing needs a law-selected localized source and native creation, conversion or recoil with an independent energy standard and measured controller work, followed by a second quantitative result using the same scale. The positive transition frequency alone leaves the uniform energy offset free.",
+      "choice": "The native semigroup fixes its sharp records. Coherent implementations of the same unread sector channel can carry different phases. Optical conversion and its pointer calibration are additional instruments.",
+      "equation": "Z_{\\rm pair}=A\\overline B\\,e^{-i(d_L-d_R)t},\\qquad Z_{\\rm opt}=A\\overline B\\,e^{-i(d_L-\\nu)t}",
+      "draft_mark": "🚧"
+    },
+    "OW-03": {
+      "grade": "partial",
+      "study": "row_02/rest_reference",
+      "support": [
+        "row_04/sphere_coincidence",
+        "row_06/charged_singleton"
+      ],
+      "cell": "The charge and timing probes on the same returned material resolve all 18 natural singleton marks and four timed sphere preparations. The full curves distinguish the four among 600 tested ports. Unmarked companions can also tick. A complementary orbital measurement removes an apparent half-turn. An autonomous frequency matched to an independently measured rest energy remains open.",
+      "measured": "In the sphere experiment the native comparison sign and both terminal optical reads are observed on the same starts. The two stations retrieve the other's four preparations using the full timing curve and sector. All 18 marked sites in singleton cells and 142 of their 198 unmarked companions show timing change under the posted words. On fresh copies, the separate pointer and cyclic-orbit experiments resolve the orbital sign at port 1.",
+      "control": "Clocks held idle and optical pumps applied before comparison give zero matched negatives. A shifted reference produces one-mark pairs and a half-negative response. Longer exposure excludes port 8 from the apparent short-record port-1 frequency match. A uniform rest-energy shift cancels between two material arms. Replacing the internal orbital stock by tracial material preserves the mark and its address but makes the comparison probability one third at every delay.",
+      "remaining": "The association of a clock read and an optical mark is established on actual sphere material. The complete Compton relation also needs an autonomous frequency on the free excitation, an independent rest-energy observable and a phase convention fixed on the relevant continuous or between-booking domain.",
+      "choice": "The archived 84-booking word and its weak contrast supply the periodic timing operation. Tag, frequency, full return curve and rest offset are separate measured or supplied quantities.",
+      "equation": "2p_-(k)=1-[z+(1-z)\\cos(k\\alpha)]^2,\\qquad \\omega_{\\rm rest}=mc^2/\\hbar.",
+      "draft_mark": "🚧"
+    },
+    "OW-04": {
+      "grade": "demonstrated",
+      "study": "row_04/sphere_coincidence",
+      "support": [
+        "row_06/dark_shell",
+        "row_06/charged_singleton"
+      ],
+      "cell": "Each of 18 naturally enrolled sphere marks survives the registered contact and meets the finite number-preservation theorem. An icosahedrally symmetric alternative produces a second mark on 13.77–39.84% of active contacts depending on the source. A separate tag-1 shell retains sequential angular agreement through 30 free seams. Historical independence of the rule deciding mixed-pair behavior is open.",
+      "measured": "Each sphere window contributes all nine singleton first-sector words among its first 4,096 cells on the equal-superposition launch. Original-source and parked-reference counts identify the material number after a live contact. Exact zero native leakage plus the finite number theorem imply persistence under the registered internal service. Separately, two observers read the same angular sign before and after free service on a dark, positively heralded material shell.",
+      "control": "On all eighteen individual sphere preparations a reversible cell-invariant conversion gives a positive probability for a second mark. The same three meters assign one mark to quarter-exchange and zero to an active mixed reset. On the separate tag-1 shell writing the occupied site into memory largely removes the sequential angular correlation. Moving the polarization to a genuinely marked donor suppresses the all-positive angular preparation after 360 contacts. A negative SWAP sign terminates that angular protocol while the single material unit persists.",
+      "remaining": "Finite persistence is demonstrated on the specified free releases, with the new sphere subjects and separate shell preparation explicitly identified. The historical issue concerns the mixed-pair rule. The owner has no original dated notebook, and a changed service respecting cell symmetry changes the actual sphere readings.",
+      "choice": "The spherical addresses were selected by their launch words. The contact alternative acts on the same sources. The shell additionally uses a family-tag-1 donor and a positive-sign preparation. The two results refer to distinct releases. All twelve stocks in that separate shell occupy sector zero under the OW-01 material charge definition.",
+      "equation": "[F_{AR},N_A+N_B+N_R]=0,\\qquad N_R^{\\rm launch}=1,\\qquad N_{\\rm material}=N_{\\rm total}-1.",
+      "draft_mark": "⚠️"
+    },
+    "OW-05": {
+      "grade": "open",
+      "study": "row_06/dark_shell",
+      "cell": "On the symmetric tag-1 shell and planted dipole the radial coefficient is +1/12. The meridional surveys resolve +1/12 and −1/24 respectively within the finite release bounds. All 20 native triangular circulation means have zero imaginary part. These observations exclude the dipole assignment for this shell. An intrinsic electron magnetic moment and its Larmor response remain open.",
+      "measured": "The family-tag-1 deposit prepares a stationary symmetric shell by consecutive positive native comparisons. Independent radial and meridional surveys and one-contact transducers resolve its polarization field. The radial profile agrees with a calibrated dipole on this shell. The meridional profile has the sign of a uniform vector for the native material. The donor and axial host all occupy the first triplet, so the OW-01 host-subtracted material charge of this source is exactly zero.",
+      "control": "The planted dipole matches the measured radial response, but its meridional response reverses. A phase-sensitive circulation control shows the triangular instrument would detect imaginary circulation. Source preparation refusals and failed transducer readings remain in the denominators.",
+      "remaining": "This whole-source survey distinguishes a stationary polarization and its transmitted signal from a stationary dipole sourced by internal circulation. Establish the latter along with the independently calibrated magnetic coupling and Larmor response for a full OW-05 result.",
+      "choice": "The measured source is a positively heralded family-tag-1 shell. A prescribed external dipole and meridional calibration are controls. The native signs and amplitudes of the tangential readings decide the field assignment.",
+      "equation": "C_{\\rm rad}^{\\rm shell}=C_{\\rm rad}^{\\rm dip}=1/12,\\qquad C_{\\rm mer}^{\\rm shell}=1/12,\\quad C_{\\rm mer}^{\\rm dip}=-1/24\\quad\\text{(symmetric target, material meter units)}.",
+      "support": [
+        "row_01/conserved_transport"
+      ],
+      "draft_mark": "🚧"
+    },
+    "OW-06": {
+      "grade": "open",
+      "study": "row_06/dark_shell",
+      "cell": "Both observers recover an integer fivefold angular bin on the tag-1 shell after 30 seams in all 5,590,969 admitted simulated starts. Its calibrated material charge is zero. Actual unit-charged returns retain an orbital orientation after transport, with zero signed spin-one polarization. A freely measured electron field carrying ℏ/2 remains open.",
+      "measured": "The dark symmetric target is stationary for every native comparison. A finite herald approximates it with certified leakage. Alice reads its physical fivefold rotation bin, thirty free services occur, and Bob reads the same source. The two hands give opposite residues in the integer fivefold spectrum on this finite material. Every circular and axial stock is in sector zero, and native closed service preserves that eigenspace of total material charge. A first and second native comparison on a different, genuinely marked source return one material charge and an orbital-axis signal together. Fresh copies resolve zero signed polarization along the tracked axis. Neither record fixes field-carried half-spin.",
+      "control": "Recording the occupied site preserves its single-site polarization profiles while lowering the probability of both correct replies and a free all-positive sweep to 0.095583. The full fivefold on the coherent shell has a joint conditional success probability 0.999999999913. Physical rotation on this material acts on the summed field. On a sector-one donor embedded among eleven clear axial hosts, postselection of 360 positive signs has probability below 1.8×10⁻¹⁶ for each launch port. The original positional coherence relied on common sector occupancy.",
+      "remaining": "These records establish a persistent signed collective angular observable. To close OW-06 the freely measured electron field needs a physical half-unit with a calibrated angular-momentum normalization. Fivefold bin ±1 is an integer residue modulo five. It cannot determine an absolute total spin by itself.",
+      "choice": "The material hand, positive comparisons and fivefold apparatus have separate calibrations. The addressed constituent half-spin of the preceding archive is a different experiment from the spatial rotation of this full shell.",
+      "equation": "{\\Pr}(\\text{both expected bins and free sweep}\\mid\\text{admitted})=0.999999999913\\ldots.",
+      "support": [
+        "row_01/conserved_transport",
+        "row_06/charged_singleton"
+      ],
+      "draft_mark": "🚧"
+    },
+    "OW-07": {
+      "grade": "open",
+      "study": "row_06/dark_shell",
+      "cell": "The fifth power of the physical 72° turn on the stationary tag-1 shell gives +1. A supplied half-phase reference populates odd bins on the same angular instrument. The material can carry persistent angular records with a positive full turn. A full-turn or exchange minus on a freely identified whole excitation, or a dynamically selected half-turn, remains open.",
+      "measured": "The physical fivefold apparatus permutes the twelve addresses and rotates their material frames. The whole-shell ten-bin readings and the finite representation give a positive fifth power for that turn. The earlier two-axis commutator experiment used four weighed sphere returns on two meshes. Its source is documented separately in the preceding packet.",
+      "control": "A known half-phase reference populates odd bins in the same ten-bin reader. Writing the occupied address into memory reduces the separate sequential angular correlation. The earlier addressed-constituent and whole-body measurements each have their own spatial paths.",
+      "remaining": "The experiment yields a positive physical full turn on this shell. The official row requires a minus on an entire source under a spatial full turn or two-core exchange. Its partial route requires a dynamically selected half-turn against a polar control. No such choice follows from this measured return.",
+      "choice": "Whole-body rotation permutes sites and turns their material frames. A calibrated phase applied to an interferometer arm can supply a minus independently of the spatial action. The family tag identifies a preparation with zero total sector-one occupancy.",
+      "equation": "U_{\\rm spatial}(2\\pi)=+I,\\qquad {\\Re}\\langle U_{\\rm spatial}(2\\pi)\\rangle=+1.",
+      "support": [
+        "row_01/conserved_transport"
+      ],
+      "draft_mark": "🚧"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Bangkok",
+  "scope": "Local scientific review of the finite constructions and independent component replays",
+  "verdict": "HOLD",
+  "external_full_credit_decision": null,
+  "outgoing_revision": null,
+  "owner_release": false,
+  "open": [
+    "Independent justification or sufficient sensitivity for the deciding preparation and instrument choices on the designated construction",
+    "Owner nomination, public author terms, published official task and its reserved cohort",
+    "Scientific review of the actual outgoing version and owner release"
+  ],
+  "verified": [
+    "Direct three-dimer complete native word audit reproduces the compact vacuum-and-clock probabilities to 1.74e-12.",
+    "45-dimer late far-excited sign remains compatible with read-induced light. Both signs together exclude that explanation on both lengths.",
+    "Changing parent parity, leakage or native electric fringe defeats the portable scientific gate."
+  ],
+  "headline_and_negative_tests": {
+    "interpreter": "3.13.7",
+    "command": "python3 -I -B -W error headline.py",
+    "exit": 0,
+    "elapsed_seconds": 0.1442,
+    "mutations": [
+      {
+        "perturbation": "parity",
+        "exit": 1,
+        "observed_error": "ValueError: The attributed parity is absent from the prepared source"
+      },
+      {
+        "perturbation": "leakage",
+        "exit": 1,
+        "observed_error": "ValueError: Same-detector parent and omitted-parent controls disagree"
+      },
+      {
+        "perturbation": "probe",
+        "exit": 1,
+        "observed_error": "ValueError: A probe fringe misses the independently fixed signed calibration"
+      }
+    ]
+  },
+  "local_artifact_sha256": {
+    "PR_DRAFT.md": "ed3f05d418363573c80541af3c05833cf242ffea4b14a46d5c30657560980c3b",
+    "TASK_DRAFT.md": "767864abca7f9e35a21a4b702e3bf88901d8a62c1d2dce28e8c0b2fbb8d21a3c",
+    "PREREG.json": "a9c4fab2de3bba8144d7f3a73702eaf9c220285b73da518601d250d5a31a41b7",
+    "CELL.md": "61ceae3f10490a6084a57e8158186df0427a0e374bf6d51dfd4db559a1c2553e",
+    "METHOD_NOTE.md": "7b5ba6a49563d7fc9b1a7cea2f961b9341f3928386890df954640a36a9de28d4",
+    "PIN.md": "e90d7e5d84871d7f139987f3f3e9530c010e4a49c4b9980d9d54273174162802",
+    "CHECKLIST.md": "21609ae50d884a6cbdd2410aa5250cf23f1198f2cb460dcd1c1f6c9e8c78d4f7",
+    "REVIEW.md": "560419b61441c5e42ebdd5f4d8ffe4bf7c546f1021c2bf25e070da65ecc3b123",
+    "headline.py": "4165bd47ed1c73abfbea256d601301546a13220cc293db9cb05498d6470ec57b",
+    "observer_records.png": "f9f94128064a7a583a6a43938006c79a24eb0ad006f3aa97a4303adec777e7ed",
+    "VERIFICATION.txt": "f4da0336a8b8544fcfa11e3c8773fd26391dcff391e46186940dc072bf1cb7d8",
+    "CLAUSES.md": "ad24e8e9dfc1ae9defdf2f93ffd2392919380dfdb85b08e54246bfff998372a3",
+    "CONTROLS.md": "e61b0dd2670594f1217334524d2e546e6305557897c86bfd10b3e848547c12cc",
+    "ROADMAP_ENTRY.md": "57cd460168ee422b6a5ffd062151016a20c45088b9c9615abd3ac4e5a446e2b3",
+    "PROVENANCE.json": "c827d916838888314174000b9cef9fde00e24d3373b7b080269382a598e86be4"
+  },
+  "source_binding": {
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/PROTOCOL.md": "27e0ec3aa77f497b44f239cde3feda597deaa65ff2f29c99873de75e500503d0",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/FAR_PROTOCOL.md": "69c6cffaaa2a635761508f8d331b40711a13142d8034103b0c1115fa82b89dc2",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/calendar.py": "a6b9e830ff9af4a572a4afd2797f8c1faf94ee5bd2ead13c243bd9984eb39ac1",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/measure.py": "94c834f8d35b6158d63985be85730ae71b595f63b46cc20df1fe8241b4f1f378",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/parity.py": "5fb75355727de7a109d65801866f4bd87fc42d0432b421e2728f69e288c7629f",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/far.py": "d319ea3dc95ef9b4e98a237bcc5244d2f9eb1f6a62d258093bbb3b479ba33e4d",
+    "model/candidate_laws/interval_echo/openwave/row_20_electric/guard_echo/short/validate.py": "e7dfcac35dfa693371a6aac0178f64e0723071a4e9f81a50eb4e8f4659f02ced",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/PROTOCOL.md": "5bc46c18a23b75103ce92e77a22797d60300a47c8d265f18c2046d30a89123bc",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/measure.py": "62eefeede1683244ac6330f01cd7e41890e1b27c7eb14c135f77e08269bc32e9",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/charge_current/compact.py": "58f0faea09b8fc8d62c498321941c863e10df46114e5a7e4881310aae6e1ce05",
+    "model/candidate_laws/interval_echo/openwave/row_09_neutral/passive_signed_release/PROTOCOL.md": "b5963866c320f59a85d8cb57694e708b6329c513997a2db8c56044c82d8d36a2",
+    "Lean/SourceLaw/IntervalEchoHeadCharge.lean": "543c387cca9eb402c46bf6a8fc324cde1fdf92e7f5e7c67aa0058810ebb75102"
+  },
+  "verified_preparation": {
+    "read.py": "344873f03e18d5388c156cfed298c8ec89ddbf5222d95a392f301fee76cd4253",
+    "records.json": "4462a6ed41f0248cb1ffb4d71d777697b3ba43fb3dcb33a349139888a5d80783",
+    "ParentRead.lean": "3849ee952c05e453a746f9a5c112761530366e9eee18963f3cc7119d6e97823f"
+  },
+  "confirmation_development": {
+    "receipt_sha256": "6abcd2e3e04d611a13413fb18e76669bfc8a7cce3ea8d8e599e76121b307a0f8",
+    "scope": "23/45 dimers at 4n and 9n",
+    "prospective_observations": 0,
+    "held_obligation": "Actual owner-nominated public source and task, then retain all held results"
+  },
+  "local_outgoing_version": {
+    "source": "4242fb58853f14f8c5cfabb90b460041a92324c7",
+    "registration_patch_sha256": "b00b9f9efd196e856e54d18fcaae977eb10e3404c503ba9d6b8adc6c8204f9bb",
+    "reproduction_patch_sha256": "724174596e61d03620d30207744b0f6208b4d0efcff68fb510d7a24db9c485c4",
+    "platform_receipt_sha256": "4f981f3f6a0ddba0ba3104777a1411e4a94bb18b48a77cb785bc72b201ec5fd6",
+    "fresh_public_cohort_opened": false
+  }
+}

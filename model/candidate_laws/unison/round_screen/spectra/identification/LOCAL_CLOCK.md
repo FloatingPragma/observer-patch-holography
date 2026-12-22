@@ -105,7 +105,7 @@ from labelled pairs at that home. The comparison cannot identify why the
 readers differ. The final law remains open.
 
 The chart supplies addresses. [Packets](../../../observer.py) carry the face
-and its three consecutive side slots. The [chart](../../../../chime/memory.py)
+and its three consecutive side slots. The [chart](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/memory.py)
 numbers each edge from smaller to larger corner, even on a face that visits
 it backwards. We check that traversal and reorder slots without changing
 their signs. The two faces have no common corner. The last delivery has

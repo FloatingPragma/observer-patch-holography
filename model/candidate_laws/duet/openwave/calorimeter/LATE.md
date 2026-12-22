@@ -45,7 +45,7 @@ left bit they would reveal the complete message.
 
 Consider any upper-plane hand just before the choice. Let $u,v$
 be the two possible probabilities of the receiving tag 4 after the
-final turn. In the upper plane the [native generator](../../../chime/ports.py)
+final turn. In the upper plane the [native generator](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 is minus a rank-one projector. The two analyser rays differ by a
 relative phase $\pi/3$ on its image. If that image has weight $w$
 in $e_4$, their squared overlap is

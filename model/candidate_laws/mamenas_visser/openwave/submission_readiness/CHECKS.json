@@ -1,0 +1,189 @@
+{
+  "schema": "oph.mv.submission_readiness_review.v1",
+  "review_date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "scope": "Individual readiness and reasonable-effort assessment for separate OW-04, OW-08 and OW-31 PRs; no publication or G6 release approval.",
+  "rer_head": "8f4daaade3c74ec803af88e7c0caab858f79f800",
+  "working_tree": "Contains unrelated and uncommitted work; hashes bind selected checked inputs only.",
+  "verdicts": {
+    "OW-04": {
+      "filing": "HOLD",
+      "A6": "OPEN",
+      "reasonable_extra_effort": "Conditional on recoverable independent endpoint provenance; otherwise research"
+    },
+    "OW-08": {
+      "filing": "HOLD",
+      "scientific_primary": "Supported at literal declared finite scope",
+      "reasonable_extra_effort": "Yes: separate-row packaging, public source/demo, task timing and exact-version audit"
+    },
+    "OW-31": {
+      "filing": "HOLD",
+      "A6": "FAIL",
+      "expected_upstream_credit": "Partial",
+      "reasonable_extra_effort": "No small preparation-only route; independent realization or robustness/refinement proof required"
+    }
+  },
+  "checks": [
+    {
+      "command": "python3 -I -B headline.py (row_08_submission)",
+      "exit_code": 0,
+      "observed": "117 payload files, five component-review bindings; 2380/960/38/1996 banks; qualified source collections 4973097; probability 0.0030863844318031806; zero-generator control loses positive energy"
+    },
+    {
+      "command": "python3 -I -B verify_source.py (row_08_submission)",
+      "exit_code": 0,
+      "observed": "170 source files and preserved alias verified"
+    },
+    {
+      "command": "Git blob comparison of SOURCE_VERSION.json against 90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+      "exit_code": 0,
+      "observed": "170 files, zero mismatches; working candidate.py and SPEC.md equal nominated source"
+    },
+    {
+      "command": "python3 -I -B model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/headline.py",
+      "exit_code": 0,
+      "observed": "Both station binding intervals reproduce"
+    },
+    {
+      "command": ".venv/bin/python -B tools/replay_openwave_review.py mamenas_visser row_04_hostile_audit/scientific/matched_controls.py",
+      "exit_code": 0,
+      "observed": "180 oriented setting cases; donor residual 5.982097494069415e-17; counterlaw home 37/48, neighbor 35/48 below 5/6; full-swap survival differs from home retention"
+    },
+    {
+      "command": ".venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_04.independent_release --check",
+      "exit_code": 0,
+      "observed": "Entangled-channel calibration and blind release reproduced"
+    },
+    {
+      "command": ".venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_08.observer_time --check",
+      "exit_code": 0,
+      "observed": "results.json reproduced"
+    },
+    {
+      "command": ".venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_08.matched_clock_wire --check",
+      "exit_code": 0,
+      "observed": "results.json reproduced"
+    },
+    {
+      "command": ".venv/bin/python -B -m model.candidate_laws.mamenas_visser.openwave.row_31.coulomb_spectrum --check",
+      "exit_code": 0,
+      "observed": "Finite source controls, local material banks and three binding comparisons pass"
+    },
+    {
+      "command": ".venv/bin/python -B model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/review/audit_check.py .",
+      "exit_code": 0,
+      "observed": "36 radial settings; 1434 direct complex eigenphases; max difference 5.8e-13; only 479/1048576/3/2 passes every binding interval; independent cubic clock controls pass"
+    },
+    {
+      "command": "pytest --import-mode=importlib: row_08/{observer_time/test_time.py,matched_clock_wire/test_wire.py,particle_hole/test_particle_hole.py}",
+      "exit_code": 0,
+      "observed": "9 passed"
+    },
+    {
+      "command": "pytest --import-mode=importlib: row_04/independent_release and release/row_04/test_release_headline.py",
+      "exit_code": 0,
+      "observed": "7 passed"
+    },
+    {
+      "command": ".venv/bin/python -B tools/replay_openwave_review.py mamenas_visser row_08_submission/test_ow08_filing.py",
+      "exit_code": 0,
+      "observed": "6 scientific rejection tests passed"
+    },
+    {
+      "command": "lake env lean -j1: row_04/independent_release/ReleaseBound.lean",
+      "exit_code": 0,
+      "observed": "Compiled"
+    },
+    {
+      "command": "lake env lean -j1: row_08/observer_time/ObserverTime.lean",
+      "exit_code": 0,
+      "observed": "Compiled"
+    },
+    {
+      "command": "lake env lean -j1: row_08/matched_clock_wire/MatchedWire.lean",
+      "exit_code": 0,
+      "observed": "Compiled"
+    }
+  ],
+  "test_total": 22,
+  "lean_compilations": 3,
+  "layout_caveat": {
+    "attempt": "Direct pytest including relocated review_packets/row_08_submission/test_ow08_filing.py",
+    "exit_code": 4,
+    "finding": "Frozen conftest computes the source root from the original openwave/mamenas_visser location, so direct relocated collection fails. The documented temporary-layout replay succeeds with six tests. This is a historical-layout invocation limitation, not a scientific failure."
+  },
+  "source_sha256": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/openwave/assessments.json": "68be05f5c7dd4871dde3b2739ecfff808d08e39bd5f204cb5d8fa897f3583baf",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/records.json": "b2f9c2411cec13e63616a4682142cbc9fb0ca5c05fb6a9ded1a8445143c892fd",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/flight.py": "c37f3759c4338c853ad98c9825b10029815d64dbdb8a51a1633010b3f77536f0",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean": "1848f408451deae6a0205f8ee21cc7e62202c6721f0be7affa5f68d63d701d8c",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/source_history/sources.json": "a46601de18708a6d10b0ee0bafda9796e2bec9c79fbf138306c856679f80094b",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_04_hostile_audit/scientific/matched_controls.py": "d83c73bfabbf4a7c28d33e4d6d47b8adfa2751b3e2897469390f1303db424402",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_04_hostile_audit/REVIEW.md": "2022fbb416c431556beb238cea8beab751861fb0c7d943d1b41a14f608972986",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/__main__.py": "28c4c3e131ad56420180699c780b48f6686f33d980238b396fbc45d069823cff",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean": "1b4a0df0caf3cfa2b47d19baa8b183c934bf0e7f1271e2dde23938503d7175ec",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json": "73d98c64e822bf575dd457801d8bfc917ff3ee70b7386406e5b532a4a68ce4e2",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/__main__.py": "cf8cdab3479d2f765a2ddabc4cf1fa4c0a3d04399f31b83abcdf65e5adbbc160",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/MatchedWire.lean": "e15b088480984fd6e430462e6ee3f4bb8256c32026e12050a4cfd93f4a1b769c",
+    "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/results.json": "95b08a5e6aa6709e9e69650b4990f8bdc245ff94f14cd53a210fe0db46693dfe",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/headline.py": "0790b425659f3675ffe56a1b4893a4daa38bb0c76c6406d20177110e569580e7",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/reader_lib.py": "c84befcad9290f3eb21d84cd534136496f67c9f2e3aa88f50e0fc689acd5d63f",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/DESIGN.md": "2a04ea99ff0f9c3ef57e8f6e7ca8bd9e7606187d35db1167f8f98bd73d79f2ee",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/STATUS.json": "bb2ea23d793c2772fe50cde71cc9e0dd5ace2b336a4cc9a118837d16bcc79916",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/SOURCE_VERSION.json": "89432c67cdef74503aaf68c600b203197863f5fff73352edbfceb34fcd0afd77",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/MANIFEST.sha256": "72d59142fb6f8c06c8d113dd4e7766b58b4932ca22dcedd1d609f82289e7e341",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_08_submission/PIN_TRANSITION.json": "b951185c3b70a50a236eaf0b98ae91f22530909556e66008d3d352f548848377",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RESULTS.json": "93b4bf94bb1a6c64dc517eea8424e702f78e96d5b9269e7d285e48e72e8f92ab",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/RECORDS.json.gz": "47b07e5ae67c7b28d15970f8ae78c9c5cb31bae1d59f23bf040c5a4847d9f55a",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/CHOICES.md": "a54e31f6c452f9c5e850a7182f15fa96d271af6c23c0c79df9f77c13c3bf10b4",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/PROOF.md": "a81c56faff9ff5002c89fdf3e3dae7b2eefcb928d89eccecc9058a2e16e65fa2",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/spectrum.py": "d83c7d75b4fcbd4dd0079a2929f9f14901f2a592c6db4ba3792b8bcb1104c02a",
+    "model/candidate_laws/mamenas_visser/openwave/row_31/coulomb_spectrum/review/audit_check.py": "fccaf83c20d2980e696947765a30f98649f4bca8a6c86db3e1eb03a6b8234d82",
+    "model/candidate_laws/mamenas_visser/openwave/review_packets/row_31_source_review/SCIENCE.json": "2313c41d7b9103a784b8a538f3fa7dee91c51ec80a597b968b96608b9714c7e1",
+    "model/candidate_laws/mamenas_visser/openwave/release/PIN.md": "1ad98237a1989670cdc58934215759a217522946552ba39029066f6fd077b3a0",
+    "model/candidate_laws/mamenas_visser/openwave/release/README.md": "10c969c82a7e5ef146964f738932a5af75e69f54b177d853ea6cb989b46a1919"
+  },
+  "atlas": {
+    "path": "../experiment-atlas/index.html",
+    "sha256": "800120b7b38fe9ad809ae6166494c7631e689be92f47b510ea4adb19d8c4e72b",
+    "finding": "Three local Demonstrated grades; no filing or HOLD label in the static export."
+  },
+  "upstream": {
+    "repository": "openwave-labs/openwave",
+    "commit": "6112a1137702854cfc87213d30f25e3d95df664d",
+    "source_sha256": {
+      "m10_2_maintainer_review.md": "54cf2e31971b5050576bb7f1978d78add1d9c091defad4242e27515d7b55cddb",
+      "m10_3_maintainer_review.md": "88ac00e0fd5be7ecebf3a6ca4b6238c0f9186eb0ab4c857fd7669cbba8180ef4",
+      "m10_theory_canonical.md": "7465aa203e9492a14766b91f791e51ef863c5cedd8bc43d5cca51f717a3ee89d",
+      "ONBOARDING_MODELS.md": "e3cf6c9885015607f33f4dc34bea84dab720fd518e543644468c627744f679b2",
+      "MODELS.md": "b93db675fa30ca3d94f4a73ab3420dcdab9aaabb8ba9a80f6d3e75174b5cb90f",
+      "m5_21_10_task_details.md": "ed0ee95cc742492a019e60fbe425819c24902a145c8457bcfcb4df7e9dbb9e28",
+      "m10_4_maintainer_review.md": "5332d6a56520cc5b172928dfba31d839427cd43a530fc473f28769d900aecaad"
+    },
+    "m10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+    "anonymous_author_commit_checks": [
+      {
+        "sha": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+        "http_status": 422,
+        "message": "No commit found for SHA: 90ac4204bdada0145c3ace0bc8599ff4e0d5845b"
+      },
+      {
+        "sha": "bcd3564c261ef2f91d6ae72d279a8872cbc87ab6",
+        "http_status": 422,
+        "message": "No commit found for SHA: bcd3564c261ef2f91d6ae72d279a8872cbc87ab6"
+      },
+      {
+        "sha": "8f4daaade3c74ec803af88e7c0caab858f79f800",
+        "http_status": 200
+      }
+    ]
+  },
+  "limitations": [
+    "Focused re-review, including re-execution and inspection of existing author and independent audit routes; no new independent implementation of the entire theorem chain.",
+    "No fresh prospective confirmation streams were executed.",
+    "Historical reviews and packages retain their exact bytes.",
+    "No external writes, source publication, PR or pin move performed."
+  ]
+}

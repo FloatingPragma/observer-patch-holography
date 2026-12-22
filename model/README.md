@@ -4,6 +4,8 @@ The model runs a sphere of observers. Each observer has an icosahedral cell with
 
 **The repair law is exchangeable.** It specifies how neighbours compare their loads, share an indivisible unit, update memory and write a record. On the reference law, comparisons continue until the loads agree as closely as the total permits. Observers then finish exchanging and sealing their records. A proposed physical description must predict measurements in those records.
 
+**The goal is for quantum mechanics and curved 3+1D spacetime to emerge together.** For example, Spindle uses the Born rule to generate a clock reading. Replaying the reading checks the implementation. A complete law must also explain why observers infer that probability rule from the repairs and how the same exchanges give rise to gravity.
+
 [**Repair laws, criteria and results →**](candidate_laws/README.md)
 
 ## Run it
@@ -21,7 +23,9 @@ The [runner](executable_model/spindle.py) settles each sphere again and compares
 
 ```sh
 python -m model run --list
-python -m model run unison_reply --level 0 --observer 16
+python -m model run unison_spindle --level 0 --observer 16
+python -m model run unison_loom --level 0 --observer 16
+python -m model run folio --level 0 --observer 16
 python -m model run model/executable_model/example.py
 ```
 

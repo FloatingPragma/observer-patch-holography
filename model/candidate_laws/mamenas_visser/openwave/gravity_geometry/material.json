@@ -1,0 +1,306 @@
+{
+  "same_sector_source": "y against x, first triplet, matched number of bookings, physical source interrogation halfway",
+  "panels": [
+    {
+      "bookings": 2,
+      "dense_counts": [
+        [
+          313321,
+          789223
+        ],
+        [
+          62641658,
+          70473526
+        ]
+      ],
+      "sparse_counts": [
+        [
+          305533,
+          419200
+        ],
+        [
+          62514174,
+          70978821
+        ]
+      ],
+      "sparse_minus_dense_remote": 0.000930081917066,
+      "simultaneous_remote_99": [
+        0.000729836287701,
+        0.00128587348008
+      ],
+      "mean_active_clock_bookings_dense_sparse": [
+        0.997726906908,
+        1.0
+      ],
+      "signed_at_dense_reference": 0.000812156078636
+    },
+    {
+      "bookings": 4,
+      "dense_counts": [
+        [
+          2937652,
+          2010277
+        ],
+        [
+          47535563,
+          81734236
+        ]
+      ],
+      "sparse_counts": [
+        [
+          3065760,
+          1718482
+        ],
+        [
+          47449882,
+          81983604
+        ]
+      ],
+      "sparse_minus_dense_remote": -0.000441070999499,
+      "simultaneous_remote_99": [
+        -0.000586004212662,
+        -4.62073189678e-05
+      ],
+      "mean_active_clock_bookings_dense_sparse": [
+        1.99545130882,
+        2.0
+      ],
+      "signed_at_dense_reference": -0.00140089580516
+    },
+    {
+      "bookings": 8,
+      "dense_counts": [
+        [
+          8262723,
+          11752706
+        ],
+        [
+          48958709,
+          65243590
+        ]
+      ],
+      "sparse_counts": [
+        [
+          8109031,
+          10650565
+        ],
+        [
+          49505853,
+          65952279
+        ]
+      ],
+      "sparse_minus_dense_remote": -0.00299809824247,
+      "simultaneous_remote_99": [
+        -0.00320709525944,
+        -0.00265579609667
+      ],
+      "mean_active_clock_bookings_dense_sparse": [
+        3.90864982255,
+        4.0
+      ],
+      "signed_at_dense_reference": 0.000151596928188
+    },
+    {
+      "bookings": 16,
+      "dense_counts": [
+        [
+          10429395,
+          12497957
+        ],
+        [
+          52890278,
+          58400098
+        ]
+      ],
+      "sparse_counts": [
+        [
+          3455203,
+          5087982
+        ],
+        [
+          59620436,
+          66054107
+        ]
+      ],
+      "sparse_minus_dense_remote": 0.00185644515568,
+      "simultaneous_remote_99": [
+        0.00154009841778,
+        0.00209629135586
+      ],
+      "mean_active_clock_bookings_dense_sparse": [
+        7.51668113899,
+        8.0
+      ],
+      "signed_at_dense_reference": -0.000148004661808
+    }
+  ],
+  "spectral_ordinary_candidate": {
+    "signs": [
+      -1,
+      0,
+      1
+    ],
+    "gap_in_radians": [
+      0.880436706031,
+      0.336296896761
+    ],
+    "common_energy_probabilities": [
+      [
+        0.183031956374,
+        0.110871966982,
+        0.183031956374
+      ],
+      [
+        0.0177024679193,
+        0.0107233047034,
+        0.0177024679193
+      ],
+      [
+        0.183031956374,
+        0.110871966982,
+        0.183031956374
+      ]
+    ],
+    "planted": [
+      {
+        "sector": 0,
+        "prepared_signed_level": -1,
+        "planted_counts": [
+          65536,
+          0,
+          0
+        ]
+      },
+      {
+        "sector": 0,
+        "prepared_signed_level": 1,
+        "planted_counts": [
+          0,
+          0,
+          65536
+        ]
+      },
+      {
+        "sector": 1,
+        "prepared_signed_level": -1,
+        "planted_counts": [
+          65536,
+          0,
+          0
+        ]
+      },
+      {
+        "sector": 1,
+        "prepared_signed_level": 1,
+        "planted_counts": [
+          0,
+          0,
+          65536
+        ]
+      }
+    ],
+    "sampled": [
+      {
+        "bookings": 1,
+        "joint_energy_counts": [
+          [
+            24564199,
+            14883482,
+            24560686
+          ],
+          [
+            2373199,
+            1438695,
+            2375537
+          ],
+          [
+            24567034,
+            14886196,
+            24568700
+          ]
+        ]
+      },
+      {
+        "bookings": 2,
+        "joint_energy_counts": [
+          [
+            24568409,
+            14882410,
+            24562565
+          ],
+          [
+            2378568,
+            1440154,
+            2376242
+          ],
+          [
+            24568771,
+            14878884,
+            24561725
+          ]
+        ]
+      },
+      {
+        "bookings": 4,
+        "joint_energy_counts": [
+          [
+            24566311,
+            14882900,
+            24567652
+          ],
+          [
+            2374266,
+            1440031,
+            2375625
+          ],
+          [
+            24567445,
+            14879590,
+            24563908
+          ]
+        ]
+      },
+      {
+        "bookings": 8,
+        "joint_energy_counts": [
+          [
+            24564637,
+            14882041,
+            24562965
+          ],
+          [
+            2376344,
+            1438787,
+            2371965
+          ],
+          [
+            24572076,
+            14878091,
+            24570822
+          ]
+        ]
+      },
+      {
+        "bookings": 16,
+        "joint_energy_counts": [
+          [
+            24573023,
+            14882026,
+            24559544
+          ],
+          [
+            2377407,
+            1439164,
+            2375230
+          ],
+          [
+            24572517,
+            14878026,
+            24560791
+          ]
+        ]
+      }
+    ],
+    "contrast_at_four_vs_two": 0.0177153257888
+  }
+}

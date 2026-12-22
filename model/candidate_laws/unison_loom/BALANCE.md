@@ -22,7 +22,7 @@ Let \(f_e\) be the gain of the lower-numbered home and \(D\) have entries +1
 there and −1 at the other end. The three before/after tuples telescope to
 \(Df=\Delta q\), where \(q\) is load minus that home's own initial load.
 The rival marked source multiplies each transfer by the gaining home's
-end-of-write sign, as in [Weave](../unison_weave/CONTINUITY.md). A delayed
+end-of-write sign, as in [Weave](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/CONTINUITY.md). A delayed
 source uses the preceding write's transfer, initially zero. All alternatives
 keep the observed loads, trigger paths and signs as conditioning information.
 

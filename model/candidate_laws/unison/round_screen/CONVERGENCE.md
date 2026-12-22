@@ -50,7 +50,7 @@ In S units the homogeneous pass rotates by θ with first row (cos θ, sin θ).
 For fixed ℓ, [the surface result](SURFACE.md#fixed-eigenvalues-on-the-unit-sphere)
 gives √k, ω of order 1/R and Rθ/(ch) → ℓ+1/2.
 
-The [Gaussian kernel recursion](../../chime_v2/MIXED.md#how-the-initial-uncertainty-is-lost)
+The [Gaussian kernel recursion](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/MIXED.md#how-the-initial-uncertainty-is-lost)
 applies mode by mode because each position half-step adds kZ/2 to the
 quadratic kernel A and the middle step sends U to (U⁻¹+Z)⁻¹, where
 Z = diag(s+ih,s−ih). Put W = √(k(I+kZ²/4)) with positive real part.
@@ -91,7 +91,7 @@ Each average has variance O(1+R/w) from the bounded input and recoil
 variances and the independent imprecisions. Gaussian fourth moments bound
 the standard error of every product mean by O(log R/√J) for J blocks.
 
-For N homes take H = ⌊N^(3/4)⌋. The [load survival proof](../../chime_v2/SURVIVAL.md)
+For N homes take H = ⌊N^(3/4)⌋. The [load survival proof](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/SURVIVAL.md)
 applies unchanged to the independent (1,5,1)/7 opening, fresh fair split
 signs, complete passes and original stop. With probability tending to one
 the first H passes exist. Use the second half for disjoint blocks of length

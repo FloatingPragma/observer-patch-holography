@@ -1,0 +1,50 @@
+{
+  "original_baseline_checkout": "53732ce987d06eac90fadf7c7e46b23693bc310c",
+  "canonical_replay_checkout": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "openwave_default_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "adopted_M10_4_interval_echo": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "rer_source_sha256": {
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/openwave/row_03/MaterialClock.lean": "9e44c1304eb098aee1cbe0a01220936efe8a32e5a2b9c68b3af9c939a8d83639",
+    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean": "b0eb4d48da52d2382824f3dab169469ac67b3faf97d996def780724b1bbc0a17",
+    "model/experiments/mamenas_visser/clock_comparison.py": "12bffcfc05f822c119c7135ad33021b63ec17cf03aef5c4b41da4d0e0280e31f",
+    "model/experiments/mamenas_visser_formation/reader.py": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+    "model/experiments/mamenas_visser_formation/execute.cpp": "2a376f2afede4726d211bcb88383f6c48e41d1de016496a46eeeeb29c214ecbe",
+    "model/experiments/mamenas_visser_formation/follow.cpp": "c702e04305a61e6318b0168780bda3985d3a40ea3db5dd7c18973010509ff583",
+    "model/experiments/mamenas_visser_formation/tables.py": "f32b9eb93ecd3551234af1636a76a310075f7b7152c20d14b318792aaeb22354",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "model/executable_model/carriers/FEDERATION_LEVEL0.npz": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean": "f02f3e81f8af8b79c3efc00b47d4c5c42aabd177ade000ad0f9168663b5f73ef",
+    "Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean": "9f487804158fc917f2b86a40d484103f4ff1c2fa7476642eb5f1b5cb6ea30d4c",
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex": "3dfe39d79adcef1674cb49ab8c93a6ba09f3ccdfe67ec86b2a0348dff909e5b0",
+    "cosmology/oph_dark_matter_paper.tex": "8411c3d93377970f4ea1b5b1dfedebabecc28a62fb2556d8300604ac98bfbc17",
+    "docs/OPENWAVE_SUBMISSION_GUIDELINES.md": "df6025dd8a19fa5fe76ecfe454d317cdb869fbca30af03600706c6929ca2d375",
+    "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean": "c71bdea545e559ab627aa04c92dca9f0053ffb685f9597531c6ff1d8d8e14396",
+    "Lean/ObserverPatchHolography/CapacityNonidentifiability.lean": "0f279f7592806346fefe1a707773ac7283c1046a82ce9b522688cdf0c019d9e1",
+    "code/cosmology/rar_deep_regime/data/table1.dat": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+    "code/cosmology/rar_deep_regime/data/table2.dat": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962"
+  },
+  "rer_comparison_data_sha256": {
+    "code/cosmology/paid_trail_bao/desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "code/cosmology/paid_trail_bao/desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "code/capacity_readback/manifests/n_closure_branch_certificate.json": "b69ebb80a458245794342287aeea39ab55670a6d270231d83acd1aab1f2949d0",
+    "model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/rc_load_source_only_certificate.json": "3e31594c5ce87414e82631924bc426bd1e3c95456bee9701eac68de5b070b940"
+  },
+  "archive_name": "mamenas-visser-formation-20261129",
+  "archive_manifest_sha256": "cf40777c39d08427a7d95b4b0033ec01a0f389860b6d8d13dd38b34235811061",
+  "archive_reader_sha256": "f0deb49f4054cce7e52bf80423b88c13c730f3685da5f6c2b3933274c4efc94f",
+  "archive_payload_bytes": 41985358014,
+  "python": "3.12.6",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.11.2",
+    "networkx": "3.7",
+    "camb": "1.6.6"
+  },
+  "lean": "leanprover/lean4:v4.29.1",
+  "followup_readonly_rer_commit": "80d130246961b5b6e9366c2df784ccc5a9e9e132"
+}

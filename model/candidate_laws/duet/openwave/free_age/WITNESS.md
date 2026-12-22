@@ -58,7 +58,7 @@ equal those for negative holds, and conversely, at every tested age.
 No choice of the two score-one axes is needed. The 0–4 port is 5. Its
 triplet projector $P$ has ground expectation $p=2/5$, since the ground
 direction is $N_1$ and $(1-(N_1\cdot N_5)^2)/2=2/5$ in the
-[port frame](../../../chime/ports.py).
+[port frame](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py).
 The two effective turns both have sign $+$ on holds and both $-$ on the
 trip. Put $u=\exp(\pm i\pi/6)$,
 $a=[1+p(u-1)]^2$, $b=p(1-p)(u-1)^2$, and $\delta=e^{-1/32}$.

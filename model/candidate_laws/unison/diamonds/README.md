@@ -65,6 +65,6 @@ If an independent clock first supplies central proper time, the central modular 
 
     |W(4r)| / |W(2r)| = (1 − w(2r)/w(4r))/2 = (1 − √(A(r)/A(2r)))/2.
 
-For the last home 0 count pair this **would** predict 0.23790, versus flat 0.25000. No such independent proper-gain measurement is in this test. A gain chosen from the same return amplitudes would make the comparison circular. The [Chime II clock ambiguity](../../chime_v2/CLOCK.md), [aperture control](../../chime_v2/APERTURE.md) and [paired experiment](../../chime_v2/PAIRED.md) involve other preparations. None supplies this missing calibration to Unison.
+For the last home 0 count pair this **would** predict 0.23790, versus flat 0.25000. No such independent proper-gain measurement is in this test. A gain chosen from the same return amplitudes would make the comparison circular. The [Chime II clock ambiguity](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/CLOCK.md), [aperture control](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/APERTURE.md) and [paired experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/PAIRED.md) involve other preparations. None supplies this missing calibration to Unison.
 
 Replay with `python -B -m model.candidate_laws.unison.diamonds.compare` from the repository root.

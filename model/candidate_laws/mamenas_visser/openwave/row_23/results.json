@@ -1,0 +1,2456 @@
+[
+  {
+    "seed": 612301,
+    "booking": {
+      "attempts": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "armed": true,
+      "equal_marks_plus_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "calibration": {
+      "native": {
+        "clock": {
+          "xy": [
+            [
+              4274864043785,
+              123182467319,
+              0
+            ],
+            [
+              2924684929352,
+              1473361581752,
+              0
+            ]
+          ],
+          "angle": [
+            0.33629197062,
+            0.336300012077
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              3599392375003,
+              798654136101,
+              0
+            ],
+            [
+              3894507733106,
+              503538777998,
+              0
+            ]
+          ],
+          "angle": [
+            0.880432968694,
+            0.880441010151
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          2.617998623478,
+          2.618085137533
+        ]
+      },
+      "half_probe": {
+        "clock": {
+          "xy": [
+            [
+              4274864260593,
+              123182250511,
+              0
+            ],
+            [
+              2924687032748,
+              1473359478356,
+              0
+            ]
+          ],
+          "angle": [
+            0.336292841019,
+            0.336300882474
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              4188387901177,
+              209658609927,
+              0
+            ],
+            [
+              3136107828752,
+              1261938682352,
+              0
+            ]
+          ],
+          "angle": [
+            0.440214218622,
+            0.44022226008
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          1.308989186658,
+          1.309044399357
+        ]
+      },
+      "half_both": {
+        "clock": {
+          "xy": [
+            [
+              4367031997553,
+              31014513551,
+              0
+            ],
+            [
+              2567045906773,
+              1831000604331,
+              0
+            ]
+          ],
+          "angle": [
+            0.168144568443,
+            0.168152609898
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              4188388421547,
+              209658089557,
+              0
+            ],
+            [
+              3136109902292,
+              1261936608812,
+              0
+            ]
+          ],
+          "angle": [
+            0.440214970821,
+            0.440223012274
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          2.617949082603,
+          2.618122109747
+        ]
+      }
+    },
+    "boards": [
+      {
+        "cells": 1,
+        "circuit_links": 6,
+        "radius_99": [
+          0.5,
+          0.500000000105
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500000000146
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001527549
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.50000152759
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001527549
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.50000152759
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001527549
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.50000152759
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.866024415236,
+                  1.00000000021
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.866024415236,
+                  1.000000000292
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001527549
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.50000152759
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001527549
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.50000152759
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998045392,
+                  0.866026425781
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998045392,
+                  0.8660264258520142
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 20,
+        "circuit_links": 29,
+        "radius_99": [
+          0.5,
+          0.500000011841
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500000097992
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.108121055253
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.10812107388247362
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.515552043454,
+                  0.605175492992
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.515552043454,
+                  0.6051755972649453
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117055534,
+                  0.214972309717
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117055534,
+                  0.21497234675715804
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172277788,
+                  0.762163296079
+                ],
+                "unresolved_shells": 1,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172277788,
+                  0.7621634274012572
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117055534,
+                  0.214972309717
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117055534,
+                  0.21497234675715804
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172277788,
+                  0.687700828531
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172277788,
+                  0.6877009470232254
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.319299520916,
+                  0.419891082264
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.319299520916,
+                  0.41989115461207155
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.82768787487,
+                  0.92897749662
+                ],
+                "unresolved_shells": 1,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.82768787487,
+                  0.9289776566846768
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.108121055253
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.10812107388247362
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.515552043454,
+                  0.605175492992
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.515552043454,
+                  0.6051755972649453
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117055534,
+                  0.214972309717
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117055534,
+                  0.21497234675715804
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172277788,
+                  0.687700828531
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172277788,
+                  0.6877009470232254
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 80,
+        "circuit_links": 64,
+        "radius_99": [
+          0.5,
+          0.50000012727
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.50000184985
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.049065616377,
+                  0.098019381667
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.049065616377,
+                  0.09801971935936699
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.514101219695,
+                  0.671560613156
+                ],
+                "unresolved_shells": 3,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 22,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.514101219695,
+                  0.6715629267891731
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.146728278761,
+                  0.195092500663
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.146728278761,
+                  0.19509317278770846
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568417098,
+                  0.803208846965
+                ],
+                "unresolved_shells": 6,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 20,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568417098,
+                  0.8032116141472868
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.098015355351,
+                  0.146732293319
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.098015355351,
+                  0.146732798835099
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568417098,
+                  0.773011995419
+                ],
+                "unresolved_shells": 5,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568417098,
+                  0.7730146585683282
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.382681792096,
+                  0.427557053399
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 27,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.382681792096,
+                  0.42755852640108316
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.471394797774,
+                  0.995185133686
+                ],
+                "unresolved_shells": 20,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 17,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.471394797774,
+                  0.9951885622571425
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.049065616377,
+                  0.098019381667
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.049065616377,
+                  0.09801971935936699
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.514101219695,
+                  0.671560613156
+                ],
+                "unresolved_shells": 3,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 23,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.514101219695,
+                  0.6715629267891731
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.098015355351,
+                  0.146732293319
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.098015355351,
+                  0.146732798835099
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568417098,
+                  0.773011995419
+                ],
+                "unresolved_shells": 5,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568417098,
+                  0.7730146585683282
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 320,
+        "circuit_links": 128,
+        "radius_99": [
+          0.5,
+          0.500001018154
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500030068625
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.073562761564,
+                  0.098019427734
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.073562761564,
+                  0.09802512274348886
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539630833,
+                  0.87008968045
+                ],
+                "unresolved_shells": 41,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 25,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539630833,
+                  0.8701402333771173
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.146728736027,
+                  0.170964136144
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.146728736027,
+                  0.1709740693011312
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539630833,
+                  0.989178773475
+                ],
+                "unresolved_shells": 56,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 17,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539630833,
+                  0.9892362455765145
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.122408534606,
+                  0.146733012029
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.122408534606,
+                  0.14674153733786122
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539630833,
+                  0.963778471934
+                ],
+                "unresolved_shells": 51,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539630833,
+                  0.963834468257073
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.359893231482,
+                  0.40524432449
+                ],
+                "unresolved_shells": 1,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 56,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.359893231482,
+                  0.4052678695190481
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": null,
+                "unresolved_shells": 63,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 0,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": null
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.073562761564,
+                  0.098019427734
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.073562761564,
+                  0.09802512274348886
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539630833,
+                  0.844856256561
+                ],
+                "unresolved_shells": 39,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 29,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539630833,
+                  0.8449053434054049
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.122408534606,
+                  0.146733012029
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.122408534606,
+                  0.14674153733786122
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539630833,
+                  0.963778471934
+                ],
+                "unresolved_shells": 51,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539630833,
+                  0.963834468257073
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "odd_precision": {
+      "seed": 612311,
+      "chart_radius_99": [
+        0.5,
+        0.500001018151
+      ],
+      "full_board_radius_99": [
+        0.5,
+        0.500030068384
+      ],
+      "scans": [
+        {
+          "first_crossing_kR_99": [
+            0.595697448744,
+            0.634395941028
+          ],
+          "unresolved_shells": 1,
+          "held": 64,
+          "matched_compatible": 64,
+          "bare_compatible": 64,
+          "frozen_rejected": 54,
+          "frozen_unresolved": 0,
+          "full_board_crossing_kR_99": [
+            0.595697448744,
+            0.634432799652747
+          ]
+        },
+        {
+          "first_crossing_kR_99": [
+            0.70710500095,
+            0.740954109493
+          ],
+          "unresolved_shells": 1,
+          "held": 64,
+          "matched_compatible": 64,
+          "bare_compatible": 64,
+          "frozen_rejected": 52,
+          "frozen_unresolved": 0,
+          "full_board_crossing_kR_99": [
+            0.70710500095,
+            0.740997159184384
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "seed": 612302,
+    "booking": {
+      "attempts": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "armed": true,
+      "equal_marks_plus_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "calibration": {
+      "native": {
+        "clock": {
+          "xy": [
+            [
+              4274864230724,
+              123182280380,
+              0
+            ],
+            [
+              2924686847304,
+              1473359663800,
+              0
+            ]
+          ],
+          "angle": [
+            0.336292765895,
+            0.33630080735
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              3599392796987,
+              798653714117,
+              0
+            ],
+            [
+              3894507471093,
+              503539040011,
+              0
+            ]
+          ],
+          "angle": [
+            0.880432744863,
+            0.880440786319
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          2.617991766955,
+          2.618078280618
+        ]
+      },
+      "half_probe": {
+        "clock": {
+          "xy": [
+            [
+              4274863857091,
+              123182654013,
+              0
+            ],
+            [
+              2924686949133,
+              1473359561971,
+              0
+            ]
+          ],
+          "angle": [
+            0.336292865676,
+            0.336300907132
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              4188388785926,
+              209657725178,
+              0
+            ],
+            [
+              3136107509582,
+              1261939001522,
+              0
+            ]
+          ],
+          "angle": [
+            0.440213915869,
+            0.440221957325
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          1.308988190436,
+          1.309043403105
+        ]
+      },
+      "half_both": {
+        "clock": {
+          "xy": [
+            [
+              4367031928348,
+              31014582756,
+              0
+            ],
+            [
+              2567045359139,
+              1831001151965,
+              0
+            ]
+          ],
+          "angle": [
+            0.168144328187,
+            0.168152369643
+          ]
+        },
+        "probe": {
+          "xy": [
+            [
+              4188388405171,
+              209658105933,
+              0
+            ],
+            [
+              3136108081820,
+              1261938429284,
+              0
+            ]
+          ],
+          "angle": [
+            0.440214225067,
+            0.440222266523
+          ]
+        },
+        "bare_phase_per_clock_99": [
+          2.617948388132,
+          2.618121415517
+        ]
+      }
+    },
+    "boards": [
+      {
+        "cells": 1,
+        "circuit_links": 6,
+        "radius_99": [
+          0.5,
+          0.500000000105
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500000000146
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001938355
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.500001938396
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001938355
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.500001938396
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001938355
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.500001938396
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.866024337438,
+                  1.00000000021
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.866024337438,
+                  1.000000000292
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001938355
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.500001938396
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.500001938355
+                ],
+                "unresolved_shells": 0,
+                "held": 4,
+                "matched_compatible": 4,
+                "bare_compatible": 4,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.500001938396
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.499998456196,
+                  0.866026347983
+                ],
+                "unresolved_shells": 0,
+                "held": 3,
+                "matched_compatible": 3,
+                "bare_compatible": 3,
+                "frozen_rejected": 1,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.499998456196,
+                  0.8660263480540142
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 20,
+        "circuit_links": 29,
+        "radius_99": [
+          0.5,
+          0.500000011841
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500000097993
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.1081212704
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.10812128902972695
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.515551969967,
+                  0.605175547129
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.515551969967,
+                  0.6051756514031651
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117270683,
+                  0.214971833735
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117270683,
+                  0.21497187077550603
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172331924,
+                  0.762163307032
+                ],
+                "unresolved_shells": 1,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172331924,
+                  0.7621634383557834
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117270683,
+                  0.214971833735
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117270683,
+                  0.21497187077550603
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172331924,
+                  0.687700927223
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172331924,
+                  0.6877010457166179
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.319299468498,
+                  0.419890587583
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.319299468498,
+                  0.41989065993182617
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.827687717696,
+                  0.928977435266
+                ],
+                "unresolved_shells": 1,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.827687717696,
+                  0.9289775953325243
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.0,
+                  0.1081212704
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.0,
+                  0.10812128902972695
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.515551969967,
+                  0.605175547129
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.515551969967,
+                  0.6051756514031651
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.108117270683,
+                  0.214971833735
+                ],
+                "unresolved_shells": 0,
+                "held": 15,
+                "matched_compatible": 15,
+                "bare_compatible": 15,
+                "frozen_rejected": 12,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.108117270683,
+                  0.21497187077550603
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.605172331924,
+                  0.687700927223
+                ],
+                "unresolved_shells": 0,
+                "held": 14,
+                "matched_compatible": 14,
+                "bare_compatible": 14,
+                "frozen_rejected": 11,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.605172331924,
+                  0.6877010457166179
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 80,
+        "circuit_links": 64,
+        "radius_99": [
+          0.5,
+          0.500000127269
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500001849845
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.049065323231,
+                  0.098018996122
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.049065323231,
+                  0.09801933381225456
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.514101160409,
+                  0.671560586551
+                ],
+                "unresolved_shells": 3,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 22,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.514101160409,
+                  0.6715629001787089
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.146728542309,
+                  0.195092759814
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.146728542309,
+                  0.19509343193804055
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568775687,
+                  0.803208942122
+                ],
+                "unresolved_shells": 6,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 20,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568775687,
+                  0.803211709298189
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.098014969805,
+                  0.146732556866
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.098014969805,
+                  0.1467330623818331
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568775687,
+                  0.773012170519
+                ],
+                "unresolved_shells": 5,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568775687,
+                  0.7730148336627473
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.382681440337,
+                  0.427556879212
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 27,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.382681440337,
+                  0.42755835221006255
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.514101160409,
+                  0.995185158051
+                ],
+                "unresolved_shells": 18,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 17,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.514101160409,
+                  0.9951885866142649
+                ]
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.049065323231,
+                  0.098018996122
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.049065323231,
+                  0.09801933381225456
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.514101160409,
+                  0.671560586551
+                ],
+                "unresolved_shells": 3,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 23,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.514101160409,
+                  0.6715629001787089
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.098014969805,
+                  0.146732556866
+                ],
+                "unresolved_shells": 0,
+                "held": 33,
+                "matched_compatible": 33,
+                "bare_compatible": 33,
+                "frozen_rejected": 28,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.098014969805,
+                  0.1467330623818331
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.555568775687,
+                  0.773012170519
+                ],
+                "unresolved_shells": 5,
+                "held": 32,
+                "matched_compatible": 32,
+                "bare_compatible": 32,
+                "frozen_rejected": 21,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.555568775687,
+                  0.7730148336627473
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cells": 320,
+        "circuit_links": 128,
+        "radius_99": [
+          0.5,
+          0.500001018158
+        ],
+        "full_board_radius_99": [
+          0.5,
+          0.500030068497
+        ],
+        "scans": {
+          "native": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.073562686221,
+                  0.098019462053
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.073562686221,
+                  0.09802515703860569
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539537229,
+                  0.870089791098
+                ],
+                "unresolved_shells": 41,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 26,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539537229,
+                  0.8701403438018425
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.14672843026,
+                  0.170964114828
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.14672843026,
+                  0.17097404793875823
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539537229,
+                  0.997292636853
+                ],
+                "unresolved_shells": 59,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 13,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539537229,
+                  0.9973505801133747
+                ]
+              }
+            }
+          ],
+          "half_probe": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.122409211346,
+                  0.146732706262
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.122409211346,
+                  0.1467412315143585
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539537229,
+                  0.975704550328
+                ],
+                "unresolved_shells": 53,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 19,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539537229,
+                  0.975761239308465
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.382681662512,
+                  0.40524408155
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 56,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.382681662512,
+                  0.4052676264579487
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": null,
+                "unresolved_shells": 63,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 0,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": null
+              }
+            }
+          ],
+          "half_both": [
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.073562686221,
+                  0.098019462053
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.073562686221,
+                  0.09802515703860569
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 1.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539537229,
+                  0.844856308871
+                ],
+                "unresolved_shells": 39,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 27,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539537229,
+                  0.8449053954954021
+                ]
+              }
+            },
+            {
+              "parity": 1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.122409211346,
+                  0.146732706262
+                ],
+                "unresolved_shells": 0,
+                "held": 65,
+                "matched_compatible": 65,
+                "bare_compatible": 65,
+                "frozen_rejected": 57,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.122409211346,
+                  0.1467412315143585
+                ]
+              }
+            },
+            {
+              "parity": -1,
+              "linewidth_per_clock_radian": 2.0,
+              "summary": {
+                "first_crossing_kR_99": [
+                  0.024539537229,
+                  0.956942842235
+                ],
+                "unresolved_shells": 50,
+                "held": 64,
+                "matched_compatible": 64,
+                "bare_compatible": 64,
+                "frozen_rejected": 23,
+                "frozen_unresolved": 0,
+                "full_board_crossing_kR_99": [
+                  0.024539537229,
+                  0.9569984411497242
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "odd_precision": {
+      "seed": 612312,
+      "chart_radius_99": [
+        0.5,
+        0.500001018157
+      ],
+      "full_board_radius_99": [
+        0.5,
+        0.500030069429
+      ],
+      "scans": [
+        {
+          "first_crossing_kR_99": [
+            0.595697631694,
+            0.634396296595
+          ],
+          "unresolved_shells": 1,
+          "held": 64,
+          "matched_compatible": 64,
+          "bare_compatible": 64,
+          "frozen_rejected": 54,
+          "frozen_unresolved": 0,
+          "full_board_crossing_kR_99": [
+            0.595697631694,
+            0.6344331565586778
+          ]
+        },
+        {
+          "first_crossing_kR_99": [
+            0.707105433506,
+            0.740954133641
+          ],
+          "unresolved_shells": 1,
+          "held": 64,
+          "matched_compatible": 64,
+          "bare_compatible": 64,
+          "frozen_rejected": 52,
+          "frozen_unresolved": 0,
+          "full_board_crossing_kR_99": [
+            0.707105433506,
+            0.740997184873486
+          ]
+        }
+      ]
+    }
+  }
+]

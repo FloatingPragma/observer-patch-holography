@@ -1,0 +1,74 @@
+{
+  "schema": "oph.mv.scoped_particle_component_review.v1",
+  "reviewer": "/root/particle_design_review",
+  "reviewed_at": "2026-11-29T16:08:06.710954+07:00",
+  "source_hashes": {
+    "DESIGN.md": "23626373988163cd4aca6cc4ab552fef8bb5b1f681f352fd2d747607ec0c1a68",
+    "README.md": "87103d8b71d79d90aef3820f53c16c64fc10de111222d58c775ec7322f9e564a",
+    "__main__.py": "821c8ac36634c98aceaf10e1b6d0b206b845b97e74decf92ae31f0dfc13b42b1",
+    "__init__.py": "a779469cf080194a9f507d8b95026a15cae5db3693d18cf85aff5ae8f7cad362",
+    "results.json": "966bcd0bd427ff3c395bd866aa8f920db240540da29b4f082c1c0dd87b179433",
+    "SourceRecords.lean": "b8b70c4c04c1df1d686bd8884c3a1ff7d21d26d48928cae93bee1da8b6422919",
+    "test_source.py": "17b0a02d1251b0d77bff43e8e30bd8f31146737076ed74fc8be922d2c8298585"
+  },
+  "source_digest_line_manifest_sha256": "5c3b8567e7b262d42fb1669dfd4f953fbffac33d70f0964a5e4172d4909ba09b",
+  "digest_line_manifest_format": "SHA256 + two spaces + basename + newline, sorted by basename",
+  "review_markdown_sha256": "8d8a2df6815498c5b44fcd80e5fd470f2d6fe04b2f97b67376d6482bd0028b7c",
+  "scoped_component_verdict": "PASS",
+  "full_OW09_verdict": "HOLD",
+  "full_row_G6_clearance": false,
+  "submittable": false,
+  "actual_independence": "The reviewer suggested general same-source current interfaces, but did not author this assay, producer code or receipt. This is a separate component implementation/scientific check, not a full-row G6 audit or a physical-laboratory validation.",
+  "claim_verdicts": [
+    {
+      "claim": "Assay consumes the actually selected source receiver",
+      "verdict": "PASS",
+      "evidence": "Complete native branches are projected on source-ground/receiver-excited and the source is traced. Admission is1/2; the conditional receiver is the calibrated excited ray. The host, opposite-sector and ordinary controls preserve their own dispositions."
+    },
+    {
+      "claim": "No lost source dispositions or conditional-denominator substitution",
+      "verdict": "PASS",
+      "evidence": "Every68-bin bank keeps32 unassayed source bins and36 source-sign/axis/probe-sign/clock bins. Conditional n is obtained from the latter counts; these cohorts are selected before the fresh assay."
+    },
+    {
+      "claim": "Zero excess in the stated finite Coulomb-source dictionary",
+      "verdict": "PASS",
+      "evidence": "Uniformly sampled and recorded Cartesian axes give same-sector-minus1/3, opposite-sector-minus1/2. Sign and independently calibrated native clock decoders recover sector weight. Host and received excitation have equal isotropic loads; opposite-sector standards differ by one."
+    },
+    {
+      "claim": "Every polarization-dependent response is zero",
+      "verdict": "NOT_CLAIMED",
+      "evidence": "The full axis-resolved records distinguish source and host. Only the declared isotropic source load and clock marginal agree."
+    },
+    {
+      "claim": "Complete physical electric charge and light mass",
+      "verdict": "OPEN",
+      "evidence": "The result establishes the measured finite-cell source dictionary. Its force normalization, physical electromagnetic identification and light-mass implication retain their own premises."
+    }
+  ],
+  "resolved_findings": [],
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m model.candidate_laws.mamenas_visser.openwave.row_09.coulomb_source --check",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -W error -m pytest -q model/candidate_laws/mamenas_visser/openwave/row_09/phase_transport model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source",
+      "exit_code": 0,
+      "result": "2 passed in0.71s"
+    },
+    {
+      "command": "lake env lean -j1 ../model/candidate_laws/mamenas_visser/openwave/row_09/coulomb_source/SourceRecords.lean",
+      "exit_code": 0
+    }
+  ],
+  "independent_checks": {
+    "raw_banks": 32,
+    "original_counts_and_normalization_verified": true,
+    "source_admission_max_residual_after_archive_rounding": 4.0000225354219765e-12,
+    "marker_and_clock_decode_max_residual_after_archive_rounding": 1.8520462941040705e-11
+  },
+  "lean_scope": "SourceRecords proves the sign/clock scalar decoder identities and a zero-source-excess linear-response identity. It does not formalize physical electromagnetism or a mass shell.",
+  "frozen_submission_packets_edited": false,
+  "upstream_actions_performed": []
+}

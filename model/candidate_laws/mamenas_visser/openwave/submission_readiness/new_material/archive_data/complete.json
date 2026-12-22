@@ -1,0 +1,86 @@
+{
+  "schema": "oph.mamenas-visser.lss202.fixed-sweeps.v1",
+  "artifact": "full.records.npz",
+  "s3_prefix": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep",
+  "started_at_utc": "2026-11-30T04:29:36Z",
+  "verified_at_utc": "2026-11-30T05:09:52.808692+00:00",
+  "publication_checks": [
+    "S3 object lengths and CRC64NVME receipts",
+    "central history range replay"
+  ],
+  "s3_objects": {
+    "full.records.npz": {
+      "bytes": 370686901536,
+      "crc64nvme": "G9rPmSB0wA4=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\""
+    },
+    "full.topology.npz": {
+      "bytes": 131944426,
+      "crc64nvme": "Q15P9IcSyYY=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"9715bc331f2fe0f9df052cf01811102d-1\""
+    },
+    "full.geometry.json": {
+      "bytes": 743,
+      "crc64nvme": "ENLyQtfwSHY=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"c48814b52bcf060f409568fe244cbdfc\""
+    },
+    "full.run.json": {
+      "bytes": 57757,
+      "crc64nvme": "tZh/IDAjnno=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"58f9dbd7a61fd1f31a6651dcbf249ed5\""
+    },
+    "center.records.json": {
+      "bytes": 822370,
+      "crc64nvme": "Jde3VJFt6DQ=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"a1380c71e927ef7d2395234e9db83571\""
+    },
+    "center.clock.json": {
+      "bytes": 21377,
+      "crc64nvme": "xW/a85lcFeo=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"b324415084ea369028181f945052a610\""
+    },
+    "archive.sha256": {
+      "bytes": 502,
+      "crc64nvme": "tVc8tUfQQhY=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"67b8d9fb1f0c9141ed39545229df5c5d\""
+    },
+    "center.range-check.json": {
+      "bytes": 5985,
+      "crc64nvme": "Qeqn8omnouY=",
+      "checksum_type": "FULL_OBJECT",
+      "etag": "\"63464908f0b4388df385bfb96d6a202d\""
+    }
+  },
+  "level": 202,
+  "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "radius": 2582,
+  "halo_radius": 3582,
+  "sweeps": 1000,
+  "arm": "native",
+  "threads": 192,
+  "core_owners": 10003960,
+  "initial_owners": 19251460,
+  "owner_sweeps": 14382334000,
+  "comparison_banks_computed": 453036584250,
+  "evolve_seconds": 839.080100053,
+  "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+  "library_sha256": "35c96db739d4ec2b82ac296948f562b432f0bcc191f9e3412921f1725f0dd179",
+  "records_sha256": {
+    "owner_bytes": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+    "words": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+    "sign_banks": "114142e8117792208a4c5a784c0faa4004c76eddeae169f7fee14ddccdf9e3f2",
+    "click_words": "df1f7ebba8127da8f0ef4468270fa6f9dd031ec91eb5f90e5cfbf03d4df4a558"
+  },
+  "reference_values_compared": {
+    "words": 409,
+    "sign_banks": 647856,
+    "click_words": 39264
+  }
+}

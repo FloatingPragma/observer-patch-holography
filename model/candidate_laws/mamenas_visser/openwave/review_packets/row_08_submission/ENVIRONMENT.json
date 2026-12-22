@@ -1,0 +1,16 @@
+{
+  "headline": "Python standard library only; isolated -I mode; no model or reviewer producer imports, no network",
+  "headline_python": "Python 3.13.7",
+  "native_producers_python": "3.12.6 (main, Oct 14 2025, 14:39:33) [Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-15.3-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "sympy": "1.14.0",
+    "pytest": "9.0.2"
+  },
+  "requirements": "model/requirements.txt",
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "external_lean": "Lean/lean-toolchain and Lean/lake-manifest.json in source closure; existing component REVIEW records bind successful Lean checks"
+}

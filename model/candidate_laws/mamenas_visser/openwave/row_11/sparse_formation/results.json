@@ -1,0 +1,156 @@
+{
+  "archive": "mamenas-visser-formation-20261129",
+  "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+  "geometry_source_sha256": {
+    "boards.py": "14186325d771bd8c76a0d15497277a421a4aa117ea9494a63fb15600e2c29728",
+    "bigboard.py": "4d2dda5c3b30721d0dcf3e9b5f4cd69c7298411274ff4ce616793b7924c5ea90"
+  },
+  "primary_sweeps": 2,
+  "per_cell_bytes": 25,
+  "dynamical_owner_bound": 10,
+  "triangle_centre_bound": 22,
+  "levels": [
+    {
+      "level": 12,
+      "sphere_cells": 335544320,
+      "spread_cells": 140,
+      "extra_cells": [
+        4194413
+      ],
+      "compared_records": 141,
+      "compared_bytes": 3525,
+      "replayed_records": 141,
+      "ambiguous_gateways": [],
+      "first_sweep_owners_max": 10,
+      "triangle_centres_max": 19,
+      "singleton_windows": [],
+      "extra_records": {
+        "4194413": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "12a830",
+            "internal": "01000d018010432374",
+            "external": "0f8907",
+            "internal2": "2e802a02eba77c",
+            "external2": "0d71c1"
+          }
+        }
+      }
+    },
+    {
+      "level": 13,
+      "sphere_cells": 1342177280,
+      "spread_cells": 140,
+      "extra_cells": [
+        31807,
+        16777454
+      ],
+      "compared_records": 142,
+      "compared_bytes": 3550,
+      "replayed_records": 142,
+      "ambiguous_gateways": [],
+      "first_sweep_owners_max": 10,
+      "triangle_centres_max": 19,
+      "singleton_windows": [],
+      "extra_records": {
+        "31807": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "a83012",
+            "internal": "000000000000000000",
+            "external": "cf0000",
+            "internal2": "00c4211018c105",
+            "external2": "fb05be"
+          }
+        },
+        "16777454": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "03218a",
+            "internal": "000200002800000000",
+            "external": "0000c6",
+            "internal2": "0200280c210040",
+            "external2": "080cb2"
+          }
+        }
+      }
+    },
+    {
+      "level": 14,
+      "sphere_cells": 5368709120,
+      "spread_cells": 140,
+      "extra_cells": [
+        122,
+        4294968208,
+        5368701007
+      ],
+      "compared_records": 0,
+      "compared_bytes": 0,
+      "replayed_records": 143,
+      "ambiguous_gateways": [],
+      "first_sweep_owners_max": 10,
+      "triangle_centres_max": 19,
+      "singleton_windows": [
+        {
+          "start": 0,
+          "stop_exclusive": 8192,
+          "singleton_count": 28,
+          "first_cell": 122,
+          "marked_port": 11
+        },
+        {
+          "start": 4294967296,
+          "stop_exclusive": 4294975488,
+          "singleton_count": 22,
+          "first_cell": 4294968208,
+          "marked_port": 2
+        },
+        {
+          "start": 5368700928,
+          "stop_exclusive": 5368709120,
+          "singleton_count": 33,
+          "first_cell": 5368701007,
+          "marked_port": 9
+        }
+      ],
+      "extra_records": {
+        "122": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "12a830",
+            "internal": "000800004000200002",
+            "external": "000002",
+            "internal2": "00004000200002",
+            "external2": "04dd0e"
+          }
+        },
+        "4294968208": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "218a03",
+            "internal": "0400003c18235008c5",
+            "external": "04090d",
+            "internal2": "583ec104b9fd9a",
+            "external2": "63ecf1"
+          }
+        },
+        "5368701007": {
+          "first_sweep_owners": 10,
+          "triangle_centres": 19,
+          "record_hex": {
+            "gates": "a83012",
+            "internal": "000200002810000110",
+            "external": "ee0005",
+            "internal2": "4501ae0419b108",
+            "external2": "d0f80d"
+          }
+        }
+      }
+    }
+  ]
+}

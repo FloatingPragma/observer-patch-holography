@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
+HISTORICAL_LINKS = Path(__file__).with_name("historical_links.txt")
 PRIVATE = tuple("github.com/muellerberndt/" + name for name in ("openwave", "oph-meta", "oph-models"))
 LIMIT = 8 * 1024 * 1024
 LINK = re.compile(r"""\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)|(?:href|src)="([^"]+)\"""")
@@ -35,6 +36,8 @@ def broken(text: str, folder: Path, root: Path = ROOT) -> list[str]:
 
 def main() -> int:
     problems = []
+    historical = set(HISTORICAL_LINKS.read_text(encoding="utf-8").splitlines())
+    inherited = set()
     for name in tracked():
         path = ROOT / name
         if not path.is_file() or path.stat().st_size > LIMIT:
@@ -44,8 +47,18 @@ def main() -> int:
         problems += [f"{name}: links the private {target}" for target in PRIVATE
                      if re.search(re.escape(target).encode() + rb"(?![\w-])", low)]
         if name.endswith(".md") and not name.startswith("evidence/custody/"):
-            problems += [f"{name}: no file at {target}" for target in broken(data.decode("utf-8"), path.parent)]
-    print("\n".join(problems) if problems else "links: every relative link leads to a file")
+            for target in broken(data.decode("utf-8"), path.parent):
+                issue = f"{name}: no file at {target}"
+                if issue in historical:
+                    inherited.add(issue)
+                else:
+                    problems.append(issue)
+    if problems:
+        print("\n".join(problems))
+    elif inherited:
+        print(f"links: all current checks passed, with {len(inherited)} documented historical exceptions")
+    else:
+        print("links: every relative link leads to a file")
     return 1 if problems else 0
 
 

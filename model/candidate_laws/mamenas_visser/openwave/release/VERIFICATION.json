@@ -1,0 +1,449 @@
+{
+  "schema": "mv.openwave.release.verification.v1",
+  "date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "rer_base": "6bf94c39e82f255cdcab6e01a8593a3ba70c69d3",
+  "proposed_candidate": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "local_tag": "mamenas-visser-openwave-rc-2ce7905b302b",
+  "upstream_base": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "official_m10_pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+  "open_m10_prs_at_audit": 0,
+  "environment": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "9.0.2"
+  },
+  "checks": {
+    "final_suite": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "model/candidate_laws/mamenas_visser/openwave",
+        "openwave/mamenas_visser"
+      ],
+      "exit": 0,
+      "wall_seconds": 15.71,
+      "output": "........................................................................ [ 30%]\n........................................................................ [ 60%]\n........................................................................ [ 90%]\n.......................                                                  [100%]\n239 passed in 15.25s"
+    },
+    "final_evaluation": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "model",
+        "evaluate",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 6.021,
+      "output": "evaluation files are current"
+    },
+    "final_private": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "tools/check_private_links.py"
+      ],
+      "exit": 0,
+      "wall_seconds": 5.07,
+      "output": "private links: 0 file(s)"
+    },
+    "final_docs": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "tools/check_docs_policy.py"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.064,
+      "output": "docs policy OK: 19 files, 0 known violation(s) exempted"
+    },
+    "final_source": {
+      "scope": "clean nominated source",
+      "command": [
+        "sh",
+        "-c",
+        "LC_ALL=C shasum -a 256 -c openwave/mamenas_visser/row_04/SOURCE.sha256"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.025,
+      "output": "All 27 bound source files match."
+    },
+    "final_replay": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_04.independent_release",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 6.67,
+      "output": "OW-04 entangled-channel calibration and blind release reproduced"
+    },
+    "final_development": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "openwave.mamenas_visser.row_04.future_histories",
+        "--development"
+      ],
+      "exit": 0,
+      "wall_seconds": 1.103,
+      "output": {
+        "labs": [
+          {
+            "launch": {
+              "resolved": 3,
+              "contradicted": 0,
+              "inconclusive": 0
+            },
+            "shared": {
+              "resolved": 9,
+              "contradicted": 0,
+              "inconclusive": 0
+            },
+            "erasure_at_300": {
+              "resolved": 3,
+              "contradicted": 0,
+              "inconclusive": 0,
+              "unexposed": 0
+            },
+            "separate_at_300": {
+              "resolved": 1,
+              "contradicted": 2,
+              "inconclusive": 0
+            },
+            "separate_calculated_at_300": {
+              "resolved": 1,
+              "contradicted": 2,
+              "inconclusive": 0
+            },
+            "separate_witnesses_with_resolved_reader": 2
+          },
+          {
+            "launch": {
+              "resolved": 3,
+              "contradicted": 0,
+              "inconclusive": 0
+            },
+            "shared": {
+              "resolved": 9,
+              "contradicted": 0,
+              "inconclusive": 0
+            },
+            "erasure_at_300": {
+              "resolved": 3,
+              "contradicted": 0,
+              "inconclusive": 0,
+              "unexposed": 0
+            },
+            "separate_at_300": {
+              "resolved": 0,
+              "contradicted": 3,
+              "inconclusive": 0
+            },
+            "separate_calculated_at_300": {
+              "resolved": 0,
+              "contradicted": 3,
+              "inconclusive": 0
+            },
+            "separate_witnesses_with_resolved_reader": 3
+          }
+        ],
+        "separate_history_decision": "counterexample_to_independent_history_transfer_resolved_in_both_labs"
+      }
+    },
+    "final_r9": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_09.recapture",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 1.142,
+      "output": "recapture: reproduced results.json"
+    },
+    "final_r22": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_22.gauss_link",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 1.073,
+      "output": "gauss_link: reproduced results.json"
+    },
+    "final_r30": {
+      "scope": "clean nominated source",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_30.retained_cycle",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.25,
+      "output": "Verified 144 temporal banks, 24 spatial banks and 18 localized releases across two labs."
+    },
+    "archive_headline": {
+      "scope": "freshly extracted 32-file offline historical replay",
+      "command": [
+        "python3",
+        "-B",
+        "openwave/mamenas_visser/row_04/headline.py"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.089,
+      "output": [
+        {
+          "agreements": {
+            "0": {
+              "native": 60,
+              "quarter_exchange": 60,
+              "sector_erasure": 60
+            },
+            "1": {
+              "native": 60,
+              "quarter_exchange": 60,
+              "sector_erasure": 47
+            },
+            "11": {
+              "native": 60,
+              "quarter_exchange": 23,
+              "sector_erasure": 10
+            },
+            "37": {
+              "native": 60,
+              "quarter_exchange": 0,
+              "sector_erasure": 0
+            },
+            "150": {
+              "native": 60,
+              "quarter_exchange": 0,
+              "sector_erasure": 0
+            }
+          },
+          "forecast_and_terminal_bounds": [
+            0.9545613594562969,
+            0.7178629569499531,
+            0.9889335324440877,
+            0.6828804323996623
+          ]
+        },
+        {
+          "agreements": {
+            "0": {
+              "native": 60,
+              "quarter_exchange": 60,
+              "sector_erasure": 60
+            },
+            "1": {
+              "native": 60,
+              "quarter_exchange": 60,
+              "sector_erasure": 52
+            },
+            "11": {
+              "native": 60,
+              "quarter_exchange": 25,
+              "sector_erasure": 8
+            },
+            "37": {
+              "native": 60,
+              "quarter_exchange": 0,
+              "sector_erasure": 0
+            },
+            "150": {
+              "native": 60,
+              "quarter_exchange": 0,
+              "sector_erasure": 0
+            }
+          },
+          "forecast_and_terminal_bounds": [
+            0.9545613594562969,
+            0.7178934745280781,
+            0.9889335324440877,
+            0.6838569948996623
+          ]
+        }
+      ]
+    },
+    "archive_replay": {
+      "scope": "freshly extracted 32-file offline historical replay",
+      "command": [
+        "python",
+        "-B",
+        "-W",
+        "error",
+        "-m",
+        "model.candidate_laws.mamenas_visser.openwave.row_04.independent_release",
+        "--check"
+      ],
+      "exit": 0,
+      "wall_seconds": 2.983,
+      "output": "OW-04 entangled-channel calibration and blind release reproduced"
+    },
+    "archive_tests": {
+      "scope": "freshly extracted 32-file offline historical replay",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release"
+      ],
+      "exit": 0,
+      "wall_seconds": 1.368,
+      "output": ".....                                                                    [100%]\n5 passed in 0.94s"
+    },
+    "final_lean4": {
+      "scope": "frozen Lean source, existing repository Lean/Mathlib toolchain",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "model/candidate_laws/mamenas_visser/openwave/row_04/independent_release/ReleaseBound.lean"
+      ],
+      "exit": 0,
+      "wall_seconds": 51.479,
+      "output": ""
+    },
+    "lean9": {
+      "scope": "frozen Lean source, existing repository Lean/Mathlib toolchain",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "model/candidate_laws/mamenas_visser/openwave/row_09/recapture/Recapture.lean"
+      ],
+      "exit": 0,
+      "wall_seconds": 30.736,
+      "output": ""
+    },
+    "lean22": {
+      "scope": "frozen Lean source, existing repository Lean/Mathlib toolchain",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "model/candidate_laws/mamenas_visser/openwave/row_22/gauss_link/LinkPairing.lean"
+      ],
+      "exit": 0,
+      "wall_seconds": 36.337,
+      "output": ""
+    },
+    "lean30": {
+      "scope": "frozen Lean source, existing repository Lean/Mathlib toolchain",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "model/candidate_laws/mamenas_visser/openwave/row_30/retained_cycle/RetainedCycle.lean"
+      ],
+      "exit": 0,
+      "wall_seconds": 31.174,
+      "output": ""
+    },
+    "roadmap": {
+      "scope": "OpenWave base with the exact proposed patch, all linter scan targets",
+      "command": [
+        "python3",
+        "dev_docs/utils/check_roadmaps.py"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.025,
+      "output": "8 roadmap(s) | 31 scoped table(s) | caps {'description': 65, 'title': 15, 'other': 35, 'blockquote': 50, 'intro': 80, 'changelog': 200}\nclean"
+    },
+    "matrix": {
+      "scope": "OpenWave base with the exact proposed patch, all linter scan targets",
+      "command": [
+        "python3",
+        "dev_docs/utils/check_models_md.py"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.111,
+      "output": "summary cells: 217 | status icons: 217 | tests: 31 | models: M10,M4,M5,M6,M7,M8,M9 | live docs scanned for stated counts: 45\nlimit 65 | max 65  median 21\nclean"
+    },
+    "forward_patch_check": {
+      "scope": "unchanged OpenWave base blobs",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "--whitespace=error",
+        "upstream.patch"
+      ],
+      "exit": 0,
+      "wall_seconds": 0.01,
+      "output": ""
+    },
+    "public_base_recovery": {
+      "scope": "new repository fetched the public RER base and imported the local bundle; verified all 27 input hashes",
+      "command": [
+        "python3",
+        "<verify public-base bundle>"
+      ],
+      "exit": 0,
+      "wall_seconds": 15.791,
+      "output": "Public base plus local bundle recovered the nominated commit and verified all 27 historical inputs."
+    }
+  },
+  "prior_iteration": {
+    "candidate": "ff0d9426c952e482f769d27b452702645b901ba2",
+    "default_suite": "The public copy of the scientific mutation test duplicated the Python module basename. Default collection rejected it. The final candidate replaces that copy with a public custody test. The standard suite now passes. Science and inputs are byte-identical across that correction."
+  },
+  "scope": "Model probabilities, simulated draws, and finite theorems. Four focused Lean files and the specified replay suite were checked. No claim of a hardware experiment, complete external sphere reacquisition, public release, or platform credit.",
+  "distribution": {
+    "upstream.patch": {
+      "bytes": 9557,
+      "sha256": "2110d39a2b1c54d9ce50c4dbb1f4a50dbc87401bf606d2f7223de530b4ea11aa"
+    },
+    "PR_BODY.md": {
+      "bytes": 3168,
+      "sha256": "748b841a63d93d80e804ae8627844f3b3325be617b0804cebfdc91f89db2904c"
+    },
+    "row04-replay.zip": {
+      "bytes": 148123,
+      "sha256": "4e8a901656c60a7f9a46dbfecf10f051e570484adcb52cbbb99226784ba04997"
+    },
+    "mamenas-visser-source.bundle": {
+      "bytes": 42829955,
+      "sha256": "0f2695f82e6ebb8dcca310cb6f69f0c9e3c0d2e507f140b35b9a7fa1829251cf"
+    }
+  }
+}

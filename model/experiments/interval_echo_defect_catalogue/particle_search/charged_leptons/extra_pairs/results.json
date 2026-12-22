@@ -1,0 +1,1507 @@
+{
+  "source_sha256": "ed8f8632ca659776437287800b1967fc3731ee37e1c24e14da8ed1738f493cbc",
+  "wait": 149,
+  "simulated_starts_per_bank": 134217728,
+  "source_off_with_pump_success_required": 0,
+  "early_bin_order": [
+    "ground_refused",
+    "pump_refused",
+    "window_refused"
+  ],
+  "pauli_bins_per_extra_pair_count": [
+    "spin_site_not_single",
+    "other_charge_agree",
+    "other_charge_disagree",
+    "gate_agree",
+    "gate_disagree"
+  ],
+  "bond_bin_order": [
+    "ground_refused",
+    "pump_refused",
+    "window_refused",
+    "gate_refused",
+    "bond_zero",
+    "bond_plus",
+    "bond_minus"
+  ],
+  "sign_banks": {
+    "1": {
+      "two_energy_pass": {
+        "terminal_reached_per_start": [
+          0.006798691,
+          0.006798752
+        ],
+        "gate_per_start": [
+          0.000998687,
+          0.000998746
+        ],
+        "extra_pair_given_terminal": [
+          0.060767,
+          0.0607762
+        ],
+        "extra_pair_given_gate": [
+          0.0815101,
+          0.0815734
+        ],
+        "gate_and_extra_pair_per_start": [
+          8.1407e-05,
+          8.1467e-05
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.000998687,
+            0.000998746
+          ],
+          "eta": [
+            0.6465164,
+            0.6466126
+          ],
+          "bell_overlap": [
+            0.7348872,
+            0.7349595
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": {
+          "per_start": [
+            0.00091725,
+            0.000917309
+          ],
+          "eta": [
+            0.6364626,
+            0.6365668
+          ],
+          "bell_overlap": [
+            0.7273469,
+            0.7274252
+          ]
+        },
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            8.1407e-05,
+            8.1467e-05
+          ],
+          "eta": [
+            0.7591318,
+            0.7603927
+          ],
+          "bell_overlap": [
+            0.8193488,
+            0.8202946
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.004918914,
+            0.004918975
+          ],
+          "eta": [
+            0.5728359,
+            0.5728546
+          ],
+          "bell_overlap": [
+            0.6796269,
+            0.679641
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114688246,
+              14644963,
+              3970783
+            ],
+            "pairs": [
+              [
+                101333,
+                497005,
+                136456,
+                101032,
+                22325
+              ],
+              [
+                16978,
+                22101,
+                4805,
+                9407,
+                1282
+              ],
+              [
+                519,
+                235,
+                33,
+                200,
+                21
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114692748,
+              14642801,
+              3969288
+            ],
+            "pairs": [
+              [
+                100678,
+                497335,
+                136021,
+                100680,
+                22349
+              ],
+              [
+                17054,
+                22159,
+                4803,
+                9519,
+                1319
+              ],
+              [
+                483,
+                226,
+                36,
+                211,
+                13
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114687093,
+              14646169,
+              3971717
+            ],
+            "pairs": [
+              [
+                100477,
+                496950,
+                136441,
+                100703,
+                22327
+              ],
+              [
+                17162,
+                22139,
+                4722,
+                9579,
+                1272
+              ],
+              [
+                510,
+                235,
+                21,
+                193,
+                16
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.0804056,
+          0.0837698
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": [
+            0.721665,
+            0.7341488
+          ],
+          "at_least_one_extra": [
+            0.8030459,
+            0.8396468
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1766604,
+          0.1767293
+        ],
+        "bond_signed_expectation_per_start": [
+          0.000176438,
+          0.000176498
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114695308,
+            14640193,
+            3969306,
+            778740,
+            40391,
+            58818,
+            34972
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114692359,
+            14642293,
+            3970425,
+            778571,
+            39979,
+            46929,
+            47172
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6210678,
+            0.6331548
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4926105,
+            0.5048075
+          ]
+        }
+      },
+      "no_energy_filter": {
+        "terminal_reached_per_start": [
+          0.036364329,
+          0.036364346
+        ],
+        "gate_per_start": [
+          0.008436286,
+          0.008436293
+        ],
+        "extra_pair_given_terminal": [
+          0.0554835,
+          0.0554837
+        ],
+        "extra_pair_given_gate": [
+          0.0662656,
+          0.0662661
+        ],
+        "gate_and_extra_pair_per_start": [
+          0.000559036,
+          0.00055904
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.008436286,
+            0.008436293
+          ],
+          "eta": [
+            0.5292,
+            0.5292007
+          ],
+          "bell_overlap": [
+            0.6468999,
+            0.6469006
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": {
+          "per_start": [
+            0.007877248,
+            0.007877255
+          ],
+          "eta": [
+            0.5315243,
+            0.5315251
+          ],
+          "bell_overlap": [
+            0.6486432,
+            0.6486439
+          ]
+        },
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            0.000559036,
+            0.00055904
+          ],
+          "eta": [
+            0.4964436,
+            0.4964524
+          ],
+          "bell_overlap": [
+            0.6223326,
+            0.6223394
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.024763292,
+            0.024763304
+          ],
+          "eta": [
+            0.2032971,
+            0.2032974
+          ],
+          "bell_overlap": [
+            0.4024728,
+            0.4024731
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114692274,
+              14643602,
+              0
+            ],
+            "pairs": [
+              [
+                336133,
+                1932472,
+                1285460,
+                810733,
+                247236
+              ],
+              [
+                86076,
+                66830,
+                38759,
+                55123,
+                18609
+              ],
+              [
+                2464,
+                546,
+                221,
+                909,
+                252
+              ],
+              [
+                27,
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114692416,
+              14644965,
+              0
+            ],
+            "pairs": [
+              [
+                335907,
+                1929710,
+                1285132,
+                810030,
+                248727
+              ],
+              [
+                85994,
+                67356,
+                39007,
+                55424,
+                18750
+              ],
+              [
+                2440,
+                497,
+                243,
+                885,
+                231
+              ],
+              [
+                11,
+                1,
+                0,
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114690811,
+              14646585,
+              0
+            ],
+            "pairs": [
+              [
+                334763,
+                1931788,
+                1285278,
+                809144,
+                248021
+              ],
+              [
+                87026,
+                66927,
+                38808,
+                55284,
+                18909
+              ],
+              [
+                2402,
+                584,
+                246,
+                907,
+                225
+              ],
+              [
+                17,
+                1,
+                0,
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.0658352,
+          0.0668458
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": [
+            0.6460742,
+            0.6506962
+          ],
+          "at_least_one_extra": [
+            0.6120767,
+            0.6298843
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1567799,
+          0.1567805
+        ],
+        "bond_signed_expectation_per_start": [
+          0.001322641,
+          0.001322645
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114699614,
+            14641800,
+            0,
+            3744146,
+            406566,
+            451340,
+            274262
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114692984,
+            14644119,
+            0,
+            3747950,
+            406706,
+            363408,
+            362561
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6198901,
+            0.6241496
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4983888,
+            0.5027779
+          ]
+        }
+      },
+      "unpumped_host": {
+        "terminal_reached_per_start": [
+          0.145457336,
+          0.145457364
+        ],
+        "gate_per_start": [
+          0.000769064,
+          0.000769068
+        ],
+        "extra_pair_given_terminal": [
+          0.082103,
+          0.0821031
+        ],
+        "extra_pair_given_gate": [
+          1.0,
+          1.0
+        ],
+        "gate_and_extra_pair_per_start": [
+          0.000769064,
+          0.000769068
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.000769064,
+            0.000769068
+          ],
+          "eta": [
+            -1.7e-06,
+            1.7e-06
+          ],
+          "bell_overlap": [
+            0.2499987,
+            0.2500013
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": null,
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            0.000769064,
+            0.000769068
+          ],
+          "eta": [
+            -1.7e-06,
+            1.7e-06
+          ],
+          "bell_overlap": [
+            0.2499987,
+            0.2500013
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.141619116,
+            0.141619144
+          ],
+          "eta": [
+            -1e-07,
+            1e-07
+          ],
+          "bell_overlap": [
+            0.2499999,
+            0.2500001
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114695620,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8955991,
+                8962791,
+                0,
+                0
+              ],
+              [
+                390417,
+                535338,
+                534037,
+                49664,
+                49395
+              ],
+              [
+                22131,
+                8800,
+                8825,
+                2127,
+                2177
+              ],
+              [
+                314,
+                33,
+                41,
+                14,
+                12
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114697620,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8958654,
+                8958822,
+                0,
+                0
+              ],
+              [
+                390738,
+                533902,
+                534885,
+                49481,
+                49332
+              ],
+              [
+                21899,
+                8847,
+                8757,
+                2185,
+                2178
+              ],
+              [
+                317,
+                34,
+                40,
+                20,
+                16
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114695812,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8960376,
+                8958662,
+                0,
+                0
+              ],
+              [
+                389490,
+                535163,
+                534928,
+                49514,
+                49194
+              ],
+              [
+                22225,
+                8714,
+                8887,
+                2091,
+                2210
+              ],
+              [
+                350,
+                39,
+                35,
+                20,
+                18
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.99997,
+          1.0
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": null,
+          "at_least_one_extra": [
+            0.2426775,
+            0.2601511
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1938147,
+          0.1938186
+        ],
+        "bond_signed_expectation_per_start": [
+          0.000149056,
+          0.00014906
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114694810,
+            0,
+            0,
+            19419875,
+            20756,
+            51144,
+            31143
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114692283,
+            0,
+            0,
+            19422491,
+            20624,
+            41173,
+            41157
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6151845,
+            0.6278509
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4935769,
+            0.5066174
+          ]
+        }
+      }
+    },
+    "-1": {
+      "two_energy_pass": {
+        "terminal_reached_per_start": [
+          0.006798701,
+          0.006798742
+        ],
+        "gate_per_start": [
+          0.000998697,
+          0.000998736
+        ],
+        "extra_pair_given_terminal": [
+          0.0607686,
+          0.0607746
+        ],
+        "extra_pair_given_gate": [
+          0.0815211,
+          0.0815625
+        ],
+        "gate_and_extra_pair_per_start": [
+          8.1418e-05,
+          8.1457e-05
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.000998697,
+            0.000998736
+          ],
+          "eta": [
+            0.646533,
+            0.646596
+          ],
+          "bell_overlap": [
+            0.7348997,
+            0.7349471
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": {
+          "per_start": [
+            0.00091726,
+            0.000917299
+          ],
+          "eta": [
+            0.6364806,
+            0.6365488
+          ],
+          "bell_overlap": [
+            0.7273604,
+            0.7274117
+          ]
+        },
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            8.1418e-05,
+            8.1457e-05
+          ],
+          "eta": [
+            0.7593501,
+            0.7601741
+          ],
+          "bell_overlap": [
+            0.8195125,
+            0.8201306
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.004918924,
+            0.004918965
+          ],
+          "eta": [
+            0.5728391,
+            0.5728514
+          ],
+          "bell_overlap": [
+            0.6796293,
+            0.6796386
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114701756,
+              14638270,
+              3965539
+            ],
+            "pairs": [
+              [
+                100552,
+                497229,
+                136094,
+                100283,
+                22435
+              ],
+              [
+                17200,
+                21960,
+                4813,
+                9341,
+                1281
+              ],
+              [
+                510,
+                226,
+                35,
+                184,
+                16
+              ],
+              [
+                2,
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114694157,
+              14643619,
+              3967439
+            ],
+            "pairs": [
+              [
+                100446,
+                497620,
+                135922,
+                100807,
+                22332
+              ],
+              [
+                16905,
+                21894,
+                4873,
+                9424,
+                1286
+              ],
+              [
+                518,
+                217,
+                23,
+                234,
+                9
+              ],
+              [
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114690141,
+              14641638,
+              3973927
+            ],
+            "pairs": [
+              [
+                100659,
+                496797,
+                136229,
+                100924,
+                22350
+              ],
+              [
+                16916,
+                21737,
+                4793,
+                9296,
+                1254
+              ],
+              [
+                545,
+                238,
+                23,
+                238,
+                16
+              ],
+              [
+                5,
+                1,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.0794648,
+          0.0827707
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": [
+            0.7210008,
+            0.7334473
+          ],
+          "at_least_one_extra": [
+            0.8036123,
+            0.8397685
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1766723,
+          0.1767174
+        ],
+        "bond_signed_expectation_per_start": [
+          0.000176448,
+          0.000176488
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114697368,
+            14639482,
+            3968750,
+            778379,
+            39636,
+            59013,
+            35100
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114705023,
+            14632695,
+            3967822,
+            778882,
+            39418,
+            46904,
+            46984
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6210443,
+            0.6330178
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4934686,
+            0.5056794
+          ]
+        }
+      },
+      "no_energy_filter": {
+        "terminal_reached_per_start": [
+          0.036364329,
+          0.036364346
+        ],
+        "gate_per_start": [
+          0.008436286,
+          0.008436293
+        ],
+        "extra_pair_given_terminal": [
+          0.0554835,
+          0.0554837
+        ],
+        "extra_pair_given_gate": [
+          0.0662656,
+          0.0662661
+        ],
+        "gate_and_extra_pair_per_start": [
+          0.000559036,
+          0.00055904
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.008436286,
+            0.008436293
+          ],
+          "eta": [
+            0.5292,
+            0.5292007
+          ],
+          "bell_overlap": [
+            0.6468999,
+            0.6469006
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": {
+          "per_start": [
+            0.007877248,
+            0.007877255
+          ],
+          "eta": [
+            0.5315243,
+            0.5315251
+          ],
+          "bell_overlap": [
+            0.6486432,
+            0.6486439
+          ]
+        },
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            0.000559036,
+            0.00055904
+          ],
+          "eta": [
+            0.4964436,
+            0.4964524
+          ],
+          "bell_overlap": [
+            0.6223326,
+            0.6223394
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.024763292,
+            0.024763304
+          ],
+          "eta": [
+            0.2032971,
+            0.2032974
+          ],
+          "bell_overlap": [
+            0.4024728,
+            0.4024731
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114693735,
+              14644747,
+              0
+            ],
+            "pairs": [
+              [
+                336651,
+                1932016,
+                1284414,
+                807884,
+                247484
+              ],
+              [
+                86109,
+                67525,
+                38954,
+                55099,
+                18647
+              ],
+              [
+                2453,
+                530,
+                237,
+                973,
+                252
+              ],
+              [
+                16,
+                1,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114695475,
+              14639408,
+              0
+            ],
+            "pairs": [
+              [
+                335305,
+                1932889,
+                1284689,
+                811381,
+                247955
+              ],
+              [
+                86349,
+                67047,
+                38800,
+                55249,
+                18676
+              ],
+              [
+                2536,
+                551,
+                228,
+                916,
+                248
+              ],
+              [
+                21,
+                2,
+                0,
+                3,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114699708,
+              14637242,
+              0
+            ],
+            "pairs": [
+              [
+                336261,
+                1931513,
+                1284589,
+                809347,
+                248311
+              ],
+              [
+                86603,
+                67528,
+                38642,
+                54944,
+                18668
+              ],
+              [
+                2428,
+                559,
+                242,
+                869,
+                257
+              ],
+              [
+                16,
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.06567,
+          0.0666798
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": [
+            0.6460142,
+            0.6506376
+          ],
+          "at_least_one_extra": [
+            0.6123836,
+            0.6302144
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1567799,
+          0.1567805
+        ],
+        "bond_signed_expectation_per_start": [
+          0.001322641,
+          0.001322645
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114691443,
+            14644310,
+            0,
+            3749639,
+            406896,
+            451602,
+            273838
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114690233,
+            14645345,
+            0,
+            3749701,
+            406130,
+            363388,
+            362931
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6203904,
+            0.6246493
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4981206,
+            0.5025086
+          ]
+        }
+      },
+      "unpumped_host": {
+        "terminal_reached_per_start": [
+          0.145457336,
+          0.145457364
+        ],
+        "gate_per_start": [
+          0.000769064,
+          0.000769068
+        ],
+        "extra_pair_given_terminal": [
+          0.082103,
+          0.0821031
+        ],
+        "extra_pair_given_gate": [
+          1.0,
+          1.0
+        ],
+        "gate_and_extra_pair_per_start": [
+          0.000769064,
+          0.000769068
+        ],
+        "spin_on_gate": {
+          "per_start": [
+            0.000769064,
+            0.000769068
+          ],
+          "eta": [
+            -1.7e-06,
+            1.7e-06
+          ],
+          "bell_overlap": [
+            0.2499987,
+            0.2500013
+          ]
+        },
+        "spin_on_gate_with_zero_extra_pairs": null,
+        "spin_on_gate_with_extra_pair": {
+          "per_start": [
+            0.000769064,
+            0.000769068
+          ],
+          "eta": [
+            -1.7e-06,
+            1.7e-06
+          ],
+          "bell_overlap": [
+            0.2499987,
+            0.2500013
+          ]
+        },
+        "spin_on_single_with_other_charge": {
+          "per_start": [
+            0.141619116,
+            0.141619144
+          ],
+          "eta": [
+            -1e-07,
+            1e-07
+          ],
+          "bell_overlap": [
+            0.2499999,
+            0.2500001
+          ]
+        },
+        "pauli_counts": [
+          {
+            "early": [
+              114694628,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8957249,
+                8963267,
+                0,
+                0
+              ],
+              [
+                389392,
+                535720,
+                534217,
+                49517,
+                49173
+              ],
+              [
+                22018,
+                8958,
+                8752,
+                2182,
+                2197
+              ],
+              [
+                347,
+                25,
+                47,
+                17,
+                21
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114698853,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8958528,
+                8957978,
+                0,
+                0
+              ],
+              [
+                390189,
+                534374,
+                534414,
+                49424,
+                49361
+              ],
+              [
+                22018,
+                8931,
+                8908,
+                2180,
+                2139
+              ],
+              [
+                334,
+                28,
+                28,
+                21,
+                19
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "early": [
+              114690655,
+              0,
+              0
+            ],
+            "pairs": [
+              [
+                0,
+                8957544,
+                8964848,
+                0,
+                0
+              ],
+              [
+                390969,
+                535488,
+                534821,
+                49493,
+                49290
+              ],
+              [
+                22208,
+                8926,
+                8726,
+                2198,
+                2131
+              ],
+              [
+                323,
+                34,
+                44,
+                13,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sampled_extra_pair_given_gate": [
+          0.9999699,
+          1.0
+        ],
+        "sampled_bell_overlap": {
+          "no_extra": null,
+          "at_least_one_extra": [
+            0.2429491,
+            0.2604299
+          ]
+        },
+        "bond_signed_expectation_given_gate": [
+          0.1938147,
+          0.1938186
+        ],
+        "bond_signed_expectation_per_start": [
+          0.000149056,
+          0.00014906
+        ],
+        "pair_count_rival_signed_expectation": 0,
+        "bond_counts": {
+          "coherent": [
+            114694195,
+            0,
+            0,
+            19420402,
+            21125,
+            51131,
+            30875
+          ],
+          "pair_count_recorded_then_forgotten": [
+            114697529,
+            0,
+            0,
+            19417187,
+            20761,
+            41146,
+            41105
+          ]
+        },
+        "sampled_bond_plus_given_nonzero": {
+          "coherent": [
+            0.6171511,
+            0.6298261
+          ],
+          "pair_count_recorded_then_forgotten": [
+            0.4937258,
+            0.5067726
+          ]
+        }
+      }
+    }
+  }
+}

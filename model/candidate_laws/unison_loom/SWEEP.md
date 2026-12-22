@@ -28,7 +28,7 @@ Hold the last setting fixed. At the other four edges take zero or a
 quarter turn in the traversal direction. The [exact certificate](quotient.json)
 exhibits nine of the resulting products spanning the complex three-block
 matrix space and four spanning the two-block space. Under the
-[same algebraic reduction](../unison_weave/algebra.py) the row
+[same algebraic reduction](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/algebra.py) the row
 determinants are respectively 15 and 80 modulo 101. The square roots
 and imaginary unit satisfy their defining relations there. Thus the
 original minors cannot be zero. The complex trace pairing is

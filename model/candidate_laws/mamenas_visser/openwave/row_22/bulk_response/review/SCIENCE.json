@@ -1,0 +1,165 @@
+{
+  "row": "OW-22",
+  "reviewer": "Independent Codex orbital reviewer",
+  "scientific_verdict": "Local Partial for separated fixed-polarization ground work on a routed candidate cycle, full criterion HOLD. Stationary local colour pattern and conditional cloud heralds alone establish no work law.",
+  "scope": "Finite source replenishment on the 12-port native cell, heralded triplet filters on disjoint tiles, and a separate mediated exchange-Hamiltonian calibration on selected native-edge cycles. All data are simulated.",
+  "checks": {
+    "stationary_compared_edges_and_faces": 2700,
+    "sibling_strengths": [
+      {
+        "distance": 1,
+        "interior_minmax": [
+          0.03387522957898478,
+          0.0395655754645371
+        ]
+      },
+      {
+        "distance": 2,
+        "interior_minmax": [
+          0.036084526366349935,
+          0.0460226888639306
+        ]
+      },
+      {
+        "distance": 3,
+        "interior_minmax": [
+          0.038616510331041284,
+          0.0428714179802048
+        ]
+      }
+    ],
+    "routed_bonds": 0,
+    "live_word_matrix_verified": true,
+    "twist_meter_gates": 34,
+    "perfect_cloud_bridge": [
+      0.44444444444444514,
+      0.22222222222222204,
+      0.11111111111111124,
+      0.2222222222222223
+    ],
+    "independent_opposite_pin_bounds": {
+      "5": {
+        "1": [
+          0.5384615384615384,
+          0.7928932188134524,
+          0.759402847953992
+        ],
+        "2": [
+          0.15555555555555556,
+          0.8749999999999998,
+          0.7928932188134523
+        ]
+      },
+      "10": {
+        "1": [
+          0.5151515151515151,
+          0.635691603231706,
+          0.621119140198438
+        ],
+        "2": [
+          0.11724137931034484,
+          0.6522409349774265,
+          0.6378559019292782
+        ],
+        "3": [
+          0.07555555555555556,
+          0.5483044811707664,
+          0.4435377159960854
+        ],
+        "4": [
+          0.06227106227106227,
+          0.49385511313679437,
+          0.4386936007058714
+        ],
+        "5": [
+          0.058823529411764705,
+          0.47745751406263137,
+          0.39821952183419485
+        ]
+      },
+      "20": {
+        "1": [
+          0.5068493150684932,
+          0.5647838088370689,
+          null
+        ],
+        "2": [
+          0.10724637681159421,
+          0.5683651114450639,
+          null
+        ],
+        "3": [
+          0.06324786324786325,
+          0.4473643263434173,
+          null
+        ],
+        "4": [
+          0.046658259773013876,
+          0.3697520972005307,
+          null
+        ],
+        "5": [
+          0.038183694530443756,
+          0.32067525427954435,
+          null
+        ],
+        "6": [
+          0.03324348607367475,
+          0.28871420168695927,
+          null
+        ],
+        "7": [
+          0.030204081632653063,
+          0.26774357453609743,
+          null
+        ],
+        "8": [
+          0.02835249042145594,
+          0.2544634561102216,
+          null
+        ],
+        "9": [
+          0.027346637102734665,
+          0.24708592579183827,
+          null
+        ],
+        "10": [
+          0.02702702702702703,
+          0.24471741852423234,
+          null
+        ]
+      }
+    }
+  },
+  "findings": [
+    "An independent 66-state backward ancestry operator reproduces all exact deposited sibling probabilities. Directly reducing 2,700 edge and face observations on both stations also confirms stationary source dependence, real/imaginary cycle signs, persistent postread correlations and the reset control. Physical tracial AA/BB readiness can be heralded before the live comparison with the announced matched marginals.",
+    "Projecting the full 27-dimensional three-qutrit system independently reproduces all six finite screening rounds and stationary volume fidelities. An unrestricted sharp bridge on two perfect clouds gives disposition probabilities 4/9, 2/9, 1/9, 2/9. Selection loss and the difference between the real triplet and a general SU(3) charged host are retained.",
+    "Three distinct measurements are required before crediting static work: the mediator-calibrated odd-bond energy, pinned polarization addresses and the constrained spectral minimum. The sum of the two arc SWAP-word norm bounds applies to arbitrary entanglement. The product twist separately gives a variational upper bound. Independently diagonalizing the entire opposite-pin subspace verifies the exact 5- and 10-site ground minima. All 34 two-lab twist meter checks across the three cycles pass.",
+    "At 10 sites the minima for separations one to five are 0.62111914, 0.63785590, 0.44353772, 0.43869360 and 0.39821952. The first step rises. At 20 sites the adjacent lower bound 0.50684932 exceeds the opposite upper bound 0.24471742. Thus constrained ground work varies with separation; the geometry does not produce a positive confining string slope. The separate rerun verifies all 35 declared mediator bond paths on the actual 240-port carrier, every retained directional shuttle word, and the full three-colour-register double-negative contraction against the calibrated phase in both laboratories.",
+    "These fixed orthogonal two-level preparations are an operationally specified material source. No measurement identifies them with a fundamental colour/anticolour pair carrying a static flux tube, and the physical length and energy scales remain open. The cycle work, the driven persistent-cell medium and the screened-triple filters cannot be combined into a single force law without a coupling theorem on the same source."
+  ],
+  "execution": {
+    "native_bulk_replay": 0,
+    "bulk_headline": 0,
+    "no_delivery_mutation": 1,
+    "native_mediated_exchange": 0,
+    "independent_script": 0,
+    "parked_mediated_hand_raw_gate": 1
+  },
+  "inputs_sha256": {
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/README.md": "e2e9503d435bd47da9691ed13f9817141011bfd1a7e7f900236b768fe6a56aaa",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/PROOF.md": "ef6db534ed2d2a6e9657faaefa90f891e83c7f90e232203fa1617a5ad4571984",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/RECORDS.json": "e4edbdb7e639d99e388bc4edd489b04bc62a2fdfdf09176e4280c3ca72e5bb67",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/INFERENCE.json": "748d21fc206e5b3efdd0948d3461543216887c35a993ee622c295ee599142854",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/medium.py": "c1891a1df7b4328137b36950450110bef0bd19dacfef8497f5db1a0ae98248f6",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/screening.py": "56cd2eac7ac2f343defe2576ce6632c31d9e231e6505059490ede6c126271616",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/posting.py": "9ddde29de59d979722aa7ea3439d80023e6fd23ea6d7c438a38ff62b01adace3",
+    "model/candidate_laws/mamenas_visser/openwave/row_22/bulk_response/review/audit_check.py": "aad92c7f1d130ea3b9c8dabccc3176035e59da96f32a917f1675d3c1be889438",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/RESULTS.json": "6f29e30ee4b08af44846579109a70855143319e90e38d0c592d41f690f2fe402",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/instrument.py": "3e088436709d9ea1af297fdb27dcb6a6766288b3109e4bbd99b4e91617b54fe8",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/rings.py": "4a0038363455e91705ee3846ed0bc345d6213f570510e70f236f333257211e77",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/headline.py": "09e464eec35c12ad6d2214266bdc6afbda1b8423805b3c9dfe1d2e64c68e637f",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/composition.py": "45fa30dfae60734305008339b2b7905755141766d859a6e6a95d1b9057f45704",
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mediated_exchange/__main__.py": "3decbbf18e977f0ac89c033b076d4866a5af0a085526c896c403b85b0d86ceb0"
+  }
+}

@@ -1,5 +1,7 @@
 # Unison Spindle
 
+**Spindle is the experimental reference.** Its [theorem and evidence table](CHAIN.md) distinguishes the Born probabilities supplied for the hand from the field predictions tested on settled histories. The [complete law we seek](../README.md#criteria-for-one-law) must explain how quantum mechanics and curved 3+1D spacetime both emerge from the same exchanges.
+
 **Can the observer follow a particle?** On L3-1804 a vacancy
 returns to 494 via 506 and 500 within three active writes.
 [Twenty-four complete settlements](three_station/README.md)
@@ -465,7 +467,7 @@ no influence on later loads or links. Each subsequent delivery write
 advances the same clock until that home's first empty check.
 
 [Spindle](law.py) replaces the free turn throughout by
-$\exp(-i\pi G/6)$. In the [instrument frame](../chime/ports.py)
+$\exp(-i\pi G/6)$. In the [instrument frame](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py)
 take port 1 of the available face and its opposite. With
 $A=n_1 n_1^T$, $B=0_3\oplus I_2$ and $\rho=(3+\sqrt5)/2$, use
 
@@ -488,7 +490,7 @@ this modular parameter to a physical clock need to be specified.
 The signs test the angles. They supply no SI second or cosmic epoch.
 
 **Gauge scope.** The [three reversible port directions and their
-brackets](../unison_weave/ALGEBRA.md) are unchanged. A single free
+brackets](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md) are unchanged. A single free
 turn generally fails to commute with them. Twelve consecutive free
 turns act centrally on the two blocks. On the supported quiet paths
 put eleven identity pulse triples before each desired triple.

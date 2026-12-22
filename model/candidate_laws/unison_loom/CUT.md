@@ -1,6 +1,6 @@
 # The electric reading and the information left to another home
 
-**2a · Observer measurements, 2b · Agreement.** The [four-home comparison](../unison_weave/GATE.md)
+**2a · Observer measurements, 2b · Agreement.** The [four-home comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/GATE.md)
 in [Learn, Outputs 20](https://learn.floatingpragma.ai/book/outputs/chapter/20)
 gives a small instance of the [finite stock bound](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 (prop:finite-record-bound). Loom offers a second instrument for the varying

@@ -1,0 +1,38 @@
+{
+  "19": {
+    "command": "python -I -B headline.py",
+    "seconds": 0.089,
+    "clean_exit": 0,
+    "repeat_stdout_sha256": "3b2df77fe42128366cfe480ff67eb73cfe4305fb9f6e63be2773463edffca1d7",
+    "alteration": "The held high mixture gives the same complete late native tag bank as the low mixture.",
+    "perturbation_exit": 1,
+    "scientific_gate": "    assert lo < math.log(2) / 12 < hi and lo > 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  },
+  "26": {
+    "command": "python -I -B replay.py",
+    "seconds": 0.088,
+    "clean_exit": 0,
+    "repeat_stdout_sha256": "302b6a10ce57ef75a026b863299581986c0b1103b0c2650fbf6369cb7d08243d",
+    "alteration": "Both positive volume-matched arms use the unadjusted belt population.",
+    "perturbation_exit": 1,
+    "scientific_gate": "    raise ValueError(message)\nValueError: three-sign frequencies"
+  },
+  "27": {
+    "command": "python -I -B verify.py",
+    "seconds": 0.755,
+    "clean_exit": 0,
+    "repeat_stdout_sha256": "1fc002db9bc4c1f14a4061285db60e61343c1c311434a5c2b0cc61ed287b2d0f",
+    "alteration": "Every high-collar held launch has the complete sham timing history in both directions.",
+    "perturbation_exit": 1,
+    "scientific_gate": "    assert all(\n           ^^^^\nAssertionError"
+  },
+  "28": {
+    "command": "python -I -B check.py",
+    "seconds": 0.372,
+    "clean_exit": 0,
+    "repeat_stdout_sha256": "81519519e97666dd19ed974ea06db7e58808cd3d5805a5dd3e7b195de00ca6be",
+    "alteration": "All released H0 readings move up four percent, with chain labels, sample weights and vacuum fractions retained.",
+    "perturbation_exit": 1,
+    "scientific_gate": "    assert 5.75 < z1 < 5.78 and -4.29 < z0 < -4.28\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+  }
+}

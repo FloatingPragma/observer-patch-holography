@@ -1,0 +1,29 @@
+{
+  "title": "Charge radius of the nucleon candidates",
+  "question": "Can a neutral face have a measurable internal charge distribution, and does its signed radius match the neutron?",
+  "targets": [
+    "neutron",
+    "proton"
+  ],
+  "readout": "Two stations combined a three-path spatial probe with a colour-determinant reading. They retained forward and lost probes, changed the centre and momentum, and gave two copies either the same or independent orientations.",
+  "result": "On 79 eligible held neutral faces the centroid radius was consistent with zero. Using the centre of recorded repair effort gave +0.03587 / +0.03599 fm² with a separate level-12 proton length calibration. The measured neutron value is −0.1155(17) fm².",
+  "scope": "Each level provided 80 predetermined cells. The native sector words and repair histories set the faces and effort weights. A supplied signed spatial contact selects the material charges and a fixed face chart defines lengths. Radius intervals cover instrumental sampling on these faces.",
+  "remaining": "An electric nucleon radius requires the measure of position and an electromagnetic current on an identified, bound object. A different population or spatially distributed current has a different prediction.",
+  "rows": [
+    {
+      "label": "A neutral source scatters",
+      "measurement": "The held neutral face had zero forward intensity at zero momentum and 1.173% at one inverse edge. The two stations' signed amplitude about the face centroid was compatible with zero in both cases.",
+      "interpretation": "Neutrality permits the measured internal separation of opposite signed material charge."
+    },
+    {
+      "label": "Repair-centred neutral radius",
+      "measurement": "Both stations' 99% intervals fell between +0.03148 and +0.04055 fm². 28 of 79 individual neutral faces had negative moments, four had zero and 47 had positive moments.",
+      "interpretation": "The prespecified average misses the negative physical neutron radius. Choosing faces by the sign of their result would change the preparation."
+    },
+    {
+      "label": "Composite or point",
+      "measurement": "At three inverse edges the positive face and displaced unit point had the same one-probe data. A pair of co-oriented probes gave a double-click excess of 0.00700 / 0.00698 on the face, consistent with zero on both point controls.",
+      "interpretation": "The joint measurement distinguishes this face from a point with a fixed isotropic gain. A shared fluctuating gain also contributes to the two-probe covariance."
+    }
+  ]
+}

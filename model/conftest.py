@@ -26,8 +26,17 @@ from pathlib import Path
 
 import numpy as np
 import pytest
+from tools.historical_replay_checks import historical_checks, is_frozen
 
 MODEL = Path(__file__).resolve().parent
+FROZEN_CHECKS = historical_checks()
+
+
+def pytest_ignore_collect(collection_path):
+    if collection_path.name.startswith("test_") and collection_path.suffix == ".py":
+        if is_frozen(collection_path, FROZEN_CHECKS):
+            return True
+    return None
 
 # Rewrite asserts in every module of this tree, so a receipt compared inside a reader is seen like one in a test.
 pytest.register_assert_rewrite(*sorted(

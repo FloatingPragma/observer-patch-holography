@@ -1,0 +1,241 @@
+{
+  "shots_per_meter": 281474976710656,
+  "joint_confidence": 0.99,
+  "width": 1.7633503031866518e-07,
+  "flight_scalar_comparison_upper": 12528,
+  "reference": {
+    "80/8": {
+      "gap": "1947/274",
+      "reference_ordinary_gain": "274/1947",
+      "native_parity_gain": 0.0,
+      "reversed_entropy_tangent_by_strength": {
+        "0": -0.034573994063443636,
+        "1/16": -0.012018568395847029,
+        "1/4": 0.025494607482035136,
+        "1": 0.08598670486814641
+      },
+      "original_reference_entropy_tangent": {
+        "dense": -1.3877787807814457e-17,
+        "facing": 0.04022602771657857,
+        "reversed": -0.04022602771657849
+      },
+      "interior_binding_energy": 3.2373046875000813
+    },
+    "20/8": {
+      "gap": "3909/478",
+      "reference_ordinary_gain": "478/3909",
+      "native_parity_gain": 0.0,
+      "reversed_entropy_tangent_by_strength": {
+        "0": -0.03473168297647217,
+        "1/16": -0.01486819646182691,
+        "1/4": 0.01999732858551634,
+        "1": 0.07858138469457732
+      },
+      "original_reference_entropy_tangent": {
+        "dense": -1.3877787807814457e-17,
+        "facing": 0.04022602771657857,
+        "reversed": -0.04022602771657849
+      },
+      "interior_binding_energy": 3.2373046875000875
+    },
+    "80/0": {
+      "gap": "1851/274",
+      "reference_ordinary_gain": "274/1851",
+      "native_parity_gain": 0.0,
+      "reversed_entropy_tangent_by_strength": {
+        "0": -0.034573994063443636,
+        "1/16": -0.034113955945058505,
+        "1/4": -0.03271485712430533,
+        "1": -0.02680428959903869
+      },
+      "original_reference_entropy_tangent": {
+        "dense": -1.3877787807814457e-17,
+        "facing": 0.04022602771657857,
+        "reversed": -0.04022602771657849
+      },
+      "interior_binding_energy": 0.04980468750000132
+    }
+  },
+  "flight": {
+    "80/8": {
+      "region_arm_tests": 372,
+      "largest_residual_over_allowance": 0.051298665218359456,
+      "omissions_excluded_on_reversed_minus_dense": {
+        "outside_stock": 9,
+        "crossing_work": 9,
+        "both": 12
+      },
+      "selected_source_changes": {
+        "1/shell_10": {
+          "read": 3.237104325256041,
+          "predicted": 3.2378473760675774,
+          "completed": 3.2378473760675774,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0377955177132036,
+          "difference_radius": 0.07550300059654697
+        },
+        "4/shell_10": {
+          "read": 3.2367996698331467,
+          "predicted": 3.236218429918381,
+          "completed": 3.236218429918381,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0377955177132036,
+          "difference_radius": 0.07550300059654697
+        },
+        "0/seam": {
+          "read": 3.237310765425164,
+          "predicted": 3.2377176627526865,
+          "completed": 3.2216385493796906,
+          "outside": -0.01608508598033609,
+          "boundary": -5.972607340254399e-06,
+          "read_radius": 6.999169946889557e-05,
+          "difference_radius": 0.037858198173385024
+        },
+        "0/shell_10": {
+          "read": 3.2369382936550437,
+          "predicted": 3.2381305660881594,
+          "completed": 3.2381305660881594,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0377955177132036,
+          "difference_radius": 0.07550300059654697
+        }
+      },
+      "held_coherent_controls": {
+        "seam": {
+          "odd_minus_even": 1.000929375053488,
+          "radius": 0.0377955177132036
+        },
+        "separated": {
+          "odd_minus_even": -0.00021310590551593123,
+          "radius": 0.0377955177132036
+        }
+      }
+    },
+    "20/8": {
+      "region_arm_tests": 300,
+      "largest_residual_over_allowance": 0.10146878412985363,
+      "omissions_excluded_on_reversed_minus_dense": {
+        "outside_stock": 19,
+        "crossing_work": 16,
+        "both": 21
+      },
+      "selected_source_changes": {
+        "1/shell_4": {
+          "read": 3.237107863097492,
+          "predicted": 3.2375691729913,
+          "completed": 3.2375691729913,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0094488794283009,
+          "difference_radius": 0.01887575014913674
+        },
+        "4/shell_4": {
+          "read": 3.2372691063055754,
+          "predicted": 3.2371453549015428,
+          "completed": 3.2371453549015428,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0094488794283009,
+          "difference_radius": 0.01887575014913674
+        },
+        "12/shell_4": {
+          "read": 3.237332030856578,
+          "predicted": 3.2375383014348245,
+          "completed": 3.2375383014348245,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0094488794283009,
+          "difference_radius": 0.01887575014913674
+        },
+        "0/seam": {
+          "read": 3.2373014128563113,
+          "predicted": 3.237308280892506,
+          "completed": 3.1723384636459286,
+          "outside": -0.06497080969597846,
+          "boundary": -9.924494008828333e-07,
+          "read_radius": 6.999169946889557e-05,
+          "difference_radius": 0.009577206682381552
+        },
+        "0/shell_4": {
+          "read": 3.236967009768591,
+          "predicted": 3.2374521717700873,
+          "completed": 3.2374521717700873,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0094488794283009,
+          "difference_radius": 0.01887575014913674
+        }
+      },
+      "held_coherent_controls": {
+        "seam": {
+          "odd_minus_even": 1.0003500920334432,
+          "radius": 0.0094488794283009
+        },
+        "separated": {
+          "odd_minus_even": -0.00011710973831213778,
+          "radius": 0.0094488794283009
+        }
+      }
+    },
+    "80/0": {
+      "region_arm_tests": 372,
+      "largest_residual_over_allowance": 0.02814915230516604,
+      "omissions_excluded_on_reversed_minus_dense": {
+        "outside_stock": 7,
+        "crossing_work": 8,
+        "both": 9
+      },
+      "selected_source_changes": {
+        "1/shell_10": {
+          "read": 0.049824338533994705,
+          "predicted": 0.049804418520835725,
+          "completed": 0.049804418520835725,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0011426509964649503,
+          "difference_radius": 0.0022853019929299006
+        },
+        "4/shell_10": {
+          "read": 0.049808195177263315,
+          "predicted": 0.04980097154501095,
+          "completed": 0.04980097154501095,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0011426509964649503,
+          "difference_radius": 0.0022853019929299006
+        },
+        "0/seam": {
+          "read": 0.049804948684951,
+          "predicted": 0.04980572961758023,
+          "completed": 0.049558308779609206,
+          "outside": -0.00024717353156455957,
+          "boundary": 2.473064064645314e-07,
+          "read_radius": 2.1160203638239822e-06,
+          "difference_radius": 0.0011466160521631092
+        },
+        "0/shell_10": {
+          "read": 0.04980245528614091,
+          "predicted": 0.049814398101517554,
+          "completed": 0.049814398101517554,
+          "outside": 0.0,
+          "boundary": 0.0,
+          "read_radius": 0.0011426509964649503,
+          "difference_radius": 0.0022853019929299006
+        }
+      },
+      "held_coherent_controls": {
+        "seam": {
+          "odd_minus_even": 1.0000135877083949,
+          "radius": 0.0011426509964649503
+        },
+        "separated": {
+          "odd_minus_even": 2.3404468123544575e-05,
+          "radius": 0.0011426509964649503
+        }
+      }
+    }
+  }
+}

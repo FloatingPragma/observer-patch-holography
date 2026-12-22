@@ -1,0 +1,41 @@
+{
+  "scorecard": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m model evaluate --check",
+    "code": 0,
+    "observed": "evaluation files are current"
+  },
+  "private_links": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_private_links.py",
+    "code": 0,
+    "observed": "private links: 0 file(s)"
+  },
+  "documentation": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_docs_policy.py",
+    "code": 0,
+    "observed": "docs policy OK: 19 files, 0 known violation(s) exempted"
+  },
+  "registry": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B tools/check_observables.py",
+    "code": 0,
+    "observed": "observables: 179 (Demonstrated 8, Conditional 52, Partial 75, Open 44)\npremises: 177 (Demonstrated 46, Conditional 0, Partial 67, Open 64)\ncompletion: 32.8%"
+  },
+  "research_and_stage_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/candidate_laws/mamenas_visser/openwave openwave/mamenas_visser",
+    "code": 0,
+    "observed": "........................................................................ [ 13%]\n........................................................................ [ 26%]\n........................................................................ [ 39%]\n........................................................................ [ 52%]\n........................................................................ [ 65%]\n........................................................................ [ 78%]\n........................................................................ [ 91%]\n.................................................                        [100%]\n553 passed in 66.26s (0:01:06)"
+  },
+  "evaluation_tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m pytest -q model/evaluation",
+    "code": 0,
+    "observed": "...................................................                      [100%]\n51 passed in 30.68s"
+  },
+  "finite_lean": [
+    {
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_31/three_coordinate_orbitals/CubicWork.lean",
+      "sha256": "31bd111774e309a81d40899806875b6f81103658dd65775a6a4e49a6df9aa7d6",
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "previous_package_intact": true
+}

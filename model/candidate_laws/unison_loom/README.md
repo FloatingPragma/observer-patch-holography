@@ -606,13 +606,13 @@ and physical gravity remain open.
 
 ## Why this law
 
-Start with [the OPH papers](../unison_weave/PAPERS.md) and the
+Start with [the OPH papers](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/PAPERS.md) and the
 [Learn derivation map](https://learn.floatingpragma.ai/book/outputs/chapter/29).
 The twelve-port icosahedral cell is part of the framework. The local
 algebra follows under its response hypotheses. What should an observer
-measure on the next seam? [Weave](../unison_weave/TRANSPORT.md) lost
+measure on the next seam? [Weave](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/TRANSPORT.md) lost
 the previous turn there, and marking the transfer with a fresh sign
-spoiled [local continuity](../unison_weave/CONTINUITY.md).
+spoiled [local continuity](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/CONTINUITY.md).
 
 Loom keeps the ordinary oriented transfer and remembers a turn on each
 seam. The [action](ACTION.md) connects the Gauss comparison at a home
@@ -658,7 +658,7 @@ events and compare matched deliveries. No elapsed SI time follows.
 settled with matching load comparisons under both layer orders at
 the same draws. The two opening errors are independent with identical
 variance. Their difference cancels the common field signal. Hence
-the [Unison load argument](../unison_weave/CONSENSUS.md) applies.
+the [Unison load argument](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/CONSENSUS.md) applies.
 This is conditional on the specified enrollment and legal appointments.
 
 **2a · Observer measurements.** The [reader](READER.md) uses delivered

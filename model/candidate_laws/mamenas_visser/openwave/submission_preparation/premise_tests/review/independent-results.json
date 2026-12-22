@@ -1,0 +1,288 @@
+{
+  "OW-19": {
+    "held32": [
+      {
+        "native": {
+          "held_tags": [
+            8639,
+            5894
+          ],
+          "collar": 0.05806546052969512,
+          "source_calibrated_collar": 0.058046673197269555
+        },
+        "independent": {
+          "held_tags": [
+            2650,
+            2855
+          ],
+          "collar": -0.00433640051314663,
+          "source_calibrated_collar": -0.004334997451890805
+        },
+        "changed": {
+          "held_tags": [
+            8024,
+            7871
+          ],
+          "collar": 0.0032364355049338267,
+          "source_calibrated_collar": 0.0032353883421428935
+        }
+      },
+      {
+        "native": {
+          "held_tags": [
+            8663,
+            5957
+          ],
+          "collar": 0.05724048677353552,
+          "source_calibrated_collar": 0.057221966364958625
+        },
+        "independent": {
+          "held_tags": [
+            2711,
+            2869
+          ],
+          "collar": -0.0033422013711081346,
+          "source_calibrated_collar": -0.0033411199873109618
+        },
+        "changed": {
+          "held_tags": [
+            8038,
+            8181
+          ],
+          "collar": -0.0030249037725852104,
+          "source_calibrated_collar": -0.003023925051806756
+        }
+      }
+    ],
+    "held32_with_calibration_at_least_98": [
+      0.044152334690697154,
+      0.07038340458480447
+    ],
+    "sharp_one_copy_contrast": 2.3926876248808347e-07,
+    "certified_upper": 2.74479e-06,
+    "fresh_clock_means_after_32": {
+      "projected": [
+        {
+          "all": [
+            -0.0020751953125,
+            0.0039825439453125
+          ],
+          "tagged": [
+            -0.011359664452988466,
+            0.0005242922055225446
+          ]
+        },
+        {
+          "all": [
+            -0.0012969970703125,
+            0.00054931640625
+          ],
+          "tagged": [
+            -0.002136752136752137,
+            0.00042735042735042735
+          ]
+        }
+      ],
+      "native": [
+        {
+          "all": [
+            -0.0040283203125,
+            -0.0006103515625
+          ],
+          "tagged": [
+            0.009069240160455787,
+            -0.007790244753212022
+          ]
+        },
+        {
+          "all": [
+            -0.021392822265625,
+            0.007110595703125
+          ],
+          "tagged": [
+            -0.029164900381517592,
+            0.0054260279779567615
+          ]
+        }
+      ]
+    },
+    "active_sources_for_initial_equal_energy": [
+      1,
+      -1
+    ]
+  },
+  "OW-26": {
+    "final_pairs_at_initial_addresses": {
+      "1_native": 8192,
+      "1_exchange": 132,
+      "2_native": 8192,
+      "2_exchange": 128,
+      "3_native": 8192,
+      "3_exchange": 113
+    },
+    "min_irreducibility_witness": 0.001567816038376306,
+    "repeat_anisotropic_score": 0.2542944509294722,
+    "baseline_mesh": [
+      18.134213310276753,
+      6.609699531427603
+    ],
+    "volume_response_to_polar_length": 4.733018871139194,
+    "compensating_belt_slope": 0.4158004158004158,
+    "fixed_geometric_tangent": 0.0,
+    "analytical_entropy_tangent": 2.1972245773362196,
+    "held_readout_secants": {
+      "0.015625": {
+        "entropy": 2.1919390173775355,
+        "raw_clock_area": -0.0012020655188962337,
+        "raw_clock_volume": -0.0007396036209854628,
+        "fixed_volume_shape_area": 0.00015070971551267576,
+        "fixed_volume_shape_area_joint_99": [
+          -0.00012820958409065497,
+          0.0004296290402407976
+        ]
+      },
+      "0.03125": {
+        "entropy": 2.1762802501119722,
+        "raw_clock_area": 0.00014589953701715785,
+        "raw_clock_volume": -0.0002705106419398362,
+        "fixed_volume_shape_area": 0.0006406792992947885,
+        "fixed_volume_shape_area_joint_99": [
+          0.0004986184715107811,
+          0.0007827402323528077
+        ]
+      }
+    }
+  },
+  "OW-27": {
+    "internal": {
+      "quiet_16": [
+        0,
+        125,
+        256
+      ],
+      "quiet_64": [
+        0,
+        28,
+        64
+      ],
+      "low_16": [
+        1,
+        118,
+        256
+      ],
+      "low_64": [
+        0,
+        36,
+        64
+      ],
+      "high_16": [
+        6,
+        133,
+        256
+      ],
+      "high_64": [
+        0,
+        26,
+        64
+      ]
+    },
+    "polarimeter": {
+      "quiet_16": [
+        0,
+        119,
+        256
+      ],
+      "quiet_64": [
+        0,
+        28,
+        64
+      ],
+      "low_16": [
+        2,
+        139,
+        256
+      ],
+      "low_64": [
+        0,
+        28,
+        64
+      ],
+      "high_16": [
+        10,
+        130,
+        256
+      ],
+      "high_64": [
+        0,
+        36,
+        64
+      ]
+    },
+    "forward_possible_high_minus_low_by_48": [
+      -0.8116862177848816,
+      0.0,
+      0.7394083887338638
+    ],
+    "return_possible_high_minus_low_by_48": [
+      -0.7965616583824158,
+      0.0,
+      0.730782076716423
+    ],
+    "helicity": {
+      "paired_public_marks_in_supplied_tape_digests": 15777792,
+      "adjacent_reference_counts": [
+        0,
+        4002
+      ]
+    }
+  },
+  "OW-28": {
+    "measured_paths": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "6": 64,
+      "12": 4096,
+      "13": 8192
+    },
+    "isolated_samples": {
+      "12": {
+        "isolated": 1233,
+        "n": 10240,
+        "joint_99": [
+          0.11154304728570347,
+          0.12969444524135865
+        ]
+      },
+      "13": {
+        "isolated": 1296,
+        "n": 10240,
+        "joint_99": [
+          0.11749675746788672,
+          0.13603859676235358
+        ]
+      }
+    },
+    "base": 2.797289211682925,
+    "conditional_cut_correction": 3.1969019562090573,
+    "weighted_posterior_95": [
+      2.8899743161519558,
+      3.0453023296649837
+    ],
+    "posterior_offsets": [
+      -4.2842892137934605,
+      5.762142693872285
+    ],
+    "necessary_loss_interval": [
+      0.032071255426394996,
+      0.08144121375605518
+    ],
+    "held_amplitudes": {
+      "12": 3.1802199986269737,
+      "13": 3.202620922141453
+    },
+    "variance_coefficient": 0.15625,
+    "preparation_bound": 9.965985309109198e-122,
+    "one_sided_corruption_detected": true
+  }
+}

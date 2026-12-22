@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "payload_sha256": "b542d17f162ae709a1f50edaa9540b0e1adf53997ce4779444bf1afe8c91e113",
+  "science_commit": "549905e0b56d5ce2dd7fbc0c8eec3200e2b28415",
+  "source_bundle_sha256": "0d6bcbca7f257f5d3e95e3abbd552de903505cfc231e80b55701b7ae9a4fcb5d",
+  "public_openwave_commit": "88bc21747808ac6acca23d35e8f2c2372a4906e5",
+  "published_m10_law": "Interval Echo",
+  "candidate": "Mamenas–Visser",
+  "shared_full_credit_filing": "HOLD",
+  "scope": "Seven local retrospective scientific review packages. No external filing or prospective held acquisition.",
+  "review_files_sha256": {
+    "reviews/angular.md": "35159fbc817d306952fc90e70a7aac8a2b0ff1a86dc7c7993a1dfc022e0a99f4",
+    "reviews/angular_check.py": "a4aa8084a15fdde27c44b2a298480e11e75167c2cf1a05f84d4d9bc1c8b79a43",
+    "reviews/delivery.md": "e9c43dc5e25c6699182b427e22962b02ef36b36a911591bd63bf6afde7bc2831",
+    "reviews/energy.md": "dd098cad7255b48873a97a6c12720cf1539df4a2a4a6cab7f71f21f1063a6844",
+    "reviews/energy_check.py": "9c2c1f2490ffed2d149170b99a80678f175ff1bbd9f666e6c040a4ae8cf9f8aa",
+    "reviews/stability.md": "e08555e24398322a828caca5a8f7493c6da5c92f62c3a9aad3cf76ad695ee141",
+    "reviews/stability_check.py": "4bc82da49354dec8a3898793c7b34115e676ad5f660584512eed3c5b36e220b2"
+  },
+  "rows": {
+    "OW-01": {
+      "local_grade": "partial",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "The same excitation must carry a signed whole electric deposit with the topological obstruction to fractional splitting established on that preparation.",
+      "dossier_sha256": "ff03d23cd14e64e81484166559b66d7947a5514d5f32251691ad9f345b1b9045",
+      "packet_sha256": "03d2a794c9310c0a3984dbb77ce366736055742e93241faa59e57243d9107836",
+      "review_files": [
+        "reviews/angular.md",
+        "reviews/angular_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-02": {
+      "local_grade": "partial",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "A dynamically selected localized rest source and a second independent observable validated with the same scale remain open.",
+      "dossier_sha256": "45ea42be7f6819dbc7bbda85101ae520957fab1d2dccdcd08b7fa0e0d91fc512",
+      "packet_sha256": "ad5e19a05068c09527d5a68c6c788566566b75bc7ec13f483eb30fa52d79fabc",
+      "review_files": [
+        "reviews/energy.md",
+        "reviews/energy_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-03": {
+      "local_grade": "partial",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "An independent source rest energy and a phase-lift measurement are required to test the frequency relation.",
+      "dossier_sha256": "870fd69f7a4f12514b0d9d90417455ffd5ac653ffe1d4b71c0854df5ce71495a",
+      "packet_sha256": "10aebf4a3d4f1fc3050ea1a688430599ea145ed12c8b5552b5872d49d372bf6e",
+      "review_files": [
+        "reviews/energy.md",
+        "reviews/energy_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-04": {
+      "local_grade": "demonstrated",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "Historical independent justification of the addressed endpoint rule and prospective registration are outstanding for the nominated release.",
+      "dossier_sha256": "3e23880a53162d8071e8970f0d6bd93063830792fd63a805e0a5f6ec9af3180e",
+      "packet_sha256": "17c120ebae16340eba5ab6b30b7e36d2b986cc0068d5d5592f0bb6da6090d7de",
+      "review_files": [
+        "reviews/stability.md",
+        "reviews/stability_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-05": {
+      "local_grade": "open",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "A stationary source dipole, calibrated gyromagnetic factor and Larmor response remain open.",
+      "dossier_sha256": "d606018f8e44011dbf3ef7b70e776258240b0af69b2297d674dabfcb8b62e14d",
+      "packet_sha256": "2b0b096399d195881df4523186974eb105c167855d679ac4d7e807722023f291",
+      "review_files": [
+        "reviews/stability.md",
+        "reviews/stability_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-06": {
+      "local_grade": "open",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "Selection and preservation of an electron source carrying field angular momentum ℏ/2 remain open.",
+      "dossier_sha256": "266bd52f5f604eeba0a011e555ee7db429a0bbd6257995399bbbcaa02bb9a464",
+      "packet_sha256": "a48a3af640510fceea6c9f2fb5ffacab1dc6b69df998d7339e06233e28125d3a",
+      "review_files": [
+        "reviews/angular.md",
+        "reviews/angular_check.py",
+        "reviews/delivery.md"
+      ]
+    },
+    "OW-07": {
+      "local_grade": "open",
+      "verdict": "HOLD",
+      "scientific_scope_review": "independent",
+      "remaining": "A whole-source minus sign on a physical 2π rotation or exchange remains open.",
+      "dossier_sha256": "12ffafe98ec286895154103a4e9a87ca1942a5884db0704361781d2933ff5324",
+      "packet_sha256": "4b955f38ab1ad90310a5d8da4bca92c3d046f7c25ddec1a2a2ad73d08e729455",
+      "review_files": [
+        "reviews/angular.md",
+        "reviews/angular_check.py",
+        "reviews/delivery.md"
+      ]
+    }
+  }
+}

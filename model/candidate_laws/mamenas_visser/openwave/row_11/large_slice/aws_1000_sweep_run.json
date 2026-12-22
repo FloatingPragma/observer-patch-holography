@@ -1,0 +1,191 @@
+{
+  "schema": "oph.mamenas-visser.lss202.aws-fixed-sweeps-run.v1",
+  "summary": {
+    "level": 202,
+    "arm": "native",
+    "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "radius": 2582,
+    "halo_radius": 3582,
+    "core_owners": 10003960,
+    "initial_owners": 19251460,
+    "sweeps": 1000,
+    "threads": 192,
+    "owner_sweeps": 14382334000,
+    "comparison_banks_computed": 453036584250,
+    "archive_bytes": 370686901536,
+    "evolve_seconds": 839.080100053,
+    "minimum_draw_margin": 1.304512053934559e-14,
+    "library_sha256": "35c96db739d4ec2b82ac296948f562b432f0bcc191f9e3412921f1725f0dd179",
+    "topology_digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+    "records_sha256": {
+      "owner_bytes": "23bd75721888712d3c78ce87c9fc1aab9375827058a33fac4957a22b0e947dfd",
+      "words": "c946a527ac9cf693d1c5507d64db286a219e2ed4a7b0302a81eb3d01664f9533",
+      "sign_banks": "114142e8117792208a4c5a784c0faa4004c76eddeae169f7fee14ddccdf9e3f2",
+      "click_words": "df1f7ebba8127da8f0ef4468270fa6f9dd031ec91eb5f90e5cfbf03d4df4a558"
+    },
+    "reference_values_compared": {
+      "words": 409,
+      "sign_banks": 647856,
+      "click_words": 39264
+    }
+  },
+  "source": {
+    "protocol_sha256": "f06bcb23ac369fc6e3c1d07d9b13cfeb32c106a70769fdebc2a915eb81947e04",
+    "bundle": "s3://oph-lss202-484819296236-us-east-1/bootstrap/20261130-c091c67393-visser-1000/bundle.tar.gz",
+    "bundle_sha256": "30ef23ddb3c12317becacec1c8a66ce085aeca2dd8a32d5806bb36840715ba54",
+    "publication_script": "s3://oph-lss202-484819296236-us-east-1/bootstrap/20261130-c091c67393-visser-1000/faster-publish.sh",
+    "publication_script_sha256": "8363cadf12a65e818f834c2c842b27779c1d839a0d7dc4973f36a9db0a081977"
+  },
+  "execution": {
+    "region": "us-east-1",
+    "availability_zone": "us-east-1a",
+    "instance_id": "i-0b3fd8f8bd0811160",
+    "instance_type": "r9gd.48xlarge",
+    "root_volume": "vol-04bae7a3dafbd9ac6",
+    "launch_utc": "2026-11-30T04:28:47+00:00",
+    "archive_verified_utc": "2026-11-30T05:09:52.808692+00:00",
+    "job_exit_utc": "2026-11-30T05:09:53Z",
+    "elapsed_launch_to_job_exit_seconds": 2466.0,
+    "on_demand_compute_usd_per_hour": 15.37728,
+    "estimated_compute_usd_to_job_exit": 10.53,
+    "publication_transfer": "aws-cli-crt",
+    "cleanup": {
+      "state": "terminated",
+      "root_volume": "vol-04bae7a3dafbd9ac6",
+      "root_volume_deleted": true,
+      "superseded_multipart_upload_removed": true,
+      "verified_at_utc": "2026-11-30T05:11:13.635338+00:00"
+    }
+  },
+  "archive": {
+    "prefix": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep",
+    "completion_marker": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/complete.json",
+    "objects": {
+      "full.records.npz": {
+        "bytes": 370686901536,
+        "crc64nvme": "G9rPmSB0wA4=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"e87e151f30d7ce0763530a4e244db944-7365\""
+      },
+      "full.topology.npz": {
+        "bytes": 131944426,
+        "crc64nvme": "Q15P9IcSyYY=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"9715bc331f2fe0f9df052cf01811102d-1\""
+      },
+      "full.geometry.json": {
+        "bytes": 743,
+        "crc64nvme": "ENLyQtfwSHY=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"c48814b52bcf060f409568fe244cbdfc\""
+      },
+      "full.run.json": {
+        "bytes": 57757,
+        "crc64nvme": "tZh/IDAjnno=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"58f9dbd7a61fd1f31a6651dcbf249ed5\""
+      },
+      "center.records.json": {
+        "bytes": 822370,
+        "crc64nvme": "Jde3VJFt6DQ=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"a1380c71e927ef7d2395234e9db83571\""
+      },
+      "center.clock.json": {
+        "bytes": 21377,
+        "crc64nvme": "xW/a85lcFeo=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"b324415084ea369028181f945052a610\""
+      },
+      "archive.sha256": {
+        "bytes": 502,
+        "crc64nvme": "tVc8tUfQQhY=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"67b8d9fb1f0c9141ed39545229df5c5d\""
+      },
+      "center.range-check.json": {
+        "bytes": 5985,
+        "crc64nvme": "Qeqn8omnouY=",
+        "checksum_type": "FULL_OBJECT",
+        "etag": "\"63464908f0b4388df385bfb96d6a202d\""
+      }
+    },
+    "geometry": {
+      "owners": 19251460,
+      "edges": 28869129,
+      "workers": 192,
+      "new_certificates": 19251460,
+      "reused_certificates": 0,
+      "graph_seconds": 84.022833736,
+      "certification_seconds": 64.784509025,
+      "total_seconds": 155.802381445,
+      "uncompressed_array_bytes": {
+        "address_suffixes": 77005840,
+        "distance": 77005840,
+        "neighbors": 231017520,
+        "reverse_slots": 57754380,
+        "ports": 57754380
+      },
+      "minimum_score_gap_lower_binary_exponent": -204,
+      "peak_rss_bytes_self": 8498933760,
+      "peak_rss_bytes_children": 4740018176,
+      "digest": "dfab41270907b65ccefe1db8819e8b532913a6ce5924d395bef95fcaeb7c6097",
+      "archived_certificates_compared": 128,
+      "reference_comparison_seconds": 4.580250076999988,
+      "archive_bytes": 131944426
+    },
+    "independent_client_verification": {
+      "s3_prefix": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep",
+      "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "archive_bytes": 370686901536,
+      "range_sweeps": [
+        1,
+        48,
+        100,
+        500,
+        1000
+      ],
+      "range_gets": 37,
+      "range_bytes": 413306,
+      "independent_center_sweeps": 1000,
+      "center_bank_sha256": "ae9c463ea6f07d72b362f8d71d9c74ccc1940331288593872361f8e6cc6b3951",
+      "center_click_sha256": "74c0e459a57f0c3cb7921f2c3c61539535a1009e2df809ca5086a9c7f0f0ff30",
+      "center_checkpoints": [
+        {
+          "sweep": 100,
+          "nonzero_banks": 30,
+          "detector_words": [
+            430,
+            754
+          ],
+          "reference_visits": 357.245165373
+        },
+        {
+          "sweep": 500,
+          "nonzero_banks": 30,
+          "detector_words": [
+            3503,
+            2557
+          ],
+          "reference_visits": 1811.782392055
+        },
+        {
+          "sweep": 1000,
+          "nonzero_banks": 32,
+          "detector_words": [
+            3677,
+            3455
+          ],
+          "reference_visits": 3599.93901066
+        }
+      ]
+    }
+  },
+  "observer_readout": {
+    "center_scope": "registered local comparisons and both detector records",
+    "comparison_copy_checks": 3000,
+    "detector_bits_replayed": 24000,
+    "completion_basis": "fixed-sweep cutoff",
+    "complete_history_settlement": "unestablished"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "experiment": "Mass-blind recoil on prepared Interval Echo periodic guides",
+  "record_type": "Simulated phase and detector records with finite numerical enclosures",
+  "aws_run": {
+    "instance_id": "i-0aecad44fe81882ef",
+    "instance_type": "c9g.8xlarge",
+    "region": "us-east-1",
+    "workers_used": 10,
+    "available_cpus": 32,
+    "launch_at_utc": "2026-11-30T02:52:59Z",
+    "science_started_at_utc": "2026-11-30T02:53:37+00:00",
+    "science_finished_at_utc": "2026-11-30T02:53:53+00:00",
+    "transport_status": "partial",
+    "terminal_receipt": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-dressed-recoil-ZYIBvx/complete.json",
+    "raw_records": {
+      "bytes": 901850,
+      "s3_uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-dressed-recoil-ZYIBvx/records.tar.gz",
+      "sha256": "33ecb4bc9bf0937c29a8600d9020b2b07a4c5748aad15bad8d3d79b7679618c1"
+    },
+    "source_bundle_uri": "s3://oph-lss202-484819296236-us-east-1/bootstrap/ZYIBvx/bundle.tar.gz",
+    "source_bundle_sha256": "9c61d09029add33f6b9be9490b730eed9d520a1dc691882b33d8dc6be64927c1",
+    "instance_state_verified": "terminated",
+    "root_volume_id": "vol-014a5a3e9443f0c36",
+    "root_volume_state_verified": "deleted",
+    "cleanup_verified_at_utc": "2026-11-30T02:55:05Z"
+  },
+  "recovery": {
+    "cause": "Four cosine-verdict NumPy booleans failed checkpoint JSON serialization.",
+    "method": "Same 64-task grid replayed locally with plain Python booleans; only four failed settings replaced.",
+    "records": {
+      "s3_uri": "s3://oph-lss202-484819296236-us-east-1/runs/20261130-dressed-recoil-ZYIBvx/recovered-records.tar.gz",
+      "sha256": "f73f97e915616c649bae8680fd8faba7a34a4ca3647f2910340e3065b4478604",
+      "bytes": 63709
+    }
+  },
+  "shell_correction": "Recomputed from the retained rest and moving intervals. The frozen derived shell field omitted one sharp reference in the sum of the two energies.",
+  "review": {
+    "cloud_cases": 60,
+    "recovered_cases": [
+      "L15-d03-k04",
+      "L15-d11-k04",
+      "L21-d03-k04",
+      "L31-d03-k04"
+    ],
+    "cloud_elapsed_seconds": 14.644575977000002,
+    "overall": {
+      "cases": 64,
+      "complete_basis": 10,
+      "tight_operator": 64,
+      "held_momenta": 256,
+      "operator_positive": 185,
+      "operator_negative": 0,
+      "operator_crosses_zero": 71,
+      "both_clocks_unwrapped": 236,
+      "cosine_excluded": 12,
+      "phase_ramp_clock_positive": 179,
+      "phase_ramp_clock_negative": 0,
+      "vacancy_flag_clock_positive": 153,
+      "vacancy_flag_clock_negative": 0
+    },
+    "by_dressing": {
+      "k04-d01": {
+        "cases": 5,
+        "complete_basis": 5,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 20,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k04-d03": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 8,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 20,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k04-d05": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 16,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 16,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k04-d07": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 20,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k04-d09": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 19,
+        "operator_negative": 0,
+        "operator_crosses_zero": 1,
+        "both_clocks_unwrapped": 18,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 17,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 7,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k04-d11": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 4,
+        "operator_negative": 0,
+        "operator_crosses_zero": 16,
+        "both_clocks_unwrapped": 16,
+        "cosine_excluded": 4,
+        "phase_ramp_clock_positive": 4,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 3,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d01": {
+        "cases": 5,
+        "complete_basis": 5,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 20,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d03": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 20,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d05": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 16,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 20,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 16,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d07": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 20,
+        "operator_negative": 0,
+        "operator_crosses_zero": 0,
+        "both_clocks_unwrapped": 20,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 18,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 11,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d09": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 0,
+        "operator_negative": 0,
+        "operator_crosses_zero": 20,
+        "both_clocks_unwrapped": 18,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 0,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 0,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d11": {
+        "cases": 5,
+        "complete_basis": 0,
+        "tight_operator": 5,
+        "held_momenta": 20,
+        "operator_positive": 2,
+        "operator_negative": 0,
+        "operator_crosses_zero": 18,
+        "both_clocks_unwrapped": 16,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 0,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 0,
+        "vacancy_flag_clock_negative": 0
+      },
+      "k08-d13": {
+        "cases": 4,
+        "complete_basis": 0,
+        "tight_operator": 4,
+        "held_momenta": 16,
+        "operator_positive": 0,
+        "operator_negative": 0,
+        "operator_crosses_zero": 16,
+        "both_clocks_unwrapped": 16,
+        "cosine_excluded": 0,
+        "phase_ramp_clock_positive": 0,
+        "phase_ramp_clock_negative": 0,
+        "vacancy_flag_clock_positive": 0,
+        "vacancy_flag_clock_negative": 0
+      }
+    },
+    "shell_checks": {
+      "width_contrast_momentum_groups": 40,
+      "common_shell_excluded_groups": 40,
+      "positive_recoil_triple_momentum_comparisons": 326,
+      "positive_recoil_triple_shell_excluded": 326,
+      "triples_positive_at_every_held_momentum": 74,
+      "such_triples_excluding_common_shell": 74
+    },
+    "largest_solved_basis": {
+      "case": "L21-d13-k08",
+      "solved_orbits": 7955,
+      "checked_orbits": 17133,
+      "all_orbits": 16628040,
+      "depth": 6
+    },
+    "largest_aperture_contrast_with_positive_recoil": {
+      "case": "L63-d05-k08",
+      "mode": 21,
+      "recoil": [
+        1.6312704326573724e-06,
+        1.6312864327405752e-06
+      ],
+      "phase_ramp": [
+        0.015703968542773505,
+        0.015703969005561785
+      ],
+      "vacancy_flag": [
+        3.464233015562896e-11,
+        3.465695031247488e-11
+      ],
+      "ratio_lower_bound": 453126094.5115766
+    }
+  }
+}

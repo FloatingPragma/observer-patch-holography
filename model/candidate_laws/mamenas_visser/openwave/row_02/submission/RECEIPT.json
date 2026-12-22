@@ -1,0 +1,86 @@
+{
+  "schema": "mamenas-visser.openwave.electron.local-receipt.v1",
+  "row": "OW-02",
+  "local_full_criterion": "HOLD",
+  "official_M10": "not yet tested on the adopted Interval Echo pin",
+  "outgoing_mark_requested": null,
+  "source_kind": "working scientific overlay over the public RER prerequisite",
+  "scientific_snapshot": "../../electron_submission/SCIENCE.json",
+  "source_snapshot_commit": "549905e0b56d5ce2dd7fbc0c8eec3200e2b28415",
+  "law_nomination": "2ce7905b302b3aa413e95aabb8b6e3c838082e41",
+  "source_sha256": {
+    "BALANCE_COUNTS.json.gz": "d60b9fc920d1a6720ab04a86aa6f87a08e7b521f6fe918185162109a5b494e52",
+    "COUNTS.json.gz": "6b48b6e2a69f93d9be9b82cb904559357cfc31b5884de9c26fcf4e0a03f29413",
+    "EXTRACT.py": "8176474a7939b856c675390ad4fceab862c2fa3159e7463bc4105b6069092ef6",
+    "INPUTS.json": "96b8ac56fbdbcbed643bbcdbf5453ede00d473e003f4d0874a1e3eed3430f7e4",
+    "headline.py": "a013d1d9846a6d7ba949e4692700964b0563d25ff99ece084d998e0acfa7d13e",
+    "probe.py": "01187f5d9488184bb4506aa46acf8ae46e6eea5c105f8a1aa2fc6211dbb43e4e"
+  },
+  "source_files_manifest_sha256": "bd1627413457f11e7d48d911b493925fa70f9c92f7a271f17b5105066ed55fc0",
+  "preparation": "Unfiltered real polarizations from level 13 cell 0, ports 1, 2, 4 and 10. Separate experimental copies reproduce each actual preparation.",
+  "calibration": "Separable sharp cold/axial/upper dial standards in both orders, independent pre-existing upper-mode recoil ruler, supplied lower spacing and reset definitions.",
+  "statistics": {
+    "primary": "192 four-load banks of 2^22 starts, 2 independent seeds, all six comparison signs and terminal dial levels",
+    "balance": "384 banks of 2^20 starts, nine sharp ordered standards and three additional live settings, two donors and receiver read jointly",
+    "original_starts_primary": 805306368,
+    "original_starts_capacity": 402653184,
+    "simultaneous_coverage": "99% within each development assay, union bound; at least 98% across both counting families. Calibration attachments are separate."
+  },
+  "new_observations": "Fresh multinomial counts from exact finite model probabilities, using unsealed development seeds and previously known materials. No physical laboratory claim.",
+  "fresh_or_replay": "The two seeded lab banks are independent draws under the same programmed source and law. The two read-only headline runs are reanalyses of these saved outcomes, not further independent observations.",
+  "clean_replay": {
+    "python": "Python 3.13.7",
+    "os": "Darwin",
+    "condition": "temporary directory with only bounded data, headline and scientific mutation; no project imports or network",
+    "runs": {
+      "headline.py": {
+        "command": "python3 -I -B headline.py",
+        "elapsed_seconds_observed": 0.552,
+        "exit_code": 0,
+        "output": {
+          "native_resolved_per_lab": [
+            6,
+            6
+          ],
+          "port_4_reverse_rungs": [
+            -0.05001712,
+            -0.04886389
+          ],
+          "simultaneous_connected_halfwidth": 0.009024028,
+          "parked_two_rung_standards_chronological": [
+            0.5,
+            0.75,
+            1.0
+          ],
+          "exactly_balanced_sharp_parked_starts": 150994944,
+          "native_port4_total_excess": [
+            {
+              "forward": 0.12799072,
+              "reverse": 0.10802364
+            },
+            {
+              "forward": 0.12647247,
+              "reverse": 0.10842896
+            }
+          ],
+          "two_stage_total_99_halfwidth": 0.014317816
+        }
+      },
+      "probe.py": {
+        "command": "python3 -I -B probe.py",
+        "elapsed_seconds_observed": 0.562,
+        "exit_code": 0,
+        "output": "Changed original-start-preserving measurement rejected: terminal mean contradicts the booked service"
+      }
+    }
+  },
+  "regression": "Both study directories tested together: 5 passed. CommonReceiver.lean compiled successfully under the RER Lean environment.",
+  "portable_checks": "MANIFEST.sha256 covers this whole packet except itself. Source hash manifest is rooted at RER. The common auditor binds final filing disposition separately.",
+  "publication": {
+    "upstream_task": null,
+    "outgoing_pr": null,
+    "confirmatory_pre_registration": false,
+    "owner_release": null
+  },
+  "gap": "Actual source selection and complete rest-work additivity or independent correct second number."
+}

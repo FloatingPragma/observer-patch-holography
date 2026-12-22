@@ -1,0 +1,42 @@
+{
+  "source_commit": "90ac4204bdada0145c3ace0bc8599ff4e0d5845b",
+  "runtime": "RER model/requirements.txt; CPython3.12.6",
+  "clean_source": true,
+  "jobs": [
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_08.particle_hole",
+      "exit_code": 0,
+      "output": "particle_hole: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_08.observer_time",
+      "exit_code": 0,
+      "output": "observer_time: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_08.recipient_chronometry",
+      "exit_code": 0,
+      "output": "recipient_chronometry: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_08.matched_clock_wire",
+      "exit_code": 0,
+      "output": "matched_clock_wire: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_08.acceptance_controls",
+      "exit_code": 0,
+      "output": "acceptance_controls: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_09.current_attachment",
+      "exit_code": 0,
+      "output": "current_attachment: reproduced results.json\n"
+    },
+    {
+      "module": "model.candidate_laws.mamenas_visser.openwave.row_09.weak_inertia",
+      "exit_code": 0,
+      "output": "weak_inertia: reproduced results.json\n"
+    }
+  ]
+}

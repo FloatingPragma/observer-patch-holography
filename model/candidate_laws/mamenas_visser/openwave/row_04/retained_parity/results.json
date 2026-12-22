@@ -1,0 +1,91 @@
+{
+  "parity": {
+    "all_original_starts": 964689920,
+    "terminal_deadlines": 8045400,
+    "double_mark_ranges_all_22": {
+      "separate": [
+        0.1372242755039742,
+        0.4017293692820637
+      ],
+      "retained": [
+        0.0,
+        0.0
+      ],
+      "record_address": [
+        0.13785512935222866,
+        0.40128241127167963
+      ],
+      "erase_read": [
+        0.13795533579028849,
+        0.40140302174510684
+      ],
+      "erase_correct": [
+        0.0,
+        0.0
+      ],
+      "edge_late": [
+        0.031039491532588104,
+        0.8282183070248245
+      ]
+    },
+    "protected_complete_negative": 45760498,
+    "max_per_source_protected_zero_upper": 2.892322940091789e-05,
+    "character_multiplicities_alternating_symmetric": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "purity": {
+    "all_original_starts": 738197504,
+    "enrolled": {
+      "seam": 7433128,
+      "seam_scrambled": 7434166,
+      "environment": 46134625
+    },
+    "opposite_signs": {
+      "seam": 0,
+      "seam_scrambled": 2479225,
+      "environment": 15378391
+    },
+    "min_enrolled_changed_arms": 982,
+    "opposite_rate_ranges": {
+      "seam": [
+        0.0,
+        0.0
+      ],
+      "seam_scrambled": [
+        0.30495049504950494,
+        0.34623217922606925
+      ],
+      "environment": [
+        0.3324328649373609,
+        0.3343971604122672
+      ]
+    }
+  },
+  "auxiliary": {
+    "all_original_starts": 138412032,
+    "active_double_negative_aux_swap_nontrivial_aux": {
+      "native": [
+        23068196,
+        0,
+        0,
+        0
+      ],
+      "three": [
+        23069202,
+        23069202,
+        23069202,
+        23069202
+      ],
+      "five": [
+        23070661,
+        23070661,
+        0,
+        23070661
+      ]
+    }
+  }
+}

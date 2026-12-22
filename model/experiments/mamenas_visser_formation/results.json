@@ -1,0 +1,3142 @@
+{
+  "schema": "oph.mamenas_visser.screen_formation.results.v1",
+  "levels": [
+    {
+      "level": 0,
+      "cells": 20,
+      "ports": 240,
+      "external_seams": 30,
+      "internal_unlike": 299,
+      "internal_AB_minus_same_opposite": [
+        38,
+        132
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        70,
+        68,
+        42
+      ],
+      "gateway_after_1": [
+        25,
+        22,
+        18
+      ],
+      "gateway_after_4": [
+        35,
+        36,
+        29
+      ],
+      "singleton_mark_internal_meters": [
+        0,
+        0,
+        0
+      ],
+      "gateway_both_labs_all_three_cuts": 6,
+      "external_AB_minus_histogram_same": [
+        3,
+        4,
+        3,
+        4,
+        2
+      ],
+      "external_AB_minus_histogram_opposite": [
+        0,
+        3,
+        7,
+        3,
+        1
+      ],
+      "edges_with_two_singleton_cells": 0,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 0,
+      "iid_expected_singletons": 0.05859375,
+      "singleton_z": -0.2424168223718273,
+      "iid_expected_neighbor_singletons": 0.0002574920654296875,
+      "neighbor_singleton_z": -0.01595369324518756,
+      "occupied_labelled_words": 20,
+      "occupied_rotation_shapes": 18,
+      "internal_meters_fraction": [
+        0.2916666666666667,
+        0.2833333333333333,
+        0.175
+      ],
+      "gateway_after_4_fraction": [
+        0.5833333333333334,
+        0.6,
+        0.48333333333333334
+      ],
+      "second_sweep": {
+        "level": 0,
+        "cells": 20,
+        "ports": 240,
+        "external_seams": 30,
+        "internal_unlike": 299,
+        "internal_AB_minus_same_opposite": [
+          78,
+          149
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          107,
+          111,
+          79
+        ],
+        "gateway_after_1": [
+          40,
+          41,
+          35
+        ],
+        "gateway_after_4": [
+          41,
+          33,
+          27
+        ],
+        "singleton_mark_internal_meters": [
+          0,
+          0,
+          0
+        ],
+        "gateway_both_labs_all_three_cuts": 13,
+        "internal_both_labs_both_sweeps": 21,
+        "gateway_both_labs_both_sweep_ends": 15,
+        "external_AB_minus_histogram_same": [
+          7,
+          4,
+          3,
+          2,
+          0
+        ],
+        "external_AB_minus_histogram_opposite": [
+          0,
+          4,
+          4,
+          4,
+          2
+        ],
+        "edges_with_two_singleton_cells": 0,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 600,
+      "one_shot_bank_external_contacts": 120,
+      "audit_sha256": "6d62cad07e1c71139fa052e2b1e4599d6eaab978704aecdf29771bda4fcba45a",
+      "file_bytes": {
+        "internal": 180,
+        "external": 60,
+        "gates": 60,
+        "internal2": 140,
+        "external2": 60
+      }
+    },
+    {
+      "level": 1,
+      "cells": 80,
+      "ports": 960,
+      "external_seams": 120,
+      "internal_unlike": 1156,
+      "internal_AB_minus_same_opposite": [
+        151,
+        582
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        306,
+        294,
+        200
+      ],
+      "gateway_after_1": [
+        75,
+        83,
+        57
+      ],
+      "gateway_after_4": [
+        96,
+        91,
+        73
+      ],
+      "singleton_mark_internal_meters": [
+        0,
+        0,
+        0
+      ],
+      "gateway_both_labs_all_three_cuts": 29,
+      "external_AB_minus_histogram_same": [
+        34,
+        15,
+        8,
+        5,
+        1
+      ],
+      "external_AB_minus_histogram_opposite": [
+        2,
+        15,
+        16,
+        17,
+        7
+      ],
+      "edges_with_two_singleton_cells": 0,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 0,
+      "iid_expected_singletons": 0.234375,
+      "singleton_z": -0.4848336447436546,
+      "iid_expected_neighbor_singletons": 0.00102996826171875,
+      "neighbor_singleton_z": -0.03190738649037512,
+      "occupied_labelled_words": 77,
+      "occupied_rotation_shapes": 53,
+      "internal_meters_fraction": [
+        0.31875,
+        0.30625,
+        0.20833333333333334
+      ],
+      "gateway_after_4_fraction": [
+        0.4,
+        0.37916666666666665,
+        0.30416666666666664
+      ],
+      "second_sweep": {
+        "level": 1,
+        "cells": 80,
+        "ports": 960,
+        "external_seams": 120,
+        "internal_unlike": 1156,
+        "internal_AB_minus_same_opposite": [
+          306,
+          589
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          441,
+          476,
+          341
+        ],
+        "gateway_after_1": [
+          123,
+          126,
+          89
+        ],
+        "gateway_after_4": [
+          129,
+          121,
+          94
+        ],
+        "singleton_mark_internal_meters": [
+          0,
+          0,
+          0
+        ],
+        "gateway_both_labs_all_three_cuts": 37,
+        "internal_both_labs_both_sweeps": 114,
+        "gateway_both_labs_both_sweep_ends": 34,
+        "external_AB_minus_histogram_same": [
+          20,
+          20,
+          17,
+          4,
+          2
+        ],
+        "external_AB_minus_histogram_opposite": [
+          5,
+          11,
+          25,
+          12,
+          4
+        ],
+        "edges_with_two_singleton_cells": 0,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 2400,
+      "one_shot_bank_external_contacts": 480,
+      "audit_sha256": "0b73682480d3589960c20a0abd46b51f9f2f558fb92a864640234e075bdfb368",
+      "file_bytes": {
+        "internal": 720,
+        "external": 240,
+        "gates": 240,
+        "internal2": 560,
+        "external2": 240
+      }
+    },
+    {
+      "level": 2,
+      "cells": 320,
+      "ports": 3840,
+      "external_seams": 480,
+      "internal_unlike": 4792,
+      "internal_AB_minus_same_opposite": [
+        562,
+        2391
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        1212,
+        1226,
+        838
+      ],
+      "gateway_after_1": [
+        317,
+        326,
+        218
+      ],
+      "gateway_after_4": [
+        374,
+        366,
+        269
+      ],
+      "singleton_mark_internal_meters": [
+        0,
+        0,
+        0
+      ],
+      "gateway_both_labs_all_three_cuts": 116,
+      "external_AB_minus_histogram_same": [
+        129,
+        58,
+        34,
+        19,
+        4
+      ],
+      "external_AB_minus_histogram_opposite": [
+        15,
+        56,
+        85,
+        65,
+        15
+      ],
+      "edges_with_two_singleton_cells": 0,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 0,
+      "iid_expected_singletons": 0.9375,
+      "singleton_z": -0.9696672894873092,
+      "iid_expected_neighbor_singletons": 0.004119873046875,
+      "neighbor_singleton_z": -0.06381477298075024,
+      "occupied_labelled_words": 306,
+      "occupied_rotation_shapes": 86,
+      "internal_meters_fraction": [
+        0.315625,
+        0.31927083333333334,
+        0.21822916666666667
+      ],
+      "gateway_after_4_fraction": [
+        0.38958333333333334,
+        0.38125,
+        0.28020833333333334
+      ],
+      "second_sweep": {
+        "level": 2,
+        "cells": 320,
+        "ports": 3840,
+        "external_seams": 480,
+        "internal_unlike": 4792,
+        "internal_AB_minus_same_opposite": [
+          1156,
+          2458
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          1777,
+          1811,
+          1252
+        ],
+        "gateway_after_1": [
+          493,
+          502,
+          369
+        ],
+        "gateway_after_4": [
+          476,
+          520,
+          364
+        ],
+        "singleton_mark_internal_meters": [
+          0,
+          0,
+          0
+        ],
+        "gateway_both_labs_all_three_cuts": 189,
+        "internal_both_labs_both_sweeps": 421,
+        "gateway_both_labs_both_sweep_ends": 128,
+        "external_AB_minus_histogram_same": [
+          84,
+          68,
+          59,
+          26,
+          7
+        ],
+        "external_AB_minus_histogram_opposite": [
+          16,
+          57,
+          91,
+          56,
+          16
+        ],
+        "edges_with_two_singleton_cells": 0,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 9600,
+      "one_shot_bank_external_contacts": 1920,
+      "audit_sha256": "8319214a368557c465974abeb6c93d37c8017cde9910795c0dccd5fac7d3ef1e",
+      "file_bytes": {
+        "internal": 2880,
+        "external": 960,
+        "gates": 960,
+        "internal2": 2240,
+        "external2": 960
+      }
+    },
+    {
+      "level": 6,
+      "cells": 81920,
+      "ports": 983040,
+      "external_seams": 122880,
+      "internal_unlike": 1228522,
+      "internal_AB_minus_same_opposite": [
+        147769,
+        614880
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        306108,
+        306211,
+        206942
+      ],
+      "gateway_after_1": [
+        80021,
+        79653,
+        55156
+      ],
+      "gateway_after_4": [
+        87965,
+        88160,
+        63097
+      ],
+      "singleton_mark_internal_meters": [
+        31,
+        40,
+        9
+      ],
+      "gateway_both_labs_all_three_cuts": 30379,
+      "external_AB_minus_histogram_same": [
+        29607,
+        16628,
+        9987,
+        4232,
+        803
+      ],
+      "external_AB_minus_histogram_opposite": [
+        3762,
+        15682,
+        23258,
+        15150,
+        3771
+      ],
+      "edges_with_two_singleton_cells": 2,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 243,
+      "iid_expected_singletons": 240.0,
+      "singleton_z": 0.19393345789746183,
+      "iid_expected_neighbor_singletons": 1.0546875,
+      "neighbor_singleton_z": 0.9151511147461663,
+      "occupied_labelled_words": 4096,
+      "occupied_rotation_shapes": 96,
+      "internal_meters_fraction": [
+        0.31138916015625,
+        0.31149393717447915,
+        0.21051228841145833
+      ],
+      "gateway_after_4_fraction": [
+        0.3579305013020833,
+        0.3587239583333333,
+        0.25674235026041664
+      ],
+      "second_sweep": {
+        "level": 6,
+        "cells": 81920,
+        "ports": 983040,
+        "external_seams": 122880,
+        "internal_unlike": 1228522,
+        "internal_AB_minus_same_opposite": [
+          292298,
+          614909
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          451708,
+          450445,
+          317987
+        ],
+        "gateway_after_1": [
+          121744,
+          121974,
+          88134
+        ],
+        "gateway_after_4": [
+          122705,
+          122925,
+          89211
+        ],
+        "singleton_mark_internal_meters": [
+          106,
+          94,
+          54
+        ],
+        "gateway_both_labs_all_three_cuts": 46250,
+        "internal_both_labs_both_sweeps": 105910,
+        "gateway_both_labs_both_sweep_ends": 31843,
+        "external_AB_minus_histogram_same": [
+          20596,
+          19207,
+          13941,
+          6325,
+          1188
+        ],
+        "external_AB_minus_histogram_opposite": [
+          3846,
+          15396,
+          23129,
+          15430,
+          3822
+        ],
+        "edges_with_two_singleton_cells": 2,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 2457600,
+      "one_shot_bank_external_contacts": 491520,
+      "audit_sha256": "5e76f69914b45dd3314948a4425052c74e9bcd37b55244384f212573b1a41106",
+      "file_bytes": {
+        "internal": 737280,
+        "external": 245760,
+        "gates": 245760,
+        "internal2": 573440,
+        "external2": 245760
+      }
+    },
+    {
+      "level": 12,
+      "cells": 335544320,
+      "ports": 4026531840,
+      "external_seams": 503316480,
+      "internal_unlike": 5033114767,
+      "internal_AB_minus_same_opposite": [
+        603723788,
+        2516577222
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        1252352012,
+        1252316252,
+        847764642
+      ],
+      "gateway_after_1": [
+        325295487,
+        325280210,
+        224458607
+      ],
+      "gateway_after_4": [
+        357853505,
+        357850944,
+        256079776
+      ],
+      "singleton_mark_internal_meters": [
+        168726,
+        169293,
+        46228
+      ],
+      "gateway_both_labs_all_three_cuts": 123965111,
+      "external_AB_minus_histogram_same": [
+        122650588,
+        67567156,
+        40865738,
+        17255319,
+        3303523
+      ],
+      "external_AB_minus_histogram_opposite": [
+        15726668,
+        62900723,
+        94397501,
+        62920933,
+        15728331
+      ],
+      "edges_with_two_singleton_cells": 4288,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 981558,
+      "iid_expected_singletons": 983040.0,
+      "singleton_z": -1.4969238781460334,
+      "iid_expected_neighbor_singletons": 4320.0,
+      "neighbor_singleton_z": -0.4840468706095425,
+      "occupied_labelled_words": 4096,
+      "occupied_rotation_shapes": 96,
+      "internal_meters_fraction": [
+        0.3110249867041906,
+        0.31101610561211906,
+        0.21054462641477584
+      ],
+      "gateway_after_4_fraction": [
+        0.35549551745255786,
+        0.35549297332763674,
+        0.25439240137736
+      ],
+      "second_sweep": {
+        "level": 12,
+        "cells": 335544320,
+        "ports": 4026531840,
+        "external_seams": 503316480,
+        "internal_unlike": 5033114767,
+        "internal_AB_minus_same_opposite": [
+          1196717086,
+          2516496340
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          1844013059,
+          1844053616,
+          1299044685
+        ],
+        "gateway_after_1": [
+          496914961,
+          496929673,
+          359284288
+        ],
+        "gateway_after_4": [
+          499688574,
+          499675394,
+          361935358
+        ],
+        "singleton_mark_internal_meters": [
+          423231,
+          423693,
+          249804
+        ],
+        "gateway_both_labs_all_three_cuts": 187610198,
+        "internal_both_labs_both_sweeps": 433034512,
+        "gateway_both_labs_both_sweep_ends": 128026664,
+        "external_AB_minus_histogram_same": [
+          84285239,
+          79045499,
+          57826410,
+          25581834,
+          4903342
+        ],
+        "external_AB_minus_histogram_opposite": [
+          15730460,
+          62926351,
+          94368589,
+          62917509,
+          15731247
+        ],
+        "edges_with_two_singleton_cells": 4288,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 10066329600,
+      "one_shot_bank_external_contacts": 2013265920,
+      "audit_sha256": "f06c67c3f9ebe4891b6c72dbb498dfb68c9d7d41971cce238d64e0c31acf2893",
+      "file_bytes": {
+        "internal": 3019898880,
+        "external": 1006632960,
+        "gates": 1006632960,
+        "internal2": 2348810240,
+        "external2": 1006632960
+      }
+    },
+    {
+      "level": 13,
+      "cells": 1342177280,
+      "ports": 16106127360,
+      "external_seams": 2013265920,
+      "internal_unlike": 20132694974,
+      "internal_AB_minus_same_opposite": [
+        2414825951,
+        10066316132
+      ],
+      "meter_names": [
+        "A",
+        "B",
+        "A_and_B"
+      ],
+      "internal_meters": [
+        5009219237,
+        5009245769,
+        3390963653
+      ],
+      "gateway_after_1": [
+        1300998726,
+        1301039463,
+        897701181
+      ],
+      "gateway_after_4": [
+        1431255653,
+        1431239066,
+        1024165751
+      ],
+      "singleton_mark_internal_meters": [
+        675797,
+        677003,
+        185286
+      ],
+      "gateway_both_labs_all_three_cuts": 495781008,
+      "external_AB_minus_histogram_same": [
+        490663646,
+        270261074,
+        163456621,
+        69037470,
+        13204189
+      ],
+      "external_AB_minus_histogram_opposite": [
+        62902836,
+        251640206,
+        377525346,
+        251658351,
+        62916181
+      ],
+      "edges_with_two_singleton_cells": 17015,
+      "inconsistent_peer_records": 0,
+      "singleton_cells": 3931769,
+      "iid_expected_singletons": 3932160.0,
+      "singleton_z": -0.19746870322371765,
+      "iid_expected_neighbor_singletons": 17280.0,
+      "neighbor_singleton_z": -2.0042565736176368,
+      "occupied_labelled_words": 4096,
+      "occupied_rotation_shapes": 96,
+      "internal_meters_fraction": [
+        0.31101326377441485,
+        0.31101491109778484,
+        0.21053873331596454
+      ],
+      "gateway_after_4_fraction": [
+        0.3554561865826448,
+        0.35545206715663274,
+        0.25435431574781736
+      ],
+      "second_sweep": {
+        "level": 13,
+        "cells": 1342177280,
+        "ports": 16106127360,
+        "external_seams": 2013265920,
+        "internal_unlike": 20132694974,
+        "internal_AB_minus_same_opposite": [
+          4786825284,
+          10066206240
+        ],
+        "meter_names": [
+          "A",
+          "B",
+          "A_and_B"
+        ],
+        "internal_meters": [
+          7376020572,
+          7375959681,
+          5196011625
+        ],
+        "gateway_after_1": [
+          1987646150,
+          1987588756,
+          1437056178
+        ],
+        "gateway_after_4": [
+          1998698050,
+          1998749367,
+          1447721423
+        ],
+        "singleton_mark_internal_meters": [
+          1697123,
+          1697671,
+          1000652
+        ],
+        "gateway_both_labs_all_three_cuts": 750417924,
+        "internal_both_labs_both_sweeps": 1731973661,
+        "gateway_both_labs_both_sweep_ends": 512055340,
+        "external_AB_minus_histogram_same": [
+          337142338,
+          316227910,
+          231293013,
+          102323932,
+          19635807
+        ],
+        "external_AB_minus_histogram_opposite": [
+          62918107,
+          251679183,
+          377480552,
+          251641477,
+          62923601
+        ],
+        "edges_with_two_singleton_cells": 17015,
+        "inconsistent_peer_records": 0
+      },
+      "sector_word_repetition_probability": 1,
+      "one_shot_bank_internal_contacts": 40265318400,
+      "one_shot_bank_external_contacts": 8053063680,
+      "audit_sha256": "2a95a35ec3a584eac307b580508c56daf1a447e83854cbef663617e8614636ec",
+      "file_bytes": {
+        "internal": 12079595520,
+        "external": 4026531840,
+        "gates": 4026531840,
+        "internal2": 9395240960,
+        "external2": 4026531840
+      }
+    }
+  ],
+  "sector_null_probability": 0.0029296875,
+  "source": "homogeneous product, common internal x axis, no planted location",
+  "controls": {
+    "pinching": "same sector words, no polarization clicks",
+    "sharp_source_off": "uniform first-sector word, no polarization clicks"
+  },
+  "small_density_reference": [
+    {
+      "level": 0,
+      "cells": 20,
+      "compared_records": 2040,
+      "mismatches": 0,
+      "full_deposited_external_seam_set_matches": true,
+      "second_sweep_records": 1800,
+      "total_compared_records": 3840
+    },
+    {
+      "level": 1,
+      "cells": 80,
+      "compared_records": 8160,
+      "mismatches": 0,
+      "full_deposited_external_seam_set_matches": true,
+      "second_sweep_records": 7200,
+      "total_compared_records": 15360
+    },
+    {
+      "level": 2,
+      "cells": 320,
+      "compared_records": 32640,
+      "mismatches": 0,
+      "full_deposited_external_seam_set_matches": true,
+      "second_sweep_records": 28800,
+      "total_compared_records": 61440
+    }
+  ],
+  "deeper_runs": [
+    {
+      "arm": "native",
+      "file": "L0.deep.native.npz",
+      "level": 0,
+      "sweeps": 16,
+      "cells": 20,
+      "ports": 240,
+      "contacts_per_sweep": 630,
+      "shots_per_bank": 8,
+      "AB_minus": 33037,
+      "clicks_A_B_both_by_sweep": [
+        [
+          97,
+          99,
+          58
+        ],
+        [
+          156,
+          159,
+          125
+        ],
+        [
+          168,
+          162,
+          130
+        ],
+        [
+          160,
+          150,
+          129
+        ],
+        [
+          141,
+          157,
+          115
+        ],
+        [
+          159,
+          143,
+          122
+        ],
+        [
+          163,
+          165,
+          131
+        ],
+        [
+          146,
+          149,
+          115
+        ],
+        [
+          161,
+          151,
+          123
+        ],
+        [
+          131,
+          125,
+          97
+        ],
+        [
+          124,
+          132,
+          95
+        ],
+        [
+          148,
+          139,
+          113
+        ],
+        [
+          158,
+          148,
+          122
+        ],
+        [
+          152,
+          150,
+          123
+        ],
+        [
+          158,
+          159,
+          127
+        ],
+        [
+          145,
+          155,
+          117
+        ]
+      ],
+      "max_final_sector_probability_error": 3.1086244689504383e-15
+    },
+    {
+      "arm": "pinch",
+      "file": "L0.deep.pinch.npz",
+      "level": 0,
+      "sweeps": 16,
+      "cells": 20,
+      "ports": 240,
+      "contacts_per_sweep": 630,
+      "shots_per_bank": 8,
+      "AB_minus": 20262,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 0.0
+    },
+    {
+      "arm": "blank",
+      "file": "L0.deep.blank.npz",
+      "level": 0,
+      "sweeps": 16,
+      "cells": 20,
+      "ports": 240,
+      "contacts_per_sweep": 630,
+      "shots_per_bank": 8,
+      "AB_minus": 0,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 0.0
+    },
+    {
+      "arm": "native",
+      "file": "L2.deep.native.npz",
+      "level": 2,
+      "sweeps": 16,
+      "cells": 320,
+      "ports": 3840,
+      "contacts_per_sweep": 10080,
+      "shots_per_bank": 8,
+      "AB_minus": 529650,
+      "clicks_A_B_both_by_sweep": [
+        [
+          1518,
+          1505,
+          986
+        ],
+        [
+          2380,
+          2400,
+          1857
+        ],
+        [
+          2597,
+          2572,
+          2118
+        ],
+        [
+          2447,
+          2473,
+          1964
+        ],
+        [
+          2321,
+          2305,
+          1787
+        ],
+        [
+          2379,
+          2425,
+          1888
+        ],
+        [
+          2596,
+          2539,
+          2071
+        ],
+        [
+          2402,
+          2429,
+          1886
+        ],
+        [
+          2292,
+          2282,
+          1757
+        ],
+        [
+          2037,
+          2086,
+          1511
+        ],
+        [
+          2120,
+          2084,
+          1531
+        ],
+        [
+          2260,
+          2287,
+          1721
+        ],
+        [
+          2471,
+          2433,
+          1929
+        ],
+        [
+          2505,
+          2554,
+          2021
+        ],
+        [
+          2498,
+          2532,
+          1989
+        ],
+        [
+          2497,
+          2442,
+          1930
+        ]
+      ],
+      "max_final_sector_probability_error": 4.107825191113079e-15
+    },
+    {
+      "arm": "pinch",
+      "file": "L2.deep.pinch.npz",
+      "level": 2,
+      "sweeps": 16,
+      "cells": 320,
+      "ports": 3840,
+      "contacts_per_sweep": 10080,
+      "shots_per_bank": 8,
+      "AB_minus": 322236,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 0.0
+    },
+    {
+      "arm": "blank",
+      "file": "L2.deep.blank.npz",
+      "level": 2,
+      "sweeps": 16,
+      "cells": 320,
+      "ports": 3840,
+      "contacts_per_sweep": 10080,
+      "shots_per_bank": 8,
+      "AB_minus": 0,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 0.0
+    }
+  ],
+  "independent_random_preparations": [
+    {
+      "arm": "native",
+      "file": "L0.haar.native.npz",
+      "level": 0,
+      "sweeps": 16,
+      "cells": 20,
+      "ports": 240,
+      "contacts_per_sweep": 630,
+      "shots_per_bank": 8,
+      "AB_minus": 33699,
+      "clicks_A_B_both_by_sweep": [
+        [
+          119,
+          124,
+          80
+        ],
+        [
+          143,
+          149,
+          101
+        ],
+        [
+          172,
+          159,
+          127
+        ],
+        [
+          172,
+          163,
+          131
+        ],
+        [
+          151,
+          160,
+          115
+        ],
+        [
+          165,
+          141,
+          114
+        ],
+        [
+          155,
+          159,
+          113
+        ],
+        [
+          133,
+          134,
+          93
+        ],
+        [
+          136,
+          127,
+          96
+        ],
+        [
+          128,
+          110,
+          80
+        ],
+        [
+          138,
+          146,
+          101
+        ],
+        [
+          160,
+          142,
+          116
+        ],
+        [
+          160,
+          156,
+          123
+        ],
+        [
+          160,
+          159,
+          125
+        ],
+        [
+          162,
+          157,
+          120
+        ],
+        [
+          152,
+          143,
+          114
+        ]
+      ],
+      "max_final_sector_probability_error": 3.552713678800501e-15,
+      "source": "independent complex Haar-pure preparation at each port",
+      "first_sector_one_records": 106,
+      "source_fixed_axis_clicks_AB": [
+        156,
+        145
+      ],
+      "first_local_reference_clicks_AB": [
+        40,
+        39
+      ]
+    },
+    {
+      "arm": "pinch",
+      "file": "L0.haar.pinch.npz",
+      "level": 0,
+      "sweeps": 16,
+      "cells": 20,
+      "ports": 240,
+      "contacts_per_sweep": 630,
+      "shots_per_bank": 8,
+      "AB_minus": 33617,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 4.440892098500626e-16,
+      "source": "independent complex Haar-pure preparation at each port",
+      "first_sector_one_records": 106,
+      "source_fixed_axis_clicks_AB": [
+        156,
+        145
+      ],
+      "first_local_reference_clicks_AB": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "native",
+      "file": "L2.haar.native.npz",
+      "level": 2,
+      "sweeps": 16,
+      "cells": 320,
+      "ports": 3840,
+      "contacts_per_sweep": 10080,
+      "shots_per_bank": 8,
+      "AB_minus": 539243,
+      "clicks_A_B_both_by_sweep": [
+        [
+          1882,
+          1942,
+          1282
+        ],
+        [
+          2217,
+          2245,
+          1550
+        ],
+        [
+          2718,
+          2642,
+          2079
+        ],
+        [
+          2640,
+          2658,
+          2096
+        ],
+        [
+          2449,
+          2467,
+          1853
+        ],
+        [
+          2461,
+          2476,
+          1857
+        ],
+        [
+          2517,
+          2462,
+          1859
+        ],
+        [
+          2015,
+          1998,
+          1364
+        ],
+        [
+          1999,
+          2016,
+          1405
+        ],
+        [
+          1832,
+          1856,
+          1264
+        ],
+        [
+          2142,
+          2112,
+          1492
+        ],
+        [
+          2335,
+          2367,
+          1736
+        ],
+        [
+          2494,
+          2488,
+          1884
+        ],
+        [
+          2502,
+          2552,
+          1927
+        ],
+        [
+          2542,
+          2574,
+          1961
+        ],
+        [
+          2429,
+          2393,
+          1808
+        ]
+      ],
+      "max_final_sector_probability_error": 4.218847493575595e-15,
+      "source": "independent complex Haar-pure preparation at each port",
+      "first_sector_one_records": 1921,
+      "source_fixed_axis_clicks_AB": [
+        2603,
+        2547
+      ],
+      "first_local_reference_clicks_AB": [
+        557,
+        502
+      ]
+    },
+    {
+      "arm": "pinch",
+      "file": "L2.haar.pinch.npz",
+      "level": 2,
+      "sweeps": 16,
+      "cells": 320,
+      "ports": 3840,
+      "contacts_per_sweep": 10080,
+      "shots_per_bank": 8,
+      "AB_minus": 538784,
+      "clicks_A_B_both_by_sweep": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_final_sector_probability_error": 4.440892098500626e-16,
+      "source": "independent complex Haar-pure preparation at each port",
+      "first_sector_one_records": 1921,
+      "source_fixed_axis_clicks_AB": [
+        2603,
+        2547
+      ],
+      "first_local_reference_clicks_AB": [
+        0,
+        0
+      ]
+    }
+  ],
+  "spread_checks": [
+    {
+      "level": 6,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 497,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    },
+    {
+      "level": 12,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 500,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    },
+    {
+      "level": 13,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 500,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    }
+  ],
+  "second_sweep_spread_checks": [
+    {
+      "level": 6,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 1189,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    },
+    {
+      "level": 12,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 1200,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    },
+    {
+      "level": 13,
+      "sampled_cells": 140,
+      "internal_cells_replayed": 1200,
+      "root_faces_covered": 20,
+      "external_endpoint_visits_checked": 1680,
+      "mismatches": 0
+    }
+  ],
+  "rotation_shapes": [
+    {
+      "representative": 0,
+      "word_in_port_order": "000000000000",
+      "orbit_size": 1,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 23,
+        "12": 82235,
+        "13": 327184
+      }
+    },
+    {
+      "representative": 1,
+      "word_in_port_order": "100000000000",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 243,
+        "12": 981558,
+        "13": 3931769
+      }
+    },
+    {
+      "representative": 3,
+      "word_in_port_order": "110000000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 2,
+        "6": 602,
+        "12": 2456622,
+        "13": 9828798
+      }
+    },
+    {
+      "representative": 5,
+      "word_in_port_order": "101000000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 596,
+        "12": 2457233,
+        "13": 9833976
+      }
+    },
+    {
+      "representative": 6,
+      "word_in_port_order": "011000000000",
+      "orbit_size": 6,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 121,
+        "12": 491951,
+        "13": 1968257
+      }
+    },
+    {
+      "representative": 7,
+      "word_in_port_order": "111000000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "6": 1190,
+        "12": 4916916,
+        "13": 19656147
+      }
+    },
+    {
+      "representative": 15,
+      "word_in_port_order": "111100000000",
+      "orbit_size": 15,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 308,
+        "12": 1228269,
+        "13": 4914770
+      }
+    },
+    {
+      "representative": 19,
+      "word_in_port_order": "110010000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 2,
+        "1": 2,
+        "2": 7,
+        "6": 1212,
+        "12": 4917583,
+        "13": 19656999
+      }
+    },
+    {
+      "representative": 23,
+      "word_in_port_order": "111010000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 6,
+        "6": 614,
+        "12": 2460108,
+        "13": 9832202
+      }
+    },
+    {
+      "representative": 27,
+      "word_in_port_order": "110110000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "6": 573,
+        "12": 2457639,
+        "13": 9830801
+      }
+    },
+    {
+      "representative": 28,
+      "word_in_port_order": "001110000000",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 400,
+        "12": 1638194,
+        "13": 6550418
+      }
+    },
+    {
+      "representative": 29,
+      "word_in_port_order": "101110000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 2,
+        "2": 4,
+        "6": 1145,
+        "12": 4918136,
+        "13": 19656564
+      }
+    },
+    {
+      "representative": 31,
+      "word_in_port_order": "111110000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "6": 1191,
+        "12": 4913723,
+        "13": 19659738
+      }
+    },
+    {
+      "representative": 49,
+      "word_in_port_order": "100011000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1211,
+        "12": 4915516,
+        "13": 19658565
+      }
+    },
+    {
+      "representative": 51,
+      "word_in_port_order": "110011000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 3,
+        "2": 7,
+        "6": 1198,
+        "12": 4915269,
+        "13": 19653651
+      }
+    },
+    {
+      "representative": 53,
+      "word_in_port_order": "101011000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "6": 1220,
+        "12": 4915709,
+        "13": 19664452
+      }
+    },
+    {
+      "representative": 54,
+      "word_in_port_order": "011011000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "6": 600,
+        "12": 2452972,
+        "13": 9825666
+      }
+    },
+    {
+      "representative": 55,
+      "word_in_port_order": "111011000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 3,
+        "2": 9,
+        "6": 1143,
+        "12": 4913703,
+        "13": 19663721
+      }
+    },
+    {
+      "representative": 57,
+      "word_in_port_order": "100111000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 4,
+        "6": 597,
+        "12": 2459929,
+        "13": 9830491
+      }
+    },
+    {
+      "representative": 59,
+      "word_in_port_order": "110111000000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 5,
+        "6": 1277,
+        "12": 4917066,
+        "13": 19661113
+      }
+    },
+    {
+      "representative": 63,
+      "word_in_port_order": "111111000000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 629,
+        "12": 2457451,
+        "13": 9834904
+      }
+    },
+    {
+      "representative": 81,
+      "word_in_port_order": "100010100000",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 425,
+        "12": 1635908,
+        "13": 6549398
+      }
+    },
+    {
+      "representative": 83,
+      "word_in_port_order": "110010100000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "6": 650,
+        "12": 2461106,
+        "13": 9824543
+      }
+    },
+    {
+      "representative": 85,
+      "word_in_port_order": "101010100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 4,
+        "6": 1136,
+        "12": 4916169,
+        "13": 19651652
+      }
+    },
+    {
+      "representative": 86,
+      "word_in_port_order": "011010100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 8,
+        "6": 1248,
+        "12": 4911696,
+        "13": 19662631
+      }
+    },
+    {
+      "representative": 87,
+      "word_in_port_order": "111010100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 5,
+        "6": 1115,
+        "12": 4912774,
+        "13": 19669199
+      }
+    },
+    {
+      "representative": 92,
+      "word_in_port_order": "001110100000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "6": 569,
+        "12": 2457286,
+        "13": 9834855
+      }
+    },
+    {
+      "representative": 93,
+      "word_in_port_order": "101110100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 4,
+        "6": 1249,
+        "12": 4914782,
+        "13": 19660077
+      }
+    },
+    {
+      "representative": 95,
+      "word_in_port_order": "111110100000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 4,
+        "6": 597,
+        "12": 2459259,
+        "13": 9826341
+      }
+    },
+    {
+      "representative": 111,
+      "word_in_port_order": "111101100000",
+      "orbit_size": 10,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 197,
+        "12": 820434,
+        "13": 3279116
+      }
+    },
+    {
+      "representative": 115,
+      "word_in_port_order": "110011100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 1,
+        "2": 4,
+        "6": 1293,
+        "12": 4918169,
+        "13": 19655422
+      }
+    },
+    {
+      "representative": 117,
+      "word_in_port_order": "101011100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "6": 1203,
+        "12": 4910238,
+        "13": 19657658
+      }
+    },
+    {
+      "representative": 118,
+      "word_in_port_order": "011011100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "6": 1218,
+        "12": 4918218,
+        "13": 19665677
+      }
+    },
+    {
+      "representative": 119,
+      "word_in_port_order": "111011100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1170,
+        "12": 4916321,
+        "13": 19657122
+      }
+    },
+    {
+      "representative": 122,
+      "word_in_port_order": "010111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 1194,
+        "12": 4914314,
+        "13": 19659415
+      }
+    },
+    {
+      "representative": 123,
+      "word_in_port_order": "110111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 2,
+        "1": 1,
+        "2": 6,
+        "6": 1206,
+        "12": 4914176,
+        "13": 19657983
+      }
+    },
+    {
+      "representative": 124,
+      "word_in_port_order": "001111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 7,
+        "6": 1231,
+        "12": 4914437,
+        "13": 19663810
+      }
+    },
+    {
+      "representative": 125,
+      "word_in_port_order": "101111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "6": 1237,
+        "12": 4916082,
+        "13": 19661944
+      }
+    },
+    {
+      "representative": 126,
+      "word_in_port_order": "011111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "6": 1237,
+        "12": 4914898,
+        "13": 19659289
+      }
+    },
+    {
+      "representative": 127,
+      "word_in_port_order": "111111100000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "6": 1235,
+        "12": 4912495,
+        "13": 19665545
+      }
+    },
+    {
+      "representative": 243,
+      "word_in_port_order": "110011110000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 622,
+        "12": 2455150,
+        "13": 9833738
+      }
+    },
+    {
+      "representative": 245,
+      "word_in_port_order": "101011110000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 4,
+        "6": 614,
+        "12": 2459176,
+        "13": 9833670
+      }
+    },
+    {
+      "representative": 246,
+      "word_in_port_order": "011011110000",
+      "orbit_size": 10,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "6": 210,
+        "12": 817960,
+        "13": 3278455
+      }
+    },
+    {
+      "representative": 247,
+      "word_in_port_order": "111011110000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "6": 1203,
+        "12": 4917361,
+        "13": 19654162
+      }
+    },
+    {
+      "representative": 255,
+      "word_in_port_order": "111111110000",
+      "orbit_size": 15,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 289,
+        "12": 1230510,
+        "13": 4912628
+      }
+    },
+    {
+      "representative": 307,
+      "word_in_port_order": "110011001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "6": 1160,
+        "12": 4915981,
+        "13": 19659266
+      }
+    },
+    {
+      "representative": 309,
+      "word_in_port_order": "101011001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 2,
+        "2": 6,
+        "6": 1154,
+        "12": 4915844,
+        "13": 19667318
+      }
+    },
+    {
+      "representative": 311,
+      "word_in_port_order": "111011001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 7,
+        "6": 1241,
+        "12": 4916480,
+        "13": 19660343
+      }
+    },
+    {
+      "representative": 314,
+      "word_in_port_order": "010111001000",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "6": 255,
+        "12": 982404,
+        "13": 3935130
+      }
+    },
+    {
+      "representative": 315,
+      "word_in_port_order": "110111001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "6": 1212,
+        "12": 4912903,
+        "13": 19663760
+      }
+    },
+    {
+      "representative": 317,
+      "word_in_port_order": "101111001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 8,
+        "6": 1149,
+        "12": 4914974,
+        "13": 19660348
+      }
+    },
+    {
+      "representative": 319,
+      "word_in_port_order": "111111001000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 4,
+        "6": 1200,
+        "12": 4912870,
+        "13": 19660561
+      }
+    },
+    {
+      "representative": 343,
+      "word_in_port_order": "111010101000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "6": 595,
+        "12": 2454935,
+        "13": 9826527
+      }
+    },
+    {
+      "representative": 348,
+      "word_in_port_order": "001110101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 1,
+        "2": 8,
+        "6": 1181,
+        "12": 4915662,
+        "13": 19660314
+      }
+    },
+    {
+      "representative": 349,
+      "word_in_port_order": "101110101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "6": 1160,
+        "12": 4914451,
+        "13": 19661411
+      }
+    },
+    {
+      "representative": 350,
+      "word_in_port_order": "011110101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 1235,
+        "12": 4912616,
+        "13": 19661252
+      }
+    },
+    {
+      "representative": 351,
+      "word_in_port_order": "111110101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 8,
+        "6": 1199,
+        "12": 4912479,
+        "13": 19657298
+      }
+    },
+    {
+      "representative": 373,
+      "word_in_port_order": "101011101000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 649,
+        "12": 2456469,
+        "13": 9836735
+      }
+    },
+    {
+      "representative": 375,
+      "word_in_port_order": "111011101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 1086,
+        "12": 4913403,
+        "13": 19666334
+      }
+    },
+    {
+      "representative": 380,
+      "word_in_port_order": "001111101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "6": 1207,
+        "12": 4917123,
+        "13": 19664641
+      }
+    },
+    {
+      "representative": 381,
+      "word_in_port_order": "101111101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1136,
+        "12": 4916077,
+        "13": 19665989
+      }
+    },
+    {
+      "representative": 382,
+      "word_in_port_order": "011111101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 3,
+        "2": 3,
+        "6": 1205,
+        "12": 4914501,
+        "13": 19664841
+      }
+    },
+    {
+      "representative": 383,
+      "word_in_port_order": "111111101000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 1181,
+        "12": 4917727,
+        "13": 19662288
+      }
+    },
+    {
+      "representative": 459,
+      "word_in_port_order": "110100111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 603,
+        "12": 2456285,
+        "13": 9831109
+      }
+    },
+    {
+      "representative": 462,
+      "word_in_port_order": "011100111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 5,
+        "6": 576,
+        "12": 2458624,
+        "13": 9829881
+      }
+    },
+    {
+      "representative": 463,
+      "word_in_port_order": "111100111000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 6,
+        "6": 1168,
+        "12": 4917383,
+        "13": 19661774
+      }
+    },
+    {
+      "representative": 475,
+      "word_in_port_order": "110110111000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1158,
+        "12": 4914079,
+        "13": 19655823
+      }
+    },
+    {
+      "representative": 479,
+      "word_in_port_order": "111110111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 592,
+        "12": 2458945,
+        "13": 9824321
+      }
+    },
+    {
+      "representative": 487,
+      "word_in_port_order": "111001111000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 9,
+        "6": 1207,
+        "12": 4911891,
+        "13": 19660294
+      }
+    },
+    {
+      "representative": 495,
+      "word_in_port_order": "111101111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "6": 655,
+        "12": 2457258,
+        "13": 9829860
+      }
+    },
+    {
+      "representative": 503,
+      "word_in_port_order": "111011111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 578,
+        "12": 2459993,
+        "13": 9832104
+      }
+    },
+    {
+      "representative": 507,
+      "word_in_port_order": "110111111000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 9,
+        "6": 1177,
+        "12": 4916716,
+        "13": 19658911
+      }
+    },
+    {
+      "representative": 509,
+      "word_in_port_order": "101111111000",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "6": 593,
+        "12": 2457174,
+        "13": 9830439
+      }
+    },
+    {
+      "representative": 511,
+      "word_in_port_order": "111111111000",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 4,
+        "6": 1258,
+        "12": 4920729,
+        "13": 19657861
+      }
+    },
+    {
+      "representative": 819,
+      "word_in_port_order": "110011001100",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "6": 373,
+        "12": 1636395,
+        "13": 6553846
+      }
+    },
+    {
+      "representative": 821,
+      "word_in_port_order": "101011001100",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "6": 390,
+        "12": 1638428,
+        "13": 6549291
+      }
+    },
+    {
+      "representative": 823,
+      "word_in_port_order": "111011001100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "6": 1235,
+        "12": 4910516,
+        "13": 19656350
+      }
+    },
+    {
+      "representative": 826,
+      "word_in_port_order": "010111001100",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "6": 224,
+        "12": 983655,
+        "13": 3932164
+      }
+    },
+    {
+      "representative": 827,
+      "word_in_port_order": "110111001100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1219,
+        "12": 4916481,
+        "13": 19661889
+      }
+    },
+    {
+      "representative": 831,
+      "word_in_port_order": "111111001100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 1,
+        "1": 1,
+        "2": 4,
+        "6": 1232,
+        "12": 4917749,
+        "13": 19663326
+      }
+    },
+    {
+      "representative": 853,
+      "word_in_port_order": "101010101100",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "6": 253,
+        "12": 983412,
+        "13": 3927690
+      }
+    },
+    {
+      "representative": 855,
+      "word_in_port_order": "111010101100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 6,
+        "6": 1201,
+        "12": 4912503,
+        "13": 19668075
+      }
+    },
+    {
+      "representative": 861,
+      "word_in_port_order": "101110101100",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 254,
+        "12": 982623,
+        "13": 3935739
+      }
+    },
+    {
+      "representative": 863,
+      "word_in_port_order": "111110101100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 1180,
+        "12": 4914390,
+        "13": 19661922
+      }
+    },
+    {
+      "representative": 887,
+      "word_in_port_order": "111011101100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "6": 1167,
+        "12": 4916946,
+        "13": 19659365
+      }
+    },
+    {
+      "representative": 894,
+      "word_in_port_order": "011111101100",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 5,
+        "6": 593,
+        "12": 2457267,
+        "13": 9830792
+      }
+    },
+    {
+      "representative": 895,
+      "word_in_port_order": "111111101100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "6": 1197,
+        "12": 4916220,
+        "13": 19664149
+      }
+    },
+    {
+      "representative": 1013,
+      "word_in_port_order": "101011111100",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "6": 607,
+        "12": 2459526,
+        "13": 9826878
+      }
+    },
+    {
+      "representative": 1015,
+      "word_in_port_order": "111011111100",
+      "orbit_size": 60,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "6": 1194,
+        "12": 4915183,
+        "13": 19666096
+      }
+    },
+    {
+      "representative": 1019,
+      "word_in_port_order": "110111111100",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "6": 388,
+        "12": 1638990,
+        "13": 6557501
+      }
+    },
+    {
+      "representative": 1023,
+      "word_in_port_order": "111111111100",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 1,
+        "2": 4,
+        "6": 572,
+        "12": 2457221,
+        "13": 9828510
+      }
+    },
+    {
+      "representative": 1407,
+      "word_in_port_order": "111111101010",
+      "orbit_size": 20,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 429,
+        "12": 1638167,
+        "13": 6555687
+      }
+    },
+    {
+      "representative": 1535,
+      "word_in_port_order": "111111111010",
+      "orbit_size": 30,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "6": 606,
+        "12": 2458486,
+        "13": 9834666
+      }
+    },
+    {
+      "representative": 1791,
+      "word_in_port_order": "111111110110",
+      "orbit_size": 6,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "6": 121,
+        "12": 492505,
+        "13": 1963045
+      }
+    },
+    {
+      "representative": 2047,
+      "word_in_port_order": "111111111110",
+      "orbit_size": 12,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 253,
+        "12": 983536,
+        "13": 3931078
+      }
+    },
+    {
+      "representative": 4095,
+      "word_in_port_order": "111111111111",
+      "orbit_size": 1,
+      "cells_by_level": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "6": 21,
+        "12": 81444,
+        "13": 327972
+      }
+    }
+  ]
+}

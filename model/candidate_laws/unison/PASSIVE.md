@@ -4,11 +4,11 @@
 
 [Reader](passive.py) · [Measurements and hashes](passive.json) · [Inputs](records/) · [Field implication](FIELD.md)
 
-Run `python -m model.candidate_laws.unison.passive` from the repository root. The reader checks both local copies of every transfer, the pointer comparison, continuity and the stopping pass. It shares [linear algebra and Fourier routines](../chime_v2/native_monitor.py) with a separate Chime II analysis. It reads no Chime II data, simulator variables or seeds. The spatial incidence, orientation and relative pointer normalizations are supplied.
+Run `python -m model.candidate_laws.unison.passive` from the repository root. The reader checks both local copies of every transfer, the pointer comparison, continuity and the stopping pass. It shares [linear algebra and Fourier routines](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/native_monitor.py) with a separate Chime II analysis. It reads no Chime II data, simulator variables or seeds. The spatial incidence, orientation and relative pointer normalizations are supplied.
 
 ## Predict raw peaks on unused modes
 
-Project the combined opening $Y=(lo+hi)/2$ and closing $Z$ onto $Bv/\sqrt k$ for each positive eigenpair $(k,v)$ of $B^TB$. Project rate onto $v$. Call the results $x,z,p$. Let $J$ be the actual lower-home gain at each comparison and $F=JBv$ in row notation. The current opening and preceding closing measure the same position independently. On modes $k\ge6$ solve the [passive score](../chime_v2/NATIVE_MONITOR.md) replacing $p_{t-1}-p_t$ by $p_{t-1}-p_t+F_t$. The specified gain coefficient is one. No value of $h$ is supplied.
+Project the combined opening $Y=(lo+hi)/2$ and closing $Z$ onto $Bv/\sqrt k$ for each positive eigenpair $(k,v)$ of $B^TB$. Project rate onto $v$. Call the results $x,z,p$. Let $J$ be the actual lower-home gain at each comparison and $F=JBv$ in row notation. The current opening and preceding closing measure the same position independently. On modes $k\ge6$ solve the [passive score](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime_v2/NATIVE_MONITOR.md) replacing $p_{t-1}-p_t$ by $p_{t-1}-p_t+F_t$. The specified gain coefficient is one. No value of $h$ is supplied.
 
 On each held eigenspace $0<k<6$ find the highest nonzero Fourier power over the full Nyquist band, summed over $x,z,\sqrt2 p$ and all members. **No gain subtraction or predicted frequency enters these spectra.** Compare the peaks with $2\arcsin(h\sqrt k/2)$ radians per pass, the same prediction after permuting pass order, and an alternative proportional to $k$ fitted by least squares to the held peaks themselves.
 

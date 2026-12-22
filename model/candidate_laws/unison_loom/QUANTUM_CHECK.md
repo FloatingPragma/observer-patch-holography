@@ -40,7 +40,7 @@ They obey \(\sum_{a,j}K_{aj}^\dagger K_{aj}=I\). Summing over j
 gives the outcome probability \(\operatorname{tr}(P_a\rho)\)
 and prepares r again. This combines a sharp test with a destructive
 reset. The continuing hand retains no state within the minus subspace.
-During final delivery the [local rule](../unison_weave/law.py)
+During final delivery the [local rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/law.py)
 advances the phase on the active homes and tests the sealing ones.
 
 These operations preserve product inputs on each conditional history.

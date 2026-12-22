@@ -457,9 +457,9 @@ Aucune lecture n’ouvre l’état interne du simulateur.
 - **Les forces.** Sur les exécutions d’Arc, chaque registre correspond à une
   simple horloge à deux niveaux, et rien de ce qui est porté autour d’une boucle de
   cellules ne revient tourné : aucun registre ne montre de force. Dans
-  [Unison Weave](model/candidate_laws/unison_weave/README.md), des signes plus
+  [Unison Weave](model/archived_laws/unison_weave/README.md), des signes plus
   tardifs distinguent douze directions dans la réponse engendrée, et le
-  [test d’une connexion qui voyage](model/candidate_laws/unison_weave/TRANSPORT.md)
+  [test d’une connexion qui voyage](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/TRANSPORT.md)
   échoue pour les rotations instantanées des coutures.
   [Ports](model/candidate_laws/unison/ports/README.md)
 - **La gravitation.** Chaque pièce équitable de la loi se tient au plafond
@@ -478,13 +478,13 @@ Aucune lecture n’ouvre l’état interne du simulateur.
 
 **Ce que les observateurs peuvent déduire des registres.** Sur des sphères Arc et
 Weave non lancées, la
-[précision de mesure et le produit du gain d’ancrage et de la dérive](model/candidate_laws/unison_weave/PIN.md)
+[précision de mesure et le produit du gain d’ancrage et de la dérive](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/PIN.md)
 s’estiment sans la métrique ronde. Sur huit
-[sphères Weave](model/candidate_laws/unison_weave/README.md) stabilisées
+[sphères Weave](model/archived_laws/unison_weave/README.md) stabilisées
 séparément, un récepteur peut aussi
-[prédire des lectures de vitesse sans les formes de modes rondes](model/candidate_laws/unison_weave/FIELD.md).
+[prédire des lectures de vitesse sans les formes de modes rondes](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/FIELD.md).
 Ces calibrations laissent ouvertes l’horloge propre et la métrique physique.
-[Comment les articles contraignent la loi de réparation](model/candidate_laws/unison_weave/PAPERS.md)
+[Comment les articles contraignent la loi de réparation](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/PAPERS.md)
 
 Le [tableau des prémisses](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
 donne chaque maillon avec son état. Viennent ensuite de nouvelles lois et des lois

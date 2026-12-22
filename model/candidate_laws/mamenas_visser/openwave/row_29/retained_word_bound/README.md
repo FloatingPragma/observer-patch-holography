@@ -1,0 +1,26 @@
+# The linear dispersion test on retained positive words
+
+On the passive vacuum-reference receiver, the retained positive words give **zero linear phase slope at zero chart momentum**. This holds for every finite smooth periodic word of idle SWAP-plus projections. The native twelve-port cycle supplies observed winding and clock contrasts. A rational derivative check on two calendars verifies the zero slope, including one that visits all 30 physical contacts. [Replay and phase reduction](measure.py) · [Calculated checks](results.json) · [Original spatial and temporal counts](../../row_30/retained_cycle/records.json)
+
+## What the reference and the receiver see
+
+At each stop the receiver compares a moving mark against the jointly prepared blank reference in both signed quadratures. Every first negative comparison remains a recorded disposition and the denominator is the number of original starts. On two equal blank stocks, the negative SWAP projection is zero. For this reference the surviving vacuum-to-mark contrast therefore comes from the all-positive word. At the registered one-shot positive setting, native service is idle. In an excitation-position chart an accepted visit uses the orthogonal projector \(P_j(k)=(I+S_j(k))/2\), where \(S_j(k)\) exchanges the addressed sites with the chosen boundary phase convention. A repeated word uses \(T(k)=P_m(k)\cdots P_1(k)\). For an eigenmode, the measured complex contrast after \(n\) words is \(\lambda(k)^n\) and the phase per word is \(\arg\lambda(k)\). The original full-tensor check verifies this identification for the enrolled receiver. [Retention and discriminator measurements](../../row_30/retained_cycle/README.md) · [Reference read and negative-branch test](../../row_09/physical_decay/README.md)
+
+## Finite implication for the small-momentum branch
+
+Fix any smooth projection word near zero momentum. Let \(E\) project onto the intersection of its ranges at zero. If a normalized vector preserves its norm through all the visits, each visit fixes its incoming vector. Consequently the unit-survival eigenvectors at zero are exactly the common fixed vectors, with eigenvalue one. The same holds for the adjoint word and the orthogonal complement has no eigenvalue one. In fact, for an eigenvector of a fixed word one can sum the squared losses at each projection and apply Cauchy–Schwarz to the total change. This gives \(\lvert1-\lambda\rvert^2\le m(1-\lvert\lambda\rvert^2)\) everywhere the word consists of orthogonal projections.
+
+Differentiate \(P_j^2=P_j\) to obtain \(E P'_j(0)E=0\). Each endpoint factor fixes the common subspace, so \(E T'(0)E=\sum_j E P'_j(0) E=0\). In the decomposition into the common subspace and its complement, the off-diagonal blocks of the word are \(O(k)\). Eliminating the complementary block near eigenvalue one uses a bounded inverse, so the eigenvalues approaching one differ from one by \(O(k^2)\). This includes a degenerate common polarization subspace. Both their phase and their amplitude deficit have zero linear term. A linear gapless oscillator branch needs a nonzero first phase slope. This exclusion uses the smooth chart and the idle positive-word receiver. Active booked turns and a moving reference that retains phase after negative signs have different hypotheses. [Exact norm statement for the physical-decay receiver](../../row_09/physical_decay/PhysicalDecay.lean) · [Finite temporal phase recurrence](../../../../../../Lean/Screen/OPHScreen/ClockedMatterWaveRecords.lean)
+
+## Native chart checks and separate phase control
+
+Reduce the archived adjacent-dimer spatial counts and the first- and second-word clock counts at windings zero, one and two. At winding one the two stations' first real means are 0.749475 and 0.749652. Their second means are 0.562873 and 0.562757. The largest absolute imaginary mean is 0.002052 across these two stops. Carrying the registered simultaneous count radius gives a lower bound of 0.41944 on the residual from a single undamped cosine recurrence for winding one. The spatial records resolve that winding separately. [Raw banks and independently decoded apertures](results.json)
+
+On the same twelve physical port labels, the executable differentiates a rim-twist chart by rational product arithmetic. The alternating two-layer word and a word covering all native contacts each give an exactly zero derivative within the uniform branch. The boundary parameter is the total chart twist. In the alternating calendar the eigenvalue is \(\cos^2(\varphi/12)\). At twist 0.25 the all-contact word has amplitude 0.997508 and a small phase of about \(-1.31\times10^{-5}\) per word. Its phase becomes about eight times smaller on halving the twist. A supplied translation of one dimer in the identical chart has phase \(\varphi/6\), so the chart detects a linear phase when the operator carries it. These twist checks are calculated derivatives on the finite chart. The observed spatial and time means come from the closed physical cycle at its registered integer windings.
+
+Run from the research checkout to recheck the rational product, held count reduction and numerical diagnostics.
+
+```sh
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -W error \
+  -m model.candidate_laws.mamenas_visser.openwave.row_29.retained_word_bound.measure
+```

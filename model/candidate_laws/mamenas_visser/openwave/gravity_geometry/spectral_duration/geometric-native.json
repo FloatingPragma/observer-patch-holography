@@ -1,0 +1,178 @@
+{
+  "protocol_sha256": "e26c2dc42d5ce384d841670a3865d0b428d70d87619bba8a9f58ff181612d9ba",
+  "common_scale_factor_stretch": 2.0,
+  "populations": [
+    {
+      "level": 2,
+      "variant": "same emitter",
+      "board_sha256": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "total": 960,
+      "visible_and_running": 316,
+      "both_lines_near_one": 88,
+      "clock_Q_on_each_near_window": [
+        [
+          0.94927653289,
+          0.9886879559,
+          1.0,
+          1.0112890507,
+          1.0534338155
+        ],
+        [
+          0.92865156814,
+          0.99833372165,
+          1.0,
+          1.0016692153,
+          1.076830142
+        ]
+      ],
+      "geometric_Q_on_each_near_window": [
+        [
+          0.97649070553,
+          0.97971218246,
+          1.0,
+          1.0207079364,
+          1.0240752875
+        ],
+        [
+          0.98175340667,
+          0.99130221268,
+          1.0,
+          1.0087741741,
+          1.0185857194
+        ]
+      ]
+    },
+    {
+      "level": 2,
+      "variant": "separate source environments",
+      "board_sha256": {
+        "L2.gates": "aba0059d3179fe3ad7fc277a76b0f9728ba7918ff10e0608474310afd578a922",
+        "L2.internal": "37d92849b33448e219783e8aead4e9587947377ad61d2e3b75edcc03617ff36e"
+      },
+      "total": 960,
+      "visible_and_running": 292,
+      "both_lines_near_one": 84,
+      "clock_Q_on_each_near_window": [
+        [
+          0.0024134495494,
+          0.011383599449,
+          1.0,
+          286.80622749,
+          414.34468778
+        ],
+        [
+          0.0022807030838,
+          0.0047369603868,
+          1.0,
+          373.70137005,
+          438.46128289
+        ]
+      ],
+      "geometric_Q_on_each_near_window": [
+        [
+          0.97713540516,
+          0.98017212034,
+          1.0,
+          1.0202307758,
+          1.0233996176
+        ],
+        [
+          0.98169159943,
+          0.99206067225,
+          1.0,
+          1.0080033572,
+          1.0186498495
+        ]
+      ]
+    },
+    {
+      "level": 6,
+      "variant": "same emitter",
+      "board_sha256": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "total": 245760,
+      "visible_and_running": 47730,
+      "both_lines_near_one": 15480,
+      "clock_Q_on_each_near_window": [
+        [
+          0.29438632648,
+          0.99225948976,
+          1.0,
+          1.0076548892,
+          3.3968969006
+        ],
+        [
+          0.80397620846,
+          0.99872175411,
+          1.0,
+          1.0012798819,
+          1.2438179009
+        ]
+      ],
+      "geometric_Q_on_each_near_window": [
+        [
+          0.97561330577,
+          0.98896091951,
+          1.0,
+          1.0113563921,
+          1.0253231961
+        ],
+        [
+          0.97561335938,
+          0.99067970349,
+          1.0,
+          1.0094079817,
+          1.0254952882
+        ]
+      ]
+    },
+    {
+      "level": 6,
+      "variant": "separate source environments",
+      "board_sha256": {
+        "L6.gates": "bd69112c37c56f324be394497429d663516f97461f9c9ddae068e73be5982ca4",
+        "L6.internal": "ccfb4221bd2c9a2260b4f4deaaf6cee1d433e4634a7ab8d8fddf6166ffee2d56"
+      },
+      "total": 245760,
+      "visible_and_running": 43264,
+      "both_lines_near_one": 13901,
+      "clock_Q_on_each_near_window": [
+        [
+          0.00047496115359,
+          0.050448315259,
+          1.0,
+          20.110060573,
+          2105.4353444
+        ],
+        [
+          0.00044972008899,
+          0.049373942822,
+          1.0,
+          20.253606324,
+          2223.6053591
+        ]
+      ],
+      "geometric_Q_on_each_near_window": [
+        [
+          0.97570760392,
+          0.99152187141,
+          1.0,
+          1.0085695622,
+          1.0254604583
+        ],
+        [
+          0.97583835536,
+          0.99178286164,
+          1.0,
+          1.0082852192,
+          1.0254298736
+        ]
+      ]
+    }
+  ]
+}

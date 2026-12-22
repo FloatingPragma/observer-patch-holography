@@ -1,0 +1,103 @@
+{
+  "schema": "oph.mv.current_attachment_review.v1",
+  "reviewer": {
+    "identity": "Codex /root/particle_design_review",
+    "producer_author": false,
+    "prior_related_component_reviewer": true,
+    "provided_interface_feedback": true,
+    "independence": "Independent standard-library-only reconstruction from coordinate/generator equations, public native edge records and Lean incidence; no candidate/source/current/row20 producer imports. Prior advice disclosed; no independent design origin or physical acquisition claimed."
+  },
+  "source_manifest_sha256": "719ef201440eb1ea71077837a0844c4405384eea6c57bd818b27a99fcefc8b8e",
+  "source_hashes": {
+    "DESIGN.md": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+    "README.md": "aec90960a0597fff936575a7a966b174394e9dd9335b59f8e4a1b27338d098b3",
+    "__main__.py": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+    "__init__.py": "b3eb8f70c783234e3bc3b03e92fc0908fdd8e881ab190bb4a3aa12a64104b669",
+    "CurrentAttachment.lean": "a899c1fce162ef853613699098a7e49d3f50cdf7d97a4e82622473b87a1c546b",
+    "test_attachment.py": "cb4e04d50318fd90d825ccc332793004eb92a85ad41b0837a18a6191b0d4b675",
+    "results.json": "1ec9a512be43482ec151867c6fe8a7225d8fc1c3527d81b8bd50b618a55de4c4"
+  },
+  "dependency_hashes": {
+    "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/DESIGN.md": "3e5080ea276b6332c2420d0121769008a069fd79903e00ea96b9201532830421",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/__main__.py": "1efa18aa1d3ab34d7424f5d11f9eadf03f39f123b836f1fb0ab8a3bd874f5e08",
+    "model/candidate_laws/mamenas_visser/candidate.py": "1f40ce6529e93c5e946243bd0170ea474a4ba15c50816dda09942b25832d2bc9",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/native_energy_transfer/__main__.py": "106c861cb7858550f9cce252bd3a2aabb17eefcb1752b595d60b73b241c1275b",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/instrument.py": "f817113d9b31794251d6041cbb02934eac55dee2f175c2b54ca65f4727da8e77",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/charge_transfer/ChargeTransfer.lean": "63d685ddca43658391dc2054199880101bc74b00e5cdc7fa2329a9ec887632c1",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/experiment.py": "2a4d527a4b4706e2086ae3bff9f2bd91006ea10af3ac6200fce9af45cf0303d2",
+    "model/candidate_laws/mamenas_visser/openwave/clock_readout.py": "d4d4f3b8fa3b3dd0ff5d8ae8f003648a866135df9df5505265564f1c823b32d0",
+    "model/candidate_laws/mamenas_visser/openwave/row_02/acquisition.py": "c4a9d6729c545a9e1a46568cdaa8733fb1ee1815f28d4d8de9593ede464d92a8",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/__main__.py": "61c7e54ed427ee5e1b05900d101630e8e7ae675fbd8862d7f0f14da45469409f",
+    "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+    "Lean/Screen/SeamCurrentCarrierQuotient.lean": "e5f712cbccc5a1462945f0cb511a47064fe10818748498021d5c70ae169a933f",
+    "Lean/Screen/DiscreteCoulombGreen.lean": "a58830d60688b7df505d2c8cbc1ff2290b057f9be055def25db7006fae7bd078",
+    "model/candidate_laws/mamenas_visser/SPEC.md": "a186ee1c9e912a50e750183ed2605edbcb3f8d4b023289a844970dd7d95c4307",
+    "model/candidate_laws/mamenas_visser/openwave/row_09/positive_branch/REVIEW.json": "f4fcc4fc84fd80f748e81df6301673d6209d189f84b1b287d3647078fbdbb021",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/README.md": "ded904a97484bfdffe14348a5dec6b8feb4217816b76a049462e3cde34169e81",
+    "model/candidate_laws/mamenas_visser/openwave/row_20/comparison_green/ComparisonGreen.lean": "154a05be38494f802f3ea4b7d0c334a5bcfcd95fbf94127bd696f14c484de373"
+  },
+  "archived_pilot_hashes": {
+    "pilots/unwired_donor/results.json": "112645d797e478340cdcdd4571434848e73c7ba9bf247e3ffe0adbfba76c0489",
+    "pilots/unwired_donor/README.md": "6a012f591913ff91f10d17ac9086512d0cfb0f6127a0eb48485d3433c3069ed8",
+    "pilots/unwired_donor/PILOT.json": "c502c7b7eddd0f8bbd03a8c0e78b7752a8cfd7fb25b963b4cffe14e706fbe69b",
+    "pilots/unwired_donor/DESIGN.md": "6db08c7f049e165ae304162bd2128b475cadfda851b08aefde5684a2d2c019d5",
+    "pilots/unwired_donor/__main__.py": "8459fcf4ac2c247d089a6217ae2143a1a362695d64e4e4fc456b4d89c389bf27"
+  },
+  "review_markdown_sha256": "862b59c303fe93f576e0628ea8730f8cb98a9c6e334391e5695f07a99b88aa0d",
+  "scoped_verdict": "PASS",
+  "literal_OW09_neutrality_clause": "Closed in the same calibrated native finite Coulomb-source domain used for OW08.",
+  "checks": {
+    "producer_check_exit": 0,
+    "pytest_passed": 5,
+    "lean_exit": 0,
+    "independent_banks": 340,
+    "configuration_count": 78,
+    "two_hole_configurations": 66,
+    "one_hole_configurations": 12,
+    "independent_probability_residual_max": 5.14e-13,
+    "raw_admission_interval_residual_max": 4.496e-13,
+    "actual_source_host_standard_hole_counts": [
+      2,
+      2,
+      1
+    ],
+    "source_admissions": [
+      0.5,
+      1.0,
+      0.5
+    ],
+    "source_digests_current": true
+  },
+  "independent_native_gain": 0.09079637571595772,
+  "independent_held_unit_green_gradient": -0.049999999997361044,
+  "claim_verdicts": [
+    {
+      "claim": "Actual emitted f and e host have equal native finite Coulomb-current response",
+      "verdict": "PASS including cooled donor; zero all-edge excess"
+    },
+    {
+      "claim": "Actually transferred opposite-sector standard gives unit response in same reader",
+      "verdict": "PASS; nonzero held gradient separates from ordinary delivered-stock reader"
+    },
+    {
+      "claim": "Tag block identity covers arbitrary internal polarization, settings and spectators",
+      "verdict": "PASS; source membership must match"
+    },
+    {
+      "claim": "Universal SM current/alpha/continuum far field or light physical mass",
+      "verdict": "Not established or needed for this neutrality clause"
+    }
+  ],
+  "findings": [
+    {
+      "id": "P1",
+      "issue": "One-hole pilot omitted actual cooled source donor atport0",
+      "status": "Verified resolved",
+      "resolution": "Pilot preserved/rejected; active full78configuration experiment retains actual2/2/1hole contexts, independently reconstructed."
+    }
+  ],
+  "unresolved_scientific_findings": [],
+  "submittable": false,
+  "full_row_G6_clearance": false,
+  "upstream_actions": []
+}

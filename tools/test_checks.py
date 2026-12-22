@@ -6,12 +6,38 @@ from pathlib import Path
 import check_custody
 import check_lean_library
 import check_links
+import historical_replay_checks
 
 
 def test_links_outside_code_must_lead_to_a_file(tmp_path: Path) -> None:
     (tmp_path / "here.md").write_text("x", encoding="utf-8")
     text = "[a](here.md#part) [b](gone.md) [c](https://example.org/x)\n```\n[d](gone-too.md)\n```\n<img src=\"lost.png\">"
     assert check_links.broken(text, tmp_path, tmp_path) == ["gone.md", "lost.png"]
+
+
+def test_historical_link_exception_only_applies_to_the_listed_source(tmp_path, monkeypatch, capsys):
+    manifest = tmp_path / "historical_links.txt"
+    manifest.write_text("old.md: no file at missing.md\n", encoding="utf-8")
+    monkeypatch.setattr(check_links, "ROOT", tmp_path)
+    monkeypatch.setattr(check_links, "HISTORICAL_LINKS", manifest)
+    monkeypatch.setattr(check_links, "tracked", lambda: ["old.md", "new.md"])
+    (tmp_path / "old.md").write_text("[old](missing.md)", encoding="utf-8")
+    (tmp_path / "new.md").write_text("[new](missing.md)", encoding="utf-8")
+    assert check_links.main() == 1
+    assert capsys.readouterr().out.splitlines() == ["new.md: no file at missing.md"]
+
+
+def test_edited_historical_check_runs_in_current_ci(tmp_path, monkeypatch):
+    from hashlib import sha256
+
+    path = tmp_path / "test_replay.py"
+    original = b"def test_replay(): pass\n"
+    path.write_bytes(original)
+    checks = {path.name: sha256(original).hexdigest()}
+    monkeypatch.setattr(historical_replay_checks, "ROOT", tmp_path)
+    assert historical_replay_checks.is_frozen(path, checks)
+    path.write_bytes(original + b"\n")
+    assert not historical_replay_checks.is_frozen(path, checks)
 
 
 def test_lean_admissions_and_axioms_are_found_outside_comments(tmp_path: Path) -> None:
