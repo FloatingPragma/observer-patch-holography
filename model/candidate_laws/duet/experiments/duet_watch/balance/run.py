@@ -35,12 +35,12 @@ LATE = (17, 43, 123)
 ARCHIVE = Path(__file__).with_name("releases.gz")
 
 
-def prepare(rng, edges, reserves, sender, payment):
+def prepare(rng, edges, reserves, sender, payment, law=Cycle):
     loads = np.ones(20, int)
     for a, b, sign in edges:
         loads[a] += sign
         loads[b] -= sign
-    sim = Cycle(loads)
+    sim = law(loads)
     sim.reserve2[:] = reserves
     # A strict pair exchanges the two reserve holdings before settling.
     source = next((a + b - sender for a, b, _ in edges if sender in (a, b)), sender)
