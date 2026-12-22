@@ -1,5 +1,9 @@
 # What can a sender learn from a return?
 
+[A later detector at 8](DISPLACED.md) reads a displaced single after
+the meeting. Only the preparation is directed. The receiver scores
+every release, including waits and missed contacts.
+
 [Reading a bit chosen after the moves](TWO_BITS.md) distinguishes
 the meeting record from its later passive effects. With equal hold
 counts, home 3 gets 417 of 512 choices right at the meeting.
