@@ -647,6 +647,47 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_blind_clock():
+    from .openwave.radar import blind_clock, refund_gate, sector_read
+
+    r = blind_clock.verify()
+    assert (r["trials"], r["hits"], r["records"]) == (512, 425, 167838)
+    assert r["table"] == [[227, 42], [45, 198]] and r["ticks"] == 122731
+    assert r["lower"] > 0.821 and r["sector_max"] < 0.67
+    assert r["tail"] == pytest.approx(8.59641755773e-6)
+    marks = ([False] * 4 + [True] * 28) * 8
+    assert blind_clock.read_clock(marks) == 1
+    marks[4] = False
+    assert blind_clock.read_clock(marks) == 0
+    assert blind_clock.read_clock([True] + marks[1:]) == 1
+    s = sector_read.verify()
+    assert (s["clock"], s["work"], s["both"], s["phase"]) == (551, 620, 628, 836)
+    assert s["ties"] == 1 and s["margin"] > .007
+    gate = refund_gate.verify()
+    assert gate["branches"] == 36 and gate["change"] == pytest.approx(.07195198636)
+
+
+def test_radar_threshold_probe():
+    from .openwave.radar import threshold_probe
+
+    r = threshold_probe.verify()
+    assert r["native_examples"] == 24
+    assert 3228 < r["mean"][0] < r["dd"]["mean"] < r["mean"][1] < 3233
+    assert 3306 < r["cap_mean"][0] < r["cap_mean"][1] < 3311
+    assert r["dd"]["cdf"]["1024"] == pytest.approx(.2274127295)
+    assert r["toward12"][1] < r["cap_toward12"][0] < 1/3
+    assert r["work"] == pytest.approx(.5)
+
+
+def test_radar_competing():
+    from .openwave.radar import competing
+
+    r = competing.verify()
+    assert r["moves"] == 24
+    assert r["lower"] > .001077 and r["product"] > 1.16e-6
+    assert r["control"] == [2, 1, 2, 1, 1]
+
+
 def test_radar_displaced():
     from .openwave.radar import displaced, hold_return
 
