@@ -37,6 +37,11 @@ the pattern of payments distinguishes two rest terms even when the
 total price stays fixed. In [Duet Alternating](experiments/duet_alternating/README.md)
 a change of sign sets a local price that predicts a second signal.
 
+[Duet Counterturn](experiments/duet_counterturn/README.md) asks whether
+the upper hand can carry a readable clock. The receiver can distinguish
+ready answers from waits. The phase per tick changes with the reserve,
+and two remote placements of stored work give the same probe readings.
+
 ## How two bearings give depth
 
 Consider one extra half-unit of reserve at each of two homes. After the

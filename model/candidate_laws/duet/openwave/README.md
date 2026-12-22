@@ -1,5 +1,19 @@
 # Duet particle and field tests
 
+**Can a single rule predict all sixteen senders' clocks?** At
+[probability resolution](remote_time/README.md), five listeners
+locate a stationary lower hand. The order of neutral payments and
+two short timing comparisons predict the return and relay means.
+The [source memory](remote_time/INVERSE.md) accounts for this
+effect. A gravitational interpretation remains open.
+
+**What can two counts weigh?** On a guided stop, [local approvals
+and a later answer](count_phase/README.md) recover a transition
+in work units. In free comparisons [carrying work changes the
+holder's clock](count_phase/RATES.md). The limiting ratio between
+two fixed clock types is independent of the total available work.
+Proper time and absolute mass remain open.
+
 **How early can the sender tell which way the half went?**
 The [time of return](radar/CONE.md) misses a [port difference
 at every deadline](radar/PORT.md). In 512 [complete returns](radar/ENDPOINT.md)
