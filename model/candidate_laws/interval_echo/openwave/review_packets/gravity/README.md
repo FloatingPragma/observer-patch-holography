@@ -43,13 +43,14 @@ There is already an astronomical falsifier for one such identification. If ordin
 
 ## Reproduction
 
-From the repository root, run the following with Python 3.11 or newer. The standard-library headline independently reduces the archived counts, clock tickets and astronomical data. A second script checks the equal-charge return contrast, three signed clock-loop times, four incompatible common delays and all 2,300 three-site capacity comparisons. The four method notes give the longer producer runs and mathematical proofs. For the finite common-area theorem run the final command in a checkout with the repository's Lean dependencies installed.
+From the root of the [original source revision](https://github.com/FloatingPragma/observer-patch-holography/tree/8f4daaade3c74ec803af88e7c0caab858f79f800), run the following with Python 3.11 or newer. The standard-library headline independently reduces the archived counts, clock tickets and astronomical data. A second script checks the equal-charge return contrast, three signed clock-loop times, four incompatible common delays and all 2,300 three-site capacity comparisons. The four method notes give the longer producer runs and mathematical proofs. For the finite common-area theorem run the final command in a checkout with the repository's Lean dependencies installed.
 
 ~~~sh
 python3 openwave/interval_echo/gravity/headline.py
 python3 openwave/interval_echo/gravity/controls.py
+python3 openwave/interval_echo/gravity/bundle.py --write
 LC_ALL=C shasum -a 256 -c openwave/interval_echo/gravity/MANIFEST.sha256
 (cd Lean && lake env lean ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
 ~~~
 
-The compact [offline reviewer archive](gravity_review.zip) preserves repository-relative paths. Its own manifest checks the files included in the archive. The repository manifest also binds the primary row evidence and theorem files in the working tree. Staging a local archive does not allocate an OpenWave task or publish an immutable source revision.
+The bundle command generates the offline reviewer ZIP and a manifest for the reviewed files in the original layout. The ZIP carries its own manifest for use after extraction.
