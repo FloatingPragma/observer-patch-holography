@@ -4,7 +4,7 @@
 
 [Plan](PLAN.md) · [Rule](memory.py) · [Execution](run.py) · [Predictions](reader.py) · [Records](packets.gz)
 
-Duet Watch adds memory to [Duet Cycle](../duet_cycle/README.md). The bare control uses Cycle with a local launch. These tests concern a supplied instrument at level 0. The final law remains open.
+Duet Watch adds memory to [Duet Cycle](../duet_cycle/README.md). The bare control uses Cycle with a local launch. A [separate balance](balance/README.md) measures the payment and the local rate on that control. These tests concern a supplied instrument at level 0. The final law remains open.
 
 ## 1 · Substrate
 
