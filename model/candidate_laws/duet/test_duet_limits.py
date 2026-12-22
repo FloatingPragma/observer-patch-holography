@@ -647,6 +647,18 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_clock_coincidence():
+    from .openwave.radar import coincidence
+
+    data = coincidence.verify()
+    assert data["error"] < 1e-11 and .0103 < data["radius"] < .0104
+    assert .52326 < data["short_angle"] < .52327 and data["control"] > .16
+    assert all(.00305 < p < .00306 for _, _, p in data["short"])
+    assert len(data["readings"]) == 13
+    assert .00000028 < max(r["rate"] for r in data["readings"]) < .00000029
+    assert 6e-14 < min(r["rate"] for r in data["readings"]) < 6.1e-14
+
+
 def test_radar_reversible_limit():
     from .openwave.radar import cycle, restore
 

@@ -1349,6 +1349,13 @@
    "detail": "All 552 local effects with cancellation tags hidden are insensitive to the upper orientation. At matched launch intensities, 6 reads tag 4 with probabilities 0.095336 and 0.904664 after the loop. With a lower reference the order of the turns and clock readings matters.",
    "source": "model/candidate_laws/duet/openwave/frames/RELATIVE.md"
   },
+  "clock_coincidence": {
+   "title": "Coincidence at fixed local counts",
+   "why": "Do the route, clock totals and total number of approvals determine the phase at the receiver?",
+   "status": "pass",
+   "detail": "With 22 trips and both window tick counts fixed, three contrasts predict ten more at a step of 0.523599 radians per shifted coincidence. The shortest comparison changes the phase by 0.523265 radians.",
+   "source": "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
+  },
   "conditional_restoration": {
    "title": "Can holds and waits compensate the whole filter?",
    "why": "Can selected records approximate every triplet and doublet rotation on a single intact hand?",
@@ -2365,7 +2372,8 @@
       "model/candidate_laws/duet/openwave/radar/SHARP.md",
       "model/candidate_laws/duet/openwave/radar/PARTITION.md",
       "model/candidate_laws/duet/openwave/radar/FORWARD.md",
-      "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md"
+      "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -2517,16 +2525,17 @@
       "model/candidate_laws/duet/openwave/radar/CYCLE.md",
       "model/candidate_laws/duet/openwave/radar/SPLIT.md",
       "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
-      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md",
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L107"
      ],
-     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
+     "note": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6. The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
      "row_review": {
-      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings.",
+      "reading": "Three measured internal axes have pairwise cosine −1/√5. A geodesic interpretation of the axes fits locally but gives the wrong return rotation and transverse response. Three first-tick payment probabilities at 4 recover the incoming orientation on calibrated copies. The meeting tag explains all later readings. Moving joint approvals across the same 22 trips at fixed window clock totals changes the phase at 1 in steps of π/6.",
       "limit": "The axial full turn gives +1. Spatial spin, angular momentum and the electron assignment remain open.",
-      "source": "model/candidate_laws/duet/openwave/flight/DECODE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -2553,7 +2562,8 @@
       "model/candidate_laws/duet/openwave/radar/RESTORE.md",
       "model/candidate_laws/duet/openwave/radar/CYCLE.md",
       "model/candidate_laws/duet/openwave/radar/INTERFERENCE.md",
-      "model/candidate_laws/duet/openwave/radar/RETRACES.md"
+      "model/candidate_laws/duet/openwave/radar/RETRACES.md",
+      "model/candidate_laws/duet/openwave/radar/COINCIDENCE.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L108"
