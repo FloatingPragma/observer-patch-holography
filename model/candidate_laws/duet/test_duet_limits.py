@@ -647,6 +647,28 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_late_free():
+    from .openwave.radar import late_free
+
+    data = late_free.verify()
+    assert data["count"] == 192 and data["nonzero"] == 181
+    assert data["separated"] == 142 and data["lower"] > .00303
+    assert all(max(x) - min(x) <= 1+1e-12 for x in data["scores"])
+
+
+def test_radar_late_opposition():
+    from .openwave.radar import after_pair
+
+    data = after_pair.verify()
+    assert data["address"] == "1/13125" and data["error"] < .0004
+    opp, shared = [data["arms"][case] for case in ("opposite", "common")]
+    assert opp["late"]["different"] - shared["late"]["different"] > .115
+    assert opp["paid"]["different"] - shared["paid"]["different"] > .0006
+    response = data["by_sign"]
+    assert response["(1, -1)"]["corrected"] > .731
+    assert response["(-1, -1)"]["corrected"] < .281
+
+
 def test_radar_free_conjugate_readings():
     from .openwave.radar import conjugate_check, conjugates
 

@@ -17,7 +17,7 @@ def path(i):
     return [(c, i, 1)] + [(i, b, 0)] * 6 + [(i, c, 0)] * 2 + [(i, b, 0)]
 
 
-def replay(sign, responses, setting):
+def replay(sign, responses, setting, *, follow=False):
     loads = np.ones(20, int)
     loads[6] += sign
     loads[2] -= sign
@@ -49,14 +49,15 @@ def replay(sign, responses, setting):
                 sim.hands[holder] = rotated(response)
     op = event(sim, (0, 1), setting)
     joint = np.zeros((2, 2))
+    phases = np.zeros((5, 5))
     state = np.kron(*sim.hands[:2])
     branches = pair_branches(sim, op)[0]
     assert len(branches) == 228
     for key, k in branches.items():
         if key[:2] == (0, 0):
-            joint[int(key[-1] == 4), int(key[-2] == 4)] += (
-                np.linalg.norm(k @ state) ** 2
-            )
+            weight = np.linalg.norm(k @ state) ** 2
+            joint[int(key[-1] == 4), int(key[-2] == 4)] += weight
+            phases[key[-2], key[-1]] += weight
     tetrahedron.check(joint.sum(), np.exp((law.GAMMA - 8) / 8))
     joint /= joint.sum()
     row, answers = sim.compare(op, Branch((0, 0)))
@@ -65,6 +66,8 @@ def replay(sign, responses, setting):
     tetrahedron.check(joint.sum(axis=0)[1], answers[-2]["probabilities"][4])
     assert max(abs(sim.cycles.T @ sim.electric)) <= 2
     sim.check()
+    if follow:
+        return sim, phases / phases.sum()
     return joint.ravel()
 
 
