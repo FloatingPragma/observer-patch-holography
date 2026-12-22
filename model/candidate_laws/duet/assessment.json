@@ -953,6 +953,18 @@
   "local_energy_split": {
    "title": "What each home can weigh",
    "why": "Can local clock payments and agreement on all inventory changes separate the two signs’ contributions?"
+  },
+  "fresh_direction": {
+   "title": "Motion with the directions pooled",
+   "why": "Do the signs differ on a third fresh movement after removing the port names?"
+  },
+  "oblique_refund": {
+   "title": "A relative phase on the way back",
+   "why": "Can local clock and hold records detect an additional phase that would reverse on return?"
+  },
+  "owner_score": {
+   "title": "Forecasting clock ownership and payment",
+   "why": "What spending limits do the scores predict and can their sum measure net work?"
   }
  },
  "groups": [
@@ -1431,16 +1443,19 @@
       "model/candidate_laws/duet/openwave/radar/NEUTRAL.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
       "model/candidate_laws/duet/openwave/radar/SHARP.md",
-      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md",
+      "model/candidate_laws/duet/openwave/radar/FORWARD.md",
+      "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
+      "model/candidate_laws/duet/openwave/radar/REWARD.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L103"
      ],
-     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
+     "note": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop. The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
      "row_review": {
-      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs.",
+      "reading": "At 19 travelled stops with matched sign, setting, prices and seam change the pair pays two units more than an ordinary transfer. The difference fixes the sum. With the pair cost calibrated at 0–6, actual prices predict the remaining payments on 128 free releases. At 19 the extra log change at cancellation is 0.0625 even for a hand with no beat. A clock calibration predicts 208 additional bills. Even with identical inventory changes at every home, even edge costs and nonnegative half-unit shares leave three assignments to the signs. The difference of two clock scores predicts all 34 spending limits. Their sum grows on a zero-work loop.",
       "limit": "The separate shares admit a charge offset. Inertial rest energy and a second prediction using the 511 keV anchor remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/PARTITION.md",
+      "source": "model/candidate_laws/duet/openwave/radar/REWARD.md",
       "expected_mark": "🚧",
       "assessed": true
      }
@@ -1514,7 +1529,9 @@
       "model/candidate_laws/duet/openwave/radar/THROUGH.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
       "model/candidate_laws/duet/openwave/radar/SHARP.md",
-      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md",
+      "model/candidate_laws/duet/openwave/radar/FORWARD.md",
+      "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L104"
@@ -1795,16 +1812,17 @@
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
       "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
       "model/candidate_laws/duet/openwave/radar/SHARP.md",
-      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md",
+      "model/candidate_laws/duet/openwave/radar/FORWARD.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L111"
      ],
-     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
+     "note": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount. Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
      "row_review": {
-      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks.",
+      "reading": "Opposite signs cancel and like signs survive. For the 0–13 opening with stable faces, a blank meeting edge with ends equally far from 0 in contact steps triggers one payment. In 128 free releases prices predict all later totals. Five units followed meetings with stable faces and 260 followed meetings with prior instability. Separate preparations give two disjoint groups of recipients and a phase response in a second pair. A controlled launch retaining every refusal predicts the first payment at 4 under free offers. Two neutral payments calibrate opposite signed responses of a double and a vacancy on separate releases. Two successive crossings before a common cancellation give opposite bill responses and the same phase orientation relative to the launch ticks. A third move to a fresh home distinguishes signs with every direction pooled. Approved holds differ by the same amount.",
       "limit": "Prepared trails store part of the outgoing work. Electric identity, radiation and the positronium channels remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/PAIR_PHASE.md",
+      "source": "model/candidate_laws/duet/openwave/radar/FORWARD.md",
       "expected_mark": "⚠️",
       "assessed": true
      }
@@ -2370,7 +2388,8 @@
       "model/candidate_laws/duet/openwave/GRAVITY.md",
       "model/candidate_laws/duet/openwave/README.md",
       "model/candidate_laws/duet/openwave/radar/POWER.md",
-      "model/candidate_laws/duet/openwave/radar/RACE.md"
+      "model/candidate_laws/duet/openwave/radar/RACE.md",
+      "model/candidate_laws/duet/openwave/radar/REWARD.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L131"
@@ -2427,7 +2446,8 @@
       "model/candidate_laws/duet/openwave/radar/SPENDING.md",
       "model/candidate_laws/duet/openwave/radar/ADMISSION.md",
       "model/candidate_laws/duet/openwave/radar/BILL.md",
-      "model/candidate_laws/duet/openwave/radar/PARTITION.md"
+      "model/candidate_laws/duet/openwave/radar/PARTITION.md",
+      "model/candidate_laws/duet/openwave/radar/REWARD.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L132"
@@ -2635,16 +2655,18 @@
       "model/candidate_laws/duet/openwave/radar/TRANSIT.md",
       "model/candidate_laws/duet/openwave/radar/THROUGH.md",
       "model/candidate_laws/duet/openwave/radar/POLARITY.md",
-      "model/candidate_laws/duet/openwave/radar/SHARP.md"
+      "model/candidate_laws/duet/openwave/radar/SHARP.md",
+      "model/candidate_laws/duet/openwave/radar/FORWARD.md",
+      "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md"
      ],
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/944d755a9b2a38468f153804d21141eee404ecfe/MODELS.md#L137"
      ],
-     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. Using every face answer gives a damped mode at 0.031443 radians per question on the sharp probe path. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
+     "note": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. Using every face answer gives a damped mode at 0.031443 radians per question on the sharp probe path. Local turns and clocks predict 480 held return entries. An added relative phase reversed on the way home changes the two oblique responses. A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
      "row_review": {
-      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. Using every face answer gives a damped mode at 0.031443 radians per question on the sharp probe path.",
+      "reading": "A phase calibration without motion predicts 16 paired-sign comparisons. Adding a ready tick at rest mimics another transfer. Three free exits retain a damped beat. On funded openings two settings at 5–15 predict a phase contrast in payments at 5–1. For 128 free pairs the full phase prediction gains 5.06 nats over the last contact alone. Signed prices reproduce the link phase exactly. An unreported question changes a later receiver's reading across two transfers. Erasing the phase removes that contrast. Using every face answer gives a damped mode at 0.031443 radians per question on the sharp probe path. Local turns and clocks predict 480 held return entries. An added relative phase reversed on the way home changes the two oblique responses.",
       "limit": "A carried oscillator remains viable. Independent wavelength, inertial momentum and massive dispersion remain open.",
-      "source": "model/candidate_laws/duet/openwave/radar/SHARP.md",
+      "source": "model/candidate_laws/duet/openwave/radar/GRADIENT_ECHO.md",
       "expected_mark": "🚧",
       "assessed": true
      }

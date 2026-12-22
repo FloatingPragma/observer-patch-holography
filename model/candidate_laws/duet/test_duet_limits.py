@@ -647,6 +647,34 @@ def test_frame_relative_sign():
     )
 
 
+def test_radar_forward_signs():
+    from .openwave.radar import forward
+
+    data = forward.verify()
+    assert -1.2e-11 < data["prediction"]["move_gap"] < -1.1e-11
+    for sign in ("double", "vacancy"):
+        assert abs(data["blank"][sign]["move"] - data["blank"][sign]["hold"]) < 1e-17
+
+
+def test_radar_oblique_refund():
+    from .openwave.radar import gradient_echo
+
+    data = gradient_echo.verify()
+    assert (data["held"], data["short_held"]) == (480, 12)
+    for row in data["rows"].values():
+        assert row["1"]["slope"] == 0
+        assert row["4"]["slope"] > .002 and row["6"]["slope"] > .002
+
+
+def test_radar_clock_reward():
+    from .openwave.radar import reward
+
+    result = reward.verify()
+    assert result["loop_work"] == 0 and result["loop_gain"] > .88
+    assert result["funding_checks"] == 34 and result["payer_gain"] < 0
+    assert result["equal_price_bills"] == {"odd": 1, "strict": -1}
+
+
 def test_radar_local_energy_split():
     from .openwave.radar import partition
 

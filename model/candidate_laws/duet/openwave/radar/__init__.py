@@ -10,6 +10,7 @@ def checks():
     from . import bill, bill_archive, relative
     from . import concave, erasure, neutral
     from . import attenuation, pair_phase, partition, polarity, sharp
+    from . import forward, gradient_echo, reward
 
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -48,6 +49,9 @@ def checks():
     released = sharp.verify(launch)
     joint = pair_phase.verify()["rows"]
     allocation = partition.verify()
+    fresh = forward.verify()["prediction"]
+    echo_test = gradient_echo.verify()
+    earned = reward.verify()
     location = remote["location"]
     observed = returns["archive"]
     assert observed["trials"] == t["count"] == len(clocks["rows"])
@@ -83,6 +87,18 @@ def checks():
         )
 
     return {
+        "fresh_direction": checked(
+            "FORWARD",
+            f"Pooling fresh paths, the two signs’ next-ready probabilities differ by {fresh['ready_gap']:.9f}. Third move and hold probabilities shift equally by {fresh['move_gap']:.4g} per opening.",
+        ),
+        "oblique_refund": checked(
+            "GRADIENT_ECHO",
+            f"Local clocks and holds predict {echo_test['held']} entries and {echo_test['short_held']} short tests. Two oblique returns resolve a {echo_test['perturbation']} radian relative phase reversed on the way back. An axial return misses it.",
+        ),
+        "owner_score": checked(
+            "REWARD",
+            f"Two clock scores predict {earned['funding_checks']} spending limits. The total score gains {earned['loop_gain']:.5f} on a closed loop with no net reserve change. The same forecast loses to a fair guess of the payer at unequal funded prices.",
+        ),
         "local_energy_split": checked(
             "PARTITION",
             f"From {allocation['measurements']} clock bills the additive prices predict {allocation['withheld']} more. On the half-unit grid {allocation['allocations']:,} allocations preserve every home’s inventory changes. Even edge costs leave three. A real half transfer changes both replies.",

@@ -1,5 +1,12 @@
 # What can a sender learn from a return?
 
+**[Pooling all fresh directions](FORWARD.md) still distinguishes
+the two signs.** Their next-ready probabilities explain the entire
+difference in third movements. An [oblique return](GRADIENT_ECHO.md)
+can distinguish a relative phase reversed on the way home.
+[Scoring the ownership of clock replies](REWARD.md) predicts how
+many halves each home can spend, even when the total is fixed.
+
 **[Clock payments determine the pair cost](PARTITION.md).** Even
 requiring agreement on the energy change at each home leaves
 three possible splits on the half-unit grid with even edge costs.
@@ -153,6 +160,9 @@ python -B -m model.candidate_laws.duet.openwave.radar.polarity
 python -B -m model.candidate_laws.duet.openwave.radar.sharp
 python -B -m model.candidate_laws.duet.openwave.radar.pair_phase
 python -B -m model.candidate_laws.duet.openwave.radar.partition
+python -B -m model.candidate_laws.duet.openwave.radar.forward
+python -B -m model.candidate_laws.duet.openwave.radar.gradient_echo
+python -B -m model.candidate_laws.duet.openwave.radar.reward
 cd Lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Offset.lean
 lake env lean ../model/candidate_laws/duet/openwave/radar/Contrast.lean
