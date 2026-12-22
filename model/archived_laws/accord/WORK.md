@@ -101,3 +101,49 @@ The [current Accord run](README.md) has no such equal-emission rule,
 no physical density calibration and no independent volumetric
 modes. Its frequency pattern gives no reason to prefer a shifted
 operator before those comparisons.
+
+## A single-clock test of the regional weight
+
+A separate way to test the input to the first law uses only a
+released comparison, its first exit and local tick amounts. In
+the round chart write $H=1/R$ and let L be the rim radius. Since
+$\Delta\cos(Hr)=-3H^2\cos(Hr)$, the required W satisfies
+
+$$-D\Delta W=\frac{3DH}{\sin(HL)}\cos(Hr),\quad W|_{\partial B}=0.$$
+
+If the same recorded walk has generator $D\Delta$ per reference
+duration and the measured local tick amount per that duration
+is $N(r)=\cos(Hr)$, its expected accumulated local ticks to first
+exit equal $W\sin(HL)/(3DH)$. Use a subhemisphere for positive
+rates. This follows by conditioning on the first step, or by
+uniqueness for the killed generator. A constant tick amount yields
+a different weight at finite curvature. In the flat limit N=1
+gives the familiar mean duration $(L^2-r^2)/(6D)$.
+
+For actual finite histories let P be the within-region transition
+matrix including waits, with almost sure eventual exit and finite
+mean. A recorded local tick amount of conditional mean b per step
+gives total mean $T=b+PT$. Test $(I-P)W$ against an independently
+measured b at different starting readings, with a single calibration.
+The continuation must be Markov on those readings or explicitly
+include its predictive memory. No count of pending reports by itself
+identifies entropy. The source, independent ranges, clock law,
+normalization and entropy response remain unmeasured on Accord.
+
+For a finite alternative let the independently read contrast be
+$f_k=\cos\chi_k$ on a relative rotation. A fair choice of opposite
+turns of arc $\phi_k$ on a fixed axis gives conditional mean
+$f_{k+1}=p_k f_k$ in expectation, with $p_k=\cos\phi_k$. This
+follows from adding the two scalar parts of quaternion products.
+At first exit $\tau$ from $\chi<a$ the exact telescoping test is
+
+$$
+ f_0-\cos a=\mathbb E[f_\tau-\cos a]
+ +\mathbb E\sum_{k<\tau}(1-p_k)f_k .
+$$
+
+Apply it first at a bounded stop, then use almost sure exit and
+integrability. Keep the overshoot. A proper clock interpretation
+would require measured increments with that conditional mean
+up to one common calibration. The identity alone measures a
+contrast and requires no exponentially growing branch count.
