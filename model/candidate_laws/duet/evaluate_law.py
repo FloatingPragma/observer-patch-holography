@@ -64,6 +64,7 @@ from .openwave import (
     energy_clock,
     frames,
     radar,
+    remote_time,
     quiet_partner,
     impulse,
     writer,
@@ -1823,7 +1824,7 @@ def evaluate():
             source="model/candidate_laws/duet/openwave/FIELD.md",
         ),
     }
-    for suite in (free_signal, energy_clock, frames, radar, travelling):
+    for suite in (free_signal, energy_clock, frames, radar, travelling, remote_time):
         added = suite.checks()
         if checks.keys() & added.keys():
             ev.fail("duplicate Duet evidence key")

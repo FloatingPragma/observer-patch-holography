@@ -1,5 +1,11 @@
 # What can a sender learn from a return?
 
+[A cancellation powers a distant step](THRESHOLD_PROBE.md) under
+free motion. [Two receivers](COMPETING.md) can each spend its output
+but cannot hold it simultaneously. In a separate controlled test,
+[one clock reads the late choice](BLIND_CLOCK.md) even when all phase
+and work answers are sealed.
+
 [A later detector at 8](DISPLACED.md) reads a displaced single after
 the meeting. Only the preparation is directed. The receiver scores
 every release, including waits and missed contacts.

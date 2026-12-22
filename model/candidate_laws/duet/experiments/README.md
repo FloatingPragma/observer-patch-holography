@@ -1,0 +1,44 @@
+# Duet experiments
+
+These comparisons vary one or more parts of [Duet](../README.md). Each
+variant has its own controls. The [scorecard](../SCORECARD.md) tracks
+the original rule.
+
+## Paying for a signal
+
+Four variations test what happens when a receiver can spend a
+signal's payment. In [Duet Paid](duet_paid/README.md)
+clocks and signals slow by different factors. In
+[Duet Rate](duet_rate/README.md) earlier clock answers
+predict later arrivals. In [Duet Transit](duet_transit/README.md)
+the pattern of payments distinguishes two rest terms even when the
+total price stays fixed. In [Duet Alternating](duet_alternating/README.md)
+a change of sign sets a local price that predicts a second signal.
+
+## Following a clock
+
+[Duet Counterturn](duet_counterturn/README.md) carries a direction
+with a sign. Two contacts with the same reserve can then give different
+phase readings. The [matched test](duet_counterturn/METHOD.md) separates
+approvals from questions when the sign stays home. The [source
+comparison](duet_counterturn/SOURCE.md) gives the same probe readings
+for two placements of stored work away from the route.
+
+## Recovering an opening
+
+[Duet Shared](duet_shared/README.md) changes how two
+observers draw their ready answers. On both rules the midpoint and
+two radial clocks can miss a difference in who receives the payment.
+[Keeping both signatures](duet_shared/SIGNATURES.md)
+makes the opening easier to recover.
+
+## What the payments reveal
+
+[Duet Contrast](duet_contrast/README.md) asks whether a
+clock can recover stored work. In [Duet Split](duet_split/README.md)
+a receiver reads a travelling phase in the payments it collects.
+[Duet Race](duet_race/README.md) uses two clock responses
+to predict a reversal when the source changes sides. The preference
+depends on which participant reads the stored record and which
+payments both sides can afford. Each experiment changes a different
+part of Duet.

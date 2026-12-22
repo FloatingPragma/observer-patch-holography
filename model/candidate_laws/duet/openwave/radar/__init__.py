@@ -20,6 +20,7 @@ def checks():
     from . import free_inputs, payment_rank, payment_reader
     from . import matched_order, order_clock
     from . import displaced, two_bits, unused_ticks
+    from . import blind_clock, competing, sector_read, threshold_probe
     from . import outside_order, flight_legs, settled_words, far_face, far_ports, far_order
 
     if not __debug__:
@@ -90,6 +91,10 @@ def checks():
     withheld = unused_ticks.verify()
     bits = two_bits.verify()
     probe = displaced.verify()
+    blind = blind_clock.verify()
+    first_work = sector_read.verify()
+    threshold = threshold_probe.verify()
+    gates = competing.verify()
     held = withheld["scores"][3]
     outsider = outside_order.verify()["tests"]["5"]
     legs = flight_legs.verify()
@@ -134,6 +139,18 @@ def checks():
         )
 
     return {
+        "blind_clock": checked(
+            "BLIND_CLOCK",
+            f"A clock at 8 alone answers {blind['hits']} of {blind['trials']} late queries correctly under controlled repetitions with every phase and work answer hidden. On the earlier free releases the best combined price, clock and work reader through the first departure answers {first_work['both']} of 1,024 correctly.",
+        ),
+        "threshold_probe": checked(
+            "THRESHOLD_PROBE",
+            f"A probe with no spare reserve at 13 spends the transferable unit of a cancellation at 0 and 1. Its mean first step takes {int(threshold['mean'][0]):,} to {int(threshold['mean'][1])+1:,} local questions rounded outward. The refund clock recovers the partner's {threshold['work']:.1f} unit share.",
+        ),
+        "competing": checked(
+            "COMPETING",
+            f"At their 64th shared face question, receivers 11 and 14 each have probability above {int(gates['lower']*100000)/100000:.5f} of storing a unit. One pair cannot fund both at once. A second pair admits the joint reading.",
+        ),
         "displaced": checked(
             "DISPLACED",
             f"Home 8 reads the requested bit correctly on {probe['hits']} of {probe['trials']} free releases after a controlled preparation. Both meeting answers are hidden. The mean is bounded below by 77.37% including failures. Across the choice, three classical symbols with shared randomness suffice and two cannot exceed 75%.",
