@@ -1,6 +1,7 @@
 # Duet
 
 [Specification](SPEC.md) · [Executable law](candidate.py) · [Scorecard](SCORECARD.md)
+· [Measurements](openwave/README.md) · [Variations](experiments/README.md)
 
 Duet is a local repair law. Two observers can act together when both
 answer **ready**. The same comparison sets the chance of a tick on
@@ -28,20 +29,6 @@ local events. Matching those reports tells other observers which events
 had to precede which. They can agree on that order while counting
 different numbers of ticks between the same events.
 
-Four variations test what happens when a receiver can spend a
-signal's payment. In [Duet Paid](experiments/duet_paid/README.md)
-clocks and signals slow by different factors. In
-[Duet Rate](experiments/duet_rate/README.md) earlier clock answers
-predict later arrivals. In [Duet Transit](experiments/duet_transit/README.md)
-the pattern of payments distinguishes two rest terms even when the
-total price stays fixed. In [Duet Alternating](experiments/duet_alternating/README.md)
-a change of sign sets a local price that predicts a second signal.
-
-[Duet Counterturn](experiments/duet_counterturn/README.md) asks whether
-the upper hand can carry a readable clock. The receiver can distinguish
-ready answers from waits. The phase per tick changes with the reserve,
-and two remote placements of stored work give the same probe readings.
-
 ## How two bearings give depth
 
 Consider one extra half-unit of reserve at each of two homes. After the
@@ -60,12 +47,6 @@ contacts. To turn them into bearings they choose an angular calibration.
 3. Retain the axis of $D$. Interchanging the two halves reverses $D$
    and leaves the axis unchanged. Pairs with the same midpoint can
    move differently along and across this axis.
-
-[Duet Shared](experiments/duet_shared/README.md) changes how two
-observers draw their ready answers. On both rules the midpoint and
-two radial clocks can miss a difference in who receives the payment.
-[Keeping both signatures](experiments/duet_shared/SIGNATURES.md)
-makes the opening easier to recover.
 
 ## Where curvature enters
 
@@ -120,23 +101,3 @@ static example. Duet has a measurable source candidate in its work
 records. Establishing gravity requires showing how a change in that
 same source predicts changes in other observers' clocks, ranges or
 free motion at independently calibrated distances.
-
-Two calculations narrow the choice of instruments. For a sum of
-[local quantum readings and edge terms](quantum/CONSERVATION.md)
-conserved in mean under Duet's random offers for all the stated
-openings, the work unit fixes the energy up to constants and opening
-loads. A [clock comparison](quantum/RETURNS.md)
-shows how a detector can keep a twelve-turn beat when observers select
-particular settings. It gives conditions under which the mean reading
-converges even after conditioning on the age at return.
-
-## What the payments reveal
-
-[Duet Contrast](experiments/duet_contrast/README.md) asks whether a
-clock can recover stored work. In [Duet Split](experiments/duet_split/README.md)
-a receiver reads a travelling phase in the payments it collects.
-[Duet Race](experiments/duet_race/README.md) uses two clock responses
-to predict a reversal when the source changes sides. The preference
-depends on which participant reads the stored record and which
-payments both sides can afford. Each experiment changes a different
-part of Duet.

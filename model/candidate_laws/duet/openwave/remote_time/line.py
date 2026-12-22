@@ -10,7 +10,7 @@ import numpy as np
 
 from ..radar import generate
 from . import renewal
-from .reader import SOURCE, arms
+from .reader import SOURCE
 
 
 def limit(halves):

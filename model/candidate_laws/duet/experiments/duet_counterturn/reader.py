@@ -58,7 +58,7 @@ def read_one(raw, start, opening):
     gets only the two starting addresses, contact conventions and reports."""
     holder = list(opening)
     words = [[], []]
-    count = np.zeros((2, 3, 4), int)
+    count = np.zeros((2, 4, 4), int)
     moves = [0, 0]
     for homes, choice, port, mask, label, prices, n, end in records(raw, start):
         for j, h in enumerate(holder):
@@ -71,6 +71,10 @@ def read_one(raw, start, opening):
                 count[j, 1, price] += 1
                 if h == opening[j]:
                     count[j, 2, price] += 1
+            elif h != opening[j]:
+                # The holder is identified before the operation, including
+                # on a return request that a participant refuses.
+                count[j, 3, price] += 1
             if label in ("odd", "strict"):
                 if port is None or (label == "odd" and holder[1 - j] in homes):
                     raise ValueError("Unmatched transfer")
@@ -106,6 +110,7 @@ class Book:
     questions: np.ndarray
     ticks: np.ndarray
     at_home: np.ndarray
+    away_waits: np.ndarray
     moves: np.ndarray
     amplitudes: np.ndarray
     tags: np.ndarray
@@ -151,11 +156,12 @@ def read(waits=False):
             start = end
     if any(start != len(r) for r in raw):
         raise ValueError("More records than registered")
-    q, t, h = np.moveaxis(np.asarray(counts), 2, 0)
+    q, t, h, away_waits = np.moveaxis(np.asarray(counts), 2, 0)
     return Book(
         q,
         t,
         h,
+        away_waits,
         np.asarray(moves),
         np.asarray(amplitudes_list),
         np.moveaxis(np.asarray(tags), 1, 0),

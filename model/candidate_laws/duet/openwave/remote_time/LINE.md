@@ -46,7 +46,7 @@ Use the [single lower hand at 13](README.md) with one spare, now at a stationary
 | 0 | Questions | .966398 | .606573 | .225225 |
 | 0 | Ready | .964494 | .590231 | .211737 |
 | 12 | Questions | .967689 | .617511 | .233829 |
-| 12 | Ready | .964494 | .601430 | .219959 |
+| 12 | Ready | .965858 | .601430 | .219959 |
 | 13 | Questions | .970269 | .639758 | .248812 |
 | 13 | Ready | .964494 | .589797 | .207071 |
 

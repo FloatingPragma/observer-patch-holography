@@ -1,6 +1,6 @@
 # Can a clock travel with both signs?
 
-**Home 1 can tell which replies advanced a clock at 0.** Give an upper hand a pair of opposite phases on each ready answer. Carry their directions along with the sign. On 3,268 matched journeys a receiver distinguishes counting just those answers from counting every question. In unchanged [Duet](../../README.md) the same test favours the control.
+**Home 1 can distinguish two ways to count time at 0.** Give an upper hand a pair of opposite phases on each ready answer. Carry their directions along with the sign. On 3,268 matched journeys where the sign stayed at 0, a receiver distinguishes counting just those answers from counting every question. In unchanged [Duet](../../README.md) the same test favours the control.
 
 The test also finds two limits. At rest the phase per approval depends on the local reserve. Moving a unit of stored work between two distant contacts makes **no difference** to the travelling clocks or their routes in the preparation below. The experiment establishes neither proper time nor an individual rest mass. Duet Counterturn is an experimental variation on the complete level 0 sphere. The final law remains open. No OpenWave standing changes.
 
@@ -47,6 +47,32 @@ Put all three extra halves at 0. Keep the earlier calibration. For the primary t
 | Vacancy | 1,654 | 1,096 | 1,070 | 16.33 |
 
 The combined gain is **37.59**, above the planned $\log(100)$ threshold. Ordinary Duet gives **−66.51**. Scoring both detectors on **all** follow-up trips, including transfers, gives 178.87 in favour of approvals over questions using the same rates.
+
+### What changes on trips away from home?
+
+In this [retrospective check](away.py), keep only signs that moved
+at least once. Count each sign once and score its own terminal tag.
+Use the original calibration throughout. The numbers are gains in
+natural log probability for counting approvals against each alternative.
+The initial column excludes the calibration panel.
+
+| Alternative | Initial, 916 moving signs | Follow-up, 172 moving signs |
+| --- | ---: | ---: |
+| Freeze the phase away from home | 326.35 | 47.37 |
+| Count every question everywhere | 1.45 | 22.61 |
+| Count every question away, approvals at home | 0.94 | 3.59 |
+| Count every question at home, approvals away | −0.85 | 12.45 |
+
+Use the holder at the start of each question. Only 313 and 80
+moving signs respectively recorded any wait away from home, with
+478 and 127 such waits. Every other sign gets identical predictions
+from the approval rule and the third alternative. The data give
+stronger evidence for **phase advancing away from home** than for
+which replies count there. The alternatives change a phase before
+the same nonlinear detector, so these gains need not add. This
+breakdown reuses the same trips and has no separate test threshold.
+
+Run `python -m model.candidate_laws.duet.experiments.duet_counterturn.away`.
 
 ## 2b · Observer comparison
 

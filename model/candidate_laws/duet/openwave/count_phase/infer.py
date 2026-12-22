@@ -65,11 +65,11 @@ def project(x):
     a = x[..., 0]
     v = x[..., 1:]
     radius = np.sqrt(np.sum(v * v, axis=-1))
-    u = np.clip(a + radius, 0, 1)
-    l = np.clip(a - radius, 0, 1)
+    high = np.clip(a + radius, 0, 1)
+    low = np.clip(a - radius, 0, 1)
     out = np.empty_like(x)
-    out[..., 0] = (u + l) / 2
-    out[..., 1:] = v * ((u - l) / (2 * np.maximum(radius, 1e-30)))[..., None]
+    out[..., 0] = (high + low) / 2
+    out[..., 1:] = v * ((high - low) / (2 * np.maximum(radius, 1e-30)))[..., None]
     return out
 
 

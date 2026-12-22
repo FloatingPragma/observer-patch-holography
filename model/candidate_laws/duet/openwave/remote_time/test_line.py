@@ -2,13 +2,14 @@
 
 import math
 from fractions import Fraction
+from pathlib import Path
 
 import numpy as np
 import pytest
 
 from ... import candidate as law
 from ..radar import generate
-from . import line, renewal
+from . import line, reader, renewal
 
 
 def test_native_ready_gap_and_phase_cost():
@@ -74,9 +75,16 @@ def test_one_spare_spectrum_and_payment(home, tick):
     d, q = renewal.calibration()
     lower = 3 / (np.exp(3 / 16) + 2 * np.exp(2 / 16))
     here = lower * q / d if home == 13 else q
-    partners = sum(lower if j == 13 else d for j in line.arms(home))
+    partners = sum(lower if j == 13 else d for j in reader.arms(home))
     expected = 1 - 2 * partners * (1 if tick else here) / 165
     assert readings[1] == pytest.approx(expected, abs=2e-13, rel=0)
+    # Check the published table as well as the underlying calculation.
+    clock = "Ready" if tick else "Questions"
+    prefix = f"| {home} | {clock} |"
+    rows = Path(__file__).with_name("LINE.md").read_text(encoding="utf-8").splitlines()
+    (row,) = (r for r in rows if r.startswith(prefix))
+    shown = [float(x) for x in row.removeprefix(prefix).strip("|").split("|")]
+    assert shown == pytest.approx([readings[n] for n in (1, 16, 64)], abs=5e-7, rel=0)
     assert readings[64] < readings[16] < readings[1]
     if home == 0 and tick:
         assert readings[64] == pytest.approx(0.21173666797659, abs=2e-12, rel=0)
@@ -158,19 +166,19 @@ def test_product_truncation_with_an_entangled_input():
     distance = 0.0
     for i, a in enumerate(local[0]):
         for j, b in enumerate(local[1]):
-            l, r = (turn @ a, turn.conj().T @ b) if i + j == 0 else (a, b)
+            left, right = (turn @ a, turn.conj().T @ b) if i + j == 0 else (a, b)
 
             def first(x):
                 u, s, v = np.linalg.svd(x)
                 return np.outer(u[:, 0], v[0]) * s[0]
 
-            m = np.kron(l, r)
-            kept = np.kron(first(l), first(r))
+            m = np.kron(left, right)
+            kept = np.kron(first(left), first(right))
             e = m - kept
             full += m.conj().T @ m
             tail += e.conj().T @ e
             assert np.linalg.norm(kept.conj().T @ e) < 1e-13
-            for t in (np.kron(l - first(l), r), np.kron(l, r - first(r))):
+            for t in (np.kron(left - first(left), right), np.kron(left, right - first(right))):
                 ceiling += t.conj().T @ t
             p = m @ psi
             q = kept @ psi

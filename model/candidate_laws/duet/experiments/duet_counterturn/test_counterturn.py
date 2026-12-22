@@ -8,7 +8,7 @@ import pytest
 
 from ... import candidate as duet
 from ...quantum.instrument import Branch, event
-from . import release, reader, score, bounds, waits, certificate, source, rest
+from . import release, reader, score, bounds, waits, certificate, source, rest, away
 
 
 @pytest.mark.parametrize("waits_run", [False, True])
@@ -18,6 +18,8 @@ def test_two_terminal_detectors_and_complete_stops(waits_run):
     panel = release.WAIT_PANELS if waits_run else release.PANELS
     assert len(data.ticks) == copies * len(panel)
     assert (data.at_home <= data.ticks).all() and (data.ticks <= data.questions).all()
+    assert (data.away_waits <= data.questions - data.ticks).all()
+    assert not data.away_waits[data.moves == 0].any()
     step = (3 + np.arange(4) / 2 - duet.GAMMA) * duet.BETA
     for changed in (0, 1):
         p = data.predict(data.phase(step * changed))
@@ -33,6 +35,20 @@ def test_two_terminal_detectors_and_complete_stops(waits_run):
                 np.testing.assert_allclose(
                     p[j], direct[::-1] if a < b else direct, rtol=0, atol=2e-12
                 )
+
+
+@pytest.mark.parametrize(
+    "followup,counts,gains",
+    [
+        (False, (916, 313, 478), (326.34846, 1.45141, 0.93821, -0.85116)),
+        (True, (172, 80, 127), (47.37169, 22.60674, 3.58730, 12.45236)),
+    ],
+)
+def test_clock_away_from_home(followup, counts, gains):
+    r = away.compare(followup)
+    assert (r["moving"], r["exposed"], r["away_waits"]) == counts
+    models = ("frozen", "all_questions", "away_questions", "home_questions")
+    assert [r[k] for k in models] == pytest.approx(gains, abs=1e-5, rel=0)
 
 
 def test_native_calibration_and_held_forecasts():
