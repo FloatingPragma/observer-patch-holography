@@ -72,3 +72,17 @@ In the reserved runs the shorter reader makes 126 wrong steps. The first six-tri
 python -B -m model.candidate_laws.hinge.packet_clock.replay
 python -B -m pytest -q model/candidate_laws/hinge/packet_clock
 ~~~
+
+## 2b · Can the recovered packet counts run at different rates?
+
+There is a limit even if the receivers add a local mark at each delivery. Consider one fixed directed link in the [free packet protocol](../LOCAL_PROTOCOL.md), with arbitrary delays, a fixed tree and reliable ordered delivery on each lane. Let the emitter index a signal by the complete input triplet $k$ used to form its next word. Use $k=0$ for the launch. The listener writes down $r$, the number of complete local triplets just after that delivery. The receiver can count these by taking the smallest of its three lane lengths. The individual lane journals alone need not retain the order across lanes. The mark is an extra readout.
+
+**The listener must record $k-1\le r\le k+1$.** The arriving word is number $k+1$ on this lane, giving the upper bound. To produce it, the emitter had to consume word $k$ from the listener. Before sending that word the listener already had $k-1$ complete triplets. This gives the lower bound. Thus for two signals on this link separated by $N$ emitter triplets,
+
+$$
+\left|\frac{r_2-r_1}{N}-1\right|\le\frac{2}{N}.
+$$
+
+No common origin, link speed or comparison of scheduler steps enters. This extends the queue bound to a comparison made at the ends. Even reordering all independent deliveries cannot sustain a nonunit limiting ratio between these particular counters. A physical frequency shift could still arise in rates of another instrument relative to these counts, a change of path, or a different coupling. Counting packet completions more accurately alone cannot establish one.
+
+[Independent check](test_clock.py) follows all 60 directed links for 128 sends on the first reserved 20-home release under two shuffled service orders. At each delivery it reads only the three local lane lengths and matches the signal by lane order. It also checks each complete journal against the literal wave. The claim concerns the emitter's input index. A delayed local send may occur after further arrivals.

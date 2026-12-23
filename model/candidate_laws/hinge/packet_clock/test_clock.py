@@ -120,3 +120,40 @@ def test_changed_source():
         )
     for name, row in result["lifts"].items():
         assert row["square"] == (-1 if name.endswith("flat") else 1)
+
+
+def test_emitter_and_listener_marks():
+    from random import Random
+
+    screen = Screen(0)
+    expected = fresh(14130010, False, 128)
+    offsets = set()
+    for seed in (14130012, 14130019):
+        rng = Random(seed)
+        p = LocalProtocol(screen, law.opening(screen, 14130010), 128)
+        tasks = [("commit", (c,)) for c in range(screen.n_corners)]
+        tasks.extend(("send", (h,)) for h in range(screen.n_homes))
+        tasks.extend(("deliver", (h, k)) for h, k in np.ndindex(screen.n_homes, 3))
+        marks = {(h, k): [] for h, k in np.ndindex(screen.n_homes, 3)}
+        while True:
+            rng.shuffle(tasks)
+            advanced = False
+            for name, args in tasks:
+                if not getattr(p, name)(*args):
+                    continue
+                advanced = True
+                if name == "deliver":
+                    h, k = args
+                    counts = [len(lane.arrivals) for lane in p.inbox[h]]
+                    source = counts[k] - 1
+                    local = min(counts)
+                    assert source == len(marks[h, k])
+                    offsets.add(local - source)
+                    marks[h, k].append(local)
+            if not advanced:
+                break
+        for (h, k), timeline in marks.items():
+            assert len(timeline) == 128
+            assert p.inbox[h][k].arrivals == [x[k] for x in expected[h]]
+            assert abs(timeline[-1] - timeline[0] - 127) <= 2
+    assert offsets <= {-1, 0, 1}
