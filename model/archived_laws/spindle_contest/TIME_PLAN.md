@@ -10,7 +10,7 @@ on the final read alone. Retain all intervals, even when broad.
 The single pair has a nonlinear comparison law to which that
 linear bound does not apply.
 
-Apply the [two loop comparison](../unison_spindle/relative_orientation/STEP_PLAN.md)
+Apply the [two loop comparison](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md)
 to the shared ordinary histories. Keep disconnected aliases.
 Check whether the positive square roots of the allowed products
 overlap the hand result. The inversion chooses its direction

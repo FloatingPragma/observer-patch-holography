@@ -62,7 +62,7 @@ are $1$, $e^{-i\pi h/2}$ and $e^{-i\pi h(3+\sqrt5)/4}$.
 Loom has only the last rotation at rate $\pi/2$.
 
 The second free turn follows the first journey and precedes
-the next contacts. The [count inversion](../unison_spindle/relative_orientation/transfer.py)
+the next contacts. The [count inversion](../../candidate_laws/unison_spindle/relative_orientation/transfer.py)
 weights each reading by the derivative at $h=1/3$. It retains
 a cell if the midpoint is within the two-sided allowance plus
 a bound for half the cell and numerical error. For weighted

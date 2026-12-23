@@ -1,0 +1,630 @@
+{
+ "note": "Mean number of failed corner votes and odd homes at fixed sweep marks, over the stored runs from an empty memory. A count of the sampler state: a calculation on the law.",
+ "predicted_per_corner": 0.27566444771089604,
+ "predicted_per_home": 0.41349667156634407,
+ "levels": {
+  "L3": {
+   "homes": 1280,
+   "corners": 642,
+   "runs": 16,
+   "marks": [
+    {
+     "sweep": 16,
+     "failed_corners": 42.62,
+     "odd_homes": 97.75,
+     "corner_density_times_t_over_ln_t": 0.3831,
+     "home_density_times_t_over_ln_t": 0.4407
+    },
+    {
+     "sweep": 24,
+     "failed_corners": 31.75,
+     "odd_homes": 73.75,
+     "corner_density_times_t_over_ln_t": 0.3735,
+     "home_density_times_t_over_ln_t": 0.4351
+    },
+    {
+     "sweep": 32,
+     "failed_corners": 25.0,
+     "odd_homes": 58.75,
+     "corner_density_times_t_over_ln_t": 0.3596,
+     "home_density_times_t_over_ln_t": 0.4238
+    },
+    {
+     "sweep": 48,
+     "failed_corners": 18.38,
+     "odd_homes": 43.12,
+     "corner_density_times_t_over_ln_t": 0.3549,
+     "home_density_times_t_over_ln_t": 0.4177
+    },
+    {
+     "sweep": 64,
+     "failed_corners": 14.12,
+     "odd_homes": 34.5,
+     "corner_density_times_t_over_ln_t": 0.3386,
+     "home_density_times_t_over_ln_t": 0.4148
+    },
+    {
+     "sweep": 96,
+     "failed_corners": 10.25,
+     "odd_homes": 25.0,
+     "corner_density_times_t_over_ln_t": 0.3358,
+     "home_density_times_t_over_ln_t": 0.4108
+    },
+    {
+     "sweep": 128,
+     "failed_corners": 7.88,
+     "odd_homes": 18.5,
+     "corner_density_times_t_over_ln_t": 0.3236,
+     "home_density_times_t_over_ln_t": 0.3813
+    },
+    {
+     "sweep": 192,
+     "failed_corners": 5.88,
+     "odd_homes": 14.5,
+     "corner_density_times_t_over_ln_t": 0.3342,
+     "home_density_times_t_over_ln_t": 0.4137
+    },
+    {
+     "sweep": 256,
+     "failed_corners": 4.62,
+     "odd_homes": 12.12,
+     "corner_density_times_t_over_ln_t": 0.3326,
+     "home_density_times_t_over_ln_t": 0.4373
+    },
+    {
+     "sweep": 384,
+     "failed_corners": 3.38,
+     "odd_homes": 8.62,
+     "corner_density_times_t_over_ln_t": 0.3392,
+     "home_density_times_t_over_ln_t": 0.4348
+    },
+    {
+     "sweep": 512,
+     "failed_corners": 2.62,
+     "odd_homes": 6.5,
+     "corner_density_times_t_over_ln_t": 0.3356,
+     "home_density_times_t_over_ln_t": 0.4168
+    },
+    {
+     "sweep": 768,
+     "failed_corners": 1.88,
+     "odd_homes": 3.75,
+     "corner_density_times_t_over_ln_t": 0.3376,
+     "home_density_times_t_over_ln_t": 0.3387
+    },
+    {
+     "sweep": 1024,
+     "failed_corners": 1.62,
+     "odd_homes": 3.25,
+     "corner_density_times_t_over_ln_t": 0.3739,
+     "home_density_times_t_over_ln_t": 0.3751
+    },
+    {
+     "sweep": 1536,
+     "failed_corners": 1.25,
+     "odd_homes": 2.5,
+     "corner_density_times_t_over_ln_t": 0.4076,
+     "home_density_times_t_over_ln_t": 0.4089
+    },
+    {
+     "sweep": 2048,
+     "failed_corners": 1.0,
+     "odd_homes": 2.12,
+     "corner_density_times_t_over_ln_t": 0.4184,
+     "home_density_times_t_over_ln_t": 0.4459
+    }
+   ]
+  },
+  "L4": {
+   "homes": 5120,
+   "corners": 2562,
+   "runs": 16,
+   "marks": [
+    {
+     "sweep": 16,
+     "failed_corners": 170.25,
+     "odd_homes": 392.25,
+     "corner_density_times_t_over_ln_t": 0.3835,
+     "home_density_times_t_over_ln_t": 0.4421
+    },
+    {
+     "sweep": 24,
+     "failed_corners": 126.75,
+     "odd_homes": 291.25,
+     "corner_density_times_t_over_ln_t": 0.3736,
+     "home_density_times_t_over_ln_t": 0.4296
+    },
+    {
+     "sweep": 32,
+     "failed_corners": 99.25,
+     "odd_homes": 233.25,
+     "corner_density_times_t_over_ln_t": 0.3577,
+     "home_density_times_t_over_ln_t": 0.4206
+    },
+    {
+     "sweep": 48,
+     "failed_corners": 72.0,
+     "odd_homes": 173.12,
+     "corner_density_times_t_over_ln_t": 0.3485,
+     "home_density_times_t_over_ln_t": 0.4193
+    },
+    {
+     "sweep": 64,
+     "failed_corners": 57.75,
+     "odd_homes": 138.25,
+     "corner_density_times_t_over_ln_t": 0.3469,
+     "home_density_times_t_over_ln_t": 0.4155
+    },
+    {
+     "sweep": 96,
+     "failed_corners": 40.75,
+     "odd_homes": 100.0,
+     "corner_density_times_t_over_ln_t": 0.3345,
+     "home_density_times_t_over_ln_t": 0.4108
+    },
+    {
+     "sweep": 128,
+     "failed_corners": 30.38,
+     "odd_homes": 78.5,
+     "corner_density_times_t_over_ln_t": 0.3128,
+     "home_density_times_t_over_ln_t": 0.4045
+    },
+    {
+     "sweep": 192,
+     "failed_corners": 21.88,
+     "odd_homes": 54.62,
+     "corner_density_times_t_over_ln_t": 0.3118,
+     "home_density_times_t_over_ln_t": 0.3896
+    },
+    {
+     "sweep": 256,
+     "failed_corners": 17.5,
+     "odd_homes": 42.88,
+     "corner_density_times_t_over_ln_t": 0.3153,
+     "home_density_times_t_over_ln_t": 0.3866
+    },
+    {
+     "sweep": 384,
+     "failed_corners": 12.5,
+     "odd_homes": 32.12,
+     "corner_density_times_t_over_ln_t": 0.3148,
+     "home_density_times_t_over_ln_t": 0.4049
+    },
+    {
+     "sweep": 512,
+     "failed_corners": 9.5,
+     "odd_homes": 26.38,
+     "corner_density_times_t_over_ln_t": 0.3043,
+     "home_density_times_t_over_ln_t": 0.4228
+    },
+    {
+     "sweep": 768,
+     "failed_corners": 7.38,
+     "odd_homes": 18.25,
+     "corner_density_times_t_over_ln_t": 0.3328,
+     "home_density_times_t_over_ln_t": 0.412
+    },
+    {
+     "sweep": 1024,
+     "failed_corners": 6.25,
+     "odd_homes": 14.25,
+     "corner_density_times_t_over_ln_t": 0.3604,
+     "home_density_times_t_over_ln_t": 0.4112
+    },
+    {
+     "sweep": 1536,
+     "failed_corners": 3.62,
+     "odd_homes": 9.62,
+     "corner_density_times_t_over_ln_t": 0.2962,
+     "home_density_times_t_over_ln_t": 0.3936
+    },
+    {
+     "sweep": 2048,
+     "failed_corners": 3.38,
+     "odd_homes": 7.5,
+     "corner_density_times_t_over_ln_t": 0.3538,
+     "home_density_times_t_over_ln_t": 0.3935
+    },
+    {
+     "sweep": 3072,
+     "failed_corners": 2.0,
+     "odd_homes": 5.62,
+     "corner_density_times_t_over_ln_t": 0.2986,
+     "home_density_times_t_over_ln_t": 0.4203
+    },
+    {
+     "sweep": 4096,
+     "failed_corners": 1.5,
+     "odd_homes": 3.88,
+     "corner_density_times_t_over_ln_t": 0.2883,
+     "home_density_times_t_over_ln_t": 0.3727
+    },
+    {
+     "sweep": 6144,
+     "failed_corners": 0.88,
+     "odd_homes": 3.5,
+     "corner_density_times_t_over_ln_t": 0.2405,
+     "home_density_times_t_over_ln_t": 0.4815
+    }
+   ]
+  },
+  "L5": {
+   "homes": 20480,
+   "corners": 10242,
+   "runs": 16,
+   "marks": [
+    {
+     "sweep": 16,
+     "failed_corners": 689.0,
+     "odd_homes": 1535.62,
+     "corner_density_times_t_over_ln_t": 0.3882,
+     "home_density_times_t_over_ln_t": 0.4327
+    },
+    {
+     "sweep": 24,
+     "failed_corners": 496.25,
+     "odd_homes": 1159.12,
+     "corner_density_times_t_over_ln_t": 0.3659,
+     "home_density_times_t_over_ln_t": 0.4274
+    },
+    {
+     "sweep": 32,
+     "failed_corners": 397.88,
+     "odd_homes": 937.0,
+     "corner_density_times_t_over_ln_t": 0.3587,
+     "home_density_times_t_over_ln_t": 0.4224
+    },
+    {
+     "sweep": 48,
+     "failed_corners": 288.38,
+     "odd_homes": 689.12,
+     "corner_density_times_t_over_ln_t": 0.3491,
+     "home_density_times_t_over_ln_t": 0.4172
+    },
+    {
+     "sweep": 64,
+     "failed_corners": 231.88,
+     "odd_homes": 548.38,
+     "corner_density_times_t_over_ln_t": 0.3484,
+     "home_density_times_t_over_ln_t": 0.4121
+    },
+    {
+     "sweep": 96,
+     "failed_corners": 165.38,
+     "odd_homes": 399.5,
+     "corner_density_times_t_over_ln_t": 0.3396,
+     "home_density_times_t_over_ln_t": 0.4103
+    },
+    {
+     "sweep": 128,
+     "failed_corners": 127.38,
+     "odd_homes": 320.75,
+     "corner_density_times_t_over_ln_t": 0.3281,
+     "home_density_times_t_over_ln_t": 0.4132
+    },
+    {
+     "sweep": 192,
+     "failed_corners": 92.88,
+     "odd_homes": 228.75,
+     "corner_density_times_t_over_ln_t": 0.3312,
+     "home_density_times_t_over_ln_t": 0.4079
+    },
+    {
+     "sweep": 256,
+     "failed_corners": 73.12,
+     "odd_homes": 183.38,
+     "corner_density_times_t_over_ln_t": 0.3296,
+     "home_density_times_t_over_ln_t": 0.4134
+    },
+    {
+     "sweep": 384,
+     "failed_corners": 52.88,
+     "odd_homes": 131.5,
+     "corner_density_times_t_over_ln_t": 0.3331,
+     "home_density_times_t_over_ln_t": 0.4143
+    },
+    {
+     "sweep": 512,
+     "failed_corners": 41.38,
+     "odd_homes": 99.62,
+     "corner_density_times_t_over_ln_t": 0.3316,
+     "home_density_times_t_over_ln_t": 0.3992
+    },
+    {
+     "sweep": 768,
+     "failed_corners": 28.5,
+     "odd_homes": 72.88,
+     "corner_density_times_t_over_ln_t": 0.3217,
+     "home_density_times_t_over_ln_t": 0.4113
+    },
+    {
+     "sweep": 1024,
+     "failed_corners": 21.75,
+     "odd_homes": 57.0,
+     "corner_density_times_t_over_ln_t": 0.3137,
+     "home_density_times_t_over_ln_t": 0.4112
+    },
+    {
+     "sweep": 1536,
+     "failed_corners": 16.75,
+     "odd_homes": 39.75,
+     "corner_density_times_t_over_ln_t": 0.3424,
+     "home_density_times_t_over_ln_t": 0.4063
+    },
+    {
+     "sweep": 2048,
+     "failed_corners": 11.62,
+     "odd_homes": 29.75,
+     "corner_density_times_t_over_ln_t": 0.3049,
+     "home_density_times_t_over_ln_t": 0.3902
+    },
+    {
+     "sweep": 3072,
+     "failed_corners": 8.62,
+     "odd_homes": 21.62,
+     "corner_density_times_t_over_ln_t": 0.3222,
+     "home_density_times_t_over_ln_t": 0.4039
+    },
+    {
+     "sweep": 4096,
+     "failed_corners": 7.12,
+     "odd_homes": 16.38,
+     "corner_density_times_t_over_ln_t": 0.3426,
+     "home_density_times_t_over_ln_t": 0.3937
+    },
+    {
+     "sweep": 6144,
+     "failed_corners": 4.5,
+     "odd_homes": 11.25,
+     "corner_density_times_t_over_ln_t": 0.3095,
+     "home_density_times_t_over_ln_t": 0.3869
+    },
+    {
+     "sweep": 8192,
+     "failed_corners": 3.25,
+     "odd_homes": 8.75,
+     "corner_density_times_t_over_ln_t": 0.2885,
+     "home_density_times_t_over_ln_t": 0.3884
+    },
+    {
+     "sweep": 12288,
+     "failed_corners": 2.12,
+     "odd_homes": 6.12,
+     "corner_density_times_t_over_ln_t": 0.2708,
+     "home_density_times_t_over_ln_t": 0.3903
+    },
+    {
+     "sweep": 16384,
+     "failed_corners": 1.75,
+     "odd_homes": 5.12,
+     "corner_density_times_t_over_ln_t": 0.2885,
+     "home_density_times_t_over_ln_t": 0.4225
+    },
+    {
+     "sweep": 24576,
+     "failed_corners": 1.25,
+     "odd_homes": 3.62,
+     "corner_density_times_t_over_ln_t": 0.2967,
+     "home_density_times_t_over_ln_t": 0.4303
+    },
+    {
+     "sweep": 32768,
+     "failed_corners": 0.88,
+     "odd_homes": 2.88,
+     "corner_density_times_t_over_ln_t": 0.2693,
+     "home_density_times_t_over_ln_t": 0.4424
+    },
+    {
+     "sweep": 49152,
+     "failed_corners": 0.62,
+     "odd_homes": 2.38,
+     "corner_density_times_t_over_ln_t": 0.2777,
+     "home_density_times_t_over_ln_t": 0.5276
+    },
+    {
+     "sweep": 65536,
+     "failed_corners": 0.5,
+     "odd_homes": 2.12,
+     "corner_density_times_t_over_ln_t": 0.2885,
+     "home_density_times_t_over_ln_t": 0.6131
+    }
+   ]
+  },
+  "L6": {
+   "homes": 81920,
+   "corners": 40962,
+   "runs": 7,
+   "marks": [
+    {
+     "sweep": 16,
+     "failed_corners": 2730.0,
+     "odd_homes": 6212.86,
+     "corner_density_times_t_over_ln_t": 0.3846,
+     "home_density_times_t_over_ln_t": 0.4377
+    },
+    {
+     "sweep": 24,
+     "failed_corners": 1990.0,
+     "odd_homes": 4662.29,
+     "corner_density_times_t_over_ln_t": 0.3669,
+     "home_density_times_t_over_ln_t": 0.4298
+    },
+    {
+     "sweep": 32,
+     "failed_corners": 1595.71,
+     "odd_homes": 3757.43,
+     "corner_density_times_t_over_ln_t": 0.3597,
+     "home_density_times_t_over_ln_t": 0.4235
+    },
+    {
+     "sweep": 48,
+     "failed_corners": 1161.43,
+     "odd_homes": 2742.57,
+     "corner_density_times_t_over_ln_t": 0.3516,
+     "home_density_times_t_over_ln_t": 0.4151
+    },
+    {
+     "sweep": 64,
+     "failed_corners": 925.71,
+     "odd_homes": 2207.14,
+     "corner_density_times_t_over_ln_t": 0.3478,
+     "home_density_times_t_over_ln_t": 0.4146
+    },
+    {
+     "sweep": 96,
+     "failed_corners": 663.14,
+     "odd_homes": 1591.71,
+     "corner_density_times_t_over_ln_t": 0.3405,
+     "home_density_times_t_over_ln_t": 0.4087
+    },
+    {
+     "sweep": 128,
+     "failed_corners": 524.57,
+     "odd_homes": 1255.14,
+     "corner_density_times_t_over_ln_t": 0.3378,
+     "home_density_times_t_over_ln_t": 0.4042
+    },
+    {
+     "sweep": 192,
+     "failed_corners": 367.14,
+     "odd_homes": 909.43,
+     "corner_density_times_t_over_ln_t": 0.3273,
+     "home_density_times_t_over_ln_t": 0.4054
+    },
+    {
+     "sweep": 256,
+     "failed_corners": 293.14,
+     "odd_homes": 717.71,
+     "corner_density_times_t_over_ln_t": 0.3304,
+     "home_density_times_t_over_ln_t": 0.4045
+    },
+    {
+     "sweep": 384,
+     "failed_corners": 204.0,
+     "odd_homes": 508.57,
+     "corner_density_times_t_over_ln_t": 0.3214,
+     "home_density_times_t_over_ln_t": 0.4006
+    },
+    {
+     "sweep": 512,
+     "failed_corners": 153.43,
+     "odd_homes": 404.29,
+     "corner_density_times_t_over_ln_t": 0.3074,
+     "home_density_times_t_over_ln_t": 0.405
+    },
+    {
+     "sweep": 768,
+     "failed_corners": 106.86,
+     "odd_homes": 280.57,
+     "corner_density_times_t_over_ln_t": 0.3016,
+     "home_density_times_t_over_ln_t": 0.3959
+    },
+    {
+     "sweep": 1024,
+     "failed_corners": 84.29,
+     "odd_homes": 218.57,
+     "corner_density_times_t_over_ln_t": 0.304,
+     "home_density_times_t_over_ln_t": 0.3942
+    },
+    {
+     "sweep": 1536,
+     "failed_corners": 60.0,
+     "odd_homes": 155.43,
+     "corner_density_times_t_over_ln_t": 0.3067,
+     "home_density_times_t_over_ln_t": 0.3972
+    },
+    {
+     "sweep": 2048,
+     "failed_corners": 48.29,
+     "odd_homes": 117.71,
+     "corner_density_times_t_over_ln_t": 0.3166,
+     "home_density_times_t_over_ln_t": 0.386
+    },
+    {
+     "sweep": 3072,
+     "failed_corners": 31.71,
+     "odd_homes": 80.0,
+     "corner_density_times_t_over_ln_t": 0.2962,
+     "home_density_times_t_over_ln_t": 0.3736
+    },
+    {
+     "sweep": 4096,
+     "failed_corners": 24.0,
+     "odd_homes": 63.71,
+     "corner_density_times_t_over_ln_t": 0.2885,
+     "home_density_times_t_over_ln_t": 0.383
+    },
+    {
+     "sweep": 6144,
+     "failed_corners": 18.29,
+     "odd_homes": 46.0,
+     "corner_density_times_t_over_ln_t": 0.3144,
+     "home_density_times_t_over_ln_t": 0.3955
+    },
+    {
+     "sweep": 8192,
+     "failed_corners": 12.29,
+     "odd_homes": 35.43,
+     "corner_density_times_t_over_ln_t": 0.2727,
+     "home_density_times_t_over_ln_t": 0.3932
+    },
+    {
+     "sweep": 12288,
+     "failed_corners": 8.29,
+     "odd_homes": 26.29,
+     "corner_density_times_t_over_ln_t": 0.264,
+     "home_density_times_t_over_ln_t": 0.4187
+    },
+    {
+     "sweep": 16384,
+     "failed_corners": 6.86,
+     "odd_homes": 19.71,
+     "corner_density_times_t_over_ln_t": 0.2826,
+     "home_density_times_t_over_ln_t": 0.4063
+    },
+    {
+     "sweep": 24576,
+     "failed_corners": 4.0,
+     "odd_homes": 12.86,
+     "corner_density_times_t_over_ln_t": 0.2374,
+     "home_density_times_t_over_ln_t": 0.3815
+    },
+    {
+     "sweep": 32768,
+     "failed_corners": 3.14,
+     "odd_homes": 9.43,
+     "corner_density_times_t_over_ln_t": 0.2418,
+     "home_density_times_t_over_ln_t": 0.3627
+    },
+    {
+     "sweep": 49152,
+     "failed_corners": 2.0,
+     "odd_homes": 6.86,
+     "corner_density_times_t_over_ln_t": 0.2222,
+     "home_density_times_t_over_ln_t": 0.3809
+    },
+    {
+     "sweep": 65536,
+     "failed_corners": 1.71,
+     "odd_homes": 5.43,
+     "corner_density_times_t_over_ln_t": 0.2473,
+     "home_density_times_t_over_ln_t": 0.3916
+    },
+    {
+     "sweep": 98304,
+     "failed_corners": 0.86,
+     "odd_homes": 3.71,
+     "corner_density_times_t_over_ln_t": 0.1789,
+     "home_density_times_t_over_ln_t": 0.3877
+    },
+    {
+     "sweep": 131072,
+     "failed_corners": 0.29,
+     "odd_homes": 2.86,
+     "corner_density_times_t_over_ln_t": 0.0776,
+     "home_density_times_t_over_ln_t": 0.388
+    }
+   ]
+  }
+ }
+}

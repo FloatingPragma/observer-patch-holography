@@ -6,7 +6,7 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The five packages in the table, [Rays](#rays-marked-laps) and [Return Vote](#return-vote) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
+The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return-vote), [Double Check](#double-check), [Spindle Projection](#spindle-projection) and [Spindle Contest](#spindle-contest) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
 
 | Law | What the observers compared | What remains open |
 |---|---|---|
@@ -29,6 +29,24 @@ Two proposals choose a port and two signs at each directed contact. Votes travel
 On a prescribed lap around a vertex, two neighbours select the proposal with the larger absolute projection on the question axis. They agree on a word and pass twelve signs to the next contact, which uses one and replaces the pattern. On the 0, 1, 0 return, observers 9 and 36 can compare the endpoints before the middle answer arrives. The predicted agreement is three in five. Reusing the original pattern gives certainty. The [measured returns](rays/records/returns.json) and [entropy proof](rays/A3.md) preserve this distinction on the marked protocol with its declared crossing reference.
 
 Rays provides a comparison for [Return Vote](return_vote/README.md). The marked preparation supplies the questions and starting contacts. With one input and only the twelve successor directions, a detector blind to the opening label [cannot realize every required quantum measurement](rays/EFFECTS.md). The [causal orders](rays/geometry/CAUSET.md) admit both 2+1D and 3+1D fits.
+
+### Double Check
+
+[Law](double_check/README.md) · [Scorecard](double_check/SCORECARD.md) · [Receipts](double_check/records/receipts.json) · [Settled runs](double_check/records/settled.json)
+
+Double Check reads the repair law as error correction on the holographic screen. Each side between two homes holds one sign that can be asked three ways. Corner checks and home checks act in any order, and a failed check is tried again. Local repair reaches global consensus on every sphere tried, from 20 to 81,920 homes. The settled sphere holds nothing that can move. Every move of a failed check follows a check that reads it, and every settled patch has a flat spectrum, so the records carry no wave, no clock and no entropy response to matter. The law answers three of the fifteen half-turns of the cell.
+
+### Spindle Projection
+
+[Experiment](spindle_projection/README.md) · [Scorecard](spindle_projection/SCORECARD.md) · [Wait test](spindle_projection/WAIT.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/5e5642ef08fb95c30c357bba9e649cfecbde0f24/model/candidate_laws/spindle_projection)
+
+A memory experiment on [Unison Spindle](../candidate_laws/unison_spindle/README.md). Spindle Projection keeps the measured component of a travelling hand. Later signs distinguish it from a fixed replacement at each receiving address. The wait test separates turning between reads from turning only on a read, even with an unknown output at the first positive. The experiment supplies the sharp measurement and its update. Spindle's [crossing phase](../candidate_laws/unison_spindle/crossing_phase/README.md) reads the ordinary arms of this experiment through the original import path.
+
+### Spindle Contest
+
+[Experiment](spindle_contest/README.md) · [Scorecard](spindle_contest/SCORECARD.md) · [Ideal comparison](spindle_contest/DERIVATION.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/992b190e79bb71655d3146bf7c205d8cce161550/model/candidate_laws/spindle_contest)
+
+Two proposals compete in the span of a hand and its reflection. The ideal comparison gives both the sign probabilities and the surviving component. The executed detector assumes a complex register and two settings. Run its modules through the original import path `model.candidate_laws.spindle_contest`. Its measurement and clock readers reach Spindle through that path.
 
 ## Find an experiment
 

@@ -1,0 +1,168 @@
+{
+ "boundary_80_homes": {
+  "discs_where_every_rim_corner_leads_outside": 9,
+  "joint_turn_of_a_rim_equals_parity_of_odd_homes_inside": [
+   24,
+   24
+  ],
+  "no_check_changed_by_these_readings": true,
+  "of_those_open_questions_equal_rim_sides_minus_one": 9,
+  "on_discs_open_questions_equal_outward_rim_corners_minus_one": [
+   24,
+   24
+  ],
+  "patches_that_are_discs": [
+   24,
+   24
+  ],
+  "vote_around_a_region_equals_parity_of_reversed_corners_inside": [
+   10,
+   10
+  ]
+ },
+ "journals": {
+  "level 0 seed 2026122300000": {
+   "activations": 208,
+   "failed_checks": 33,
+   "homes": 20,
+   "journal_sha256": "3805296a6a2ad21fed2059093436896de0cd0dddd95cc4fef87a3bcd45a817e5"
+  },
+  "level 0 seed 2026122300001": {
+   "activations": 1182,
+   "failed_checks": 124,
+   "homes": 20,
+   "journal_sha256": "481bbac8f191cbf6b1e7d9945d97569592732472b5fb3b04f9870217c0691b14"
+  },
+  "level 0 seed 2026122300002": {
+   "activations": 1640,
+   "failed_checks": 155,
+   "homes": 20,
+   "journal_sha256": "8124a3f2c2a59c2217f50e5e1deef4be9e42ab7b60e37f3bfca050887abc1430"
+  },
+  "level 0 seed 2026122300003": {
+   "activations": 848,
+   "failed_checks": 111,
+   "homes": 20,
+   "journal_sha256": "cad5993cd89987c531638b1d6eb27c8bb4f0598345c6a78ef53d41cd60dffd90"
+  },
+  "level 1 seed 2026122300100": {
+   "activations": 22180,
+   "failed_checks": 639,
+   "homes": 80,
+   "journal_sha256": "751f3a7070921649ec0f23a5b7483f789ebd7bf02bc6613cca42cbbbe5256fdc"
+  },
+  "level 1 seed 2026122300101": {
+   "activations": 24976,
+   "failed_checks": 848,
+   "homes": 80,
+   "journal_sha256": "3c3b71b362c6023401408cde25754dad73995a827b07baf208a39011f8e2043e"
+  }
+ },
+ "kept_settlement_20_homes": [
+  {
+   "activations": 2560,
+   "fresh_answers": 528,
+   "fresh_answers_in_5_more_sweeps": 0,
+   "kept_answers": 30,
+   "sides": 30
+  },
+  {
+   "activations": 2144,
+   "fresh_answers": 438,
+   "fresh_answers_in_5_more_sweeps": 0,
+   "kept_answers": 30,
+   "sides": 30
+  },
+  {
+   "activations": 896,
+   "fresh_answers": 236,
+   "fresh_answers_in_5_more_sweeps": 0,
+   "kept_answers": 30,
+   "sides": 30
+  },
+  {
+   "activations": 800,
+   "fresh_answers": 218,
+   "fresh_answers_in_5_more_sweeps": 0,
+   "kept_answers": 30,
+   "sides": 30
+  }
+ ],
+ "law": "Double Check",
+ "pair_80_homes": {
+  "corner": {
+   "met_at_sweep": null,
+   "most_at_once": 2,
+   "other_kind_failed": 0,
+   "start_distance": 5,
+   "sweeps": 40,
+   "two_or_none": true
+  },
+  "home": {
+   "met_at_sweep": null,
+   "most_at_once": 2,
+   "other_kind_failed": 0,
+   "start_distance": 11,
+   "sweeps": 40,
+   "two_or_none": true
+  }
+ },
+ "textbook": {
+  "certain": 14,
+  "fresh": 136,
+  "patches_checked": 22,
+  "questions": 150,
+  "screen": "tetrahedron",
+  "sides": 6
+ },
+ "three_ways_80_homes": {
+  "kept": {
+   "sum": 4.0,
+   "table": {
+    "AAA": [
+     4,
+     4
+    ],
+    "ABB": [
+     -6,
+     6
+    ],
+    "BAB": [
+     -2,
+     2
+    ],
+    "BBA": [
+     -6,
+     6
+    ]
+   },
+   "unordered": true
+  },
+  "stored": {
+   "sum": -2.0,
+   "table": {
+    "AAA": [
+     4,
+     4
+    ],
+    "ABB": [
+     6,
+     6
+    ],
+    "BAB": [
+     2,
+     2
+    ],
+    "BBA": [
+     6,
+     6
+    ]
+   },
+   "unordered": true
+  }
+ },
+ "two_signs": {
+  "settled_questions": 139,
+  "unsettled_questions": 16
+ }
+}

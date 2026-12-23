@@ -541,7 +541,7 @@ On [384 further pairs](relative_orientation/README.md), two loop meters
 give a dimensionless step from 0.3261 to 0.3532. Its midpoint predicts a
 weighted count from [58,775 opening signs](relative_orientation/TRANSFER.md)
 per law. This turn precedes the exchanges. After each reading Spindle
-prepares the hand afresh. A [separate memory experiment](../spindle_projection/README.md)
+prepares the hand afresh. A [separate memory experiment](../../archived_laws/spindle_projection/README.md)
 tests whether the next sign can retain information about the journey.
 
 The table counts full settlements and the signs in the independent

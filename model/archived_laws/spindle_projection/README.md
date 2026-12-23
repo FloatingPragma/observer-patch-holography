@@ -1,5 +1,7 @@
 # Can a clock hand remember a journey after it is read?
 
+An [archived memory experiment](../README.md#spindle-projection) on Unison Spindle.
+
 **Yes, in one modification of Spindle.** At the next reading
 19,098 hands distinguish the retained component from a fresh
 preparation, even allowing a different fixed replacement at every
@@ -14,7 +16,7 @@ and the final OPH law remain open.
 
 ## 1 · Substrate
 
-[Unison Spindle](../unison_spindle/README.md) records the first
+[Unison Spindle](../../candidate_laws/unison_spindle/README.md) records the first
 sign after a trip and then prepares a fresh hand. The trip can
 affect that sign. Its incoming phase cannot pass through this
 reset in the hand itself. Spindle Projection keeps the measured
@@ -122,7 +124,7 @@ count as a second independent panel.
 | First negative, crossed again | 0.3104 to 0.3716 |
 | First negative, unknown relative phase per parity | 0.1120 to 0.5000 |
 
-The [loop comparison](../unison_spindle/relative_orientation/STEP_PLAN.md)
+The [loop comparison](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md)
 uses no hand signs. It finds a common product from 0.10257
 to 0.12041, using each matched ordinary history once. The
 sign comparisons vary only the turn after the first arrival.
@@ -160,7 +162,7 @@ python -B -m "$m.audit" "$PANEL"
 OPENBLAS_NUM_THREADS=1 python -B -m "$m.wait" "$PANEL"
 python -B -m "$m.generate" "$LDC" "$FRESH" --replication
 python -B -m "$m.replication" "$FRESH"
-python -m pytest -q model/candidate_laws/spindle_projection
+python -m pytest -q model/archived_laws/spindle_projection
 ~~~
 
 Compare the manifest hashes and the modified kernel hash
