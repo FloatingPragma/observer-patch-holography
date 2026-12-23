@@ -1,0 +1,84 @@
+{
+  "manifest": "1b24a1e829b43b94ddaeeb6f0b1653ff93864e69ef98a6f9d13b904208546f22",
+  "seeds": 512,
+  "trials": 6144,
+  "missing": [],
+  "count_range": [
+    18,
+    82
+  ],
+  "ordinary": {
+    "parallel": [
+      26,
+      4,
+      2,
+      0,
+      3,
+      5,
+      1,
+      7,
+      2,
+      0,
+      11,
+      13
+    ],
+    "opposite": [
+      0,
+      0,
+      5,
+      0,
+      6,
+      0,
+      1,
+      1,
+      2,
+      3,
+      6,
+      1
+    ],
+    "errors": [
+      8,
+      8
+    ]
+  },
+  "turned": {
+    "rival_zeros": 251,
+    "finite_log_terms": 289.00785771796444,
+    "threshold_met": true,
+    "outcomes": [
+      1996,
+      2143,
+      2005
+    ],
+    "parallel": [
+      74,
+      0,
+      0
+    ],
+    "opposite": [
+      0,
+      0,
+      25
+    ]
+  },
+  "straight": {
+    "rival_zeros": 0,
+    "finite_log_terms": 890.4134648759572,
+    "threshold_met": true,
+    "outcomes": [
+      2111,
+      2329,
+      1704
+    ],
+    "parallel": [
+      74,
+      0,
+      0
+    ],
+    "opposite": [
+      0,
+      0,
+      25
+    ]
+  }
+}

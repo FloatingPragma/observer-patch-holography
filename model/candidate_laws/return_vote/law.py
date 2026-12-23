@@ -156,7 +156,7 @@ def generate(seed, attempt, key, charts, reverse):
             )
 
 
-def run(mesh, desk, seed, setting=P, reverse=False):
+def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None):
     """Return the settled records and a separate diagnostic trace of the votes."""
     _, adj, F, at, _, _ = mesh
 
@@ -219,6 +219,19 @@ def run(mesh, desk, seed, setting=P, reverse=False):
             if not any(chosen.values()):
                 attempt += 1
                 continue
+            # A different instrument can intercept one comparison after the
+            # vote but before commitment. The base law never takes this path.
+            if instrument is not None and len(jobs) == 5:
+                target = instrument.target(a)
+                previous = next(k for k in jobs if forward[k] == target)
+                following = forward[target]
+                questions[target], chosen[target] = instrument.measure(
+                    a,
+                    (questions[previous], chosen[previous]),
+                    (questions[following], chosen[following]),
+                )
+                change[previous] = chosen[previous] * chosen[target]
+                change[target] = chosen[target] * chosen[following]
             for k in jobs:
                 _, h = desk[k]
                 for key, v in ((k, chosen[k]), (forward[k], change[k] * chosen[k])):
