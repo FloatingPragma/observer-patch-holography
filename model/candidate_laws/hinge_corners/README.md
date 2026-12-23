@@ -60,6 +60,10 @@ Predict the rest recursively, using only two initial values on the odd stream. A
 
 **What this resolves.** The two readers measure the same frequency coefficient by different comparisons. The exact profile and the [obstruction to a change in propagation caused by the opening](FREQUENCY.md#changing-the-source) limit its use. The measurement requires a network of observers with matched ordinals. Independent proper clocks, a moving species, its mass and a gravitational source remain open. No signed quantum update was used.
 
+## Control for the storage test
+
+With no extra memory, the [comparison of two local channels](pair_rates.json) gives the same coefficient wherever measured. The [pulse control](pair_pulse.json) shows no extra rotation. All six [single-home measurements](pair_clock_14130252.json) give the same two rates. See the [Hinge Pairs apparatus](../hinge_pairs/README.md) for preparations and replay.
+
 ## Replay
 
 ~~~sh
