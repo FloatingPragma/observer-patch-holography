@@ -8,6 +8,8 @@ Hinge Corners is an experiment on a change to the free packets of [Hinge](../hin
 
 The [single-release calibration](../hinge_pairs/LINK.md) recovers the same response of $1/5$ at every home on Levels 0 through 3. The [control readings](link_single.json) include 13,600 withheld totals. [Late reports](../hinge_pairs/LATE.md) also recover the contacts and relative origins in [four separate trials](late.json). [One byte per lane](../hinge_pairs/BYTE.md) suffices on [fresh openings](byte.json).
 
+The [ring test](../hinge_pairs/RINGS.md) transfers the recovered surface across [changes of opening](rings.json). The response stays constant on this control.
+
 ## 1 · What is changed?
 
 Keep the Hinge opening and the rooted tree of corner repairs. Start after settlement. At each of the three corners of a home count the writes to the two incident sides, including their opening signs. The home keeps three local counts even when other homes touch the same corners.

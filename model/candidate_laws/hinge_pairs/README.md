@@ -14,6 +14,8 @@ On the [spatial test](BALANCE.md) two changing patterns predict a frequency at z
 
 On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons that calibrate the gain. From the first two deliveries the observers predict 13,600 later totals across four levels. With only [shuffled late reports](LATE.md) they also recover who replied on each side and how the histories line up. With [one byte per lane](BYTE.md) the late comparison still works under independent changes of scale. The fitted rule corrects three damaged groups in fifteen.
 
+On fresh releases observers [recover the entire surface](RINGS.md) as a network of reports. Its rings predict 1,700 omitted transmission coefficients on other repairs. The reconstruction supplies no physical distances or depth.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.
