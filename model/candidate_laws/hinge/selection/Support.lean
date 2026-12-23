@@ -1,5 +1,5 @@
 import Facing
-import Access
+import HingeAccess
 
 namespace Crossing.Hinge
 /-! One observer predicate in place of exposure weights. On the tagged T.ZX

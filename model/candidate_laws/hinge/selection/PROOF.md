@@ -63,7 +63,7 @@ $$
 (1+w)/4=(1+r)/4,\qquad 2r=(1+s)m-(1-s)m,\qquad w=s^3 .
 $$
 
-[Access.lean](Access.lean) proves this implication and shows that $w=\pm1$ forces $c=0$. These statements hold even if one answer is impossible.
+[HingeAccess.lean](HingeAccess.lean) proves this implication and shows that $w=\pm1$ forces $c=0$. These statements hold even if one answer is impossible.
 
 For $c\ne0$, both replies to the active contact have positive weight. [Facing.lean](Facing.lean) eliminates the eight rows. One intermediate equation is
 

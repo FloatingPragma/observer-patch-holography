@@ -11,7 +11,7 @@ def check():
     with TemporaryDirectory(dir=here) as output:
         env = dict(os.environ)
         env["LEAN_PATH"] = output + os.pathsep + env["LEAN_PATH"]
-        for module in ("Facing", "Access", "Support", "Undo", "Cut", "Projection"):
+        for module in ("Facing", "HingeAccess", "Support", "Undo", "Cut", "Projection"):
             source = module + ".lean"
             print(source, flush=True)
             run(["lean", "-o", f"{output}/{module}.olean", source], cwd=here, env=env, check=True)

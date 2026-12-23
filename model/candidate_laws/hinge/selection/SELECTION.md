@@ -24,7 +24,7 @@ In one terminal order subtract the common fair preparation terms, 190 bits at ea
 | $-1,0$ | 47 | 47 | 2 | 96 |
 | $c=0$ | at most 49 | at most 49 | at most 2 | at most 100 |
 
-**Why the third row is bounded.** With $c=0$, the [helper identity](Access.lean) gives $s=\pm1$ and $w=s^3$. Given earlier signs, all ten active contacts are determined. On U, the three settings with $X_0$ and the three with $Z_1$ each lose that terminal bit. On T.ZX one fair reply fixes the other up to the known polarity. Thus at most $66-10-6-1=49$ bits per hub survive. This argument requires no equations on an inaccessible D branch.
+**Why the third row is bounded.** With $c=0$, the [helper identity](HingeAccess.lean) gives $s=\pm1$ and $w=s^3$. Given earlier signs, all ten active contacts are determined. On U, the three settings with $X_0$ and the three with $Z_1$ each lose that terminal bit. On T.ZX one fair reply fixes the other up to the known polarity. Thus at most $66-10-6-1=49$ bits per hub survive. This argument requires no equations on an inaccessible D branch.
 
 [The certificate](certificate.py) evaluates the actual `memory.check` at 70,906 distinct requests on 80 schedules and compares 111,616 complete sign assignments, including zero-weight cells. These are exact branch calculations. No simulated frequencies enter the ranking. It represents a probability by a fraction, reduces its logarithm to arguments $1/2\le p\le1$ by powers of two, and sets $z=(1-p)/(1+p)$. The sum $2\sum_{k=1,3,\dots,31}z^k/k$ underestimates $-\log p$ by at most $2z^{33}/(33(1-z^2))$. The same bounds on $\log 2$ give rational bit intervals. The reported totals have interval widths below $10^{-8}$ bit. The displayed values are rounded.
 
