@@ -1,0 +1,13 @@
+# Do arrivals at other stations select the same directions?
+
+**2a and 2b · OPH-09 and OPH-10.** Follow the [switch survey](SURVEY.md) on new complete Level 1 and 2 Hinge Pairs and Hinge Corners releases. The final law remains open. Use seeds 14130302 and 14130303, roots 7 and 12 and ordinary then reversed priority. Keep Level 3 seed 14130304, root 5 and ordinary priority for a prospective check.
+
+## Independent comparison
+
+Infer contacts from the scrambled [pilot](BYTE.md) on the blank. Use its twelve five-sided rings as the stations. The controller switches each in turn. On the other eleven, ask at which complete delivery at least one of their five homes reports any changed incoming word against the blank. Allow up to 40 groups. Test a reduced detector retaining only the sum on each lane. This measures a response in local delivery counts under matched deterministic repetitions. The panels share an agreed start for each preparation.
+
+First give the chart reader **only** the outgoing onset reports for station zero. Require three distinct counts with multiplicities five, five and one in order. Select the first station in the middle class as a second sender. From its reports select the first remaining station in the middle class of both as the third sender. Use only these three rows to locate all twelve stations with the angular comparison from the first survey. Check positive rank, the unit diagonals and allowed products. Predict all 99 remaining ordered onsets before using them. Check for ties if only two senders are given.
+
+Test the prediction against two alternatives. First, use the number of contacts on a shortest path between the sets of homes in the independently inferred graph. Causality gives a lower bound. Cancellation may delay the reading. Second, ask whether the three times admit constant speed along straight chords of this chart with a common delay. Give the best uniform error, allowing an arbitrary origin and scale. Compare motion along great circles as well. Check both exact agreement and a tolerance of one local count. Do not equate any of these ordinals with proper time.
+
+On the first two levels also test whether the same directions follow from a direct comparison of late amplitudes. Take the twelve single-switch displacements on all homes outside the stations at groups 9 through 12. Center the twelve rows and test whether their raw overlap leaves the inferred three-dimensional subspace invariant and acts there by one scalar. These conditions are necessary for the same three directions to emerge as one leading contrast. Use exact arithmetic. A failure would make detector dependence explicit.
