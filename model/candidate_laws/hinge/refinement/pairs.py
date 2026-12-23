@@ -121,7 +121,9 @@ def measure(level, rule, repeat=False):
     seed = 723581 if repeat else 321
     rank = np.arange(screen.n_corners)[::-1] if repeat else None
     target = targets(screen, rule)
-    start, _, _ = law.settle(screen, law.opening(screen, seed), target, rank=rank)
+    start, _, _ = law.settle_one_by_one(
+        screen, law.opening(screen, seed), target, rank=rank
+    )
     corners = np.flatnonzero(screen.ring_size == 6)
     if repeat:
         corners = corners[:1]

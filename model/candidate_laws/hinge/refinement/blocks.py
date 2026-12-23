@@ -59,7 +59,9 @@ def signs(screen, visits, blank):
 
 
 def bookings(screen, selected, target, seed, rank, digest):
-    opening, _, _ = law.settle(screen, law.opening(screen, seed), target, rank=rank)
+    opening, _, _ = law.settle_one_by_one(
+        screen, law.opening(screen, seed), target, rank=rank
+    )
     inputs = [None] * 4
     for (c, v), labels in zip(selected.items(), LABELS, strict=True):
         if opening[v[0]] * opening[v[3]] * target[c] == 1:

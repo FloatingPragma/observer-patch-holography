@@ -102,7 +102,7 @@ def check(screen, rule, seed, uniform):
     )
     start = law.opening(screen, seed)
     if uniform:
-        start, _, _ = law.settle(screen, start, target, root, rank)
+        start, _, _ = law.settle_one_by_one(screen, start, target, root, rank)
     other = change_frame(screen, start, np.arange(3, screen.n_homes, 4))
     a, b = [release(screen, x, target, root, 6, rank) for x in (start, other)]
     assert np.array_equal(a[0], b[0])

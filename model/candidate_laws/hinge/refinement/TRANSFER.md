@@ -1,0 +1,80 @@
+# How much of a signed check does the wave carry?
+
+[Hinge](../README.md) · [First readings](README.md) · [Two-repair plan](PAIR_PLAN.md) · [Four-input plan](BLOCK_PLAN.md)
+
+**Both outputs of one weak check occur as signed responses of the Hinge wave.** The homes can recover a pair of numbers even if the output label is lost. Both signs arrive. The law gives the reader no choice of one sign with its quantum probability. Reusing the same reader at the next interval fails. Hinge remains a candidate and the final law is open.
+
+## 1 · Substrate
+
+Number six homes around a corner in the direction of the ring. Put A on the link from 0 to 1 and B on the link from 3 to 4. Both are tree edges. The controller starts with settled signs and reverses A, B, both or neither in the opening. The repair restores exactly those edges, leaving one extra count at each touched home. Indeed the prescribed repair is the unique set of tree flips with that corner disagreement, by removing leaves. The wave always starts from the actual counts.
+
+## 2a · Observer measurements
+
+The intervening homes 2 and 5 each see one endpoint of A and one of B. Subtract the blank booking. For inputs $x,y$ equal to zero or one the first three changes at such a home D are $3(s_A x,s_B y,0)$ in the indicated lane order. The two signs are read from the blank incoming words. Put $r=s_A s_B$. The actual replies return across links of opposite sign. Dividing the second changes by three gives
+
+$$
+a=x-2ry,\qquad b=y-2rx.
+$$
+
+The third reply has magnitude $2\lvert s_A x+s_B y\rvert$ in these units. A alone gives 1 at A and B alone gives $-2r$ at A. Adding separate squared responses would predict 5. The joint input gives either 9 or 1. Reversing the sign frames of both homes of B interchanges the two responses. This change preserves the two input link signs and all votes. Only a relative sign has been changed. These are real signed responses.
+
+If $e_i$ denotes the link from $i$ to $i+1$ and $V$ the corner vote, multiplying the four incoming signs gives $r_2 r_5=V e_0 e_3$. Thus equal input signs give complementary outputs on the flat control and matching outputs on literal Hinge. Opposite input signs interchange these predictions. [The first experiment](pairs.py) covered every sixfold corner on Levels 1 through 3 under both rules, with both choices of each relative sign and frame. The [paired readings](pairs.json) give 3,240 settings per rule and 72 further settings per rule with the other seed, order and rotations.
+
+### What fixes the weight?
+
+Assume one even weight $f$ of the signed change on each lane, positive away from zero with $f(0)=0$. Add across lanes and require a common gain $g$ for the measured input and output triples, both divided by three. Write $f_j=f(j)$. Compare the absolute changes.
+
+| Input | Output | Implication |
+|---|---|---|
+| 1, 0, 0 | 1, 2, 2 | $2f_2=(g-1)f_1$ |
+| 2, 0, 0 | 2, 4, 4 | $2f_4=(g-1)f_2$ |
+| 1, 1, 0 with equal signs | 1, 1, 4 | $f_4=2(g-1)f_1$ |
+| 1, 1, 0 with opposite signs | 3, 3, 0 | $f_3=g f_1$ |
+
+The double input uses two other tree repairs at the same sender. Since $g>1$, eliminating $f_2,f_4$ gives $g=9$ and $f_j=j^2 f_1$ for $j=1,2,3,4$. This fixes the weight on the measured alphabet under the stated assumptions. It gives no rule for sampling a reply.
+
+## 2b · Shared events
+
+Use two rings on one screen. Group the first ring's inputs as 00 and 11 and the second's as 01 and 10. This assignment and the source and receiver addresses are part of the apparatus. Set the frame so that $V e_0e_3=-1$ in each ring. The opposite product on the first ring removes one of the two signs, as predicted.
+
+At each D set $w=-r$. Exchange the return order and multiply by $w$. The recorded pair becomes
+
+$$
+w(b,a)=(2x+w y,2y+w x).
+$$
+
+On the four labels, in binary order, these two independent exchanges give $K_w=2I+wA$ with $A=X\otimes X$ and $X$ the two-label exchange. A permutation into pairs is enough to give this matrix. It does not show two physical quantum subsystems.
+
+**Means alone.** Each D calibrates $r$ by multiplying its first mean changes on the two individual inputs. At each source endpoint use the change in the second mean less twice the change in its initial count. For an isolated A endpoint the second mean change is $3x-2ry$ by the [mean recurrence](README.md). Three two-step returns go back to itself and one path comes from B. The subtraction therefore gives $a$ directly, and likewise $b$.
+
+The [addresses and receipts](blocks.json) specify the corners and all six homes of each ring in order. With ordinary priority at Level 1, corners 12 and 21 give the first non-touching pair. A path through home 8 connects different inputs in two steps. The first pairs on Levels 1 and 2 give 16 wrong scalar entries out of 128 per setting. The lane reader works there. Requiring disjoint closed one-step neighbourhoods removes this contamination. The first separated pair on Level 1 uses corners 12 and 23. On Level 3 both searches pick the same layout.
+
+[All 24 separated settings](blocks.py) passed under two rules, two seeds and both tree orders at each of three levels. The four single inputs and the blank predicted all eleven joint inputs in each case. The four columns also reproduce all 81 signed differences in $\{-1,0,1\}^4$. Negative inputs here are differences of two actual runs. No coherent preparation of an arbitrary complex vector is assumed.
+
+**Loss.** In units of squared input length the two selected outputs together have weight 10. The other lanes from the intervening homes have weight 8 in the same units. The whole second batch has weight 54 after division of all changes by three. Each input changes six initial words, and squared weight grows by nine twice. Thus the selected portion is $5/9$ at the intervening homes and $5/27$ of the whole wave change. Both totals include all signs. No missing lane is silently treated as a failed detection.
+
+## What error correction would mean here
+
+**Measured recovery.** For inputs $(x,y,0,0)$ either recorded output is $(2x,2y,wy,wx)$. Even without $w$ the first two entries recover $x,y$. The [test](transfer.py) separately extends the measured matrices to complex inputs and checks the following identities. This extension is a calculation on the transfer.
+
+For a two-label Pauli product $Q$ the matrix $K_w Q K_w$ equals $5Q+4wAQ$ if $A,Q$ commute and $3Q$ if they anticommute. This agrees on all sixteen basis elements with the separate [memory rule](../memory.py). The reader computes the transfer before consulting that rule.
+
+If we **supply** the quantum channel on the selected outputs, their normalization is fixed by $\sum_w K_w^\dagger K_w=10I$. Forgetting the sign gives
+
+$$
+\mathcal E(\rho)=(4\rho+A\rho A)/5.
+$$
+
+On the code with first bit zero, the two errors $I,A$ have orthogonal images. If the first bit is one, flip the second, then discard the first. This restores all four logical matrix units. Equivalently, on the two designated columns, the Gram matrices for like signs are $5I$ and for unlike signs $3I$. The other two columns have the same property. Pairing 00 with 11 fails because an off-diagonal entry is nonzero.
+
+This code is largest for exact correction of that channel. To recover all superpositions, a reversible decoding with an auxiliary output must leave that output independent of the logical input. For two orthogonal inputs purity of the restored states forces product outputs. Linearity on their sum forces equal auxiliary vectors, including the inaccessible sign register. Hence the sign probabilities must agree on every unit vector of the code. A subspace of dimension at least three intersects both two-dimensional eigenspaces of $A$. There the plus weights are 9 and 1, which differ. This bound concerns the mathematical channel. It makes no claim that Hinge implements quantum preparation, the sign selection, the recovery operation or protection against loss of the other lanes.
+
+## Why the same reader cannot keep doing this
+
+Keep the wave running unchanged. Apply the same signed exchange on batch four. For means take the fourth change less twice the second. Compare each four-column map against **every** $K_u K_v$ up to any common nonzero gain. There are zero matches for either reader in all listed settings. For example, on the separated Level 2 layout at seed 611003 with ordinary priority the lane map is $8I-5wA$. The mean map is $20I-21wA$ for literal Hinge and $4I-21wA$ for flat. [Regression controls](test_refinement.py) also accept all genuine products with a negative scale.
+
+There is a general obstruction for a fixed finite screen. Divide each wave step by three. The local matrix is a reflection and delivery a signed permutation. Any fixed cadence therefore gives an orthogonal matrix $U$. Let $d$ be its number of distinct complex eigenvalues. Take a fixed linear encoding $E$ and reader $R$. A fixed finite window of linear readings can be absorbed into $R$.
+
+Suppose $RU^nE=c_n K_+^n$ on consecutive checks with arbitrary nonzero gains. On unit vectors in the plus and minus eigenspaces of $A$, the corresponding diagonal readings $a_n,b_n$ must obey $a_n=3^n b_n$. Each is a sum of powers of the eigenvalues of $U$. The difference $a_n-3^n b_n$ uses at most $2d$ distinct nonzero bases on the disjoint circles of radii one and three. If it vanishes on $2d$ consecutive indices, the Vandermonde matrix is invertible, so all coefficients vanish. This contradicts $b_n=c_n\ne0$. Exchanging eigenspaces proves the same bound for minus. Normalizing the wave only changes the allowed gains.
+
+This rules out exact indefinite repetition by those fixed linear readers. A finite approximation, a growing register or a reader changed by a delivered outcome is outside the bound. The next distinguishing test is to record which alternative a home actually keeps, then predict another home's answer after a changed question from that record alone.

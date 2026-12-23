@@ -26,7 +26,7 @@ def test_replay(module, record):
 def test_erased_triangle_has_two_settled_lifts():
     old, fine = Screen(1), Screen(2)
     target = targets(old, "flat")
-    table, _, _ = law.settle(old, law.opening(old, 917), target)
+    table, _, _ = law.settle_one_by_one(old, law.opening(old, 917), target)
     changed = table.copy()
     for k in range(3):
         changed = replay.flip(old, changed, 0, k)
@@ -78,7 +78,7 @@ def test_frame_changes_cancel_at_internal_homes(rule):
 def test_same_mean_history_forever():
     s = Screen(0)
     target = targets(s, "hinge")
-    base, _, _ = law.settle(s, law.opening(s, 321), target)
+    base, _, _ = law.settle_one_by_one(s, law.opening(s, 321), target)
     a = pairs.change_frame(s, base, [2, 4, 9, 10, 15, 17, 18, 19])
     b = pairs.change_frame(s, a, [7, 9, 11, 13, 14, 15, 16, 17, 18, 19])
     assert np.count_nonzero(a != b) == 20
@@ -106,7 +106,7 @@ def test_same_mean_history_forever():
 def test_one_first_mean_is_insufficient(rule, initial, delta, distinct):
     s = Screen(1)
     target = targets(s, rule)
-    base, _, _ = law.settle(s, law.opening(s, 321), target)
+    base, _, _ = law.settle_one_by_one(s, law.opening(s, 321), target)
 
     def frame(start, mask):
         return pairs.change_frame(
@@ -133,7 +133,7 @@ def test_one_first_mean_is_insufficient(rule, initial, delta, distinct):
 
 def test_different_rules_share_one_first_mean_on_level_one():
     s = Screen(1)
-    base, _, _ = law.settle(s, law.opening(s, 321), targets(s, "hinge"))
+    base, _, _ = law.settle_one_by_one(s, law.opening(s, 321), targets(s, "hinge"))
     a = pairs.change_frame(
         s, base, [h for h in range(s.n_homes) if 0x190005000D19C244A030 >> h & 1]
     )

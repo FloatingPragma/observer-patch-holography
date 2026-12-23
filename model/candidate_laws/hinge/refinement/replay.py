@@ -14,12 +14,14 @@ from .routes import expand, from_means, observed, predict, recover, routes, spli
 
 def release(screen, opening, target, root, rounds, rank=None):
     """Controller only. No injected impulses or modified packet rule."""
-    settled, _, counts = law.settle(screen, opening, target, root, rank)
+    settled, _, counts = law.settle_one_by_one(screen, opening, target, root, rank)
+    wiring = law.wiring(screen, settled)
     batch = law.start(screen, counts)
     rows = [batch]
+    words = batch.ravel().tolist()
     for _ in range(rounds):
-        batch = law.step(screen, settled, batch)
-        rows.append(batch)
+        words = law.step_one_by_one(*wiring, words)
+        rows.append(np.asarray(words, dtype=np.int64).reshape(-1, 3))
     return rows
 
 
@@ -118,7 +120,7 @@ def flip(screen, initial, h, k):
 def probe(old, fine, rule):
     """Use one changed opening link. The extra count has a second endpoint."""
     target = targets(fine, rule)
-    baseline, _, _ = law.settle(fine, law.opening(fine, 321), target)
+    baseline, _, _ = law.settle_one_by_one(fine, law.opening(fine, 321), target)
     digest = sha256()
     count = 0
     for source in range(old.n_homes):
