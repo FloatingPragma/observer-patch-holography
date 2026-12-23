@@ -1,0 +1,17 @@
+# Can an ordinary signal and a clock share one record?
+
+**1 and 2a · OPH-09.** In [the two preparations](INTERLEAVE.md), the ordinary tree reversal spoiled every late four-sample clock reading. The next test keeps that same reversal. Use an error-correcting code already implicit in the low bits of the words at one receiver. This is the settled packet sector of [Hinge](../README.md). The final law remains open.
+
+## Predictions before fresh runs
+
+* The raw sum at the odd arrivals obeys a recurrence polynomial in $4A^2$, where $A$ is signed delivery. Terms of degree four and up vanish modulo 256. The first four sums at odd positions therefore determine all later odd sums modulo 256 even on an irregular sphere. Test this without feeding the delivery matrix, the correction counts or the packet indices of the second window to the reader.
+* If the first odd sum is odd, there are at most 4,096 normalized integer cases. Compare all sixteen shifts from zero through fifteen. At unchanged gain, any two seven-entry readings should differ in at least three places. Require recovery with any one later sum corrupted. Retain the failures of any shorter code or wider time range. Check whether a shift of sixteen can alias zero in the algebraic class. Such a witness need not be a Hinge opening.
+* On the prepared patch an ordinary remote deposit at least eleven contacts away leaves the low eight bits alone. For this preparation predict minimum distance three already with **four** entries for shifts zero through eleven, even allowing different unknown odd gain factors per window. If every entry has the same power of two in its gain, remove that power by majority valuation. Allow one arbitrary replacement in the second window. Compare to seven bits and to the failed full-word phase test. This gives a finite protocol count. A successful reading here cannot certify a unit fringe.
+
+## Evidence to collect
+
+1. Pilot 14130228, Level 5, ninety ordinary single tree reversals and nineteen receivers as in the [plan](INTERLEAVE_PLAN.md). Keep the signs, three lanes and same calibration within each release. Use the even bearing to predict $2n-2$ paired advances to the four-entry odd window ending three triples after the front. Score against every eligible receiver. Separately test all shifts 1 through 11 through triple 29. Use independent unknown positive integer gains 1 through 500 and corrupt one reported sum after amplification. Use 14130229 for the gains and errors. Test the wrong wider horizon separately.
+2. On raw unprepared openings 14130230 and 14130231 at each of Levels 0 through 4, take **every** home. Use no periodic preparation or bearing. Compare the four initial odd entries against the next three held-out residues and every later seven-entry window through shift 15, with one arbitrary damaged entry in the latter. Report the odd-first subset, false readings and coverage by level. Report what actually transfers to even first sums as a separate test, retaining ties and refusals. Use fixed gain and seed 14130232 for the errors. Count repeated windows separately from the openings.
+3. For each run execute the repair, then record incoming triples at each home. Check every triple against the separate array implementation. Record the digest with the pilots and seed order. Coding protects received copies only. A stalled home, a different elapsed duration per local exchange or a change to the free wave can defeat the interpretation.
+
+[Prediction and limits](RESIDUE.md)
