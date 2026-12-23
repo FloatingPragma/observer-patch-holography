@@ -13,7 +13,7 @@ from .kernel import packets
 CENTRES = sum(GROUPS, ())
 
 
-def opening(s, first, loaded):
+def opening(s, first, loaded, residue=0):
     base = -np.sign(first[:, 0, :]).astype(np.int8)
     factor = np.ones(s.n_homes, dtype=np.int8)
     marked = np.zeros(s.n_homes, dtype=bool)
@@ -29,7 +29,7 @@ def opening(s, first, loaded):
             if not side:
                 a, b = x // 2, y // 2
                 carrier = (-1) ** ((a + b) % 2)
-                if x % 2 == y % 2 == 0 and (a - b) % 3:
+                if x % 2 == y % 2 == 0 and (a - b) % 3 != residue:
                     carrier = -carrier
             factor[h] = frame[h] * carrier
             marked[h] = i // 3 == loaded

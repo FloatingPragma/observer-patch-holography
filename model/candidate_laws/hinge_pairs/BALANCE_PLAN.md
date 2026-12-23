@@ -15,3 +15,13 @@ In each group of three, use the first disk for inference, the second for the zer
 * On the third disk test that the sum at the smaller positive spatial setting and the difference at zero have the **same** frequency. Check that the signed spatial comparison distinguishes them. Test for leakage by adding an arbitrary stationary spatial component to the training histories after applying the spatial polynomial, or by verifying algebraic annihilation. Keep any silent readings, alternate scales and preparation boundaries explicit.
 
 A lower frequency and a spatially constant ratio of coefficients can be read in detector units. Neither a movable species, a continuum rest mass, a dimensional scale, nor a third spatial direction follows.
+
+## Correction and a stronger check before another opening
+
+**The proposed two-setting fit failed on the whole panel.** On the three initial replays $H^3-9H^2+18H$ did not vanish on all 31 reporting homes. It did vanish on the 19 homes at even contact distance. I had extended the first-half spatial calculation to a differently prepared second half. On 14130254 the twelve odd homes instead satisfy $H^2-6H+1$ on sums and $H^2-6H+4$ on active differences. These relations give noninteger settings. Keep the failed prediction and check these extra settings on all releases. Use all homes.
+
+Use one additional release 14130256. As on 14130254 mark the first three disks. Change the retained residue to 2. Keep the two first-half settings and the two second-half settings as predictions. Determine the two polynomials separately on the training disk from the first three **positive** powers of $H$, by fitting $H^3=uH^2+vH$. Use the report of parity of contact distance, supplied by the apparatus.
+
+* Fit the temporal response using **only the twelve odd sites** at the first disk and only $H m_0,H^2m_0,Hm_2$. Fit both coefficients freely for each channel. These sites have neither the zero setting nor the two first-half settings. Withhold all even temporal fits.
+* On the second disk, observe the launch within 24 contacts using first returns within 25. From this alone and the coefficients from the first disk predict every measured triple of the relevant channel through ten even appointments at all 31 homes. Compare to the actual reports. Then isolate the zero component using the learned spatial relation on each half and test its prediction as planned. The extra aperture affects only the launch forecast. Keep the initial smaller aperture on all later readings.
+* Keep the third disk for the frequency coincidence test, and retain every inactive channel. Distinguish the squared finite difference from squared phase. A coincident frequency on its own cannot identify the type of excitation.
