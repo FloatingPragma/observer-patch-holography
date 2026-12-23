@@ -4,6 +4,12 @@
 
 **2a · Observer measurements.** On Fold, an observer who reads one direction and conceals the result can leave exactly the same predictions as another who loses one bit of orientation. This gives a way to derive the predictive rank used in the [memory argument](../QUANTUM.md#which-assumptions-select-the-update) from an operational calibration. The equivalence for every blind continuation is a hypothesis about other instruments. The final law remains open.
 
+## What sets the clock rate?
+
+Start with the [three-home measurement](RACE.md). A hand at A learns a logarithmic phase rate from the order of records at B and C. Its controller receives neither a rate nor a source setting. The [derivation](MODULAR.md) shows why the same rule predicts how much contrast survives. Both the rate and the contrast can be checked against separate signed comparisons. The hand needs a supplied appointment. Waiting durations and the interpretation of the response cone as spacetime remain open.
+
+**2b · Shared events.** The homes agree on the reported comparisons. The [five-home circuit](RING.md) also tests where a source was prepared. The positions in the circuit are named homes. An independent length or bearing has yet to be established.
+
 ## One erased choice
 
 The [single-release test](DIAL.md) uses the same erasure to check whether two terminal signs can carry an exact count.
