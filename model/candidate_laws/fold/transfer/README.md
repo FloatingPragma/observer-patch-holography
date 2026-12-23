@@ -9,6 +9,7 @@
 The [single-release test](DIAL.md) uses the same erasure to check whether two terminal signs can carry an exact count.
 The [round trip](ECHO.md) uses two seams to test whether a retained direction made the trip or stayed with the common owner.
 The [source test](SOURCE.md) distinguishes a phase change from a change that no rotation about the clock axis can explain.
+The [circuit of five homes](RING.md) separates four source positions and predicts independent pair readings.
 
 Let $I$ pass one tip unchanged. The reader can continue with any registered experiment, including comparisons with other retained tips. Use three proper half turns $R_X,R_Y,R_Z$ in the tip chart. Two different ones compose to the third. Fold's [port turns](../frames.py) contain five groups of this form. We use the first in permutation order. Each nonconstant sign on a four-group is positive at the identity and one half turn, negative at the other two. Assign these three signs to the three components of a question. This is a declared calibration of the logical chart. It specifies how the controller transforms later settings on this tip. A passive renaming of a home leaves the experiment unchanged.
 
