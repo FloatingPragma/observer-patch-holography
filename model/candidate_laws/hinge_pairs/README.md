@@ -16,6 +16,8 @@ On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons th
 
 On fresh releases observers [recover the entire surface](RINGS.md) as a network of reports. Its rings predict 1,700 omitted transmission coefficients on other repairs. The reconstruction supplies no physical distances or depth.
 
+[Corner differences](TURN.md) alone recover all the contacts and relative origins again. They also reveal a local turn and assign each slot to its corner. Changing the actual routing in the control leaves all sums identical but breaks the corner assignment.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.
