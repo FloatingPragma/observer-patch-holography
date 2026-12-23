@@ -48,7 +48,7 @@ Use the [eight specified preparations](PLAN.md), both hands, and three rules. No
 
 | Rule run | Mark | Trials | Moves | Against fair | Against sign | Against one meter | Against pair |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Native | Vacancy | 6,099 | 3,002 | — | 599.51 | 151.35 | 248.07 |
+| Native | Vacancy | 6,099 | 3,002 | — | 599.50 | 151.35 | 248.07 |
 | Native | Double | 5,941 | 2,943 | — | 672.61 | 155.69 | 243.69 |
 | Sign | Vacancy | 5,761 | 2,992 | 611.85 | — | 251.66 | 364.46 |
 | Sign | Double | 5,226 | 2,694 | 492.03 | — | 190.75 | 286.93 |

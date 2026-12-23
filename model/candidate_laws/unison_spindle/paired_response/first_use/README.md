@@ -37,6 +37,8 @@ The opening difference supplies the draw. At any later odd meeting of that singl
 
 All eight level 1 and sixteen level 2 preparations per hand reached consent, in 4 to 26 and 12 to 303 passes respectively. The 5,451 first uses and 169 unused rights account for every final single. The joint scores were 478.63, 4,421.32 and 881.92, respectively.
 
+These scores describe the recorded run. Small differences in floating-point arithmetic can change the field readings over many passes. A replay on macOS reproduced the event counts for all 24 preparations and gave joint scores of 478.71, 4,431.56 and 881.98. All three comparisons still favoured the first-use rule.
+
 ### With both current readings hidden
 
 Use a separate panel of sixteen level 2 preparations with each hand. Keep the first 52 writes or through earlier consent. Before the first write predict zero incoming field. For later writes reconstruct the entering component $e$ from the first opening differences and the strictly preceding transfers with the calibrated link recurrence. At a contact use the two entering loads and their earlier local words. No current opening report enters the forecast. This is a reconstruction on delivery. The test does not establish that the receiver possessed all inputs before the event.
