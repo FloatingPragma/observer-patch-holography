@@ -12,6 +12,8 @@ The [ring test](../hinge_pairs/RINGS.md) transfers the recovered surface across 
 
 [Changing the routing](../hinge_pairs/TURN.md) keeps 50,400 raw sums identical. In [both actual releases per level](turn_routing.json) the measured differences distinguish how the slots are joined.
 
+On [two simultaneous switches](../hinge_pairs/SURVEY.md) every one of twenty receivers identifies both rings. The [control records](survey.json) meet the same finite survey test. This leaves physical depth open.
+
 ## 1 · What is changed?
 
 Keep the Hinge opening and the rooted tree of corner repairs. Start after settlement. At each of the three corners of a home count the writes to the two incident sides, including their opening signs. The home keeps three local counts even when other homes touch the same corners.
