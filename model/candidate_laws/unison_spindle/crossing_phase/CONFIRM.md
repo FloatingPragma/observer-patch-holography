@@ -1,0 +1,9 @@
+# Check the single-home tail calculation on fresh detector outcomes
+
+**2a · Observer measurements.** The original [one-home detector](SINGLE.md) missed its half-step threshold with the planned bound. A tighter [binomial comparison](TAIL.md) on the same 212 positives came close enough to justify a fixed replication.
+
+Take all 2,048 hand streams 5000 to 7047 on Spindle L2-40234002 with the switched detector, using home 29's sign at write 21 only. Repeat full settlement and independent packet replay. Keep the angles, slope 0.149 and numerical allowance 0.000000234. Never combine with either earlier series for this decision.
+
+Reject a mean low angle after the opening of at least π/12 if the upper binomial tail at probability 0.082954 is below 0.001 and the observed count is greater than its mean by more than two. For a confidence limit use the largest lower probability on a grid of width 0.00001 passing the same two tests. The tests are nested in the trial rate. On the same data check the ordinary opening itself. Use both tails with an error allowance of 0.0005 each, at the conservative rates 0.121959 and 0.121962 respectively. Report every comparison.
+
+**2b · Shared events.** Keep the preparation and report identity fixed across draws, checked against the original delivery to 0 and 319. Reject any unmatched record, altered ordinary setting or missing read. This repeats a preparation on a replica. It leaves independent duration, particle identity and the final law open.

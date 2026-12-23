@@ -1,0 +1,43 @@
+{
+  "manifest": "6ff6ebfb7963ce29b8fc4d34ddfa77bf7f3c31f004b9c362f62333369810fa64",
+  "bookings": 768,
+  "pairs": 2011,
+  "signs": 4022,
+  "plus": 1059,
+  "ordinary": 1094.169002250656,
+  "alternate": 1088.4955561610836,
+  "against_box": 9.819146273083255,
+  "against_opening": -10.198577851028716,
+  "minimum": {
+    "2/24": {
+      "informative": 131618,
+      "log_gain": 8.133423178617845,
+      "exceptions": 1449.75359361047,
+      "fraction": 0.0034067361295495764
+    },
+    "4/24": {
+      "informative": 162741,
+      "log_gain": 33.43370644276485,
+      "exceptions": 14898.578821889247,
+      "fraction": 0.03500976095190809
+    },
+    "6/24": {
+      "informative": 176728,
+      "log_gain": 75.06745771015511,
+      "exceptions": 17851.02945791539,
+      "fraction": 0.04194764356643768
+    },
+    "12/24": {
+      "informative": 198149,
+      "log_gain": 301.829400189765,
+      "exceptions": 18755.976994950815,
+      "fraction": 0.044074154915230264
+    },
+    "18/24": {
+      "informative": 212853,
+      "log_gain": 678.6257675947409,
+      "exceptions": 17606.482536447187,
+      "fraction": 0.041372989475971816
+    }
+  }
+}

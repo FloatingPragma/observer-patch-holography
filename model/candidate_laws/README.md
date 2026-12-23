@@ -18,6 +18,14 @@
 
 [Return Vote](return_vote/README.md) lets every home send a vote around its corner. A reversal or tie triggers a new attempt. The same two proposals choose the question and the comparison. This removes the marked opening and supplied questions of [Rays](../archived_laws/rays/README.md). Agreement and the entropy minimum have explicit finite hypotheses. The [quantum test](return_vote/QUANTUM.md) identifies a measurement still missing from the completed journal. [Standard scorecard](return_vote/SCORECARD.md) · [Lean proofs](return_vote/lean/README.md)
 
+### Memory experiment · Spindle Projection
+
+[Spindle Projection](spindle_projection/README.md) keeps the measured component of a travelling hand. Later signs distinguish it from a fixed replacement at each receiving address. The [wait test](spindle_projection/WAIT.md) separates turning between reads from turning only on a read, even with an unknown output at the first positive. The experiment supplies the sharp measurement and its update. The final law remains open. [Scorecard](spindle_projection/SCORECARD.md)
+
+### Memory experiment · Spindle Contest
+
+[Spindle Contest](spindle_contest/README.md) asks two proposals to compete in the span of a hand and its reflection. The [ideal comparison](spindle_contest/DERIVATION.md) gives both the sign probabilities and the surviving component. The executed detector still assumes a complex register and two settings. The final law remains open. [Scorecard](spindle_contest/SCORECARD.md)
+
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
 
 ## Criteria for one law

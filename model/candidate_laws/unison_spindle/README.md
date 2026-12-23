@@ -430,8 +430,15 @@ arrival order there would distinguish the two flight rules.
 
 On [1,455 single crossings by charges](SPLIT_CLOCK.md)
 the signs also challenge a clock that acquires its full
-turn in transit and at the final read. This leaves the
-in-flight contribution unresolved.
+turn in transit and at the final read. A [larger comparison](crossing_phase/README.md)
+uses 425,555 single crossings per law. It separates the
+opening from the link under a common timing distribution.
+On [one reciprocal exchange](crossing_phase/IDENTIFICATION.md)
+both original detectors allow half the turn on the link
+even at exact agreement. A second detector phase resolves
+the split at the level of probabilities when the total
+turn is calibrated and both directions share the timing.
+An independent duration of flight remains open.
 
 **Can a faster clock recover the same readings at long
 distances?** On [three proposed geometries](FREE_TURNS.md)
@@ -522,10 +529,17 @@ new proof of twelve resolved responses from these signs.
 
 ## 2a · Which clock predicts the measurements?
 
-**A moving hand remembers its origin.** In eight [paired clock tests](CLOCK_TRIAL.md)
+**The arrival sign depends on the route before the read.** In eight [paired clock tests](CLOCK_TRIAL.md)
 on Spindle and Loom, the receiving wait alone misses a difference in the
 signs on arriving charges. Both laws fail the direct conversion to a
 de Sitter clock under the measured electric bound and its optical assumptions.
+
+On [384 further pairs](relative_orientation/README.md), two loop meters
+give a dimensionless step from 0.3261 to 0.3532. Its midpoint predicts a
+weighted count from [58,775 opening signs](relative_orientation/TRANSFER.md)
+per law. This turn precedes the exchanges. After each reading Spindle
+prepares the hand afresh. A [separate memory experiment](../spindle_projection/README.md)
+tests whether the next sign can retain information about the journey.
 
 The table counts full settlements and the signs in the independent
 transport check through local write 52 or the earlier active stop.
