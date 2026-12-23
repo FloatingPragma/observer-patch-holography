@@ -60,6 +60,7 @@ def score(chart, records, predictions):
             if n >= 3:
                 counts["in_band"] += 1
                 counts["positions"] += int(found == (n, r, t))
+                counts["accepted"] += int(found is not None)
                 counts["shifted_accept"] += int(shifted is not None)
                 counts["shifted_match"] += int(shifted == (n, r, t))
             else:

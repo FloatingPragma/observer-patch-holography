@@ -38,7 +38,7 @@ def parse(u, v):
     return Reading(n, n * n - int(product), (u, v))
 
 
-def read(sums):
+def signature(sums):
     """One local sum per pair of deliveries. The parity of the subscription is supplied."""
     x = [int(v) for v in sums]
     y = [
@@ -48,7 +48,12 @@ def read(sums):
     i = next((k for k, t in enumerate(y) if t), None)
     if not i or i + 2 >= len(y):
         return None
-    return parse(Q(y[i + 1], y[i]), Q(y[i + 2], y[i]))
+    return Q(y[i + 1], y[i]), Q(y[i + 2], y[i])
+
+
+def read(sums):
+    pair = signature(sums)
+    return parse(*pair) if pair is not None else None
 
 
 def decode_square(squared):

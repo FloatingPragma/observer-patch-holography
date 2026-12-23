@@ -11,7 +11,7 @@ import numpy as np
 from ..screen import Screen
 from .field import unfold
 from .front import prepare
-from .ranging import read
+from .ranging import read, signature
 from .rings import SITES, HOMES, panel_matrix, geometry
 from .survey import SEED
 from .survey_panel import links, measured, samples
@@ -159,10 +159,8 @@ def collect():
         rows.append(np.stack([samples(book[:, j]) for j in HOMES]))
         row = []
         for j in SITES:
-            v = None if j == h else read(book[1::2, j].sum(axis=1))
-            row.append(
-                None if v is None else labels.setdefault(v.ratios, tags[len(labels)])
-            )
+            v = None if j == h else signature(book[1::2, j].sum(axis=1))
+            row.append(None if v is None else labels.setdefault(v, tags[len(labels)]))
         table.append(row)
     order = list(range(19))
     rng.shuffle(order)

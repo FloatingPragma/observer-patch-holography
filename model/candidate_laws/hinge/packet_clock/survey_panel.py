@@ -37,7 +37,7 @@ def samples(words):
     return x[4:] - 12 * x[3:-1] + 70 * x[2:-2] - 972 * x[1:-3] + 6561 * x[:-4]
 
 
-def measured(s, opening, selected, tree, digest):
+def measured(s, opening, selected, tree, digest, stop=STOP):
     op = opening
     ends = set()
     for i in selected:
@@ -46,7 +46,7 @@ def measured(s, opening, selected, tree, digest):
         op = toggle(s, op, i, int(k))
         ends.update((i, j))
     assert len(ends) == 2 * len(selected)
-    book = release(s, op, targets(s, "hinge"), False, STOP, digest)
+    book = release(s, op, targets(s, "hinge"), False, stop, digest)
     # Independent integer replay of every arrival, with no supplied counts.
     signs, _, counts = law.settle(s, op)
     x = law.start(s, counts.astype(object))
