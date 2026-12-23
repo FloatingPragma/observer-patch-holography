@@ -24,6 +24,10 @@ The [one-seam programme](play.py) handles a general finite list of direction and
 
 [Return Vote](../../archived_laws/return_vote/README.md) generates its own questions around a closed corner. Fold supplies prepared directions, a marked encounter and registered questions. It earns its place here because a retained preparation supports a new measurement. Autonomous preparation, selection of the memory rule, physical currents, fields, clocks and gravity remain research questions. No spacetime dimension is inferred from the number of detector axes.
 
+## What survives a comparison?
+
+The [memory test](timing/MEMORY.md) replaces the disturbance optimization with a list of certain product readings under local rank and consistency assumptions. [Two prepared registers](timing/README.md) distinguish zero through four advances in groups of releases with the same number of questions. A [second exposure](timing/PULSE.md) reproduces the original delivery bytes until a half-strength probe separates it. These tests establish a count of triggered advances. The time between deliveries and the final law remain open.
+
 ## Reproduce
 
 In the [model environment](../../README.md), run from the repository root with Python assertions enabled.
