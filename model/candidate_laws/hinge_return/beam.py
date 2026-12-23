@@ -1,7 +1,6 @@
 """Two probes of one prepared source, with one reference in the same release."""
 
 from fractions import Fraction as Q
-from hashlib import sha256
 from itertools import combinations, product
 import json
 from math import prod
@@ -17,6 +16,7 @@ from ..hinge.three_regions import rotation
 from .replay import digest, execute, independent, toggle
 
 PATH = (196, 240, 243, 241, 252, 246, 247, 244, 232, 644, 647, 645, 653, 650)
+OTHER = (713, 406, 407, 405, 438, 444, 447, 446, 441, 394, 395, 393, 454, 460)
 D = 13
 STOP = 18
 SEED = 14130200
@@ -46,19 +46,20 @@ def lane(s, a, b):
 
 
 class Bench:
-    def __init__(self):
+    def __init__(self, path=PATH):
+        self.path = path
         s = self.s = Screen(3)
         home, perm = rotation(s)
-        self.rays = [np.array(PATH), home[list(PATH)], home[home[list(PATH)]]]
+        self.rays = [np.array(path), home[list(path)], home[home[list(path)]]]
         self.slots = np.array(
             [np.arange(3 * s.n_homes).reshape(-1, 3), perm, perm.ravel()[perm]]
         )
-        assert np.unique(self.rays).size == 3 * len(PATH)
-        a, b = PATH[0], PATH[-1]
+        assert np.unique(self.rays).size == 3 * len(path)
+        a, b = path[0], path[-1]
         da, db = distance(s, a), distance(s, b)
-        assert set(np.flatnonzero(da + db == D)) == set(PATH) and da[b] == D
+        assert set(np.flatnonzero(da + db == D)) == set(path) and da[b] == D
         self.region = set(np.flatnonzero(da + db <= STOP))
-        assert self.region.issubset(unfold(s, PATH[6], 9))
+        assert self.region.issubset(unfold(s, path[6], 9))
         # Neither the opposite emitter nor either contrast can reach a wrong
         # receiver before the end of the reading.
         assert (
@@ -115,7 +116,8 @@ class Bench:
         q = np.full_like(counts, 3) if control else counts
         flat = book.reshape(len(book), -1)
         data = []
-        for arm, route in enumerate((PATH, PATH[::-1])):
+        sample = []
+        for arm, route in enumerate((self.path, self.path[::-1])):
             h = route[-1]
             # Withhold the later books when predicting all three signed lanes.
             predicted = forecast(self.s, self.region, route, signs, q)
@@ -135,12 +137,13 @@ class Bench:
             assert prompt == phase * Q(2, 3) ** (D - 1) * (
                 1 if control else Q(3, 4) ** 6
             )
+            sample.append((observed[D - 1, direct], observed[D + 3, direct]))
             data.append(
                 observed[D - 1 :, [direct, (direct + 1) % 3, (direct + 2) % 3]] / prompt
             )
         if emit:
             assert np.array_equal(data[0].sum(axis=1), data[1].sum(axis=1))
-        return mask, np.array(data, dtype=object)
+        return mask, np.array(data, dtype=object), sample
 
 
 def forecast(s, region, route, signs, q):
@@ -187,11 +190,11 @@ def compare(records, pairs):
     return [str(total[2]), *map(str, sides), *map(str, total[3:])]
 
 
-def survey(bench, control, seed):
+def survey(bench, control, seed, trial=None):
     s = bench.s
 
     def run(op, index, length):
-        shuffle = None if seed == SEED else seed + index
+        shuffle = seed + index if seed == SEED + 1 else None
         book = execute(s, op, control=control, shuffle=shuffle, length=length)
         if control:
             signs, _, counts = law.settle(s, op)
@@ -207,10 +210,14 @@ def survey(bench, control, seed):
     base = bench.prepare(pilot[0])
     records = {}
     hashes = {}
-    choices = list(combinations(range(6), 3)) if seed == SEED else list(panel(MIRROR))
+    choices = (
+        list(combinations(range(6), 3)) if seed != SEED + 1 else list(panel(MIRROR))
+    )
     for i, mask in enumerate(choices, 1):
         book = run(bench.opening(base, mask, True), i, STOP)
-        got, response = bench.read(book, control, True)
+        got, response, samples = bench.read(book, control, True)
+        if trial is not None:
+            trial.append((samples, response, got))
         assert got == mask
         records[got] = response
         hashes["".join(map(str, mask))] = digest(book)
@@ -230,7 +237,14 @@ def collect(control=False):
     assert all(x[0, 1].sum() == (0 if control else 3) for x in records.values())
     if control:
         assert all(np.array_equal(x, records[(0, 1, 2)]) for x in records.values())
+    from .beam_reader import tomography, validate
+
+    trial = []
+    _, second = survey(Bench(OTHER), control, SEED + 2, trial)
     return dict(
+        transfer=second,
+        blind=validate(records, trial),
+        information=tomography(records),
         law="hinge" if control else "hinge_return",
         primary=primary,
         confirm=confirm,

@@ -1,4 +1,80 @@
 {
+  "transfer": {
+    "pilot": "2f9216556ee1cefa25ef896e2a2cbe40bc4b8711d6cf926502be16c1a2a91de1",
+    "blank": "f089a383eabbd2851e9c79ace03a6e9353006c7e2cd814d465a569355f07e400",
+    "releases": {
+      "012": "26f750bbf4954b02e17990f6c95fafb533c12ad06ab8a31b91bf8734472742da",
+      "013": "e83446dd96651361a24cbbe349d46f8297d7aa205a62027ccea1b3b1855f14cf",
+      "014": "b2a4d6dc9510787e9807692bc34e0f36d748aae74b4aa1322b9df2d2578d1ca9",
+      "015": "ad528aaba262a63390e288ca49625ad123d083ffd8d7be7868af04b1daf088fd",
+      "023": "5dc5f416bcf8f96e61dbeafc1fe50cd9786a060db4e111ce201ee2d82bbaf064",
+      "024": "70d80ef2d8026765265f69ce59247f7427838c220facde7f549a53483176d8cb",
+      "025": "023a6fd78ba242effe94a3fcc611ba37d6cb19cef32fe651b9827149ad043e69",
+      "034": "4d5fc0f8ebd3dfb8bab7e78f6ff1721e9f675f546236ffaa64f87ba2203b7b00",
+      "035": "71b85d9ee7f7f9135b0969fd49dddc819c9ee4b8778aa7509e460f790fdeec96",
+      "045": "77ff62860cabc7f82a3cae4fbb185dce6af92b13105ebab2773f6fc29e8909aa",
+      "123": "8d4c94fd03a1e4e2eb0b8bb8482b294cf7c73e14c8be47c3bb6340ea8b1b1def",
+      "124": "170f350215b77a6b2e08dcfa5c009349548e3f854a7e83d97f8f8e8bbb67caed",
+      "125": "5af5e5a92d10cc1f15949b7dfaa7fd327c517ac54eb036db30b07e40dbc30928",
+      "134": "11477ee9c4296e266724aa8d799dfc989c2bfd0a87e4b1684270cbe84c88b765",
+      "135": "401128800b14afe1b1bb4cad848e4b78adb5a92c72be15b107c078b26c1f9310",
+      "145": "18bca59a0130d6a8d6a506cb3b68b32992696c1bdf7db574d638641c46c494ff",
+      "234": "dd958f80fdc82010433d958021e778f28c21df858aefbf147bcd9500d447ab8e",
+      "235": "27c8352936b8d822d0dc40978565e7d56050917984b94c2b48a1caddf96827ad",
+      "245": "9f814b0efcd04f7ac4c4d35bbb2b52d607674ad3f2632cdae665c2e3db497754",
+      "345": "6f5a9e725cc05bf01984a36f65d8bdc53947a3bca1bad42c0dda0e6c16ff2ccf"
+    }
+  },
+  "blind": [
+    {
+      "ties": 20,
+      "correct": 0,
+      "predictions": 0
+    },
+    {
+      "ties": 20,
+      "correct": 0,
+      "predictions": 0
+    }
+  ],
+  "information": {
+    "ranks": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "individual": [
+      1,
+      1,
+      1
+    ],
+    "gap": "0",
+    "power_centre": [
+      "123206/38411",
+      "123206/38411"
+    ]
+  },
   "law": "hinge",
   "primary": {
     "pilot": "5cd767ad9243a701a949975602a6abc5af291fee344b9e7c63c930959fe5d420",

@@ -1,4 +1,80 @@
 {
+  "transfer": {
+    "pilot": "95bd483da237c2537107ca92eefdb732aeb1d51e6612af1ce6af333103b3d50d",
+    "blank": "97d2eb45fd09e5543646809c0fc37dd392b1725756c516356bc243264680c620",
+    "releases": {
+      "012": "4f359c1cb6060c6ddf944caf27adc90ecba1f38b91de8e7da8cff64ec87addd4",
+      "013": "188cd7e942ac2c77e181fda2c5360b1cfc2b1a66099308cb33ac2363c7477d98",
+      "014": "9c31cf6d7e4fc587bb1270d0b00d0a5cf5fc51c1f5ffd5ee540ba67e6025f105",
+      "015": "e2211e373983b2d78f22521247ab06e9ac153ae9a971b05c6256479a99083be4",
+      "023": "e76fac372e6ad11c0d2d1f17f2f6df5276fa0ff25500b853c5f0e4548eda9f20",
+      "024": "3d5f20ce7ab59f032a1dc7c7152331f1ab5123eddcebe82269b9b524233241c9",
+      "025": "693d5e2919c137e04738f20d92c3ddf8a428cba84ddc1cb8864a75027ec0582c",
+      "034": "a2794548248afdc9f3a808f4f831803bafa520c540a63bbfc9156b0f551775e4",
+      "035": "4d418893d6c72fc5eef235fe67f6802cb6bb4d58b990ef1e1d0e60425f0ff56f",
+      "045": "1dc4b846646139a5bcc9e6d7ce85681e407c8b2bae6aadc95b05c5e3e20d1db5",
+      "123": "0c085920439b5f2baef98de6739680d4ffe943c804716e32a220f6bc5cbc3959",
+      "124": "e5def01c95580386905f2e6e16118f77cd14fdb8fea24b657ee2ec4c7043f250",
+      "125": "33ec8809686af8bc01fe1dc45c446674ea05aa7db0487117204715037fcc2cc0",
+      "134": "28c3d4e87b96b7d58dd51355e5de3a83e036cf5ed854db30dc47adc8e078bd7d",
+      "135": "3f73709aab5d0cd8f36c601c7f1ff5d0d46db8a4acc6ce67e0997d91058d2378",
+      "145": "ea161427c40493854bf5160e267817a7b4b6ad65b074c225ab9ebd4e121fdaa4",
+      "234": "0dc6b4574462cbf8a8654349bdc60b558f356ced5d94f7a091357d72570030ef",
+      "235": "99f16355c6827f491cd118c66f9adfa1731418315bbb6bd5dcc7bf756c0cbaa0",
+      "245": "59579a9b01582cf72924c593267412fcebf52dd8029daf84732cc4e48684de13",
+      "345": "2d903e4cc6c47fc0c55f126e84bc9d77b2dc4e76c3313b06b733ddb7eb01fbb5"
+    }
+  },
+  "blind": [
+    {
+      "ties": 0,
+      "correct": 20,
+      "predictions": 20
+    },
+    {
+      "ties": 0,
+      "correct": 20,
+      "predictions": 20
+    }
+  ],
+  "information": {
+    "ranks": [
+      [
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        4,
+        5
+      ]
+    ],
+    "individual": [
+      20,
+      10,
+      20
+    ],
+    "gap": "5941/944784",
+    "power_centre": [
+      "332202053408785/90211482722038",
+      "451851859191185/111002463951302"
+    ]
+  },
   "law": "hinge_return",
   "primary": {
     "pilot": "421828494670fd300996253226899ea38071b43d2453f56d705d4a3b6ed4da9c",
