@@ -1,0 +1,69 @@
+{
+  "unison_spindle": {
+    "manifest": "ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767",
+    "records": {
+      "L2-6093": {
+        "writes": 165,
+        "active": "a6f01ae70dcf27636a679643c449cbb0d2ef2f2e280984c127487252b535d545"
+      },
+      "L2-7093": {
+        "writes": 87,
+        "active": "db04b921e988698ec96cfad7c9aa297b3043f559412ea35c4b9724b986f2430a"
+      },
+      "L2-8093": {
+        "writes": 66,
+        "active": "a43c73cc6eaf30407429bd0c69c4619ab3403358c655003b618e1dae43576865"
+      },
+      "L2-9093": {
+        "writes": 44,
+        "active": "61ca7d44ead5a953058fc5d974ab61f13c191399f3a2c9b8833e8b003bf5c155"
+      }
+    }
+  },
+  "unison_loom": {
+    "manifest": "e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902",
+    "records": {
+      "L2-6093": {
+        "writes": 165,
+        "active": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab"
+      },
+      "L2-7093": {
+        "writes": 87,
+        "active": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d"
+      },
+      "L2-8093": {
+        "writes": 66,
+        "active": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c"
+      },
+      "L2-9093": {
+        "writes": 44,
+        "active": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695"
+      }
+    }
+  },
+  "certificate": {
+    "centres": 320,
+    "starts": 25,
+    "covered": 12480,
+    "maximum": "132891/39079",
+    "margin": 12966,
+    "relative_error_at_least": "151042/904091",
+    "equal_halves_at_least": "179741/445523",
+    "outside_parent_at_least": {
+      "equal_exact": "179741/312632",
+      "equal_one_sixth": "632923/1563160",
+      "variable_exact": "302084/1055133",
+      "variable_one_sixth": "4322/5275665"
+    },
+    "counts": {
+      "8": [
+        93,
+        97
+      ],
+      "16": [
+        571,
+        615
+      ]
+    }
+  }
+}

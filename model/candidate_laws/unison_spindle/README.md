@@ -295,6 +295,14 @@ rate to vary. The analogue meters respond earlier. A shared
 corner limits the inference about propagation. The measurements
 leave the conversion to proper time open.
 
+**Can the journal count four-volume?** On four settled Level 2
+spheres [every nonnegative assignment of volume to the
+commitments](counted_time/README.md) fails a two-scale test.
+At least one interval misses the flat four-dimensional prediction
+by more than one sixth if adjacent clock intervals of eight
+gaps differ by at most a factor of two. A cubic comparison passes
+at that tolerance. The result concerns the parent order alone.
+
 **Which readings admit a 2+1D continuum description?** A driven
 Klein–Gordon field predicts 24,888 projected electric and loop
 readings through settlement on sixteen spheres. It uses two angular
