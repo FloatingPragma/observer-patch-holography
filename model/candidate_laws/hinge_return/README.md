@@ -4,7 +4,7 @@
 
 **Yes, but the measured delay depends on the signal.** At home 0 on the 20-home screen, one reversal produces a late response of $1/4$ in each direction per unit incident change. A second reversal raises it to $8/25$. Differences between lanes still return immediately. The same records that establish local memory rule out reading this response as one common delay.
 
-Hinge Return is an experimental change to [Hinge](../hinge/README.md). Hinge remains the leading candidate. Unison Spindle and Loom remain the reference and control. The final law is open. This test covers settlement and free packets. It makes no claim about issued questions, particles or gravity.
+Hinge Return is an experimental change to [Hinge](../hinge/README.md). Hinge remains a leading candidate. Unison Spindle and Loom remain the reference and control. The final law is open. This test covers settlement and free packets. It makes no claim about issued questions, particles or gravity.
 
 ## 1 · What changes at the home?
 
@@ -63,6 +63,16 @@ In the [six runs](align.json) with seeds 14130156 and 14130157, root 0 and ordin
 
 Read a result when exactly one pair of count and sequence occurs in at least two books. Each intact book contains the correct result. If each on its own rules out every other result, the three books carry a repetition code on this reading. After any one replacement, an alternative needs support from at least one of the intact books. That is impossible. The premise was checked separately on **all 840 home records**. The scorer uses triples two through five, replies three through six and the actual launch magnitude to check the answer. Given triples six and seven, all 5,040 oriented replies match. One synthetic book using another coefficient fails to change any answer in 2,520 trials. Two colluding books force a unique wrong answer at every home. The synthetic books test the reader locally. They need not occur in a full run. There is no guarantee for a faulty home, and no quantum error correction is inferred.
 
+**How precise must the words be?** Bound the absolute error of each local word and each intact report by $\epsilon$. For every count, sign and placement, take the largest of the three adjacent residuals in absolute value, divided by the sum of absolute coefficients of one residual.
+
+$
+F=(6-q)u_t+qu_{t+1}-2(S_t+S_{t+1}),\qquad L=12+q+|4-q|.
+$
+
+In $F$ the two selected home words have coefficients $4-q$ and $q-2$. Four other home words each carry $-2$, and the two reported words carry signed coefficients of magnitude $6-q$ and $q$. Hence each score changes by at most $\epsilon$, even with correlated errors. Keep scores at most $\epsilon$. An exact zero always survives. A positive score greater than $2\epsilon$ cannot survive.
+
+The [integer check](resolution.py) tries all 90 options per report. The smallest positive score across the six bookings is $2/675$. Thus for $\epsilon<1/675$ the surviving options in each intact book still imply exactly one count. Take the count supported by two books. Even with one entire report arbitrary this gives the original count. For the common reply, use the median of the three estimates per position, choosing any surviving option at that count in each book and an arbitrary placeholder for an empty book. Each intact estimate is within $2\epsilon$ of the original, so the median is too. This bound leaves placement ties intact. It concerns these releases and this reader. The [rounded comparison](resolution.json) keeps nine fractional bits, with error at most $1/1024$. All 2,520 intact reports still give the right count. This is a sufficient precision, with no claim of optimality or calibration of a physical detector.
+
 **The reading and the event match are different questions.** On the original books, 55 of 2,520 reports allow more than one placement of that very same answer. The receipt lists these as home.lane. Asking for the preceding local triple gives $u_{t-1}=(qu_t-2(S_t+S_{t-1}))/(q-6)$. Require a matching earlier reply in the book. This additional check after seeing the ties resolves 54. On Level 2 at seed 14130156, home 257 received $-2$ three times in a row from 259. Two placements still survive.
 
 **A check via two other neighbours.** Ask 257 for the six corresponding incoming triples. Its two other neighbours each show seven receipts. Use only those two books to infer 257's common replies, again allowing every sign and increasing match. The link reverses sign in the other direction. Each placement now predicts the value which 259 receives in return. Its alternatives for the first comparison are $-10/3$, $-2/3$ and $-58/27$. Only the last agrees. This additional test assumes intact cooperating records.
@@ -73,7 +83,7 @@ On fresh seed 14130158, root 7 and reversed priority, vary the start of the list
 
 ## Reproduce
 
-Run from the repository root with assertions enabled. [Tests](test_return.py) compare all five receipts with fresh releases and exercise wrong orientation, swapped and missing appointments, a tied reader and conservation failures.
+Run from the repository root with assertions enabled. [Tests](test_return.py) compare all six receipts with fresh releases and exercise wrong orientation, swapped and missing appointments, a tied reader and conservation failures.
 
 ~~~sh
 python -B -m model.candidate_laws.hinge_return.replay
@@ -81,6 +91,7 @@ python -B -m model.candidate_laws.hinge_return.forecast
 python -B -m model.candidate_laws.hinge_return.response
 python -B -m model.candidate_laws.hinge_return.align
 python -B -m model.candidate_laws.hinge_return.witness
+python -B -m model.candidate_laws.hinge_return.resolution
 python -B -m pytest -q model/candidate_laws/hinge_return
 ~~~
 

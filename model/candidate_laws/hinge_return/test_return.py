@@ -10,7 +10,7 @@ import pytest
 
 from ..hinge import law
 from ..hinge.screen import Screen
-from . import align, forecast, replay, response, witness
+from . import align, forecast, replay, resolution, response, witness
 from .kernel import reflect
 from .read import audit, back, echoes, first
 
@@ -23,6 +23,7 @@ from .read import audit, back, echoes, first
         (response, "response.json"),
         (align, "align.json"),
         (witness, "witness.json"),
+        (resolution, "resolution.json"),
     ],
 )
 def test_reproduction(module, receipt):
@@ -169,3 +170,27 @@ def test_independent_return_at_repeated_receipt():
         2: {Q(-58, 27)},
     }
     assert x[3, 259, 0] == Q(-58, 27)
+
+
+@pytest.mark.parametrize("q", (3, 4, 5))
+def test_residual_sensitivity(q):
+    for lane in range(3):
+        coefficients = []
+        for i in range(8):
+            v = [0] * 8
+            v[i] = 1
+            coefficients.append(resolution.residual(q, v[:3], v[3], v[4:7], v[7], lane))
+        assert sum(map(abs, coefficients)) == resolution.weight(q)
+
+
+def test_precision_receipts_use_the_same_deliveries():
+    def saved(name):
+        return json.loads(Path(__file__).with_name(name).read_text(encoding="utf-8"))
+
+    limits = saved("resolution.json")
+    windows = saved("align.json")
+    assert set(limits) == set(windows)
+    assert min(Q(v["strict_error_limit"]) for v in limits.values()) == Q(1, 675)
+    assert sum(v["rounded_books"] for v in limits.values()) == 2520
+    for run, v in limits.items():
+        assert v["sha256"] == windows[run]["sha256"]
