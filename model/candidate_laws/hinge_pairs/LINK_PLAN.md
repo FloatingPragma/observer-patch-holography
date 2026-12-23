@@ -13,3 +13,9 @@ The controller changes opening signs by a sign per home, multiplying each side b
 * On another opening with the same repairs and a new sign per home from the low bit of the law's generator at seed plus 1000, give the collective predictor only the fitted rates and the new first reports. Require exact agreement on all external sums at arrivals 2 through 10. Compare the constant response predicted by the control and reject that explanation wherever a measured reversal should change it. Withhold the actual relation to the launch counts until scoring.
 
 This measures a dimensionless transfer rate per complete arrival. Agreement among these rates alone cannot identify proper time, a gravitational source, a particle or the scale of a measured frequency.
+
+## Initial failure and a fresh check
+
+The first continuation stopped at Level 0 for both laws. The predictor formed a launch sum by taking corner zero on each of three neighbours. The receiving slot depends on the shared side. On Hinge Pairs, pilot 14130266 at home 0, this gave 9 against 8 from the three consistently transported slots. Keep this failure. Instead sum over all three slots at **one** receiver and check that all three receivers give identical totals. The separate link estimates already used all three slots at one endpoint.
+
+Keep the same equations. Add a fresh Level 3 opening, root 5 and seed 14130269, on both laws. Score the same nine continuations. Test the old sum as a control.
