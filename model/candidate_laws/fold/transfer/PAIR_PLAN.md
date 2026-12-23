@@ -1,0 +1,9 @@
+# Can a joint detector read the quadratic form directly?
+
+**2a · Observer measurements.** Use only the marked (6,0) service and the actual sign contest on Fold. The joint event is a negative XX parity followed by a negative ZZ parity on the same pair. It predicts one quarter of the scalar product with one positive and three negative terms. No cone coordinates enter the event rule.
+
+First reconstruct a four by four table. For each of the nine ordered settings i,j in X,Y,Z order, prepare two independent signs by asking i and j on perpendicular input poles. Use Y for an X question and X for Y and Z. Write the two signs a and b. Ask for the joint event. Use four times its indicator. The XX preparation supplies the scalar entry. The three X,j preparations supply row zero by weighting with b and the three i,X preparations give column zero by weighting with a. Weight all nine settings with ab for the remaining entries. The predicted table has diagonal 1,−1,−1,−1 and all other entries zero.
+
+Use 8,192 trials in each ordered setting at 20 and 80 homes starting at seeds 490000000 and 500000000, in consecutive blocks. Retain all sixteen sign patterns. Compare the first release of each batch in both service orders. Give each entry a simultaneous Hoeffding radius sqrt(32 log(6400)/8192), bounding the errors of all 32 means together by 0.01 under fresh ideal proposals. Require every predicted entry inside its interval and strict sign-correct diagonal dominance for every matrix in the intervals. Test rank before symmetrizing and inertia on the symmetric part.
+
+**2b · Shared events.** Require identical words at every receiver. This is a lower bound for a bilinear description of the comparisons, with no inference about the dimension of event displacements. The phase experiment and this detector have different observations and samples.
