@@ -14,6 +14,10 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
+### Leading research candidate · Hinge
+
+[Hinge](hinge/README.md) keeps one sign on every link between neighbouring cells. Local repair settles the vote of every corner, each repair leaves a count, and the counts start a reversible wave. A signed check between two cells gives the probabilities of quantum measurement on the tested questions; that check is a rule of the law and has not been derived from the repair. The settlement and the wave run on screens up to millions of cells. The vote of a six-cell corner is undecided and changes the wave. A particle that moves after release, calibrated time and a source of gravity are open. [Scorecard](hinge/SCORECARD.md) · [Larger screens](hinge/SPHERES.md)
+
 ### Leading research candidate · Fold
 
 [Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)

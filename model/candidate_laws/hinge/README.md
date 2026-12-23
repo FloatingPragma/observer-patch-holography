@@ -1,0 +1,52 @@
+# Hinge
+
+[Scorecard](SCORECARD.md) · [Larger screens](SPHERES.md) · [Settlement and wave](law.py) · [Signed check](memory.py) · [Screen](screen.py) · [Tests](test_hinge.py)
+
+**Neighbouring cells of the holographic screen keep one sign on the link between them. Local repair makes the signs around every corner agree, every repair leaves a count, the counts start a reversible wave, and a new question between neighbours is answered by a signed check that keeps or weakens earlier predictions.** Hinge is the leading research candidate for the repair law. It is a candidate. The final law has not been found.
+
+## Status
+
+**Established on a screen of 20 cells.** Local repair settles every corner from any starting signs. Both cells of a link hold the same record of every sign. The wave is reversible and its readings identify which links were repaired. The signed check gives the probabilities of quantum measurement for the tested questions, including the 9 in 10 agreement of two cells after one weak check. The order of all recorded events fits a chart with three space dimensions and one time dimension.
+
+**Postulated, so it counts as an input.** The signed check is one of the law's four rules, and it is the update rule of a quantum measurement. The quantum probabilities above therefore follow by construction. They confirm the rule and are no evidence that quantum behaviour comes out of repair. In the 20-cell run the check also works on a memory of its own and never touches the signs and packets of the screen. The result OPH needs is the same numbers from two cells that use only their own signs and packets.
+
+**Provided by the experiment.** The questions, the private randomness, the joint memory of the checked cells and the order in which corners are repaired (a tree chosen in advance) belong to the test and are no part of the law. The gauge algebra is established for the actuator that delivers the signs, taken from the earlier candidate Fold.
+
+**Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
+
+**New on larger screens.** The 20-cell rule does not say what a corner with six cells should do, and the answer changes the physics. Read literally ("every corner vote is +1") the settled screen holds a wave in place beside each of its twelve five-cell corners and nowhere else. With the opposite vote at six-cell corners nothing stays. [Results for screens up to 5,242,880 cells](SPHERES.md).
+
+## The rule
+
+A cell is a triangle of the screen. A link joins two cells. Five or six cells meet at a corner. The code calls them homes, sides and corners.
+
+**1 · Signs and corner votes.** Every link carries one sign. Its two cells read it with opposite sign, like the two ends of an arrow. A corner vote is the product of the signs met on one walk around the corner. The opening gives every link a random sign.
+
+**2 · Repair.** Corners are visited along a tree, from the leaves to the root. A corner whose vote is −1 reverses the sign on the link toward its parent. That repairs the corner and passes any remaining disagreement to the parent. Every corner ends at +1. Each time a sign is written, both cells of the link add one to a count.
+
+**3 · Wave.** The counts start a wave of integers. In every round a cell receives one integer from each neighbour and answers each neighbour with twice the sum of the three minus three times what that neighbour sent, multiplied by the link's sign. The step is reversible, so no information is lost. A cell's reading in a round is the mean of the three integers it received.
+
+**4 · Signed check.** A check asks one question of a cell, or the product of two questions across a link. The memory holds a signed count for every comparison that could be asked later. A reported sign w changes all counts at once: a comparison compatible with the check becomes (k²+1) times itself plus 2kw times its product with the check, and a conflicting one is multiplied by k²−1, where k is 1 or 2 cells. A sharp question (k = 1) repeats with certainty and erases conflicting predictions. A weak check across a link (k = 2) repeats 41 times in 50 and leaves three fifths of a conflicting prediction.
+
+## What the observers record
+
+| Reading | Result on 20 cells |
+|---|---|
+| Corner votes after repair | all +1, from every one of the 2,048 possible vote patterns, in at most 11 reversals |
+| A cell's own count | 3 plus the number of repaired links it touches |
+| Wave readings | two frequencies only; four readings of one cell tell whether it touched an odd number of repairs |
+| Two cells after one weak check | their answers agree 9 times in 10 (measured 90.03 ± 0.62 %) |
+| Second weak check of the same link | opposite report 9 times in 50 |
+| Order of all recorded events | fits a 3+1 dimensional chart; dropping one space axis creates false causal links |
+
+The settlement and the wave of this folder reproduce the 20-cell reference run word for word ([record](records/reference_20.json), [test](test_hinge.py)).
+
+## Run it
+
+```
+python -m pytest model/candidate_laws/hinge -q
+python -m model.candidate_laws.hinge.run 5 --rule hinge --out runs      # settle Level 5 and run the wave
+python -m model.candidate_laws.hinge.spectrum 4 --rule hinge --out runs # frequencies of the settled screen
+```
+
+Level L has 20·4^L cells. `--rule hinge` asks every corner vote to be +1. `--rule flat` asks −1 at six-cell corners and is the labelled control.
