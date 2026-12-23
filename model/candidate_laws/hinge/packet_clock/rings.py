@@ -65,7 +65,7 @@ def geometry(table):
     # Positive distances assumed for reported off-diagonal classes.
     # In the bisector frame scale coordinates by two. First coordinate in
     # sqrt(3) units, second in unit lengths. The minus root for p is impossible.
-    roots = [1 - 2, 1 + 2]
+    roots = (-1, 3)  # (q - 1)**2 = 4 for the doubled coordinate.
 
     def rotate(x, y):
         assert (x - y) % 2 == 0
@@ -87,7 +87,7 @@ def geometry(table):
                     d, rem = divmod(3 * (x - u) ** 2 + (y - v) ** 2, 4)
                     if rem or not d or classes.setdefault(label, d) != d:
                         raise ValueError("Inconsistent distances")
-        return classes
+        return classes, coords
     raise ValueError("No compatible distances")
 
 
@@ -168,7 +168,7 @@ def collect():
             if obs is not None:
                 values[obs.ratios] = obs.squared
         table.append(row)
-    solved = geometry(table)
+    solved, _ = geometry(table)
     assert solved == values
     d = np.stack(records, axis=1)
     stats, chosen = panels(d)
