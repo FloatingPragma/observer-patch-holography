@@ -14,15 +14,15 @@ def alignment(source, target):
     return min(g for g in turns if g[source] == target)
 
 
-class Chamber(Binary):
-    def __init__(self, desk, seed):
-        super().__init__(desk, seed)
+class Chamber:
+    def __init__(self, detector):
+        self.detector = detector
         self.pending = {}
 
     def release(self, corner, forward, questions, signs):
-        target = self.target(corner)
+        target = self.detector.target(corner)
         if corner not in self.pending:
-            super().release(corner, forward, questions, signs)
+            self.detector.release(corner, forward, questions, signs)
             self.pending[corner] = (questions[target], signs[target])
             return False
         axis, polarity = self.pending.pop(corner)

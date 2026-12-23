@@ -24,10 +24,14 @@ def settled(mesh, desk, seed, arm, *, alternative=Biased):
         sensor = None
     elif arm in release.ARMS:
         sensor = (
-            release.Chamber(desk, seed)
+            release.Chamber(release.Binary(desk, seed))
             if arm == "public"
             else release.Binary(desk, seed)
         )
+    elif arm in memory.FOLLOW:
+        sensor = memory.Memory(desk, seed, arm)
+        if arm.startswith("book"):
+            sensor = release.Chamber(sensor)
     elif arm in memory.ARMS:
         sensor = memory.Memory(desk, seed, arm)
     elif arm in TRANSVERSE:
@@ -78,12 +82,16 @@ def pack(job):
     return seed, panel
 
 
-def settle(root, workers=4, biased=False, *, sequential=False, public=False):
+def settle(
+    root, workers=4, biased=False, *, sequential=False, public=False, follow=False
+):
     arms, seeds = (TRANSVERSE, NEXT) if biased else (ARMS, SEEDS)
     if sequential:
         arms, seeds = memory.ARMS, memory.SEEDS
     if public:
         arms, seeds = release.ARMS, release.SEEDS
+    if follow:
+        arms, seeds = memory.FOLLOW, memory.FRESH
     if not __debug__:
         raise RuntimeError("Enable assertions for settlement")
     for arm in arms:
@@ -105,7 +113,13 @@ if __name__ == "__main__":
     mode.add_argument("--biased", action="store_true")
     mode.add_argument("--memory", action="store_true")
     mode.add_argument("--public", action="store_true")
+    mode.add_argument("--follow", action="store_true")
     args = cli.parse_args()
     settle(
-        args.root, args.workers, args.biased, sequential=args.memory, public=args.public
+        args.root,
+        args.workers,
+        args.biased,
+        sequential=args.memory,
+        public=args.public,
+        follow=args.follow,
     )

@@ -51,6 +51,16 @@ The [release variant](release.py) writes a complete fresh vote aligned to the an
 
 Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --public` and `python -B -m model.candidate_laws.return_probe.publication "$RUN"` in a fresh directory. The receiver can test the first prediction with the public arm alone. The comparison with a one-vote replica checks the implementation.
 
+### When is the memory fixed by the data?
+
+The [finite selection theorem](SELECTION.md) starts with 144 ordered input pairs. If a positive follow-up with the measured branch weight respects equal input mixtures and leaves all twelve certain pairs alone, its output on this branch is fixed. The proof does not assume a completely positive extension. It also identifies a repair cost in the twelve direction frequencies and explains the weight five on the even part of their difference.
+
+The [complete direction trial](selection.json) uses 512 fresh bookings from 23129001 through 23129512 with manifest SHA-256 `b254e0afdbfc0705d5078b8eb5e2a73330908753d0c929e456b6eeef33d4e909`. All 6,144 target answers in each public arm matched their corresponding one-vote witnesses. All 144 pairs occurred, with 15 to 77 examples. The log ratio for balancing against reset was 228.00 over the whole panel and 22.32 on the 394 certain inputs. Twelve responses from the reset arm were impossible under balancing. All twelve fell in that subset. Without them the log ratio for reset in the subset would be negative (−14.48). A detector noise floor could therefore matter to that comparison.
+
+The [independent calculation](selection.py) also constructs two mixtures with matching premeasurement probabilities but a difference above 0.073 in one joint probability under a deliberately inconsistent update. This control passes the certain-input check. The analytic implication and the calculations on ideal tables are separate from what any one finite sample measures. The likelihood tests use the matched input witnesses. A single public recipient cannot read the private preparation.
+
+Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --follow` and `python -B -m model.candidate_laws.return_probe.selection "$RUN"` in a fresh directory.
+
 ## Replay
 
 ~~~sh

@@ -52,6 +52,10 @@ def repair(left, right, parallel):
     return equalize(vector(left), vector(right))
 
 
+FOLLOW = ("sample", "sample_reset", "book", "book_reset")
+FRESH = range(23129001, 23129513)
+
+
 class Memory(Probe):
     def __init__(self, desk, seed, arm):
         super().__init__(desk, seed)
@@ -76,6 +80,12 @@ class Memory(Probe):
             return bit
 
         second = Random(f"later/{self.seed}/{corner}")
+        if self.arm in FOLLOW:
+            while True:
+                q = second.randrange(12)
+                probe = port((q, 1))
+                if compare(second, probe, use(a)) and compare(second, probe, use(b)):
+                    return q, outcome
         repeat = self.arm.startswith("repeat")
         result = interrogate(second, use(a), use(b), int(repeat))
         return {1: 0, -1: 1, 0: 2}[result], outcome
