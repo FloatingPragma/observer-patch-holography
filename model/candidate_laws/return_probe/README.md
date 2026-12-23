@@ -28,6 +28,21 @@ The [intermediate bias test](biased.py) uses 512 fresh bookings from 23126001 th
 
 The [binary version](SIGNS.md) accesses each prepared port through signs only. It steers probes to bracket each decision. Rerunning the last two settings in both orders gave the same complete deliveries on all 1,024 settlements. Compare the two detectors with `python -B -m model.candidate_laws.return_probe.binary "$RUN"` after generating the intermediate-bias panel. This removes the analogue output requirement while retaining the extra control of probe directions.
 
+### What the handover between two questions preserves
+
+The [memory test](MEMORY.md) sends the sign of a first, coarse answer and the port of a second, finer one in a single agreed word. The first detector joins two alternatives. Both the [real balancing rule](memory.py) and a reset to one of the poles repeat the coarse answer in every one of 6,144 trials. Changing the second axis tests information that the repeated bit alone misses. The two half turns here belong to the native rotation group.
+
+The [receipts](sequential.json) cover 512 new bookings from 23127001 through 23127512. The manifest SHA-256 is `123aa5d0fbbfd20cd1b55a2c7a3db85ce7fd68cf130739f5ef74e370680b1069`. Each arm covers all 144 input pairs with 16 to 75 trials per pair. All first answers agree across arms and the first two additions agree with the ordinary run.
+
+| Transverse comparison | Balancing against reset | Reset against balancing |
+|---|---:|---:|
+| All trials | 574.85 | 227 outcomes impossible under balancing |
+| 444 preparations certain of the two-dimensional answer | 24.71 | 43.10 |
+
+Finite entries are natural log likelihood ratios. The planned thresholds were 6.91 rounded upwards. No arm produced an event excluded by its own prediction. The 444 trials form a subset. The second test there checks the disturbance of certain inputs, including coherent combinations of both pole alternatives. A different measurement or access to private comparison bits would require a new check.
+
+Generate a fresh panel with `python -B -m model.candidate_laws.return_probe.panel "$RUN" --memory`. Then use `python -B -m model.candidate_laws.return_probe.sequential "$RUN"`. The [reader](sequential.py) builds the two competing operations separately from the real detector and checks every paired word and trial.
+
 ## Replay
 
 ~~~sh

@@ -10,6 +10,7 @@ from pathlib import Path
 from ..return_vote import law, run
 from .hardware import Probe, layout
 from .biased import Biased
+from . import memory
 
 SEEDS = range(23125001, 23125513)
 ARMS = ("ordinary", "turned", "straight")
@@ -20,6 +21,8 @@ TRANSVERSE = ("ordinary", "direct", "rotated")
 def settled(mesh, desk, seed, arm, *, alternative=Biased):
     if arm == "ordinary":
         sensor = None
+    elif arm in memory.ARMS:
+        sensor = memory.Memory(desk, seed, arm)
     elif arm in TRANSVERSE:
         sensor = alternative(desk, seed, rotate=arm == "direct")
     elif arm in ARMS:
@@ -68,8 +71,10 @@ def pack(job):
     return seed, panel
 
 
-def settle(root, workers=4, biased=False):
+def settle(root, workers=4, biased=False, *, sequential=False):
     arms, seeds = (TRANSVERSE, NEXT) if biased else (ARMS, SEEDS)
+    if sequential:
+        arms, seeds = memory.ARMS, memory.SEEDS
     if not __debug__:
         raise RuntimeError("Enable assertions for settlement")
     for arm in arms:
@@ -87,6 +92,8 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("root", type=Path)
     cli.add_argument("--workers", type=int, default=4)
-    cli.add_argument("--biased", action="store_true")
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument("--biased", action="store_true")
+    mode.add_argument("--memory", action="store_true")
     args = cli.parse_args()
-    settle(args.root, args.workers, args.biased)
+    settle(args.root, args.workers, args.biased, sequential=args.memory)

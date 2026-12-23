@@ -102,10 +102,7 @@ def compare(table, expected, rival, model=forecast):
     )
 
 
-def measure(root, biased=False):
-    arms, seeds, model = (
-        (TRANSVERSE, NEXT, transverse) if biased else (ARMS, SEEDS, forecast)
-    )
+def preparations(root, seeds, arms):
     raw = (root / "manifest.json").read_bytes()
     manifest = json.loads(raw)
     if set(manifest) != {str(seed) for seed in seeds}:
@@ -113,12 +110,8 @@ def measure(root, biased=False):
     _, desk = law.issue(next(run.screens()))
     plans = layout(desk)
     words = run.calibration()
-    ledger = {
-        arm: np.zeros((12, 12, 12 if arm == "ordinary" else 3), dtype=int)
-        for arm in arms
-    }
-    codes = {(0, 1): 0, (0, -1): 1, (1, 1): 2}
     for seed in seeds:
+        rows = []
         for arm in arms:
             payload = gzip.decompress((root / arm / f"{seed}.json.gz").read_bytes())
             if sha256(payload).hexdigest() != manifest[str(seed)][arm]:
@@ -131,8 +124,24 @@ def measure(root, biased=False):
                     raise ValueError("changed preparation")
                 _, left, _, right = plans[corner]
                 u, v = direction(second[left]), direction(second[right])
-                k = direction(answer) if arm == "ordinary" else codes[answer]
-                ledger[arm][u, v, k] += 1
+                rows.append((arm, corner, u, v, answer))
+        yield rows
+
+
+def measure(root, biased=False):
+    arms, seeds, model = (
+        (TRANSVERSE, NEXT, transverse) if biased else (ARMS, SEEDS, forecast)
+    )
+    raw = (root / "manifest.json").read_bytes()
+    ledger = {
+        arm: np.zeros((12, 12, 12 if arm == "ordinary" else 3), dtype=int)
+        for arm in arms
+    }
+    codes = {(0, 1): 0, (0, -1): 1, (1, 1): 2}
+    for rows in preparations(root, seeds, arms):
+        for arm, _, u, v, answer in rows:
+            k = direction(answer) if arm == "ordinary" else codes[answer]
+            ledger[arm][u, v, k] += 1
     counts = ledger["ordinary"].sum(axis=2)
     if counts.sum() != len(seeds) * 12:
         raise ValueError("missing trial")
