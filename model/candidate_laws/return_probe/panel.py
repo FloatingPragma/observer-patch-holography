@@ -9,13 +9,23 @@ from pathlib import Path
 
 from ..return_vote import law, run
 from .hardware import Probe, layout
+from .biased import Biased
 
 SEEDS = range(23125001, 23125513)
 ARMS = ("ordinary", "turned", "straight")
+NEXT = range(23126001, 23126513)
+TRANSVERSE = ("ordinary", "direct", "rotated")
 
 
 def settled(mesh, desk, seed, arm):
-    sensor = None if arm == "ordinary" else Probe(desk, seed, rotate=arm == "turned")
+    if arm == "ordinary":
+        sensor = None
+    elif arm in TRANSVERSE:
+        sensor = Biased(desk, seed, rotate=arm == "direct")
+    elif arm in ARMS:
+        sensor = Probe(desk, seed, rotate=arm == "turned")
+    else:
+        raise ValueError(arm)
     result, trace = law.run(mesh, desk, seed, instrument=sensor)
     again = law.run(mesh, desk, seed, reverse=True, instrument=sensor)
     if (result, trace) != again:
@@ -41,12 +51,12 @@ def settled(mesh, desk, seed, arm):
 
 
 def pack(job):
-    root, seed = job
+    root, seed, arms = job
     mesh, desk = law.issue(next(run.screens()))
     plans = layout(desk)
     assert len(plans) == 12 and plans[6][0] == 3
     panel = {}
-    for arm in ARMS:
+    for arm in arms:
         result = settled(mesh, desk, seed, arm)
         raw = (
             json.dumps(run.archive(result), sort_keys=True, separators=(",", ":"))
@@ -58,13 +68,14 @@ def pack(job):
     return seed, panel
 
 
-def settle(root, workers=4):
+def settle(root, workers=4, biased=False):
+    arms, seeds = (TRANSVERSE, NEXT) if biased else (ARMS, SEEDS)
     if not __debug__:
         raise RuntimeError("Enable assertions for settlement")
-    for arm in ARMS:
+    for arm in arms:
         (root / arm).mkdir(parents=True, exist_ok=False)
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        panel = dict(pool.map(pack, [(root, seed) for seed in SEEDS]))
+        panel = dict(pool.map(pack, [(root, seed, arms) for seed in seeds]))
     (root / "manifest.json").write_text(
         json.dumps(panel, sort_keys=True, indent=2) + "\n",
         encoding="utf-8",
@@ -76,5 +87,6 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("root", type=Path)
     cli.add_argument("--workers", type=int, default=4)
+    cli.add_argument("--biased", action="store_true")
     args = cli.parse_args()
-    settle(args.root, args.workers)
+    settle(args.root, args.workers, args.biased)

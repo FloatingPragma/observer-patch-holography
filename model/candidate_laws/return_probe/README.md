@@ -18,6 +18,12 @@ Each panel has 6,144 outcomes covering 144 ordered input pairs, with 18 to 82 tr
 
 These [counts](measured.json) test the implementation at one axis. Sampling uncertainty remains even with no observed errors. The analytic result for every input and axis follows from the projected crossing identity. The independent matrix check covers 1,728 settings. Processing a public record alone still has the original error bound. Supplying this detector changes which public record is written.
 
+## A test of transverse sensitivity
+
+The [general calculation](BALANCE.md) uses two changes to the first question. One filter compares against a variable offset. The circuit also admits a real stretch and reflection of the incoming probe. With these controls, two balance equations for the possible settings give the same acceptance normalization for any preparation. The ideal real settings admit a joint question for every compatible effect pair on the symmetric three-dimensional space. This is a result for the specified detector, including those extra controls.
+
+The [intermediate bias test](biased.py) uses 512 fresh bookings from 23126001 through 23126512. The manifest SHA-256 is `211f834c274ae91d048aee14561be34d7730be7308623044fa9827f52f14fc19`. All 6,144 preparations agree across the three settled runs per booking, covering every pair 20 to 81 times. For parallel inputs each changed detector gave the three counts 67, 14 and 0, and for opposite inputs 0, 0 and 23. The two special inputs have the same probabilities across the change. The full [panels](intermediate.json) distinguish the transverse orientations. The log likelihood ratios in favour of the assigned setting are 1,803.68 and 1,762.48, each above the threshold $\log(1000)$. These test the two specific orientations against each other. They cannot exclude all other detectors. To replay, append `--biased` to both generation and reading commands with a fresh RUN directory.
+
 ## Replay
 
 ~~~sh
