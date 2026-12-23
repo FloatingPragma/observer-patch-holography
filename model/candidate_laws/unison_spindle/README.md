@@ -18,6 +18,14 @@ closed flux differences in a conditional 3+1D chart. The
 records leave inertial mass, three-dimensional motion and the
 source of gravity open.
 
+**What does separating a charge cost?** [Two meters](separated_charge/README.md)
+resolve changes four to seven contacts away. At fixed normalization
+the [minimum squared field change](separated_charge/COST.md) for
+an isolated displacement grows at least logarithmically with separation.
+Extra layers can lower that cost while preserving every boundary sum.
+The [carried signs](separated_charge/DEPTH.md) reject coupling only to
+the first of several equal layers under the tested calibration.
+
 **Can the loads pay for the field?** A [closed route](circuit_work/README.md)
 can restore every load while the quadratic electric cost grows
 without a fixed bound.
