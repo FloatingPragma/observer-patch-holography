@@ -43,6 +43,14 @@ Finite entries are natural log likelihood ratios. The planned thresholds were 6.
 
 Generate a fresh panel with `python -B -m model.candidate_laws.return_probe.panel "$RUN" --memory`. Then use `python -B -m model.candidate_laws.return_probe.sequential "$RUN"`. The [reader](sequential.py) builds the two competing operations separately from the real detector and checks every paired word and trial.
 
+### Extending the result to all public additions
+
+The [complete-book calculation](RELEASE.md) finds a limitation of every one-vote test above. The two ordered inputs $(u,v)$ and $(v,u)$ predict the same symmetric detector probabilities. Their four-word preparations are publicly distinguishable. Thus the representation of one detector does not extend to its whole original book.
+
+The [release variant](release.py) writes a complete fresh vote aligned to the answer, leaving the proposal history private. Observer 3 finds 368 matching neighbours among 2,078 positive results, 357 among 2,053 negative results and 365 among 2,013 zeros. The natural log likelihood ratios for the conditional vote against uniform independent neighbours are 92.60, 86.12 and 96.66. The [checks](release.json) give two-sided binomial probabilities 0.448, 0.703 and 0.213. All target words agree across the public and one-vote witness arms. The remaining words need not agree. The 512 bookings from 23128001 through 23128512 have manifest SHA-256 `77ef2e614c1ff81ec7fac395aeb3dc2d42ebb7d1f33f013f9f26263c252e05a4`.
+
+Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --public` and `python -B -m model.candidate_laws.return_probe.publication "$RUN"` in a fresh directory. The receiver can test the first prediction with the public arm alone. The comparison with a one-vote replica checks the implementation.
+
 ## Replay
 
 ~~~sh

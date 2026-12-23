@@ -110,6 +110,15 @@ class Probe:
     def target(self, corner):
         return self.wiring[corner][2]
 
+    def release(self, corner, forward, questions, signs):
+        _, left, target, right = self.wiring[corner]
+        if forward[left] != target or forward[target] != right:
+            raise ValueError("detector lies outside the preparation ports")
+        questions[target], signs[target] = self.measure(
+            corner, (questions[left], signs[left]), (questions[right], signs[right])
+        )
+        return True
+
     def measure(self, corner, left, right):
         stream = Random(f"probe/{self.seed}/{corner}")
         answer = question(
