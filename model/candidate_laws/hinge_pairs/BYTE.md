@@ -33,6 +33,18 @@ Require reciprocal partners with $a_{ij}a_{ji}=-K$, a common nonzero square $K$ 
 
 Reverse priority on odd levels. Both [Pairs receipts](byte.json) and [Corners receipts](../hinge_corners/byte.json) give kernel digests on 40 deliveries, before the reader changes scales. The factors use the opening seed plus 2,000. The squared gains are respectively 80 and 25 modulo 251. All pairings, delays, squared scale ratios and rates agree with the withheld checks. Each of the last eight complete groups comes from recursive prediction beyond all training windows.
 
+## 2a · Can a reader remove the gain?
+
+Yes. The same readout change can be applied independently by every home, starting the count at its **own** first displayed arrival. Multiply all three reports at local position $t$ by $r^t$ for any nonzero $r$ in the field. The other end's position for the reply is $t+l_{ij}$. Substituting in the [late equation](LATE.md) gives
+
+$$
+a'_{ij}=r^{l_{ij}}a_{ij},\qquad K'=r^2 K,\qquad h'_i=h_i.
+$$
+
+In fact $s'_i=s_i r^{-o_i}$ absorbs the choice of local origin, since $l_{ij}=1+o_i-o_j$. The same transformation with $1/r$ reverses it for every candidate lag. Thus this fit cannot distinguish a common multiplicative change of readout per local group from a changed gain and a different fixed scale at each home. The observed numbers do change. The ambiguity concerns the attribution of that change.
+
+As an apparatus test, repeat the Level 0 comparison on the same recorded traces. For $r=2$ the inferred squared gain changes from 80 to 69 on Hinge Pairs and from 25 to 100 on Hinge Corners. Using the inverse of the smaller positive representative of the two inferred roots gives $r=51$ and $r=201$ respectively. Both squared gains then become one. On all four readings the blind fit preserves the contacts, relative starts and local responses and predicts all 480 later bytes in the new units. The receipts give the factor, new squared gain and number predicted. This prevents using growth of packet values by itself as a clock calibration.
+
 ## 2b · Fill a missing group from the two on either side
 
 Assume a fitted connected network with an odd ring, paired lanes, fixed nonzero transmissions and reciprocal product $-K$. One **group** here is a vector of aligned lane totals from all homes. The grouping is inferred under the one-delivery comparison in [the earlier trial](LATE.md). The following results assume that inference is intact.

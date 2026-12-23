@@ -41,6 +41,34 @@ def decode(histories):
     return rule, held
 
 
+def drift(histories, initial, observed):
+    """Change reported units without changing packets. The window origin is local."""
+    square = initial.square
+    root = next(g for g in range(1, P) if g * g % P == square)
+    outcomes = []
+    for r in (2, inv(root)):
+        powers = np.array([pow(r, t, P) for t in range(32)])
+        changed = (histories * powers[:22] % P).astype(np.uint8)
+        updated, forecast = decode(changed)
+        if any(
+            not np.array_equal(getattr(updated, k), getattr(initial, k))
+            for k in ("mate", "starts", "h")
+        ):
+            raise ValueError("Changed inferred contacts, origins or rates")
+        if updated.square != square * r * r % P:
+            raise ValueError("Gain did not follow readout")
+        starts = initial.starts.repeat(3)
+        lag = 1 + starts - starts[initial.mate]
+        signs = np.array([pow(r, int(l), P) for l in lag])
+        if not np.array_equal(updated.a, initial.a * signs % P):
+            raise ValueError("Wrong change of oriented transmission")
+        positions = np.arange(22, 30)[:, None] + max(starts) - starts
+        if not np.array_equal(forecast, observed * powers[positions] % P):
+            raise ValueError("Changed units missed withheld reports")
+        outcomes.append([r, updated.square, int(forecast.size)])
+    return outcomes
+
+
 def run(level, root, seed, control=False):
     s = Screen(level)
     opening = law.opening(s, seed)
@@ -77,7 +105,7 @@ def run(level, root, seed, control=False):
     observed = reports[30 + max(offsets) : 38 + max(offsets)]
     if not np.array_equal(held, observed):
         raise ValueError("Missed byte forecasts")
-    return dict(
+    row = dict(
         level=level,
         seed=seed,
         root=root,
@@ -91,6 +119,9 @@ def run(level, root, seed, control=False):
         held_zeros=int((held == 0).sum()),
         recovered=15 * len(ids),
     )
+    if level == 0:
+        row["drift"] = drift(histories, rule, observed)
+    return row
 
 
 def survey(control=False):
