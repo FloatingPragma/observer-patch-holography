@@ -1,7 +1,9 @@
 """Calibrated reversible command and signed, two-column detector for Return Vote."""
 
+from decimal import Decimal
 from functools import lru_cache
-from math import pi, sin, sqrt
+from math import isfinite, pi, sin, sqrt
+from numbers import Integral, Real
 
 import numpy as np
 from scipy.linalg import expm
@@ -29,8 +31,28 @@ def _coefficients():
     return unit, far
 
 
+# The integer pair defines the infinitesimal response over Z[φ]. D is only
+# its numerical evaluation for finite pulses. See the precision control.
 A0, A1 = _coefficients()
 D = A0 + phi * A1
+for _array in (A0, A1, D):
+    _array.setflags(write=False)
+
+
+def _real(value):
+    if not isinstance(value, (Real, Decimal)):
+        raise ValueError("Expected a finite real command parameter")
+    x = float(value)
+    if not isfinite(x):
+        raise ValueError("Expected a finite real command parameter")
+    return x
+
+
+def _strengths(v):
+    values = tuple(v)
+    if len(values) != 12:
+        raise ValueError("Expected exactly twelve port strengths")
+    return tuple(map(_real, values))
 
 
 @lru_cache(maxsize=64)
@@ -40,8 +62,8 @@ def _pulse(strengths, t):
 
 
 def act(v, column, t):
-    """Apply the signed command for exposure t to a vector or column matrix."""
-    return _pulse(tuple(v), t) @ column
+    """Evaluate a real command numerically on a real or complex probe."""
+    return _pulse(_strengths(v), _real(t)) @ column
 
 
 @lru_cache(maxsize=128)
@@ -54,11 +76,15 @@ def _read(frame, strengths, setting):
 
 def expose(frame, v, setting):
     """Read ports 0 and 1 of the marked chart in the measuring home's frame."""
-    return _read(tuple(frame), tuple(map(float, v)), float(setting))
+    frame = tuple(frame)
+    if not all(isinstance(i, Integral) for i in frame) or frame not in turns:
+        raise ValueError("Expected a proper cell turn")
+    return _read(frame, _strengths(v), _real(setting))
 
 
 def _brackets():
     # phi^2 = 1 + phi. All products have small integer entries.
+    assert np.array_equal(D, A0 + phi * A1), "Pulse generator differs from its coefficients"
     for a in (A0, A1):
         assert np.array_equal(a, -a.transpose(0, 2, 1))
     for i in ports:

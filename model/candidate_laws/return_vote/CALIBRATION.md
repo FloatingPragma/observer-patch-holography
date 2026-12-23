@@ -55,6 +55,32 @@ command family. It assumes access to opposed strengths and variable
 exposure. The signed single-port trials alone do not establish that access
 or completeness of the command family for all repairs.
 
+## Precision of the command
+
+The [instrument](instrument.py) takes twelve finite real strengths and a
+finite real exposure. Its probes can have complex amplitudes. A marked
+chart must be a proper cell turn. Checking the command before numerical
+evaluation prevents one strength from broadcasting to all twelve ports
+and a complex strength from producing a nonunitary response.
+
+The integer arrays define the exact generators. The numerical array
+`D` approximates them for pulse evaluation. The distinction matters
+even if every recorded word agrees. To see why, substitute a number
+$t$ for the golden ratio and write $D_i(t)=A0_i+tA1_i$. With zero-based
+indices take
+
+$$
+L(M)=M_{11,4}+M_{0,1}+M_{10,6}.
+$$
+
+For every port combination the three entries sum to
+$(v_2-v_5)+(v_5-v_7)+(v_7-v_2)=0$. The [coefficient test](test_boundary.py)
+gives $L([D_0(t),D_1(t)])=2(t^2-t-1)$. This vanishes at $t=\phi$.
+Taking the stored binary approximation as an exact rational gives
+a nonzero result, so that bracket lies outside the span. The exact
+coefficient check establishes closure. The separate readout check below
+establishes what the observers see at the registered settings.
+
 ## Readback and replay
 
 At setting $p$, read the two marked probe columns of
