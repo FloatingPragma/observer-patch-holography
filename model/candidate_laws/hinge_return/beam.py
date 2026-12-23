@@ -1,7 +1,7 @@
 """Two probes of one prepared source, with one reference in the same release."""
 
 from fractions import Fraction as Q
-from itertools import combinations, product
+from itertools import combinations
 import json
 from math import prod
 import sys
@@ -13,6 +13,7 @@ from ..hinge.packet_clock.field import unfold
 from ..hinge.packet_clock.propagation import distance
 from ..hinge.screen import Screen
 from ..hinge.three_regions import rotation
+from .beam_reader import MIRROR, matchings, panel, tomography, validate
 from .replay import digest, execute, independent, toggle
 
 PATH = (196, 240, 243, 241, 252, 246, 247, 244, 232, 644, 647, 645, 653, 650)
@@ -20,24 +21,6 @@ OTHER = (713, 406, 407, 405, 438, 444, 447, 446, 441, 394, 395, 393, 454, 460)
 D = 13
 STOP = 18
 SEED = 14130200
-MIRROR = "031425"
-
-
-def matchings(items="012345"):
-    if not items:
-        yield ""
-        return
-    for j in items[1:]:
-        for rest in matchings(items[1:].replace(j, "")):
-            yield items[0] + j + rest
-
-
-def panel(pairs):
-    return {
-        tuple(sorted(int(pairs[2 * i + b]) for i, b in enumerate(bits))): (-1)
-        ** sum(bits)
-        for bits in product(range(2), repeat=3)
-    }
 
 
 def lane(s, a, b):
@@ -46,7 +29,7 @@ def lane(s, a, b):
 
 
 class Bench:
-    def __init__(self, path=PATH):
+    def __init__(self, path=PATH, extra=None):
         self.path = path
         s = self.s = Screen(3)
         home, perm = rotation(s)
@@ -74,10 +57,17 @@ class Bench:
             > STOP
         )
         assert not self.region.intersection(np.ravel(self.rays[1:]))
+        self.extra = []
+        if extra is not None:
+            a, b = extra
+            for _ in range(3):
+                assert a not in self.rays[0] and b not in self.rays[0]
+                self.extra.append((a, lane(s, a, b)))
+                a, b = home[a], home[b]
         self.changes = [
             (h, lane(s, h, j))
             for ray in self.rays
-            for h, j in zip(ray[1::2][:6], ray[2::2], strict=True)
+            for h, j in zip(ray[1:-1:2], ray[2::2], strict=True)
         ]
 
     def prepare(self, first):
@@ -89,6 +79,8 @@ class Bench:
         for i, (h, k) in enumerate(self.changes):
             if i % 6 in mask:
                 op = toggle(self.s, op, h, [k])
+        for h, k in self.extra:
+            op = toggle(self.s, op, h, [k])
         if emit:
             for h in (self.rays[0][0], self.rays[1][-1]):
                 op = toggle(self.s, op, h, range(3))
@@ -100,7 +92,9 @@ class Bench:
         mag = abs(outgoing[:, 0])
         counts = mag if control else 6 - mag
         assert set(counts) == {3, 4}
-        assert sum(counts == 4) == 18
+        assert sum(counts == 4) == 18 + 2 * len(self.extra)
+        for h, k in self.extra:
+            assert counts[h] == counts[self.s.across[h, k]] == 4
         masks = []
         for ray in self.rays:
             assert counts[ray[0]] == counts[ray[-1]] == 3
@@ -237,8 +231,6 @@ def collect(control=False):
     assert all(x[0, 1].sum() == (0 if control else 3) for x in records.values())
     if control:
         assert all(np.array_equal(x, records[(0, 1, 2)]) for x in records.values())
-    from .beam_reader import tomography, validate
-
     trial = []
     _, second = survey(Bench(OTHER), control, SEED + 2, trial)
     return dict(

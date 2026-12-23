@@ -1,10 +1,29 @@
 """What the two calibrated detector records determine about the prepared source."""
 
 from fractions import Fraction as Q
-from itertools import combinations
+from itertools import combinations, product
 from random import Random
 
 import numpy as np
+
+MIRROR = "031425"
+
+
+def matchings(items="012345"):
+    if not items:
+        yield ""
+        return
+    for j in items[1:]:
+        for rest in matchings(items[1:].replace(j, "")):
+            yield items[0] + j + rest
+
+
+def panel(pairs):
+    return {
+        tuple(sorted(int(pairs[2 * i + b]) for i, b in enumerate(bits))): (-1)
+        ** sum(bits)
+        for bits in product(range(2), repeat=3)
+    }
 
 
 def rank(rows):
@@ -21,8 +40,6 @@ def rank(rows):
 
 
 def tomography(records):
-    from .beam import matchings, panel
-
     masks = list(records)
     pairs = np.array(
         [[int(a in k and b in k) for k in masks] for a, b in combinations(range(6), 2)],
