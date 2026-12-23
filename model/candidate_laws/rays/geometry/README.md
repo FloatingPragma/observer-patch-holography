@@ -4,6 +4,8 @@
 
 This is a finite test of one proposed interpretation of the [cap theorem](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L741-L776). The theorem turns containment of proper round caps into future causal order or coincidence in a space with two angular coordinates and one time coordinate. Assigning caps to journal entries and identifying transfers with containment are separate hypotheses. Neither physical elapsed time, a third spatial coordinate nor gravity follows from this test.
 
+The [20-home comparison](CAUSET.md) asks which spacetimes fit the order of the 120 records. Open the [offline explorer](explorer.html) locally to see how the order changes when a receiver must identify the sender.
+
 ## Replay
 
 From the repository root run the following with Python 3.10 or later, NumPy and python-flint. [Saved results](check.json) use NumPy 2.3.5 and python-flint 0.9.0. Keep assertions enabled.

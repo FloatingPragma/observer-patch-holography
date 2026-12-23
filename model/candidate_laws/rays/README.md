@@ -48,9 +48,13 @@ Free signs count the coordinates left after merging deterministic repeats and an
 
 **Geometry.** On 20 homes the tested proper records admit round sky caps with the prescribed contact order. At 80 homes, even limiting the test to 900 transmissions with a uniquely identifiable last sender excludes exact nesting of cumulative records on this calibration. That conclusion allows each cap to choose its own center and radius. It leaves other bearing calibrations, a geometry of individual dependencies and approximate limits open. [Proof, clock control and replay](geometry/README.md). The radial reconstruction, a common 3+1D metric and a calibrated gravitational source remain open.
 
+**Causal order.** The 120 additions of the 20 homes admit exact [curved embeddings in both 2+1D and 3+1D](geometry/CAUSET.md). A flat fit on the fixed bearings depends on whether a transfer must have an identifiable sender. [Explore the comparisons offline](geometry/explorer.html).
+
+**Entropy.** [Counting distinct books](STATIONARITY.md) gives opposite first changes of record entropy and log completion count conditional on the measured alignment total. Establishing physical stationarity requires an independently surveyed boundary and changes at fixed proper volume.
+
 ## Reproduce
 
-From the repository root use the dependencies in [requirements.txt](../../../requirements.txt) and keep Python assertions enabled.
+From the repository root use the dependencies in [requirements.txt](../../../requirements.txt) and keep Python assertions enabled. The last command also requires Lake and the [pinned Lean toolchain](../../../Lean/lean-toolchain).
 
 ```sh
 python -m model.candidate_laws.rays.run
@@ -59,9 +63,11 @@ python -m model.candidate_laws.rays.instrument
 python -m model.candidate_laws.rays.projection
 python -m model.candidate_laws.rays.returns
 python -m model.candidate_laws.rays.geometry.check
+python -m model.candidate_laws.rays.geometry.causet
+python -m model.candidate_laws.rays.stationarity
 python -m pytest -q model/candidate_laws/rays
 python -m model.evaluation.scorecard --check
 bash model/candidate_laws/rays/lean/check.sh
 ```
 
-The first command regenerates all four records and compares the uncompressed bytes with the archived releases. A different integer seed runs a new preparation and prints its hash without writing an archive. The [return experiment](returns.py) uses a shorter path with the same contact and publication rules. It reports sign triples in contact order. The first 64 indices on the fine screen repeat those of the coarse screen. The single-line and reuse arms are controls. The [Lean checks](lean/check.sh) cover transport, the conditional information projection and sign identities. The link from the physical preparation to these assumptions uses the written proofs and executable checks above.
+The first command regenerates all four records and compares the uncompressed bytes with the archived releases. A different integer seed runs a new preparation and prints its hash without writing an archive. The [return experiment](returns.py) uses a shorter path with the same contact and publication rules. It reports sign triples in contact order. On 20 homes the live, single-line and reuse arms gave 590, 567 and 1,024 endpoint agreements in 1,024 trials respectively. On 80 homes the counts were 42, 37 and 64 out of 64. The first 64 indices on the fine screen repeat those of the coarse screen. The single-line and reuse arms are controls. The [Lean checks](lean/check.sh) cover transport, the conditional information projection and sign identities. The link from the physical preparation to these assumptions uses the written proofs and executable checks above.

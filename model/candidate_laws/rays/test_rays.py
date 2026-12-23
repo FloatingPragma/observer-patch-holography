@@ -1,4 +1,5 @@
 """Regression checks on the marked protocol and the two different references."""
+
 from itertools import islice
 import json
 from pathlib import Path
@@ -74,4 +75,32 @@ def test_return_receipt():
             assert row["same_endpoints"] == sum(
                 n for xyz, n in counts.items() if xyz[0] == xyz[2]
             )
-            assert (row["same_endpoints"] == data["samples"]) == (row["mode"] == "reuse")
+            assert (row["same_endpoints"] == data["samples"]) == (
+                row["mode"] == "reuse"
+            )
+
+
+def test_causal_orders():
+    from .geometry import causet
+
+    rows = causet.check()
+    receipt = Path(causet.__file__).with_suffix(".json")
+    assert json.loads(json.dumps(rows)) == json.loads(receipt.read_text())
+    for row in rows:
+        assert row["events"] == 120
+        assert row["eligible"]["ordered_pairs"] == 3320
+        assert row["unique_only"]["ordered_pairs"] == 1800
+
+
+def test_completion_balance():
+    from . import stationarity
+
+    rows = stationarity.check()
+    assert json.loads(json.dumps(rows)) == json.loads(
+        (RECORDS / "stock.json").read_text()
+    )
+    assert sum(row["unconditional"]["nonempty_prefixes"] for row in rows) == 2080
+    assert all(row["unconditional"]["saturated"] == 0 for row in rows)
+    hist = rows[0]["full_first_write"]["completion_histogram"]
+    assert hist == {"755884953600": 8, "1187819212800": 8}
+    assert 7 * 1187819212800 == 11 * 755884953600

@@ -1,0 +1,328 @@
+[
+  {
+    "homes": 20,
+    "seed": 23122631,
+    "starts": 12,
+    "free_products": 36,
+    "aligned": 22,
+    "full_book_bits": 48,
+    "unconditional": {
+      "nonempty_prefixes": 120,
+      "saturated": 0,
+      "not_saturated": 120,
+      "whole_book_gap_bits": 5.3823734963,
+      "one_product_gap_bits": 0.1495103749
+    },
+    "observed": {
+      "home": 0,
+      "pair": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "both_by_write": 1,
+      "product": 1
+    },
+    "full_first_write": {
+      "keys": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "measured": "---++-",
+      "feasible": 16,
+      "completion_histogram": {
+        "755884953600": 8,
+        "1187819212800": 8
+      },
+      "transfer_from": "+++++-",
+      "transfer_to": "+++-+-",
+      "openness_derivative_bits": 0.6520766966
+    },
+    "fixed_total": {
+      "plus": "9502553702400",
+      "minus": "6047079628800",
+      "stock": "15549633331200",
+      "entropy_derivative_bits": -0.6520766966,
+      "openness_derivative_bits": 0.6520766966,
+      "analytic_step": 0.097222222222,
+      "deficits_bits": [
+        0.02803177722,
+        0.0,
+        0.02981795007
+      ]
+    }
+  },
+  {
+    "homes": 20,
+    "seed": 23122632,
+    "starts": 12,
+    "free_products": 44,
+    "aligned": 29,
+    "full_book_bits": 56,
+    "unconditional": {
+      "nonempty_prefixes": 120,
+      "saturated": 0,
+      "not_saturated": 120,
+      "whole_book_gap_bits": 6.5784564955,
+      "one_product_gap_bits": 0.1495103749
+    },
+    "observed": {
+      "home": 0,
+      "pair": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "both_by_write": 1,
+      "product": -1
+    },
+    "full_first_write": {
+      "keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "measured": "-+----",
+      "feasible": 64,
+      "completion_histogram": {
+        "4044111319040": 8,
+        "9021479096320": 24,
+        "18042958192640": 24,
+        "32477324746752": 8
+      },
+      "transfer_from": "+-+-+-",
+      "transfer_to": "++++++",
+      "openness_derivative_bits": 3.0055381835
+    },
+    "fixed_total": {
+      "plus": "620677761826816",
+      "minus": "321040221634560",
+      "stock": "941717983461376",
+      "entropy_derivative_bits": -0.9510903995,
+      "openness_derivative_bits": 0.9510903995,
+      "analytic_step": 0.085227272727,
+      "deficits_bits": [
+        0.0225448089,
+        0.0,
+        0.0244671328
+      ]
+    }
+  },
+  {
+    "homes": 80,
+    "seed": 23122631,
+    "starts": 42,
+    "free_products": 152,
+    "aligned": 110,
+    "full_book_bits": 194,
+    "unconditional": {
+      "nonempty_prefixes": 920,
+      "saturated": 0,
+      "not_saturated": 920,
+      "whole_book_gap_bits": 22.7255769845,
+      "one_product_gap_bits": 0.1495103749
+    },
+    "observed": {
+      "home": 0,
+      "pair": [
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "both_by_write": 1,
+      "product": 1
+    },
+    "full_first_write": {
+      "keys": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          6
+        ]
+      ],
+      "measured": "--++--",
+      "feasible": 32,
+      "completion_histogram": {
+        "4298424148282551095835449467648322341381487984640": 8,
+        "4628330931816821368027397995502185683772778741760": 8,
+        "11310945518247464974077152419055036326020728750080": 8,
+        "12068651120108034336039829032053437073192826961920": 8
+      },
+      "transfer_from": "+++-++",
+      "transfer_to": "+++++-",
+      "openness_derivative_bits": 1.4893846858
+    },
+    "fixed_total": {
+      "plus": "187036773106843994480935851608867787193708445696000",
+      "minus": "71414040640794979710902779705204064201234133811200",
+      "stock": "258450813747638974191838631314071851394942579507200",
+      "entropy_derivative_bits": -1.3890422907,
+      "openness_derivative_bits": 1.3890422907,
+      "analytic_step": 0.069078947368,
+      "deficits_bits": [
+        0.01644791599,
+        -0.0,
+        0.01826077835
+      ]
+    }
+  },
+  {
+    "homes": 80,
+    "seed": 23122632,
+    "starts": 42,
+    "free_products": 176,
+    "aligned": 129,
+    "full_book_bits": 218,
+    "unconditional": {
+      "nonempty_prefixes": 920,
+      "saturated": 0,
+      "not_saturated": 920,
+      "whole_book_gap_bits": 26.313825982,
+      "one_product_gap_bits": 0.1495103749
+    },
+    "observed": {
+      "home": 0,
+      "pair": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "both_by_write": 1,
+      "product": -1
+    },
+    "full_first_write": {
+      "keys": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ]
+      ],
+      "measured": "-+-++-",
+      "feasible": 64,
+      "completion_histogram": {
+        "153522959910582313260620529971257596252100843788042240": 8,
+        "440099151743669298013778852584271775922689085525721088": 24,
+        "1224623726591079785777471589799712767784873977115049984": 24,
+        "3309089644192917719015721104352415351248489257310879744": 8
+      },
+      "transfer_from": "+-+++-",
+      "transfer_to": "+++-++",
+      "openness_derivative_bits": 4.4299080381
+    },
+    "fixed_total": {
+      "plus": "49587489992949972708675545092288901301927410376533606400",
+      "minus": "18066759919912005560525198599516111327058823935636275200",
+      "stock": "67654249912861978269200743691805012628986234312169881600",
+      "entropy_derivative_bits": -1.4566384037,
+      "openness_derivative_bits": 1.4566384037,
+      "analytic_step": 0.066761363636,
+      "deficits_bits": [
+        0.01567160266,
+        0.0,
+        0.01744994872
+      ]
+    }
+  }
+]
