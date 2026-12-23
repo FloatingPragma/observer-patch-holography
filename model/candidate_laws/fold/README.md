@@ -22,6 +22,10 @@ In the [three-home experiment](transfer/RACE.md) two neighbours compare arrivals
 
 The [experiment index](transfer/README.md) includes the blind controls, the original missed rotation and its separate follow-up.
 
+## What geometry do the arrivals fix?
+
+With one home held out, the others [predict every group of arrivals](survey/ORDER.md) using opaque streams of signs. Two [separate counters](survey/README.md) recover the same angles in the strongest contrast between receivers and agree on all 800 held counts. The relative radii disagree before normalization. The resulting three-dimensional chart describes that signal. A physical metric and its relation to the clock hand remain open.
+
 ## What changes for an observer?
 
 At homes 2, 3 and 8, the first three signs leave a choice. The observers can read two ordinary directions or compare two parities of the same preparation. The [joint test](EXPERIMENTS.md) predicts a pair of negative signs one quarter of the time on two differently prepared mixtures. It predicts zero on either of two aligned controls. No randomized choice of the ordinary final readings reproduces all three rates.
