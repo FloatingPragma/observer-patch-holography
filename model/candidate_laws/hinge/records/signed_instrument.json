@@ -1,0 +1,48 @@
+{
+  "basis": {
+    "homes": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "commands": 39,
+    "records": 19968
+  },
+  "parity": {
+    "cases": 64,
+    "leaves": 3072,
+    "successes": 896,
+    "probability": "32/625",
+    "repeat_XX_positive_given_parity": "1"
+  },
+  "separate": {
+    "per_parity": "1/2",
+    "repeat_XX_positive_given_parity": "1/2"
+  },
+  "bell": {
+    "homes": [
+      1,
+      2,
+      8
+    ],
+    "comparisons": 40,
+    "branches": 1280,
+    "correlations": {
+      "1": [
+        "7/10",
+        "7/10",
+        "7/10",
+        "-7/10"
+      ],
+      "-1": [
+        "7/10",
+        "7/10",
+        "7/10",
+        "-7/10"
+      ]
+    },
+    "chsh": "14/5",
+    "include_all_after_flag": true
+  }
+}

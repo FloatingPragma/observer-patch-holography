@@ -1,0 +1,167 @@
+{
+  "gzip_sha256": "e9884af894caafd9c1e2b666f4f448e0d20d18c2ad4a94a6e8d8ef9bc8e26117",
+  "archive_sha256": "b3efb4327560bc85510ca506ca1e7c073740f22f8bcc2d1736d9e0156dc6ff7c",
+  "entries": 1207,
+  "actuator": {
+    "native_sha256": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "fold": {
+      "words": 24,
+      "turns": 60,
+      "brackets": 144,
+      "dimension": 12,
+      "centre": 1,
+      "checked_bins": 4056,
+      "margin_floor": 0.048040331
+    },
+    "signed_bins": 312,
+    "signed_margin_floor": 0.003633885,
+    "slope_rank_at_zero": 8
+  },
+  "cases": {
+    "321/signed": {
+      "paired_posts": 270557,
+      "distinct_entries": 951,
+      "opening": 4061,
+      "signed_codes": 24,
+      "axes_per_home": 12,
+      "checks": 196608,
+      "trials": 21504,
+      "copies": 69888,
+      "writes": [
+        223151,
+        240815,
+        419,
+        407,
+        3479,
+        44194,
+        23446,
+        406,
+        406,
+        394,
+        418,
+        418,
+        405,
+        393,
+        393,
+        394,
+        395,
+        394,
+        393,
+        394
+      ]
+    },
+    "321/control": {
+      "paired_posts": 270557,
+      "distinct_entries": 951,
+      "opening": 4061,
+      "signed_codes": 24,
+      "axes_per_home": 12,
+      "checks": 196608,
+      "trials": 21504,
+      "copies": 69888,
+      "writes": [
+        223151,
+        240815,
+        419,
+        407,
+        3479,
+        44194,
+        23446,
+        406,
+        406,
+        394,
+        418,
+        418,
+        405,
+        393,
+        393,
+        394,
+        395,
+        394,
+        393,
+        394
+      ]
+    },
+    "881/signed": {
+      "paired_posts": 270557,
+      "distinct_entries": 964,
+      "opening": 4061,
+      "signed_codes": 24,
+      "axes_per_home": 12,
+      "checks": 196608,
+      "trials": 21504,
+      "copies": 69888,
+      "writes": [
+        223151,
+        240815,
+        419,
+        407,
+        3479,
+        44194,
+        23446,
+        406,
+        406,
+        394,
+        418,
+        418,
+        405,
+        393,
+        393,
+        394,
+        395,
+        394,
+        393,
+        394
+      ]
+    },
+    "881/control": {
+      "paired_posts": 270557,
+      "distinct_entries": 964,
+      "opening": 4061,
+      "signed_codes": 24,
+      "axes_per_home": 12,
+      "checks": 196608,
+      "trials": 21504,
+      "copies": 69888,
+      "writes": [
+        223151,
+        240815,
+        419,
+        407,
+        3479,
+        44194,
+        23446,
+        406,
+        406,
+        394,
+        418,
+        418,
+        405,
+        393,
+        393,
+        394,
+        395,
+        394,
+        393,
+        394
+      ]
+    }
+  },
+  "alternative": {
+    "epsilon": "1/65536",
+    "displacement_bound": 0.0021125,
+    "additional_hold": 16,
+    "fold": [
+      0,
+      0
+    ],
+    "perturbed": [
+      -1,
+      1
+    ]
+  },
+  "control_nonnegative_ratios": {
+    "sharp": 30,
+    "weak": 2
+  }
+}

@@ -2,7 +2,7 @@
 
 [Hinge](../README.md) · [First readings](README.md) · [Two-repair plan](PAIR_PLAN.md) · [Four-input plan](BLOCK_PLAN.md)
 
-**Both outputs of one weak check occur as signed responses of the Hinge wave.** The homes can recover a pair of numbers even if the output label is lost. Both signs arrive. The law gives the reader no choice of one sign with its quantum probability. Reusing the same reader at the next interval fails. Hinge remains a candidate and the final law is open.
+**Both outputs of one weak check occur as signed responses of the Hinge wave.** The homes can recover a pair of numbers even if the output label is lost. The free wave gives this reader both outputs together. The separate [signed service](../SERVICE.md) supplies a rule for choosing. Reusing the same reader at the next interval fails. Hinge remains a candidate and the final law is open.
 
 ## 1 · Substrate
 
@@ -83,7 +83,7 @@ On each four-by-four set an always agreeing pair must be constant. Otherwise one
 
 ## Why the same reader cannot keep doing this
 
-Keep the wave running unchanged. Apply the same signed exchange on batch four. For means take the fourth change less twice the second. Compare each four-column map against **every** $K_u K_v$ up to any common nonzero gain. There are zero matches for either reader in all listed settings. For example, on the separated Level 2 layout at seed 611003 with ordinary priority the lane map is $8I-5wA$. The mean map is $20I-21wA$ for literal Hinge and $4I-21wA$ for flat. [Regression controls](test_refinement.py) also accept all genuine products with a negative scale.
+Keep the wave running unchanged. Apply the same signed exchange on batch four. For means take the fourth change less twice the second. Compare each four-column map against **every** $K_u K_v$ up to any common nonzero gain. There are zero matches for either reader in all listed settings. For example, on the separated Level 2 layout at seed 611003 with ordinary priority the lane map is $8I-5wA$. The mean map is $20I-21wA$ for literal Hinge and $4I-21wA$ for flat. [Regression controls](test_routes.py) also accept all genuine products with a negative scale.
 
 There is a general obstruction for a fixed finite screen. Divide each wave step by three. The local matrix is a reflection and delivery a signed permutation. Any fixed cadence therefore gives an orthogonal matrix $U$. Let $d$ be its number of distinct complex eigenvalues. Take a fixed linear encoding $E$ and reader $R$. A fixed finite window of linear readings can be absorbed into $R$.
 

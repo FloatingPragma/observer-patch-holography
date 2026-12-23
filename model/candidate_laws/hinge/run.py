@@ -52,9 +52,13 @@ def targets(screen, rule):
 
 
 def observers(screen, count, seed):
-    """The fifteen homes at corners 0, 1 and 2, then homes drawn by the seed."""
+    """The fifteen homes at corners 0, 1 and 2, then homes drawn by the seed.
+
+    The draws do not depend on the count for counts up to 128, so a shorter
+    list is the beginning of a longer one.
+    """
     fixed = np.nonzero(np.isin(screen.homes, (0, 1, 2)).any(axis=1))[0]
-    draw = law.splitmix(seed ^ 0x0B5E, 4 * count) % np.uint64(screen.n_homes)
+    draw = law.splitmix(seed ^ 0x0B5E, max(512, 4 * count)) % np.uint64(screen.n_homes)
     _, first = np.unique(draw, return_index=True)
     drawn = draw[np.sort(first)].astype(np.int64)
     drawn = drawn[~np.isin(drawn, fixed)]

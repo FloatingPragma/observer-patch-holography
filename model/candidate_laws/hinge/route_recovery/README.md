@@ -42,7 +42,7 @@ The [inverse](means.py) uses only the first averages of the outer children. It a
 
 ### How much one history can hide
 
-The [counterexamples](test_refinement.py) give the exact frame masks and seeds. On Level 1, two openings of the same rule with counts 3 differ on 36 links and give identical first means. This happens for each rule. Across opposite rules, 60 links can differ while counts and first means agree. The second means differ at 26 homes in that pair. The two-preparation bound is sharp for the first-mean problem over the refined family.
+The [counterexamples](test_routes.py) give the exact frame masks and seeds. On Level 1, two openings of the same rule with counts 3 differ on 36 links and give identical first means. This happens for each rule. Across opposite rules, 60 links can differ while counts and first means agree. The second means differ at 26 homes in that pair. The two-preparation bound is sharp for the first-mean problem over the refined family.
 
 On the 20-home screen even an unlimited mean history can hide ten links. For the two exhibited openings both sign tables have $T\mathbf{1}=b$ and $Tb=-\mathbf{1}$ with the same $b$. Both start at $3\mathbf{1}$. The recurrence keeps the entire history in this common two-dimensional space. Individual receipts distinguish the tables in the first batch.
 
@@ -71,11 +71,11 @@ There is also a direct return test. Start settled, reverse a spoke of the source
 Run from the repository root with the pinned Python dependencies.
 
 ~~~sh
-python -B -m model.candidate_laws.hinge.refinement.replay
-python -B -m model.candidate_laws.hinge.refinement.means
-python -B -m model.candidate_laws.hinge.refinement.pairs
-python -B -m model.candidate_laws.hinge.refinement.blocks
-python -B -m model.candidate_laws.hinge.refinement.reports
+python -B -m model.candidate_laws.hinge.route_recovery.replay
+python -B -m model.candidate_laws.hinge.route_recovery.means
+python -B -m model.candidate_laws.hinge.route_recovery.pairs
+python -B -m model.candidate_laws.hinge.route_recovery.blocks
+python -B -m model.candidate_laws.hinge.route_recovery.reports
 python -B -m pytest -q -W error model/candidate_laws/hinge
 ~~~
 

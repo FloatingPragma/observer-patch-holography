@@ -1,0 +1,72 @@
+{
+  "classes": 21264,
+  "distinct_rates": 62,
+  "helper_calibration": [
+    "16/25",
+    "64/125"
+  ],
+  "min_gap": {
+    "sharp_disjoint": "1/13",
+    "sharp_overlap": "8/5",
+    "weak_disjoint": "128/125",
+    "weak_overlap": "8/21"
+  },
+  "nonfair_examples": {
+    "sharp_disjoint": [
+      "IYIII",
+      "XIIII",
+      "16/25",
+      "8/17",
+      "1",
+      "17/25"
+    ],
+    "sharp_overlap": [
+      "XIIII",
+      "XIIXI",
+      "16/25",
+      "1",
+      "-1",
+      "41/50"
+    ],
+    "weak_overlap": [
+      "XZIII",
+      "IZIII",
+      "4/5",
+      "20/21",
+      "20/61",
+      "189/250"
+    ]
+  },
+  "numerical_rates": 59,
+  "paths": 106240,
+  "programs": 80,
+  "redundant_monitors": 6552,
+  "retained_fair": 32,
+  "retained_fair_suffixes": [
+    [
+      "IXIII",
+      "YIIII"
+    ],
+    [
+      "IXIII",
+      "ZIIII"
+    ]
+  ],
+  "unconstrained_by_witness": {
+    "blank": 80,
+    "disjoint": 5024,
+    "overlap": 5144
+  },
+  "widths": {
+    "1": 14192,
+    "2": 6840
+  },
+  "witnesses": {
+    "sharp_blank": 80,
+    "sharp_disjoint": 10576,
+    "sharp_overlap": 4720,
+    "sharp_support": 152,
+    "weak_disjoint": 1536,
+    "weak_overlap": 4200
+  }
+}

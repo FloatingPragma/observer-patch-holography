@@ -1,24 +1,28 @@
 # Hinge
 
-[Scorecard](SCORECARD.md) · [Larger screens](SPHERES.md) · [Settlement and wave](law.py) · [Exact run](run.py) · [Signed check](memory.py) · [Screen](screen.py) · [Tests](test_hinge.py)
+[Scorecard](SCORECARD.md) · [Proofs and receipts](PROOFS.md) · [Larger screens](SPHERES.md) · [Settlement and wave](law.py) · [Exact run](run.py) · [Signed check](memory.py) · [Screen](screen.py) · [Tests](test_hinge.py)
 
 **Neighbouring cells of the holographic screen keep one sign on the link between them. Local repair makes the signs around every corner agree, every repair leaves a count, the counts start a reversible wave, and a new question between neighbours is answered by a signed check that keeps or weakens earlier predictions.** Hinge is the leading research candidate for the repair law. It is a candidate. The final law has not been found.
 
 ## Status
 
+**Agreement and probability.** With the [marked 20 and 80 cells](MEANING.md), the two authors recover the same signed question after subdivision, even when a different child answers. [Maximum randomness](PROJECTION.md) selects the complete issued probabilities if hiding a reply preserves the mean of a compatible comparison. Agreement of the two authors alone permits a higher-entropy alternative.
+
 **Established on a screen of 20 cells.** Local repair settles every corner from any starting signs. Both cells of a link hold the same record of every sign. The wave is reversible and its readings identify which links were repaired. The signed check gives the probabilities of quantum measurement for the tested questions, including the 9 in 10 agreement of two cells after one weak check. The order of all recorded events fits a chart with three space dimensions and one time dimension.
 
 **Postulated, so it counts as an input.** The signed check is one of the law's four rules, and it is the update rule of a quantum measurement. The quantum probabilities above therefore follow by construction. They confirm the rule and are no evidence that quantum behaviour comes out of repair. In the 20-cell run the check also works on a memory of its own and never touches the signs and packets of the screen. The result OPH needs is the same numbers from two cells that use only their own signs and packets.
 
-**What the cells can recover.** On refined Hinge screens the homes can tell the two corner rules apart from their own averages. Two controlled openings determine every link sign. Across a divided side the flat control carries the same signed comparison on either route. Literal Hinge cancels it in the sum. [Proof and replays](refinement/README.md).
+**What the cells can recover.** On refined Hinge screens the homes can tell the two corner rules apart from their own averages. Two controlled openings determine every link sign. Across a divided side the flat control carries the same signed comparison on either route. Literal Hinge cancels it in the sum. This tests a scalar on two paths. The [marked page comparison](MEANING.md) uses a specified route and a different reading. [Proof and replays](route_recovery/README.md).
 
-**How far the wave goes.** Opposite repairs can reinforce or cancel. With a chosen set of inputs and receivers the returns give both linear maps of one weak check. Both outputs arrive together. The same reader fails on the next interval. [What can be recovered when the sign is lost](refinement/TRANSFER.md).
+**How far the wave goes.** Opposite repairs can reinforce or cancel. With a chosen set of inputs and receivers the returns give both linear maps of one weak check. Both outputs arrive together. The same reader fails on the next interval. [What can be recovered when the sign is lost](route_recovery/TRANSFER.md).
 
 **Provided by the experiment.** The questions, the private randomness, the joint memory of the checked cells and the order in which corners are repaired (a tree chosen in advance) belong to the test and are no part of the law. The gauge algebra is established for the actuator that delivers the signs, taken from the earlier candidate Fold.
 
 **Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
 
-**New on larger screens.** The 20-cell rule does not say what a corner with six cells should do, and the answer changes the physics. Read literally ("every corner vote is +1") the settled screen holds a wave in place beside each of its twelve five-cell corners and nowhere else. With the opposite vote at six-cell corners nothing stays. [Results for screens up to 1,310,720 cells](SPHERES.md).
+**A wave that stays near a corner.** On the 20,480-cell screen, [three groups of observers](THREE_REGIONS.md) identify the release region on all 256 successive arrivals. Their readings nearly reverse after 16 arrivals and return after 32. An [integer proof](RETENTION.md) guarantees a changing signal near the corner through ten million arrivals. The corner itself can trap a wave. Changing the vote at six-cell corners makes the detector lose the release region on most late comparisons. The original 20-cell rule leaves that vote unspecified. [Larger screens](SPHERES.md) reach 5,242,880 cells.
+
+**Other observer tests.** [Four neighbours recover the opening](PANELS.md) · [The two-frequency clock](PHASE_READOUT.md) · [Sharp parity under supplied checks](SIGNED_INSTRUMENT.md) · [Exterior information and entropy](ENTROPY_SECTOR.md) · [A conditional range prediction](RANGES.md)
 
 ## The rule
 
