@@ -13,7 +13,7 @@ from .run import SEEDS, release
 
 def test_scorecard():
     card = Path(__file__).with_name("SCORECARD.md").read_text()
-    check_card(card)
+    check_card(card, archived=True)
     assert card.count("| Deferred |") == 31
 
 
