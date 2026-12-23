@@ -6,6 +6,8 @@
 
 ## One erased choice
 
+The [single-release test](DIAL.md) uses the same erasure to check whether two terminal signs can carry an exact count.
+
 Let $I$ pass one tip unchanged. The reader can continue with any registered experiment, including comparisons with other retained tips. Use three proper half turns $R_X,R_Y,R_Z$ in the tip chart. Two different ones compose to the third. Fold's [port turns](../frames.py) contain five groups of this form. We use the first in permutation order. Each nonconstant sign on a four-group is positive at the identity and one half turn, negative at the other two. Assign these three signs to the three components of a question. This is a declared calibration of the logical chart. It specifies how the controller transforms later settings on this tip. A passive renaming of a home leaves the experiment unchanged.
 
 Write $D_i$ for reading axis $i$, passing on only a fresh signed pole along $i$ and leaving the result unavailable to the continuation. Compare it with $T_i$, a fair choice between $I$ and $R_i$ whose setting is hidden. In this experiment a separate X question on a Z helper supplies the fair sign. The controller applies the chart change to **every** later use of the first tip, including its part of a parity. The final reader receives four signs only. This is an information restriction at the reader. A home with the entire journal can distinguish the procedures.
