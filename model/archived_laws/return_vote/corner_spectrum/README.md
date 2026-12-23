@@ -29,8 +29,8 @@ On the positive case at 80 homes the fitted alternative does better. The four re
 From the repository root with model requirements installed, choose a fresh writable RUN directory.
 
 ```sh
-m=model.candidate_laws.return_vote.corner_spectrum
+m=model.archived_laws.return_vote.corner_spectrum
 python -B -m "$m.generate" "$RUN" --workers 4
 python -B -m "$m.measure" "$RUN"
-python -B -m pytest -q model/candidate_laws/return_vote/corner_spectrum
+python -B -m pytest -q model/archived_laws/return_vote/corner_spectrum
 ```

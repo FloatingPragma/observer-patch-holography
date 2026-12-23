@@ -1,0 +1,38 @@
+# Fold
+
+[Scorecard](SCORECARD.md) · [Experiments](EXPERIMENTS.md) · [Screen](ARCHITECTURE.md) · [Actuator](PROBES.md) · [Quantum argument](QUANTUM.md) · [Entropy](A3.md) · [Lean](lean/README.md)
+
+**Two neighbours compare two random lines, record one agreed sign and keep the predictions that can survive that answer.** Fold is a candidate repair law for a finite screen. It tests how two observers who write only classical signs can answer a new question about an earlier preparation.
+
+## How an answer is made
+
+A detector asks for one direction sign or the product of two signs. Its earlier settings and settled answers determine three numbers. They predict the next comparison along the three calibrated axes. Denote this vector by $r$ and the direction being asked about by $d$.
+
+1. Each author proposes an independently oriented line. Compare the two absolute projections on $r$. Use a fixed ordering axis at zero strength.
+2. If the smaller projection is below the larger times $\|r\|$, orient the better aligned line toward $r$ and use its sign along $d$. Otherwise use the other line's original sign along $d$. At zero strength use this second case.
+3. Both authors drive the signed command at axis 0 of the marked chart. Each reads two calibrated columns. Compare the readings in the common chart. A disagreement is an error. A blank creates no record.
+4. Send the pair around its corner and forward fresh entries until delivery stops. Count one local addition per received pulse. Only a delivered answer can advance the experiment.
+5. When an answer makes two future comparisons equal up to sign, preserve their compatible total and split it according to the answer. Remove incompatible contrasts. Normalize by the weight of the observed branch. The [update table](play.py) specifies exactly what this instruction retains.
+
+The [contest](law.py) makes a sign without drawing from a table of Born probabilities. The installed memory is substantial. Its sharp update has a quantum representation, and its selection argument needs extra assumptions about available comparisons and disturbance. The [derivation](QUANTUM.md) identifies them.
+
+## What changes for an observer?
+
+At homes 2, 3 and 8, the first three signs leave a choice. The observers can read two ordinary directions or compare two parities of the same preparation. The [joint test](EXPERIMENTS.md) predicts a pair of negative signs one quarter of the time on two differently prepared mixtures. It predicts zero on either of two aligned controls. No randomized choice of the ordinary final readings reproduces all three rates.
+
+The [one-seam programme](play.py) handles a general finite list of direction and parity questions. The [two-seam programme](relay.py) carries out a restricted sequence with just two surviving directions after the handoff. The tests compare their conditional answer laws, including unlikely branches. The latter programme has no general-purpose joint memory for arbitrary distant observers.
+
+[Return Vote](../../archived_laws/return_vote/README.md) generates its own questions around a closed corner. Fold supplies prepared directions, a marked encounter and registered questions. It earns its place here because a retained preparation supports a new measurement. Autonomous preparation, selection of the memory rule, physical currents, fields, clocks and gravity remain research questions. No spacetime dimension is inferred from the number of detector axes.
+
+## Reproduce
+
+In the [model environment](../../README.md), run from the repository root with Python assertions enabled.
+
+~~~sh
+python -m model.candidate_laws.fold.run
+python -m pytest -q model/candidate_laws/fold
+python -m model.evaluation.scorecard --check
+bash model/candidate_laws/fold/lean/check.sh
+~~~
+
+The replay compares regenerated packets against the stored [20-home](records/homes20.json.gz) and [80-home](records/homes80.json.gz) records and the [signs and digests](records/results.json). The trials use seeded draws for reproducibility. Exact probabilities concern independent ideal proposals. Reversing service with the same streams is a paired control.

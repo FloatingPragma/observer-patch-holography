@@ -5,7 +5,7 @@
 From the repository root run
 
 ```sh
-bash model/candidate_laws/return_vote/lean/check.sh
+bash model/archived_laws/return_vote/lean/check.sh
 ```
 
 The [runner](check.sh) uses the pinned toolchain in [Lean](../../../../Lean/README.md), builds three repository dependencies and checks the local files. The final declarations print the axioms they depend on. Pass `--one-pass` to load Mathlib once and check the same declarations in one compilation unit. The default run also checks the imports between the local modules.

@@ -26,7 +26,7 @@ The [intermediate bias test](biased.py) uses 512 fresh bookings from 23126001 th
 
 ### Removing the analogue threshold
 
-The [binary version](SIGNS.md) accesses each prepared port through signs only. It steers probes to bracket each decision. Rerunning the last two settings in both orders gave the same complete deliveries on all 1,024 settlements. Compare the two detectors with `python -B -m model.candidate_laws.return_probe.binary "$RUN"` after generating the intermediate-bias panel. This removes the analogue output requirement while retaining the extra control of probe directions.
+The [binary version](SIGNS.md) accesses each prepared port through signs only. It steers probes to bracket each decision. Rerunning the last two settings in both orders gave the same complete deliveries on all 1,024 settlements. Compare the two detectors with `python -B -m model.archived_laws.return_probe.binary "$RUN"` after generating the intermediate-bias panel. This removes the analogue output requirement while retaining the extra control of probe directions.
 
 ### What the handover between two questions preserves
 
@@ -41,7 +41,7 @@ The [receipts](sequential.json) cover 512 new bookings from 23127001 through 231
 
 Finite entries are natural log likelihood ratios. The planned thresholds were 6.91 rounded upwards. No arm produced an event excluded by its own prediction. The 444 trials form a subset. The second test there checks the disturbance of certain inputs, including coherent combinations of both pole alternatives. A different measurement or access to private comparison bits would require a new check.
 
-Generate a fresh panel with `python -B -m model.candidate_laws.return_probe.panel "$RUN" --memory`. Then use `python -B -m model.candidate_laws.return_probe.sequential "$RUN"`. The [reader](sequential.py) builds the two competing operations separately from the real detector and checks every paired word and trial.
+Generate a fresh panel with `python -B -m model.archived_laws.return_probe.panel "$RUN" --memory`. Then use `python -B -m model.archived_laws.return_probe.sequential "$RUN"`. The [reader](sequential.py) builds the two competing operations separately from the real detector and checks every paired word and trial.
 
 ### Extending the result to all public additions
 
@@ -49,7 +49,7 @@ The [complete-book calculation](RELEASE.md) finds a limitation of every one-vote
 
 The [release variant](release.py) writes a complete fresh vote aligned to the answer, leaving the proposal history private. Observer 3 finds 368 matching neighbours among 2,078 positive results, 357 among 2,053 negative results and 365 among 2,013 zeros. The natural log likelihood ratios for the conditional vote against uniform independent neighbours are 92.60, 86.12 and 96.66. The [checks](release.json) give two-sided binomial probabilities 0.448, 0.703 and 0.213. All target words agree across the public and one-vote witness arms. The remaining words need not agree. The 512 bookings from 23128001 through 23128512 have manifest SHA-256 `77ef2e614c1ff81ec7fac395aeb3dc2d42ebb7d1f33f013f9f26263c252e05a4`.
 
-Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --public` and `python -B -m model.candidate_laws.return_probe.publication "$RUN"` in a fresh directory. The receiver can test the first prediction with the public arm alone. The comparison with a one-vote replica checks the implementation.
+Use `python -B -m model.archived_laws.return_probe.panel "$RUN" --public` and `python -B -m model.archived_laws.return_probe.publication "$RUN"` in a fresh directory. The receiver can test the first prediction with the public arm alone. The comparison with a one-vote replica checks the implementation.
 
 ### When is the memory fixed by the data?
 
@@ -59,7 +59,7 @@ The [complete direction trial](selection.json) uses 512 fresh bookings from 2312
 
 The [independent calculation](selection.py) also constructs two mixtures with matching premeasurement probabilities but a difference above 0.073 in one joint probability under a deliberately inconsistent update. This control passes the certain-input check. The analytic implication and the calculations on ideal tables are separate from what any one finite sample measures. The likelihood tests use the matched input witnesses. A single public recipient cannot read the private preparation.
 
-Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --follow` and `python -B -m model.candidate_laws.return_probe.selection "$RUN"` in a fresh directory.
+Use `python -B -m model.archived_laws.return_probe.panel "$RUN" --follow` and `python -B -m model.archived_laws.return_probe.selection "$RUN"` in a fresh directory.
 
 ## Resolving two different gaps
 
@@ -77,15 +77,15 @@ On 24,576 new 20-home bookings from 23200001 through 23224576, every one of the 
 
 The [nine count checks](spectrum.json) have minimum two-sided exact binomial probability 0.274 to three decimals. For the competing weights $1,z,z^2$, the best $z$ matches the observed mean index on 0, 1, 2, capped at one. This follows by differentiation in $\log z$, with second derivative minus the index variance times the sample size. Both unequal pairs pass the planned threshold of $\log 1000$ against that whole family in this basis. The equal pair gives the expected tie. These comparisons concern the new device on these preparations. Different bases, other spectra and experimental errors could give different results. A population measurement does not establish a running clock.
 
-To repeat, use a fresh directory with `python -B -m model.candidate_laws.return_probe.sharp "$RUN" --workers 4` and `python -B -m model.candidate_laws.return_probe.spectroscopy "$RUN"`.
+To repeat, use a fresh directory with `python -B -m model.archived_laws.return_probe.sharp "$RUN" --workers 4` and `python -B -m model.archived_laws.return_probe.spectroscopy "$RUN"`.
 
 ## Replay
 
 ~~~sh
-p=model.candidate_laws.return_probe
+p=model.archived_laws.return_probe
 python -B -m "$p.panel" "$RUN"
 python -B -m "$p.read" "$RUN"
-python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/return_probe
+python -B -m pytest -q -o consider_namespace_packages=true model/archived_laws/return_probe
 ~~~
 
 Use a fresh RUN directory. The reader verifies hashes, opens the journals and derives the answers from the two calibrated actuator columns. It does not use either author's private vote trace.

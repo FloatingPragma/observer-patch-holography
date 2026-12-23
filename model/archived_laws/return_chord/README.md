@@ -71,18 +71,18 @@ Every specified comparison passes the planned factor of 1,000. The minimum two-s
 
 A [further deduction](RATIO.md) from those same disks removes the per-crossing angle. If the slower rule waits an independent geometric number of ordinary majority blocks, the mean number of blocks exceeds 4.67 on the smaller panel and 1.25 on the larger one. The predicted ratio is 16. The disks do not resolve that number precisely. These comparisons concern the new apparatus and the time accumulated during its own activity. Independent physical timing remains open.
 
-**1 · Substrate.** Each booking includes three complete settlements in both processing orders with agreement of all authors and recipients. The SHA-256 digests of the manifests of uncompressed triples are `358bb9d5c1382bb7f96a533f4c4bb05346d95ce37dcff89fd7dc67dc2342ac1d` for 2,048 bookings starting at 23240001 on 20 homes and `6a21acc59892f6f62b3c9c54c4a39b6e55f4ab9d2d1a03edecaaa7f42e730e06` for 512 starting at 23243001 on 80. The second vote uses the seed plus 1,000,000. To replay use `python -B -m model.candidate_laws.return_chord.stopping "$RUN" --workers 4` and `python -B -m model.candidate_laws.return_chord.inverse "$RUN"` with a fresh RUN directory. The ratio check runs with `python -B -m model.candidate_laws.return_chord.ratio`.
+**1 · Substrate.** Each booking includes three complete settlements in both processing orders with agreement of all authors and recipients. The SHA-256 digests of the manifests of uncompressed triples are `358bb9d5c1382bb7f96a533f4c4bb05346d95ce37dcff89fd7dc67dc2342ac1d` for 2,048 bookings starting at 23240001 on 20 homes and `6a21acc59892f6f62b3c9c54c4a39b6e55f4ab9d2d1a03edecaaa7f42e730e06` for 512 starting at 23243001 on 80. The second vote uses the seed plus 1,000,000. To replay use `python -B -m model.archived_laws.return_chord.stopping "$RUN" --workers 4` and `python -B -m model.archived_laws.return_chord.inverse "$RUN"` with a fresh RUN directory. The ratio check runs with `python -B -m model.archived_laws.return_chord.ratio`.
 
 ## Replay
 
 From the repository root with model requirements installed use a fresh writable RUN directory.
 
 ~~~sh
-m=model.candidate_laws.return_chord
+m=model.archived_laws.return_chord
 python -B -m "$m.exact"
 python -B -m "$m.drive"
 python -B -m "$m.run" "$RUN" --workers 4
 python -B -m "$m.read" "$RUN"
 python -B -m "$m.audit" "$RUN"
-python -B -m pytest -q model/candidate_laws/return_chord
+python -B -m pytest -q model/archived_laws/return_chord
 ~~~
