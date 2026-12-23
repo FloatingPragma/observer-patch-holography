@@ -20,6 +20,8 @@
 
 [Hinge Return](hinge_return/README.md) tests one change to the free wave. Each reversal leaves a word at the home. Neighbours recover a delayed response even with one faulty report. The delay depends on the signal, so it cannot by itself calibrate elapsed time. [Experiment scorecard](hinge_return/SCORECARD.md)
 
+[Hinge Turn](hinge_turn/README.md) retains two lane differences in cyclic order. Two observer groups predict later readings in two separate regions. Four smooth frequency minima appear in the prepared field. Their curvature disagrees with using the same speed as the signal through zero. [Experiment scorecard](hinge_turn/SCORECARD.md)
+
 ### Leading research candidate · Fold
 
 [Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)
