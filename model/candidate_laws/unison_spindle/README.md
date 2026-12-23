@@ -438,7 +438,10 @@ both original detectors allow half the turn on the link
 even at exact agreement. A second detector phase resolves
 the split at the level of probabilities when the total
 turn is calibrated and both directions share the timing.
-An independent duration of flight remains open.
+At [one receiving home](crossing_phase/CONFIRM.md), 248 positives
+in 2,048 new repeats bound the mean low turn after opening
+below 0.14854 radians on a calibrated step of π/6. An independent
+duration of flight remains open.
 
 **Can a faster clock recover the same readings at long
 distances?** On [three proposed geometries](FREE_TURNS.md)

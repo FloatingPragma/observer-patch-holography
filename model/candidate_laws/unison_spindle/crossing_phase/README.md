@@ -60,7 +60,9 @@ These bounds exclude universal minima. They leave room for substantial delay at 
 
 In [2,048 new settlements](SINGLE.md) of L2-40234002, home 29's switched detector gave **212 positives** at write 21. Hand streams 896 through 2943 are disjoint from both previous tests. The [receipt](single.json) has manifest SHA-256 `a32257f6f8a004f11c51b761651aeac663bd7c40eddaec7a73cf9d6b30521cd3`. With independent signs, nonnegative angles and the same calibrated totals, the one-sided probability bound at error 0.001 is 0.08028. The planned upper limit on the mean low turn after opening is **0.27972 radians**. This misses the half-step threshold of π/12. It uses no matched timing between homes or detector phases.
 
-An [exact tail calculation](TAIL.md) chosen after observing 212 reduces the limit to 0.2562 radians on these same data. The count is also low compared with pure opening. Both findings need an independent check.
+An [exact tail calculation](TAIL.md) chosen after observing 212 reduces the limit to 0.2562 radians on these same data. The count is also low compared with pure opening. Both findings prompted an independent check.
+
+On the [independent confirmation](CONFIRM.md), home 29 gave **248 positives in 2,048 further runs**. The [new receipt](confirmation.json) has manifest SHA-256 `a25ff1d5ab46cfa8ec10958943842bc53a69f60d38fe64920a4bcb6f71199f68`. The prespecified upper tail under a mean of at least half the step after opening is below $2.25\times 10^{-9}$. The one-sided limit at error 0.001 is **0.14854 radians** or 28.4% of the low step, rounded upwards. Even the original bound now gives less than 0.17413 radians. The low count relative to pure opening did not recur. Neither analysis pools trials with the preceding experiments.
 
 ## 2b · Shared events
 
@@ -83,5 +85,6 @@ python -B -m "$p.replay" "$RUN/other" "$kernel"
 python -B -m "$p.detector" "$RUN/panel.npz" "$RUN/measured.json" "$REPEAT" "$MATCHED" "$RUN/other"
 python -B -m "$p.repeat" "$COLLIDER" "$RUN/repeat" "$MATCHED" "$RUN/panel.npz" "$RUN/measured.json"
 python -B -m "$p.single" "$COLLIDER" "$RUN/single" "$MATCHED" "$RUN/measured.json"
+python -B -m "$p.single" "$COLLIDER" "$RUN/confirm" "$MATCHED" "$RUN/measured.json" --confirm
 python -B -m pytest -q model/candidate_laws/unison_spindle/crossing_phase
 ~~~

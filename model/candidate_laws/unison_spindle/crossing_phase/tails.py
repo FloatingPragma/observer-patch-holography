@@ -36,3 +36,40 @@ def check(n, k):
         upper_tail(n, k, lower),
         upper_tail(n, n - k, 1 - low_opening),
     )
+
+
+def confirmation(n, k):
+    """Fixed independent sample. Invert the monotone exact test on its stated grid."""
+    if not 0 <= k <= n or n < 1:
+        raise ValueError("invalid count")
+
+    def bound(successes, rate):
+        if successes <= n * rate + 2:
+            return Fraction(1)
+        return upper_tail(n, successes, rate)
+
+    half = bound(k, Fraction(82954, 10**6))
+    # Under opening, *each* probability lies in the same interval.
+    # Monotonicity then suffices even for counts near the mean.
+    high = upper_tail(n, k, Fraction(121962, 10**6)) if k else Fraction(1)
+    low = upper_tail(n, n - k, 1 - Fraction(121959, 10**6)) if k < n else Fraction(1)
+    grid = 100000
+    left, right = 0, grid
+    while right - left > 1:
+        middle = (left + right) // 2
+        if bound(k, Fraction(middle, grid)) < Fraction(1, 1000):
+            left = middle
+        else:
+            right = middle
+    lower = Fraction(left, grid)
+    limit = (Fraction(121961234, 10**9) - lower) / Fraction(149, 1000)
+    return dict(
+        half_tail=float(half),
+        reject_half=half < Fraction(1, 1000),
+        opening_low_tail=float(low),
+        opening_high_tail=float(high),
+        reject_opening=min(low, high) < Fraction(1, 2000),
+        lower=float(lower),
+        upper_radians=float(limit) if limit >= 0 else None,
+        empty_interval=limit < 0,
+    )
