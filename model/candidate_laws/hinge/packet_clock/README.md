@@ -1,6 +1,6 @@
 # Can a home recover its place after losing records?
 
-On larger screens, [two separate groups read the same pulse](FIELD.md) by its spatial spread and by its phases. [The mode count](FIELD_MODES.md) bounds what can move away from the twelve corners.
+On larger screens, [two separate groups read the same pulse](FIELD.md) by its spatial spread and by its phases. A home can also [read a range](RANGE.md) on a prepared line. The [moving detector test](MOTION.md) separates recovery of a message from concentration of the pulse. [Six stations](ERASURE.md) reconstruct each of four missing counts. [The mode count](FIELD_MODES.md) bounds what can move away from the twelve corners.
 
 [Hinge](../README.md) · [Plan and revisions](PLAN.md) · [Receipts](receipts.json) · [Replay](replay.py) · [Tests](test_clock.py) · [Source and propagation](PROPAGATION.md)
 
