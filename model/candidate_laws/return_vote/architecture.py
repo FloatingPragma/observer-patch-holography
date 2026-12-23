@@ -289,12 +289,29 @@ def archive_check(data, seed):
             assert len(delta) == len(page) > 0
             log.append((wave, delta))
         book = {}
-        assert checkpoint(log, 0) == book
-        for n, (_, delta) in enumerate(log, 1):
-            assert book.keys().isdisjoint(delta)
-            book.update(delta)
-            assert checkpoint(log, n) == book
-            count += 1
+        # Independently identify each side by the two native home triangles.
+        # Later exports must never leak onto an unrelated gateway.
+        sides = {}
+        for p in frames.ports:
+            other = data.gateway.get((h, p))
+            if other is not None:
+                sides[p] = set(data.mesh[3][h]) & set(data.mesh[3][other])
+                assert len(sides[p]) == 2
+        for n in range(len(log) + 1):
+            if n:
+                _, delta = log[n - 1]
+                assert book.keys().isdisjoint(delta)
+                book.update(delta)
+                count += 1
+            current = checkpoint(log, n)
+            assert current == book
+            for p in frames.ports:
+                expected = (
+                    {k: v for k, v in book.items() if k[0] in sides[p]}
+                    if p in sides
+                    else {}
+                )
+                assert readback(data, h, p, current) == expected, "Port readback mismatch"
         assert set(log[0][1]) == {k for k, pair in data.desk.items() if h in pair}
         assert [wave for wave, _ in log[:3]] == [0, 1, 2]
         local[h] = checkpoint(log, 3)

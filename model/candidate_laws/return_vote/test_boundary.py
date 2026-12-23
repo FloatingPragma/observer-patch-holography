@@ -7,8 +7,9 @@ import re
 
 import numpy as np
 import pytest
+from flint import ctx
 
-from . import frames, instrument
+from . import frames, instrument, law
 from ...executable_model import carrier
 
 ROOT = Path(__file__).resolve().parents[3] / "Lean"
@@ -47,6 +48,31 @@ def test_boundary_and_wrong_order_controls():
         packet(((a, c, b), *frames.faces[1:]), frames.lean)
     with pytest.raises(AssertionError):
         packet(frames.faces, (frames.lean[1], frames.lean[0], *frames.lean[2:]))
+
+
+def test_proposal_axes_and_turns_have_the_basis_orientation():
+    # The ballot and the Lean basis use different port numbers. A mirror keeps
+    # every scalar product, including the probabilities in projection.py.
+    faces = {tuple(frames.lean.index(i) for i in face) for face in frames.faces}
+    cycles = {t[j:] + t[:j] for t in faces for j in range(3)}
+    assert len(set(frames.turns)) == 60
+    for g in frames.turns:
+        assert {tuple(g[i] for i in t) for t in cycles} == cycles
+
+    def check_handedness(axes):
+        for a, b, c in faces:
+            x, y, z = axes[a], axes[b], axes[c]
+            det = sum(
+                x[i] * (y[(i + 1) % 3] * z[i - 1] - y[i - 1] * z[(i + 1) % 3])
+                for i in range(3)
+            )
+            assert det > 0, "Reversed proposal frame"
+
+    with ctx.workprec(160):
+        axes = law.unit_axes()
+        check_handedness(axes)
+        with pytest.raises(AssertionError, match="Reversed proposal frame"):
+            check_handedness([(-x, y, z) for x, y, z in axes])
 
 
 def test_all_commands_all_charts():
