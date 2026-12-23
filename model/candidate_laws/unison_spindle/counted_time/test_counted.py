@@ -135,3 +135,20 @@ def test_pairs():
         assert table.count(0, j, 16) == direct_pairs(parents.tolist(), 0, j, 16)
     assert result["front"]["stationary"]["24"]["pass_count"] == 320
     assert result["front"]["displaced"]["12"]["pass_count"] == 0
+
+
+def test_mixed_readers():
+    from . import mixtures
+
+    parents = graph(2)
+    result = mixtures.compare(parents)
+    assert result == json.loads((c.HERE / "mixtures.json").read_bytes())
+    for group in result.values():
+        for stat in group.values():
+            assert stat["excluded"] == 320
+            assert Fraction(stat["minimum"]) > Fraction(7, 5)
+    four = mixtures.compare(parents, m=4)
+    assert four["centre"]["front"]["excluded"] == 0
+    assert four["source"]["front"]["excluded"] == 0
+    with pytest.raises(ValueError, match="outside"):
+        mixtures.compare(parents, m=6)
