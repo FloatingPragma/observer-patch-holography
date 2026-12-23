@@ -66,6 +66,8 @@ The [two cancellation trails](DRAIN.md) start with equal total work, 18 halves a
 
 The [five-listener experiment](face/README.md) removes the restriction to one deposit. On the specified price interval, four return probabilities at each home of one face determine every rate. At a uniform point, fewer than five listeners leave a direction invisible to first order at every count. The three finite surveys each recover a unique profile and predict ready answers throughout the graph and paid returns at the fifteen other homes. The known graph, the charged probe and the measured rates still admit a description using only local transmission.
 
+A [six-stop follow-up](face_inverse/README.md) asks how many launches those five listeners need. On a replay of the three preparations, the [staged survey](face_inverse/UNIFORM.md) recovered all 60 prices from 35,389,440 neutral launches. The price alphabet, contact graph and detector are supplied.
+
 ## Replay
 
 The experiments ran from a local [Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/b07fd7d1359da63afd2a4ce163e7583ede3d5e72) with the OPH repository on PYTHONPATH. The OPH Python implementation here executes the entire rule. The Collider kernel does not implement Cycle. From the OPH root, or with that root on PYTHONPATH, replay and compare the uncompressed records.

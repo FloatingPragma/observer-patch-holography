@@ -18,7 +18,7 @@ Report synthetic full and half budgets separately.
 
 ## 2a · Observer measurements
 
-Use the [archived protocol](../../model/archived_laws/duet/experiments/duet_cycle/face/PLAN.md)
+Use the [archived protocol](../face/PLAN.md)
 with the same opening seeds [20261222,224,i] for i = 0,1,2.
 Check contacts and transfers against the archive. Use NumPy default_rng
 with [20261222,139900,j,i,h,n] for each independent series. Use j = 1 for

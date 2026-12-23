@@ -122,9 +122,9 @@ All commands run from the repository root. Compare parsed JSON values.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
-M=research.duet_face_inverse
+M=model.archived_laws.duet.experiments.duet_cycle.face_inverse
 CHECK=$(mktemp -d)
 python -B -m "$M.half" > "$CHECK/half.json"
-python -B -m pytest -q -W error -o consider_namespace_packages=true research/duet_face_inverse
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/archived_laws/duet/experiments/duet_cycle/face_inverse
 python -B -m "$M.half_replay" "$OUT/run" > "$CHECK/half_replay.json"
 ```

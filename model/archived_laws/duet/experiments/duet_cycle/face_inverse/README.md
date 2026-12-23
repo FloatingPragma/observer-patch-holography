@@ -3,7 +3,7 @@
 Homes 0 through 4 shared only counts of positive returns to the emitter.
 In three fresh detector runs of **archived Duet Cycle, Level 0**, they
 recovered all 60 prices with 80,609,280 neutral launches. The
-[historical survey](../../model/archived_laws/duet/experiments/duet_cycle/face/README.md)
+[historical survey](../face/README.md)
 used 1,165,885,440. The saving is a factor of **14.4634**. Each listener
 used six stops instead of four. The graph, price rule, stops, detector,
 randomness and interventions are supplied. The final law remains open.
@@ -17,7 +17,7 @@ randomness and interventions are supplied. The final law remains open.
 
 ## 2a · What the listeners can infer
 
-The [return identity](../../model/archived_laws/duet/experiments/duet_cycle/READINGS.md)
+The [return identity](../READINGS.md)
 gives the positive probability as the square of the diagonal amplitude
 of $T_n(R)$, where $R=I+(A/3-I)X$, $A$ is contact adjacency and
 $X=\mathrm{diag}(x)$. Conjugating by $\sqrt X$ gives the symmetric
@@ -208,7 +208,7 @@ inverse. Whether four can attain this launch budget remains open.
 ## Offline replay
 
 From the repository root at this branch, use CPython 3.12 and the
-[pinned environment](../../requirements.txt). The archived imports use
+[pinned environment](../../../../../../requirements.txt). The archived imports use
 the repository compatibility path. The first group takes no detector
 samples. Compare JSON by parsed values with tolerance for floating-point
 diagnostics. The second group creates a fresh external directory and
@@ -217,9 +217,8 @@ replays the fixed streams. Keep raw data outside Git.
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 OUT=$(mktemp -d)
-D=research/duet_face_inverse
-M=research.duet_face_inverse
-python -B -m pytest -q -W error -o consider_namespace_packages=true "$D" model/archived_laws/duet/experiments/duet_cycle
+M=model.archived_laws.duet.experiments.duet_cycle.face_inverse
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/archived_laws/duet/experiments/duet_cycle
 python -B -m model.candidate_laws.duet.experiments.duet_cycle.face.certify
 python -B -m "$M.exact" > "$OUT/exact.json"
 python -B -m "$M.separate" > "$OUT/separation.json"

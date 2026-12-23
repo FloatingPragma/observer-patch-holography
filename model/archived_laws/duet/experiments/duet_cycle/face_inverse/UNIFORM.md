@@ -61,7 +61,7 @@ interval rules remain open.
 For any finite family of profiles let $p_c(a)$ be the predicted success
 probability of profile $a$ in channel $c$. Here the channels are
 listener and stop pairs, with probabilities from the [diagonal return
-identity](../../model/archived_laws/duet/experiments/duet_cycle/READINGS.md).
+identity](../READINGS.md).
 At each exposure, the [integer acceptance range](HALF.md#integer-acceptance-ranges)
 is a closed interval of counts. A report retaining two profiles exists
 exactly when the ranges intersect in every channel. One can choose
@@ -299,7 +299,7 @@ these bounds proves the two cost minima and uniqueness.
 The replay uses 35,389,440 launches and 245,760,000 exchanges over the
 three openings, for a launch reduction factor of 32.94 against the
 historical schedule. It recovers all 60 prices and reproduces the sealed
-predictions. Run `python -B -m research.duet_face_inverse.staged`
+predictions. Run `python -B -m model.archived_laws.duet.experiments.duet_cycle.face_inverse.staged`
 for the early certificate, appending the original run directory for
 the descriptive replay.
 
@@ -320,13 +320,13 @@ of 64 suffixes and keeps one prefix group in memory.
 
 ~~~sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
-D=research/duet_face_inverse
-M=research.duet_face_inverse
+D=model/archived_laws/duet/experiments/duet_cycle/face_inverse
+M=model.archived_laws.duet.experiments.duet_cycle.face_inverse
 WORK=$(mktemp -d "$HOME/duet-scan.XXXXXXXX")
 export TMPDIR="$WORK" DUET_SCAN="$WORK/scan"
 g++ -std=c++17 -O3 -march=native -ffp-contract=off -Wall -Wextra -Werror "$D/scan.cpp" -o "$DUET_SCAN"
 python -B -m "$M.uniform" --scan "$DUET_SCAN" --search > "$WORK/uniform.json"
-python -B -m pytest -q -W error -o consider_namespace_packages=true "$D" model/archived_laws/duet/experiments/duet_cycle
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/archived_laws/duet/experiments/duet_cycle
 ~~~
 
 Omitting `--search` checks the optimum directly and skips the exploratory

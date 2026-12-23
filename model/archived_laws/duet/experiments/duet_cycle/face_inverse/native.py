@@ -117,7 +117,7 @@ def run(folder):
         save(folder/f"survey-{i}.json", reports)
         # One fresh reader per anonymous table. No filename or run index.
         output = subprocess.check_output(
-            [sys.executable, "-B", "-m", "research.duet_face_inverse.reader"],
+            [sys.executable, "-B", "-m", f"{__package__}.reader"],
             input=encode(public(reports)))
         predictions.append(json.loads(output))
         print("Survey complete", i, flush=True)
