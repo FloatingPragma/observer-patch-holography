@@ -1,7 +1,6 @@
 """Separate simultaneous tree-side launches from a single home on Hinge."""
 
 from collections import Counter
-from hashlib import sha256
 from itertools import product
 import json
 
@@ -20,17 +19,17 @@ LISTEN = STATIONS[7:] + SOURCES[:1]
 SETTINGS = tuple(product(range(2), repeat=len(SOURCES)))
 
 
-def links(s):
+def links(s, stations=STATIONS):
     parent, _ = law.tree(s)
     child = np.flatnonzero(parent >= 0)
     h, k = s.slot(child, parent[child])
     result = {}
     for i, j in zip(h, s.across[h, k], strict=True):
-        if i in STATIONS:
+        if i in stations:
             result.setdefault(int(i), []).append(int(j))
-        if j in STATIONS:
+        if j in stations:
             result.setdefault(int(j), []).append(int(i))
-    return {i: tuple(sorted(result[i])) for i in STATIONS}
+    return {i: tuple(sorted(result[i])) for i in stations}
 
 
 def samples(words):
@@ -38,7 +37,7 @@ def samples(words):
     return x[4:] - 12 * x[3:-1] + 70 * x[2:-2] - 972 * x[1:-3] + 6561 * x[:-4]
 
 
-def observe(s, opening, selected, tree, digest):
+def measured(s, opening, selected, tree, digest):
     op = opening
     ends = set()
     for i in selected:
@@ -57,6 +56,11 @@ def observe(s, opening, selected, tree, digest):
     observed = launches(s, book)
     assert np.array_equal(observed, counts)
     assert set(np.flatnonzero(observed != 3)) == ends
+    return book, observed
+
+
+def observe(s, opening, selected, tree, digest):
+    book, observed = measured(s, opening, selected, tree, digest)
     return np.stack([samples(book[:, h]) for h in LISTEN]), tuple(
         int(observed[i]) - 3 for i in SOURCES
     )
