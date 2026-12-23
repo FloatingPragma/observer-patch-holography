@@ -16,6 +16,8 @@
 
 **Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
 
+**On refined screens.** [Two groups of homes](packet_clock/FIELD.md) read the same interval in paired packet exchanges from spatial spread and phase. A [uniform bound](packet_clock/FIELD_MODES.md) gives exactly twelve positive frequencies above the regular band from Level 2 onward, counting multiplicity. Any combination in that sector retains part of its squared mean profile at the original corners.
+
 **A wave that stays near a corner.** On the 20,480-cell screen, [three groups of observers](THREE_REGIONS.md) identify the release region on all 256 successive arrivals. Their readings nearly reverse after 16 arrivals and return after 32. An [integer proof](RETENTION.md) guarantees a changing signal near the corner through ten million arrivals. The corner itself can trap a wave. Changing the vote at six-cell corners makes the detector lose the release region on most late comparisons. The original 20-cell rule leaves that vote unspecified. [Larger screens](SPHERES.md) reach 5,242,880 cells.
 
 **Other observer tests.** [Four neighbours recover the opening](PANELS.md) · [The two-frequency clock](PHASE_READOUT.md) · [Count across gaps and recover damaged records](packet_clock/README.md) · [Sharp parity under supplied checks](SIGNED_INSTRUMENT.md) · [Exterior information and entropy](ENTROPY_SECTOR.md) · [A conditional range prediction](RANGES.md)

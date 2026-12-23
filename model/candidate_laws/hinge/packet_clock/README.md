@@ -1,5 +1,7 @@
 # Can a home recover its place after losing records?
 
+On larger screens, [two separate groups read the same pulse](FIELD.md) by its spatial spread and by its phases. [The mode count](FIELD_MODES.md) bounds what can move away from the twelve corners.
+
 [Hinge](../README.md) · [Plan and revisions](PLAN.md) · [Receipts](receipts.json) · [Replay](replay.py) · [Tests](test_clock.py) · [Source and propagation](PROPAGATION.md)
 
 **On Hinge's 20-home screen, a home can count the advances between two unnumbered windows of six incoming triplets each.** It uses the integers as received. The reader needs neither the intervening packets nor their number. The same records support a classical error-correcting code. Both results concern the uninterrupted free wave of this candidate. The final law remains open.
