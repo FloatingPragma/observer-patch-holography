@@ -12,6 +12,7 @@ The [source test](SOURCE.md) distinguishes a phase change from a change that no 
 The [circuit of five homes](RING.md) separates four source positions and predicts independent pair readings.
 The [response cone](CONE.md) follows from the same signed filters. The [closed sequence](ROTATION.md) measures the rotation they leave behind.
 The [joint detector](PAIRS.md) measures the form independently from two public signs.
+The [local comparison](LOCAL.md) finds a positive norm with every previous answer retained.
 
 Let $I$ pass one tip unchanged. The reader can continue with any registered experiment, including comparisons with other retained tips. Use three proper half turns $R_X,R_Y,R_Z$ in the tip chart. Two different ones compose to the third. Fold's [port turns](../frames.py) contain five groups of this form. We use the first in permutation order. Each nonconstant sign on a four-group is positive at the identity and one half turn, negative at the other two. Assign these three signs to the three components of a question. This is a declared calibration of the logical chart. It specifies how the controller transforms later settings on this tip. A passive renaming of a home leaves the experiment unchanged.
 
