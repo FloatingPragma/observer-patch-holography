@@ -1,0 +1,5 @@
+# Fresh comparison after one unresolved rotation
+
+The original [plan](BOOST_PLAN.md) missed one of eight active exclusions. On 20 homes the mirror setting with X preparation and Z readout had 126 positive and 72 negative signs in 198 closures. The conditional mean 3/11 has radius 0.3081 rounded upward. It includes zero. Keep that failure in the original result.
+
+Repeat only this ordered pair on both sizes on new independent streams. Start at seeds 470000000 and 480000000 with 8,192 trials each. Retain every outcome and closure class. Use the same signed terminal measurement and three equal q signs as in the original. Do not pool cohorts. Require each closure frequency to cover 1053/21940 and each closed mean to cover 25424/54665 using the original radii. Require each closed mean to exclude zero at the same radius. Also score the fixed positive rotation against a fair terminal sign by multiplying 1 plus the predicted mean times each observed sign. Require likelihood ratio at least 200 in each sphere. Under a fair sign conditional on closure the expected product is one, so the two false positive probabilities sum to at most 0.01. This tests that setting only.
