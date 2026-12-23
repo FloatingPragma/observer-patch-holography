@@ -58,9 +58,9 @@ def infer(pair, limit):
     return found[0]
 
 
-def run(s, seed, rule, steps, perm, blank=False):
+def run(s, seed, rule, steps, perm, blank=False, edge=None):
     """Pilot first words set the apparatus. Both comparisons use the new run."""
-    h, j = LINKS[s.level]
+    h, j = LINKS[s.level] if edge is None else edge
     target = targets(s, rule)
     digest = sha256()
     first = release(s, law.opening(s, seed), target, False, 1, digest)
