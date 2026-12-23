@@ -22,6 +22,8 @@
 
 [Hinge Turn](hinge_turn/README.md) retains two lane differences in cyclic order. Two observer groups predict later readings in two separate regions. Four smooth frequency minima appear in the prepared field. Their curvature disagrees with using the same speed as the signal through zero. [Experiment scorecard](hinge_turn/SCORECARD.md)
 
+[Hinge Corners](hinge_corners/README.md) exchanges the readings of the three corners across a side. The same spatial comparison predicts sums and differences on regular patches. The lowest contrast frequency is visible on three spheres. Its spatial profile stays fixed. [Experiment scorecard](hinge_corners/SCORECARD.md)
+
 ### Leading research candidate · Fold
 
 [Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)

@@ -8,18 +8,59 @@ from flint import fmpz_mat
 from .kernel import contacts, release
 
 
+def calibrate(s, initial, straight):
+    """Infer the common return factor from the first two deliveries."""
+    peer, corner, back = [v[:, :, :3] for v in contacts(s, straight)]
+    first, second = initial
+    aligned = np.sign(first[peer, corner, back]) * second[peer, corner, back]
+    dx = (first - first[:, :, :1]).ravel()
+    dy = (aligned - aligned[:, :, :1]).ravel()
+    rows = np.flatnonzero(dx)
+    if not len(rows):
+        raise ValueError("No differential signal")
+    i = rows[0]
+    gain, r = divmod(-dy[i], dx[i])
+    if r or gain <= 0 or np.any(dy + gain * dx):
+        raise ValueError("No common positive integer gain")
+    return int(gain)
+
+
+def decode(copies, divisor):
+    """Correct one altered comparison after the input and gain are known."""
+    low, median, high = np.sort(copies, axis=-1).transpose(3, 0, 1, 2)
+    if np.any((low != median) & (median != high)) or np.any(median % divisor):
+        raise ValueError("No consistent majority")
+    return median // divisor
+
+
 def recover(s, books, straight):
     peer, corner, back = [v[:, :, :3] for v in contacts(s, straight)]
     outgoing_sign = np.sign(books[0, peer, corner, back])
-    copies = books[1:, peer, corner, back] * outgoing_sign + 5 * books[:-1]
-    if np.any(copies % 10) or np.any(copies != copies[:, :, :, :1]):
-        raise ValueError("Inconsistent external replies")
-    # Change one reported return per home, corner and observation.
-    copies[:, :, :, 0] += 10
-    mean = np.sort(copies, axis=3)[:, :, :, 1] // 10
-    if not np.array_equal(mean, copies[:, :, :, 2] // 10):
-        raise AssertionError("Majority error")
-    return mean
+    gain = calibrate(s, books[:2], straight)
+    divisor = 2 * gain
+    copies = books[1:, peer, corner, back] * outgoing_sign + gain * books[:-1]
+    return decode(copies, divisor)
+
+
+def audit_recovery(s, books, straight):
+    peer, corner, back = [v[:, :, :3] for v in contacts(s, straight)]
+    gain = calibrate(s, books[:2], straight)
+    replies = books[:, peer, corner, back]
+    expected = recover(s, books, straight)
+    for k in range(3):
+        single = (
+            np.sign(replies[0, :, :, k]) * replies[1:, :, :, k]
+            + gain * books[:-1, :, :, k]
+        )
+        if not np.array_equal(single, 2 * gain * expected):
+            raise AssertionError("Single neighbour disagrees")
+        damaged = books.copy()
+        damaged[1:, peer[:, :, k], corner[:, :, k], back[:, :, k]] += 1
+        # The input copy is kept intact. Change only the neighbour report.
+        aligned = np.sign(replies[0]) * damaged[1:, peer, corner, back]
+        if not np.array_equal(decode(aligned + gain * books[:-1], 2 * gain), expected):
+            raise AssertionError("Failed to repair one report")
+    return expected
 
 
 def training(focus, others):
@@ -107,7 +148,7 @@ def survey():
 
     def read(level, seed, steps, root=0, reverse=False, straight=False):
         s, b, digest = release(level, seed, steps, root, reverse, straight)
-        z = recover(s, b, straight)
+        z = audit_recovery(s, b, straight)
         data["control" if straight else str(level)] = dict(
             seed=seed,
             root=root,
@@ -116,6 +157,7 @@ def survey():
             steps=steps,
             sha256=digest,
             means=z.size,
+            gain=calibrate(s, b[:2], straight),
         )
         return s, b, z
 
