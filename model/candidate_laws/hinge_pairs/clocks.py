@@ -32,7 +32,7 @@ def opening(s, first, loaded, residue=0, *, turns=(0,) * 6):
                 if x % 2 == y % 2 == 0 and (a - b) % 3 != residue:
                     carrier = -carrier
             factor[h] = frame[h] * carrier
-            marked[h] = i // 3 == loaded
+            marked[h] = loaded is None or i // 3 == loaded
     op = base * factor[:, None] * factor[s.across]
     parent, _ = law.tree(s)
     cells = np.flatnonzero(parent >= 0)

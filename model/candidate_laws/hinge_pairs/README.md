@@ -10,6 +10,8 @@ On the [spatial test](BALANCE.md) two changing patterns predict a frequency at z
 
 [Receivers four and eight contacts away](REMOTE.md) also recover the gap without any record at the source. They predict a [difference in squared phase slopes](SPEED.md) that a common change of clock cannot remove. The proof gives a constraint on finite linear repairs.
 
+[Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.
