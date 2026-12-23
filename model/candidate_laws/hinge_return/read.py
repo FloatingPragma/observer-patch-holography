@@ -26,7 +26,6 @@ def first(screen, book, h):
 
 def echoes(screen, original, changed, h, k):
     """Separate the emitter's second input from the relay's delayed return."""
-    z = screen.across[h, k]
     orientation = tuple(map(sign, back(original[0], screen, h)))
     incident = original[0, h, k] - changed[0, h, k]
     if not incident:

@@ -55,15 +55,33 @@ With $r=0$ cancel the common factor first to get the identity. Otherwise the del
 
 Even a perfectly uniform relay delay would leave the [fixed link count bound](../hinge/packet_clock/README.md#2b--can-the-recovered-packet-counts-run-at-different-rates) intact. Independent elapsed time between shared events remains open. A different rate would have to be established with another reading or a change to the comparison. No use of scheduler time is needed.
 
+## 2a and 2b · Which reports belong together?
+
+**The home can recover the reply even when one neighbour gives a false history.** This is classical error correction on reports after delivery. A damaged transmission during the repair could change later replies.
+
+In the [six runs](align.json) with seeds 14130156 and 14130157, root 0 and ordinary priority, the home keeps four intact consecutive incoming triples without their numbers. Each neighbour supplies six ordered receipts on its named link. At least two books contain the corresponding four replies with a fixed sign, in order. The [reader](align.py) knows the response equation. It tries both signs and all fifteen increasing placements in each book, even ones that skip words. For each placement it computes $u_t=x_{t,i}+s_i y_{j(t)}$ with $y$ now the reported signed receipt. It retains all counts and four-word sequences satisfying the recurrence. It uses no launch magnitude or clock origin to choose a count.
+
+Read a result when exactly one pair of count and sequence occurs in at least two books. Each intact book contains the correct result. If each on its own rules out every other result, the three books carry a repetition code on this reading. After any one replacement, an alternative needs support from at least one of the intact books. That is impossible. The premise was checked separately on **all 840 home records**. The scorer uses triples two through five, replies three through six and the actual launch magnitude to check the answer. Given triples six and seven, all 5,040 oriented replies match. One synthetic book using another coefficient fails to change any answer in 2,520 trials. Two colluding books force a unique wrong answer at every home. The synthetic books test the reader locally. They need not occur in a full run. There is no guarantee for a faulty home, and no quantum error correction is inferred.
+
+**The reading and the event match are different questions.** On the original books, 55 of 2,520 reports allow more than one placement of that very same answer. The receipt lists these as home.lane. Asking for the preceding local triple gives $u_{t-1}=(qu_t-2(S_t+S_{t-1}))/(q-6)$. Require a matching earlier reply in the book. This additional check after seeing the ties resolves 54. On Level 2 at seed 14130156, home 257 received $-2$ three times in a row from 259. Two placements still survive.
+
+**A check via two other neighbours.** Ask 257 for the six corresponding incoming triples. Its two other neighbours each show seven receipts. Use only those two books to infer 257's common replies, again allowing every sign and increasing match. The link reverses sign in the other direction. Each placement now predicts the value which 259 receives in return. Its alternatives for the first comparison are $-10/3$, $-2/3$ and $-58/27$. Only the last agrees. This additional test assumes intact cooperating records.
+
+The [return test](witness.py) uses the one-for-one exchange on ordered lanes. Receipt $t$ at the home elicits a reply. The listener's response to that reply reaches the home at $t+2$. This identifies which four values to compare without supplying their positions in the listener's book. The first two overlap the original input window. Select matches there, then check the remaining two. The [results](witness.json) separate 54 of 55 original ties on the return alone. The exception, home 208 lane 0, differs from the exception for the preceding triple. Intersecting both checks separates all 55.
+
+On fresh seed 14130158, root 7 and reversed priority, vary the start of the listener's book over the first three receipts as specified in the [plan](PLAN.md). The initial reading leaves 12 ties in 1,260 directed links. The return test gives all 1,260 placements before comparing the last two values. Both words agree on every link and adding one to the last word fails everywhere. This is a retrospective check with target words withheld. Other books can include later events. In intact consecutive journals the protocol already constrains the positions to be consecutive. The extra evidence here is the prediction of the values without requiring that constraint in the search. Neither these matches nor the two-packet exchange establish a duration.
+
 ## Reproduce
 
-Run from the repository root with assertions enabled. [Tests](test_return.py) compare all three receipts with fresh releases and exercise wrong orientation, swapped and missing appointments, a tied reader and conservation failures.
+Run from the repository root with assertions enabled. [Tests](test_return.py) compare all five receipts with fresh releases and exercise wrong orientation, swapped and missing appointments, a tied reader and conservation failures.
 
 ~~~sh
 python -B -m model.candidate_laws.hinge_return.replay
 python -B -m model.candidate_laws.hinge_return.forecast
 python -B -m model.candidate_laws.hinge_return.response
+python -B -m model.candidate_laws.hinge_return.align
+python -B -m model.candidate_laws.hinge_return.witness
 python -B -m pytest -q model/candidate_laws/hinge_return
 ~~~
 
-Each digest covers eight full deliveries in arrival, home and lane order as a compact JSON array of reduced rational strings encoded in UTF-8. The local protocol uses exact fractions. A second calculation settles the opening by the Hinge array implementation and checks the deliveries using integer numerators with denominator $30^t$. Both use the same screen and tree constructor. The checks are exact on the specified finite records. Uncertainty about their physical interpretation and other preparations remains.
+Each digest covers eight full deliveries (nine for seed 14130158) in arrival, home and lane order as a compact JSON array of reduced rational strings encoded in UTF-8. The local protocol uses exact fractions. A second calculation settles the opening by the Hinge array implementation and checks the deliveries using integer numerators with denominator $30^t$. Both use the same screen and tree constructor. The checks are exact on the specified finite records. Uncertainty about their physical interpretation and other preparations remains.

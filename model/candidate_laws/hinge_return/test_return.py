@@ -10,7 +10,7 @@ import pytest
 
 from ..hinge import law
 from ..hinge.screen import Screen
-from . import forecast, replay, response
+from . import align, forecast, replay, response, witness
 from .kernel import reflect
 from .read import audit, back, echoes, first
 
@@ -21,6 +21,8 @@ from .read import audit, back, echoes, first
         (replay, "receipts.json"),
         (forecast, "forecast.json"),
         (response, "response.json"),
+        (align, "align.json"),
+        (witness, "witness.json"),
     ],
 )
 def test_reproduction(module, receipt):
@@ -130,3 +132,40 @@ def test_delay_by_stored_norm(r):
     if r:
         # Even two quarter turns do not compose as a rigid delay.
         assert (a + 1j) ** 2 != -((1 + a * 1j) ** 2)
+
+
+def test_consensus_keeps_alternatives_and_honest_disagreement():
+    local = np.full((4, 3), Q(1), dtype=object)
+    reports = [align.interpretations(local, i, [Q(1)] * 6) for i in range(3)]
+    choices = align.consensus(reports)
+    for q in (3, 4, 5):
+        reading = (q, (Q(2),) * 4)
+        assert reading in choices
+        assert len(reports[0][reading]) == 15
+    assert align.consensus([{}, reports[1], reports[2]]) == choices
+    assert not align.consensus([{}, reports[1], {}])
+    with pytest.raises(ValueError, match="other listeners"):
+        witness.returns(local, 0, {0: [], 2: []}, set())
+
+
+def test_independent_return_at_repeated_receipt():
+    s = Screen(2)
+    x = replay.execute(s, law.opening(s, 14130156))
+    assert tuple(s.across[259, :1]) == (257,)
+    k = s.back[259, 0]
+    words = x[:6, 257, k]
+    assert tuple(words[:3]) == (-2,) * 3
+    alternatives = align.interpretations(x[1:5, 259], 0, words)
+    (reading,) = alternatives
+    matches = alternatives[reading]
+    assert len(matches) == 3
+    earlier = align.extend(reading, x[0, 259], x[1, 259], 0, words, matches)
+    assert len(earlier) == 2
+    books = {v: witness.series(s, x, 257, v, 0) for v in range(3) if v != k}
+    replies = witness.returns(x[:6, 257], k, books, matches)
+    assert {pos[0]: {v[0] for v in vs} for (pos, _), vs in replies.items()} == {
+        0: {Q(-10, 3)},
+        1: {Q(-2, 3)},
+        2: {Q(-58, 27)},
+    }
+    assert x[3, 259, 0] == Q(-58, 27)

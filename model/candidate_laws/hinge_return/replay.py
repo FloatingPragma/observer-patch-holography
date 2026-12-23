@@ -36,9 +36,9 @@ def shuffled(p, seed):
             return
 
 
-def execute(s, op, root=0, rank=None, shuffle=None, control=False):
+def execute(s, op, root=0, rank=None, shuffle=None, control=False, length=LENGTH):
     cls = LocalProtocol if control else ReturnProtocol
-    p = cls(s, op, LENGTH, root=root, rank=rank)
+    p = cls(s, op, length, root=root, rank=rank)
     if shuffle is None:
         p.run()
     else:
@@ -46,7 +46,7 @@ def execute(s, op, root=0, rank=None, shuffle=None, control=False):
     result = np.array(
         [[lane.arrivals for lane in inbox] for inbox in p.inbox], dtype=object
     )
-    assert result.shape == (s.n_homes, 3, LENGTH)
+    assert result.shape == (s.n_homes, 3, length)
     result = result.transpose(2, 0, 1)
     if control:
         for i, words in enumerate(result, 1):

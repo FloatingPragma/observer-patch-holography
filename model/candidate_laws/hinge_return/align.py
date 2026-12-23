@@ -17,8 +17,8 @@ def continuation(q, previous, u, current):
 
 def interpretations(triples, lane, book):
     """Key by the reading. Retain every possible placement and frame for it."""
-    if len(triples) != 4 or len(book) != 6:
-        raise ValueError("Expected four triples and six ordered receipts")
+    if (len(triples), len(book)) not in ((4, 6), (6, 7)):
+        raise ValueError("Expected four triples and six receipts or six and seven")
     matches = defaultdict(list)
     for slots in combinations(range(len(book)), len(triples)):
         for sign in (-1, 1):
