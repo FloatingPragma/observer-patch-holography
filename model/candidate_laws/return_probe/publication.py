@@ -13,9 +13,9 @@ from ..return_vote import law, run
 from . import hardware, read, release
 
 
-def local(doc, code):
+def local(doc, code, home=3):
     book = {}
-    for _, additions in doc["journal"]["3"]:
+    for _, additions in doc["journal"][str(home)]:
         for key, index in additions:
             a, b = doc["slots"][index]
             if tuple(key) in book or a != b:

@@ -61,6 +61,24 @@ The [independent calculation](selection.py) also constructs two mixtures with ma
 
 Use `python -B -m model.candidate_laws.return_probe.panel "$RUN" --follow` and `python -B -m model.candidate_laws.return_probe.selection "$RUN"` in a fresh directory.
 
+## Resolving two different gaps
+
+With the ordinary detector, the [comparison with equal gaps](../return_vote/corner_spectrum/README.md) was inconclusive on both screens. The [new detector](sharp.py) uses the two first directions at the selected home to set a basis. It still interrogates the two neighbouring polarizers using sign comparisons. The [plan](SPECTRUM.md) fixes the panel and forecasts. This setting retains the earlier words. It has no privacy guarantee for the entire book.
+
+For a check of the settings use $Y$ along $p-q$ and $Z$ along $p+q$ for unequal directions. In this basis the off-diagonal of the [two-dimensional block](../return_vote/corner_spectrum/DERIVATION.md) changes sign relative to using $X$ along $p-q$. Its high eigenray has Bloch components $(b,0,d)$ in the notation of the plan. The three filters test that ray, its orthogonal partner and the central ray. The [independent calculation](test_spectroscopy.py) compares the real comparison rates against direct diagonalization on every allowed pair and every finer preparation.
+
+On 24,576 new 20-home bookings from 23200001 through 23224576, every one of the first four commands per corner matched the ordinary replica. The [reader](spectroscopy.py) uses only the first two for the forecast. At corner 6 home 3 reads the last command and observer 0 can check all five. Both processing orders agree. The manifest of uncompressed paired books has SHA-256 `6719302f57e7167cf45764daa552a6bbfcfffa86bdac8d958c21f1d4dce50737`.
+
+| First pair | High | Middle | Low | Log advantage over equal spacing |
+|---|---:|---:|---:|---:|
+| Equal | 28,827 | 14,317 | 7,213 | −0.02 |
+| Positive dot product, unequal | 96,705 | 52,215 | 30,036 | 16.66 |
+| Negative dot product | 30,933 | 19,862 | 14,804 | 36.47 |
+
+The [nine count checks](spectrum.json) have minimum two-sided exact binomial probability 0.274 to three decimals. For the competing weights $1,z,z^2$, the best $z$ matches the observed mean index on 0, 1, 2, capped at one. This follows by differentiation in $\log z$, with second derivative minus the index variance times the sample size. Both unequal pairs pass the planned threshold of $\log 1000$ against that whole family in this basis. The equal pair gives the expected tie. These comparisons concern the new device on these preparations. Different bases, other spectra and experimental errors could give different results. A population measurement does not establish a running clock.
+
+To repeat, use a fresh directory with `python -B -m model.candidate_laws.return_probe.sharp "$RUN" --workers 4` and `python -B -m model.candidate_laws.return_probe.spectroscopy "$RUN"`.
+
 ## Replay
 
 ~~~sh
