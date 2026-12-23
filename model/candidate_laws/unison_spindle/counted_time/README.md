@@ -10,6 +10,8 @@ This tests a particular identification of clock, order and volume. A holographic
 
 **Can a different clock fix those counts?** On [five successive intervals](MIXTURES.md), even allowing the duration of each interval to vary freely fails for fixed nonnegative mixtures of events, local pairs and first arrivals. This second test permits separate gains per centre or per source.
 
+**What if the gain depends on both homes?** [How far the senders must be](LOCALITY.md) gives sharp shares on the same 40 gaps and a finite diameter obstruction on L2-6093.
+
 ## 1 · Substrate
 
 The [earlier count](../../unison_loom/DIAMONDS.md) tested equal weights. Here the question is whether any one allocation of volume to events could work. In particular a home may represent many effective sites. They can have unequal volumes. If all those sites enter exactly the intervals containing that home event, their contributions add to one weight.
