@@ -62,7 +62,7 @@ Predict the rest recursively, using only two initial values on the odd stream. A
 
 ## Control for the storage test
 
-With no extra memory, the [comparison of two local channels](pair_rates.json) gives the same coefficient wherever measured. The [pulse control](pair_pulse.json) shows no extra rotation. All six [single-home measurements](pair_clock_14130252.json) give the same two rates. The [spatial control](pair_balance_14130254.json) gives a squared gap of three in the [same spatial units](../hinge_pairs/BALANCE.md). See the [Hinge Pairs apparatus](../hinge_pairs/README.md) for preparations and replay.
+With no extra memory, the [comparison of two local channels](pair_rates.json) gives the same coefficient wherever measured. The [pulse control](pair_pulse.json) shows no extra rotation. All six [single-home measurements](pair_clock_14130252.json) give the same two rates. The [spatial control](pair_balance_14130254.json) gives a squared gap of three in the [same spatial units](../hinge_pairs/BALANCE.md). The [distant stations](remote_14130257.json) recover the same threshold from a pulse [without the source readings](../hinge_pairs/REMOTE.md). See the [Hinge Pairs apparatus](../hinge_pairs/README.md) for preparations and replay.
 
 ## Replay
 

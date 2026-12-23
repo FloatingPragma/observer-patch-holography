@@ -13,13 +13,13 @@ from .kernel import packets
 CENTRES = sum(GROUPS, ())
 
 
-def opening(s, first, loaded, residue=0):
+def opening(s, first, loaded, residue=0, *, turns=(0,) * 6):
     base = -np.sign(first[:, 0, :]).astype(np.int8)
     factor = np.ones(s.n_homes, dtype=np.int8)
     marked = np.zeros(s.n_homes, dtype=bool)
     visited = set()
     for i, centre in enumerate(CENTRES):
-        chart = unfold(s, centre, 30)
+        chart = unfold(s, centre, 30, origin=(0, 0, 0, turns[i]))
         frame, errors = align(s, chart, base)
         if errors or visited.intersection(chart):
             raise ValueError("Detector chart conflict")
