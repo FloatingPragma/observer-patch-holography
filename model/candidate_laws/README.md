@@ -18,6 +18,12 @@
 
 [Return Vote](return_vote/README.md) lets every home send a vote around its corner. A reversal or tie triggers a new attempt. The same two proposals choose the question and the comparison. This removes the marked opening and supplied questions of [Rays](../archived_laws/rays/README.md). Agreement and the entropy minimum have explicit finite hypotheses. The [quantum test](return_vote/QUANTUM.md) identifies a measurement still missing from the completed journal. [Standard scorecard](return_vote/SCORECARD.md) · [Lean proofs](return_vote/lean/README.md)
 
+### Experiments on the pentagon measurement
+
+The [ordinary forecast](return_vote/corner_spectrum/README.md) predicts the fifth word from the first two. [Return Probe](return_probe/README.md) changes the last measurement and tests which information survives a coarse answer. [Return Chord](return_chord/README.md) changes the actuator coefficient and asks whether the last word can identify a number of returns. Both experiments require additional equipment. The final law remains open.
+
+[Return Probe scorecard](return_probe/SCORECARD.md) · [Return Chord scorecard](return_chord/SCORECARD.md)
+
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
 
 ## Criteria for one law

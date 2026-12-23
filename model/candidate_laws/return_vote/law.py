@@ -156,8 +156,9 @@ def generate(seed, attempt, key, charts, reverse):
             )
 
 
-def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None):
+def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None, detector=None):
     """Return the settled records and a separate diagnostic trace of the votes."""
+    actuate = expose if detector is None else detector
     _, adj, F, at, _, _ = mesh
 
     def order(items):
@@ -192,7 +193,7 @@ def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None):
                 def measure(key):
                     q = questions[key]
                     sign = row[frame.index(q)]
-                    return expose(F[h, a], sign * np.eye(12)[q], setting)
+                    return actuate(F[h, a], sign * np.eye(12)[q], setting)
 
                 start, end = measure(k), measure(j)
                 trial[k] = (raw, start, end)
@@ -229,7 +230,7 @@ def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None):
                 _, h = desk[k]
                 for key, v in ((k, chosen[k]), (forward[k], change[k] * chosen[k])):
                     assert (h, key) not in pending
-                    pending[h, key] = expose(
+                    pending[h, key] = actuate(
                         F[h, a], v * np.eye(12)[questions[key]], setting
                     )
             break
