@@ -6,6 +6,7 @@ from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
 import json
+from .receipt import verify
 
 from .. import law, relay, run
 from .echo import handoff
@@ -130,11 +131,7 @@ if __name__ == "__main__":
             infer(record["sums"])
     file = HELD if args.held else FIT
     data = collect(args.held, args.workers)
-    if file.exists():
-        assert json.loads(file.read_text()) == data
-    else:
-        with file.open("x") as f:
-            print(json.dumps(data, indent=2), file=f)
+    verify(file, data)
     for size, record in data.items():
         print(size, record["selector"], record["sums"])
         if not args.held:

@@ -6,7 +6,7 @@ from hashlib import sha256
 from itertools import product
 from math import prod
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .. import relay, run
 from .echo import AB, BC, answer
@@ -167,11 +167,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect(parser.parse_args().workers)
-    if FILE.exists():
-        assert json.loads(FILE.read_text()) == reports
-    else:
-        with FILE.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(FILE, reports)
     for size, record in reports.items():
         for i, row in enumerate(record["counts"]):
             print(size, i, row, 2 * row[0] / N - 1)

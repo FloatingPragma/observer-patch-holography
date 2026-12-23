@@ -5,7 +5,7 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from hashlib import sha256
 from itertools import product
-import json
+from .receipt import verify
 from pathlib import Path
 
 from .service import ARMS, SIGNS, architecture, frames, read, reports, script
@@ -62,11 +62,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=2)
     result = collect(parser.parse_args().workers)
-    if FILE.exists():
-        assert json.loads(FILE.read_text()) == result
-    else:
-        with FILE.open("x") as f:
-            print(json.dumps(result, indent=2), file=f)
+    verify(FILE, result)
     for size, record in result.items():
         p = products(record["counts"])
         print(size, p, p["X"] + p["Y"] + p["Z"] - 2 * p["XY"])

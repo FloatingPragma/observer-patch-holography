@@ -7,7 +7,7 @@ from hashlib import sha256
 from itertools import product
 from math import prod
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .. import architecture, law, relay, run
 from .echo import AB, BC, handoff
@@ -125,11 +125,7 @@ if __name__ == "__main__":
         raise FileNotFoundError("Run with --local first")
     file = LOCAL if args.local else HELD
     result = collect(args.local, args.workers)
-    if file.exists():
-        assert json.loads(file.read_text()) == result
-    else:
-        with file.open("x") as f:
-            print(json.dumps(result, indent=2), file=f)
+    verify(file, result)
     for k, r in result.items():
         for row in r["counts"]:
             print(k, rates(row, False), rates(row, True))

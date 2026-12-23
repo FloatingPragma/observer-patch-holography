@@ -5,7 +5,7 @@ from hashlib import sha256
 from itertools import product
 from math import log, sqrt
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .service import X, Y, Z, SIGNS, fixed
 from .source import observe, screens
@@ -99,11 +99,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect(parser.parse_args().workers)
-    if FILE.exists():
-        assert json.loads(FILE.read_text()) == reports
-    else:
-        with FILE.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(FILE, reports)
     for size, record in reports.items():
         rows = matrix(record["counts"])
         print(size, margin(rows), [[round(x, 4) for x in row] for row in rows])

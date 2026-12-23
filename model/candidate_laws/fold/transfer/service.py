@@ -4,7 +4,7 @@ from fractions import Fraction as Q
 from hashlib import sha256
 from pathlib import Path
 from itertools import product
-import json
+from .receipt import verify
 
 from .. import architecture, law, play, run
 from ..frames import ports, turns
@@ -129,11 +129,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect()
-    if FILE.exists():
-        assert json.loads(FILE.read_text()) == reports
-    else:
-        with FILE.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(FILE, reports)
     for size, report in reports.items():
         p = report["positive"]
         print(size, p, reconstruct(p["X"], p["Y"], p["Z"], p["XY"]))

@@ -6,7 +6,7 @@ from functools import lru_cache
 from hashlib import sha256
 from itertools import product
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .. import law, play, run
 from .source import observe, screens
@@ -125,11 +125,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect(parser.parse_args().workers)
-    if OUT.exists():
-        assert json.loads(OUT.read_text()) == reports
-    else:
-        with OUT.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(OUT, reports)
     for size, record in reports.items():
         for table in record["counts"]:
             print(size, [(n, round(float(m), 4)) for n, m in map(closed, table)])

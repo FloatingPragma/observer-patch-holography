@@ -3,7 +3,7 @@
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .. import architecture, law, relay, run
 from .service import X, Y
@@ -108,11 +108,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect()
-    if HERE.exists():
-        assert json.loads(HERE.read_text()) == reports
-    else:
-        with HERE.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(HERE, reports)
     for size, report in reports.items():
         rows = report["counts"]
         print(

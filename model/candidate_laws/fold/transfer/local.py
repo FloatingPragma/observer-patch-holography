@@ -5,7 +5,7 @@ from fractions import Fraction as Q
 from hashlib import sha256
 from itertools import product
 from pathlib import Path
-import json
+from .receipt import verify
 
 from .pairs import settle
 from .service import X, Z, SIGNS, fixed
@@ -97,11 +97,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable replay checks")
     reports = collect(parser.parse_args().workers)
-    if FILE.exists():
-        assert json.loads(FILE.read_text()) == reports
-    else:
-        with FILE.open("x") as f:
-            print(json.dumps(reports, indent=2), file=f)
+    verify(FILE, reports)
     for size, record in reports.items():
         for i, row in enumerate(record["counts"]):
             print(size, i, [round(float(mean(t, c)), 4) for t, c in enumerate(row)])
