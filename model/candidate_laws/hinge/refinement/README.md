@@ -75,6 +75,7 @@ python -B -m model.candidate_laws.hinge.refinement.replay
 python -B -m model.candidate_laws.hinge.refinement.means
 python -B -m model.candidate_laws.hinge.refinement.pairs
 python -B -m model.candidate_laws.hinge.refinement.blocks
+python -B -m model.candidate_laws.hinge.refinement.reports
 python -B -m pytest -q -W error model/candidate_laws/hinge
 ~~~
 

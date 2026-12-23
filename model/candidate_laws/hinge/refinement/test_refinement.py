@@ -10,12 +10,18 @@ import pytest
 from .. import law
 from ..run import targets
 from ..screen import Screen
-from . import blocks, means, pairs, replay, routes, transfer
+from . import blocks, means, pairs, replay, reports, routes, transfer
 
 
 @pytest.mark.parametrize(
     "module,record",
-    [(replay, "receipts"), (pairs, "pairs"), (blocks, "blocks"), (means, "means")],
+    [
+        (replay, "receipts"),
+        (pairs, "pairs"),
+        (blocks, "blocks"),
+        (reports, "reports"),
+        (means, "means"),
+    ],
 )
 def test_replay(module, record):
     assert module.collect() == json.loads(
