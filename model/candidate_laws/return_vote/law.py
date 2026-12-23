@@ -62,7 +62,7 @@ def read(log, through=None):
     return book
 
 
-def circuit(order, forward, x, change):
+def circuit(order, forward, x, change, *, on_hop=None):
     """One signed bit and its origin per edge per step. Return recognition is local to the owner of a vote."""
     packet = {k: (k, x[k]) for k in order}
     sums = dict(x)
@@ -72,6 +72,8 @@ def circuit(order, forward, x, change):
             origin, sign = packet[k]
             j = forward[k]
             assert j not in inbox
+            if on_hop is not None:
+                on_hop(origin, k, j)
             inbox[j] = (origin, sign * change[k])
         arrived = {k: inbox[k][0] == k for k in order}
         if any(arrived.values()):
@@ -156,8 +158,16 @@ def generate(seed, attempt, key, charts, reverse):
             )
 
 
-def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None, detector=None):
-    """Return the settled records and a separate diagnostic trace of the votes."""
+def run(
+    mesh, desk, seed, setting=P, reverse=False, *, instrument=None, detector=None,
+    on_hop=None, admit=None,
+):
+    """Keep the live service and vote trace separate.
+
+    With no keyword-only arguments this is ordinary Return Vote. Experiments
+    can substitute a calibrated detector, listen at pentagon handoffs, require
+    an extra acceptance condition or choose an instrument before publication.
+    """
     actuate = expose if detector is None else detector
     _, adj, F, at, _, _ = mesh
 
@@ -213,11 +223,15 @@ def run(mesh, desk, seed, setting=P, reverse=False, *, instrument=None, detector
                 trace[a].append([(k, *trial[k], 0, 0, 0) for k in sorted(jobs)])
                 break
             assert len(incoming) == len(jobs)
-            chosen, total, back = circuit(jobs, forward, incoming, change)
+            chosen, total, back = circuit(
+                jobs, forward, incoming, change, on_hop=on_hop if len(jobs) == 5 else None
+            )
             trace[a].append(
                 [(k, *trial[k], total[k], back[k], chosen[k]) for k in sorted(jobs)]
             )
-            if not any(chosen.values()):
+            if not any(chosen.values()) or (
+                admit is not None and len(jobs) == 5 and not admit(total[jobs[0]])
+            ):
                 attempt += 1
                 continue
             # Optional precommit experiment. The base law never takes this path.

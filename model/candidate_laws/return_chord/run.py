@@ -90,6 +90,10 @@ def trial(size, seed, visits):
             mesh, desk, seed, reverse=reverse, instrument=arm, detector=drive.expose
         )
 
+    return checked(mesh, desk, settle)
+
+
+def checked(mesh, desk, settle):
     result, trace = settle(False)
     if (result, trace) != settle(True):
         raise ValueError("processing order affected result")

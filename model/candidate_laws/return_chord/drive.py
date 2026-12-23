@@ -77,6 +77,8 @@ def calibration():
 
 @lru_cache(maxsize=1)
 def directions():
+    if ctx.prec != BITS:
+        raise ArithmeticError("wrong precision for the stored directions")
     axes = unit_axes()
     norm = dot(axes[0], axes[0]).sqrt()
     return tuple(tuple(q / norm for q in x) for x in axes)

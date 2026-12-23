@@ -48,6 +48,29 @@ The [calibration](drive.py) checks 4,056 bins with 256-bit ball arithmetic. Each
 
 Observer 0 checks the same words after delivery. The [second reader](audit.py) decodes its final book, aligns the driven port to port 0 and orders the two filter inputs before inspecting the final direction. The [reduced counts](counts.json) give the two port indices followed by all twelve counts. Direct powers of the real angular actuator give the same grid decisions as the complex prediction. This tests the shared content. An extra wait with no command would leave every prediction unchanged. A source comparison or free-motion measurement would need an independent way to detect such waits.
 
+## When the repair decides how many returns occur
+
+**2a · Observer measurements.** In a second experiment drop the booked count. On each screen deliver an ordinary majority vote with the new actuator first. Use its measured directions to initialize the same column at a selected contact. In the next repair carry that column with the originating vote at every handoff, including in attempts that fail. Read it on success and align the fresh successful pentagon to its answer before both authors publish. The [live circuit](stopping.py) has no target time or number of trips. The two settings require either a successful majority or a unanimous return. The [plan](STOPPING.md) specifies all inputs and predictions.
+
+The two settings give **identical individual book distributions**. An observer using just one complete settled book cannot discriminate them. The [proof](PAIRED.md) shows why the relation between the two successive books can differ. The successful list has the same probabilities, but the memory accumulates a different distribution of pulses. The proof also gives a conditional information minimum for the paired books and a counterexample for the product reference that ignores memory.
+
+At corner 6 home 3 (13 on 80 homes) uses the drive and pair of the first book and the answer at (6,10) of the second. Its [comparison](inverse.py) never reads the failed votes. The first book is shared in the two experiments. The table gives natural log likelihood ratios in favour of the assigned rule against each alternative. For no motion it gives the number of forbidden observations. Neighbours count equal directions at the target and the next contact in the second book.
+
+| Homes | Stop | Neighbours | Other rule | Uniform | One trip | Forbidden at rest |
+|---:|---|---:|---:|---:|---:|---:|
+| 20 | Majority | 4,195 / 24,576 | 4,499.82 | 9,061.19 | 84.39 | 57 |
+| 20 | Unanimous | 4,269 / 24,576 | 8,718.67 | 3,721.31 | 12,689.73 | 2,112 |
+| 80 | Majority | 1,088 / 6,144 | 1,130.37 | 2,240.21 | 27.96 | 18 |
+| 80 | Unanimous | 983 / 6,144 | 2,085.73 | 906.05 | 3,024.17 | 496 |
+
+Every specified comparison passes the planned factor of 1,000. The minimum two-sided exact probability for the four neighbour counts at $7/41$ is 0.0252. The two settings are paired, so no likelihoods across settings have been multiplied.
+
+**2b · Shared events.** Observer 0 verifies the same words. All twelve measured complex phase averages cover the predictions in their simultaneous 99% disks. In the unanimous arm the disks exclude a single fixed pulse count in all three modes on 20 homes and in two modes on 80. The largest lower bounds on mean trips for a common input-independent count distribution are 11.30 and 6.36 respectively. The majority disks leave fixed exposures possible. The lower bounds are intentionally distinct from the **predicted** geometric means of 81/41 and 1296/41. The [receipts](stopping.json) include the uncertainties, the geometric inverse bounds and all reduced counts. Some inverse bounds are unbounded.
+
+A [further deduction](RATIO.md) from those same disks removes the per-crossing angle. If the slower rule waits an independent geometric number of ordinary majority blocks, the mean number of blocks exceeds 4.67 on the smaller panel and 1.25 on the larger one. The predicted ratio is 16. The disks do not resolve that number precisely. These comparisons concern the new apparatus and the time accumulated during its own activity. Independent physical timing remains open.
+
+**1 · Substrate.** Each booking includes three complete settlements in both processing orders with agreement of all authors and recipients. The SHA-256 digests of the manifests of uncompressed triples are `358bb9d5c1382bb7f96a533f4c4bb05346d95ce37dcff89fd7dc67dc2342ac1d` for 2,048 bookings starting at 23240001 on 20 homes and `6a21acc59892f6f62b3c9c54c4a39b6e55f4ab9d2d1a03edecaaa7f42e730e06` for 512 starting at 23243001 on 80. The second vote uses the seed plus 1,000,000. To replay use `python -B -m model.candidate_laws.return_chord.stopping "$RUN" --workers 4` and `python -B -m model.candidate_laws.return_chord.inverse "$RUN"` with a fresh RUN directory. The ratio check runs with `python -B -m model.candidate_laws.return_chord.ratio`.
+
 ## Replay
 
 From the repository root with model requirements installed use a fresh writable RUN directory.
