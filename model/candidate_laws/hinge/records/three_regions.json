@@ -1,0 +1,135 @@
+[
+  {
+    "rule": "hinge",
+    "seed": 321,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "a56f0d2ed78cda478edfa5014b03610785e96f448de90d84542505116089b122",
+    "packets_sha256": "10753f11424620368d5ce3075925b7a89767f34a62c046b7d15235f3a2c575f0",
+    "minimum_millionths": 245645,
+    "labels": [
+      256,
+      0,
+      0
+    ],
+    "late": [
+      129,
+      0,
+      0
+    ]
+  },
+  {
+    "rule": "hinge",
+    "seed": 881,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "4e8165bf04fbe25d21cd158ae31b4c09e1e238967c5df0742dd3374eb7d42bc2",
+    "packets_sha256": "c61f3be54aebd9e2fe61f82f25ceba5d78563d6cf054153bda780f41da62f332",
+    "minimum_millionths": 245645,
+    "labels": [
+      256,
+      0,
+      0
+    ],
+    "late": [
+      129,
+      0,
+      0
+    ]
+  },
+  {
+    "rule": "hinge",
+    "seed": 2,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "af62a7595c5f7b1bc1da13e07f2018520f93b8f8d35147305f60b3e8878d2e26",
+    "packets_sha256": "6bb7f6b1e89f428dd1876ade1a1c0570532b7ca5cb67c126a759f90405632028",
+    "minimum_millionths": 130271,
+    "labels": [
+      256,
+      0,
+      0
+    ],
+    "late": [
+      129,
+      0,
+      0
+    ]
+  },
+  {
+    "rule": "flat",
+    "seed": 321,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "babbef7299a5d904d7172a5ac7702fbf900439c649a17e0ccd72f950e7369b3a",
+    "packets_sha256": "b8b31155f78c3acdd81753c5d321b2eb91bc955571ddab973eafb6c0017afc25",
+    "minimum_millionths": 219,
+    "labels": [
+      105,
+      44,
+      107
+    ],
+    "late": [
+      31,
+      38,
+      60
+    ]
+  },
+  {
+    "rule": "flat",
+    "seed": 881,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "bf12973e618a752a17f23210135f23e3f92d1fa368768533ceabd522d4eaf02b",
+    "packets_sha256": "58b2d720ed6cce9b843d451488f070e1c65eca5c3fe4878b5674a8f1c189862b",
+    "minimum_millionths": 219,
+    "labels": [
+      105,
+      44,
+      107
+    ],
+    "late": [
+      31,
+      38,
+      60
+    ]
+  },
+  {
+    "rule": "flat",
+    "seed": 2,
+    "source": "A",
+    "steps": 256,
+    "opening_sha256": "1c4cc6ca67c073471674956112b3902d742f60c1b36e0e5488cf6eba4985204f",
+    "packets_sha256": "b036debd811f83e19744867dc9d8677dde957363c6d1e90da934b9fcfaccc940",
+    "minimum_millionths": 203,
+    "labels": [
+      84,
+      50,
+      122
+    ],
+    "late": [
+      14,
+      42,
+      73
+    ]
+  },
+  {
+    "rule": "hinge",
+    "seed": 321,
+    "source": "C",
+    "steps": 256,
+    "opening_sha256": "afb73303507624541083072e78bf7789160968d87b6403e2697e77125b55d7c1",
+    "packets_sha256": "c8513a569a887e40f8014d542dc48921ac3f9874d35918482c7e358617a9c842",
+    "minimum_millionths": 245645,
+    "labels": [
+      0,
+      0,
+      256
+    ],
+    "late": [
+      0,
+      0,
+      129
+    ]
+  }
+]
