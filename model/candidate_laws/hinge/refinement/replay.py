@@ -9,7 +9,7 @@ import numpy as np
 from .. import law
 from ..run import targets
 from ..screen import Screen
-from .routes import expand, observed, predict, recover, routes
+from .routes import expand, from_means, observed, predict, recover, routes, split_signs
 
 
 def release(screen, opening, target, root, rounds, rank=None):
@@ -50,7 +50,10 @@ def check_level(old, fine, rule):
         ):
             rows = release(fine, law.opening(fine, seed), target, root, 6, rank)
             update(digest, rows)
-            a, b, stem = routes(fine, rows[1])
+            counts = rows[0][:, 0]
+            inferred = from_means(fine, counts, rows[1].sum(axis=1) // 3, target)
+            assert np.array_equal(inferred, observed(rows[1]))
+            a, b, stem = split_signs(fine, inferred)
             checks += old.n_sides
             assert np.array_equal(a, b if rule == "flat" else -b)
             assert np.array_equal(a[old.across, old.back], -b)
@@ -74,7 +77,7 @@ def check_level(old, fine, rule):
                 while screen.level:
                     parent = Screen(screen.level - 1)
                     # Current table is an outgoing sign field, not a new wave.
-                    reduced, other, _ = routes(screen, -reduced)
+                    reduced, other, _ = split_signs(screen, reduced)
                     assert np.array_equal(reduced, other)
                     assert np.array_equal(
                         law.votes(parent, reduced), targets(parent, rule)

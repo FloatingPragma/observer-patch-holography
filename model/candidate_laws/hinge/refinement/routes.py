@@ -14,7 +14,11 @@ def observed(first):
 
 def routes(fine, first):
     """Two signed transports, with the old sign convention, and the internal frames."""
-    sign = observed(first)
+    return split_signs(fine, observed(first))
+
+
+def split_signs(fine, sign):
+    """Split an outgoing sign field, including one obtained by earlier reduction."""
     if not np.array_equal(sign[fine.across, fine.back], -sign):
         raise ValueError("Facing reports disagree")
     # Outer children 0,1,2 each face the central child on side 1.
@@ -44,6 +48,8 @@ def expand(fine, table, stem):
 
 def recover(old, partial, target):
     """Missing comparisons are zero at both receivers. Peel the erased forest."""
+    if not np.all(np.isin(partial, (-1, 0, 1))) or not np.all(np.isin(target, (-1, 1))):
+        raise ValueError("Invalid sign or vote")
     if not np.array_equal(partial[old.across, old.back], -partial):
         raise ValueError("Erase both records of a missing comparison")
     table = partial.copy()
@@ -73,6 +79,38 @@ def recover(old, partial, target):
     if np.any(residual != 1):
         raise ValueError("Reports violate a corner vote")
     return table
+
+
+def from_means(screen, counts, first, target):
+    """Infer signs by local consistency. Refuse an incomplete reconstruction."""
+    triples = np.array(list(np.ndindex(2, 2, 2)), dtype=np.int8) * 2 - 1
+    valid = (-counts[screen.across] @ triples.T) == first[:, None]
+    while True:
+        if not valid.any(axis=1).all():
+            raise ValueError("Inconsistent home means")
+        # A forced lane has only one possible sign in all remaining triples.
+        score = valid.astype(np.int8) @ triples
+        fixed = np.where(
+            np.abs(score) == valid.sum(axis=1, keepdims=True), np.sign(score), 0
+        )
+        opposite = -fixed[screen.across, screen.back]
+        if np.any(fixed * opposite < 0):
+            raise ValueError("Inconsistent facing readings")
+        fixed = np.where(fixed == 0, opposite, fixed)
+        missing = np.bincount(screen.homes[fixed == 0], minlength=screen.n_corners)
+        product = target.copy()
+        np.multiply.at(product, screen.homes, np.where(fixed == 0, 1, fixed))
+        if np.any((missing == 0) & (product != 1)):
+            raise ValueError("Mean readings violate a corner vote")
+        infer = (fixed == 0) & (missing[screen.homes] == 1)
+        fixed[infer] = product[screen.homes[infer]]
+        before = valid.sum()
+        for k in range(3):
+            valid &= fixed[:, k, None] * triples[:, k] >= 0
+        if valid.sum() == before:
+            if np.any(fixed == 0):
+                raise ValueError("Unresolved by local consistency")
+            return fixed
 
 
 def predict(fine, signs, previous):
