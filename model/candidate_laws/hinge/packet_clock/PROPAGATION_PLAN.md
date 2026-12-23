@@ -20,3 +20,9 @@ On the level-zero sphere use all twenty sources. On Levels 1 and 2 use homes 0, 
 4. Predict the signed words separately from the reported first signs and the calibrated unit input as a check on the comparison. This linear calculation supplies no evidence in place of the two literal runs.
 
 A null comparison is specific to the calibrated single-input response. Tests of multiple inputs, uncalibrated detectors and geometry inferred from other records are separate questions.
+
+## Follow-up after inspecting the selected receivers
+
+The first calculation used the magnitude delivered at the first neighbour as the count. The independent unit release predicted a first word of size three and the reader reported one. The reply to three equal counts multiplies them by three. Correct that conversion and rerun the entire plan.
+
+In the corrected runs, the flat control loses the antipodal mean on all four tested sources at each refined level. Individual lanes can still respond. Signed reversal suggests that the mean must vanish at the opposite home for every source on every flat refinement. Test every source on Levels 1 and 2, both votes, using the settled blank from the original protocol and the same 22 or 46 arrivals. Compare the odd-opening prediction with the observed sign of the squared reversal and the individual words. Count every unresolved direction. Test whether literal Hinge gives a nonzero antipodal mean in every case. The latter is a fresh conjecture about these two levels. Preserve any cancellation. Check the lift on the first receipts at Levels 3 and 4 separately without claiming a transfer measurement there.

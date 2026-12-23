@@ -7,7 +7,7 @@ import json
 import numpy as np
 import pytest
 
-from . import code, ordinal, replay
+from . import code, ordinal, propagation, replay
 from .replay import fresh
 from .. import law
 from ..screen import Screen
@@ -105,3 +105,18 @@ def test_queue_split():
         for h, events in enumerate(early):
             for t, triplet in enumerate(proof[h]):
                 assert events[4 * t + 1 : 4 * t + 4] == list(enumerate(triplet))
+
+
+def test_changed_source():
+    result = propagation.collect()
+    assert result == json.loads(
+        Path(__file__).with_name("propagation.json").read_text(encoding="utf-8")
+    )
+    for name, row in result["opposite"].items():
+        flat = name.endswith("flat")
+        assert row["square"] == (-1 if flat else 1)
+        assert row["counts"].get("means_0", 0) == (
+            Screen(int(name[0])).n_homes if flat else 0
+        )
+    for name, row in result["lifts"].items():
+        assert row["square"] == (-1 if name.endswith("flat") else 1)
