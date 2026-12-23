@@ -88,3 +88,17 @@ def test_checkpoint_and_reads(levels):
     assert arch.checkpoint(log, 2) == {"a": 1, "b": 2}
     with pytest.raises(ValueError, match="outside"):
         arch.checkpoint(log, 3)
+
+
+def test_page_leak_control(levels, monkeypatch):
+    old, _ = levels
+    read = arch.readback
+
+    def leaky(data, home, port, book):
+        if book and (home, port) not in data.gateway:
+            return book
+        return read(data, home, port, book)
+
+    monkeypatch.setattr(arch, "readback", leaky)
+    with pytest.raises(AssertionError, match="Port readback mismatch"):
+        arch.archive_check(old, arch.SEEDS[0])

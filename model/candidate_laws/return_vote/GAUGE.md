@@ -17,7 +17,7 @@ On the complexification of the 13 real slots put $D(v)=\sum_i v_i D_i$. The two 
 | Hypothesis | Evidence on the same actuator |
 |---|---|
 | Faithful | The map is real-linear by construction. The Gram determinant of the twelve flattened generators is strictly positive by 160-bit interval enclosure. |
-| Reversible | Both coefficient arrays are skew-symmetric, checked exactly. Thus $D(v)^*=-D(v)$ for every real setting, and the inverse at exposure $t$ is the answer at $-t$. Rounding occurs only at the detector. |
+| Reversible | Both coefficient arrays are skew-symmetric, checked exactly. Thus $D(v)^*=-D(v)$ for every real setting, and the inverse at exposure $t$ is the answer at $-t$. The [numerical check](CALIBRATION.md#precision-of-the-command) separates this exact identity from the finite precision of the evaluator. |
 | Closed | All 144 ordered brackets satisfy $[D_i,D_j]=D(\pi D_i e_j)$ by integer coefficient comparison, where $\pi$ drops slot 13. Bilinearity covers all strengths. |
 | Turns are answers | The [pentagon identity](CALIBRATION.md#supplied-command-and-exact-turns) exponentiates opposed strengths into a fivefold turn. Products of at most three such commands cover all 60 proper permutations. Conjugation of both coefficient arrays is checked for each permutation. |
 
