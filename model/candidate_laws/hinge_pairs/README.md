@@ -1,10 +1,12 @@
 # Can repair change both an oscillation and a travelling signal?
 
-[Plan](PLAN.md) · [Rule](kernel.py) · [Local measurements](rates.py) · [Opposite pulses](pulse.py) · [Two phases at one home](CLOCK.md) · [Tests](test_pairs.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Rule](kernel.py) · [Local measurements](rates.py) · [Opposite pulses](pulse.py) · [Two phases at one home](CLOCK.md) · [Measuring the gap](BALANCE.md) · [Tests](test_pairs.py) · [Scorecard](SCORECARD.md)
 
 **Yes, on Hinge Pairs.** All 1,620 homes in three releases give the same coefficient from two different comparisons. Moving one repair switches the sign of a remote response. At one home two frequencies slow by **different** factors. Thus one change of local memory accounts for all three effects, while one affine rescaling of the measured phases fails. The final law remains open.
 
 Hinge is a leading research candidate. This is an experiment on the free packets of [Hinge Corners](../hinge_corners/README.md), which remains the control here. Unison Spindle and Loom remain the reference and its control.
+
+On the [spatial test](BALANCE.md) two changing patterns predict a frequency at zero spatial response on a separate disk. The squared gap is 3 in the chosen spatial units. The same frequency occurs on another pattern with nonzero spatial response. Neighbour comparisons tell them apart.
 
 ## 1 · What is changed?
 

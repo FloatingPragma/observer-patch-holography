@@ -1,0 +1,67 @@
+{
+  "seed": 14130256,
+  "control": false,
+  "pilot": "ca2ebc2abb971e544ab04ccf3884bcebcec05329c95df8936714a7482c142126",
+  "sha256": "ab7f94d681a0ce848e4a1f4c76bbebee4a59c9e196282c9aa0ea5b53a669106d",
+  "panels": [
+    [
+      {
+        "failed": 6,
+        "relations": [
+          [
+            "9",
+            "-18"
+          ],
+          [
+            "6",
+            "-1"
+          ]
+        ],
+        "slope": "1/49",
+        "offset": "0",
+        "coincidence": "43/49",
+        "zero": "1",
+        "held": 16
+      },
+      {
+        "failed": 12,
+        "relations": [
+          [
+            "9",
+            "-18"
+          ],
+          [
+            "6",
+            "-4"
+          ]
+        ],
+        "slope": "1/49",
+        "offset": "3/49",
+        "coincidence": "43/49",
+        "zero": "43/49",
+        "held": 19
+      }
+    ],
+    [
+      {
+        "failed": 6,
+        "relations": [
+          [
+            "9",
+            "-18"
+          ],
+          [
+            "6",
+            "-1"
+          ]
+        ],
+        "slope": "1/25",
+        "offset": "0",
+        "coincidence": "19/25",
+        "zero": "1",
+        "held": 16
+      },
+      null
+    ]
+  ]
+}
