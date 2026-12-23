@@ -6,6 +6,8 @@
 
 Hinge Return is an experimental change to [Hinge](../hinge/README.md). Hinge remains a leading candidate. Unison Spindle and Loom remain the reference and control. The final law is open. This test covers settlement and free packets. It makes no claim about issued questions, particles or gravity.
 
+[Opposing probes](BEAM.md) on Level 3 separate a change of source from a hidden change off the direct route. A single comparison between receivers resolves the cases where either one alone cannot predict the other. The same two-dimensional screen predicts all the readings.
+
 ## 1 · What changes at the home?
 
 Keep the [corner commitments, release guards and reliable ordered lanes](../hinge/LOCAL_PROTOCOL.md). Supply the tree, opening, positive target votes and a fair order of service. Each incident reversal leaves one extra word at its home. Write $r$ for their number and $q=3+r$. A tree contains at most two sides of a triangle. Initially three entries equal $q$ and the $r$ extras equal zero. At each send, reflect all $q$ entries about their mean. Send the first three results across the original signed links. Keep the others for the next local operation. After launch each send consumes one new word from each neighbour.
