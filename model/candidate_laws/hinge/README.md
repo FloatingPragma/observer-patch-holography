@@ -1,6 +1,6 @@
 # Hinge
 
-[Scorecard](SCORECARD.md) · [Larger screens](SPHERES.md) · [Settlement and wave](law.py) · [Signed check](memory.py) · [Screen](screen.py) · [Tests](test_hinge.py)
+[Scorecard](SCORECARD.md) · [Larger screens](SPHERES.md) · [Settlement and wave](law.py) · [Exact run](run.py) · [Signed check](memory.py) · [Screen](screen.py) · [Tests](test_hinge.py)
 
 **Neighbouring cells of the holographic screen keep one sign on the link between them. Local repair makes the signs around every corner agree, every repair leaves a count, the counts start a reversible wave, and a new question between neighbours is answered by a signed check that keeps or weakens earlier predictions.** Hinge is the leading research candidate for the repair law. It is a candidate. The final law has not been found.
 
@@ -14,7 +14,7 @@
 
 **Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
 
-**New on larger screens.** The 20-cell rule does not say what a corner with six cells should do, and the answer changes the physics. Read literally ("every corner vote is +1") the settled screen holds a wave in place beside each of its twelve five-cell corners and nowhere else. With the opposite vote at six-cell corners nothing stays. [Results for screens up to 5,242,880 cells](SPHERES.md).
+**New on larger screens.** The 20-cell rule does not say what a corner with six cells should do, and the answer changes the physics. Read literally ("every corner vote is +1") the settled screen holds a wave in place beside each of its twelve five-cell corners and nowhere else. With the opposite vote at six-cell corners nothing stays. [Results for screens up to 1,310,720 cells](SPHERES.md).
 
 ## The rule
 
@@ -44,9 +44,12 @@ The settlement and the wave of this folder reproduce the 20-cell reference run w
 ## Run it
 
 ```
-python -m pytest model/candidate_laws/hinge -q
-python -m model.candidate_laws.hinge.run 5 --rule hinge --out runs      # settle Level 5 and run the wave
-python -m model.candidate_laws.hinge.spectrum 4 --rule hinge --out runs # frequencies of the settled screen
+python -m pytest model/candidate_laws/hinge/test_hinge.py -q
+python -m model.candidate_laws.hinge.run 5 --rule hinge --rounds 256 --out runs   # settle Level 5 and record the wave
+python -m model.candidate_laws.hinge.verify runs/level-05/hinge-321               # check the files a second way
+python -m model.candidate_laws.hinge.spectrum 4 --rule hinge --out runs           # analysis: frequencies of the settled screen
 ```
 
 Level L has 20·4^L cells. `--rule hinge` asks every corner vote to be +1. `--rule flat` asks −1 at six-cell corners and is the labelled control.
+
+**Records and analysis are kept apart.** [run.py](run.py) executes the law as stated: the repair one corner at a time, the wave one cell at a time, in integers of unlimited size. It writes the records and uses no floating-point number. [verify.py](verify.py) computes the same run with different code and compares every stored sign, count and integer. [analysis.py](analysis.py), [spectrum.py](spectrum.py) and [edge.py](edge.py) are floating-point calculations on the settled signs. Their output goes to an `analysis` folder and is no record of an observer.

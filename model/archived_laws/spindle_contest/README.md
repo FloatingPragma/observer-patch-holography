@@ -1,5 +1,7 @@
 # Can a local comparison select the sign and the surviving hand?
 
+An [archived memory experiment](../README.md#spindle-contest) on Unison Spindle.
+
 **Two independent proposals give the sharp probabilities and the
 conditional update on a single hand, even for the four-dimensional
 negative outcome.** The proof assumes a complex register, a
@@ -13,7 +15,7 @@ This is a candidate instrument. The final law is unknown.
 
 ## 1 · Substrate
 
-[Spindle](../unison_spindle/README.md) resets its five-mode hand
+[Spindle](../../candidate_laws/unison_spindle/README.md) resets its five-mode hand
 after each sign. [Spindle Projection](../spindle_projection/README.md)
 keeps the measured component and uses a probability sampler.
 [Rays](../../archived_laws/rays/README.md) derives a binary transition from a
@@ -86,7 +88,7 @@ stopped hand and 7.92 against an upper mean below 0.001 plus
 tests use error 0.001 under the conditional draw model.
 
 The retained dimensionless step is 0.1539 to 0.4696 on
-$[0,\sqrt{1/2}]$. The two [field meters](../unison_spindle/relative_orientation/STEP_PLAN.md)
+$[0,\sqrt{1/2}]$. The two [field meters](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md)
 on the same ordinary histories give 0.3047 to 0.3706 on the
 positive branch. The hand comparison has zero power at the
 declared step by construction. The excluded alternatives
@@ -108,7 +110,7 @@ python -B -m "$m.generate" "$LDC" "$PANEL"
 python -B -m "$m.replay" "$LDC" "$PANEL"
 OPENBLAS_NUM_THREADS=1 python -B -m "$m.measure" "$PANEL"
 OPENBLAS_NUM_THREADS=1 python -B -m "$m.clocks" "$PANEL"
-python -m pytest -q model/candidate_laws/spindle_contest
+python -m pytest -q model/archived_laws/spindle_contest
 ~~~
 
 Compare each arm's manifest and kernel hashes with

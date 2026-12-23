@@ -1,0 +1,846 @@
+{
+ "law": "double_check",
+ "opening": "empty memory",
+ "seed_rule": "2026122300000 + 100 * level + run",
+ "sampler": "settle.c, the two-sign sampler of fast.py",
+ "runs": {
+  "L0": {
+   "2026122300000": {
+    "homes": 20,
+    "settled": true,
+    "activations": 208,
+    "sweeps": 6.5,
+    "journal_sha256": "3805296a6a2ad21fed2059093436896de0cd0dddd95cc4fef87a3bcd45a817e5",
+    "journal_bytes": 99
+   },
+   "2026122300001": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1182,
+    "sweeps": 36.938,
+    "journal_sha256": "481bbac8f191cbf6b1e7d9945d97569592732472b5fb3b04f9870217c0691b14",
+    "journal_bytes": 372
+   },
+   "2026122300002": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1640,
+    "sweeps": 51.25,
+    "journal_sha256": "8124a3f2c2a59c2217f50e5e1deef4be9e42ab7b60e37f3bfca050887abc1430",
+    "journal_bytes": 465
+   },
+   "2026122300003": {
+    "homes": 20,
+    "settled": true,
+    "activations": 848,
+    "sweeps": 26.5,
+    "journal_sha256": "cad5993cd89987c531638b1d6eb27c8bb4f0598345c6a78ef53d41cd60dffd90",
+    "journal_bytes": 333
+   },
+   "2026122300004": {
+    "homes": 20,
+    "settled": true,
+    "activations": 787,
+    "sweeps": 24.594,
+    "journal_sha256": "5c1dba3aace47e9e4fdb3bf0ecc4839fb92856c11612fd606b15f19da3d32d7a",
+    "journal_bytes": 276
+   },
+   "2026122300005": {
+    "homes": 20,
+    "settled": true,
+    "activations": 852,
+    "sweeps": 26.625,
+    "journal_sha256": "00d1ffcc704482e351d530dd81f53c4ab2b1f0c0d92c8eb1664474cc16aa535b",
+    "journal_bytes": 237
+   },
+   "2026122300006": {
+    "homes": 20,
+    "settled": true,
+    "activations": 3879,
+    "sweeps": 121.219,
+    "journal_sha256": "62fd090089c6002908a6e235d34a140e4ca758541a251482677cb6ecd619aa6e",
+    "journal_bytes": 825
+   },
+   "2026122300007": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1058,
+    "sweeps": 33.062,
+    "journal_sha256": "c9fd6fa36e78a1fde097295b85a0c660d732f9451852fb93587e84f05a88674e",
+    "journal_bytes": 465
+   },
+   "2026122300008": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1185,
+    "sweeps": 37.031,
+    "journal_sha256": "c4effd616c960ae74bf05c11336d329ef46ebdb20c5b1492fe877e43ff8d114a",
+    "journal_bytes": 336
+   },
+   "2026122300009": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1094,
+    "sweeps": 34.188,
+    "journal_sha256": "24a81a5ecb5f4c049428cbe395c714f131154ce3a2125e64872f42c2ff3b32ec",
+    "journal_bytes": 378
+   },
+   "2026122300010": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1211,
+    "sweeps": 37.844,
+    "journal_sha256": "e83ab0adffeb517117acf6e1c94393f7b244fcbaf8c6ab62c2fc4f20929ccb6a",
+    "journal_bytes": 411
+   },
+   "2026122300011": {
+    "homes": 20,
+    "settled": true,
+    "activations": 2133,
+    "sweeps": 66.656,
+    "journal_sha256": "84a5e99da66c0eb9aa95b699c9e460846329939bcf520d8200bc04f4470a9212",
+    "journal_bytes": 636
+   },
+   "2026122300012": {
+    "homes": 20,
+    "settled": true,
+    "activations": 642,
+    "sweeps": 20.062,
+    "journal_sha256": "9ed30c19fa412e02e40fc785e35279b187c1df1be139d0b8259b1a9b1116ab71",
+    "journal_bytes": 282
+   },
+   "2026122300013": {
+    "homes": 20,
+    "settled": true,
+    "activations": 1143,
+    "sweeps": 35.719,
+    "journal_sha256": "d60ed0fb3d19b15607e2cef534b34c68741e83f5fed687649f0f4790017ba375",
+    "journal_bytes": 543
+   },
+   "2026122300014": {
+    "homes": 20,
+    "settled": true,
+    "activations": 418,
+    "sweeps": 13.062,
+    "journal_sha256": "511fdd561739d952201949727d33f8cdefb65284b6887ee5723b8614544cdd86",
+    "journal_bytes": 183
+   },
+   "2026122300015": {
+    "homes": 20,
+    "settled": true,
+    "activations": 802,
+    "sweeps": 25.062,
+    "journal_sha256": "4a373394a64e0e992f9435280039994ae7db2a12761d1d749ea6c506629fbc19",
+    "journal_bytes": 276
+   }
+  },
+  "L1": {
+   "2026122300100": {
+    "homes": 80,
+    "settled": true,
+    "activations": 22180,
+    "sweeps": 181.803,
+    "journal_sha256": "751f3a7070921649ec0f23a5b7483f789ebd7bf02bc6613cca42cbbbe5256fdc",
+    "journal_bytes": 1953
+   },
+   "2026122300101": {
+    "homes": 80,
+    "settled": true,
+    "activations": 24976,
+    "sweeps": 204.721,
+    "journal_sha256": "3c3b71b362c6023401408cde25754dad73995a827b07baf208a39011f8e2043e",
+    "journal_bytes": 2575
+   },
+   "2026122300102": {
+    "homes": 80,
+    "settled": true,
+    "activations": 9485,
+    "sweeps": 77.746,
+    "journal_sha256": "d588cbb33f53f97390026750bc6feb757142f348727214760237832dac1d7e90",
+    "journal_bytes": 1551
+   },
+   "2026122300103": {
+    "homes": 80,
+    "settled": true,
+    "activations": 53461,
+    "sweeps": 438.205,
+    "journal_sha256": "0422e3bc65344396f4862bf37d32074852d1e500b60a6d0bd84cae6849c004a7",
+    "journal_bytes": 4474
+   },
+   "2026122300104": {
+    "homes": 80,
+    "settled": true,
+    "activations": 17178,
+    "sweeps": 140.803,
+    "journal_sha256": "98666253ab2cb37a6e6744b3258d740bbdcabde6453ea37c9624588d03c96012",
+    "journal_bytes": 2211
+   },
+   "2026122300105": {
+    "homes": 80,
+    "settled": true,
+    "activations": 34664,
+    "sweeps": 284.131,
+    "journal_sha256": "8bd4ea082ff5afe7b66922d1093e28e2b40a84de0691e6a612326e7c305a4e2c",
+    "journal_bytes": 3215
+   },
+   "2026122300106": {
+    "homes": 80,
+    "settled": true,
+    "activations": 43341,
+    "sweeps": 355.254,
+    "journal_sha256": "24070b7e093ce4a2c5b77aee83aa3fd68c3c2e55c4275ab5122962e1f84b8cd5",
+    "journal_bytes": 3664
+   },
+   "2026122300107": {
+    "homes": 80,
+    "settled": true,
+    "activations": 8437,
+    "sweeps": 69.156,
+    "journal_sha256": "6cb60f6d5cbef0096b34c9266afcef97fe8376065400ced23d0cbaf426da13dd",
+    "journal_bytes": 1048
+   },
+   "2026122300108": {
+    "homes": 80,
+    "settled": true,
+    "activations": 22182,
+    "sweeps": 181.82,
+    "journal_sha256": "57db424909ae3f7c4eaa92a2a7c42f1d8827b4d6c2fe8ec04b77f31f26d3d3f1",
+    "journal_bytes": 2940
+   },
+   "2026122300109": {
+    "homes": 80,
+    "settled": true,
+    "activations": 21556,
+    "sweeps": 176.689,
+    "journal_sha256": "321f08fb900ef56877e97e3df7de2d7545f98549ae6fcb8e178599e52a1c91ab",
+    "journal_bytes": 2237
+   },
+   "2026122300110": {
+    "homes": 80,
+    "settled": true,
+    "activations": 33683,
+    "sweeps": 276.09,
+    "journal_sha256": "a0f84b015b5c382f6ef58150e407892919ef73211cbbdd14967b70abcb0f933d",
+    "journal_bytes": 3618
+   },
+   "2026122300111": {
+    "homes": 80,
+    "settled": true,
+    "activations": 21795,
+    "sweeps": 178.648,
+    "journal_sha256": "302cc0ee94c8e224ba1a817c2803c819eaa26a60da683171a9e0d447da755a92",
+    "journal_bytes": 2532
+   },
+   "2026122300112": {
+    "homes": 80,
+    "settled": true,
+    "activations": 26104,
+    "sweeps": 213.967,
+    "journal_sha256": "5253e307ebd43681469ddf61d7d52ed65dadf6817e0b6bb2b3f0d540be0786f9",
+    "journal_bytes": 3311
+   },
+   "2026122300113": {
+    "homes": 80,
+    "settled": true,
+    "activations": 14283,
+    "sweeps": 117.074,
+    "journal_sha256": "756c0b4d75aafcc102d9d8b3d5055351d7b80af8b3f15d3d7e89fc239dcca9cf",
+    "journal_bytes": 2017
+   },
+   "2026122300114": {
+    "homes": 80,
+    "settled": true,
+    "activations": 43050,
+    "sweeps": 352.869,
+    "journal_sha256": "df8f583fe345342fde0ba429fe3a91815a23c4da2c5d350849e138b10e573c2f",
+    "journal_bytes": 3155
+   },
+   "2026122300115": {
+    "homes": 80,
+    "settled": true,
+    "activations": 25047,
+    "sweeps": 205.303,
+    "journal_sha256": "6488621b54204b80b240c8851dff86ddb65d7b6557ed8c4a614c24f2e2c2e54e",
+    "journal_bytes": 2414
+   }
+  },
+  "L2": {
+   "2026122300200": {
+    "homes": 320,
+    "settled": true,
+    "activations": 262111,
+    "sweeps": 543.799,
+    "journal_sha256": "6d1f0057435b68ba2558bc0de36d2e08610a2b98be4ca7e50225ab4f8c63a031",
+    "journal_bytes": 16378
+   },
+   "2026122300201": {
+    "homes": 320,
+    "settled": true,
+    "activations": 702171,
+    "sweeps": 1456.786,
+    "journal_sha256": "ff41a79ca467cee16572a664da578e84dcd7296d9a619a7b843d6fb6784f63b9",
+    "journal_bytes": 27438
+   },
+   "2026122300202": {
+    "homes": 320,
+    "settled": true,
+    "activations": 339693,
+    "sweeps": 704.757,
+    "journal_sha256": "bc72dc1d1c8452581609cd511bc22d73f05cc49ea8ba606251ed6908a1cc250e",
+    "journal_bytes": 19520
+   },
+   "2026122300203": {
+    "homes": 320,
+    "settled": true,
+    "activations": 225291,
+    "sweeps": 467.409,
+    "journal_sha256": "0f60c90cf158c0436a830820e7ffa7875d48cfc7c5785daa46df89c5de1b94cd",
+    "journal_bytes": 16944
+   },
+   "2026122300204": {
+    "homes": 320,
+    "settled": true,
+    "activations": 713004,
+    "sweeps": 1479.261,
+    "journal_sha256": "1890a8695dcd117be49261584d73c38a998455e0f371048e98571b6e60acc39a",
+    "journal_bytes": 21992
+   },
+   "2026122300205": {
+    "homes": 320,
+    "settled": true,
+    "activations": 378462,
+    "sweeps": 785.191,
+    "journal_sha256": "f583230d07312078af740b7fb8e81929d958e740cccfe65701dc16ef5cb77761",
+    "journal_bytes": 25558
+   },
+   "2026122300206": {
+    "homes": 320,
+    "settled": true,
+    "activations": 412855,
+    "sweeps": 856.546,
+    "journal_sha256": "4bd362e1c679f18c0641c1fb48ff76281825fb7056653068e347487b0186dc14",
+    "journal_bytes": 19820
+   },
+   "2026122300207": {
+    "homes": 320,
+    "settled": true,
+    "activations": 255285,
+    "sweeps": 529.637,
+    "journal_sha256": "fb9f5998e5d0d37fbba563e91ff3915a883351a1911ff7e523445b7c70ba44cf",
+    "journal_bytes": 14008
+   },
+   "2026122300208": {
+    "homes": 320,
+    "settled": true,
+    "activations": 337912,
+    "sweeps": 701.062,
+    "journal_sha256": "a4361f4627a9575d62d48f507383e31fff5f46e31f17aead55b9ee0d0cd099bd",
+    "journal_bytes": 18003
+   },
+   "2026122300209": {
+    "homes": 320,
+    "settled": true,
+    "activations": 505511,
+    "sweeps": 1048.778,
+    "journal_sha256": "42dd2ca21b6e0c56a66cf05b7aaec334d3b4228ae4735ee4b48a228a65427ec4",
+    "journal_bytes": 25459
+   },
+   "2026122300210": {
+    "homes": 320,
+    "settled": true,
+    "activations": 1066044,
+    "sweeps": 2211.71,
+    "journal_sha256": "124ec44a97846703f16f0901ad217657ea65006e01f6bf6fa457ed2a361b26ff",
+    "journal_bytes": 35130
+   },
+   "2026122300211": {
+    "homes": 320,
+    "settled": true,
+    "activations": 852380,
+    "sweeps": 1768.423,
+    "journal_sha256": "eb67fdeb6e4c606ab9c54367835df6e9fc3c9a3ee34d1972551bb1e995c6fc7c",
+    "journal_bytes": 28595
+   },
+   "2026122300212": {
+    "homes": 320,
+    "settled": true,
+    "activations": 1140650,
+    "sweeps": 2366.494,
+    "journal_sha256": "8b051ee208447151918024791e30419a7c86c92e8cf4e646b8b8974d54781252",
+    "journal_bytes": 32876
+   },
+   "2026122300213": {
+    "homes": 320,
+    "settled": true,
+    "activations": 656402,
+    "sweeps": 1361.83,
+    "journal_sha256": "91db4de6fcdbf9aed74f3effb637209d837607061bc0a481fd04f6239c4427bd",
+    "journal_bytes": 21664
+   },
+   "2026122300214": {
+    "homes": 320,
+    "settled": true,
+    "activations": 466849,
+    "sweeps": 968.566,
+    "journal_sha256": "e7d90b4e79c2a4d562b61150d8a7a36eb7e6eab738b708d5a59da6427acdcaa4",
+    "journal_bytes": 25498
+   },
+   "2026122300215": {
+    "homes": 320,
+    "settled": true,
+    "activations": 464105,
+    "sweeps": 962.873,
+    "journal_sha256": "b09b078ac96533434ab1772bf9b4005b05a10df016b720b61842d75160ee3486",
+    "journal_bytes": 22152
+   }
+  },
+  "L3": {
+   "2026122300300": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 8937856,
+    "sweeps": 4650.289,
+    "journal_sha256": "ba5ff05bac34383a07e36a5b673258d90835137879da4b5aff32f904ae8ff17d",
+    "journal_bytes": 119633
+   },
+   "2026122300301": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 13166241,
+    "sweeps": 6850.281,
+    "journal_sha256": "0a4372c3162fa849597aadd9fa3c31cf7d48a409b481b69c09f7cb3e9ef55e07",
+    "journal_bytes": 173026
+   },
+   "2026122300302": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 7282344,
+    "sweeps": 3788.941,
+    "journal_sha256": "7bffad65fa761e62c3ee9dc7ab78e1c8cc0717b9d356397d143514c2f6e82c52",
+    "journal_bytes": 98774
+   },
+   "2026122300303": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 13089988,
+    "sweeps": 6810.608,
+    "journal_sha256": "685a65828a1a0d03b07e2d9808c51fa91fb704ab218346268d36e23f6640a4c1",
+    "journal_bytes": 161425
+   },
+   "2026122300304": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 6866958,
+    "sweeps": 3572.819,
+    "journal_sha256": "ebee8621341c9216a508784fad1dcb7cba8023587cba2336762daf53c07dd37d",
+    "journal_bytes": 103876
+   },
+   "2026122300305": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 10652898,
+    "sweeps": 5542.611,
+    "journal_sha256": "ce84f577f8c75758e2cd30e8b220a4f9261e0441d376087cb9b23c2c864b9780",
+    "journal_bytes": 155659
+   },
+   "2026122300306": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 8245963,
+    "sweeps": 4290.303,
+    "journal_sha256": "ebf70384803da1abcad7bc86e18ed41fd1a75f6a2b0648b4341b33ce3d9ea602",
+    "journal_bytes": 105354
+   },
+   "2026122300307": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 11129993,
+    "sweeps": 5790.839,
+    "journal_sha256": "5a1056278f76b90a28ced739130e443db283cb5dce41470099970a4ecb96f4dc",
+    "journal_bytes": 120102
+   },
+   "2026122300308": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 6954275,
+    "sweeps": 3618.249,
+    "journal_sha256": "692ffb715553a3d53e6fd4d84eb1d2145c2b558a4d42d90a21295e5549894c39",
+    "journal_bytes": 119663
+   },
+   "2026122300309": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 4425010,
+    "sweeps": 2302.294,
+    "journal_sha256": "987141a35d6c15b9d31feb2f1be7d4cfe3c94633508354dcea5d21995af3b1c6",
+    "journal_bytes": 106085
+   },
+   "2026122300310": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 4924572,
+    "sweeps": 2562.212,
+    "journal_sha256": "a04010dbbeb1baeaefa83cbbef584dd3e4be2281d5f5859a2feaab5b7272870b",
+    "journal_bytes": 121700
+   },
+   "2026122300311": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 9853003,
+    "sweeps": 5126.432,
+    "journal_sha256": "e30c7a5c88385f66b26da9167dade20be0e1c58657bb9c038b7e20665b09a71a",
+    "journal_bytes": 137143
+   },
+   "2026122300312": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 16657572,
+    "sweeps": 8666.791,
+    "journal_sha256": "e6fa48b785ab633ca48e7488a47bcabbf7d4172a448bacb201e987bbf0f66cc9",
+    "journal_bytes": 169625
+   },
+   "2026122300313": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 14103228,
+    "sweeps": 7337.788,
+    "journal_sha256": "904366995ee0773add677282fd57fead7a826e8eaa78ddb34661c7f8e3426756",
+    "journal_bytes": 183721
+   },
+   "2026122300314": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 13258315,
+    "sweeps": 6898.187,
+    "journal_sha256": "d2a0b57213e3f75011edb81b18f58ea44a27f922617f4a4780161dca5f5117fb",
+    "journal_bytes": 178859
+   },
+   "2026122300315": {
+    "homes": 1280,
+    "settled": true,
+    "activations": 4033810,
+    "sweeps": 2098.757,
+    "journal_sha256": "f523041cd0eee713d60c687422683ce4ef407d14f0d425923330189c4ffaca80",
+    "journal_bytes": 98515
+   }
+  },
+  "L4": {
+   "2026122300400": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 225552483,
+    "sweeps": 29361.167,
+    "journal_sha256": "0b71d5e08145cc825a59fd4be6b280669e00f5e90b60eaf4e12893cabf4bb80b",
+    "journal_bytes": 762508
+   },
+   "2026122300401": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 185599949,
+    "sweeps": 24160.368,
+    "journal_sha256": "d273070e682a47d26fc66381df9b5c9a5fbf6042a875da306919fcc6fefdbe35",
+    "journal_bytes": 676650
+   },
+   "2026122300402": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 327638773,
+    "sweeps": 42650.192,
+    "journal_sha256": "f65263cbef102cac6959c7dc1239ea3044354cae89c8200e4b0f85e2ee59c7e5",
+    "journal_bytes": 872365
+   },
+   "2026122300403": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 362551613,
+    "sweeps": 47194.951,
+    "journal_sha256": "446ba41991eb7f8da301a8457933c899dc083bb2f417d7e035192ca5314bc98b",
+    "journal_bytes": 938311
+   },
+   "2026122300404": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 204859972,
+    "sweeps": 26667.531,
+    "journal_sha256": "c4457b2f1aba0e9dc00af6c1f1c9801185d90d7c214fee4293860bd8ef743862",
+    "journal_bytes": 943915
+   },
+   "2026122300405": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 56176342,
+    "sweeps": 7312.724,
+    "journal_sha256": "68bbae131cce1ac03bc67c6bacd2526803216ca7d89648a7a201ad97424e1afb",
+    "journal_bytes": 539734
+   },
+   "2026122300406": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 486954183,
+    "sweeps": 63388.985,
+    "journal_sha256": "d01c7fd23cfa28adafe4a3f023b23f0705626fb5a2f2bb9420d8d7719d3ac5d7",
+    "journal_bytes": 1275567
+   },
+   "2026122300407": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 140280638,
+    "sweeps": 18260.953,
+    "journal_sha256": "aa9528abc497c334172bcb2abe4f51bb2776fd31d24ab34fec206e12ff81a4fb",
+    "journal_bytes": 861439
+   },
+   "2026122300408": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 243582430,
+    "sweeps": 31708.205,
+    "journal_sha256": "a6585a9f56b488defa8aef867586855d42e9a42d16a4557fd3e215d19dd5e8b3",
+    "journal_bytes": 975954
+   },
+   "2026122300409": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 139228281,
+    "sweeps": 18123.963,
+    "journal_sha256": "ad2d2c02f4ba7e4b8f97d658a3e07cd8b55adc7e1b74492f220f2a5e5105b8bc",
+    "journal_bytes": 693066
+   },
+   "2026122300410": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 186066104,
+    "sweeps": 24221.05,
+    "journal_sha256": "75a35dcab14e60860192e8f558f7fb28f50f2008c92dcab849ce8a4710b8daeb",
+    "journal_bytes": 727281
+   },
+   "2026122300411": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 114910291,
+    "sweeps": 14958.382,
+    "journal_sha256": "d8e29b8a67daae27abb5afb8f74676d1b15d9ae9df920a4b2aba28ba87c4b582",
+    "journal_bytes": 559844
+   },
+   "2026122300412": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 91960616,
+    "sweeps": 11970.921,
+    "journal_sha256": "667e4440628124d93fae38791d459775e6a7d5f0b19235f0e4319960d78873bf",
+    "journal_bytes": 673795
+   },
+   "2026122300413": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 156245676,
+    "sweeps": 20339.192,
+    "journal_sha256": "9b1ffc6930c6b9eedb3cfa7be8d9b1909e01b8f6e3e3d678bb3cbe7fbb8bf64f",
+    "journal_bytes": 603092
+   },
+   "2026122300414": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 135548361,
+    "sweeps": 17644.931,
+    "journal_sha256": "e0a9305e724e788f54d4285bff19cade5a01aca29835b240cbbab3ccdd45ee5f",
+    "journal_bytes": 896021
+   },
+   "2026122300415": {
+    "homes": 5120,
+    "settled": true,
+    "activations": 81946447,
+    "sweeps": 10667.332,
+    "journal_sha256": "7e7fd07a076ba6c22afa5195acf09383162f22f2a2410bf31abe1c57bac508dd",
+    "journal_bytes": 531370
+   }
+  },
+  "L5": {
+   "2026122300500": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 2643016205,
+    "sweeps": 86030.083,
+    "journal_sha256": "1e70d17649a5fb4ad01f62f2cd97ac411b30cd42a60f46ce0a9c5feaacdb012f",
+    "journal_bytes": 4134670
+   },
+   "2026122300501": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 2803202707,
+    "sweeps": 91244.148,
+    "journal_sha256": "ce5a8406476b32749f8cc91ec7ffd92db174249f56d3385e009a4d1b8f4e08f2",
+    "journal_bytes": 4039996
+   },
+   "2026122300502": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 3418277315,
+    "sweeps": 111264.804,
+    "journal_sha256": "b24294eca27c760fce56c85e6800a8a449fb77818ba57944befba26aeddb8b6b",
+    "journal_bytes": 5012409
+   },
+   "2026122300503": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 7032236731,
+    "sweeps": 228899.054,
+    "journal_sha256": "a135ebe0f620feda1fb9d8ecbc15ebce275fe04ed4187ded6af18f8215e59625",
+    "journal_bytes": 5307151
+   },
+   "2026122300504": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 7460591492,
+    "sweeps": 242841.986,
+    "journal_sha256": "07af910306e5de608b6ecd818982f6fb4c1d3da20c6d0f66dc5762b70060239e",
+    "journal_bytes": 5883202
+   },
+   "2026122300505": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 3508604054,
+    "sweeps": 114204.936,
+    "journal_sha256": "598eb53ad7b9930eb73e30609c3763a35f00b1b1126308a143ff37d9d3a9aade",
+    "journal_bytes": 4998781
+   },
+   "2026122300506": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 5761251142,
+    "sweeps": 187528.518,
+    "journal_sha256": "4e0cd26f64ca4b067b0ec0ceaf56241c81e532a627d7ada2c7114d300be8317a",
+    "journal_bytes": 5523872
+   },
+   "2026122300507": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 3837933811,
+    "sweeps": 124924.608,
+    "journal_sha256": "ece710667f9bb7f6ffce9607ce9485fe8057e509b5cb0f62ab6197a18b5a4308",
+    "journal_bytes": 5035501
+   },
+   "2026122300508": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 7876759121,
+    "sweeps": 256388.227,
+    "journal_sha256": "0dd1c053b88f5d616570788925d02931eada6d63e5a4937167e481c1a325bac0",
+    "journal_bytes": 5981013
+   },
+   "2026122300509": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 5206545411,
+    "sweeps": 169472.867,
+    "journal_sha256": "8cc5cac1c02f22fea14be5ab14814602c1e75f8defb2e0d84bffa6e5906d9c6e",
+    "journal_bytes": 4745771
+   },
+   "2026122300510": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 9252676201,
+    "sweeps": 301174.279,
+    "journal_sha256": "c573af1fe9c6c055dfecc5a7c7216820dc4656f23e7b8adce520057211468c82",
+    "journal_bytes": 7137821
+   },
+   "2026122300511": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 4016696546,
+    "sweeps": 130743.329,
+    "journal_sha256": "2905ba9265fa68672e25f4bc1b8c0909fb9be53d9d22ceca13b72de13360e0a9",
+    "journal_bytes": 4463605
+   },
+   "2026122300512": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 4458931139,
+    "sweeps": 145138.049,
+    "journal_sha256": "8b324935683dd24ae851be110b3269f066010ec301d2c700a2416ce7fe246a13",
+    "journal_bytes": 5246574
+   },
+   "2026122300513": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 2591329393,
+    "sweeps": 84347.679,
+    "journal_sha256": "f7292049199ce31f6f0219c518615d4ed85e728bc1dea6bd12179fc80114c236",
+    "journal_bytes": 3994560
+   },
+   "2026122300514": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 7159962382,
+    "sweeps": 233056.519,
+    "journal_sha256": "00e440f86bc6ee1110ead61417a05c6bc514568035fbc916e6033169b41ae53d",
+    "journal_bytes": 5954740
+   },
+   "2026122300515": {
+    "homes": 20480,
+    "settled": true,
+    "activations": 4976070861,
+    "sweeps": 161970.928,
+    "journal_sha256": "25c5a8b4697128295784a352c053db7a51b3121f65e991c4da950b16b13bb67e",
+    "journal_bytes": 4961336
+   }
+  },
+  "L6": {
+   "2026122300600": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 32486608231,
+    "sweeps": 264372.392,
+    "journal_sha256": "9bcaf395ca4cbb19d11b9e9797159d072f369fe1ffc963f0933ba543db7e5edb",
+    "journal_bytes": 19741157
+   },
+   "2026122300601": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 35725126108,
+    "sweeps": 290727.089,
+    "journal_sha256": "182ace616d2ffdbff95910a7b897178f7467776ca00012f79feaeb7ff7385b5d",
+    "journal_bytes": 20499250
+   },
+   "2026122300602": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 91579607831,
+    "sweeps": 745264.626,
+    "journal_sha256": "c4ef0029d1a5493b523be17f9b7083f340a3ef223bd97bd0fc6edb5614420407",
+    "journal_bytes": 29219552
+   },
+   "2026122300603": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 17570614157,
+    "sweeps": 142987.697,
+    "journal_sha256": "40ce8d30185647bac818ffd1999dbdf0f08f2b812e6b85a2edeb1b180ab935a3",
+    "journal_bytes": 18850837
+   },
+   "2026122300604": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 50878978964,
+    "sweeps": 414047.452,
+    "journal_sha256": "d285c8e9143c6c9c57480d81f6639d38356a3c6031ea13f87544f260e1ef5ea4",
+    "journal_bytes": 21227917
+   },
+   "2026122300605": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 28268942947,
+    "sweeps": 230049.502,
+    "journal_sha256": "7885634e5505ab44384926b3df04998be81acd4cd1f98856f7d21815e45ae145",
+    "journal_bytes": 17008145
+   },
+   "2026122300606": {
+    "homes": 81920,
+    "settled": true,
+    "activations": 30545892358,
+    "sweeps": 248579.062,
+    "journal_sha256": "ac99df7d4d91dc8b88df84953cd5e2607aa3955289103e80aa43f1466ec1e6d7",
+    "journal_bytes": 20858552
+   }
+  }
+ }
+}

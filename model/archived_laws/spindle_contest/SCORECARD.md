@@ -7,7 +7,7 @@ ideal mathematical comparison. The final law is unknown.
 
 ## Common scorecard
 
-[Requirements and evidence guide](../REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
+[Requirements and evidence guide](../../candidate_laws/REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
 
 **Start with [A1–A3](../../../docs/BASIS.md#the-three-premises).** Read the [paper’s proof map](../../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean hypotheses](../../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. Work back from the observer’s prediction to the first unproved hypotheses. Identify which of them the same primitive repair can establish together. In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.
 

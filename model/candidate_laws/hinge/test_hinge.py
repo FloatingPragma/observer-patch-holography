@@ -8,6 +8,8 @@ import numpy as np
 import pytest
 
 from . import law, memory
+from .records import read_words
+from .run import run
 from .run import targets
 from .screen import Screen
 
@@ -44,12 +46,20 @@ def test_reference_run_word_for_word(seed):
     assert np.array_equal(signs, as_signs(screen, home, run["settled"]))
     assert [int(deposits[np.argsort(home)[p]]) for p in range(20)] == run["deposits"]
     words = law.start(screen, deposits)
+    # The same run executed as published records are: one corner and one home at a time.
+    literal_signs, _, literal_deposits = law.settle_one_by_one(
+        screen, as_signs(screen, home, run["opening"]), root=root, rank=corner
+    )
+    assert np.array_equal(literal_signs, signs) and np.array_equal(literal_deposits, deposits)
+    arrives_at, sign = law.wiring(screen, signs)
+    literal = [int(q) for q in deposits.tolist() for _ in range(3)]
     for t in range(8):
         words = law.step(screen, signs, words)
+        literal = law.step_one_by_one(arrives_at, sign, literal)
         for h in range(20):
             for k in range(3):
                 g = screen.across[h, k]
-                assert int(words[h, k]) == run["sent"][f"{home[g]},{home[h]}"][t]
+                assert int(words[h, k]) == literal[3 * h + k] == run["sent"][f"{home[g]},{home[h]}"][t]
 
 
 @pytest.mark.parametrize("level", [0, 1, 2, 3])
@@ -62,6 +72,9 @@ def test_every_corner_settles(level, rule):
         assert np.array_equal(first[screen.across, screen.back], -first)
         signs, (h, k), deposits = law.settle(screen, first, target)
         assert np.array_equal(law.votes(screen, signs), target)
+        slow = law.settle_one_by_one(screen, first, target)
+        assert np.array_equal(slow[0], signs) and np.array_equal(slow[1][0], h) and np.array_equal(slow[1][1], k)
+        assert np.array_equal(slow[2], deposits)
         assert len(h) <= screen.n_corners - 1
         assert deposits.sum() == 2 * screen.n_sides + 2 * len(h)
 
@@ -154,3 +167,40 @@ def test_signed_check_is_the_measurement_rule():
         counts, rho = memory.check(counts, a, w), op @ rho @ op
         for q in words:
             assert np.isclose(float(memory.reading(counts, q)), (np.trace(matrix(q) @ rho) / np.trace(rho)).real)
+
+
+def test_all_vote_patterns_of_twenty_homes_settle():
+    """Every one of the 2,048 vote patterns is repaired, with at most eleven reversals."""
+    screen = Screen(0)
+    settled, _, _ = law.settle_one_by_one(screen, law.opening(screen, 321))
+    parent, order = law.tree(screen)
+    children = np.concatenate(order[1:])
+    h, k = screen.slot(children, parent[children])
+    seen = set()
+    for mask in range(2**11):
+        signs = settled.copy()
+        pick = [i for i in range(11) if mask >> i & 1]
+        signs[h[pick], k[pick]] *= -1
+        signs[screen.across[h[pick], k[pick]], screen.back[h[pick], k[pick]]] *= -1
+        seen.add(tuple(law.votes(screen, signs)))
+        again, (rh, rk), _ = law.settle_one_by_one(screen, signs)
+        assert np.array_equal(again, settled) and len(rh) == len(pick) <= 11
+    assert len(seen) == 2048
+
+
+def test_a_run_is_exact_and_verifies(tmp_path):
+    from .verify import verify
+
+    summary = run(2, 321, "hinge", tmp_path, rounds=48, n_observers=64)
+    assert summary["floating_point_used"] is False and summary["corners_off_target_after"] == 0
+    folder = tmp_path / "level-02" / "hinge-321"
+    words = read_words(folder)
+    assert words[0].shape == (64, 3) and all(isinstance(x, int) for x in words[48].ravel())
+    assert max(abs(x) for x in words[48].ravel()) > 2**63
+    assert verify(folder)["identical"]
+    # One changed stored integer is caught.
+    data = bytearray((folder / "words.bin").read_bytes())
+    data[-1] ^= 1
+    (folder / "words.bin").write_bytes(bytes(data))
+    with pytest.raises(AssertionError):
+        verify(folder)

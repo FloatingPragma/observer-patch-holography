@@ -4,7 +4,7 @@
 
 Use both earlier Collider panels at Level 2. Take the 384 matched
 Spindle and Loom bookings from [orientation](../relative_orientation/)
-and the two ordinary arms of all 384 [projection bookings](../../spindle_projection/).
+and the two ordinary arms of all 384 [projection bookings](../../../archived_laws/spindle_projection/).
 Use the original receipts at homes 0 and 319. Neither arm changes
 the ordinary records in response to a hand sign. These are reused
 records. The question and score here are new.
