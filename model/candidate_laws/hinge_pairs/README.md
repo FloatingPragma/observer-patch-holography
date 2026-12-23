@@ -12,7 +12,7 @@ On the [spatial test](BALANCE.md) two changing patterns predict a frequency at z
 
 [Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home.
 
-On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons that calibrate the gain. From the first two deliveries the observers predict 13,600 later totals across four levels.
+On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons that calibrate the gain. From the first two deliveries the observers predict 13,600 later totals across four levels. With only [shuffled late reports](LATE.md) they also recover who replied on each side and how the histories line up.
 
 ## 1 · What is changed?
 
