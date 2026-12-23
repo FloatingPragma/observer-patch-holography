@@ -16,6 +16,12 @@ A detector asks for one direction sign or the product of two signs. Its earlier 
 
 The [contest](law.py) makes a sign without drawing from a table of Born probabilities. The installed memory is substantial. Its sharp update has a quantum representation, and its selection argument needs extra assumptions about available comparisons and disturbance. The [derivation](QUANTUM.md) identifies them.
 
+## What sets the phase of a hand?
+
+In the [three-home experiment](transfer/RACE.md) two neighbours compare arrivals and a third keeps a direction. The frequency follows from the odds of a source sign. The [derivation](transfer/MODULAR.md) predicts the loss of contrast too. A separate [joint detector](transfer/PAIRS.md) reads one positive and three negative terms in the form on responses. Identifying these responses with spacetime intervals and comparing the hand to an independent clock remain open. Fold is a candidate. The final law has not been found.
+
+The [experiment index](transfer/README.md) includes the blind controls, the original missed rotation and its separate follow-up.
+
 ## What changes for an observer?
 
 At homes 2, 3 and 8, the first three signs leave a choice. The observers can read two ordinary directions or compare two parities of the same preparation. The [joint test](EXPERIMENTS.md) predicts a pair of negative signs one quarter of the time on two differently prepared mixtures. It predicts zero on either of two aligned controls. No randomized choice of the ordinary final readings reproduces all three rates.
