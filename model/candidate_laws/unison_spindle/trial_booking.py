@@ -18,7 +18,7 @@ FILES = ('home.json', 'pass.npz', 'versions.npz')
 ARCHIVE = {'loom': 'e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902',
            'spindle': 'ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767'}
 
-# The portable replay adapter and optional control inputs leave the default
+# The replay adapter, controls and optional contact rules leave the default
 # NumPy operations unchanged. Preserve the original native source identities
 # in existing receipts, and recognize only these exact reviewed revisions.
 NATIVE_SOURCE_IDENTITIES = {
@@ -27,7 +27,7 @@ NATIVE_SOURCE_IDENTITIES = {
         'a760bca79c0faec2e8b2ed6278e59d44d06fd5ce7f69c32e61afc1eab78c2915',
     ),
     'law.py': (
-        '974888fae7435a6bfe1ff12003f766393644ad0f5288cb1889aab4d9fd6aaf47',
+        '994bf08a6fb3bda26d5c6e31a84bdcb76845bee9dfac4c07ac982894890ef248',
         '73f8ca59543d0bdea5ac2a7fda80c19249713c0f3b5d59ed731d53a2f17b5194',
     ),
 }
