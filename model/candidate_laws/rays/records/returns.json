@@ -1,0 +1,103 @@
+{
+  "predicted": {
+    "live": 0.6,
+    "single": 0.5435618483975786,
+    "reuse": 1
+  },
+  "trials": [
+    {
+      "observer": 9,
+      "samples": 1024,
+      "counts": [
+        {
+          "mode": "live",
+          "same_endpoints": 590,
+          "same_first_two": 734,
+          "triples": {
+            "+++": 230,
+            "++-": 102,
+            "+-+": 45,
+            "+--": 112,
+            "-++": 96,
+            "-+-": 37,
+            "--+": 124,
+            "---": 278
+          }
+        },
+        {
+          "mode": "single",
+          "same_endpoints": 567,
+          "same_first_two": 680,
+          "triples": {
+            "+++": 230,
+            "++-": 125,
+            "+-+": 76,
+            "+--": 109,
+            "-++": 102,
+            "-+-": 57,
+            "--+": 121,
+            "---": 204
+          }
+        },
+        {
+          "mode": "reuse",
+          "same_endpoints": 1024,
+          "same_first_two": 734,
+          "triples": {
+            "+++": 332,
+            "+-+": 157,
+            "-+-": 133,
+            "---": 402
+          }
+        }
+      ]
+    },
+    {
+      "observer": 36,
+      "samples": 64,
+      "counts": [
+        {
+          "mode": "live",
+          "same_endpoints": 42,
+          "same_first_two": 45,
+          "triples": {
+            "+++": 18,
+            "++-": 4,
+            "+-+": 3,
+            "+--": 6,
+            "-++": 6,
+            "-+-": 4,
+            "--+": 6,
+            "---": 17
+          }
+        },
+        {
+          "mode": "single",
+          "same_endpoints": 37,
+          "same_first_two": 46,
+          "triples": {
+            "+++": 20,
+            "++-": 13,
+            "+-+": 5,
+            "+--": 6,
+            "-++": 4,
+            "-+-": 3,
+            "--+": 4,
+            "---": 9
+          }
+        },
+        {
+          "mode": "reuse",
+          "same_endpoints": 64,
+          "same_first_two": 45,
+          "triples": {
+            "+++": 22,
+            "+-+": 9,
+            "-+-": 10,
+            "---": 23
+          }
+        }
+      ]
+    }
+  ]
+}

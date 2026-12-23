@@ -14,6 +14,10 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
+### Candidate · Rays
+
+[Rays](rays/README.md) passes a twelve-sign comparison from one meeting to the next. A return to the opening question after an adjacent question predicts agreement three times in five. The marked protocol gives finite agreement and an entropy minimum for a declared crossing reference. Its [geometry test](rays/geometry/README.md) exposes a limit of exact round-cap reconstruction under refinement. The final law remains open. [Rays scorecard](rays/SCORECARD.md) · [Lean proofs](rays/lean/)
+
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
 
 ## Criteria for one law
